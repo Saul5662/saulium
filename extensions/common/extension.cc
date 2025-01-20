@@ -609,7 +609,7 @@ Extension::Extension(const base::FilePath& path,
     : manifest_version_(0),
       manifest_(manifest.release()),
       creation_flags_(creation_flags) {
-  DCHECK(path.empty() || path.IsAbsolute());
+  DCHECK(path.empty() || path.IsAbsolute() || path.IsContentUri());
   path_ = crx_file::id_util::MaybeNormalizePath(path);
 }
 

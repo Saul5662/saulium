@@ -14,6 +14,6 @@ public final class ChromeAndroidTaskTrackerFactory {
 
     /** Obtains the singleton instance of {@link ChromeAndroidTaskTracker}. */
     public static ChromeAndroidTaskTracker getInstance() {
-        return ChromeAndroidTaskTrackerImpl.getInstance();
+        // return ChromeAndroidTaskTrackerImpl.getInstance();
     }
 }

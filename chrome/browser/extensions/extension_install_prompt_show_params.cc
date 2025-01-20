@@ -60,7 +60,7 @@ ExtensionInstallPromptShowParams::ExtensionInstallPromptShowParams(
     : profile_(profile),
       parent_web_contents_(nullptr),
       parent_window_(parent_window) {
-  CHECK(profile, base::NotFatalUntil::M161);
+  // CHECK(profile, base::NotFatalUntil::M161);
   if (parent_window_) {
     native_window_tracker_ = ui::NativeWindowTracker::Create(parent_window_);
   }

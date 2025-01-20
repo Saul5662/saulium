@@ -22,7 +22,7 @@ source_set("chip") {
 
   public_deps = [
     "//base",
-    "//chrome/browser/ui/content_settings",
+    # "//chrome/browser/ui/content_settings",
     "//chrome/browser/ui/views/bubble:reopen_suppressor",
 
     # Only the tiny, dependency-free :style sub-target -- NOT the full
@@ -32,7 +32,7 @@ source_set("chip") {
     "//chrome/browser/ui/views/permissions:style",
     "//components/permissions",
     "//ui/gfx",
-    "//ui/views",
+    # "//ui/views",
   ]
 
   deps = [ "//chrome/browser/ui:layout_constants" ]
@@ -57,7 +57,7 @@ source_set("impl") {
     "//chrome/browser/ui/interaction",
     "//chrome/browser/ui/page_info",
     "//chrome/browser/ui/views:content_setting_bubble_contents",
-    "//chrome/browser/ui/views/location_bar",
+    # "//chrome/browser/ui/views/location_bar",
     "//chrome/browser/ui/views/page_info",
 
     # chip_controller.cc needs permission_prompt_bubble_view_factory.h,

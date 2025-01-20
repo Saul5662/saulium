@@ -130,10 +130,12 @@ void ExternalProcessImporterHost::OnTemplateURLServiceLoaded() {
 
 void ExternalProcessImporterHost::ShowWarningDialog() {
   CHECK(!headless_, base::NotFatalUntil::M161);
+#if !BUILDFLAG(IS_ANDROID)
   importer::ShowImportLockDialog(
       parent_window_,
       base::BindOnce(&ExternalProcessImporterHost::OnImportLockDialogEnd,
                      weak_ptr_factory_.GetWeakPtr()));
+#endif
 }
 
 void ExternalProcessImporterHost::OnImportLockDialogEnd(bool is_continue) {

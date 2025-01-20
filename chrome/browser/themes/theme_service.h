@@ -37,7 +37,9 @@ class BrowserThemePack;
 class NtpCustomBackgroundService;
 class Profile;
 class ThemeServiceObserver;
+// #if !BUILDFLAG(IS_ANDROID)
 class ThemeSyncableService;
+// #endif
 
 #if BUILDFLAG(ENABLE_EXTENSIONS)
 namespace extensions {
@@ -488,6 +490,13 @@ class ThemeService : public KeyedService,
 
   base::ObserverList<ThemeServiceObserver> observers_;
 
+  // ThemeObserver is defined under ENABLE_EXTENSIONS_CORE, so its declaration
+  // must live outside the ENABLE_EXTENSIONS block below.
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+  class ThemeObserver;
+  std::unique_ptr<ThemeObserver> theme_observer_;
+#endif
+
   BrowserThemeProvider original_theme_provider_;
   BrowserThemeProvider incognito_theme_provider_;
   BrowserThemeProvider default_theme_provider_;
@@ -496,9 +505,6 @@ class ThemeService : public KeyedService,
   // Declared after |observers_|, because ThemeSyncableService removes itself
   // from the |observers_| list on destruction.
   std::unique_ptr<ThemeSyncableService> theme_syncable_service_;
-
-  class ThemeObserver;
-  std::unique_ptr<ThemeObserver> theme_observer_;
 
   // Allows us to cancel building a theme pack from an extension.
   base::CancelableTaskTracker build_extension_task_tracker_;

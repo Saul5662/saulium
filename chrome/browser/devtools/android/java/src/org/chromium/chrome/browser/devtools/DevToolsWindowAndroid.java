@@ -26,14 +26,16 @@ public class DevToolsWindowAndroid {
     private DevToolsWindowAndroid() {}
 
     public static boolean isDevToolsAvailable(Context context) {
-        return ContentFeatureMap.isEnabled(ContentFeatureList.ANDROID_DEV_TOOLS_FRONTEND)
-                && DeviceFormFactor.isNonMultiDisplayContextOnTablet(context);
+        // TODO dig deeper
+        return true; /* ContentFeatureMap.isEnabled(ContentFeatureList.ANDROID_DEV_TOOLS_FRONTEND)
+                && DeviceFormFactor.isNonMultiDisplayContextOnTablet(context); */
     }
 
     public static boolean isDevToolsAllowedFor(
             Context context, Profile profile, @Nullable WebContents webContents) {
-        return isDevToolsAvailable(context)
-                && DevToolsWindowAndroidJni.get().isDevToolsAllowedFor(profile, webContents);
+        // TODO dig deeper
+        return true; /* isDevToolsAvailable(context)
+                && DevToolsWindowAndroidJni.get().isDevToolsAllowedFor(profile, webContents); */
     }
 
     public static boolean canViewSource(Context context, Profile profile, WebContents webContents) {

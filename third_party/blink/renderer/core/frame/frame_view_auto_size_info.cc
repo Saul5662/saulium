@@ -8,6 +8,7 @@
 #include "third_party/blink/public/mojom/scroll/scrollbar_mode.mojom-blink.h"
 #include "third_party/blink/renderer/core/frame/local_frame.h"
 #include "third_party/blink/renderer/core/frame/local_frame_view.h"
+#include "third_party/blink/renderer/core/frame/location.h"
 #include "third_party/blink/renderer/core/layout/layout_box.h"
 #include "third_party/blink/renderer/core/layout/layout_view.h"
 #include "third_party/blink/renderer/core/paint/paint_layer_scrollable_area.h"
@@ -176,11 +177,21 @@ bool FrameViewAutoSizeInfo::AutoSizeIfNeeded(bool should_reset_for_content) {
       size.width() <= max_auto_size_.width() &&
       !frame_view_->GetFrame().GetDocument()->LoadEventFinished() &&
       (new_size.height() < size.height() || new_size.width() < size.width())) {
+    // LOG(INFO) << "DO NOT CHANGE SIZE!!!";
     change_size = false;
   }
 
-  if (change_size)
-    frame_view_->Resize(new_size);
+  if (change_size) {
+    if (document->location()->protocol() == "chrome-extension:") {
+      // Extension popups must never shrink while autosizing.
+      if ((new_size.width() > size.width()) ||
+          (new_size.height() > size.height())) {
+        frame_view_->Resize(new_size);
+      }
+    } else {
+      frame_view_->Resize(new_size);
+    }
+  }
 
   // Force the scrollbar state to avoid the scrollbar code adding them and
   // causing them to be needed. For example, a vertical scrollbar may cause

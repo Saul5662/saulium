@@ -156,7 +156,7 @@ const DefaultThemeProviderDelegate& GetDefaultThemeProviderDelegate() {
 
 // ThemeService::ThemeObserver ------------------------------------------------
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 class ThemeService::ThemeObserver
     : public extensions::ExtensionRegistryObserver {
  public:
@@ -798,6 +798,7 @@ ThemeService::BrowserColorScheme ThemeService::GetBrowserColorScheme() const {
   }
   return static_cast<BrowserColorScheme>(
       profile_->GetPrefs()->GetInteger(prefs::kBrowserColorScheme));
+  // return {};
 }
 
 bool ThemeService::BrowserUsesDarkColors() const {
@@ -931,6 +932,7 @@ ui::mojom::BrowserColorVariant ThemeService::GetBrowserColorVariant() const {
   }
   return static_cast<ui::mojom::BrowserColorVariant>(
       profile_->GetPrefs()->GetInteger(prefs::kBrowserColorVariant));
+  // return {};
 }
 
 void ThemeService::SetUserColorAndBrowserColorVariant(
@@ -1304,14 +1306,16 @@ void ThemeService::OnThemeBuiltFromExtension(
 
   // Offer to revert to the old theme.
   if (can_revert_theme && !suppress_infobar && extension->is_theme()) {
-    if (infobars::IsInfoBarMigrated(
-            infobars::InfoBarDelegate::THEME_INSTALLED_INFOBAR_DELEGATE)) {
-      ShowThemeInstalledInfoBar(profile_, extension->name(), extension->id(),
-                                std::move(reinstaller));
-    } else {
-      ThemeInstalledInfoBarDelegate::CreateForLastActiveTab(
-          profile_, extension->name(), extension->id(), std::move(reinstaller));
-    }
+    // Ultimatum: no theme-installed infobar on Android.
+    // if (infobars::IsInfoBarMigrated(
+    //         infobars::InfoBarDelegate::THEME_INSTALLED_INFOBAR_DELEGATE)) {
+    //   ShowThemeInstalledInfoBar(profile_, extension->name(),
+    //                             extension->id(), std::move(reinstaller));
+    // } else {
+    //   ThemeInstalledInfoBarDelegate::CreateForLastActiveTab(
+    //       profile_, extension->name(), extension->id(),
+    //       std::move(reinstaller));
+    // }
   }
 }
 

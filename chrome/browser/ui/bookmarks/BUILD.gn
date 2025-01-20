@@ -90,7 +90,7 @@ source_set("impl") {
     "//chrome/browser/ui/navigator",
     "//chrome/browser/ui/tabs:tab_group",
     "//chrome/browser/ui/tabs:tab_strip",
-    "//chrome/browser/ui/tabs/saved_tab_groups",
+    # "//chrome/browser/ui/tabs/saved_tab_groups",
     "//chrome/browser/ui/user_education",
     "//chrome/browser/ui/webui/new_tab_page",
     "//chrome/browser/ui/webui/new_tab_page_third_party",

@@ -18,31 +18,31 @@
     "channel": "stable",
     "contexts": ["privileged_extension"],
     "extension_types": ["platform_app"],
-    "noparent": true,
+    "noparent": true
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win"]
   }, {
     "channel": "stable",
     "component_extensions_auto_granted": false,
     "contexts": ["privileged_extension"],
     "extension_types": ["extension"],
-    "noparent": true,
+    "noparent": true
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"],
-    "allowlist": [
-      // Quickoffice
-      "2FC374607C2DF285634B67C64A2E356C607091C3",
-      // Quickoffice (SHA-256)
-      "5F81F9FE1F4F499490466BC3861653FE72DE22E2BA8E4E5769DED9FB2C7EE2D0",
-      // Quickoffice internal
-      "3727DD3E564B6055387425027AD74C58784ACC15",
-      // Quickoffice internal (SHA-256)
-      "04C5C683BDBBDA3120FDD1043E96E551185C57F38BE14EE17B5993F6AD4C592F",
-      // QO component extension
-      "12E618C3C6E97495AAECF2AC12DEB082353241C6",
-      // QO component extension (SHA-256)
-      "0EEEFAA87E292CD986DD0528E90F9128A936B1C4E1C53E7FAA0244594C69DF94"
-    ]
+    // "platforms": ["chromeos", "linux", "mac", "win"],
+    // "allowlist": [
+    //   // Quickoffice
+    //   "2FC374607C2DF285634B67C64A2E356C607091C3",
+    //   // Quickoffice (SHA-256)
+    //   "5F81F9FE1F4F499490466BC3861653FE72DE22E2BA8E4E5769DED9FB2C7EE2D0",
+    //   // Quickoffice internal
+    //   "3727DD3E564B6055387425027AD74C58784ACC15",
+    //   // Quickoffice internal (SHA-256)
+    //   "04C5C683BDBBDA3120FDD1043E96E551185C57F38BE14EE17B5993F6AD4C592F",
+    //   // QO component extension
+    //   "12E618C3C6E97495AAECF2AC12DEB082353241C6",
+    //   // QO component extension (SHA-256)
+    //   "0EEEFAA87E292CD986DD0528E90F9128A936B1C4E1C53E7FAA0244594C69DF94"
+    // ]
   }],
   "app.window": [{
     "channel": "stable",
@@ -56,14 +56,14 @@
     "contexts": ["privileged_extension"],
     "extension_types": ["extension"],
     "noparent": true,
-    "component_extensions_auto_granted": false,
+    "component_extensions_auto_granted": false
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"],
-    "allowlist": [
-      "B9EF10DDFEA11EF77873CC5009809E5037FC4C7A",  // Google input tools
-      "06BE211D5F014BAB34BC22D9DDA09C63A81D828E",  // Official xkb extension
-      "F94EE6AB36D6C6588670B2B01EB65212D9C64E33"   // Open source xkb extension
-    ]
+    // "platforms": ["chromeos", "linux", "mac", "win"],
+    // "allowlist": [
+    //   "B9EF10DDFEA11EF77873CC5009809E5037FC4C7A",  // Google input tools
+    //   "06BE211D5F014BAB34BC22D9DDA09C63A81D828E",  // Official xkb extension
+    //   "F94EE6AB36D6C6588670B2B01EB65212D9C64E33"   // Open source xkb extension
+    // ]
   }],
   "app.currentWindowInternal": {
     "noparent": true,
@@ -278,9 +278,9 @@
     {
       "internal": true,
       "channel": "stable",
-      "contexts": ["privileged_extension"],
+      "contexts": ["privileged_extension"]
       // "desktop_android" is not supported.
-      "platforms": ["chromeos", "linux", "mac", "win"]
+      // "platforms": ["chromeos", "linux", "mac", "win", "android"]
     }, {
       "internal": true,
       "channel": "stable",
@@ -314,9 +314,9 @@
       ],
       // This feature is only enabled if the embedder's delegated check returns
       // true.
-      "requires_delegated_availability_check": true,
+      "requires_delegated_availability_check": true
       // "desktop_android" is not supported.
-      "platforms": ["chromeos", "linux", "mac", "win"]
+      // "platforms": ["chromeos", "linux", "mac", "win", "android"]
     }
   ],
   "hid": {
@@ -537,7 +537,7 @@
     "dependencies": ["manifest:mime_types_handler"],
     "contexts": ["privileged_extension"],
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"],
+    // "platforms": ["chromeos", "linux", "mac", "win"],
     // The public `mimeHandler` API made `mime_types_handler` available to
     // any extension, so this API needs its own allowlist. It holds the
     // hashed IDs of the extensions in `kMIMETypeHandlersAllowlist`.
@@ -833,45 +833,45 @@
   },
   "sockets.tcp": [{
     "dependencies": ["manifest:sockets"],
-    "contexts": ["privileged_extension"],
+    "contexts": ["privileged_extension"]
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win", "android"]
   },{
     "channel": "stable",
     "contexts": ["webui_untrusted"],
     "matches": [
       "chrome-untrusted://terminal/*"
-    ],
+    ]
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win", "android"]
   }],
   "sockets.tcpServer": [{
     "dependencies": ["manifest:sockets"],
-    "contexts": ["privileged_extension"],
+    "contexts": ["privileged_extension"]
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win", "android"]
   },{
     "channel": "stable",
     "contexts": ["webui_untrusted"],
     "matches": [
       "chrome-untrusted://terminal/*"
-    ],
+    ]
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win", "android"]
   }],
   "sockets.udp": [{
     "dependencies": ["manifest:sockets"],
-    "contexts": ["privileged_extension"],
+    "contexts": ["privileged_extension"]
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win", "android"]
   },{
     "channel": "stable",
     "contexts": ["webui_untrusted"],
     "matches": [
       "chrome-untrusted://terminal/*"
-    ],
+    ]
     // "desktop_android" is not supported.
-    "platforms": ["chromeos", "linux", "mac", "win"]
+    // "platforms": ["chromeos", "linux", "mac", "win", "android"]
   }],
   "storage": {
     "dependencies": ["permission:storage"],

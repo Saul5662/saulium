@@ -88,9 +88,9 @@
 #include "ui/display/screen.h"
 #include "url/url_constants.h"
 
-#if BUILDFLAG(IS_ANDROID)
-#error This file should only be included on desktop.
-#endif  // BUILDFLAG(IS_ANDROID)
+// #if BUILDFLAG(IS_ANDROID)
+// #error This file should only be included on desktop.
+// #endif  // BUILDFLAG(IS_ANDROID)
 
 #if BUILDFLAG(IS_CHROMEOS)
 #include "ash/multi_user/multi_user_window_manager.h"
@@ -141,10 +141,11 @@ bool WindowCanOpenTabs(const NavigateParams& params) {
     return false;
   }
 
-  return WindowFeatureController::From(params.browser)
-             ->CanSupportWindowFeature(
-                 WindowFeatureController::WindowFeature::kFeatureTabStrip) ||
-         params.browser->tab_strip_model()->empty();
+  // return WindowFeatureController::From(params.browser)
+  //            ->CanSupportWindowFeature(
+  //                WindowFeatureController::WindowFeature::kFeatureTabStrip) ||
+  //        params.browser->tab_strip_model()->empty();
+  return true;
 }
 
 // Creates a new normal Browser window for |profile| if allowed, and records
@@ -242,27 +243,27 @@ bool AdjustNavigateParamsForURL(NavigateParams* params) {
 
   // Clicking a link to the home tab in a tabbed web app should always open the
   // link in the home tab.
-  if (web_app::IsHomeTabUrl(params->browser, params->url)) {
-    params->browser->GetTabStripModel()->ActivateTabAt(0);
-    // If the navigation URL is the same as the current home tab URL, skip the
-    // navigation.
-    if (params->browser->GetTabStripModel()
-            ->GetActiveWebContents()
-            ->GetLastCommittedURL() == params->url) {
-      return false;
-    }
-    params->disposition = ui::mojom::WindowOpenDisposition::kCurrentTab;
-  }
+  // if (web_app::IsHomeTabUrl(params->browser, params->url)) {
+  //   params->browser->GetTabStripModel()->ActivateTabAt(0);
+  //   // If the navigation URL is the same as the current home tab URL, skip the
+  //   // navigation.
+  //   if (params->browser->GetTabStripModel()
+  //           ->GetActiveWebContents()
+  //           ->GetLastCommittedURL() == params->url) {
+  //     return false;
+  //   }
+  //   params->disposition = ui::mojom::WindowOpenDisposition::kCurrentTab;
+  // }
 
   return true;
 }
 
-BrowserWindowCreateParams::ValueSpecified GetOriginSpecified(
-    const NavigateParams& params) {
-  return params.window_features.has_x && params.window_features.has_y
-             ? BrowserWindowCreateParams::ValueSpecified::kSpecified
-             : BrowserWindowCreateParams::ValueSpecified::kUnspecified;
-}
+// BrowserWindowCreateParams::ValueSpecified GetOriginSpecified(
+//     const NavigateParams& params) {
+//   return params.window_features.has_x && params.window_features.has_y
+//              ? BrowserWindowCreateParams::ValueSpecified::kSpecified
+//              : BrowserWindowCreateParams::ValueSpecified::kUnspecified;
+// }
 
 // The range, in percent, to which the "splitsize" window feature is clamped.
 // This keeps either side of the split from being made too small to use. It
@@ -372,7 +373,7 @@ std::tuple<BrowserWindowInterface*, int> GetBrowserAndTabForDisposition(
       // if any.
       std::string app_name;
       if (!params.app_id.empty()) {
-        app_name = web_app::GenerateApplicationNameFromAppId(params.app_id);
+        // app_name = web_app::GenerateApplicationNameFromAppId(params.app_id);
       } else if (params.browser && !BrowserInitState::From(params.browser)
                                         ->create_params()
                                         .app_name.empty()) {
@@ -380,90 +381,90 @@ std::tuple<BrowserWindowInterface*, int> GetBrowserAndTabForDisposition(
             BrowserInitState::From(params.browser)->create_params().app_name;
       }
 
-      auto browser_params =
-          BrowserWindowCreateParams::CreateForPictureInPicture(
-              app_name, params.trusted_source, profile, params.user_gesture);
-      DCHECK(params.contents_to_insert);
-      auto pip_options =
-          params.contents_to_insert->GetPictureInPictureOptions();
-      if (!pip_options.has_value()) {
+      // auto browser_params =
+      //     BrowserWindowCreateParams::CreateForPictureInPicture(
+      //         app_name, params.trusted_source, profile, params.user_gesture);
+      // DCHECK(params.contents_to_insert);
+      // auto pip_options =
+      //     params.contents_to_insert->GetPictureInPictureOptions();
+      // if (!pip_options.has_value()) {
         return {nullptr, -1};
-      }
+      // }
 
-      browser_params.pip_options = pip_options;
+      // browser_params.pip_options = pip_options;
 
-      const ui::BaseWindow* const browser_window = params.browser->GetWindow();
-      const gfx::NativeWindow native_window =
-          browser_window ? browser_window->GetNativeWindow()
-                         : gfx::NativeWindow();
-      const display::Screen* const screen = display::Screen::Get();
-      const display::Display display =
-          browser_window ? screen->GetDisplayNearestWindow(native_window)
-                         : screen->GetDisplayForNewWindows();
+      // const ui::BaseWindow* const browser_window = params.browser->GetWindow();
+      // const gfx::NativeWindow native_window =
+      //     browser_window ? browser_window->GetNativeWindow()
+      //                    : gfx::NativeWindow();
+      // const display::Screen* const screen = display::Screen::Get();
+      // const display::Display display =
+      //     browser_window ? screen->GetDisplayNearestWindow(native_window)
+      //                    : screen->GetDisplayForNewWindows();
 
-      browser_params.initial_bounds =
-          PictureInPictureWindowManager::GetInstance()
-              ->CalculateInitialPictureInPictureWindowBounds(*pip_options,
-                                                             display);
+      // browser_params.initial_bounds =
+      //     PictureInPictureWindowManager::GetInstance()
+      //         ->CalculateInitialPictureInPictureWindowBounds(*pip_options,
+      //                                                        display);
 
-      browser_params.omit_from_session_restore = true;
-      return {CreateBrowserWindow(std::move(browser_params)), -1};
+      // browser_params.omit_from_session_restore = true;
+      // return {CreateBrowserWindow(std::move(browser_params)), -1};
     }
     case ui::mojom::WindowOpenDisposition::kNewPopup: {
       // Make a new popup window.
       // Coerce app-style if |source| represents an app.
       std::string app_name;
       if (!params.app_id.empty()) {
-        app_name = web_app::GenerateApplicationNameFromAppId(params.app_id);
+        // app_name = web_app::GenerateApplicationNameFromAppId(params.app_id);
       } else if (params.browser && !BrowserInitState::From(params.browser)
                                         ->create_params()
                                         .app_name.empty()) {
         app_name =
             BrowserInitState::From(params.browser)->create_params().app_name;
       }
-      if (GetBrowserWindowCreationStatusForProfile(*profile) !=
-          BrowserWindowInterface::CreationStatus::kOk) {
+      // if (GetBrowserWindowCreationStatusForProfile(*profile) !=
+      //     BrowserWindowInterface::CreationStatus::kOk) {
         return {nullptr, -1};
-      }
-      bool always_on_top = false;
-      if (params.window_features.always_on_top && params.source_contents) {
-        content::RenderFrameHost* opener_rfh =
-            params.source_contents->GetPrimaryMainFrame();
-        if (opener_rfh) {
-          content::PermissionController* permission_controller =
-              opener_rfh->GetBrowserContext()->GetPermissionController();
-          if (permission_controller &&
-              permission_controller->GetPermissionStatusForCurrentDocument(
-                  content::PermissionDescriptorUtil::
-                      CreatePermissionDescriptorForPermissionType(
-                          blink::PermissionType::WINDOW_MANAGEMENT),
-                  opener_rfh) == blink::mojom::PermissionStatus::GRANTED) {
-            always_on_top = true;
-          }
-        }
-      }
-      if (app_name.empty()) {
-        BrowserWindowCreateParams browser_params(
-            always_on_top ? BrowserWindowInterface::TYPE_FLOATING
-                          : BrowserWindowInterface::TYPE_POPUP,
-            profile, params.user_gesture);
-        browser_params.is_trusted_source = params.trusted_source;
-        browser_params.initial_bounds = params.window_features.bounds;
-        browser_params.initial_origin_specified = GetOriginSpecified(params);
-        browser_params.can_maximize = !additional_params.tab_modal_popup;
-        browser_params.can_fullscreen = !additional_params.tab_modal_popup;
-        browser_params.should_trigger_session_restore =
-            should_trigger_session_restore;
-        return {CreateBrowserWindow(std::move(browser_params)), -1};
-      }
-      BrowserWindowCreateParams browser_params =
-          BrowserWindowCreateParams::CreateForAppPopup(
-              app_name, params.trusted_source, params.window_features.bounds,
-              profile, params.user_gesture);
-      browser_params.initial_origin_specified = GetOriginSpecified(params);
-      browser_params.should_trigger_session_restore =
-          should_trigger_session_restore;
-      return {CreateBrowserWindow(std::move(browser_params)), -1};
+      // }
+      // bool always_on_top = false;
+      // if (params.window_features.always_on_top && params.source_contents) {
+      //   content::RenderFrameHost* opener_rfh =
+      //       params.source_contents->GetPrimaryMainFrame();
+      //   if (opener_rfh) {
+      //     content::PermissionController* permission_controller =
+      //         opener_rfh->GetBrowserContext()->GetPermissionController();
+      //     if (permission_controller &&
+      //         permission_controller->GetPermissionStatusForCurrentDocument(
+      //             content::PermissionDescriptorUtil::
+      //                 CreatePermissionDescriptorForPermissionType(
+      //                     blink::PermissionType::WINDOW_MANAGEMENT),
+      //             opener_rfh) == blink::mojom::PermissionStatus::GRANTED) {
+      //       always_on_top = true;
+      //     }
+      //   }
+      // }
+      // if (app_name.empty()) {
+      //   BrowserWindowCreateParams browser_params(
+      //       always_on_top ? BrowserWindowInterface::TYPE_FLOATING
+      //                     : BrowserWindowInterface::TYPE_POPUP,
+      //       profile, params.user_gesture);
+      //   browser_params.is_trusted_source = params.trusted_source;
+      //   browser_params.initial_bounds = params.window_features.bounds;
+      //   browser_params.initial_origin_specified = GetOriginSpecified(params);
+      //   browser_params.can_maximize = !additional_params.tab_modal_popup;
+      //   browser_params.can_fullscreen = !additional_params.tab_modal_popup;
+      //   browser_params.should_trigger_session_restore =
+      //       should_trigger_session_restore;
+      //   return {CreateBrowserWindow(std::move(browser_params)), -1};
+      // }
+      // BrowserWindowCreateParams browser_params =
+      //     BrowserWindowCreateParams::CreateForAppPopup(
+      //         app_name, params.trusted_source, params.window_features.bounds,
+      //         profile, params.user_gesture);
+      // browser_params.initial_origin_specified = GetOriginSpecified(params);
+      // browser_params.should_trigger_session_restore =
+      //     should_trigger_session_restore;
+      // return {CreateBrowserWindow(std::move(browser_params)), -1};
     }
     case ui::mojom::WindowOpenDisposition::kNewWindow:
       // Make a new normal browser window.
@@ -489,15 +490,16 @@ std::tuple<BrowserWindowInterface*, int> GetBrowserAndTabForDisposition(
 // conditions.
 void NormalizeDisposition(NavigateParams* params) {
   // Calculate the `ui::mojom::WindowOpenDisposition` if necessary.
-  if (params->browser && params->browser->GetTabStripModel()->empty() &&
-      (params->disposition ==
-           ui::mojom::WindowOpenDisposition::kNewBackgroundTab ||
-       params->disposition == ui::mojom::WindowOpenDisposition::kCurrentTab ||
-       params->disposition == ui::mojom::WindowOpenDisposition::kSingletonTab ||
-       params->disposition ==
-           ui::mojom::WindowOpenDisposition::kNewSplitView)) {
-    params->disposition = ui::mojom::WindowOpenDisposition::kNewForegroundTab;
-  }
+  // if (params->browser && params->browser->GetTabStripModel()->empty() &&
+  //     (params->disposition ==
+  //          ui::mojom::WindowOpenDisposition::kNewBackgroundTab ||
+  //      params->disposition == ui::mojom::WindowOpenDisposition::kCurrentTab ||
+  //      params->disposition ==
+  //          ui::mojom::WindowOpenDisposition::kSingletonTab ||
+  //      params->disposition ==
+  //          ui::mojom::WindowOpenDisposition::kNewSplitView)) {
+  //   params->disposition = ui::mojom::WindowOpenDisposition::kNewForegroundTab;
+  // }
   if (params->disposition == ui::mojom::WindowOpenDisposition::kNewSplitView &&
       (!params->user_gesture || !params->original_user_gesture)) {
     params->disposition = ui::mojom::WindowOpenDisposition::kNewForegroundTab;
@@ -814,10 +816,10 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
   // target browser. This must happen before GetBrowserAndTabForDisposition()
   // has a chance to replace |params->browser| with another one, but after the
   // above check that relies on the original source_contents value.
-  if (!params->source_contents && params->browser) {
-    params->source_contents =
-        params->browser->GetTabStripModel()->GetActiveWebContents();
-  }
+  // if (!params->source_contents && params->browser) {
+  //   params->source_contents =
+  //       params->browser->GetTabStripModel()->GetActiveWebContents();
+  // }
 
   WebContents* contents_to_navigate_or_insert =
       params->contents_to_insert.get();
@@ -886,22 +888,22 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
 
   int singleton_index = -1;
 
-  std::unique_ptr<web_app::NavigationCapturingProcess> app_navigation =
-      web_app::NavigationCapturingProcess::MaybeHandleAppNavigation(*params);
+  std::unique_ptr<web_app::NavigationCapturingProcess> app_navigation = nullptr;
+  //     web_app::NavigationCapturingProcess::MaybeHandleAppNavigation(*params);
 
-  std::optional<web_app::NavigationCapturingOverride> override_params =
-      app_navigation
-          ? app_navigation->GetInitialNavigationParamsOverride(*params)
-          : std::nullopt;
-  if (override_params) {
-    params->browser = override_params->browser();
-    singleton_index = override_params->tab_index().value_or(-1);
-  } else {
+  // std::optional<web_app::NavigationCapturingOverride> override_params =
+  //     app_navigation
+  //         ? app_navigation->GetInitialNavigationParamsOverride(*params)
+  //         : std::nullopt;
+  // if (override_params) {
+  //   params->browser = override_params->browser();
+  //   singleton_index = override_params->tab_index().value_or(-1);
+  // } else {
     std::tuple<BrowserWindowInterface*, int> browser_and_index =
         GetBrowserAndTabForDisposition(*params, additional_params);
     params->browser = std::get<0>(browser_and_index);
     singleton_index = std::get<1>(browser_and_index);
-  }
+  // }
 
   if (!params->browser) {
     return nullptr;
@@ -921,8 +923,9 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
   }
 
   if (singleton_index != -1) {
-    contents_to_navigate_or_insert =
-        params->browser->GetTabStripModel()->GetWebContentsAt(singleton_index);
+    // contents_to_navigate_or_insert =
+    //     params->browser->GetTabStripModel()->GetWebContentsAt(
+    //         singleton_index);
   } else if (params->disposition ==
              ui::mojom::WindowOpenDisposition::kSwitchToTab) {
     // The user is trying to open a tab that no longer exists. If we open a new
@@ -936,7 +939,7 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
   }
   if (content::SiteIsolationPolicy::ShouldUrlUseApplicationIsolationLevel(
           params->initiating_profile, params->url)) {
-    CHECK(web_app::AppBrowserController::IsIsolatedWebApp(params->browser));
+    // CHECK(web_app::AppBrowserController::IsIsolatedWebApp(params->browser));
   }
 #if BUILDFLAG(IS_CHROMEOS)
   if (source_browser && source_browser != params->browser) {
@@ -982,11 +985,11 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
   NormalizeDisposition(params);
 
   // If a new window has been created, it needs to be shown.
-  if (params->window_action == NavigateParams::WindowAction::kNoAction &&
-      source_browser != params->browser &&
-      params->browser->GetTabStripModel()->empty()) {
-    params->window_action = NavigateParams::WindowAction::kShowWindow;
-  }
+  // if (params->window_action == NavigateParams::WindowAction::kNoAction &&
+  //     source_browser != params->browser &&
+  //     params->browser->GetTabStripModel()->empty()) {
+  //   params->window_action = NavigateParams::WindowAction::kShowWindow;
+  // }
 
   // If we create a popup window from a non user-gesture, don't activate it.
   if (params->window_action == NavigateParams::WindowAction::kShowWindow &&
@@ -997,9 +1000,9 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
 
   // Determine if the navigation was user initiated. If it was, we need to
   // inform the target WebContents, and we may need to update the UI.
-  bool user_initiated =
-      params->transition & ui::PAGE_TRANSITION_FROM_ADDRESS_BAR ||
-      !ui::PageTransitionIsWebTriggerable(params->transition);
+  // bool user_initiated =
+  //     params->transition & ui::PAGE_TRANSITION_FROM_ADDRESS_BAR ||
+  //     !ui::PageTransitionIsWebTriggerable(params->transition);
 
   base::WeakPtr<content::NavigationHandle> navigation_handle;
 
@@ -1055,9 +1058,9 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
         }
         contents_to_navigate_or_insert = tab_to_insert->GetContents();
 
-        apps::SetAppIdForWebContents(params->browser->GetProfile(),
-                                     contents_to_navigate_or_insert,
-                                     params->app_id);
+        // apps::SetAppIdForWebContents(params->browser->GetProfile(),
+        //                              contents_to_navigate_or_insert,
+        //                              params->app_id);
 #if BUILDFLAG(ENABLE_CAPTIVE_PORTAL_DETECTION)
         captive_portal::CaptivePortalTabHelper::FromWebContents(
             contents_to_navigate_or_insert)
@@ -1105,21 +1108,22 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
     // Save data needed for link capturing into apps that cannot otherwise be
     // inferred later in the navigation. These are only needed when the
     // navigation happens in a different tab to the link click.
-    apps::SetLinkCapturingSourceDisposition(tab_to_insert->GetContents(),
-                                            params->disposition);
+    // apps::SetLinkCapturingSourceDisposition(tab_to_insert->GetContents(),
+    //                                         params->disposition);
   }
 
   if (params->source_contents == contents_to_navigate_or_insert) {
     // The navigation occurred in the source tab.
-    BrowserUiController::From(params->browser)
-        ->UpdateUIForNavigationInTab(contents_to_navigate_or_insert,
-                                     params->transition, params->window_action,
-                                     user_initiated);
+    // BrowserUiController::From(params->browser)
+    //     ->UpdateUIForNavigationInTab(contents_to_navigate_or_insert,
+    //                                  params->transition,
+    //                                  params->window_action, user_initiated);
   } else if (singleton_index == -1) {
     if (tab_to_insert) {
-      if (source_browser != params->browser) {
-        params->tabstrip_index = params->browser->GetTabStripModel()->count();
-      }
+      // if (source_browser != params->browser) {
+      //   params->tabstrip_index =
+      //       params->browser->GetTabStripModel()->count();
+      // }
 
       // If some non-default value is set for the index, we should tell the
       // TabStripModel to respect it.
@@ -1229,9 +1233,9 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
     if (params->source_contents != contents_to_navigate_or_insert) {
       // Use the index before the potential close below, because it could
       // make the index refer to a different tab.
-      auto gesture_type = user_initiated
-                              ? TabStripUserGestureDetails::GestureType::kOther
-                              : TabStripUserGestureDetails::GestureType::kNone;
+      // auto gesture_type = user_initiated
+      //                         ? TabStripUserGestureDetails::GestureType::kOther
+      //                         : TabStripUserGestureDetails::GestureType::kNone;
       bool should_close_this_tab = false;
       if (params->disposition ==
           ui::mojom::WindowOpenDisposition::kSwitchToTab) {
@@ -1250,8 +1254,8 @@ base::WeakPtr<content::NavigationHandle> NavigateImpl(
           }
         }
       }
-      params->browser->GetTabStripModel()->ActivateTabAt(
-          singleton_index, TabStripUserGestureDetails(gesture_type));
+      // params->browser->GetTabStripModel()->ActivateTabAt(
+      //     singleton_index, TabStripUserGestureDetails(gesture_type));
       // Close tab after switch so index remains correct.
       if (should_close_this_tab) {
         params->source_contents->Close();

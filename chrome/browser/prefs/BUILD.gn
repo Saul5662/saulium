@@ -227,6 +227,7 @@ source_set("impl") {
   if (enable_extensions_core) {
     deps += [
       "//chrome/browser/ui/webui/extensions",
+
       "//extensions/common",
     ]
   }
@@ -430,9 +431,9 @@ source_set("impl") {
     deps += [ "//chrome/browser/ui/ai_overlay_dialog" ]
   }
 
-  if (enable_extensions) {
+  if (enable_extensions_core) {
     deps += [
-      "//chrome/browser/apps/platform_apps",
+      # "//chrome/browser/apps/platform_apps",
       "//extensions/browser/api/runtime",
     ]
     if (is_chromeos) {

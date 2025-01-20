@@ -391,16 +391,16 @@ bool DeletionDialogController::IsShowingDialog() const {
 void DeletionDialogController::CreateDialogFromBrowser(
     BrowserWindowInterface* browser,
     std::unique_ptr<ui::DialogModel> dialog_model) {
-  // Showing a modal dialog can spin a nested run loop on macOS, during which
-  // the owning browser and controller may be torn down. Guard the post-show
-  // write with a weak pointer to avoid a use-after-free write if `this` is
-  // destroyed during ShowBrowserModal.
-  auto weak_ptr = weak_ptr_factory_.GetWeakPtr();
-  views::Widget* widget =
-      chrome::ShowBrowserModal(browser, std::move(dialog_model));
-  if (weak_ptr) {
-    weak_ptr->widget_ = widget;
-  }
+  // // Showing a modal dialog can spin a nested run loop on macOS, during which
+  // // the owning browser and controller may be torn down. Guard the post-show
+  // // write with a weak pointer to avoid a use-after-free write if `this` is
+  // // destroyed during ShowBrowserModal.
+  // auto weak_ptr = weak_ptr_factory_.GetWeakPtr();
+  // views::Widget* widget =
+      // chrome::ShowBrowserModal(browser, std::move(dialog_model));
+  // if (weak_ptr) {
+    // weak_ptr->widget_ = widget;
+  // }
 }
 
 bool DeletionDialogController::MaybeShowDialog(

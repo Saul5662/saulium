@@ -11,6 +11,7 @@ import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.content.ComponentName;
 import android.content.Context;
+import android.graphics.Rect;
 import android.net.Uri;
 import android.os.Build;
 import android.os.SystemClock;
@@ -964,6 +965,7 @@ class TabImpl implements Tab {
         return mIsShowingErrorPage;
     }
 
+    @CalledByNative
     @Override
     public boolean isFrozen() {
         return !isNativePage() && getWebContents() == null;
@@ -1382,12 +1384,20 @@ class TabImpl implements Tab {
                 getWebContents(), suppress);
     }
 
+    @CalledByNative
     @Override
     public boolean needsReload() {
         var webContents = getWebContents();
         if (webContents == null) return false;
         var navigationController = webContents.getNavigationController();
         return navigationController != null && navigationController.needsReload();
+    }
+
+    @CalledByNative
+    @Override
+    public Rect getBounds() {
+        if (getWindowAndroid() == null) return new Rect();
+        return getWindowAndroid().getDisplay().getBounds();
     }
 
     @Override

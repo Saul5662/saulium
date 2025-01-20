@@ -100,11 +100,14 @@ source_set("page_context_eligibility_helper_unit_tests") {
   ]
 }
 
-if (!is_android) {
+if (!is_android || enable_desktop_android_extensions) {
   source_set("features") {
     sources = [
       "features.cc",
       "features.h",
+      # "tab_features.cc",
+      # "//chrome/browser/android/tab_features.cc",
+      # "//chrome/browser/android/tab_features.h",
     ]
     public_deps = [ "//base" ]
     deps = [ "//chrome/browser/ui:ui_features" ]
@@ -185,20 +188,21 @@ if (!is_android) {
       "//chrome/browser/glic",
       "//chrome/browser/glic/browser_ui",
       "//chrome/browser/profiles:profile",
-      "//chrome/browser/send_tab_to_self",
+      # "//chrome/browser/send_tab_to_self",
       "//chrome/browser/ui:ui_features",
-      "//chrome/browser/ui/immersive:immersive_mode_controller",
-      "//chrome/browser/ui/send_tab_to_self",
+      # "//chrome/browser/ui/immersive:immersive_mode_controller",
+      # "//chrome/browser/ui/send_tab_to_self",
       "//chrome/browser/ui/web_applications",
-      "//chrome/browser/user_education",
-      "//components/commerce/core:commerce_constants",
-      "//components/commerce/core:feature_list",
+      # "//chrome/browser/user_education",
+      # "//components/commerce/core:commerce_constants",
+      # "//components/commerce/core:feature_list",
       "//components/contextual_tasks/public",
       "//components/contextual_tasks/public:feature_list",
       "//components/feed:feature_list",
       "//third_party/omnibox_proto",
     ]
   }
+}
 
   source_set("tab_group") {
     sources = [
@@ -212,7 +216,7 @@ if (!is_android) {
       "tab_group_theme.h",
     ]
 
-    deps = [ "//ui/views" ]
+    # deps = [ "//ui/views" ]
 
     public_deps = [
       ":tab_strip_model_observer",
@@ -231,7 +235,7 @@ if (!is_android) {
       "tab_group_data.cc",
       "tab_group_deletion_dialog_controller.cc",
       "tab_group_desktop.cc",
-      "tab_group_features.cc",
+      # "tab_group_features.cc",
       "tab_group_model.cc",
       "tab_group_theme.cc",
     ]
@@ -254,12 +258,13 @@ if (!is_android) {
       "//chrome/browser/ui/color:color_headers",
       "//chrome/browser/ui/dialogs",
       "//chrome/browser/ui/tabs:tab_strip",
-      "//chrome/browser/ui/tabs/saved_tab_groups",
-      "//chrome/browser/ui/toasts",
-      "//chrome/browser/ui/toasts/api:toasts",
+      # "//chrome/browser/ui/tabs/saved_tab_groups",
+      # "//chrome/browser/ui/toasts",
+      # "//chrome/browser/ui/toasts/api:toasts",
       "//chrome/common",
       "//components/saved_tab_groups/internal:tab_group_sync_bridge",
       "//components/tab_groups",
+      # "//ui/views:buildflags",
     ]
   }
 
@@ -286,12 +291,11 @@ if (!is_android) {
       ":tabs_public",
       "//base",
       "//components/back_forward_cache",
-      "//components/constrained_window",
+      # "//components/constrained_window",
       "//components/favicon/core",
       "//components/sessions",
       "//components/sync_sessions",
       "//components/tab_groups",
-      "//components/web_modal",
       "//content/public/browser",
       "//ui/base",
       "//ui/menus",
@@ -299,6 +303,13 @@ if (!is_android) {
 
     if (is_chromeos) {
       sources += [ "existing_window_sub_menu_model_chromeos.h" ]
+    }
+
+    if (!is_android) {
+      public_deps += [
+        "//components/constrained_window",
+        "//components/web_modal",
+      ]
     }
   }
 
@@ -315,7 +326,6 @@ if (!is_android) {
 
     deps = [
       ":tab_group",
-      ":tab_menu",
       ":tab_model",
       ":tab_strip",
       ":tabs",
@@ -327,11 +337,11 @@ if (!is_android) {
       "//chrome/browser/ui:tab_ui_helper",
       "//chrome/browser/ui:ui_features",
       "//chrome/browser/ui/browser_window",
-      "//chrome/browser/ui/commerce",
-      "//chrome/browser/ui/tabs/saved_tab_groups",
-      "//chrome/browser/ui/toasts",
+      # "//chrome/browser/ui/commerce",
+      # "//chrome/browser/ui/tabs/saved_tab_groups",
+      # "//chrome/browser/ui/toasts",
       "//chrome/browser/ui/views/tabs/groups",
-      "//chrome/browser/ui/window_metadata",
+      # "//chrome/browser/ui/window_metadata",
       "//components/saved_tab_groups/public",
       "//components/tab_groups",
       "//components/tabs:impl",
@@ -343,6 +353,14 @@ if (!is_android) {
       deps += [
         "//chrome/browser/ui:browser_window_header",
         "//chromeos/ui/wm",
+      ]
+    }
+
+    if (!is_android) {
+      deps += [
+        ":tab_menu",
+        "//chrome/browser/ui/browser_window",
+        # "//chrome/browser/ui/commerce:commerce",
       ]
     }
   }
@@ -357,6 +375,7 @@ if (!is_android) {
       "tab_strip_prefs.h",
       "tab_strip_scrubbing_metrics.h",
       "tab_strip_user_gesture_details.h",
+      "pinned_tab_collection.h",
     ]
 
     public_deps = [
@@ -383,6 +402,15 @@ if (!is_android) {
       "tab_strip_scrubbing_metrics.cc",
     ]
 
+    if (is_android) {
+      sources += [
+        # moved to components/tabs/
+        # "pinned_tab_collection.cc",
+        # "unpinned_tab_collection.cc",
+        # "tab_collection_storage.cc",
+      ]
+    }
+
     deps = [
       ":tab_group",
       ":tab_model",
@@ -402,21 +430,21 @@ if (!is_android) {
       "//chrome/browser/search",
       "//chrome/browser/ui:browser_command_controller",
       "//chrome/browser/ui:browser_commands",
-      "//chrome/browser/ui:browser_tab_strip",
+      # "//chrome/browser/ui:browser_tab_strip",
       "//chrome/browser/ui:browser_tab_strip_tracker",
       "//chrome/browser/ui:browser_window_header",
       "//chrome/browser/ui:tab_ui_helper",
       "//chrome/browser/ui:ui_features",
       "//chrome/browser/ui/browser_window",
-      "//chrome/browser/ui/commerce",
-      "//chrome/browser/ui/send_tab_to_self",
+      # "//chrome/browser/ui/commerce",
+      # "//chrome/browser/ui/send_tab_to_self",
       "//chrome/browser/ui/tabs/alert:tab_alert",
-      "//chrome/browser/ui/thumbnails",
+      # "//chrome/browser/ui/thumbnails",
       "//chrome/browser/ui/toasts",
       "//chrome/browser/ui/toasts/api:toasts",
-      "//chrome/browser/ui/user_education",
+      # "//chrome/browser/ui/user_education",
       "//chrome/browser/ui/views/tabs/common",
-      "//chrome/browser/ui/views/tabs/vertical",
+      # "//chrome/browser/ui/views/tabs/vertical",
       "//chrome/browser/ui/web_applications",
       "//chrome/browser/ui/web_applications:launch_utils",
       "//components/commerce/core:utils",
@@ -426,7 +454,6 @@ if (!is_android) {
       "//components/pref_registry",
       "//components/reading_list/core",
       "//components/tab_groups",
-      "//components/web_modal",
     ]
   }
 
@@ -497,6 +524,7 @@ if (!is_android) {
     ]
   }
 
+if (!is_android) {
   source_set("impl") {
     public_deps = [
       ":page_context_eligibility_helper",
@@ -642,7 +670,7 @@ if (!is_android) {
       "//chrome/browser/ui/blocked_content",
       "//chrome/browser/ui/bookmarks",
       "//chrome/browser/ui/browser_window",
-      "//chrome/browser/ui/commerce",
+      # "//chrome/browser/ui/commerce",
       "//chrome/browser/ui/context_highlight",
       "//chrome/browser/ui/contextual_search",
       "//chrome/browser/ui/find_bar",
@@ -855,7 +883,7 @@ if (!is_android) {
       deps += [ "//chrome/browser/printing" ]
     }
   }
-
+}
   # This is a separate component to avoid possible circular deps.
   source_set("tab_strip_model_observer") {
     sources = [
@@ -882,6 +910,7 @@ if (!is_android) {
     ]
   }
 
+if (!is_android) {
   source_set("test_support") {
     testonly = true
 

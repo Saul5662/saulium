@@ -33,6 +33,7 @@
 #include "extensions/browser/script_injection_tracker.h"
 #include "extensions/browser/shared_module_service.h"
 #include "extensions/browser/ui_util.h"
+#include "extensions/common/constants.h"
 #include "extensions/common/extension.h"
 #include "extensions/common/extension_id.h"
 #include "extensions/common/extension_set.h"
@@ -650,15 +651,20 @@ bool AnyCurrentlyInstalledExtensionIsFromWebstore(
 }
 
 bool IsExtensionDownload(const download::DownloadItem& download_item) {
-  if (download_item.GetTargetDisposition() ==
-      download::DownloadItem::TARGET_DISPOSITION_PROMPT) {
-    return false;
-  }
+  // if (download_item.GetTargetDisposition() ==
+  //     download::DownloadItem::TARGET_DISPOSITION_PROMPT) {
+  //   return false;
+  // }
 
-  if (download_item.GetMimeType() == Extension::kMimeType) {
+  // Android rewrites the mime type of a download to application/octet-stream,
+  // so the original mime type and the file name are the only reliable signals
+  // that this is a .crx.
+  if (download_item.GetMimeType() == Extension::kMimeType ||
+      download_item.GetOriginalMimeType() == Extension::kMimeType) {
     return true;
   }
-  return false;
+  return download_item.GetTargetFilePath().MatchesExtension(
+      kExtensionFileExtension);
 }
 
 const GURL& GetURLForExtensionPermissionCheck(content::RenderFrameHost* rfh) {

@@ -34,6 +34,7 @@ import org.chromium.chrome.browser.toolbar.extensions.ExtensionsToolbarCoordinat
 import org.chromium.chrome.browser.ui.browser_window.ChromeAndroidTask;
 import org.chromium.chrome.browser.ui.extensions.ExtensionsMenuButtonState;
 import org.chromium.chrome.browser.ui.extensions.ExtensionsToolbarBridge;
+// <<<<<<< HEAD
 import org.chromium.chrome.browser.ui.theme.BrandedColorScheme;
 import org.chromium.chrome.browser.user_education.IphCommandBuilder;
 import org.chromium.chrome.browser.user_education.UserEducationHelper;
@@ -43,6 +44,13 @@ import org.chromium.components.feature_engagement.FeatureConstants;
 import org.chromium.content_public.browser.WebContents;
 import org.chromium.ui.base.WindowAndroid;
 import org.chromium.ui.hierarchicalmenu.FlyoutController;
+// =======
+// import org.chromium.chrome.browser.ui.extensions.R;
+import org.chromium.chrome.browser.ui.toolbar.InvocationSource;
+// import org.chromium.components.embedder_support.util.UrlConstants;
+// import org.chromium.content_public.browser.LoadUrlParams;
+// import org.chromium.ui.base.PageTransition;
+// >>>>>>> 3544b647526be (ultimatum: webextensions on Android,draft)
 import org.chromium.ui.listmenu.ListMenu;
 import org.chromium.ui.listmenu.ListMenuButton;
 import org.chromium.ui.listmenu.ListMenuDelegate;
@@ -275,6 +283,10 @@ public class ExtensionsMenuCoordinator
         // Instantiate the mediator, which will initialize the JNI bridge to the native code.
         mMediator =
                 new ExtensionsMenuMediator(
+                        /* onItemClick */ (String actionId) -> {
+                          mExtensionsMenuButton.dismiss();
+                          mExtensionsToolbarBridge.executeUserAction(actionId, InvocationSource.TOOLBAR_BUTTON);
+                        },
                         mContext,
                         mTask,
                         mProfile,

@@ -89,6 +89,12 @@
 #include "ui/base/interaction/element_tracker.h"
 #endif
 
+#if BUILDFLAG(IS_ANDROID)
+#include "chrome/browser/ui/android/tab_model/tab_model.h"
+#include "chrome/browser/ui/android/tab_model/tab_model_list.h"
+#include "chrome/browser/android/tab_android.h"
+#endif
+
 static_assert(BUILDFLAG(ENABLE_EXTENSIONS_CORE));
 
 namespace extensions {
@@ -1161,7 +1167,18 @@ content::WebContents* ExtensionContextMenuModel::GetActiveWebContents() const {
       return web_contents;
     }
   }
+// TODO remove this, else clause should work on Android, check browser_
+// initialization.
+#if BUILDFLAG(IS_ANDROID)
+  for (TabModel* model : TabModelList::models()) {
+    if (model->IsActiveModel()) {
+      return model->GetActiveWebContents();
+    }
+  }
+  return nullptr;
+#else
   return GetActiveTabWebContents(browser_);
+#endif
 }
 
 SidePanelService* ExtensionContextMenuModel::GetSidePanelService() const {

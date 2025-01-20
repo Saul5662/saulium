@@ -94,8 +94,8 @@ public class ExtensionsToolbarBridge implements Destroyable {
         return ExtensionsToolbarBridgeJni.get().getAllActionIds(mNative);
     }
 
-    public String[] getPinnedActionIds() {
-        return ExtensionsToolbarBridgeJni.get().getPinnedActionIds(mNative);
+    public String[] getPinnedActionIds(boolean incognito) {
+        return ExtensionsToolbarBridgeJni.get().getPinnedActionIds(mNative, incognito);
     }
 
     public boolean isActionDraggable(String actionId) {
@@ -343,8 +343,10 @@ public class ExtensionsToolbarBridge implements Destroyable {
         @JniType("base::span<const std::string>")
         String[] getAllActionIds(JniPtr<NativeExtensionsToolbarAndroid> self);
 
-        @JniType("base::span<const std::string>")
-        String[] getPinnedActionIds(JniPtr<NativeExtensionsToolbarAndroid> self);
+        // Ultimatum filters pinned actions by incognito, so native returns a new vector.
+        @JniType("std::vector<std::string>")
+        String[] getPinnedActionIds(
+                JniPtr<NativeExtensionsToolbarAndroid> self, boolean incognito);
 
         boolean isActionDraggable(
                 JniPtr<NativeExtensionsToolbarAndroid> self,

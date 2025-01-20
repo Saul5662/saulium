@@ -178,7 +178,8 @@ build_webui("build") {
     ]
   }
 
-  if ((!is_android && !is_ios) || is_desktop_android) {
+  if ((!is_android && !is_ios) || is_desktop_android ||
+      enable_desktop_android_extensions) {
     ts_files += [
       "find_shortcut_manager.ts",
       "find_shortcut_mixin_lit.ts",
@@ -230,7 +231,7 @@ build_webui("build") {
     "../js:build_ts",
     "//third_party/lit/v3_0:build_ts",
   ]
-  if (!is_android && !is_ios) {
+  if ((!is_android && !is_ios) || enable_desktop_android_extensions) {
     ts_deps += [ "//third_party/polymer/v3_0:library" ]
   }
 

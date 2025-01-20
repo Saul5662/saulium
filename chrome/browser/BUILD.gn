@@ -2890,9 +2890,12 @@ source_set("browser") {
       "//chrome/browser/feed:impl",
       "//chrome/browser/finds",
       "//chrome/browser/finds/core",
+      "//chrome/browser/importer",
+      "//chrome/browser/importer:impl",
       "//chrome/browser/keyboard_accessory/android",
       "//chrome/browser/keyboard_accessory/android:impl",
       "//chrome/browser/lens:impl",
+      "//chrome/browser/new_tab_page/chrome_colors",
       "//chrome/browser/partnerbookmarks:android_impl",
       "//chrome/browser/privacy:secure_dns_bridge",
       "//chrome/browser/translate/android:android_impl",
@@ -4119,6 +4122,7 @@ source_set("browser") {
       "//chrome/browser/ui/android/extensions/browser_window_helper/internal",
       "//chrome/browser/ui/android/extensions/side_panel/internal",
       "//chrome/browser/ui/android/extensions/windowing/internal",
+      "//extensions/components/javascript_dialog_extensions_client",
     ]
   }
   if (enable_offline_pages) {

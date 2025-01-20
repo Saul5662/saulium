@@ -6,6 +6,7 @@
 #define CHROME_BROWSER_UI_WEBUI_BOOKMARKS_BOOKMARKS_UI_H_
 
 #include "base/memory/scoped_refptr.h"
+#include "build/build_config.h"
 #include "components/browser_apis/bookmarks/bookmarks_api.mojom.h"
 #include "content/public/browser/webui_config.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
@@ -39,11 +40,12 @@ class BookmarksUI : public ui::MojoWebUIController {
   void BindInterface(
       mojo::PendingReceiver<bookmarks_api::mojom::BookmarksService> receiver);
 
+#if !BUILDFLAG(IS_ANDROID)
   static scoped_refptr<base::RefCountedMemory> GetFaviconResourceBytes(
       ui::ResourceScaleFactor scale_factor);
+#endif
 
  private:
   WEB_UI_CONTROLLER_TYPE_DECL();
 };
-
 #endif  // CHROME_BROWSER_UI_WEBUI_BOOKMARKS_BOOKMARKS_UI_H_

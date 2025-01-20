@@ -2,7 +2,7 @@
 <!-- Bookmarks specific strings (included from generated_resources.grd). -->
 <grit-part>
   <!-- Begin of Bookmarks Bar strings-->
-  <if expr="not is_android">
+  <if expr="not is_android or is_android">
     <!-- The special folders created when importing from other other browsers. -->
     <if expr="is_win">
       <message name="IDS_BOOKMARK_GROUP_FROM_IE" desc="The group name of bookmarks from Internet Explorer">
@@ -133,7 +133,7 @@
     <message name="IDS_BOOKMARK_BAR_NEW_FOLDER" desc="Menu title for adding a new folder">
       Add &amp;folder...
     </message>
-    <if expr="not is_android">
+    <if expr="not is_android or is_android">
       <message name="IDS_BOOKMARK_BAR_SUBMENU_LABEL" desc="Label for the bookmarks bar submenu">
         Show bookmark bar
       </message>
@@ -209,7 +209,7 @@
     <message name="IDS_BOOKMARK_BAR_NEW_FOLDER" desc="In Title Case: Menu title for adding a new folder">
       Add &amp;Folder...
     </message>
-    <if expr="not is_android">
+    <if expr="not is_android or is_android">
       <message name="IDS_BOOKMARK_BAR_SUBMENU_LABEL" desc="In Title Case: Label for the bookmarks bar submenu">
         Show Bookmark Bar
       </message>

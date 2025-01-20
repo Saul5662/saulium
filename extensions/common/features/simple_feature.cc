@@ -804,10 +804,10 @@ Feature::Availability SimpleFeature::GetManifestAvailability(
     return CreateAvailability(AvailabilityResult::kInvalidMinManifestVersion);
   }
 
-  const auto max_version = max_manifest_version();
-  if (max_version && manifest_version > *max_version) {
-    return CreateAvailability(AvailabilityResult::kInvalidMaxManifestVersion);
-  }
+  // const auto max_version = max_manifest_version();
+  // if (max_version && manifest_version > *max_version) {
+    // return CreateAvailability(AvailabilityResult::kInvalidMaxManifestVersion);
+  // }
 
   return CreateAvailability(AvailabilityResult::kIsAvailable);
 }

@@ -5,7 +5,7 @@
 import("//mojo/public/tools/bindings/mojom.gni")
 import("//ui/webui/webui_features.gni")
 
-assert(is_linux || is_chromeos || is_win || is_mac)
+assert(is_linux || is_chromeos || is_win || is_mac || is_android)
 assert(!is_fuchsia, "Fuchsia shouldn't use anything in //chrome")
 
 mojom("mojo_bindings") {

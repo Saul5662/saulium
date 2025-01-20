@@ -203,6 +203,7 @@ class WebRequestProxyingURLLoaderFactory
         WebRequestEventRouter::AuthRequiredResponse response);
     void ContinueToBeforeRedirect(const net::RedirectInfo& redirect_info,
                                   int error_code);
+    void HandleBlockingResponse();
     void HandleResponseOrRedirectHeaders(
         net::CompletionOnceCallback continuation);
     void OnRequestError(const network::URLLoaderCompletionStatus& status,
@@ -270,6 +271,7 @@ class WebRequestProxyingURLLoaderFactory
     // synthesizes. Empty if no extension asked to redirect the current hop.
     // Not to be confused with `deferred_redirect_url_` below.
     GURL redirect_url_;
+    extension_web_request_api_helpers::BlockingResponse blocking_response_;
 
     // The target of a redirect already forwarded to the `target_client_` via
     // OnReceiveRedirect(), but not yet followed. Must be set for a legitimate

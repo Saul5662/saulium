@@ -271,11 +271,13 @@
 #include "chrome/browser/background/extensions/background_mode_manager.h"
 #endif  // BUILDFLAG(ENABLE_BACKGROUND_MODE)
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS) || BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
 #include "extensions/browser/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+#include "extensions/browser/extension_protocols.h"
+#include "extensions/common/features/feature_provider.h"
 #include "extensions/components/javascript_dialog_extensions_client/javascript_dialog_extension_client_impl.h"
 #endif
 
@@ -1602,8 +1604,9 @@ void ChromeBrowserMainParts::PreProfileInit() {
 #endif
 
 #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
-  SetChromeAppModalDialogManagerDelegate();
-#endif
+  // Ultimatum: desktop-only app-modal dialog manager delegate.
+  // SetChromeAppModalDialogManagerDelegate();
+#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 
   media_router::ChromeMediaRouterFactory::DoPlatformInit();
 

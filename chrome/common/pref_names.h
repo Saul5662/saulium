@@ -1006,7 +1006,7 @@ inline constexpr char kWebRtcTextLogCollectionAllowed[] =
 inline constexpr char kFirstRunFinished[] = "browser.first_run_finished";
 #endif
 
-#if !BUILDFLAG(IS_ANDROID)
+// #if !BUILDFLAG(IS_ANDROID)
 // The restriction imposed on managed accounts.
 inline constexpr char kManagedAccountsSigninRestriction[] =
     "profile.managed_accounts.restriction.value";
@@ -1024,7 +1024,7 @@ inline constexpr char kManagedAccountsSigninRestrictionScopeMachine[] =
 inline constexpr char kEnterpriseProfileCreationKeepBrowsingData[] =
     "profile.enterprise_profile_creation.keep_existing_data_by_default";
 #endif  // !BUILDFLAG(IS_CHROMEOS)
-#endif
+// #endif
 
 #if BUILDFLAG(IS_WIN)
 // Put the user into an onboarding group that's decided when they go through
@@ -1070,7 +1070,7 @@ inline constexpr char kUserAgentReduction[] = "user_agent_reduction";
 // Stores the mapping of side panel IDs to their widths.
 inline constexpr char kSidePanelIdToWidth[] = "side_panel.id_to_width";
 
-#if !BUILDFLAG(IS_ANDROID)
+// #if !BUILDFLAG(IS_ANDROID)
 // Boolean determining whether the organizer panel entrypoint is displayed in
 // the tab strip.
 inline constexpr char kOrganizerPanelEntrypointEnabled[] =
@@ -1083,9 +1083,10 @@ inline constexpr char kOrganizerPanelSectionsExpanded[] =
 // whether the section shows all items.
 inline constexpr char kOrganizerPanelSectionsShowAll[] =
     "organizer_panel.sections_show_all";
+// Boolean determining whether the projects panel entrypoint is displayed in the
+// tab strip.
 inline constexpr char kProjectsPanelEntrypointEnabled[] =
     "projects_panel.entrypoint_enabled";
-
 // Boolean determining the side the side panel will be appear on (left / right).
 // True when the side panel is aligned to the right.
 inline constexpr char kSidePanelHorizontalAlignment[] =
@@ -1149,7 +1150,7 @@ inline constexpr char kVerticalTabsUncollapsedWidth[] =
 // tab strip top container was pressed.
 inline constexpr char kVerticalTabsEverythingMenuLastPressed[] =
     "vertical_tabs.everything_menu_last_pressed";
-#endif  // !BUILDFLAG(IS_ANDROID)
+// #endif  // !BUILDFLAG(IS_ANDROID)
 
 #if BUILDFLAG(ENABLE_COMPOSE)
 // Boolean indicating whether or not the Compose FRE has been completed.
@@ -2190,7 +2191,7 @@ inline constexpr char kShowCastIconInToolbar[] =
     "media_router.show_cast_icon_in_toolbar";
 #endif  // !BUILDFLAG(IS_ANDROID)
 
-#if !BUILDFLAG(IS_ANDROID)
+#if !BUILDFLAG(IS_ANDROID) || BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
 // Pref name for the policy controlling the way in which users are notified of
 // the need to relaunch the browser for a pending update.
 inline constexpr char kRelaunchNotification[] = "browser.relaunch_notification";
@@ -2204,12 +2205,12 @@ inline constexpr char kRelaunchNotificationPeriod[] =
 inline constexpr char kRelaunchWindow[] = "browser.relaunch_window";
 #endif  // !BUILDFLAG(IS_ANDROID)
 
-#if !BUILDFLAG(IS_ANDROID)
+// #if !BUILDFLAG(IS_ANDROID)
 // Pref name for the policy controlling the maximum age of a build before
 // forcing a fast relaunch.
 inline constexpr char kRelaunchFastIfOutdated[] =
     "browser.relaunch_fast_if_outdated";
-#endif  // !BUILDFLAG(IS_ANDROID)
+// #endif  // !BUILDFLAG(IS_ANDROID)
 
 #if BUILDFLAG(IS_CHROMEOS)
 // Pref name for the policy controlling the time period between the first user
@@ -2324,7 +2325,7 @@ inline constexpr char kPreviousIsolationState[] = "isolation_state.previous";
 inline constexpr char kHardwareAccelerationModePrevious[] =
     "hardware_acceleration_mode_previous";
 
-#if !BUILDFLAG(IS_ANDROID)
+#if !BUILDFLAG(IS_ANDROID) || BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
 // A boolean specifying whether dynamic child module patching is enabled.
 inline constexpr char kDynamicPatchingEnabled[] =
     "child_module.dynamic_patching_enabled";

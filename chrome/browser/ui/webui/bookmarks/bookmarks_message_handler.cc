@@ -20,7 +20,7 @@
 #include "chrome/browser/signin/identity_manager_factory.h"
 #include "chrome/browser/signin/signin_util.h"
 #include "chrome/browser/sync/sync_service_factory.h"
-#include "chrome/browser/ui/bookmarks/bookmark_utils_desktop.h"
+// #include "chrome/browser/ui/bookmarks/bookmark_utils_desktop.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
 #include "chrome/browser/ui/views/bookmarks/bookmark_account_storage_move_dialog.h"
@@ -284,33 +284,33 @@ void BookmarksMessageHandler::HandleGetCanUploadBookmarkToAccountStorage(
 
 void BookmarksMessageHandler::HandleSingleUploadClicked(
     const base::ListValue& args) {
-  CHECK_EQ(1U, args.size());
-  const std::string& id_string = args[0].GetString();
-  int64_t id;
-  base::StringToInt64(id_string, &id);
+  // CHECK_EQ(1U, args.size());
+  // const std::string& id_string = args[0].GetString();
+  // int64_t id;
+  // base::StringToInt64(id_string, &id);
 
-  Profile* profile = Profile::FromWebUI(web_ui());
-  bookmarks::BookmarkModel* model =
-      BookmarkModelFactory::GetForBrowserContext(profile);
+  // Profile* profile = Profile::FromWebUI(web_ui());
+  // bookmarks::BookmarkModel* model =
+  //     BookmarkModelFactory::GetForBrowserContext(profile);
 
   // Do not continue if account nodes are no longer available. This can happen
   // if the user signs out and the UI is not updated properly.
   // TODO(crbug.com/413637312): Remove this once the icon is no longer visible
   // upon sign out.
-  if (!model->account_other_node()) {
-    return;
-  }
+  // if (!model->account_other_node()) {
+  //   return;
+  // }
 
   // All conditions for uploading to account storage should be met at this
   // point.
-  CHECK(CanUploadBookmarkToAccountStorage(id_string));
+  // CHECK(CanUploadBookmarkToAccountStorage(id_string));
 
   // Show the dialog asking the user to confirm their choice to move the
   // bookmark.
-  BrowserWindowInterface* const browser =
-      ProfileBrowserCollection::GetForProfile(profile)->GetLastActiveBrowser();
-  ShowBookmarkAccountStorageUploadDialog(
-      browser, bookmarks::GetBookmarkNodeByID(model, id));
+  // BrowserWindowInterface* const browser =
+      // ProfileBrowserCollection::GetForProfile(profile)->GetLastActiveBrowser();
+  // ShowBookmarkAccountStorageUploadDialog(
+      // browser, bookmarks::GetBookmarkNodeByID(model, id));
 }
 
 void BookmarksMessageHandler::UpdateCanEditBookmarks() {
@@ -330,10 +330,10 @@ void BookmarksMessageHandler::HandleGetPromoData(const base::ListValue& args) {
     return;
   }
 
-  BookmarkPromoDelegate* delegate = active_promo_delegate_.get();
-  delegate->GetPromoData(base::BindOnce(
-      &BookmarksMessageHandler::OnPromoDataReceived,
-      weak_ptr_factory_.GetWeakPtr(), callback_id.Clone(), delegate));
+  // BookmarkPromoDelegate* delegate = active_promo_delegate_.get();
+  // delegate->GetPromoData(base::BindOnce(
+      // &BookmarksMessageHandler::OnPromoDataReceived,
+      // weak_ptr_factory_.GetWeakPtr(), callback_id.Clone(), delegate));
 }
 
 void BookmarksMessageHandler::OnPromoDataReceived(
@@ -368,10 +368,10 @@ void BookmarksMessageHandler::RequestPromoDataUpdate() {
     return;
   }
 
-  BookmarkPromoDelegate* delegate = active_promo_delegate_.get();
-  delegate->GetPromoData(
-      base::BindOnce(&BookmarksMessageHandler::FirePromoDataUpdated,
-                     weak_ptr_factory_.GetWeakPtr(), delegate));
+  // BookmarkPromoDelegate* delegate = active_promo_delegate_.get();
+  // delegate->GetPromoData(
+      // base::BindOnce(&BookmarksMessageHandler::FirePromoDataUpdated,
+                     // weak_ptr_factory_.GetWeakPtr(), delegate));
 }
 
 void BookmarksMessageHandler::HandleOnPromoShown(const base::ListValue& args) {
@@ -383,24 +383,24 @@ void BookmarksMessageHandler::HandleOnPromoShown(const base::ListValue& args) {
 
 void BookmarksMessageHandler::HandleOnPromoClicked(
     const base::ListValue& args) {
-  if (!CanEditBookmarks() || !active_promo_delegate_) {
-    RequestPromoDataUpdate();
-    return;
-  }
-  auto* tab =
-      tabs::TabInterface::MaybeGetFromContents(web_ui()->GetWebContents());
-  BrowserWindowInterface* browser_window =
-      tab ? tab->GetBrowserWindowInterface()
-          : ProfileBrowserCollection::GetForProfile(
-                Profile::FromWebUI(web_ui()))
-                ->GetLastActiveBrowser();
-  if (!browser_window) {
-    return;
-  }
-  active_promo_delegate_->OnPromoClicked(browser_window);
-}
+  // if (!CanEditBookmarks() || !active_promo_delegate_) {
+    // RequestPromoDataUpdate();
+    // return;
+  // }
+  // auto* tab =
+      // tabs::TabInterface::MaybeGetFromContents(web_ui()->GetWebContents());
+  // BrowserWindowInterface* browser_window =
+      // tab ? tab->GetBrowserWindowInterface()
+          // : ProfileBrowserCollection::GetForProfile(
+                // Profile::FromWebUI(web_ui()))
+                // ->GetLastActiveBrowser();
+  // if (!browser_window) {
+    // return;
+  // }
+  // active_promo_delegate_->OnPromoClicked(browser_window);
+// }
 
-void BookmarksMessageHandler::HandleOnPromoDismissed(
+// void BookmarksMessageHandler::HandleOnPromoDismissed(
     const base::ListValue& args) {
   if (!active_promo_delegate_) {
     return;

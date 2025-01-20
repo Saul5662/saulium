@@ -51,7 +51,7 @@ generate_grd("build_grd") {
     "$target_gen_dir/mojo/resources.grdp",
   ]
 
-  if (!is_android && !is_ios) {
+  if ((!is_android && !is_ios) || enable_desktop_android_extensions) {
     public_deps += [
       "cr_components/app_management:build_grdp",
       "cr_components/cr_lottie:build_grdp",

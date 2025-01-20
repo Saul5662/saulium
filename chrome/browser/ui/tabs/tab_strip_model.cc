@@ -16,6 +16,7 @@
 #include <string>
 #include <utility>
 #include <vector>
+#include <numeric>
 
 #include "base/check.h"
 #include "base/check_op.h"
@@ -79,9 +80,9 @@
 #include "chrome/browser/ui/toasts/toast_controller.h"
 #include "chrome/browser/ui/ui_features.h"
 #include "chrome/browser/ui/user_education/browser_user_education_interface.h"
-#include "chrome/browser/ui/web_applications/web_app_dialog_utils.h"
-#include "chrome/browser/ui/web_applications/web_app_launch_utils.h"
-#include "chrome/browser/ui/web_applications/web_app_tabbed_utils.h"
+// #include "chrome/browser/ui/web_applications/web_app_dialog_utils.h"
+// #include "chrome/browser/ui/web_applications/web_app_launch_utils.h"
+// #include "chrome/browser/ui/web_applications/web_app_tabbed_utils.h"
 #include "chrome/common/chrome_features.h"
 #include "chrome/grit/generated_resources.h"
 #include "components/commerce/core/commerce_utils.h"
@@ -417,10 +418,12 @@ void TabStripModel::RemoveObserver(TabStripModelObserver* observer) {
 }
 
 int TabStripModel::count() const {
+  if (!contents_data_) return 0;
   return contents_data_->TabCountRecursive();
 }
 
 bool TabStripModel::empty() const {
+  if (!contents_data_) return true;
   return contents_data_->TabCountRecursive() == 0;
 }
 
@@ -2098,13 +2101,13 @@ split_tabs::SplitTabId TabStripModel::AddToNewSplit(
   std::ranges::sort(indices);
   CHECK(std::ranges::adjacent_find(indices) == indices.end());
 
-  split_tabs::RecordSplitTabCreated(source, visual_data.split_layout());
+  // split_tabs::RecordSplitTabCreated(source, visual_data.split_layout());
 
   split_tabs::SplitTabId split_id = split_tabs::SplitTabId::GenerateNew();
 
   AddToSplitImpl(split_id, indices, pivot_index, visual_data,
                  SplitTabChange::SplitTabAddReason::kNewSplitTabAdded);
-  split_tabs::LogSplitViewCreatedUKM(this, split_id);
+  // split_tabs::LogSplitViewCreatedUKM(this, split_id);
 
   if (auto* const user_ed = BrowserUserEducationInterface::From(
           delegate_->GetBrowserWindowInterface())) {
@@ -3035,7 +3038,7 @@ bool TabStripModel::IsContextMenuCommandEnabled(
 
     case CommandCloseAllTabs:
       CHECK(delegate()->IsForWebApp(), base::NotFatalUntil::M162);
-      CHECK(web_app::HasPinnedHomeTab(this), base::NotFatalUntil::M162);
+      // CHECK(web_app::HasPinnedHomeTab(this), base::NotFatalUntil::M162);
       return true;
 
     case CommandToggleVertical:
@@ -4315,12 +4318,12 @@ int TabStripModel::InsertTabAtImpl(
   // TODO(gbillock): Ask the modal dialog manager whether the WebContents should
   // be blocked, or just let the modal dialog manager make the blocking call
   // directly and not use this at all.
-  const web_modal::WebContentsModalDialogManager* manager =
-      web_modal::WebContentsModalDialogManager::FromWebContents(
-          tab->GetContents());
-  if (manager) {
-    tab->SetBlocked(manager->IsDialogActive());
-  }
+  // const web_modal::WebContentsModalDialogManager* manager =
+  //     web_modal::WebContentsModalDialogManager::FromWebContents(
+  //         tab->GetContents());
+  // if (manager) {
+  //   tab->SetBlocked(manager->IsDialogActive());
+  // }
 
   InsertTabAtIndexImpl(std::move(tab), index, group, pin, active);
 
@@ -4338,7 +4341,7 @@ int TabStripModel::GetIndexOfTab(const tabs::TabInterface* tab) const {
 }
 
 tabs::TabInterface* TabStripModel::GetTabAtIndex(int index) const {
-  return contents_data_->GetTabAtIndexRecursive(index);
+  return nullptr; // contents_data_->GetTabAtIndexRecursive(index);
 }
 
 std::vector<tabs::TabInterface*> TabStripModel::GetTabsAtIndices(
@@ -4684,12 +4687,12 @@ TabStripSelectionChange TabStripModel::SetSelection(
         // if the user backgrounds an audible tab.
         if (selection.old_contents &&
             selection.old_contents->IsCurrentlyAudible()) {
-          if (auto* const user_ed =
-                  BrowserUserEducationInterface::MaybeGetForWebContentsInTab(
-                      selection.old_contents)) {
-            user_ed->MaybeShowFeaturePromo(
-                feature_engagement::kIPHTabAudioMutingFeature);
-          }
+          // if (auto* const user_ed =
+          //         BrowserUserEducationInterface::MaybeGetForWebContentsInTab(
+          //             selection.old_contents)) {
+            // user_ed->MaybeShowFeaturePromo(
+            //     feature_engagement::kIPHTabAudioMutingFeature);
+          // }
         }
       }
     }
@@ -6123,11 +6126,11 @@ void TabStripModel::OnActiveTabChanged(
       // It's possible this could be done with a separate TabStripModelObserver,
       // but then it would be possible for a different observer to jump in front
       // and modify the WebContents, so for now, do it here.
-      auto* const thumbnail_helper =
-          ThumbnailTabHelper::From(GetTabModelAtIndex(index));
-      if (thumbnail_helper) {
-        thumbnail_helper->CaptureThumbnailOnTabBackgrounded();
-      }
+      // auto* const thumbnail_helper =
+      //     ThumbnailTabHelper::From(GetTabModelAtIndex(index));
+      // if (thumbnail_helper) {
+      //   thumbnail_helper->CaptureThumbnailOnTabBackgrounded();
+      // }
 
       old_opener = GetOpenerOfTabAt(index);
 

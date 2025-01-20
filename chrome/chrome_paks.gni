@@ -222,6 +222,10 @@ template("chrome_extra_paks") {
       ]
     }
 
+    if (is_android) {
+      sources += [ "$root_gen_dir/chrome/bookmarks_resources.pak" ]
+    }
+
     if (enable_webui_tabstrip_ntb) {
       sources += [ "$root_gen_dir/chrome/tabstrip_ntb_resources.pak" ]
     }

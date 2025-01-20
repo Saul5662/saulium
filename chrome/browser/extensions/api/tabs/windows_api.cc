@@ -62,6 +62,13 @@
 #include "components/webapps/isolated_web_apps/scheme.h"
 #endif
 
+#if BUILDFLAG(IS_ANDROID)
+#include <utility>
+
+#include "chrome/browser/ui/android/tab_model/tab_model.h"
+#include "chrome/browser/ui/android/tab_model/tab_model_list.h"
+#endif  // BUILDFLAG(IS_ANDROID)
+
 #if BUILDFLAG(IS_CHROMEOS)
 #include "chrome/browser/ui/chromeos/locked_state/locked_state_controller.h"
 #include "chrome/common/chrome_features.h"
@@ -431,6 +438,25 @@ ExtensionFunction::ResponseAction WindowsGetCurrentFunction::Run() {
   EXTENSION_FUNCTION_VALIDATE(params);
 
   ApiParameterExtractor<windows::GetCurrent::Params> extractor(params);
+
+#if BUILDFLAG(IS_ANDROID)
+  // There is no WindowController backing a window on Android, so the active
+  // tab model stands in for the current window.
+  WindowController::PopulateTabBehavior populate_tab_behavior =
+      extractor.populate_tabs() ? WindowController::kPopulateTabs
+                                : WindowController::kDontPopulateTabs;
+  for (TabModel* model : TabModelList::models()) {
+    if (!include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    if (model->IsActiveModel()) {
+      base::DictValue window = model->CreateWindowValueForExtension(
+          extension(), populate_tab_behavior, source_context_type());
+      return RespondNow(WithArguments(std::move(window)));
+    }
+  }
+  return RespondNow(Error(ExtensionTabUtil::kNoCurrentWindowError));
+#else
   WindowController* window_controller = nullptr;
   std::string error;
   if (!windows_util::GetControllerFromWindowID(
@@ -445,6 +471,7 @@ ExtensionFunction::ResponseAction WindowsGetCurrentFunction::Run() {
   base::DictValue windows = window_controller->CreateWindowValueForExtension(
       extension(), populate_tab_behavior, source_context_type());
   return RespondNow(WithArguments(std::move(windows)));
+#endif  // BUILDFLAG(IS_ANDROID)
 }
 
 ExtensionFunction::ResponseAction WindowsGetLastFocusedFunction::Run() {
@@ -454,6 +481,30 @@ ExtensionFunction::ResponseAction WindowsGetLastFocusedFunction::Run() {
 
   ApiParameterExtractor<windows::GetLastFocused::Params> extractor(params);
 
+#if BUILDFLAG(IS_ANDROID)
+  // Android keeps no activation order across windows, so the active tab model
+  // is the only candidate. Only answer when the caller will accept a normal
+  // window, since that is the only type a tab model can be.
+  WindowController::PopulateTabBehavior populate_tab_behavior =
+      extractor.populate_tabs() ? WindowController::kPopulateTabs
+                                : WindowController::kDontPopulateTabs;
+  BrowserExtensionWindowController::TypeFilter filter = extractor.type_filters();
+  BrowserExtensionWindowController::TypeFilter normal =
+      1 << std::to_underlying(api::windows::WindowType::kNormal);
+  if (!filter || ((filter & normal) != 0)) {
+    for (TabModel* model : TabModelList::models()) {
+      if (!include_incognito_information() && model->IsOffTheRecord()) {
+        continue;
+      }
+      if (model->IsActiveModel()) {
+        base::DictValue window = model->CreateWindowValueForExtension(
+            extension(), populate_tab_behavior, source_context_type());
+        return RespondNow(WithArguments(std::move(window)));
+      }
+    }
+  }
+  return RespondNow(Error(tabs_constants::kNoLastFocusedWindowError));
+#else
   BrowserWindowInterface* last_focused_browser = nullptr;
   ForEachCurrentBrowserWindowInterfaceOrderedByActivation(
       [&](BrowserWindowInterface* browser) {
@@ -476,6 +527,7 @@ ExtensionFunction::ResponseAction WindowsGetLastFocusedFunction::Run() {
       *last_focused_browser, extension(), populate_tab_behavior,
       source_context_type());
   return RespondNow(WithArguments(std::move(windows)));
+#endif  // BUILDFLAG(IS_ANDROID)
 }
 
 ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
@@ -488,6 +540,22 @@ ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
   WindowController::PopulateTabBehavior populate_tab_behavior =
       extractor.populate_tabs() ? WindowController::kPopulateTabs
                                 : WindowController::kDontPopulateTabs;
+#if BUILDFLAG(IS_ANDROID)
+  // Every tab model is a normal window, so skip the walk entirely when the
+  // caller has filtered normal windows out.
+  BrowserExtensionWindowController::TypeFilter filter = extractor.type_filters();
+  BrowserExtensionWindowController::TypeFilter normal =
+      1 << std::to_underlying(api::windows::WindowType::kNormal);
+  if (!filter || ((filter & normal) != 0)) {
+    for (TabModel* model : TabModelList::models()) {
+      if (!include_incognito_information() && model->IsOffTheRecord()) {
+        continue;
+      }
+      window_list.Append(model->CreateWindowValueForExtension(
+          extension(), populate_tab_behavior, source_context_type()));
+    }
+  }
+#else
   for (WindowController* controller : *WindowControllerList::GetInstance()) {
     if (!controller->GetBrowserWindowInterface() ||
         !windows_util::CanOperateOnWindow(this, controller,
@@ -498,6 +566,7 @@ ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
         *controller->GetBrowserWindowInterface(), extension(),
         populate_tab_behavior, source_context_type()));
   }
+#endif  // BUILDFLAG(IS_ANDROID)
 
   return RespondNow(WithArguments(std::move(window_list)));
 }

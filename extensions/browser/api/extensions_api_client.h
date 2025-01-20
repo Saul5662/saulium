@@ -160,7 +160,7 @@ class ExtensionsAPIClient {
   virtual std::unique_ptr<guest_view::GuestViewManagerDelegate>
   CreateGuestViewManagerDelegate() const;
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   // Creates a delegate for MimeHandlerViewGuest.
   virtual std::unique_ptr<MimeHandlerViewGuestDelegate>
   CreateMimeHandlerViewGuestDelegate(MimeHandlerViewGuest* guest) const;
@@ -226,16 +226,16 @@ class ExtensionsAPIClient {
   // Returns a delegate for embedder-specific chrome.cookies behavior.
   virtual CookiesApiDelegate* GetCookiesApiDelegate();
 
-// The APIs that need these methods are not supported on desktop Android.
-#if !BUILDFLAG(IS_ANDROID)
   // Returns a delegate for embedder-specific chrome.fileSystem behavior.
   virtual FileSystemDelegate* GetFileSystemDelegate();
 
+// The APIs that need these methods are not supported on desktop Android.
+// #if !BUILDFLAG(IS_ANDROID)
   // Returns a delegate for the chrome.feedbackPrivate API.
   virtual FeedbackPrivateDelegate* GetFeedbackPrivateDelegate();
+// #endif  // !BUILDFLAG(IS_ANDROID)
 
   virtual AutomationInternalApiDelegate* GetAutomationInternalApiDelegate();
-#endif  // !BUILDFLAG(IS_ANDROID)
 
 #if BUILDFLAG(IS_CHROMEOS)
   // If supported by the embedder, returns a delegate for querying non-native

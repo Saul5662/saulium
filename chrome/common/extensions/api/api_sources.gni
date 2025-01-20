@@ -47,6 +47,10 @@ schema_sources_ = [
   # as such do not belong in a conditional.
   "webrtc_logging_private.idl",
   "windows.json",
+  "bookmark_manager_private.json",
+  "settings_private.idl",
+  "autofill_private.idl",
+  "resources_private.idl",
 ]
 
 if (enable_service_discovery) {
@@ -61,6 +65,7 @@ if (enable_guest_view) {
 # registration. These do not generate the strong C++ types.
 uncompiled_sources_ = [
   "action.json",
+  "browser_action.json",
   "browsing_data.json",
   "commands.json",
   "extension.json",
@@ -69,15 +74,16 @@ uncompiled_sources_ = [
 
 # Some APIs rely on types and headers from other APIs.
 types_only_schema_sources_ = []
+types_only_schema_sources_ += [
+  "proxy_override_rules_private.json",
+]
 
 if (enable_extensions) {
   types_only_schema_sources_ += [
     "accessibility_features.json",
-    "proxy_override_rules_private.json",
   ]
   schema_sources_ += [
-    "autofill_private.idl",
-    "bookmark_manager_private.json",
+    "autotest_private.webidl",
     "braille_display_private.webidl",
     "command_line_private.json",
     "crash_report_private.webidl",
@@ -88,9 +94,7 @@ if (enable_extensions) {
     "indigo_private.webidl",
     "language_settings_private.webidl",
     "passwords_private.webidl",
-    "resources_private.idl",
     "safe_browsing_private.idl",
-    "settings_private.idl",
     "system_private.json",
 
     # Despite the name, these APIs do not rely on any WebRTC-specific bits and
@@ -133,7 +137,6 @@ if (enable_extensions) {
   }
 
   uncompiled_sources_ += [
-    "browser_action.json",
     "page_action.json",
   ]
 

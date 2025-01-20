@@ -92,6 +92,12 @@
 #include "components/webapps/isolated_web_apps/scheme.h"
 #endif
 
+#if BUILDFLAG(IS_ANDROID)
+#include "chrome/browser/ui/android/tab_model/tab_model.h"
+#include "chrome/browser/ui/android/tab_model/tab_model_list.h"
+#include "chrome/browser/android/tab_android.h"
+#endif
+
 #if BUILDFLAG(IS_CHROMEOS)
 #include "ash/constants/ash_features.h"
 #include "ash/wm/window_pin_util.h"
@@ -179,6 +185,7 @@ bool MatchesBool(const std::optional<bool>& boolean, bool value) {
   return !boolean || *boolean == value;
 }
 
+#if !BUILDFLAG(IS_ANDROID)
 bool GetTabHandleById(int tab_id,
                       content::BrowserContext& context,
                       bool include_incognito,
@@ -205,6 +212,7 @@ bool GetTabHandleById(int tab_id,
   *tab_handle_out = tab_list->GetTab(index)->GetHandle();
   return true;
 }
+#endif
 
 // Returns all tabs that are in the split indicated by `split_id` within the
 // specified `tab_list`.
@@ -383,7 +391,7 @@ api::tabs::Tab CreateTabObjectHelper(content::WebContents* contents,
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(extension, context, contents);
   TabListInterface* tab_list =
-      browser ? TabListInterface::From(browser) : nullptr;
+      /* browser ? TabListInterface::From(browser) : */ nullptr;
   return ExtensionTabUtil::CreateTabObject(contents, scrub_tab_behavior,
                                            extension, tab_list, tab_index);
 }
@@ -429,6 +437,18 @@ content::WebContents* GetTabsAPIDefaultWebContents(ExtensionFunction* function,
                           /*window_out=*/nullptr, &web_contents,
                           /*index_out=*/nullptr, error);
   } else {
+#if BUILDFLAG(IS_ANDROID)
+  for (TabModel* model : TabModelList::models()) {
+    if (!function->include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    if (!model->IsActiveModel()) {
+      continue;
+    }
+    web_contents = model->GetActiveWebContents();
+    break;
+  }
+#else
     WindowController* window_controller =
         ChromeExtensionFunctionDetails(function).GetCurrentWindowController();
     if (!window_controller) {
@@ -439,6 +459,7 @@ content::WebContents* GetTabsAPIDefaultWebContents(ExtensionFunction* function,
         *error = tabs_constants::kNoSelectedTabError;
       }
     }
+#endif
   }
   return web_contents;
 }
@@ -492,6 +513,24 @@ ExtensionFunction::ResponseAction TabsGetFunction::Run() {
 ExtensionFunction::ResponseAction TabsGetCurrentFunction::Run() {
   CHECK(dispatcher(), base::NotFatalUntil::M161);
 
+#if BUILDFLAG(IS_ANDROID)
+  content::WebContents* contents = nullptr;
+  for (TabModel* model : TabModelList::models()) {
+    if (!include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    if (model->IsActiveModel()) {
+      contents = model->GetActiveWebContents();
+      break;
+    }
+  }
+  if (contents) {
+    return RespondNow(
+        ArgumentList(tabs::Get::Results::Create(CreateTabObjectHelper(
+            contents, extension(), source_context_type(), nullptr,
+            ExtensionTabUtil::GetTabId(contents)))));
+  }
+#else
   // If called from a tab, return the details from that tab. If not called from
   // a tab, return nothing (making the returned value undefined to the
   // extension), rather than an error.
@@ -501,6 +540,7 @@ ExtensionFunction::ResponseAction TabsGetCurrentFunction::Run() {
         CreateTabObjectHelper(caller_contents, extension(),
                               source_context_type(), nullptr, -1))));
   }
+#endif
   return RespondNow(NoArguments());
 }
 
@@ -565,6 +605,108 @@ ExtensionFunction::ResponseAction TabsGetAllInWindowFunction::Run() {
       window_controller->CreateTabList(extension(), source_context_type())));
 }
 
+#if BUILDFLAG(IS_ANDROID)
+bool TestTabObjectAgainstFilters(
+  const extensions::api::tabs::Tab& tab_object,
+  const std::optional<tabs::Query::Params>& params,
+  const std::optional<int>& group_id,
+  const std::string& title,
+  const URLPatternSet& url_patterns,
+  content::WebContents* web_contents,
+  const Extension* extension
+  ) {
+
+  if (!MatchesBool(params->query_info.highlighted,
+                   tab_object.selected)) {
+    return false;
+  }
+
+  if (!MatchesBool(params->query_info.active,
+                   tab_object.active)) {
+    return false;
+  }
+
+  if (!MatchesBool(params->query_info.pinned, tab_object.pinned)) {
+    return false;
+  }
+
+  if (group_id.has_value()) {
+    // -1 == -1
+    // group_id == group_id
+    if (group_id.value() != tab_object.group_id) {
+      return false;
+    }
+  }
+
+  if (params->query_info.audible.has_value()) { // not good enough
+    if (!tab_object.audible.has_value() ||
+       !MatchesBool(params->query_info.audible,
+                     tab_object.audible.value())) {
+      return false;
+    }
+  }
+
+  if (!MatchesBool(params->query_info.frozen,
+                   tab_object.frozen)) {
+    return false;
+  }
+
+  if (!MatchesBool(params->query_info.discarded,
+                   tab_object.discarded)) {
+    return false;
+  }
+
+  if (!MatchesBool(params->query_info.auto_discardable,
+                   tab_object.auto_discardable)) {
+    return false;
+  }
+
+  if (params->query_info.muted.has_value() && web_contents &&
+      !MatchesBool(params->query_info.muted,
+                   web_contents->IsAudioMuted())) {
+    return false;
+  }
+
+  if (!title.empty() || !url_patterns.is_empty()) {
+    // "title" and "url" properties are considered privileged data and can
+    // only be checked if the extension has the "tabs" permission or it has
+    // access to the WebContents's origin. Otherwise, this tab is considered
+    // not matched.
+    if (!tab_object.id.has_value() ||
+      (
+        !extension->permissions_data()->HasAPIPermissionForTab(
+          tab_object.id.value(),
+          mojom::APIPermissionID::kTab) && web_contents &&
+        !extension->permissions_data()->HasHostPermission(
+          web_contents->GetURL())
+      )
+    ) {
+      return false;
+    }
+
+    if (!title.empty()) {
+      if (!web_contents || !base::MatchPattern(web_contents->GetTitle(),
+                                              base::UTF8ToUTF16(title))) {
+        return false;
+      }
+    }
+
+    if (!url_patterns.is_empty() && web_contents &&
+        !url_patterns.MatchesURL(web_contents->GetURL())) {
+      return false;
+    }
+  }
+
+  bool loading_status_set = params->query_info.status != tabs::TabStatus::kNone;
+  if (loading_status_set &&
+      params->query_info.status != tab_object.status) {
+    return false;
+  }
+
+  return true;
+}
+#endif
+
 ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
   std::optional<tabs::Query::Params> params =
       tabs::Query::Params::Create(args());
@@ -604,6 +746,51 @@ ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
     window_type = tabs::ToString(query_info_.window_type);
   }
 
+// TODO rewrite this
+#if BUILDFLAG(IS_ANDROID)
+  base::ListValue result;
+  std::string title = params->query_info.title.value_or(std::string());
+  std::optional<int> group_id = std::nullopt;
+  if (params->query_info.group_id) {
+    group_id = *params->query_info.group_id;
+  }
+  if (!window_type.empty() && window_type != "normal" /* tabs::WindowType::kNormal */) // the only type applicable in Android
+    return RespondNow(WithArguments(std::move(result)));
+
+   for (TabModel* model : TabModelList::models()) {
+     if (!include_incognito_information() && model->IsOffTheRecord())
+       continue;
+     if (window_id != extension_misc::kUnknownWindowId && model->GetSessionId().id() != window_id)
+       continue;
+    if (window_id == extension_misc::kCurrentWindowId &&
+        !model->IsActiveModel()) { // it's not good at all, it would be better to handle only active model
+      continue;
+    }
+
+    int from = 0;
+    int tab_count = model->GetTabCount();
+    if (index > -1) {
+      if (index >= tab_count)
+        continue;
+      from = index;
+      tab_count = index;
+    }
+    for (int i = from; i < tab_count; i++) {
+      content::WebContents* web_contents = model->GetWebContentsAt(i);
+      if (!web_contents) continue;
+      ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
+          ExtensionTabUtil::GetScrubTabBehavior(extension(), source_context_type(),
+                                                web_contents);
+
+      auto tab_object = ExtensionTabUtil::CreateTabObject(
+          web_contents, scrub_tab_behavior, extension());
+      // auto tab_object = model->CreateTabObject(extension(), i);
+      if (TestTabObjectAgainstFilters(tab_object, params, group_id, title, url_patterns, web_contents, extension())) {
+        result.Append(tab_object.ToValue());
+      }
+    }
+  }
+#else
   Profile* profile = Profile::FromBrowserContext(browser_context());
   BrowserWindowInterface* last_active_browser =
       browser_window_util::GetLastActiveBrowserWithProfile(
@@ -619,9 +806,10 @@ ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
     // Note: current_browser may still be null.
   }
 
-  base::ListValue result =
+  base::Value::List result =
       BuildTabList(current_browser, last_active_browser, url_patterns,
                    window_type, window_id, index);
+#endif
 
   return RespondNow(WithArguments(std::move(result)));
 }
@@ -923,7 +1111,42 @@ ExtensionFunction::ResponseAction TabsCreateFunction::Run() {
           kTabNotFoundError, base::NumberToString(*opener_tab_id_))));
     }
   }
+#if BUILDFLAG(IS_ANDROID)
 
+  for (TabModel* model : TabModelList::models()) {
+    if (!include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    if (!model->IsActiveModel()) {
+      continue;
+    }
+    std::unique_ptr<content::WebContents> contents =
+        content::WebContents::Create(
+            /* Profile::FromBrowserContext(browser_context()) */
+            content::WebContents::CreateParams(Profile::FromBrowserContext(browser_context())));
+    content::NavigationController::LoadURLParams nav_params(validated_url_);
+    nav_params.transition_type =
+        ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED);
+    nav_params.has_user_gesture = true;
+    contents->GetController().LoadURLWithParams(nav_params);
+    model->CreateTab(nullptr, std::move(contents), index_.value_or(TabModel::kInvalidIndex),
+                         TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND,
+                         /*should_pin=*/pinned_.value_or(false));
+    content::WebContents* new_contents = model->GetActiveWebContents(); // only while TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND
+
+    if (has_callback()) {
+      ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
+          ExtensionTabUtil::GetScrubTabBehavior(extension(), source_context_type(),
+                                                new_contents);
+      return RespondNow(WithArguments(ExtensionTabUtil::CreateTabObject(
+                                new_contents, scrub_tab_behavior, extension())
+                                .ToValue()));
+    }
+    break;
+  }
+
+  return RespondNow(NoArguments());
+#else
   // Try to find a suitable browser.
   // TODO(https://crbug.com/468223125): This is a wild set of tangle
   // conditions, most of which are inconsistent.
@@ -1105,6 +1328,7 @@ ExtensionFunction::ResponseAction TabsCreateFunction::Run() {
       std::move(create_params),
       base::BindOnce(&TabsCreateFunction::OnBrowserWindowCreated, this, now));
   return RespondLater();
+#endif
 }
 
 void TabsCreateFunction::OnBrowserWindowCreated(
@@ -1301,6 +1525,100 @@ ExtensionFunction::ResponseAction TabsDuplicateFunction::Run() {
           new_tab_index))));
 }
 
+#if BUILDFLAG(IS_ANDROID)
+ExtensionFunction::ResponseAction TabsHighlightFunction::Run() {
+  std::optional<tabs::Highlight::Params> params =
+      tabs::Highlight::Params::Create(args());
+  EXTENSION_FUNCTION_VALIDATE(params);
+
+  // Get the window id from the params; default to current window if omitted.
+  int window_id = params->highlight_info.window_id.value_or(
+      extension_misc::kCurrentWindowId);
+
+  TabModel* tab_list = nullptr;
+  if (window_id == extension_misc::kCurrentWindowId) {
+    for (TabModel* model : TabModelList::models()) {
+      if (model->IsActiveModel()) {
+        tab_list = model;
+        break;
+      }
+    }
+  } else {
+    for (TabModel* model : TabModelList::models()) {
+      if (model->GetSessionId().id() == window_id) {
+        tab_list = model;
+        break;
+      }
+    }
+  }
+
+  if (!tab_list) {
+    return RespondNow(Error(ExtensionTabUtil::kTabStripNotEditableError));
+  }
+
+  if (!include_incognito_information() && tab_list->IsOffTheRecord()) {
+    // maybe we need another error message here
+    return RespondNow(Error(kNoHighlightedTabError));
+  }
+
+  std::set<int> tab_indices;
+  int active_tab_index = -1;
+  if (params->highlight_info.tabs.as_integers) {
+    std::vector<int>& source = *params->highlight_info.tabs.as_integers;
+    // Make sure they actually specified tabs to select.
+    if (source.empty()) {
+      return RespondNow(Error(kNoHighlightedTabError));
+    }
+
+    // By default, we make the first tab in the list active.
+    active_tab_index = source[0];
+
+    tab_indices.insert(std::make_move_iterator(source.begin()),
+                       std::make_move_iterator(source.end()));
+  } else {
+    EXTENSION_FUNCTION_VALIDATE(params->highlight_info.tabs.as_integer);
+    int tab_index = *params->highlight_info.tabs.as_integer;
+    tab_indices.insert(tab_index);
+    active_tab_index = tab_index;
+  }
+
+  std::set<::tabs::TabHandle> tabs;
+  for (int index : tab_indices) {
+    // Make sure the index is in range.
+    if (index < 0 || index >= tab_list->GetTabCount()) {
+      return RespondNow(Error(ErrorUtils::FormatErrorMessage(
+          kTabIndexNotFoundError, base::NumberToString(index))));
+    }
+
+    ::tabs::TabInterface* tab = tab_list->GetTab(index);
+    CHECK(tab);
+    tabs.insert(tab->GetHandle());
+
+    // Extend selection for any split tabs.
+    std::optional<split_tabs::SplitTabId> split_id = tab->GetSplit();
+    if (!split_id.has_value()) {
+      continue;
+    }
+
+    // All the tabs in a split should be contiguous.
+    std::vector<::tabs::TabHandle> split_tabs =
+        GetTabsInSplit(*split_id, *tab_list);
+    tabs.insert(split_tabs.begin(), split_tabs.end());
+  }
+
+  // We just checked all the indices above (of which active_tab_index is a
+  // member), so it must be valid.
+  CHECK(active_tab_index >= 0 && active_tab_index <= tab_list->GetTabCount());
+  ::tabs::TabInterface* active_tab = tab_list->GetTab(active_tab_index);
+
+  tab_list->HighlightTabs(active_tab->GetHandle(), tabs);
+
+  return RespondNow(
+      WithArguments(tab_list->CreateWindowValueForExtension(
+          extension(), WindowController::kPopulateTabs,
+          source_context_type())));
+}
+#else
 ExtensionFunction::ResponseAction TabsHighlightFunction::Run() {
   std::optional<tabs::Highlight::Params> params =
       tabs::Highlight::Params::Create(args());
@@ -1398,6 +1716,7 @@ ExtensionFunction::ResponseAction TabsHighlightFunction::Run() {
           extension(), WindowController::kPopulateTabs,
           source_context_type())));
 }
+#endif
 
 TabsUpdateFunction::TabsUpdateFunction() = default;
 
@@ -1555,6 +1874,22 @@ ExtensionFunction::ResponseAction TabsUpdateFunction::Run() {
 bool TabsUpdateFunction::ComputeDefaultTabId(int& tab_id,
                                              content::WebContents*& contents,
                                              std::string& error) {
+#if BUILDFLAG(IS_ANDROID)
+  for (TabModel* model : TabModelList::models()) {
+    if (!include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    if (!model->IsActiveModel()) {
+      continue;
+    }
+    contents = model->GetActiveWebContents();
+    tab_id = ExtensionTabUtil::GetTabId(contents);
+    return true;
+  }
+
+  error = ExtensionTabUtil::kNoCurrentWindowError;
+  return false;
+#else
   const auto* window_controller =
       ChromeExtensionFunctionDetails(this).GetCurrentWindowController();
   if (!window_controller) {
@@ -1572,6 +1907,7 @@ bool TabsUpdateFunction::ComputeDefaultTabId(int& tab_id,
   }
   tab_id = ExtensionTabUtil::GetTabId(contents);
   return true;
+#endif
 }
 
 bool TabsUpdateFunction::UpdateActiveTab(
@@ -2160,6 +2496,153 @@ void TabsRemoveFunction::TabDestroyed() {
   Release();
 }
 
+#if BUILDFLAG(IS_ANDROID)
+ExtensionFunction::ResponseAction TabsGroupFunction::Run() {
+  std::optional<tabs::Group::Params> params =
+      tabs::Group::Params::Create(args());
+  EXTENSION_FUNCTION_VALIDATE(params);
+
+  std::string error;
+
+  // Get the target browser from the parameters.
+  int group_id = -1;
+  tab_groups::TabGroupId group = tab_groups::TabGroupId::CreateEmpty();
+  TabModel* target_model = nullptr;
+
+  // by default we are working with current window
+  for (TabModel* model : TabModelList::models()) {
+    if (model->IsActiveModel()) {
+      target_model = model;
+      break;
+    }
+  }
+
+  if (params->options.create_properties &&
+     !params->options.create_properties->window_id
+  ) {
+    if (!target_model) {
+      return RespondNow(Error(ExtensionTabUtil::kNoCurrentWindowError));
+    }
+  }
+
+  if (params->options.group_id) {
+    if (params->options.create_properties) {
+      return RespondNow(Error(tabs_constants::kGroupParamsError));
+    }
+
+    group_id = *params->options.group_id;
+    if (!ExtensionTabUtil::GetGroupByIdAndroid(
+            group_id, include_incognito_information(),
+            &group, &target_model, nullptr, &error)) {
+      return RespondNow(Error(std::move(error)));
+    }
+  } else {
+    if (params->options.create_properties &&
+        params->options.create_properties->window_id) {
+      int window_id = *params->options.create_properties->window_id;
+      target_model = TabModelList::FindTabModelWithWindowSessionId(SessionID::FromSerializedValue(window_id));
+      if (!target_model) {
+        error = extensions::ErrorUtils::FormatErrorMessage(
+              extensions::ExtensionTabUtil::kWindowNotFoundError,
+              base::NumberToString(window_id));
+        return RespondNow(Error(std::move(error)));
+      }
+    }
+  }
+
+  if (target_model->IsOffTheRecord() && !include_incognito_information()) {
+    error = extensions::ErrorUtils::FormatErrorMessage(
+          extensions::ExtensionTabUtil::kWindowNotFoundError,
+          base::NumberToString(-1));
+    return RespondNow(Error(std::move(error)));
+  }
+
+  // Get all tab IDs from parameters.
+  std::vector<int> tab_ids;
+  if (params->options.tab_ids.as_integers) {
+    tab_ids = *params->options.tab_ids.as_integers;
+    EXTENSION_FUNCTION_VALIDATE(!tab_ids.empty());
+  } else {
+    EXTENSION_FUNCTION_VALIDATE(params->options.tab_ids.as_integer);
+    tab_ids.push_back(*params->options.tab_ids.as_integer);
+  }
+
+  // Sort and dedupe ids.
+  std::sort(tab_ids.begin(), tab_ids.end());
+  tab_ids.erase(std::unique(tab_ids.begin(), tab_ids.end()),
+                    tab_ids.end());
+
+  // Get each tab's current window. All tabs must be in the same window.
+  std::set<int> tab_ids_set(tab_ids.begin(), tab_ids.end());
+  size_t found = 0;
+  for (int i = 0; i < target_model->GetTabCount(); i++) {
+    TabAndroid* tab = target_model->GetTabAt(i);
+    if (tab_ids_set.find(tab->GetTabId().id()) == tab_ids_set.end()) {
+      continue;
+    }
+    found++;
+    if (found == tab_ids.size()) {
+      break;
+    }
+  }
+  if (found != tab_ids.size()) {
+    // not good enough, it could be non existent tab id
+    return RespondNow(Error(ExtensionTabUtil::kCanOnlyMoveTabsWithinNormalWindowsError));
+  }
+
+  // Get the resulting tab indices in the target browser. We recalculate these
+  // after all tabs are moved so that any callbacks are resolved and the indices
+  // are final.
+  std::set<::tabs::TabHandle> tab_handles;
+  for (int tab_id : tab_ids) {
+    ::tabs::TabHandle tab_handle;
+    for (int i = 0; i < target_model->GetTabCount(); i++) {
+      TabAndroid* tab = target_model->GetTabAt(i);
+      if (tab->GetTabId().id() == tab_id) {
+        tab_handle = target_model->GetTab(i)->GetHandle();
+        break;
+      }
+    }
+    if (!tab_handle.Get()) {
+      error = ErrorUtils::FormatErrorMessage(
+        ExtensionTabUtil::kTabNotFoundError, base::NumberToString(tab_id));
+      return RespondNow(Error(std::move(error)));
+    }
+
+    if (tab_handles.count(tab_handle)) {
+      continue;
+    }
+
+    ::tabs::TabInterface* tab = tab_handle.Get();
+    CHECK(tab);
+
+    const std::optional<split_tabs::SplitTabId> split_id = tab->GetSplit();
+    if (split_id.has_value()) {
+      const std::vector<::tabs::TabHandle> split_tabs =
+          GetTabsInSplit(*split_id, *target_model);
+      tab_handles.insert(split_tabs.begin(), split_tabs.end());
+    } else {
+      tab_handles.insert(tab_handle);
+    }
+  }
+
+  std::optional<tab_groups::TabGroupId> existing_group;
+  if (!group.is_empty()) {
+    existing_group = group;
+  }
+
+  std::optional<tab_groups::TabGroupId> final_group =
+      target_model->AddTabsToGroup(existing_group, tab_handles);
+  if (!final_group) {
+    return RespondNow(
+        Error(ExtensionTabUtil::kTabStripDoesNotSupportTabGroupsError));
+  }
+  group_id = ExtensionTabUtil::GetGroupId(*final_group);
+  DCHECK_GT(group_id, 0);
+
+  return RespondNow(WithArguments(group_id));
+}
+#else
 ExtensionFunction::ResponseAction TabsGroupFunction::Run() {
   std::optional<tabs::Group::Params> params =
       tabs::Group::Params::Create(args());
@@ -2311,6 +2794,7 @@ ExtensionFunction::ResponseAction TabsGroupFunction::Run() {
 
   return RespondNow(WithArguments(group_id));
 }
+#endif
 
 ExtensionFunction::ResponseAction TabsUngroupFunction::Run() {
   std::optional<tabs::Ungroup::Params> params =
@@ -2337,6 +2821,46 @@ ExtensionFunction::ResponseAction TabsUngroupFunction::Run() {
 }
 
 bool TabsUngroupFunction::UngroupTab(int tab_id, std::string* error) {
+#if BUILDFLAG(IS_ANDROID)
+  bool found = false;
+
+  std::set<::tabs::TabHandle> tabs;
+
+  for (TabModel* model : TabModelList::models()) {
+    if (!include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    int tabs_count = model->GetTabCount();
+    for (int i = 0; i < tabs_count; i++) {
+      TabAndroid* tab = model->GetTabAt(i);
+      CHECK(tab);
+      if (tab_id == tab->GetTabId().id()) {
+        tabs.insert(tab->GetHandle());
+        // Extend selection for any split tabs.
+        std::optional<split_tabs::SplitTabId> split_id = tab->GetSplit();
+        if (split_id.has_value()) {
+          std::vector<::tabs::TabHandle> split_tabs =
+            GetTabsInSplit(*split_id, *model);
+          tabs.insert(split_tabs.begin(), split_tabs.end());
+        }
+        model->Ungroup(tabs);
+        found = true;
+        break;
+      }
+    }
+    if (found) {
+      break;
+    }
+  }
+
+  if (!found) {
+    *error = extensions::ErrorUtils::FormatErrorMessage(
+        extensions::ExtensionTabUtil::kTabNotFoundError,
+        base::NumberToString(tab_id));
+  }
+
+  return found;
+#else
   WindowController* window = nullptr;
   int tab_index = -1;
   if (!tabs_util::GetTabById(tab_id, browser_context(),
@@ -2374,6 +2898,7 @@ bool TabsUngroupFunction::UngroupTab(int tab_id, std::string* error) {
 
   tab_list->Ungroup(tabs);
   return true;
+#endif
 }
 
 TabsCreateSplitFunction::~TabsCreateSplitFunction() = default;
@@ -2523,11 +3048,14 @@ ExtensionFunction::ResponseAction TabsDetectLanguageFunction::Run() {
                                &contents, nullptr, &error)) {
       return RespondNow(Error(std::move(error)));
     }
+#if !BUILDFLAG(IS_ANDROID)
     // The window will be null for prerender tabs.
     if (!window) {
       return RespondNow(Error(kUnknownErrorDoNotUse));
     }
+#endif
   } else {
+#if !BUILDFLAG(IS_ANDROID)
     WindowController* window_controller =
         ChromeExtensionFunctionDetails(this).GetCurrentWindowController();
     if (!window_controller) {
@@ -2537,6 +3065,14 @@ ExtensionFunction::ResponseAction TabsDetectLanguageFunction::Run() {
       return RespondNow(Error(ExtensionTabUtil::kTabStripNotEditableError));
     }
     contents = window_controller->GetActiveTab();
+#else
+    for (TabModel* model : TabModelList::models()) {
+      if (model->IsActiveModel()) {
+        contents = model->GetActiveWebContents();
+        break;
+      }
+    }
+#endif
     if (!contents) {
       return RespondNow(Error(tabs_constants::kNoSelectedTabError));
     }
@@ -2645,6 +3181,7 @@ bool TabsCaptureVisibleTabFunction::ClientAllowsTransparency() {
 content::WebContents* TabsCaptureVisibleTabFunction::GetWebContentsForID(
     int window_id,
     std::string* error) {
+#if !BUILDFLAG(IS_ANDROID)
   WindowController* window_controller =
       ExtensionTabUtil::GetControllerFromWindowID(chrome_details_, window_id,
                                                   error);
@@ -2669,6 +3206,19 @@ content::WebContents* TabsCaptureVisibleTabFunction::GetWebContentsForID(
     return nullptr;
   }
   content::WebContents* contents = tab->GetContents();
+#else
+  content::WebContents* contents = nullptr;
+  for (TabModel* model : TabModelList::models()) {
+    if (model->IsActiveModel()) {
+      contents = model->GetActiveWebContents();
+      break;
+    }
+  }
+  if (!contents) {
+    *error = "No active web contents to capture";
+    return nullptr;
+  }
+#endif
 
   if (!extension()->permissions_data()->CanCaptureVisiblePage(
           contents->GetLastCommittedURL(),
@@ -2933,7 +3483,11 @@ ScriptExecutor* ExecuteCodeInTabFunction::GetScriptExecutor(
   bool success = tabs_util::GetTabById(execute_tab_id_, browser_context(),
                                        include_incognito_information(), &window,
                                        &contents, nullptr, error) &&
-                 contents && window;
+                 contents;
+#if !BUILDFLAG(IS_ANDROID)
+  // Desktop always has a window controller; Android tabs may not.
+  success = success && window;
+#endif
 
   if (!success) {
     return nullptr;

@@ -593,6 +593,7 @@ bool ShouldSkipValidation(const base::FilePath& locales_path,
   // skipping any strings with '.'. This happens sometimes, for example with
   // '.svn' directories.
   base::FilePath relative_path;
+  // TODO locale_path can be full content uri
   if (!locales_path.AppendRelativePath(locale_path, &relative_path)) {
     NOTREACHED();
   }
@@ -600,6 +601,7 @@ bool ShouldSkipValidation(const base::FilePath& locales_path,
   if (subdir.empty())
     return true;  // Non-ASCII.
 
+#if !BUILDFLAG(IS_ANDROID)
   if (subdir.contains('.'))
     return true;
 
@@ -608,6 +610,7 @@ bool ShouldSkipValidation(const base::FilePath& locales_path,
   // work here, when we match locale name with file name.
   if (!extensions::ContainsStringIgnoreCaseASCII(all_locales, subdir))
     return true;
+#endif
 
   return false;
 }

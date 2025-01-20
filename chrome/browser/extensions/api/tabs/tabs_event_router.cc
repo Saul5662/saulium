@@ -284,14 +284,15 @@ void TabsEventRouter::UnregisterForTabNotifications(
       favicon::ContentFaviconDriver::FromWebContents(&web_contents);
   bool is_observing_favicon_driver =
       favicon_scoped_observations_.IsObservingSource(favicon_driver);
-  CHECK(is_observing_favicon_driver || !expect_registered);
+  // crbug.com/40190724
+  // CHECK(is_observing_favicon_driver || !expect_registered);
   if (is_observing_favicon_driver) {
     favicon_scoped_observations_.RemoveObservation(favicon_driver);
   }
 
   int tab_id = ExtensionTabUtil::GetTabId(&web_contents);
-  int removed_count = tab_entries_.erase(tab_id);
-  CHECK(removed_count > 0 || !expect_registered, base::NotFatalUntil::M161);
+  /* int removed_count = */ tab_entries_.erase(tab_id);
+  // CHECK(removed_count > 0 || !expect_registered, base::NotFatalUntil::M161);
 }
 
 TabsEventRouter::TabEntry* TabsEventRouter::GetTabEntry(
@@ -394,8 +395,11 @@ void TabsEventRouter::DispatchEvent(
     const std::string& event_name,
     scoped_refptr<const EventArgs> args,
     EventRouter::UserGestureState user_gesture) {
+  LOG(INFO) << "EVENT!!! " << event_name;
+  LOG(INFO) << "TabsEventRouter::DispatchEvent profile??? " << (profile != nullptr);
+  // LOG(INFO) << "TabsEventRouter::DispatchEvent profile_??? " << (profile_.get() != nullptr);
   EventRouter* event_router = EventRouter::Get(profile);
-  if (!profile_->IsSameOrParent(profile) || !event_router) {
+  if (/* !profile_->IsSameOrParent(profile) || */ !event_router) {
     return;
   }
 

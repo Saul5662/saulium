@@ -150,13 +150,13 @@ void AppTabHelper::DidFinishNavigation(
   if (browser &&
       (browser->GetType() == BrowserWindowInterface::Type::TYPE_APP ||
        browser->GetType() == BrowserWindowInterface::Type::TYPE_APP_POPUP)) {
-    const Extension* extension =
-        registry->GetInstalledExtension(web_app::GetAppIdFromApplicationName(
-            BrowserInitState::From(browser)->create_params().app_name));
-    if (extension && AppLaunchInfo::GetFullLaunchURL(extension).is_valid()) {
-      CHECK(extension->is_app(), base::NotFatalUntil::M161);
-      SetExtensionApp(extension);
-    }
+    // const Extension* extension =
+        // registry->GetInstalledExtension(web_app::GetAppIdFromApplicationName(
+            // BrowserInitState::From(browser)->create_params().app_name));
+    // if (extension && AppLaunchInfo::GetFullLaunchURL(extension).is_valid()) {
+      // CHECK(extension->is_app(), base::NotFatalUntil::M161);
+      // SetExtensionApp(extension);
+    // }
   } else {
     UpdateExtensionAppIcon(
         enabled_extensions.GetExtensionOrAppByURL(navigation_handle->GetURL()));

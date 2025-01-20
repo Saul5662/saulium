@@ -48,7 +48,7 @@ source_set("page_info") {
     "//ui/base",
     "//ui/base/metadata",
     "//ui/gfx",
-    "//ui/views",
+    # "//ui/views",
   ]
 
   if (is_win || is_mac || is_linux) {
@@ -97,10 +97,10 @@ source_set("impl") {
     "//chrome/browser/ui/side_panel",
     "//chrome/browser/ui/side_panel:side_panel_views_dependent",
     "//chrome/browser/ui/views:bubble_anchor_util_views",
-    "//chrome/browser/ui/views:layout_provider",
+    # "//chrome/browser/ui/views:layout_provider",
     "//chrome/browser/ui/views:sub_apps_permission_explanation",
     "//chrome/browser/ui/views/accessibility",
-    "//chrome/browser/ui/views/controls",
+    # "//chrome/browser/ui/views/controls",
     "//chrome/browser/ui/views/file_system_access",
     "//chrome/browser/ui/views/frame:browser_view_header",
     "//chrome/browser/vr",
@@ -117,7 +117,7 @@ source_set("impl") {
     "//ui/base",
     "//ui/gfx",
     "//ui/strings",
-    "//ui/views",
+    # "//ui/views",
   ]
 
   if (enable_extensions_core) {

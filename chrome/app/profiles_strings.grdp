@@ -605,7 +605,7 @@
     </if>
   </if>
 
-  <if expr="not is_android">
+  <if expr="not is_android or is_android">
 
     <!-- Feature Showcase - Google Password Manager -->
     <message name="IDS_FEATURE_SHOWCASE_PASSWORD_MANAGER_NO_THANKS" desc="Label for the 'No thanks' button to not pin the Password Manager to toolbar.">

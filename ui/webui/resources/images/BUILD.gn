@@ -4,6 +4,7 @@
 
 import("//ui/webui/resources/tools/generate_grd.gni")
 import("//ui/webui/webui_features.gni")
+import("//extensions/buildflags/buildflags.gni")
 
 generate_grd("build_grdp") {
   grd_prefix = "webui_images"
