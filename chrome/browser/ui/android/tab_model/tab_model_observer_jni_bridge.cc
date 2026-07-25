@@ -4,6 +4,7 @@
 
 #include "chrome/browser/ui/android/tab_model/tab_model_observer_jni_bridge.h"
 
+#include <set>
 #include <vector>
 
 #include "base/android/jni_android.h"
@@ -48,6 +49,17 @@ void TabModelObserverJniBridge::DidSelectTab(JNIEnv* env,
   }
   for (auto& observer : interface_observers_) {
     observer.OnActiveTabChanged(*tab_model_, tab);
+  }
+
+  // Android has no multi-tab selection, so the highlighted set is exactly the
+  // tab that just became active. Nothing was notifying this, which is why
+  // chrome.tabs.onHighlighted never fired. Only report a tab that actually has
+  // WebContents: TabsEventRouter::OnHighlightedTabsChanged() CHECK()s it.
+  if (tab->GetContents()) {
+    std::set<tabs::TabInterface*> highlighted = {tab};
+    for (auto& observer : interface_observers_) {
+      observer.OnHighlightedTabsChanged(*tab_model_, highlighted);
+    }
   }
 }
 

@@ -206,6 +206,13 @@
 #include "components/zoom/zoom_controller.h"
 #endif  // BUILDFLAG(IS_ANDROID)
 
+#if BUILDFLAG(IS_ANDROID) && BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
+// Android does not normally attach a ZoomController, but the chrome.tabs zoom
+// APIs are implemented entirely in terms of it, so extension-enabled Android
+// builds need the header too.
+#include "components/zoom/zoom_controller.h"
+#endif
+
 #if BUILDFLAG(IS_CHROMEOS)
 #include "chrome/browser/ash/boot_times_recorder/boot_times_recorder_tab_helper.h"
 #include "chrome/browser/ash/child_accounts/time_limits/web_time_navigation_observer.h"
@@ -327,9 +334,16 @@ void TabHelpers::AttachTabHelpers(WebContents* web_contents) {
   // helpers may rely on that.
   CreateSessionServiceTabHelper(web_contents);
 
-#if !BUILDFLAG(IS_ANDROID)
+#if !BUILDFLAG(IS_ANDROID) || BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
   // ZoomController comes before common tab helpers since ChromeAutofillClient
   // may want to register as a ZoomObserver with it.
+  //
+  // Android normally skips this. But chrome.tabs.getZoom/setZoom/
+  // getZoomSettings/setZoomSettings and the tabs.onZoomChange event are
+  // implemented purely in terms of ZoomController, and each of them fails with
+  // kCannotGetZoomThisTabError/kCannotSetZoomThisTabError when
+  // ZoomController::FromWebContents() returns null. So builds that expose the
+  // extensions system attach it on Android as well.
   zoom::ZoomController::CreateForWebContents(web_contents);
 #endif
 
