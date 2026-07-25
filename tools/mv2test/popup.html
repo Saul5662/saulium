@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>MV2 probe</title>
+<body style="font:14px system-ui;padding:10px"><pre id="o">loading…</pre>
+<script>
+chrome.storage.local.get('mv2report', function (r) {
+  document.getElementById('o').textContent = JSON.stringify(r.mv2report, null, 1);
+});
+</script>

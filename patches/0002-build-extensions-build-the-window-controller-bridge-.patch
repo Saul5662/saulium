@@ -1,0 +1,61 @@
+From d0bebba8b17545f121520a6be941c4ce991089e2 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sat, 25 Jul 2026 22:12:46 +0100
+Subject: [PATCH 2/6] build(extensions): build the window controller bridge on
+ Android
+
+The real ExtensionWindowControllerBridge was gated on is_desktop_android, so
+an Android build with desktop extensions enabled linked the stub factory
+instead. The stub returns null, WindowControllerList stayed empty, and every
+chrome.windows call that resolves a window failed.
+
+Gate on enable_desktop_android_extensions, which is what such builds actually
+set, and import the buildflag in chrome/android/BUILD.gn.
+
+Verified: chrome.windows.get()/update() now return real window objects; they
+previously always errored.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ chrome/android/BUILD.gn    | 3 ++-
+ chrome/browser/ui/BUILD.gn | 6 +++++-
+ 2 files changed, 7 insertions(+), 2 deletions(-)
+
+diff --git a/chrome/android/BUILD.gn b/chrome/android/BUILD.gn
+index d8bd462bc9349..671bb97d9a4c6 100644
+--- a/chrome/android/BUILD.gn
++++ b/chrome/android/BUILD.gn
+@@ -8,6 +8,7 @@ import("//build/toolchain/gcc_toolchain.gni")
+ import("//chrome/android/chrome_common_shared_library.gni")
+ import("//chrome/android/modules/chrome_feature_module_tmpl.gni")
+ import("//components/supervised_user/buildflags.gni")
++import("//extensions/buildflags/buildflags.gni")
+ 
+ assert(!is_cronet_build)
+ assert(enable_supervised_users)
+@@ -972,7 +973,7 @@ if (_is_default_toolchain) {
+       "//components/visited_url_ranking/internal:internal_java",
+     ]
+ 
+-    if (is_desktop_android) {
++    if (is_desktop_android || enable_desktop_android_extensions) {
+       deps +=
+           [ "//chrome/browser/ui/android/extensions/windowing/internal:java" ]
+     } else {
+diff --git a/chrome/browser/ui/BUILD.gn b/chrome/browser/ui/BUILD.gn
+index cc28c2406435d..8f6de690e98be 100644
+--- a/chrome/browser/ui/BUILD.gn
++++ b/chrome/browser/ui/BUILD.gn
+@@ -703,7 +703,11 @@ static_library("ui") {
+   }
+ 
+   # Desktop-Android-only dependencies.
+-  if (is_desktop_android) {
++  # Gated on the extensions flag rather than is_desktop_android so that Android
++  # builds which enable desktop extensions also get the real window controller
++  # bridge; without it WindowControllerList stays empty and the chrome.windows
++  # API cannot resolve any window.
++  if (is_desktop_android || enable_desktop_android_extensions) {
+     deps += [ "//chrome/browser/ui/android/extensions/windowing/internal" ]
+   }
+ 

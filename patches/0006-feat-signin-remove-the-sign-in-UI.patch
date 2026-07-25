@@ -1,0 +1,79 @@
+From 4454a519c690373c357e0c18043a4671e26f25ba Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sat, 25 Jul 2026 22:13:42 +0100
+Subject: [PATCH 6/6] feat(signin): remove the sign-in UI
+
+Google withdrew account-based services from third-party Chromium builds on
+2021-03-15: the Chrome Sync API can no longer be enabled for new Cloud Console
+projects, and minting tokens needs official keys plus an allow-listed account.
+Every sign-in entry point therefore ends in a failure the user cannot do
+anything about, so offering them is worse than hiding them.
+
+SigninManagerImpl.isSigninSupported() is the single chokepoint -- the settings
+row, the fullscreen sign-in flow, the promos and isSigninAllowed() all route
+through it. The upstream capability check is kept as
+isSigninSupportedByPlatform() so this is one line to revert if a build ever
+ships with working credentials.
+
+Verified on device: no sign-in row, no sync row, and no "Allow sign-in" toggle
+in Google services. The unrelated toggles there are untouched.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ .../browser/signin/SigninManagerImpl.java     | 20 +++++++++++++++++++
+ .../sync/settings/GoogleServicesSettings.java | 11 ++++++++++
+ 2 files changed, 31 insertions(+)
+
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/signin/SigninManagerImpl.java b/chrome/android/java/src/org/chromium/chrome/browser/signin/SigninManagerImpl.java
+index 5de3a82b1efec..9cde51dc0e55a 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/signin/SigninManagerImpl.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/signin/SigninManagerImpl.java
+@@ -255,6 +255,26 @@ class SigninManagerImpl implements SigninManager, AccountsChangeObserver {
+      */
+     @Override
+     public boolean isSigninSupported(boolean requireUpdatedPlayServices) {
++        // Signing in to a Google account is not possible in this build, so none of
++        // the sign-in UI should be offered.
++        //
++        // Google withdrew access to its account-based services for third-party
++        // Chromium builds on 2021-03-15: the Chrome Sync API can no longer be
++        // enabled for new Cloud Console projects, and minting access tokens
++        // requires both official API keys and an account allow-listed for
++        // Chromium testing. Every entry point therefore ends in a failure the user
++        // can do nothing about, so offering them is worse than hiding them.
++        //
++        // This is the single chokepoint for that decision: isSigninAllowed() below
++        // delegates here, and the settings row, the fullscreen sign-in flow and
++        // the sign-in promos all consult one of the two. Restore the body below to
++        // re-enable sign-in if a build ever ships with working credentials.
++        return false;
++    }
++
++    /** The upstream capability check, kept for when sign-in becomes possible again. */
++    @SuppressWarnings("unused")
++    private boolean isSigninSupportedByPlatform(boolean requireUpdatedPlayServices) {
+         if (DeviceInfo.isRetailDemoMode()) {
+             return false;
+         }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/sync/settings/GoogleServicesSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/sync/settings/GoogleServicesSettings.java
+index 9f76921c1e6d1..f5e426cbb8ad0 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/sync/settings/GoogleServicesSettings.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/sync/settings/GoogleServicesSettings.java
+@@ -292,6 +292,17 @@ public class GoogleServicesSettings extends ChromeBaseSettingsFragment
+     }
+ 
+     private static boolean shouldShowAllowSignIn(Profile profile) {
++        // Sign-in is not possible in this build (Google withdrew account-based
++        // services from third-party Chromium builds), so a switch controlling
++        // whether we may prompt for it has nothing to control. SigninManagerImpl
++        // .isSigninSupported() is the corresponding chokepoint for the UI itself.
++        if (!IdentityServicesProvider.get()
++                .getSigninManager(profile)
++                .isSigninSupported(/* requireUpdatedPlayServices= */ false)) {
++            return false;
++        }
++        // Supervised accounts require the user to be signed in and syncing, so the
++        // option to disallow sign-in is not offered to them either.
+         return !profile.isChild();
+     }
+ 

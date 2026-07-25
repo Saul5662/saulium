@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Ultimatum WebExtensions API Test Suite",
+  "version": "1.5",
+  "description": "Extensive conformance tests for the chrome.* APIs on Ultimatum/Android.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "contextMenus",
+    "scripting",
+    "cookies",
+    "history",
+    "downloads",
+    "notifications",
+    "alarms",
+    "idle",
+    "management",
+    "proxy",
+    "webRequest",
+    "declarativeNetRequest",
+    "tabGroups",
+    "bookmarks",
+    "topSites",
+    "webNavigation",
+    "contentSettings",
+    "privacy",
+    "fontSettings",
+    "offscreen",
+    "identity",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "suite-81511c558a.js"
+  },
+  "action": {
+    "default_title": "API Tests",
+    "default_popup": "runner.html"
+  },
+  "options_page": "runner.html",
+  "commands": {
+    "test-command": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Test command dispatch"
+    }
+  }
+}

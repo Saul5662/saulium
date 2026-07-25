@@ -1,0 +1,98 @@
+From ced63fa4983a47297747227f9c953a4370dd3cb8 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sat, 25 Jul 2026 22:13:25 +0100
+Subject: [PATCH 4/6] feat(extensions): implement the tabs zoom APIs and
+ onHighlighted on Android
+
+chrome.tabs.getZoom/setZoom/getZoomSettings/setZoomSettings and the
+tabs.onZoomChange event are implemented entirely in terms of ZoomController,
+which TabHelpers only attached on non-Android. Every call therefore failed with
+"Cannot zoom a tab in disabled mode". Attach it when desktop extensions are
+enabled, so stock Android builds are unaffected.
+
+tabs.onHighlighted never fired because DidSelectTab notified OnActiveTabChanged
+but not OnHighlightedTabsChanged. Android has no multi-tab selection, so the
+highlighted set is exactly the tab that just became active. Guarded on
+GetContents(), which the consumer CHECKs.
+
+Verified on device: setZoom(1.5) then getZoom returns 1.5, setZoom(0) restores
+the default, getZoomSettings reports a valid mode/scope, onZoomChange fires with
+old/new factors, and onHighlighted fires on tabs.highlight().
+
+Note the error string is misleading and cost a lot of debugging time:
+ZoomController::SetZoomLevelByClient() returns the same
+kCannotZoomDisabledTabError both for disabled zoom and for a tab with no live
+render frame, which is the normal state of a background tab on Android.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ .../tab_model/tab_model_observer_jni_bridge.cc   | 12 ++++++++++++
+ chrome/browser/ui/tab_helpers.cc                 | 16 +++++++++++++++-
+ 2 files changed, 27 insertions(+), 1 deletion(-)
+
+diff --git a/chrome/browser/ui/android/tab_model/tab_model_observer_jni_bridge.cc b/chrome/browser/ui/android/tab_model/tab_model_observer_jni_bridge.cc
+index c74c0a49bbde9..95e25bcc5b073 100644
+--- a/chrome/browser/ui/android/tab_model/tab_model_observer_jni_bridge.cc
++++ b/chrome/browser/ui/android/tab_model/tab_model_observer_jni_bridge.cc
+@@ -4,6 +4,7 @@
+ 
+ #include "chrome/browser/ui/android/tab_model/tab_model_observer_jni_bridge.h"
+ 
++#include <set>
+ #include <vector>
+ 
+ #include "base/android/jni_android.h"
+@@ -49,6 +50,17 @@ void TabModelObserverJniBridge::DidSelectTab(JNIEnv* env,
+   for (auto& observer : interface_observers_) {
+     observer.OnActiveTabChanged(*tab_model_, tab);
+   }
++
++  // Android has no multi-tab selection, so the highlighted set is exactly the
++  // tab that just became active. Nothing was notifying this, which is why
++  // chrome.tabs.onHighlighted never fired. Only report a tab that actually has
++  // WebContents: TabsEventRouter::OnHighlightedTabsChanged() CHECK()s it.
++  if (tab->GetContents()) {
++    std::set<tabs::TabInterface*> highlighted = {tab};
++    for (auto& observer : interface_observers_) {
++      observer.OnHighlightedTabsChanged(*tab_model_, highlighted);
++    }
++  }
+ }
+ 
+ void TabModelObserverJniBridge::WillCloseTab(JNIEnv* env, TabAndroid* tab) {
+diff --git a/chrome/browser/ui/tab_helpers.cc b/chrome/browser/ui/tab_helpers.cc
+index 2c49eccc0eb09..82cdbde9f866f 100644
+--- a/chrome/browser/ui/tab_helpers.cc
++++ b/chrome/browser/ui/tab_helpers.cc
+@@ -206,6 +206,13 @@
+ #include "components/zoom/zoom_controller.h"
+ #endif  // BUILDFLAG(IS_ANDROID)
+ 
++#if BUILDFLAG(IS_ANDROID) && BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
++// Android does not normally attach a ZoomController, but the chrome.tabs zoom
++// APIs are implemented entirely in terms of it, so extension-enabled Android
++// builds need the header too.
++#include "components/zoom/zoom_controller.h"
++#endif
++
+ #if BUILDFLAG(IS_CHROMEOS)
+ #include "chrome/browser/ash/boot_times_recorder/boot_times_recorder_tab_helper.h"
+ #include "chrome/browser/ash/child_accounts/time_limits/web_time_navigation_observer.h"
+@@ -327,9 +334,16 @@ void TabHelpers::AttachTabHelpers(WebContents* web_contents) {
+   // helpers may rely on that.
+   CreateSessionServiceTabHelper(web_contents);
+ 
+-#if !BUILDFLAG(IS_ANDROID)
++#if !BUILDFLAG(IS_ANDROID) || BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
+   // ZoomController comes before common tab helpers since ChromeAutofillClient
+   // may want to register as a ZoomObserver with it.
++  //
++  // Android normally skips this. But chrome.tabs.getZoom/setZoom/
++  // getZoomSettings/setZoomSettings and the tabs.onZoomChange event are
++  // implemented purely in terms of ZoomController, and each of them fails with
++  // kCannotGetZoomThisTabError/kCannotSetZoomThisTabError when
++  // ZoomController::FromWebContents() returns null. So builds that expose the
++  // extensions system attach it on Android as well.
+   zoom::ZoomController::CreateForWebContents(web_contents);
+ #endif
+ 

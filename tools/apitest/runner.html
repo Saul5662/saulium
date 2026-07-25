@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultimatum API Test Suite</title>
+<style>
+  body { font: 14px/1.35 system-ui, sans-serif; margin: 0; padding: 10px 8px 40px;
+         background: #16181c; color: #e7e9ee; }
+  h1 { font-size: 16px; margin: 4px 0 8px; }
+  h2 { font-size: 13px; margin: 14px 0 4px; color: #9fb4d0; text-transform: uppercase;
+       letter-spacing: .05em; border-bottom: 1px solid #2c313a; padding-bottom: 2px; }
+  #sum { background: #1e2128; padding: 8px; border-radius: 6px; margin-bottom: 6px;
+         font-variant-numeric: tabular-nums; line-height: 1.6; }
+  #now { color: #93a0b4; font-size: 12px; margin-bottom: 8px; min-height: 1.2em; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 3px 4px; vertical-align: top; border-bottom: 1px solid #23262d; }
+  td.o { width: 1%; white-space: nowrap; font-weight: 700; font-size: 12px; }
+  td.n { font-size: 13px; }
+  td.d { color: #93a0b4; font-size: 12px; }
+  .PASS { color: #52d17c; } .REGRESSION { color: #ff6b6b; }
+  .FIXED { color: #7cc4ff; } .KNOWN-GAP { color: #ffc857; } .SKIP { color: #7a8496; }
+</style>
+<h1>Ultimatum WebExtensions API Test Suite</h1>
+<div id="sum">starting…</div>
+<div id="now"></div>
+<div id="out"></div>
+<script src="runner.js?v=7"></script>

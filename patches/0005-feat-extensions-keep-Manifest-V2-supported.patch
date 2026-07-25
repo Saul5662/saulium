@@ -1,0 +1,55 @@
+From 2921b48faceeaed296dfa820a3e4563728dd74b1 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sat, 25 Jul 2026 22:13:41 +0100
+Subject: [PATCH 5/6] feat(extensions): keep Manifest V2 supported
+
+kExtensionManifestV2Unsupported and kExtensionManifestV2Disabled default to
+enabled upstream, which drives ManifestV2ExperimentManager to kUnsupported and
+disables every MV2 extension. That deprecation exists because the Chrome Web
+Store stopped serving MV2 items; this browser sideloads extensions, so the
+rationale does not carry over and the only effect is to break working ones.
+
+Note for anyone looking later: the commented-out max_manifest_version_ check in
+simple_feature.cc looks like the MV2 gate but is not. These two features are.
+
+Verified with no command-line flags: an MV2 extension loads and reports
+manifest_version 2, a persistent background page, chrome.browserAction,
+chrome.extension, tabs.executeScript and working XMLHttpRequest -- none of
+which MV3 can do.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ extensions/common/extension_features.cc | 16 ++++++++++++++--
+ 1 file changed, 14 insertions(+), 2 deletions(-)
+
+diff --git a/extensions/common/extension_features.cc b/extensions/common/extension_features.cc
+index f27113e9b9209..0ebf8c30efdc3 100644
+--- a/extensions/common/extension_features.cc
++++ b/extensions/common/extension_features.cc
+@@ -70,12 +70,24 @@ BASE_FEATURE(kExtensionLocalizationGuid, base::FEATURE_ENABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kExtensionIconVariants, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+-BASE_FEATURE(kExtensionManifestV2Unsupported, base::FEATURE_ENABLED_BY_DEFAULT);
++// Manifest V2 stays supported in this build.
++//
++// Upstream these default to enabled, which drives
++// ManifestV2ExperimentManager's stage to kUnsupported and disables every MV2
++// extension. That deprecation exists because the Chrome Web Store has stopped
++// serving MV2 items; this browser sideloads extensions instead, so the reasoning
++// does not carry over and the only effect would be to break working extensions.
++//
++// Note that the commented-out max_manifest_version_ check in
++// extensions/common/features/simple_feature.cc is NOT what gates MV2 — these two
++// features are. Both must stay disabled for MV2 to load.
++BASE_FEATURE(kExtensionManifestV2Unsupported,
++             base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kExtensionManifestV2ExceptionList,
+              base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+-BASE_FEATURE(kExtensionManifestV2Disabled, base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_FEATURE(kExtensionManifestV2Disabled, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kExtensionsBackgroundCompilation,
+              base::FEATURE_DISABLED_BY_DEFAULT);
