@@ -1052,6 +1052,7 @@ static_library("ui") {
         "android/extensions/extension_developer_private_bridge.h",
         "android/extensions/extension_install_dialog_view_android.cc",
         "android/extensions/extension_install_dialog_view_android.h",
+        "android/extensions/extension_install_from_file_bridge.cc",
         "android/extensions/extension_keybinding_registry_android.cc",
         "android/extensions/extension_keybinding_registry_android.h",
         "android/extensions/extension_util_bridge.cc",

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Ultimatum Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orderingFromXml="true">
+
+    <Preference
+        android:key="install_extension_from_file"
+        android:title="Install from file"
+        android:summary="Pick a .crx extension file to install. You will be asked to confirm what it is allowed to do."
+        app:allowDividerAbove="false" />
+
+    <org.chromium.components.browser_ui.settings.TextMessagePreference
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:key="install_extension_hint"
+        android:title="The confirmation appears over the browser, so keep a tab open. Extensions installed this way are not checked by any store, so only install files you trust."
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false" />
+
+</PreferenceScreen>
