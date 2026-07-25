@@ -72,23 +72,37 @@ tools/
 docs/
 ```
 
-### Why patches rather than the whole tree
+### Publishing: fork on GitHub, push only the delta
 
-The Chromium checkout's `.git` is ~65 GB. Mirroring it would consume that again
-locally and cannot be pushed to GitHub as-is.
+Ultimatum keeps one branch per Chromium version in a GitHub fork of
+`chromium/src` — `ultimatum_android_147.0.7727.93`,
+`ultimatum_132.0.6834.46`, `ultimatum_129.0.6668.101`, alongside the inherited
+upstream branches (`main`, `master`, `lkgr`, `infra/config`). This fork follows
+the same convention: **`saulium_android_147.0.7727.93`**.
 
-When you fork `gonzazoid/Ultimatum` on GitHub and push the `saulium` branch from
-`~/chromium/src`, **only these commits transfer** — every base object already
-exists on GitHub's copy. So the real fork costs nothing extra to publish:
+Publishing costs almost nothing, because a fork shares objects with its parent.
+Measured against `ultimatum/ultimatum_android_147.0.7727.93`, this branch is:
+
+```
+6 commits, 66 objects, ~1 MB, 12 files changed (+363 -31)
+```
+
+That is the entire push. None of Chromium's history moves — GitHub already has
+it. Do **not** create a standalone repository and push a full tree into it; fork
+`gonzazoid/Ultimatum` in the GitHub UI first, then:
 
 ```bash
 cd ~/chromium/src
 git remote add saulium git@github.com:<you>/saulium.git
-git push saulium saulium
+git push saulium saulium_android_147.0.7727.93
 ```
 
-This repository stays useful as a compact, portable record that can be applied to
-a fresh checkout:
+Per-version branches make rebasing onto a new Chromium release explicit: branch
+`saulium_android_<new version>` from Ultimatum's matching branch and replay this
+patch series onto it.
+
+This repository stays useful as a compact, portable record that applies to any
+fresh checkout:
 
 ```bash
 cd ~/chromium/src && git am ~/saulium/patches/*.patch
