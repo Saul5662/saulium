@@ -1,7 +1,7 @@
 From 28319da761f7cb7b25b780c32a56a67872c604a0 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:12:34 +0100
-Subject: [PATCH 1/8] fix(omnibox): stop suggestions covering the URL bar
+Subject: [PATCH 01/12] fix(omnibox): stop suggestions covering the URL bar
 
 With the toolbar at the bottom, the suggestion dropdown was sized from the
 keyboard inset alone and overlapped the URL bar by exactly the navigation

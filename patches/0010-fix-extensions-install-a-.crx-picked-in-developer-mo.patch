@@ -1,0 +1,226 @@
+From 2283c3f8ab27091f2f864b967a2c38ca27febcdd Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 26 Jul 2026 00:13:46 +0100
+Subject: [PATCH 10/12] fix(extensions): install a .crx picked in developer
+ mode
+
+chrome://extensions in developer mode has always shown a "load .crx" button on
+Android, but it did nothing: DeveloperPrivateLoadCRXFunction::StartFileLoad was
+an unfinished draft. Three separate defects.
+
+The picked path is a content:// document URI, which CrxInstaller cannot open --
+it needs a file it can read by path. Copy the .crx into a scratch directory
+under app-private storage on a blocking thread, install from that copy, and
+delete the copy whether the install succeeded or not. Note the copy is
+necessary: base::ResolveToVirtualDocumentPath(), which the load-unpacked path
+uses, only resolves a document *tree*, and this picker selects a single
+document.
+
+The completion callback was commented out, so Finish() never ran. That left the
+RespondLater() from Run() unanswered -- the WebUI promise hung with no error
+either way -- and leaked the function object, since the AddRef() in Run() is
+balanced in Finish(). Wire CrxInstaller's installer callback up to it and
+surface the install error as the response when there is one.
+
+Install with a prompt rather than CreateSilent(). A silent install grants no
+permissions, so the extension arrived disabled with
+DISABLE_PERMISSIONS_INCREASE and the user had to hunt down the toggle; this was
+observed on device before being fixed. Prompting also matches what a .crx
+downloaded from a website does.
+
+Verified on device: pick a .crx, confirm the prompt, extension installs enabled
+with disable_reasons = [] and granted_permissions populated, and no scratch
+directory is left behind.
+
+Corrects the HONEST STATUS note on 1b665d5: installing from a website is not
+blocked after all. ShouldOpenDownload() is reached on Android and the
+CrxInstaller branch is taken -- a download parked in COMPLETING, shown as a
+stalled "4.45 KB/?" entry, is only reachable through that branch's return false.
+The confirmation dialog is tab-modal, so it cannot appear while the Downloads UI
+is foreground; it shows as soon as a tab is, which is usually the next launch.
+That is what looked like "installing from a website does not work".
+
+Known rough edge: tapping "load .crx" asks for camera and microphone
+permissions. SelectFileImpl on Android ignores FileTypeInfo and reads
+accept_types_ set through the Android-only SetAcceptTypes(), and with none set
+the Java picker assumes images and audio are acceptable. Declining both is
+harmless. Left alone deliberately -- filtering by mime type risks hiding .crx
+files from the picker, since Android resolves .crx to application/octet-stream,
+so it needs testing on a device rather than a guess.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ .../developer_private_functions.cc            | 101 ++++++++++++++++--
+ .../developer_private_functions.h             |  17 +++
+ 2 files changed, 109 insertions(+), 9 deletions(-)
+
+diff --git a/chrome/browser/extensions/api/developer_private/developer_private_functions.cc b/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
+index 0d04fd2870d3c..19669a39f5028 100644
+--- a/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
++++ b/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
+@@ -30,6 +30,7 @@
+ #include "chrome/browser/extensions/chrome_zipfile_installer.h"
+ #include "chrome/browser/extensions/devtools_util.h"
+ #include "chrome/browser/extensions/extension_commands_global_registry.h"
++#include "chrome/browser/extensions/extension_install_prompt.h"
+ #include "chrome/browser/extensions/extension_management.h"
+ #include "chrome/browser/extensions/extension_tab_util.h"
+ #include "chrome/browser/extensions/extension_util.h"
+@@ -79,6 +80,7 @@
+ #include "ui/base/l10n/l10n_util.h"
+ 
+ #if BUILDFLAG(IS_ANDROID)
++#include "base/functional/bind.h"
+ #include "chrome/browser/ui/android/extensions/extension_developer_private_bridge.h"
+ #include "chrome/common/extensions/api/developer_private.h"
+ #include "extensions/browser/extension_function.h"
+@@ -158,6 +160,41 @@ const char kCannotUpdateChildAccountProfileSettingsError[] =
+ 
+ ui::FileInfo* g_drop_file_for_testing = nullptr;
+ 
++#if BUILDFLAG(IS_ANDROID)
++// The file picker hands back a content:// URI for the document the user chose.
++// CrxInstaller needs a file it can open by path, so copy the .crx into a
++// scratch directory under app-private storage and install from that instead.
++// Returns nullopt if the source could not be read. Runs on a blocking thread.
++std::optional<base::FilePath> CopyCrxToPrivateStorage(
++    const base::FilePath& source) {
++  base::FilePath scratch_dir;
++  if (!base::CreateNewTempDirectory(FILE_PATH_LITERAL("crx_install"),
++                                    &scratch_dir)) {
++    return std::nullopt;
++  }
++
++  // Keep the .crx extension: the unpacker keys some of its handling off it.
++  const base::FilePath destination =
++      scratch_dir.Append(FILE_PATH_LITERAL("extension.crx"));
++  if (!base::CopyFile(source, destination)) {
++    base::DeletePathRecursively(scratch_dir);
++    return std::nullopt;
++  }
++  return destination;
++}
++#endif  // BUILDFLAG(IS_ANDROID)
++
++// Removes a scratch directory holding our own copy of a .crx. No-op when
++// `scratch_dir` is empty, i.e. when installing a path we did not copy.
++void DeleteScratchDir(const base::FilePath& scratch_dir) {
++  if (scratch_dir.empty()) {
++    return;
++  }
++  base::ThreadPool::PostTask(
++      FROM_HERE, {base::MayBlock(), base::TaskShutdownBehavior::BLOCK_SHUTDOWN},
++      base::GetDeletePathRecursivelyCallback(scratch_dir));
++}
++
+ std::string ReadFileToString(const base::FilePath& path) {
+   std::string data;
+   // This call can fail, but it doesn't matter for our purposes. If it fails,
+@@ -546,17 +583,63 @@ void DeveloperPrivateLoadCRXFunction::FileSelectionCanceled() {
+ 
+ void DeveloperPrivateLoadCRXFunction::StartFileLoad(
+     const base::FilePath file_path) {
+-  scoped_refptr<CrxInstaller> installer(
+-      CrxInstaller::CreateSilent(browser_context()));
++#if BUILDFLAG(IS_ANDROID)
++  // `file_path` is a content:// URI that CrxInstaller cannot open, so install
++  // from a copy in app-private storage. Copying blocks, so it cannot run here.
++  base::ThreadPool::PostTaskAndReplyWithResult(
++      FROM_HERE, {base::MayBlock(), base::TaskPriority::USER_VISIBLE},
++      base::BindOnce(&CopyCrxToPrivateStorage, file_path),
++      base::BindOnce(&DeveloperPrivateLoadCRXFunction::OnCrxCopied, this));
++#else
++  StartCrxInstall(file_path, /*scratch_dir=*/base::FilePath());
++#endif  // BUILDFLAG(IS_ANDROID)
++}
+ 
+-  installer->InstallCrx(file_path);
+-  // installer->set_be_noisy_on_failure(!fail_quietly_);
+-  // installer->set_completion_callback(base::BindOnce(
+-  //     &DeveloperPrivateLoadCRXFunction::OnLoadComplete, this));
+-  // installer->Load(file_path);
++#if BUILDFLAG(IS_ANDROID)
++void DeveloperPrivateLoadCRXFunction::OnCrxCopied(
++    std::optional<base::FilePath> crx_path) {
++  if (!crx_path) {
++    Finish(Error("Could not read the selected file."));
++    return;
++  }
++  StartCrxInstall(*crx_path, crx_path->DirName());
++}
++#endif  // BUILDFLAG(IS_ANDROID)
+ 
+-  // retry_guid_ = DeveloperPrivateAPI::Get(browser_context())
+-  //                   ->AddUnpackedPath(GetSenderWebContents(), file_path);
++void DeveloperPrivateLoadCRXFunction::StartCrxInstall(
++    const base::FilePath& crx_path,
++    const base::FilePath& scratch_dir) {
++  content::WebContents* web_contents = GetSenderWebContents();
++  if (!web_contents) {
++    DeleteScratchDir(scratch_dir);
++    Finish(Error(kCouldNotFindWebContentsError));
++    return;
++  }
++
++  // Prompt rather than installing silently: a silent install grants no
++  // permissions, so the extension lands disabled for a permissions increase
++  // and the user has to go and enable it by hand. This is also what a .crx
++  // downloaded from a website does.
++  scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
++      browser_context(), std::make_unique<ExtensionInstallPrompt>(web_contents)));
++  installer->set_error_on_unsupported_requirements(true);
++  installer->AddInstallerCallback(
++      base::BindOnce(&DeveloperPrivateLoadCRXFunction::OnCrxInstallComplete,
++                     this, scratch_dir));
++  installer->InstallCrx(crx_path);
++}
++
++void DeveloperPrivateLoadCRXFunction::OnCrxInstallComplete(
++    const base::FilePath& scratch_dir,
++    const std::optional<CrxInstallError>& error) {
++  // Drop our copy of the .crx whether or not the install worked.
++  DeleteScratchDir(scratch_dir);
++
++  if (error) {
++    Finish(Error(base::UTF16ToUTF8(error->message())));
++    return;
++  }
++  Finish(NoArguments());
+ }
+ 
+ void DeveloperPrivateLoadCRXFunction::OnLoadComplete(
+diff --git a/chrome/browser/extensions/api/developer_private/developer_private_functions.h b/chrome/browser/extensions/api/developer_private/developer_private_functions.h
+index 2c55da87f88b1..e3c86fa757256 100644
+--- a/chrome/browser/extensions/api/developer_private/developer_private_functions.h
++++ b/chrome/browser/extensions/api/developer_private/developer_private_functions.h
+@@ -17,6 +17,7 @@
+ #include "extensions/browser/extension_creator.h"
+ #include "extensions/browser/extension_function.h"
+ #include "extensions/browser/extension_registry_observer.h"
++#include "extensions/browser/install/crx_install_error.h"
+ #include "extensions/browser/load_error_reporter.h"
+ #include "extensions/buildflags/buildflags.h"
+ #include "extensions/common/extension.h"
+@@ -845,6 +846,22 @@ class DeveloperPrivateLoadCRXFunction
+   // Starts loading the given `file_path`.
+   void StartFileLoad(const base::FilePath file_path);
+ 
++#if BUILDFLAG(IS_ANDROID)
++  // Called once the picked .crx has been copied into app-private storage.
++  // `crx_path` is nullopt if the copy failed.
++  void OnCrxCopied(std::optional<base::FilePath> crx_path);
++#endif  // BUILDFLAG(IS_ANDROID)
++
++  // Hands `crx_path` to CrxInstaller. `scratch_dir`, when not empty, is a
++  // temporary directory holding our own copy of the .crx, and is deleted once
++  // the install has finished with it.
++  void StartCrxInstall(const base::FilePath& crx_path,
++                       const base::FilePath& scratch_dir);
++
++  // Called when CrxInstaller has finished, successfully or not.
++  void OnCrxInstallComplete(const base::FilePath& scratch_dir,
++                            const std::optional<CrxInstallError>& error);
++
+   // Called when `file_path` load is completed
+   void OnLoadComplete(const Extension* extension,
+                       const base::FilePath& file_path,

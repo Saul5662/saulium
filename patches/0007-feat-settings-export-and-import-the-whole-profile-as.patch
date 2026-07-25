@@ -1,8 +1,8 @@
 From 9a983542fa2028823d8c4db0d12193d92398e52f Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:51:21 +0100
-Subject: [PATCH 7/8] feat(settings): export and import the whole profile as a
- zip
+Subject: [PATCH 07/12] feat(settings): export and import the whole profile as
+ a zip
 
 Google sync is unavailable to third-party Chromium builds, so there was no way
 to move a profile between devices or take a backup. Settings > Back up profile

@@ -1,7 +1,7 @@
 From ced63fa4983a47297747227f9c953a4370dd3cb8 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:25 +0100
-Subject: [PATCH 4/8] feat(extensions): implement the tabs zoom APIs and
+Subject: [PATCH 04/12] feat(extensions): implement the tabs zoom APIs and
  onHighlighted on Android
 
 chrome.tabs.getZoom/setZoom/getZoomSettings/setZoomSettings and the

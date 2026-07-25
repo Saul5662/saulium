@@ -1,0 +1,38 @@
+From 65334d5e7c13d072f6a7a18d1dc8990c86d56fea Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 26 Jul 2026 00:13:28 +0100
+Subject: [PATCH 09/12] fix(extensions): set is_child_account before
+ in_developer_mode reads it
+
+CreateProfileInfo() computed in_developer_mode from !info.is_child_account, but
+is_child_account was only assigned two lines later. It therefore always read the
+default false, so developer mode was never suppressed for a child account even
+when supervised user extension permissions were enabled.
+
+Assign it first. Upstream bug, noticed while working on the .crx install path.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ .../api/developer_private/profile_info_generator.cc         | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+diff --git a/chrome/browser/extensions/api/developer_private/profile_info_generator.cc b/chrome/browser/extensions/api/developer_private/profile_info_generator.cc
+index 6db06e85faf7b..391353a62cf9d 100644
+--- a/chrome/browser/extensions/api/developer_private/profile_info_generator.cc
++++ b/chrome/browser/extensions/api/developer_private/profile_info_generator.cc
+@@ -30,11 +30,13 @@ developer::ProfileInfo CreateProfileInfo(Profile* profile) {
+   info.is_incognito_available = IncognitoModePrefs::GetAvailability(prefs) !=
+                                 policy::IncognitoModeAvailability::kDisabled;
+   info.is_developer_mode_controlled_by_policy = pref->IsManaged();
+-  info.in_developer_mode = !info.is_child_account &&
+-                           prefs->GetBoolean(prefs::kExtensionsUIDeveloperMode);
+ 
++  // Set before `in_developer_mode`, which reads it.
+   info.is_child_account =
+       supervised_user::AreExtensionsPermissionsEnabled(profile);
++
++  info.in_developer_mode = !info.is_child_account &&
++                           prefs->GetBoolean(prefs::kExtensionsUIDeveloperMode);
+   info.can_load_unpacked =
+       ExtensionManagementFactory::GetForBrowserContext(profile)
+           ->HasAllowlistedExtension();

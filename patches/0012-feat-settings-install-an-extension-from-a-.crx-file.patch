@@ -1,0 +1,434 @@
+From 4b2859ab3794f2261096362d53793c3539ea854a Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 26 Jul 2026 00:36:35 +0100
+Subject: [PATCH 12/12] feat(settings): install an extension from a .crx file
+
+The web store is not available to this build, and the only other way in is the
+"load .crx" button on chrome://extensions, which appears after turning on
+developer mode. Settings > Install extension now does the same thing without
+asking a normal user to enable developer mode, and without adb.
+
+Picking the file uses ACTION_OPEN_DOCUMENT with type */* rather than a filter.
+Android resolves .crx to a generic type, so filtering by mime type hides the
+files this page exists to offer. It also avoids Chrome's SelectFileDialog, which
+asks for camera and microphone permissions when it has no accept types to go on.
+
+The picker returns a content:// document URI that CrxInstaller cannot open, so
+the bridge copies the file into a scratch directory under app-private storage on
+a blocking thread, installs from the copy, and deletes the copy afterwards
+whether or not the install worked.
+
+The install prompts, as it does for a .crx from a website: installing silently
+grants no permissions, which leaves the extension disabled for a permissions
+increase and the user hunting for the toggle. Settings has no tab of its own, so
+the prompt is hosted by the active tab, found the same way
+download_crx_util::CreateExtensionInstallPrompt() finds one. Nothing happens if
+no tab is open; a toast says where the confirmation went, since it appears
+behind the settings screen.
+
+Verified on device: pick a .crx from settings, confirm in the browser, extension
+installs enabled with disable_reasons = [] and granted_permissions populated,
+and no scratch directory left behind.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ chrome/android/chrome_java_resources.gni      |   1 +
+ chrome/android/chrome_java_sources.gni        |   1 +
+ .../res/xml/install_extension_preferences.xml |  27 ++++
+ .../android/java/res/xml/main_preferences.xml |   5 +
+ .../settings/InstallExtensionSettings.java    |  97 ++++++++++++++
+ chrome/browser/ui/BUILD.gn                    |   1 +
+ chrome/browser/ui/android/extensions/BUILD.gn |   2 +
+ .../extension_install_from_file_bridge.cc     | 125 ++++++++++++++++++
+ .../ExtensionInstallFromFileBridge.java       |  40 ++++++
+ 9 files changed, 299 insertions(+)
+ create mode 100644 chrome/android/java/res/xml/install_extension_preferences.xml
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java
+ create mode 100644 chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
+ create mode 100644 chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java
+
+diff --git a/chrome/android/chrome_java_resources.gni b/chrome/android/chrome_java_resources.gni
+index e9d7d462d58e0..d0c3d83141e20 100644
+--- a/chrome/android/chrome_java_resources.gni
++++ b/chrome/android/chrome_java_resources.gni
+@@ -642,6 +642,7 @@ chrome_java_resources = [
+   "java/res/xml/clear_browsing_data_preferences.xml",
+   "java/res/xml/contextual_search_preferences.xml",
+   "java/res/xml/developer_preferences.xml",
++  "java/res/xml/install_extension_preferences.xml",
+   "java/res/xml/profile_backup_preferences.xml",
+   "java/res/xml/do_not_track_preferences.xml",
+   "java/res/xml/google_services_preferences.xml",
+diff --git a/chrome/android/chrome_java_sources.gni b/chrome/android/chrome_java_sources.gni
+index 79c956068c648..2d8b0b2d9e2d1 100644
+--- a/chrome/android/chrome_java_sources.gni
++++ b/chrome/android/chrome_java_sources.gni
+@@ -1026,6 +1026,7 @@ chrome_java_sources = [
+   "java/src/org/chromium/chrome/browser/services/gcm/GCMBackgroundServiceImpl.java",
+   "java/src/org/chromium/chrome/browser/services/gcm/GCMNativeBackgroundTask.java",
+   "java/src/org/chromium/chrome/browser/services/gcm/GcmUma.java",
++  "java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java",
+   "java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java",
+   "java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
+ 
+diff --git a/chrome/android/java/res/xml/install_extension_preferences.xml b/chrome/android/java/res/xml/install_extension_preferences.xml
+new file mode 100644
+index 0000000000000..a57221757ff9b
+--- /dev/null
++++ b/chrome/android/java/res/xml/install_extension_preferences.xml
+@@ -0,0 +1,27 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++Copyright 2026 The Ultimatum Authors
++Use of this source code is governed by a BSD-style license that can be
++found in the LICENSE file.
++-->
++
++<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
++    xmlns:app="http://schemas.android.com/apk/res-auto"
++    android:orderingFromXml="true">
++
++    <Preference
++        android:key="install_extension_from_file"
++        android:title="Install from file"
++        android:summary="Pick a .crx extension file to install. You will be asked to confirm what it is allowed to do."
++        app:allowDividerAbove="false" />
++
++    <org.chromium.components.browser_ui.settings.TextMessagePreference
++        android:layout_width="match_parent"
++        android:layout_height="wrap_content"
++        android:enabled="false"
++        android:key="install_extension_hint"
++        android:title="The confirmation appears over the browser, so keep a tab open. Extensions installed this way are not checked by any store, so only install files you trust."
++        app:allowDividerAbove="true"
++        app:allowDividerBelow="false" />
++
++</PreferenceScreen>
+diff --git a/chrome/android/java/res/xml/main_preferences.xml b/chrome/android/java/res/xml/main_preferences.xml
+index 2eb35649b5a0c..b9c725f1c6a87 100644
+--- a/chrome/android/java/res/xml/main_preferences.xml
++++ b/chrome/android/java/res/xml/main_preferences.xml
+@@ -146,6 +146,11 @@ found in the LICENSE file.
+         android:key="downloads"
+         android:order="28"
+         android:title="@string/menu_downloads"/>
++    <Preference
++        android:fragment="org.chromium.chrome.browser.settings.InstallExtensionSettings"
++        android:key="install_extension"
++        android:order="28"
++        android:title="Install extension"/>
+     <Preference
+         android:fragment="org.chromium.chrome.browser.settings.ProfileBackupSettings"
+         android:key="profile_backup"
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java
+new file mode 100644
+index 0000000000000..253723f0e63fc
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java
+@@ -0,0 +1,97 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.settings;
++
++import android.app.Activity;
++import android.content.Intent;
++import android.net.Uri;
++import android.os.Bundle;
++
++import androidx.preference.Preference;
++
++import org.chromium.base.supplier.MonotonicObservableSupplier;
++import org.chromium.base.supplier.NonNullObservableSupplier;
++import org.chromium.base.supplier.ObservableSuppliers;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++import org.chromium.chrome.R;
++import org.chromium.chrome.browser.ui.extensions.ExtensionInstallFromFileBridge;
++import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
++import org.chromium.components.browser_ui.settings.SettingsUtils;
++import org.chromium.ui.widget.Toast;
++
++/**
++ * Installs an extension from a .crx file the user picks.
++ *
++ * The web store is not available to this build, and chrome://extensions only offers a .crx button
++ * after developer mode is turned on, which is not something to ask a normal user to do. This is the
++ * same install path, reachable from settings.
++ */
++@NullMarked
++public class InstallExtensionSettings extends ChromeBaseSettingsFragment
++        implements EmbeddableSettingsPage {
++    private static final String PREF_INSTALL = "install_extension_from_file";
++
++    private static final int REQUEST_PICK_CRX = 3003;
++
++    // Non-translated strings, matching the convention the other pages this fork
++    // adds already use.
++    private static final String MSG_TITLE = "Install extension";
++
++    private final NonNullObservableSupplier<String> mPageTitle =
++            ObservableSuppliers.createNonNull(MSG_TITLE);
++
++    @Override
++    public void onCreatePreferences(@Nullable Bundle savedInstanceState, @Nullable String rootKey) {
++        SettingsUtils.addPreferencesFromResource(this, R.xml.install_extension_preferences);
++
++        Preference install = findPreference(PREF_INSTALL);
++        if (install != null) {
++            install.setOnPreferenceClickListener(
++                    pref -> {
++                        startPick();
++                        return true;
++                    });
++        }
++    }
++
++    @Override
++    public MonotonicObservableSupplier<String> getPageTitle() {
++        return mPageTitle;
++    }
++
++    @Override
++    public @AnimationType int getAnimationType() {
++        return AnimationType.PROPERTY;
++    }
++
++    private void startPick() {
++        Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
++        intent.addCategory(Intent.CATEGORY_OPENABLE);
++        // Deliberately unfiltered: Android resolves .crx to a generic type, so
++        // asking for a specific one hides the very files we want to offer.
++        intent.setType("*/*");
++        startActivityForResult(intent, REQUEST_PICK_CRX);
++    }
++
++    @Override
++    public void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
++        super.onActivityResult(requestCode, resultCode, data);
++        if (requestCode != REQUEST_PICK_CRX) return;
++        if (resultCode != Activity.RESULT_OK || data == null || data.getData() == null) return;
++
++        Uri uri = data.getData();
++        ExtensionInstallFromFileBridge.installFromContentUri(getProfile(), uri.toString());
++
++        // The confirmation is shown over the active tab, which is behind
++        // settings, so say where it went rather than looking like nothing
++        // happened.
++        Toast.makeText(
++                        getActivity(),
++                        "Confirm the install in the browser window",
++                        Toast.LENGTH_LONG)
++                .show();
++    }
++}
+diff --git a/chrome/browser/ui/BUILD.gn b/chrome/browser/ui/BUILD.gn
+index 8f6de690e98be..e913a9306e739 100644
+--- a/chrome/browser/ui/BUILD.gn
++++ b/chrome/browser/ui/BUILD.gn
+@@ -1052,6 +1052,7 @@ static_library("ui") {
+         "android/extensions/extension_developer_private_bridge.h",
+         "android/extensions/extension_install_dialog_view_android.cc",
+         "android/extensions/extension_install_dialog_view_android.h",
++        "android/extensions/extension_install_from_file_bridge.cc",
+         "android/extensions/extension_keybinding_registry_android.cc",
+         "android/extensions/extension_keybinding_registry_android.h",
+         "android/extensions/extension_util_bridge.cc",
+diff --git a/chrome/browser/ui/android/extensions/BUILD.gn b/chrome/browser/ui/android/extensions/BUILD.gn
+index 8e8f38c1a8314..0c02abdab6dcf 100644
+--- a/chrome/browser/ui/android/extensions/BUILD.gn
++++ b/chrome/browser/ui/android/extensions/BUILD.gn
+@@ -48,6 +48,7 @@ android_library("java") {
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionActionsBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionDeveloperPrivateBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallDialogBridge.java",
++      "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionUiBackendImpl.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionUtilBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuBridge.java",
+@@ -75,6 +76,7 @@ if (enable_extensions_core) {
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionActionsBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionDeveloperPrivateBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallDialogBridge.java",
++      "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionUtilBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuBridge.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuTypes.java",
+diff --git a/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc b/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
+new file mode 100644
+index 0000000000000..bca9142ab17ec
+--- /dev/null
++++ b/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
+@@ -0,0 +1,125 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++#include <memory>
++#include <optional>
++#include <utility>
++
++#include "base/android/jni_string.h"
++#include "base/files/file_path.h"
++#include "base/files/file_util.h"
++#include "base/functional/bind.h"
++#include "base/memory/weak_ptr.h"
++#include "base/task/thread_pool.h"
++#include "chrome/browser/extensions/extension_install_prompt.h"
++#include "chrome/browser/profiles/profile.h"
++#include "chrome/browser/ui/android/tab_model/tab_model.h"
++#include "chrome/browser/ui/android/tab_model/tab_model_list.h"
++#include "content/public/browser/web_contents.h"
++#include "extensions/browser/crx_installer.h"
++#include "extensions/browser/install/crx_install_error.h"
++
++// Must come after all headers that specialize FromJniType() / ToJniType().
++#include "chrome/browser/ui/android/extensions/jni_headers/ExtensionInstallFromFileBridge_jni.h"
++
++namespace extensions {
++
++namespace {
++
++// The storage picker returns a content:// document URI, which CrxInstaller
++// cannot open: it needs a file it can read by path. Copy the .crx into a
++// scratch directory under app-private storage and install from the copy.
++// Returns nullopt if the source could not be read. Runs on a blocking thread.
++std::optional<base::FilePath> CopyCrxToPrivateStorage(
++    const base::FilePath& source) {
++  base::FilePath scratch_dir;
++  if (!base::CreateNewTempDirectory(FILE_PATH_LITERAL("crx_install"),
++                                    &scratch_dir)) {
++    return std::nullopt;
++  }
++
++  // Keep the .crx extension: the unpacker keys some of its handling off it.
++  const base::FilePath destination =
++      scratch_dir.Append(FILE_PATH_LITERAL("extension.crx"));
++  if (!base::CopyFile(source, destination)) {
++    base::DeletePathRecursively(scratch_dir);
++    return std::nullopt;
++  }
++  return destination;
++}
++
++void DeleteScratchDir(const base::FilePath& scratch_dir) {
++  if (scratch_dir.empty()) {
++    return;
++  }
++  base::ThreadPool::PostTask(
++      FROM_HERE, {base::MayBlock(), base::TaskShutdownBehavior::BLOCK_SHUTDOWN},
++      base::GetDeletePathRecursivelyCallback(scratch_dir));
++}
++
++void OnInstallComplete(const base::FilePath& scratch_dir,
++                       const std::optional<CrxInstallError>& error) {
++  // Drop our copy of the .crx whether or not the install worked. The user
++  // already sees the outcome: either the extension appears, or CrxInstaller
++  // reports the failure through its own UI.
++  DeleteScratchDir(scratch_dir);
++}
++
++void InstallCopiedCrx(base::WeakPtr<content::WebContents> web_contents,
++                      std::optional<base::FilePath> crx_path) {
++  if (!crx_path) {
++    return;
++  }
++  // The prompt is shown over a tab, so without one there is nothing to ask in
++  // and the installer would wait forever for an answer.
++  if (!web_contents) {
++    DeleteScratchDir(crx_path->DirName());
++    return;
++  }
++
++  // Prompt rather than installing silently: a silent install grants no
++  // permissions, so the extension would arrive disabled for a permissions
++  // increase and the user would have to go and enable it by hand.
++  scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
++      web_contents->GetBrowserContext(),
++      std::make_unique<ExtensionInstallPrompt>(web_contents.get())));
++  installer->set_error_on_unsupported_requirements(true);
++  installer->AddInstallerCallback(
++      base::BindOnce(&OnInstallComplete, crx_path->DirName()));
++  installer->InstallCrx(*crx_path);
++}
++
++}  // namespace
++
++static void JNI_ExtensionInstallFromFileBridge_InstallFromContentUri(
++    JNIEnv* env,
++    Profile* profile,
++    const std::string& content_uri) {
++  if (content_uri.empty()) {
++    return;
++  }
++
++  // Settings runs in its own activity with no tab of its own, so borrow the
++  // active tab to host the confirmation prompt. This mirrors what a .crx
++  // downloaded from a website does.
++  content::WebContents* web_contents = nullptr;
++  for (TabModel* model : TabModelList::models()) {
++    if (model->IsActiveModel()) {
++      web_contents = model->GetActiveWebContents();
++      break;
++    }
++  }
++  if (!web_contents) {
++    return;
++  }
++
++  base::ThreadPool::PostTaskAndReplyWithResult(
++      FROM_HERE, {base::MayBlock(), base::TaskPriority::USER_VISIBLE},
++      base::BindOnce(&CopyCrxToPrivateStorage, base::FilePath(content_uri)),
++      base::BindOnce(&InstallCopiedCrx, web_contents->GetWeakPtr()));
++}
++
++}  // namespace extensions
++
++DEFINE_JNI(ExtensionInstallFromFileBridge)
+diff --git a/chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java b/chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java
+new file mode 100644
+index 0000000000000..1853c0aae228b
+--- /dev/null
++++ b/chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java
+@@ -0,0 +1,40 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.ui.extensions;
++
++import org.jni_zero.JNINamespace;
++import org.jni_zero.JniType;
++import org.jni_zero.NativeMethods;
++
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.chrome.browser.profiles.Profile;
++
++/** A JNI bridge for installing an extension from a .crx file the user picked. */
++@NullMarked
++@JNINamespace("extensions")
++public class ExtensionInstallFromFileBridge {
++    private ExtensionInstallFromFileBridge() {
++        assert false;
++    }
++
++    /**
++     * Installs the extension in the given .crx file, asking the user to confirm first.
++     *
++     * <p>The confirmation is shown over the active tab, so a tab has to be open. Nothing happens if
++     * the file cannot be read or holds no valid extension; CrxInstaller reports those itself.
++     *
++     * @param profile the profile to install into.
++     * @param contentUri a content:// URI for a .crx file, as returned by the storage picker.
++     */
++    public static void installFromContentUri(Profile profile, String contentUri) {
++        ExtensionInstallFromFileBridgeJni.get().installFromContentUri(profile, contentUri);
++    }
++
++    @NativeMethods
++    interface Natives {
++        void installFromContentUri(
++                @JniType("Profile*") Profile profile, @JniType("std::string") String contentUri);
++    }
++}

@@ -1,8 +1,8 @@
 From d0bebba8b17545f121520a6be941c4ce991089e2 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:12:46 +0100
-Subject: [PATCH 2/8] build(extensions): build the window controller bridge on
- Android
+Subject: [PATCH 02/12] build(extensions): build the window controller bridge
+ on Android
 
 The real ExtensionWindowControllerBridge was gated on is_desktop_android, so
 an Android build with desktop extensions enabled linked the stub factory

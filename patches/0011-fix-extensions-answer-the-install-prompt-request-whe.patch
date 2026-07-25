@@ -1,0 +1,66 @@
+From 112d25f2c94527e1de1a104f2a7ab82e909b3b6d Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 26 Jul 2026 00:36:34 +0100
+Subject: [PATCH 11/12] fix(extensions): answer the install prompt request when
+ there is no tab
+
+ShowExtensionInstallDialogAndroid() returned early whenever it could not find
+WebContents to parent the dialog to, and dropped done_callback on the way out.
+The caller is normally a CrxInstaller, which then waits forever for an answer
+that can never arrive: the install neither succeeds nor fails, and a download
+driving it never reaches a terminal state.
+
+Fall back to ExtensionInstallPromptShowParams::GetParentWindow(), which is a
+ui::WindowAndroid on Android, so a surface that owns no tab can supply a window
+instead of WebContents. When there is genuinely nothing to show the prompt over,
+run done_callback with Result::ABORTED rather than dropping it.
+
+HONEST STATUS: this is a latent hang, not the cause of "installing a .crx from a
+website only works after a restart". That behaviour is simpler and was measured
+separately: the prompt is tab-modal, so one raised while the downloads UI is in
+front waits until a tab is foreground again. Pressing Back out of the downloads
+UI makes it appear immediately, no restart involved. The dropped callback is
+reachable when there is no tab at all, which was not the case in that test.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ .../extension_install_dialog_view_android.cc  | 23 ++++++++++++++-----
+ 1 file changed, 17 insertions(+), 6 deletions(-)
+
+diff --git a/chrome/browser/ui/android/extensions/extension_install_dialog_view_android.cc b/chrome/browser/ui/android/extensions/extension_install_dialog_view_android.cc
+index 53d194a64134e..2ac0e217e374b 100644
+--- a/chrome/browser/ui/android/extensions/extension_install_dialog_view_android.cc
++++ b/chrome/browser/ui/android/extensions/extension_install_dialog_view_android.cc
+@@ -33,15 +33,26 @@ void ShowExtensionInstallDialogAndroid(
+     std::unique_ptr<ExtensionInstallPromptShowParams> show_params,
+     ExtensionInstallPrompt::DoneCallback done_callback,
+     std::unique_ptr<ExtensionInstallPrompt::Prompt> prompt) {
+-  content::WebContents* web_contents = show_params->GetParentWebContents();
+-  if (!web_contents) {
+-    return;
++  ui::WindowAndroid* window_android = nullptr;
++  if (content::WebContents* web_contents =
++          show_params->GetParentWebContents()) {
++    ui::ViewAndroid* view_android = web_contents->GetNativeView();
++    DCHECK(view_android);
++    window_android = view_android->GetWindowAndroid();
++  } else {
++    // Surfaces that own no tab of their own -- settings, the downloads UI --
++    // supply a window instead of WebContents.
++    window_android = show_params->GetParentWindow();
+   }
+ 
+-  ui::ViewAndroid* view_android = web_contents->GetNativeView();
+-  DCHECK(view_android);
+-  ui::WindowAndroid* window_android = view_android->GetWindowAndroid();
+   if (!window_android) {
++    // Report that we could not ask rather than dropping `done_callback`. The
++    // caller is typically a CrxInstaller, which otherwise waits forever for an
++    // answer that can never arrive: the install never finishes and a download
++    // driving it stays in COMPLETING indefinitely.
++    std::move(done_callback).Run(
++        ExtensionInstallPrompt::DoneCallbackPayload(
++            extensions::ExtensionInstallPromptClient::Result::ABORTED));
+     return;
+   }
+ 

@@ -1,7 +1,7 @@
 From 1b665d56b4eb9b3c962937f519d9546b85db4ec5 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 23:31:14 +0100
-Subject: [PATCH 8/8] fix(extensions): recognise CRX downloads whose mime was
+Subject: [PATCH 08/12] fix(extensions): recognise CRX downloads whose mime was
  rewritten
 
 Android records a download served as application/x-chrome-extension with
