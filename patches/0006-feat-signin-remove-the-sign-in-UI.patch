@@ -1,7 +1,7 @@
 From 4454a519c690373c357e0c18043a4671e26f25ba Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:42 +0100
-Subject: [PATCH 6/6] feat(signin): remove the sign-in UI
+Subject: [PATCH 6/7] feat(signin): remove the sign-in UI
 
 Google withdrew account-based services from third-party Chromium builds on
 2021-03-15: the Chrome Sync API can no longer be enabled for new Cloud Console
