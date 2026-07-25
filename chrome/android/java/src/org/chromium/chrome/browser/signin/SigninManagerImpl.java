@@ -255,6 +255,26 @@ class SigninManagerImpl implements SigninManager, AccountsChangeObserver {
      */
     @Override
     public boolean isSigninSupported(boolean requireUpdatedPlayServices) {
+        // Signing in to a Google account is not possible in this build, so none of
+        // the sign-in UI should be offered.
+        //
+        // Google withdrew access to its account-based services for third-party
+        // Chromium builds on 2021-03-15: the Chrome Sync API can no longer be
+        // enabled for new Cloud Console projects, and minting access tokens
+        // requires both official API keys and an account allow-listed for
+        // Chromium testing. Every entry point therefore ends in a failure the user
+        // can do nothing about, so offering them is worse than hiding them.
+        //
+        // This is the single chokepoint for that decision: isSigninAllowed() below
+        // delegates here, and the settings row, the fullscreen sign-in flow and
+        // the sign-in promos all consult one of the two. Restore the body below to
+        // re-enable sign-in if a build ever ships with working credentials.
+        return false;
+    }
+
+    /** The upstream capability check, kept for when sign-in becomes possible again. */
+    @SuppressWarnings("unused")
+    private boolean isSigninSupportedByPlatform(boolean requireUpdatedPlayServices) {
         if (DeviceInfo.isRetailDemoMode()) {
             return false;
         }

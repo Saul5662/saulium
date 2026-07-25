@@ -292,6 +292,17 @@ public class GoogleServicesSettings extends ChromeBaseSettingsFragment
     }
 
     private static boolean shouldShowAllowSignIn(Profile profile) {
+        // Sign-in is not possible in this build (Google withdrew account-based
+        // services from third-party Chromium builds), so a switch controlling
+        // whether we may prompt for it has nothing to control. SigninManagerImpl
+        // .isSigninSupported() is the corresponding chokepoint for the UI itself.
+        if (!IdentityServicesProvider.get()
+                .getSigninManager(profile)
+                .isSigninSupported(/* requireUpdatedPlayServices= */ false)) {
+            return false;
+        }
+        // Supervised accounts require the user to be signed in and syncing, so the
+        // option to disallow sign-in is not offered to them either.
         return !profile.isChild();
     }
 
