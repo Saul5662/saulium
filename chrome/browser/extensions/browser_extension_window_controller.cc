@@ -18,6 +18,8 @@
 #include "chrome/browser/ui/browser_navigator_params.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/common/extensions/api/tabs.h"
+#include "ui/display/display.h"
+#include "ui/display/screen.h"
 #include "chrome/common/webui_url_constants.h"
 #include "components/sessions/core/session_id.h"
 #include "content/public/common/content_features.h"
@@ -218,9 +220,18 @@ base::DictValue BrowserExtensionWindowController::CreateWindowValueForExtension(
   }();
   dict.Set(kShowStateKey, window_state);
 
-  const gfx::Rect bounds = window()->IsMinimized()
-                               ? window()->GetRestoredBounds()
-                               : window()->GetBounds();
+  gfx::Rect bounds = window()->IsMinimized() ? window()->GetRestoredBounds()
+                                             : window()->GetBounds();
+#if BUILDFLAG(IS_ANDROID)
+  // A window created through chrome.windows.create() has not been laid out when
+  // this runs, so GetBounds() is empty and extensions saw a 0x0 window. Android
+  // windows fill the screen, so the display bounds describe this window.
+  if (bounds.IsEmpty()) {
+    if (display::Screen* screen = display::Screen::Get()) {
+      bounds = screen->GetPrimaryDisplay().bounds();
+    }
+  }
+#endif
   dict.Set(kLeftKey, bounds.x());
   dict.Set(kTopKey, bounds.y());
   dict.Set(kWidthKey, bounds.width());

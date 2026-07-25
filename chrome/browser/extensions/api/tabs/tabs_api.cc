@@ -825,6 +825,14 @@ ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
       if (!include_incognito_information() && model->IsOffTheRecord()) {
         continue;
       }
+      // A TabModel that was never registered with the session service has an
+      // invalid (non-positive) SessionID. CreateWindowValueForExtension() uses
+      // that id verbatim, and the windows.Window schema requires `id` >= 0, so
+      // reporting such a model makes the renderer-side response validator hit a
+      // NOTREACHED and kill the extension's process. Skip it instead.
+      if (!model->GetSessionId().is_valid()) {
+        continue;
+      }
       base::DictValue window = model->CreateWindowValueForExtension(
         extension(), populate_tab_behavior, source_context_type());
       window_list.Append(std::move(window));
@@ -1087,6 +1095,18 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
       std::move(create_params),
       base::BindOnce(
           &WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously, this));
+
+  // Bound the wait. Window creation only reports back when a new Android task
+  // registers itself; if the platform reuses the existing task instead, the
+  // callback never runs and the extension is left waiting on a promise that can
+  // never settle.
+  static constexpr base::TimeDelta kWindowCreationTimeout = base::Seconds(10);
+  content::GetUIThreadTaskRunner({})->PostDelayedTask(
+      FROM_HERE,
+      base::BindOnce(&WindowsCreateFunction::OnBrowserWindowCreationTimeout,
+                     this),
+      kWindowCreationTimeout);
+
   return RespondLater();
 #endif  // BUILDFLAG(IS_ANDROID)
 }
@@ -1094,9 +1114,24 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
 #if BUILDFLAG(IS_ANDROID)
 void WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously(
     BrowserWindowInterface* new_window) {
+  // The timeout may have already answered the caller.
+  if (window_creation_settled_) {
+    return;
+  }
+  window_creation_settled_ = true;
   ExtensionFunction::ResponseValue response =
       OnBrowserWindowCreated(new_window);
   Respond(std::move(response));
+}
+
+void WindowsCreateFunction::OnBrowserWindowCreationTimeout() {
+  if (window_creation_settled_) {
+    return;
+  }
+  window_creation_settled_ = true;
+  Respond(Error(
+      "Timed out waiting for the new window to be created. Android may have "
+      "reused the existing window instead of creating a new one."));
 }
 #endif
 
@@ -1877,7 +1912,10 @@ ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
       if (index >= tab_count)
         continue;
       from = index;
-      tab_count = index;
+      // Loop over exactly the one tab at `index`. This was `tab_count = index`,
+      // which made `from == tab_count` so the loop body never ran and
+      // tabs.query({index: N}) always returned an empty list.
+      tab_count = index + 1;
     }
     for (int i = from; i < tab_count; i++) {
       content::WebContents* web_contents = model->GetWebContentsAt(i);
@@ -2191,12 +2229,23 @@ ExtensionFunction::ResponseAction TabsCreateFunction::Run() {
         ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED);
     nav_params.has_user_gesture = true;
     contents->GetController().LoadURLWithParams(nav_params);
-    model->CreateTab(nullptr, std::move(contents), index_.value_or(TabModel::kInvalidIndex),
-                         TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND,
-                         /*should_pin=*/pinned_.value_or(false));
-    content::WebContents* new_contents = model->GetActiveWebContents(); // only while TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND
+    // Honour `active`: a foreground launch type always steals focus, so
+    // tabs.create({active:false}) used to activate the new tab anyway.
+    const bool make_active = active_.value_or(true);
+    // Keep the WebContents pointer from before the move. CreateTab() takes
+    // ownership but does not destroy it, so this stays valid and identifies
+    // exactly the tab we created. Relying on GetActiveWebContents() only works
+    // for a foreground launch, and matching on URL is outright wrong: several
+    // tabs commonly share a URL (about:blank), so it can return an older tab.
+    content::WebContents* new_contents = contents.get();
+    model->CreateTab(nullptr, std::move(contents),
+                     index_.value_or(TabModel::kInvalidIndex),
+                     make_active
+                         ? TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND
+                         : TabModel::TabLaunchType::FROM_LONGPRESS_BACKGROUND,
+                     /*should_pin=*/pinned_.value_or(false));
 
-    if (has_callback()) {
+    if (has_callback() && new_contents) {
       ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
           ExtensionTabUtil::GetScrubTabBehavior(extension(), source_context_type(),
                                                 new_contents);
@@ -2400,6 +2449,56 @@ ExtensionFunction::ResponseAction TabsDuplicateFunction::Run() {
   EXTENSION_FUNCTION_VALIDATE(params);
   int tab_id = params->tab_id;
 
+#if BUILDFLAG(IS_ANDROID)
+  // Android has no TabStripModel/TabListInterface, which the desktop path below
+  // requires. Duplicate by creating a tab in the same TabModel that loads the
+  // source tab's current URL, inserted immediately after it as desktop does.
+  for (TabModel* model : TabModelList::models()) {
+    if (!include_incognito_information() && model->IsOffTheRecord()) {
+      continue;
+    }
+    for (int i = 0; i < model->GetTabCount(); ++i) {
+      TabAndroid* tab = model->GetTabAt(i);
+      if (!tab) {
+        continue;
+      }
+      content::WebContents* source = tab->web_contents();
+      if (!source || ExtensionTabUtil::GetTabId(source) != tab_id) {
+        continue;
+      }
+
+      std::unique_ptr<content::WebContents> contents =
+          content::WebContents::Create(content::WebContents::CreateParams(
+              Profile::FromBrowserContext(browser_context())));
+      content::NavigationController::LoadURLParams nav_params(
+          source->GetLastCommittedURL());
+      nav_params.transition_type =
+          ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED);
+      nav_params.has_user_gesture = true;
+      contents->GetController().LoadURLWithParams(nav_params);
+      // Hold the pointer from before the move: CreateTab() takes ownership but
+      // keeps the WebContents alive, and this identifies the duplicate exactly
+      // rather than inferring it from which tab happens to be active.
+      content::WebContents* new_contents = contents.get();
+      model->CreateTab(tab, std::move(contents), i + 1,
+                       TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND,
+                       /*should_pin=*/false);
+      if (!has_callback() || !new_contents) {
+        return RespondNow(NoArguments());
+      }
+      ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
+          ExtensionTabUtil::GetScrubTabBehavior(
+              extension(), source_context_type(), new_contents);
+      return RespondNow(WithArguments(
+          ExtensionTabUtil::CreateTabObject(new_contents, scrub_tab_behavior,
+                                           extension())
+              .ToValue()));
+    }
+  }
+  return RespondNow(Error(tabs_constants::kCannotDuplicateTab,
+                          base::NumberToString(tab_id)));
+#else
+
   WindowController* window = nullptr;
   int tab_index = -1;
   std::string error;
@@ -2459,6 +2558,7 @@ ExtensionFunction::ResponseAction TabsDuplicateFunction::Run() {
       ArgumentList(tabs::Get::Results::Create(ExtensionTabUtil::CreateTabObject(
           new_contents, scrub_tab_behavior, extension(), new_tab_list,
           new_tab_index))));
+#endif  // BUILDFLAG(IS_ANDROID)
 }
 
 #if BUILDFLAG(IS_ANDROID)
@@ -2668,16 +2768,27 @@ ExtensionFunction::ResponseAction TabsUpdateFunction::Run() {
   for (TabModel* model : TabModelList::models()) {
     for (int i = 0; i < model->GetTabCount(); i++) {
       TabAndroid* tab = model->GetTabAt(i);
-      if (tab->GetTabId().id() == tab_id) {
+      // GetTabAt() can return null for tabs that are not currently inflated.
+      if (tab && tab->GetTabId().id() == tab_id) {
         tab_index = i;
         tab_list = model;
         contents = model->GetWebContentsAt(i);
         break;
       }
     }
+    if (tab_list) {
+      break;
+    }
   }
 
-  CHECK(tab_list);
+  // An extension can legitimately pass a tab id that no longer exists (a stale
+  // id from an earlier query, or simply a wrong one). That is an API error to be
+  // reported to the caller, not a browser invariant: CHECK()ing here let any
+  // extension abort the browser process with chrome.tabs.update(staleId, ...).
+  if (!tab_list || !contents) {
+    return RespondNow(Error(ErrorUtils::FormatErrorMessage(
+        ExtensionTabUtil::kTabNotFoundError, base::NumberToString(tab_id))));
+  }
 
   // Cache the original web contents.
   content::WebContents* original_contents = contents;
@@ -3383,15 +3494,24 @@ bool TabsRemoveFunction::RemoveTab(int tab_id, std::string* error) {
     int tabs_count = model->GetTabCount();
     for (int i = 0; i < tabs_count; i++) {
       TabAndroid* tab = model->GetTabAt(i);
-      // int regular_tab_id = ExtensionTabUtil::GetTabId(web_contents);
-      if (tab_id == tab->GetTabId().id()) {
+      // GetTabAt() returns null for tabs that are not currently inflated.
+      if (tab && tab_id == tab->GetTabId().id()) {
         content::WebContents* web_contents = tab->web_contents();
         contents = web_contents;
         break;
       }
     }
     if (contents) break;
-    // TODO else return error
+  }
+
+  // Without this, an unknown/stale tab id (or a matching tab that has no live
+  // WebContents) left `contents` null and execution fell through to
+  // contents->Close() below, crashing the browser process on a plain
+  // chrome::tabs.remove(staleId).
+  if (!contents) {
+    *error = ErrorUtils::FormatErrorMessage(ExtensionTabUtil::kTabNotFoundError,
+                                            base::NumberToString(tab_id));
+    return false;
   }
 #else
   WindowController* window = nullptr;
@@ -3942,6 +4062,20 @@ TabsDetectLanguageFunction::StartLanguageDetection(
   chrome_translate_client->GetTranslateDriver()->AddLanguageDetectionObserver(
       this);
   is_observing_ = true;
+
+  // Language detection does not always report a result on Android, and there is
+  // no other completion path here, so the extension's promise could stay
+  // unsettled forever. Bound the wait and resolve with the empty string, which
+  // is what the navigation/teardown paths already report when detection does
+  // not finish. RespondWithLanguage() ignores whichever call arrives second.
+  static constexpr base::TimeDelta kLanguageDetectionTimeout =
+      base::Seconds(10);
+  base::SingleThreadTaskRunner::GetCurrentDefault()->PostDelayedTask(
+      FROM_HERE,
+      base::BindOnce(&TabsDetectLanguageFunction::RespondWithLanguage, this,
+                     std::string()),
+      kLanguageDetectionTimeout);
+
   return RespondLater();
 }
 
@@ -3973,6 +4107,13 @@ void TabsDetectLanguageFunction::OnLanguageDetermined(
 
 void TabsDetectLanguageFunction::RespondWithLanguage(
     const std::string& language) {
+  // The fallback timer posted in StartLanguageDetection() races the real
+  // detection callback, so drop whichever arrives second.
+  if (responded_) {
+    return;
+  }
+  responded_ = true;
+
   // Stop observing.
   if (is_observing_) {
     ChromeTranslateClient::FromWebContents(web_contents())
@@ -4434,6 +4575,21 @@ ExtensionFunction::ResponseAction TabsSetZoomSettingsFunction::Run() {
     return RespondNow(Error(tabs_constants::kPerOriginOnlyInAutomaticError));
   }
 
+#if BUILDFLAG(IS_ANDROID)
+  // Only "automatic" mode is supported on Android. The other modes go through
+  // ZoomController::SetZoomMode(), which stores pending event data and relies on
+  // HostZoomMap::SetTemporaryZoomLevel() notifying back to consume it. That
+  // notification does not arrive on Android, so the pending data outlives the
+  // call and trips DCHECK(!event_data_) in
+  // components/zoom/zoom_controller.cc, taking the browser down. Refuse the
+  // unsupported modes instead of crashing; zoom levels themselves work fine.
+  if (params->zoom_settings.mode != tabs::ZoomSettingsMode::kAutomatic &&
+      params->zoom_settings.mode != tabs::ZoomSettingsMode::kNone) {
+    return RespondNow(
+        Error("Only the \"automatic\" zoom mode is supported on Android."));
+  }
+#endif
+
   // Determine the correct internal zoom mode to set |web_contents| to from the
   // user-specified |zoom_settings|.
   zoom::ZoomController::ZoomMode zoom_mode =
@@ -4528,9 +4684,18 @@ ExtensionFunction::ResponseAction TabsDiscardFunction::Run() {
     }
 
     TabListInterface* tab_list = TabListInterface::From(browser_window);
-    CHECK(tab_list);
+    // Android has no TabListInterface implementation that can discard, so this
+    // is null here. CHECK()ing would let an extension abort the browser with
+    // chrome.tabs.discard(); report it as an unsupported call instead.
+    ::tabs::TabInterface* tab_to_discard =
+        tab_list ? tab_list->GetTab(tab_index) : nullptr;
+    if (!tab_to_discard) {
+      return RespondNow(
+          Error(ErrorUtils::FormatErrorMessage(tabs_constants::kCannotDiscardTab,
+                                               base::NumberToString(tab_id))));
+    }
 
-    contents = tab_list->DiscardTab(tab_list->GetTab(tab_index)->GetHandle());
+    contents = tab_list->DiscardTab(tab_to_discard->GetHandle());
   } else {
     contents = resource_coordinator::DiscardLeastImportantTab(
         ::mojom::LifecycleUnitDiscardReason::EXTERNAL);

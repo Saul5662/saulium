@@ -111,9 +111,44 @@ TabModel::CreateWindowValueForExtension(
 
   dict.Set(kShowStateKey, kShowStateValueNormal);
 
-  TabAndroid* tab = GetTabAt(GetActiveIndex()); // may be 0?
-  if (tab) {
-    gfx::Rect bounds = tab->GetBounds();
+  // Prefer the active tab's bounds, but fall back to any tab that has usable
+  // ones. A freshly created window has no active tab yet (or one that has not
+  // been laid out), which is why windows.create() reported width/height of 0.
+  gfx::Rect bounds;
+  if (TabAndroid* active_tab = GetTabAt(GetActiveIndex())) {
+    bounds = active_tab->GetBounds();
+  }
+  if (bounds.IsEmpty()) {
+    for (int i = 0; i < GetTabCount(); ++i) {
+      TabAndroid* candidate = GetTabAt(i);
+      if (!candidate) {
+        continue;
+      }
+      gfx::Rect candidate_bounds = candidate->GetBounds();
+      if (!candidate_bounds.IsEmpty()) {
+        bounds = candidate_bounds;
+        break;
+      }
+    }
+  }
+  if (bounds.IsEmpty()) {
+    // Still nothing: a window created via chrome.windows.create() has no tab
+    // that has been laid out yet. Every window shares the screen on Android, so
+    // borrowing the bounds of any laid-out tab describes this one too, and beats
+    // reporting a 0x0 window to extensions.
+    for (TabModel* model : TabModelList::models()) {
+      for (int i = 0; i < model->GetTabCount() && bounds.IsEmpty(); ++i) {
+        TabAndroid* candidate = model->GetTabAt(i);
+        if (candidate && !candidate->GetBounds().IsEmpty()) {
+          bounds = candidate->GetBounds();
+        }
+      }
+      if (!bounds.IsEmpty()) {
+        break;
+      }
+    }
+  }
+  if (!bounds.IsEmpty()) {
     dict.Set(kLeftKey, bounds.x());
     dict.Set(kTopKey, bounds.y());
     dict.Set(kWidthKey, bounds.width());
@@ -132,11 +167,27 @@ base::ListValue TabModel::CreateTabList(
     extensions::mojom::ContextType context) {
   base::ListValue tab_list;
   for (int i = 0; i < GetTabCount(); ++i) {
-     auto* tab = GetTabAt(i);
-     auto* contents = tab->web_contents();
-     extensions::ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
-    extensions::ExtensionTabUtil::GetScrubTabBehavior(extension, context, contents);
-    tab_list.Append(extensions::ExtensionTabUtil::CreateTabObject(contents, scrub_tab_behavior, extension, this, i)
+    auto* tab = GetTabAt(i);
+    if (!tab) {
+      continue;
+    }
+    // On Android the tab model also holds tabs that have never been inflated,
+    // or that were discarded to save memory; web_contents() is null for those.
+    // Both GetScrubTabBehavior() and CreateTabObject() dereference it
+    // unconditionally, so passing null here crashes the browser process (see
+    // ExtensionTabUtil::GetScrubTabBehavior, which calls
+    // contents->GetLastCommittedURL()). Skip such tabs instead: they are
+    // omitted from the reported list, which is a lesser evil than taking down
+    // the browser whenever an extension calls windows.getAll({populate:true}).
+    auto* contents = tab->web_contents();
+    if (!contents) {
+      continue;
+    }
+    extensions::ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
+        extensions::ExtensionTabUtil::GetScrubTabBehavior(extension, context,
+                                                         contents);
+    tab_list.Append(extensions::ExtensionTabUtil::CreateTabObject(
+                        contents, scrub_tab_behavior, extension, this, i)
                         .ToValue());
   }
 
