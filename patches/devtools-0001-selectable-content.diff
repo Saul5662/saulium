@@ -1,0 +1,65 @@
+diff --git a/front_end/ui/legacy/inspectorCommon.css b/front_end/ui/legacy/inspectorCommon.css
+index 28291faf61..5f09ed2d22 100644
+--- a/front_end/ui/legacy/inspectorCommon.css
++++ b/front_end/ui/legacy/inspectorCommon.css
+@@ -29,7 +29,17 @@ body {
+   font-family: var(--default-font-family);
+   font-size: 12px;
+   tab-size: 4;
+-  user-select: none;
++  /*
++   * Upstream sets `user-select: none` here. That is workable with a keyboard,
++   * where Ctrl+C and the context menu copy the focused item, but on a touch
++   * device it makes DevTools almost impossible to get data out of: long-press
++   * never starts a selection, so there is nothing to copy.
++   *
++   * Default to selectable text and turn selection back off only on the
++   * surfaces where a drag means something other than "select" -- toolbars,
++   * splitters and tab headers -- see the rules at the end of this file.
++   */
++  user-select: text;
+   color: var(--sys-color-on-surface);
+   background: var(--sys-color-cdt-base-container);
+ }
+@@ -1298,3 +1308,41 @@ devtools-toolbar {
+     }
+   }
+ }
++
++/*
++ * Touch support: keep DevTools content selectable, but exclude the surfaces
++ * where a drag gesture already means something. Without these exclusions,
++ * dragging a splitter or swiping a toolbar starts a text selection instead.
++ *
++ * Panels that set `user-select: none` on their own content are overridden
++ * here rather than edited individually, so this stays one reviewable place.
++ */
++.toolbar,
++devtools-toolbar,
++.tabbed-pane-header,
++.tabbed-pane-header-tab,
++.widget > .resizer,
++.resizer,
++.data-grid-resizer,
++.sidebar-resizer,
++.flex-centered > .resizer {
++  user-select: none;
++}
++
++/* Content areas that must stay selectable even if a panel opts out. */
++.elements-tree-outline,
++.tree-outline,
++.tree-outline li,
++.console-message-wrapper,
++.console-message-text,
++.source-code,
++.cm-editor,
++.data-grid td,
++.network-log-grid td,
++.styles-section,
++.metrics,
++.object-value-string,
++.object-value-number,
++.monospace {
++  user-select: text;
++}

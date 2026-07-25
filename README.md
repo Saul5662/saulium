@@ -148,3 +148,32 @@ Two traps worth knowing, both of which silently invalidated earlier runs:
 | `identity.getAuthToken` | needs OAuth plumbing that cannot work (see sign-in above) |
 | `fontSettings.getFontList` | returns empty on Android |
 | Google sync | blocked by Google for third-party builds; a self-hosted server via `--sync-url` is the only route |
+
+## DevTools changes live in a submodule
+
+`third_party/devtools-frontend/src` is a **git submodule**, so DevTools edits
+cannot be part of the main patch series. `patches/devtools-*.diff` holds them
+separately; apply with:
+
+```bash
+cd ~/chromium/src/third_party/devtools-frontend/src
+git apply ~/saulium/patches/devtools-0001-selectable-content.diff
+```
+
+Publishing these properly means forking `devtools-frontend` too and recording
+the new submodule SHA in the parent — otherwise a fresh clone cannot resolve
+the pointer.
+
+### Status of the touch-selection change
+
+Verified in the built bundle (`user-select:text` is present in the minified
+`inspectorCommon.css.js`), but **on device long-press still does not select**
+in either the Elements tree or the Console. The CSS was one blocker and is a
+prerequisite; something else also suppresses touch selection — most likely
+DevTools' own pointer handling calling `preventDefault()` for tree and drag
+behaviour, plus panel styles inside shadow roots that these rules do not reach.
+
+The better product answer on a phone is probably to wire long-press to
+DevTools' existing context menu, which already offers "Copy element",
+"Copy outerHTML", "Copy styles" and so on, rather than chasing native text
+selection through a UI built for a mouse.
