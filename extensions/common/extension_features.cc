@@ -70,12 +70,24 @@ BASE_FEATURE(kExtensionLocalizationGuid, base::FEATURE_ENABLED_BY_DEFAULT);
 
 BASE_FEATURE(kExtensionIconVariants, base::FEATURE_DISABLED_BY_DEFAULT);
 
-BASE_FEATURE(kExtensionManifestV2Unsupported, base::FEATURE_ENABLED_BY_DEFAULT);
+// Manifest V2 stays supported in this build.
+//
+// Upstream these default to enabled, which drives
+// ManifestV2ExperimentManager's stage to kUnsupported and disables every MV2
+// extension. That deprecation exists because the Chrome Web Store has stopped
+// serving MV2 items; this browser sideloads extensions instead, so the reasoning
+// does not carry over and the only effect would be to break working extensions.
+//
+// Note that the commented-out max_manifest_version_ check in
+// extensions/common/features/simple_feature.cc is NOT what gates MV2 — these two
+// features are. Both must stay disabled for MV2 to load.
+BASE_FEATURE(kExtensionManifestV2Unsupported,
+             base::FEATURE_DISABLED_BY_DEFAULT);
 
 BASE_FEATURE(kExtensionManifestV2ExceptionList,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
-BASE_FEATURE(kExtensionManifestV2Disabled, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kExtensionManifestV2Disabled, base::FEATURE_DISABLED_BY_DEFAULT);
 
 BASE_FEATURE(kExtensionsBackgroundCompilation,
              base::FEATURE_DISABLED_BY_DEFAULT);
