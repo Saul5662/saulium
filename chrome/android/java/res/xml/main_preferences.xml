@@ -147,6 +147,11 @@ found in the LICENSE file.
         android:order="28"
         android:title="@string/menu_downloads"/>
     <Preference
+        android:fragment="org.chromium.chrome.browser.settings.ProfileBackupSettings"
+        android:key="profile_backup"
+        android:order="28"
+        android:title="Back up profile"/>
+    <Preference
         android:fragment="org.chromium.chrome.browser.tracing.settings.DeveloperSettings"
         android:key="developer"
         android:order="29"

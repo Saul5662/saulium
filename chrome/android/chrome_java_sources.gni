@@ -1026,6 +1026,7 @@ chrome_java_sources = [
   "java/src/org/chromium/chrome/browser/services/gcm/GCMBackgroundServiceImpl.java",
   "java/src/org/chromium/chrome/browser/services/gcm/GCMNativeBackgroundTask.java",
   "java/src/org/chromium/chrome/browser/services/gcm/GcmUma.java",
+  "java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java",
   "java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
 
   # LINT.IfChange(MainSettingsBuildRule)
