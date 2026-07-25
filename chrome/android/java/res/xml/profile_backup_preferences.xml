@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Ultimatum Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orderingFromXml="true">
+
+    <Preference
+        android:key="export_profile"
+        android:title="Export profile"
+        android:summary="Save tabs, bookmarks, history, cookies, settings and installed extensions to a .zip file."
+        app:allowDividerAbove="false" />
+
+    <Preference
+        android:key="import_profile"
+        android:title="Import profile"
+        android:summary="Replace everything in this browser with the contents of a previously exported .zip file." />
+
+    <org.chromium.components.browser_ui.settings.TextMessagePreference
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:enabled="false"
+        android:key="profile_backup_hint"
+        android:title="Importing replaces the current profile and cannot be undone. The browser restarts afterwards. Caches are not included in an export, so the file is much smaller than the profile on disk."
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false" />
+
+</PreferenceScreen>
