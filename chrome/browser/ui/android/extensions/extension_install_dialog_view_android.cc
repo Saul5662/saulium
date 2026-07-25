@@ -33,15 +33,26 @@ void ShowExtensionInstallDialogAndroid(
     std::unique_ptr<ExtensionInstallPromptShowParams> show_params,
     ExtensionInstallPrompt::DoneCallback done_callback,
     std::unique_ptr<ExtensionInstallPrompt::Prompt> prompt) {
-  content::WebContents* web_contents = show_params->GetParentWebContents();
-  if (!web_contents) {
-    return;
+  ui::WindowAndroid* window_android = nullptr;
+  if (content::WebContents* web_contents =
+          show_params->GetParentWebContents()) {
+    ui::ViewAndroid* view_android = web_contents->GetNativeView();
+    DCHECK(view_android);
+    window_android = view_android->GetWindowAndroid();
+  } else {
+    // Surfaces that own no tab of their own -- settings, the downloads UI --
+    // supply a window instead of WebContents.
+    window_android = show_params->GetParentWindow();
   }
 
-  ui::ViewAndroid* view_android = web_contents->GetNativeView();
-  DCHECK(view_android);
-  ui::WindowAndroid* window_android = view_android->GetWindowAndroid();
   if (!window_android) {
+    // Report that we could not ask rather than dropping `done_callback`. The
+    // caller is typically a CrxInstaller, which otherwise waits forever for an
+    // answer that can never arrive: the install never finishes and a download
+    // driving it stays in COMPLETING indefinitely.
+    std::move(done_callback).Run(
+        ExtensionInstallPrompt::DoneCallbackPayload(
+            extensions::ExtensionInstallPromptClient::Result::ABORTED));
     return;
   }
 
