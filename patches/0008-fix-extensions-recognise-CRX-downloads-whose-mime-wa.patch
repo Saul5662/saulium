@@ -1,0 +1,67 @@
+From 1b665d56b4eb9b3c962937f519d9546b85db4ec5 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sat, 25 Jul 2026 23:31:14 +0100
+Subject: [PATCH 8/8] fix(extensions): recognise CRX downloads whose mime was
+ rewritten
+
+Android records a download served as application/x-chrome-extension with
+mime_type "application/octet-stream"; only original_mime_type keeps what the
+server sent. IsExtensionDownload() checked GetMimeType() alone, so a .crx from
+a website was never recognised as an extension. Also accept the original mime
+type, and fall back to the .crx file extension.
+
+HONEST STATUS: necessary but not sufficient, and installing from a website
+still does not work. The Android download stack goes through
+InProgressDownloadManager, whose ShouldOpenDownload() unconditionally returns
+true (components/download/internal/common/in_progress_download_manager.cc:473)
+and never consults ChromeDownloadManagerDelegate -- so the CrxInstaller branch
+is unreachable on Android whatever the mime type says. A second problem waits
+behind it: the completed file lands at a content:// MediaStore URI, which
+CrxInstaller cannot read.
+
+The tractable route is a Settings entry that picks a .crx through the storage
+picker, copies it somewhere private and drives CrxInstaller directly, avoiding
+the download pipeline altogether.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ chrome/browser/download/download_crx_util.cc | 18 ++++++++++++++++--
+ 1 file changed, 16 insertions(+), 2 deletions(-)
+
+diff --git a/chrome/browser/download/download_crx_util.cc b/chrome/browser/download/download_crx_util.cc
+index 39edb40f5ed73..b9f7e34bb1649 100644
+--- a/chrome/browser/download/download_crx_util.cc
++++ b/chrome/browser/download/download_crx_util.cc
+@@ -14,6 +14,7 @@
+ #include "chrome/browser/extensions/extension_install_prompt.h"
+ #include "chrome/browser/extensions/extension_management.h"
+ #include "chrome/browser/extensions/webstore_installer.h"
++#include "extensions/common/constants.h"
+ #include "chrome/browser/profiles/profile.h"
+ #include "chrome/browser/tab_list/tab_list_interface.h"
+ #include "components/download/public/common/download_item.h"
+@@ -140,9 +141,22 @@ bool IsExtensionDownload(const DownloadItem& download_item) {
+       extensions::UserScript::IsURLUserScript(download_item.GetURL(),
+                                               download_item.GetMimeType())) {
+     return true;
+-  } else {
+-    return false;
+   }
++
++  // Android rewrites the mime type on the way to storage: a download served as
++  // application/x-chrome-extension is recorded with mime_type
++  // "application/octet-stream" while only original_mime_type keeps the value
++  // the server sent. Checking GetMimeType() alone therefore never recognised an
++  // extension download here, and installing from a website silently produced a
++  // file in Downloads instead.
++  if (download_item.GetOriginalMimeType() == extensions::Extension::kMimeType) {
++    return true;
++  }
++
++  // Fall back to the file name. Some servers send a generic content type for
++  // .crx files, and this matches what the desktop UI tells users to expect.
++  return download_item.GetTargetFilePath().MatchesExtension(
++      extensions::kExtensionFileExtension);
+ }
+ 
+ bool IsTrustedExtensionDownload(Profile* profile, const DownloadItem& item) {

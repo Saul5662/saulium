@@ -1,7 +1,7 @@
 From 2921b48faceeaed296dfa820a3e4563728dd74b1 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:41 +0100
-Subject: [PATCH 5/7] feat(extensions): keep Manifest V2 supported
+Subject: [PATCH 5/8] feat(extensions): keep Manifest V2 supported
 
 kExtensionManifestV2Unsupported and kExtensionManifestV2Disabled default to
 enabled upstream, which drives ManifestV2ExperimentManager to kUnsupported and
