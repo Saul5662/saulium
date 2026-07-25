@@ -30,6 +30,7 @@
 #include "extensions/browser/script_injection_tracker.h"
 #include "extensions/browser/shared_module_service.h"
 #include "extensions/browser/ui_util.h"
+#include "extensions/common/constants.h"
 #include "extensions/common/extension.h"
 #include "extensions/common/extension_id.h"
 #include "extensions/common/extension_set.h"
@@ -586,7 +587,21 @@ bool IsExtensionDownload(const download::DownloadItem& download_item) {
                                   download_item.GetMimeType())) {
     return true;
   }
-  return false;
+
+  // Android rewrites the mime type on the way to storage: a download served as
+  // application/x-chrome-extension is recorded with mime_type
+  // "application/octet-stream" while only original_mime_type keeps the value
+  // the server sent. Checking GetMimeType() alone therefore never recognised an
+  // extension download here, and installing from a website silently produced a
+  // file in Downloads instead.
+  if (download_item.GetOriginalMimeType() == Extension::kMimeType) {
+    return true;
+  }
+
+  // Fall back to the file name. Some servers send a generic content type for
+  // .crx files, and this matches what the desktop UI tells users to expect.
+  return download_item.GetTargetFilePath().MatchesExtension(
+      kExtensionFileExtension);
 }
 
 }  // namespace extensions::util
