@@ -70,6 +70,16 @@ class WindowsCreateFunction : public ExtensionFunction {
 
 #if BUILDFLAG(IS_ANDROID)
   void OnBrowserWindowCreatedAsynchronously(BrowserWindowInterface* new_window);
+
+  // Responds with an error if window creation never reports back. Android only
+  // invokes the creation callback once a new Android task registers itself, and
+  // when the platform reuses the existing task instead (common on phones, where
+  // a second ChromeTabbedActivity instance may not be created) nothing ever
+  // calls back, leaving the extension's promise unsettled forever.
+  void OnBrowserWindowCreationTimeout();
+
+  // Guards the race between the real callback and the timeout above.
+  bool window_creation_settled_ = false;
 #endif
 
   // Handles post-creation window initialization. `new_window` is the newly-

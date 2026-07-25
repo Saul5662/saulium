@@ -37,6 +37,8 @@
 #include "chrome/browser/ui/navigator/browser_navigator_params.h"
 #include "chrome/browser/web_applications/web_app_helpers.h"
 #include "components/sessions/core/session_id.h"
+#include "content/public/browser/browser_task_traits.h"
+#include "content/public/browser/browser_thread.h"
 #include "content/public/browser/navigation_handle.h"
 #include "extensions/common/extension.h"
 #include "extensions/common/mojom/api_permission_id.mojom-shared.h"
@@ -449,6 +451,9 @@ ExtensionFunction::ResponseAction WindowsGetCurrentFunction::Run() {
     if (!include_incognito_information() && model->IsOffTheRecord()) {
       continue;
     }
+    if (!model->GetSessionId().is_valid()) {
+      continue;
+    }
     if (model->IsActiveModel()) {
       base::DictValue window = model->CreateWindowValueForExtension(
           extension(), populate_tab_behavior, source_context_type());
@@ -494,6 +499,9 @@ ExtensionFunction::ResponseAction WindowsGetLastFocusedFunction::Run() {
   if (!filter || ((filter & normal) != 0)) {
     for (TabModel* model : TabModelList::models()) {
       if (!include_incognito_information() && model->IsOffTheRecord()) {
+        continue;
+      }
+      if (!model->GetSessionId().is_valid()) {
         continue;
       }
       if (model->IsActiveModel()) {
@@ -549,6 +557,14 @@ ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
   if (!filter || ((filter & normal) != 0)) {
     for (TabModel* model : TabModelList::models()) {
       if (!include_incognito_information() && model->IsOffTheRecord()) {
+        continue;
+      }
+      // A TabModel that was never registered with the session service has an
+      // invalid (non-positive) SessionID. CreateWindowValueForExtension() uses
+      // that id verbatim, and the windows.Window schema requires `id` >= 0, so
+      // reporting such a model makes the renderer-side response validator hit a
+      // NOTREACHED and kill the extension's process. Skip it instead.
+      if (!model->GetSessionId().is_valid()) {
         continue;
       }
       window_list.Append(model->CreateWindowValueForExtension(
@@ -787,6 +803,18 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
       std::move(create_params),
       base::BindOnce(
           &WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously, this));
+
+  // Bound the wait. Window creation only reports back when a new Android task
+  // registers itself; if the platform reuses the existing task instead, the
+  // callback never runs and the extension is left waiting on a promise that can
+  // never settle.
+  static constexpr base::TimeDelta kWindowCreationTimeout = base::Seconds(10);
+  content::GetUIThreadTaskRunner({})->PostDelayedTask(
+      FROM_HERE,
+      base::BindOnce(&WindowsCreateFunction::OnBrowserWindowCreationTimeout,
+                     this),
+      kWindowCreationTimeout);
+
   return RespondLater();
 #endif  // BUILDFLAG(IS_ANDROID)
 }
@@ -794,9 +822,24 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
 #if BUILDFLAG(IS_ANDROID)
 void WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously(
     BrowserWindowInterface* new_window) {
+  // The timeout may have already answered the caller.
+  if (window_creation_settled_) {
+    return;
+  }
+  window_creation_settled_ = true;
   ExtensionFunction::ResponseValue response =
       OnBrowserWindowCreated(new_window);
   Respond(std::move(response));
+}
+
+void WindowsCreateFunction::OnBrowserWindowCreationTimeout() {
+  if (window_creation_settled_) {
+    return;
+  }
+  window_creation_settled_ = true;
+  Respond(Error(
+      "Timed out waiting for the new window to be created. Android may have "
+      "reused the existing window instead of creating a new one."));
 }
 #endif
 

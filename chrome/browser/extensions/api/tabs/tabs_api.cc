@@ -12,6 +12,7 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/task/bind_post_task.h"
+#include "base/task/single_thread_task_runner.h"
 #include "base/task/thread_pool.h"
 #include "base/time/time.h"
 #include "base/types/expected.h"
@@ -773,7 +774,10 @@ ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
       if (index >= tab_count)
         continue;
       from = index;
-      tab_count = index;
+      // Loop over exactly the one tab at `index`. This was `tab_count = index`,
+      // which made `from == tab_count` so the loop body never ran and
+      // tabs.query({index: N}) always returned an empty list.
+      tab_count = index + 1;
     }
     for (int i = from; i < tab_count; i++) {
       content::WebContents* web_contents = model->GetWebContentsAt(i);
@@ -1129,12 +1133,23 @@ ExtensionFunction::ResponseAction TabsCreateFunction::Run() {
         ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED);
     nav_params.has_user_gesture = true;
     contents->GetController().LoadURLWithParams(nav_params);
-    model->CreateTab(nullptr, std::move(contents), index_.value_or(TabModel::kInvalidIndex),
-                         TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND,
-                         /*should_pin=*/pinned_.value_or(false));
-    content::WebContents* new_contents = model->GetActiveWebContents(); // only while TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND
+    // Honour `active`: a foreground launch type always steals focus, so
+    // tabs.create({active:false}) used to activate the new tab anyway.
+    const bool make_active = active_.value_or(true);
+    // Keep the WebContents pointer from before the move. CreateTab() takes
+    // ownership but does not destroy it, so this stays valid and identifies
+    // exactly the tab we created. Relying on GetActiveWebContents() only works
+    // for a foreground launch, and matching on URL is outright wrong: several
+    // tabs commonly share a URL (about:blank), so it can return an older tab.
+    content::WebContents* new_contents = contents.get();
+    model->CreateTab(nullptr, std::move(contents),
+                     index_.value_or(TabModel::kInvalidIndex),
+                     make_active
+                         ? TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND
+                         : TabModel::TabLaunchType::FROM_LONGPRESS_BACKGROUND,
+                     /*should_pin=*/pinned_.value_or(false));
 
-    if (has_callback()) {
+    if (has_callback() && new_contents) {
       ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
           ExtensionTabUtil::GetScrubTabBehavior(extension(), source_context_type(),
                                                 new_contents);
@@ -3118,6 +3133,20 @@ TabsDetectLanguageFunction::StartLanguageDetection(
   chrome_translate_client->GetTranslateDriver()->AddLanguageDetectionObserver(
       this);
   is_observing_ = true;
+
+  // Language detection does not always report a result on Android, and there is
+  // no other completion path here, so the extension's promise could stay
+  // unsettled forever. Bound the wait and resolve with the empty string, which
+  // is what the navigation/teardown paths already report when detection does
+  // not finish. RespondWithLanguage() ignores whichever call arrives second.
+  static constexpr base::TimeDelta kLanguageDetectionTimeout =
+      base::Seconds(10);
+  base::SingleThreadTaskRunner::GetCurrentDefault()->PostDelayedTask(
+      FROM_HERE,
+      base::BindOnce(&TabsDetectLanguageFunction::RespondWithLanguage, this,
+                     std::string()),
+      kLanguageDetectionTimeout);
+
   return RespondLater();
 }
 
@@ -3149,6 +3178,13 @@ void TabsDetectLanguageFunction::OnLanguageDetermined(
 
 void TabsDetectLanguageFunction::RespondWithLanguage(
     const std::string& language) {
+  // The fallback timer posted in StartLanguageDetection() races the real
+  // detection callback, so drop whichever arrives second.
+  if (responded_) {
+    return;
+  }
+  responded_ = true;
+
   // Stop observing.
   if (is_observing_) {
     ChromeTranslateClient::FromWebContents(web_contents())
@@ -3603,6 +3639,21 @@ ExtensionFunction::ResponseAction TabsSetZoomSettingsFunction::Run() {
     return RespondNow(Error(tabs_constants::kPerOriginOnlyInAutomaticError));
   }
 
+#if BUILDFLAG(IS_ANDROID)
+  // Only "automatic" mode is supported on Android. The other modes go through
+  // ZoomController::SetZoomMode(), which stores pending event data and relies on
+  // HostZoomMap::SetTemporaryZoomLevel() notifying back to consume it. That
+  // notification does not arrive on Android, so the pending data outlives the
+  // call and trips DCHECK(!event_data_) in
+  // components/zoom/zoom_controller.cc, taking the browser down. Refuse the
+  // unsupported modes instead of crashing; zoom levels themselves work fine.
+  if (params->zoom_settings.mode != tabs::ZoomSettingsMode::kAutomatic &&
+      params->zoom_settings.mode != tabs::ZoomSettingsMode::kNone) {
+    return RespondNow(
+        Error("Only the \"automatic\" zoom mode is supported on Android."));
+  }
+#endif
+
   // Determine the correct internal zoom mode to set |web_contents| to from the
   // user-specified |zoom_settings|.
   zoom::ZoomController::ZoomMode zoom_mode =
@@ -3696,9 +3747,18 @@ ExtensionFunction::ResponseAction TabsDiscardFunction::Run() {
     }
 
     TabListInterface* tab_list = TabListInterface::From(browser_window);
-    CHECK(tab_list);
+    // Android has no TabListInterface implementation that can discard, so this
+    // is null here. CHECK()ing would let an extension abort the browser with
+    // chrome.tabs.discard(); report it as an unsupported call instead.
+    ::tabs::TabInterface* tab_to_discard =
+        tab_list ? tab_list->GetTab(tab_index) : nullptr;
+    if (!tab_to_discard) {
+      return RespondNow(
+          Error(ErrorUtils::FormatErrorMessage(tabs_constants::kCannotDiscardTab,
+                                               base::NumberToString(tab_id))));
+    }
 
-    contents = tab_list->DiscardTab(tab_list->GetTab(tab_index)->GetHandle());
+    contents = tab_list->DiscardTab(tab_to_discard->GetHandle());
   } else {
     // Make sure we only discard tabs from profiles the extension is allowed to
     // access.

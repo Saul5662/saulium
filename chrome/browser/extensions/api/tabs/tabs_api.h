@@ -271,6 +271,11 @@ class TabsDetectLanguageFunction
   // ContentTranslateDriver, in which case the observers must be unregistered.
   bool is_observing_ = false;
 
+  // RespondWithLanguage() must be idempotent: a bounded fallback timer races
+  // with the real language-detection callback, and only one of them may respond
+  // and release the reference taken in StartLanguageDetection().
+  bool responded_ = false;
+
   DECLARE_EXTENSION_FUNCTION("tabs.detectLanguage", TABS_DETECTLANGUAGE)
 };
 
