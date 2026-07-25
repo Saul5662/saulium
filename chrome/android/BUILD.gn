@@ -8,6 +8,7 @@ import("//build/toolchain/gcc_toolchain.gni")
 import("//chrome/android/chrome_common_shared_library.gni")
 import("//chrome/android/modules/chrome_feature_module_tmpl.gni")
 import("//components/supervised_user/buildflags.gni")
+import("//extensions/buildflags/buildflags.gni")
 
 assert(!is_cronet_build)
 assert(enable_supervised_users)
@@ -972,7 +973,7 @@ if (_is_default_toolchain) {
       "//components/visited_url_ranking/internal:internal_java",
     ]
 
-    if (is_desktop_android) {
+    if (is_desktop_android || enable_desktop_android_extensions) {
       deps +=
           [ "//chrome/browser/ui/android/extensions/windowing/internal:java" ]
     } else {

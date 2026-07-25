@@ -703,7 +703,11 @@ static_library("ui") {
   }
 
   # Desktop-Android-only dependencies.
-  if (is_desktop_android) {
+  # Gated on the extensions flag rather than is_desktop_android so that Android
+  # builds which enable desktop extensions also get the real window controller
+  # bridge; without it WindowControllerList stays empty and the chrome.windows
+  # API cannot resolve any window.
+  if (is_desktop_android || enable_desktop_android_extensions) {
     deps += [ "//chrome/browser/ui/android/extensions/windowing/internal" ]
   }
 
