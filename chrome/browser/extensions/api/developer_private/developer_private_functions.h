@@ -17,6 +17,7 @@
 #include "extensions/browser/extension_creator.h"
 #include "extensions/browser/extension_function.h"
 #include "extensions/browser/extension_registry_observer.h"
+#include "extensions/browser/install/crx_install_error.h"
 #include "extensions/browser/load_error_reporter.h"
 #include "extensions/buildflags/buildflags.h"
 #include "extensions/common/extension.h"
@@ -844,6 +845,22 @@ class DeveloperPrivateLoadCRXFunction
 
   // Starts loading the given `file_path`.
   void StartFileLoad(const base::FilePath file_path);
+
+#if BUILDFLAG(IS_ANDROID)
+  // Called once the picked .crx has been copied into app-private storage.
+  // `crx_path` is nullopt if the copy failed.
+  void OnCrxCopied(std::optional<base::FilePath> crx_path);
+#endif  // BUILDFLAG(IS_ANDROID)
+
+  // Hands `crx_path` to CrxInstaller. `scratch_dir`, when not empty, is a
+  // temporary directory holding our own copy of the .crx, and is deleted once
+  // the install has finished with it.
+  void StartCrxInstall(const base::FilePath& crx_path,
+                       const base::FilePath& scratch_dir);
+
+  // Called when CrxInstaller has finished, successfully or not.
+  void OnCrxInstallComplete(const base::FilePath& scratch_dir,
+                            const std::optional<CrxInstallError>& error);
 
   // Called when `file_path` load is completed
   void OnLoadComplete(const Extension* extension,

@@ -30,6 +30,7 @@
 #include "chrome/browser/extensions/chrome_zipfile_installer.h"
 #include "chrome/browser/extensions/devtools_util.h"
 #include "chrome/browser/extensions/extension_commands_global_registry.h"
+#include "chrome/browser/extensions/extension_install_prompt.h"
 #include "chrome/browser/extensions/extension_management.h"
 #include "chrome/browser/extensions/extension_tab_util.h"
 #include "chrome/browser/extensions/extension_util.h"
@@ -79,6 +80,7 @@
 #include "ui/base/l10n/l10n_util.h"
 
 #if BUILDFLAG(IS_ANDROID)
+#include "base/functional/bind.h"
 #include "chrome/browser/ui/android/extensions/extension_developer_private_bridge.h"
 #include "chrome/common/extensions/api/developer_private.h"
 #include "extensions/browser/extension_function.h"
@@ -157,6 +159,41 @@ const char kCannotUpdateChildAccountProfileSettingsError[] =
     "Cannot change settings for a child account profile.";
 
 ui::FileInfo* g_drop_file_for_testing = nullptr;
+
+#if BUILDFLAG(IS_ANDROID)
+// The file picker hands back a content:// URI for the document the user chose.
+// CrxInstaller needs a file it can open by path, so copy the .crx into a
+// scratch directory under app-private storage and install from that instead.
+// Returns nullopt if the source could not be read. Runs on a blocking thread.
+std::optional<base::FilePath> CopyCrxToPrivateStorage(
+    const base::FilePath& source) {
+  base::FilePath scratch_dir;
+  if (!base::CreateNewTempDirectory(FILE_PATH_LITERAL("crx_install"),
+                                    &scratch_dir)) {
+    return std::nullopt;
+  }
+
+  // Keep the .crx extension: the unpacker keys some of its handling off it.
+  const base::FilePath destination =
+      scratch_dir.Append(FILE_PATH_LITERAL("extension.crx"));
+  if (!base::CopyFile(source, destination)) {
+    base::DeletePathRecursively(scratch_dir);
+    return std::nullopt;
+  }
+  return destination;
+}
+#endif  // BUILDFLAG(IS_ANDROID)
+
+// Removes a scratch directory holding our own copy of a .crx. No-op when
+// `scratch_dir` is empty, i.e. when installing a path we did not copy.
+void DeleteScratchDir(const base::FilePath& scratch_dir) {
+  if (scratch_dir.empty()) {
+    return;
+  }
+  base::ThreadPool::PostTask(
+      FROM_HERE, {base::MayBlock(), base::TaskShutdownBehavior::BLOCK_SHUTDOWN},
+      base::GetDeletePathRecursivelyCallback(scratch_dir));
+}
 
 std::string ReadFileToString(const base::FilePath& path) {
   std::string data;
@@ -546,17 +583,63 @@ void DeveloperPrivateLoadCRXFunction::FileSelectionCanceled() {
 
 void DeveloperPrivateLoadCRXFunction::StartFileLoad(
     const base::FilePath file_path) {
-  scoped_refptr<CrxInstaller> installer(
-      CrxInstaller::CreateSilent(browser_context()));
+#if BUILDFLAG(IS_ANDROID)
+  // `file_path` is a content:// URI that CrxInstaller cannot open, so install
+  // from a copy in app-private storage. Copying blocks, so it cannot run here.
+  base::ThreadPool::PostTaskAndReplyWithResult(
+      FROM_HERE, {base::MayBlock(), base::TaskPriority::USER_VISIBLE},
+      base::BindOnce(&CopyCrxToPrivateStorage, file_path),
+      base::BindOnce(&DeveloperPrivateLoadCRXFunction::OnCrxCopied, this));
+#else
+  StartCrxInstall(file_path, /*scratch_dir=*/base::FilePath());
+#endif  // BUILDFLAG(IS_ANDROID)
+}
 
-  installer->InstallCrx(file_path);
-  // installer->set_be_noisy_on_failure(!fail_quietly_);
-  // installer->set_completion_callback(base::BindOnce(
-  //     &DeveloperPrivateLoadCRXFunction::OnLoadComplete, this));
-  // installer->Load(file_path);
+#if BUILDFLAG(IS_ANDROID)
+void DeveloperPrivateLoadCRXFunction::OnCrxCopied(
+    std::optional<base::FilePath> crx_path) {
+  if (!crx_path) {
+    Finish(Error("Could not read the selected file."));
+    return;
+  }
+  StartCrxInstall(*crx_path, crx_path->DirName());
+}
+#endif  // BUILDFLAG(IS_ANDROID)
 
-  // retry_guid_ = DeveloperPrivateAPI::Get(browser_context())
-  //                   ->AddUnpackedPath(GetSenderWebContents(), file_path);
+void DeveloperPrivateLoadCRXFunction::StartCrxInstall(
+    const base::FilePath& crx_path,
+    const base::FilePath& scratch_dir) {
+  content::WebContents* web_contents = GetSenderWebContents();
+  if (!web_contents) {
+    DeleteScratchDir(scratch_dir);
+    Finish(Error(kCouldNotFindWebContentsError));
+    return;
+  }
+
+  // Prompt rather than installing silently: a silent install grants no
+  // permissions, so the extension lands disabled for a permissions increase
+  // and the user has to go and enable it by hand. This is also what a .crx
+  // downloaded from a website does.
+  scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
+      browser_context(), std::make_unique<ExtensionInstallPrompt>(web_contents)));
+  installer->set_error_on_unsupported_requirements(true);
+  installer->AddInstallerCallback(
+      base::BindOnce(&DeveloperPrivateLoadCRXFunction::OnCrxInstallComplete,
+                     this, scratch_dir));
+  installer->InstallCrx(crx_path);
+}
+
+void DeveloperPrivateLoadCRXFunction::OnCrxInstallComplete(
+    const base::FilePath& scratch_dir,
+    const std::optional<CrxInstallError>& error) {
+  // Drop our copy of the .crx whether or not the install worked.
+  DeleteScratchDir(scratch_dir);
+
+  if (error) {
+    Finish(Error(base::UTF16ToUTF8(error->message())));
+    return;
+  }
+  Finish(NoArguments());
 }
 
 void DeveloperPrivateLoadCRXFunction::OnLoadComplete(
