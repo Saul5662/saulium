@@ -366,7 +366,23 @@ class OmniboxSuggestionsDropdownEmbedderImpl
                         : contentView.getMeasuredHeight() - keyboardHeight;
         int height;
         if (controlsPosition == ControlsPosition.BOTTOM) {
-            height = Math.min(windowSpace, contentSpace) - mAnchorView.getMeasuredHeight();
+            // A bottom-anchored toolbar is laid out above both the keyboard and the bottom system
+            // bars, but `keyboardHeight` accounts only for the keyboard. Without also subtracting
+            // the bottom system bars the space below the dropdown is overestimated by exactly the
+            // navigation bar height, and the dropdown paints over the url bar.
+            int bottomSystemInset = 0;
+            if (keyboardHeight > 0
+                    && contentView != null
+                    && contentView.getRootWindowInsets() != null) {
+                bottomSystemInset =
+                        WindowInsetsCompat.toWindowInsetsCompat(contentView.getRootWindowInsets())
+                                .getInsets(WindowInsetsCompat.Type.systemBars())
+                                .bottom;
+            }
+            height =
+                    Math.min(windowSpace, contentSpace)
+                            - bottomSystemInset
+                            - mAnchorView.getMeasuredHeight();
         } else {
             height = Math.min(windowSpace, contentSpace) - top;
         }
