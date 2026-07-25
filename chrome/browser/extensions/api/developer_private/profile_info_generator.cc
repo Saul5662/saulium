@@ -30,11 +30,13 @@ developer::ProfileInfo CreateProfileInfo(Profile* profile) {
   info.is_incognito_available = IncognitoModePrefs::GetAvailability(prefs) !=
                                 policy::IncognitoModeAvailability::kDisabled;
   info.is_developer_mode_controlled_by_policy = pref->IsManaged();
-  info.in_developer_mode = !info.is_child_account &&
-                           prefs->GetBoolean(prefs::kExtensionsUIDeveloperMode);
 
+  // Set before `in_developer_mode`, which reads it.
   info.is_child_account =
       supervised_user::AreExtensionsPermissionsEnabled(profile);
+
+  info.in_developer_mode = !info.is_child_account &&
+                           prefs->GetBoolean(prefs::kExtensionsUIDeveloperMode);
   info.can_load_unpacked =
       ExtensionManagementFactory::GetForBrowserContext(profile)
           ->HasAllowlistedExtension();
