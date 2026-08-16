@@ -1,0 +1,416 @@
+// Copyright 2026 The Ultimatum Authors
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+
+package org.chromium.chrome.browser.backup;
+
+import android.security.keystore.KeyGenParameterSpec;
+import android.security.keystore.KeyProperties;
+
+import org.chromium.build.annotations.NullMarked;
+import org.chromium.build.annotations.Nullable;
+
+import java.io.BufferedInputStream;
+import java.io.BufferedOutputStream;
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
+import java.security.GeneralSecurityException;
+import java.security.KeyPairGenerator;
+import java.security.KeyStore;
+import java.security.PrivateKey;
+import java.security.PublicKey;
+import java.security.SecureRandom;
+import java.security.spec.MGF1ParameterSpec;
+
+import javax.crypto.Cipher;
+import javax.crypto.SecretKey;
+import javax.crypto.SecretKeyFactory;
+import javax.crypto.spec.GCMParameterSpec;
+import javax.crypto.spec.OAEPParameterSpec;
+import javax.crypto.spec.PBEKeySpec;
+import javax.crypto.spec.PSource;
+import javax.crypto.spec.SecretKeySpec;
+
+/**
+ * Encryption for profile backups.
+ *
+ * <p>Backups are written unattended when the browser closes, so the key that encrypts them cannot
+ * sit behind a fingerprint prompt: a Keystore key with {@code setUserAuthenticationRequired} is
+ * unusable without a fresh authentication, which would mean a prompt on every single close. The
+ * scheme is therefore asymmetric.
+ *
+ * <p>Each archive gets a fresh random AES-256-GCM data key, and that key is wrapped twice into the
+ * header:
+ *
+ * <ul>
+ *   <li><b>Public key</b> from a Keystore RSA pair whose <i>private</i> half is biometric-gated.
+ *       Wrapping needs no authentication, so writing a backup is silent; reading one back on this
+ *       device costs a fingerprint.
+ *   <li><b>Password</b>, via PBKDF2. This is the only wrap that is useful off-device, so it is the
+ *       recovery path when the phone is lost, wiped, or replaced.
+ * </ul>
+ *
+ * <p>The consequence worth stating plainly: a running browser can create backups it cannot itself
+ * read. Someone holding the unlocked phone cannot decrypt backup history without your fingerprint,
+ * and an attacker holding an uploaded archive has only the password to attack.
+ *
+ * <p>Decryption never persists the data key.
+ */
+@NullMarked
+public final class BackupCrypto {
+    /** File magic, so a wrong file is rejected before anything else is attempted. */
+    private static final byte[] MAGIC = {'S', 'L', 'B', 'K'};
+
+    private static final int FORMAT_VERSION = 1;
+
+    /** Keystore entry holding the backup key pair. */
+    public static final String KEY_ALIAS = "saulium_backup_v1";
+
+    private static final String KEYSTORE = "AndroidKeyStore";
+    private static final int RSA_KEY_SIZE = 3072;
+
+    /** Plaintext bytes per GCM chunk. Bounds memory on a 400 MB archive. */
+    private static final int CHUNK_SIZE = 1 << 20;
+
+    private static final int GCM_TAG_BITS = 128;
+    private static final int NONCE_LENGTH = 12;
+    private static final int NONCE_PREFIX_LENGTH = 4;
+    private static final int SALT_LENGTH = 16;
+    private static final int DATA_KEY_LENGTH = 32;
+
+    /**
+     * PBKDF2 iterations. Deliberately high: this wrap is the one that travels with the file, so an
+     * uploaded archive is only as strong as the password behind this derivation.
+     */
+    private static final int PBKDF2_ITERATIONS = 210_000;
+
+    private BackupCrypto() {}
+
+    /** Thrown when a backup cannot be read: wrong password, wrong file, or tampering. */
+    public static class BackupCryptoException extends Exception {
+        public BackupCryptoException(String message, @Nullable Throwable cause) {
+            super(message, cause);
+        }
+    }
+
+    // ---------------------------------------------------------------- key pair
+
+    /**
+     * Creates the Keystore key pair if it is not already present.
+     *
+     * <p>The private half requires a strong biometric. Device credential is deliberately not
+     * accepted, so a PIN or pattern cannot stand in for a fingerprint. StrongBox is requested and
+     * quietly dropped if the hardware lacks it.
+     */
+    public static void ensureKeyPair() throws GeneralSecurityException, IOException {
+        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
+        keyStore.load(null);
+        if (keyStore.containsAlias(KEY_ALIAS)) return;
+
+        try {
+            generateKeyPair(/* strongBox= */ true);
+        } catch (GeneralSecurityException e) {
+            // Not all devices have a StrongBox; the TEE-backed key is still fine.
+            generateKeyPair(/* strongBox= */ false);
+        }
+    }
+
+    private static void generateKeyPair(boolean strongBox) throws GeneralSecurityException {
+        KeyGenParameterSpec.Builder builder =
+                new KeyGenParameterSpec.Builder(
+                                KEY_ALIAS,
+                                KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
+                        .setKeySize(RSA_KEY_SIZE)
+                        .setDigests(KeyProperties.DIGEST_SHA256)
+                        .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_RSA_OAEP)
+                        // Only the private half is gated; wrapping with the public half stays
+                        // usable with no prompt, which is what lets backups run on app close.
+                        .setUserAuthenticationRequired(true)
+                        .setUserAuthenticationParameters(
+                                /* timeout= */ 0, KeyProperties.AUTH_BIOMETRIC_STRONG)
+                        // Enrolling a new fingerprint invalidates the key. On-device restore then
+                        // needs the password, which is the correct trade: the alternative lets a
+                        // coerced enrolment unlock old backups.
+                        .setInvalidatedByBiometricEnrollment(true);
+        if (strongBox) {
+            builder.setIsStrongBoxBacked(true);
+        }
+
+        KeyPairGenerator generator = KeyPairGenerator.getInstance(KeyProperties.KEY_ALGORITHM_RSA, KEYSTORE);
+        generator.initialize(builder.build());
+        generator.generateKeyPair();
+    }
+
+    /** Returns the public half, or null if no key pair has been set up yet. */
+    public static @Nullable PublicKey getPublicKey()
+            throws GeneralSecurityException, IOException {
+        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
+        keyStore.load(null);
+        java.security.cert.Certificate cert = keyStore.getCertificate(KEY_ALIAS);
+        return cert == null ? null : cert.getPublicKey();
+    }
+
+    /**
+     * Returns the biometric-gated private key.
+     *
+     * <p>Using it requires a {@code Cipher} authorised through {@code BiometricPrompt}; see {@link
+     * #unwrapCipher}.
+     */
+    public static @Nullable PrivateKey getPrivateKey()
+            throws GeneralSecurityException, IOException {
+        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
+        keyStore.load(null);
+        return (PrivateKey) keyStore.getKey(KEY_ALIAS, null);
+    }
+
+    /**
+     * Builds the Cipher to hand to {@code BiometricPrompt.CryptoObject}. The prompt authorises this
+     * exact Cipher; nothing else can use the private key.
+     */
+    public static Cipher unwrapCipher(PrivateKey privateKey) throws GeneralSecurityException {
+        Cipher cipher = Cipher.getInstance("RSA/ECB/OAEPPadding");
+        cipher.init(Cipher.DECRYPT_MODE, privateKey, oaepParams());
+        return cipher;
+    }
+
+    private static OAEPParameterSpec oaepParams() {
+        // Spelled out rather than relying on the provider default: Android's RSA OAEP default
+        // mixes SHA-1 into MGF1, and mismatched parameters fail only at decrypt time.
+        return new OAEPParameterSpec(
+                "SHA-256", "MGF1", MGF1ParameterSpec.SHA256, PSource.PSpecified.DEFAULT);
+    }
+
+    // ----------------------------------------------------------------- encrypt
+
+    /**
+     * Encrypts {@code source} into {@code dest}.
+     *
+     * <p>Blocking; never call on the UI thread. Requires no authentication, by design.
+     *
+     * @param password recovery password. Required: without it the backup would only ever be
+     *     readable on this handset, which defeats the point of having one.
+     * @param publicKey optional Keystore public half; when present, this device can restore with a
+     *     fingerprint instead of typing the password.
+     */
+    public static void encrypt(
+            File source, OutputStream dest, char[] password, @Nullable PublicKey publicKey)
+            throws BackupCryptoException {
+        if (password.length == 0) {
+            throw new BackupCryptoException("A recovery password is required.", null);
+        }
+        try (FileInputStream in = new FileInputStream(source);
+                DataOutputStream out = new DataOutputStream(new BufferedOutputStream(dest))) {
+            SecureRandom random = new SecureRandom();
+            byte[] dataKey = new byte[DATA_KEY_LENGTH];
+            random.nextBytes(dataKey);
+            byte[] salt = new byte[SALT_LENGTH];
+            random.nextBytes(salt);
+            byte[] noncePrefix = new byte[NONCE_PREFIX_LENGTH];
+            random.nextBytes(noncePrefix);
+
+            byte[] passwordWrapped = wrapWithPassword(dataKey, password, salt);
+            byte[] keyWrapped = publicKey == null ? new byte[0] : wrapWithPublicKey(dataKey, publicKey);
+
+            out.write(MAGIC);
+            out.writeInt(FORMAT_VERSION);
+            out.writeInt(CHUNK_SIZE);
+            out.write(noncePrefix);
+            out.writeInt(PBKDF2_ITERATIONS);
+            out.write(salt);
+            out.writeInt(passwordWrapped.length);
+            out.write(passwordWrapped);
+            out.writeInt(keyWrapped.length);
+            if (keyWrapped.length > 0) out.write(keyWrapped);
+
+            writeChunks(in, out, dataKey, noncePrefix);
+            java.util.Arrays.fill(dataKey, (byte) 0);
+        } catch (IOException | GeneralSecurityException e) {
+            throw new BackupCryptoException("Could not encrypt the backup.", e);
+        }
+    }
+
+    private static void writeChunks(
+            FileInputStream in, DataOutputStream out, byte[] dataKey, byte[] noncePrefix)
+            throws IOException, GeneralSecurityException {
+        SecretKey key = new SecretKeySpec(dataKey, "AES");
+        byte[] plain = new byte[CHUNK_SIZE];
+        long counter = 0;
+        int read;
+        while ((read = in.read(plain)) != -1) {
+            Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+            cipher.init(
+                    Cipher.ENCRYPT_MODE,
+                    key,
+                    new GCMParameterSpec(GCM_TAG_BITS, nonceFor(noncePrefix, counter)));
+            byte[] chunk = cipher.doFinal(plain, 0, read);
+            out.writeInt(chunk.length);
+            out.write(chunk);
+            counter++;
+        }
+        out.writeInt(-1); // Terminator: distinguishes a complete archive from a truncated one.
+    }
+
+    // ----------------------------------------------------------------- decrypt
+
+    /**
+     * Decrypts using the recovery password. Works on any device, which is the point of it.
+     *
+     * <p>Blocking; never call on the UI thread. The derived key is discarded on return: importing a
+     * backup never leaves a key behind.
+     */
+    public static void decryptWithPassword(InputStream source, File dest, char[] password)
+            throws BackupCryptoException {
+        try (DataInputStream in = new DataInputStream(new BufferedInputStream(source));
+                FileOutputStream out = new FileOutputStream(dest)) {
+            Header header = readHeader(in);
+            SecretKey kek = deriveKey(password, header.salt, header.iterations);
+            byte[] dataKey = unwrapWithAes(header.passwordWrapped, kek);
+            readChunks(in, out, dataKey, header.noncePrefix);
+            java.util.Arrays.fill(dataKey, (byte) 0);
+        } catch (IOException | GeneralSecurityException e) {
+            throw new BackupCryptoException(
+                    "Could not decrypt the backup. Wrong password, or the file is damaged.", e);
+        }
+    }
+
+    /**
+     * Decrypts using a Cipher already authorised by {@code BiometricPrompt}.
+     *
+     * <p>Blocking; never call on the UI thread. The unwrapped key is discarded on return.
+     */
+    public static void decryptWithBiometricCipher(
+            InputStream source, File dest, Cipher authorised) throws BackupCryptoException {
+        try (DataInputStream in = new DataInputStream(new BufferedInputStream(source));
+                FileOutputStream out = new FileOutputStream(dest)) {
+            Header header = readHeader(in);
+            if (header.keyWrapped.length == 0) {
+                throw new BackupCryptoException(
+                        "This backup carries no device key; restore it with the password.", null);
+            }
+            byte[] dataKey = authorised.doFinal(header.keyWrapped);
+            readChunks(in, out, dataKey, header.noncePrefix);
+            java.util.Arrays.fill(dataKey, (byte) 0);
+        } catch (IOException | GeneralSecurityException e) {
+            throw new BackupCryptoException("Could not decrypt the backup on this device.", e);
+        }
+    }
+
+    private static void readChunks(
+            DataInputStream in, FileOutputStream out, byte[] dataKey, byte[] noncePrefix)
+            throws IOException, GeneralSecurityException, BackupCryptoException {
+        SecretKey key = new SecretKeySpec(dataKey, "AES");
+        long counter = 0;
+        while (true) {
+            int length = in.readInt();
+            if (length == -1) return; // Clean end of archive.
+            if (length <= 0 || length > CHUNK_SIZE + 64) {
+                throw new BackupCryptoException("Backup is corrupt: bad chunk length.", null);
+            }
+            byte[] chunk = new byte[length];
+            in.readFully(chunk);
+            Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+            cipher.init(
+                    Cipher.DECRYPT_MODE,
+                    key,
+                    new GCMParameterSpec(GCM_TAG_BITS, nonceFor(noncePrefix, counter)));
+            out.write(cipher.doFinal(chunk));
+            counter++;
+        }
+    }
+
+    // ------------------------------------------------------------------ header
+
+    private static class Header {
+        int iterations;
+        byte[] salt = new byte[0];
+        byte[] noncePrefix = new byte[0];
+        byte[] passwordWrapped = new byte[0];
+        byte[] keyWrapped = new byte[0];
+    }
+
+    private static Header readHeader(DataInputStream in)
+            throws IOException, BackupCryptoException {
+        byte[] magic = new byte[MAGIC.length];
+        in.readFully(magic);
+        if (!java.util.Arrays.equals(magic, MAGIC)) {
+            throw new BackupCryptoException("Not a Saulium backup file.", null);
+        }
+        int version = in.readInt();
+        if (version != FORMAT_VERSION) {
+            throw new BackupCryptoException(
+                    "Backup was written by a newer version of the browser.", null);
+        }
+        in.readInt(); // Chunk size, informational; chunks carry their own lengths.
+
+        Header header = new Header();
+        header.noncePrefix = new byte[NONCE_PREFIX_LENGTH];
+        in.readFully(header.noncePrefix);
+        header.iterations = in.readInt();
+        header.salt = new byte[SALT_LENGTH];
+        in.readFully(header.salt);
+        header.passwordWrapped = new byte[in.readInt()];
+        in.readFully(header.passwordWrapped);
+        header.keyWrapped = new byte[in.readInt()];
+        if (header.keyWrapped.length > 0) in.readFully(header.keyWrapped);
+        return header;
+    }
+
+    // ------------------------------------------------------------------- wraps
+
+    private static SecretKey deriveKey(char[] password, byte[] salt, int iterations)
+            throws GeneralSecurityException {
+        SecretKeyFactory factory = SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256");
+        PBEKeySpec spec = new PBEKeySpec(password, salt, iterations, DATA_KEY_LENGTH * 8);
+        try {
+            return new SecretKeySpec(factory.generateSecret(spec).getEncoded(), "AES");
+        } finally {
+            spec.clearPassword();
+        }
+    }
+
+    private static byte[] wrapWithPassword(byte[] dataKey, char[] password, byte[] salt)
+            throws GeneralSecurityException {
+        SecretKey kek = deriveKey(password, salt, PBKDF2_ITERATIONS);
+        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+        byte[] nonce = new byte[NONCE_LENGTH];
+        new SecureRandom().nextBytes(nonce);
+        cipher.init(Cipher.ENCRYPT_MODE, kek, new GCMParameterSpec(GCM_TAG_BITS, nonce));
+        byte[] sealed = cipher.doFinal(dataKey);
+        byte[] out = new byte[nonce.length + sealed.length];
+        System.arraycopy(nonce, 0, out, 0, nonce.length);
+        System.arraycopy(sealed, 0, out, nonce.length, sealed.length);
+        return out;
+    }
+
+    private static byte[] unwrapWithAes(byte[] wrapped, SecretKey kek)
+            throws GeneralSecurityException {
+        byte[] nonce = java.util.Arrays.copyOfRange(wrapped, 0, NONCE_LENGTH);
+        byte[] sealed = java.util.Arrays.copyOfRange(wrapped, NONCE_LENGTH, wrapped.length);
+        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+        cipher.init(Cipher.DECRYPT_MODE, kek, new GCMParameterSpec(GCM_TAG_BITS, nonce));
+        return cipher.doFinal(sealed);
+    }
+
+    private static byte[] wrapWithPublicKey(byte[] dataKey, PublicKey publicKey)
+            throws GeneralSecurityException {
+        Cipher cipher = Cipher.getInstance("RSA/ECB/OAEPPadding");
+        cipher.init(Cipher.ENCRYPT_MODE, publicKey, oaepParams());
+        return cipher.doFinal(dataKey);
+    }
+
+    /** Nonce is prefix plus chunk counter, so no two chunks share one under the same key. */
+    private static byte[] nonceFor(byte[] prefix, long counter) {
+        byte[] nonce = new byte[NONCE_LENGTH];
+        System.arraycopy(prefix, 0, nonce, 0, NONCE_PREFIX_LENGTH);
+        for (int i = 0; i < 8; i++) {
+            nonce[NONCE_PREFIX_LENGTH + i] = (byte) (counter >>> (8 * (7 - i)));
+        }
+        return nonce;
+    }
+}

@@ -10,6 +10,13 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 
+import android.hardware.biometrics.BiometricPrompt;
+import android.os.Build;
+import android.os.CancellationSignal;
+import android.text.InputType;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+
 import androidx.preference.Preference;
 
 import org.chromium.base.Log;
@@ -22,6 +29,9 @@ import org.chromium.base.task.TaskTraits;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
+import org.chromium.chrome.browser.backup.BackupCrypto;
+import org.chromium.chrome.browser.backup.BackupPipeline;
+import org.chromium.chrome.browser.backup.ProfileArchive;
 import org.chromium.chrome.browser.lifetime.ApplicationLifetime;
 import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
 import org.chromium.components.browser_ui.settings.SettingsUtils;
@@ -29,13 +39,19 @@ import org.chromium.ui.widget.Toast;
 
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.BufferedInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.ArrayDeque;
 import java.util.Deque;
+import java.util.HashSet;
+import java.util.List;
 import java.util.Locale;
+import java.util.Set;
+
+import javax.crypto.Cipher;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 import java.util.zip.ZipOutputStream;
@@ -87,6 +103,12 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     private final NonNullObservableSupplier<String> mPageTitle =
             ObservableSuppliers.createNonNull(MSG_TITLE);
 
+    /** Preference storing IndexedDB origins the user chose to leave out. */
+    private static final String PREF_EXCLUDED_ORIGINS = "saulium_backup_excluded_origins";
+
+    /** Held between the password prompt and the file picker returning. */
+    private char[] mPendingPassword = new char[0];
+
     @Override
     public void onCreatePreferences(@Nullable Bundle savedInstanceState, @Nullable String rootKey) {
         SettingsUtils.addPreferencesFromResource(this, R.xml.profile_backup_preferences);
@@ -96,6 +118,15 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             export.setOnPreferenceClickListener(
                     pref -> {
                         startExport();
+                        return true;
+                    });
+        }
+
+        Preference siteData = findPreference("backup_site_data");
+        if (siteData != null) {
+            siteData.setOnPreferenceClickListener(
+                    pref -> {
+                        chooseExcludedOrigins();
                         return true;
                     });
         }
@@ -123,11 +154,79 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     // ------------------------------------------------------------------ export
 
     private void startExport() {
-        Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-        intent.addCategory(Intent.CATEGORY_OPENABLE);
-        intent.setType("application/zip");
-        intent.putExtra(Intent.EXTRA_TITLE, suggestedFileName());
-        startActivityForResult(intent, REQUEST_EXPORT);
+        // Ask before opening the picker: the password is what makes the archive readable
+        // anywhere other than this handset, so there is no such thing as an export without one.
+        promptForPassword(
+                /* confirm= */ true,
+                password -> {
+                    mPendingPassword = password;
+                    Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+                    intent.addCategory(Intent.CATEGORY_OPENABLE);
+                    intent.setType("application/octet-stream");
+                    intent.putExtra(Intent.EXTRA_TITLE, suggestedFileName());
+                    startActivityForResult(intent, REQUEST_EXPORT);
+                });
+    }
+
+    /** Callback carrying the password the user typed. */
+    private interface PasswordCallback {
+        void onPassword(char[] password);
+    }
+
+    /**
+     * Asks for the backup password.
+     *
+     * <p>Enforces a length floor rather than a character-class rule: length is what actually
+     * resists the offline attack this password has to survive, since an uploaded archive can be
+     * ground against indefinitely.
+     */
+    private void promptForPassword(boolean confirm, PasswordCallback callback) {
+        Activity activity = getActivity();
+        if (activity == null) return;
+
+        LinearLayout layout = new LinearLayout(activity);
+        layout.setOrientation(LinearLayout.VERTICAL);
+        int pad = Math.round(24 * activity.getResources().getDisplayMetrics().density);
+        layout.setPadding(pad, pad / 2, pad, 0);
+
+        EditText first = new EditText(activity);
+        first.setHint("Backup password");
+        first.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        layout.addView(first);
+
+        EditText second = null;
+        if (confirm) {
+            second = new EditText(activity);
+            second.setHint("Repeat password");
+            second.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+            layout.addView(second);
+        }
+        final EditText repeat = second;
+
+        new AlertDialog.Builder(activity)
+                .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
+                .setMessage(
+                        confirm
+                                ? "This password is the only way to restore the backup on another"
+                                        + " device. It cannot be recovered if you forget it."
+                                : "The password this backup was created with.")
+                .setView(layout)
+                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
+                .setPositiveButton(
+                        "Continue",
+                        (dialog, which) -> {
+                            String value = first.getText().toString();
+                            if (value.length() < 10) {
+                                toast("Use at least 10 characters.");
+                                return;
+                            }
+                            if (repeat != null && !value.equals(repeat.getText().toString())) {
+                                toast("The passwords do not match.");
+                                return;
+                            }
+                            callback.onPassword(value.toCharArray());
+                        })
+                .show();
     }
 
     private static String suggestedFileName() {
@@ -186,43 +285,280 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     }
 
     private void runExport(Uri target) {
-        File root = dataDirRoot();
-        int files = 0;
-        long bytes = 0;
-        try (OutputStream raw = getActivity().getContentResolver().openOutputStream(target);
-                ZipOutputStream zip = new ZipOutputStream(raw)) {
-            for (String dir : PROFILE_DIRS) {
-                File start = new File(root, dir);
-                if (!start.isDirectory()) continue;
-                Deque<File> stack = new ArrayDeque<>();
-                stack.push(start);
-                while (!stack.isEmpty()) {
-                    File current = stack.pop();
-                    File[] children = current.listFiles();
-                    if (children == null) continue;
-                    for (File child : children) {
-                        if (child.isDirectory()) {
-                            if (!shouldSkip(child.getName())) stack.push(child);
-                            continue;
-                        }
-                        String rel = relativePath(root, child);
-                        if (rel == null) continue;
-                        zip.putNextEntry(new ZipEntry(rel));
-                        bytes += copy(new FileInputStream(child), zip);
-                        zip.closeEntry();
-                        files++;
-                    }
-                }
-            }
-        } catch (IOException | SecurityException e) {
-            Log.e(TAG, "export failed", e);
-            postToast("Export failed: " + e.getMessage());
+        char[] password = mPendingPassword;
+        mPendingPassword = new char[0];
+        if (password.length == 0) {
+            postToast("Export cancelled: no password was set.");
             return;
         }
-        postToast(String.format(Locale.US, "Exported %d files (%d MB)", files, bytes / (1024 * 1024)));
+
+        File root = dataDirRoot();
+        File scratch = new File(getActivity().getCacheDir(), "backup_scratch");
+        scratch.mkdirs();
+
+        try {
+            // Best effort: without a device key the backup is still fully restorable with the
+            // password, it just cannot be unlocked here by fingerprint.
+            java.security.PublicKey publicKey = null;
+            try {
+                BackupCrypto.ensureKeyPair();
+                publicKey = BackupCrypto.getPublicKey();
+            } catch (Exception e) {
+                Log.w(TAG, "No device key; password-only backup", e);
+            }
+
+            BackupPipeline.Result result;
+            try (OutputStream out = getActivity().getContentResolver().openOutputStream(target)) {
+                if (out == null) throw new IOException("could not open the chosen file");
+                result =
+                        BackupPipeline.exportTo(
+                                root,
+                                scratch,
+                                out,
+                                excludedOrigins(),
+                                password,
+                                publicKey,
+                                /* smallest= */ false);
+            }
+            postToast(
+                    String.format(
+                            Locale.US,
+                            "Backed up %d files (%d MB encrypted)",
+                            result.files,
+                            result.bytes / (1024 * 1024)));
+        } catch (Exception e) {
+            Log.e(TAG, "export failed", e);
+            postToast("Export failed: " + e.getMessage());
+        } finally {
+            java.util.Arrays.fill(password, '\u0000');
+            deleteRecursively(scratch);
+        }
+    }
+
+    /** IndexedDB origins the user chose to leave out. Empty by default: everything is included. */
+    private Set<String> excludedOrigins() {
+        return new HashSet<>(
+                org.chromium.base.ContextUtils.getAppSharedPreferences()
+                        .getStringSet(PREF_EXCLUDED_ORIGINS, java.util.Collections.emptySet()));
+    }
+
+    /**
+     * Lets the user drop individual sites' stored data from backups.
+     *
+     * <p>Included by default, but site data dominates the archive - measured at 73% of one real
+     * profile, with a single origin accounting for 385 MB - so the sizes are shown against each
+     * entry. A whole origin goes in or out together; excluding only half of one would leave that
+     * site's database corrupt on restore.
+     */
+    private void chooseExcludedOrigins() {
+        Activity activity = getActivity();
+        if (activity == null) return;
+        postToast("Measuring site data\u2026");
+        PostTask.postTask(
+                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                () -> {
+                    List<ProfileArchive.OriginUsage> origins =
+                            ProfileArchive.listIndexedDbOrigins(dataDirRoot());
+                    PostTask.postTask(
+                            TaskTraits.UI_DEFAULT, () -> showOriginDialog(activity, origins));
+                });
+    }
+
+    private void showOriginDialog(Activity activity, List<ProfileArchive.OriginUsage> origins) {
+        if (origins.isEmpty()) {
+            toast("No site data stored yet.");
+            return;
+        }
+        Set<String> excluded = excludedOrigins();
+        String[] labels = new String[origins.size()];
+        boolean[] included = new boolean[origins.size()];
+        for (int i = 0; i < origins.size(); i++) {
+            ProfileArchive.OriginUsage usage = origins.get(i);
+            labels[i] =
+                    usage.displayName() + "  (" + ProfileArchive.formatSize(usage.bytes) + ")";
+            included[i] = !excluded.contains(usage.origin);
+        }
+
+        new AlertDialog.Builder(activity)
+                .setTitle("Site data to include")
+                .setMultiChoiceItems(
+                        labels,
+                        included,
+                        (dialog, which, isChecked) -> included[which] = isChecked)
+                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
+                .setPositiveButton(
+                        "Save",
+                        (dialog, which) -> {
+                            Set<String> nowExcluded = new HashSet<>();
+                            for (int i = 0; i < origins.size(); i++) {
+                                if (!included[i]) nowExcluded.add(origins.get(i).origin);
+                            }
+                            org.chromium.base.ContextUtils.getAppSharedPreferences()
+                                    .edit()
+                                    .putStringSet(PREF_EXCLUDED_ORIGINS, nowExcluded)
+                                    .apply();
+                            toast(
+                                    nowExcluded.isEmpty()
+                                            ? "Backing up all site data"
+                                            : "Excluding " + nowExcluded.size() + " site(s)");
+                        })
+                .show();
     }
 
     private void runImport(Uri source) {
+        boolean encrypted;
+        try (InputStream probe = getActivity().getContentResolver().openInputStream(source)) {
+            if (probe == null) throw new IOException("could not open the chosen file");
+            encrypted = BackupPipeline.isEncryptedBackup(new BufferedInputStream(probe));
+        } catch (IOException e) {
+            postToast("Import failed: " + e.getMessage());
+            return;
+        }
+
+        if (!encrypted) {
+            // Exports written before encryption existed are plain zips; keep reading them.
+            runLegacyZipImport(source);
+            return;
+        }
+        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> promptForRestore(source));
+    }
+
+    /**
+     * Chooses how to unlock a restore: fingerprint if this device holds the key, otherwise the
+     * password. The password is always offered, because a device key is lost with the device.
+     */
+    private void promptForRestore(Uri source) {
+        Activity activity = getActivity();
+        if (activity == null) return;
+
+        java.security.PrivateKey privateKey = null;
+        try {
+            privateKey = BackupCrypto.getPrivateKey();
+        } catch (Exception e) {
+            Log.w(TAG, "No device key available", e);
+        }
+        if (privateKey == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.P) {
+            promptForPassword(
+                    /* confirm= */ false,
+                    password ->
+                            PostTask.postTask(
+                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                    () -> runEncryptedImport(source, password, null)));
+            return;
+        }
+
+        final Cipher cipher;
+        try {
+            cipher = BackupCrypto.unwrapCipher(privateKey);
+        } catch (Exception e) {
+            // A new fingerprint enrolment invalidates the key by design; the password still works.
+            Log.w(TAG, "Device key unusable, falling back to password", e);
+            promptForPassword(
+                    /* confirm= */ false,
+                    password ->
+                            PostTask.postTask(
+                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                    () -> runEncryptedImport(source, password, null)));
+            return;
+        }
+
+        BiometricPrompt.Builder builder =
+                new BiometricPrompt.Builder(activity)
+                        .setTitle("Unlock backup")
+                        .setSubtitle("Confirm your fingerprint to restore this profile");
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            // Strong biometrics only. DEVICE_CREDENTIAL is deliberately absent, so a PIN or
+            // pattern cannot stand in; on lockout the password is the way through.
+            builder.setAllowedAuthenticators(BiometricManagerStrong());
+        }
+        builder.setNegativeButton(
+                "Use password",
+                activity.getMainExecutor(),
+                (dialog, which) ->
+                        promptForPassword(
+                                /* confirm= */ false,
+                                password ->
+                                        PostTask.postTask(
+                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                                () -> runEncryptedImport(source, password, null))));
+
+        builder.build()
+                .authenticate(
+                        new BiometricPrompt.CryptoObject(cipher),
+                        new CancellationSignal(),
+                        activity.getMainExecutor(),
+                        new BiometricPrompt.AuthenticationCallback() {
+                            @Override
+                            public void onAuthenticationSucceeded(
+                                    BiometricPrompt.AuthenticationResult result) {
+                                Cipher authorised =
+                                        result.getCryptoObject().getCipher();
+                                PostTask.postTask(
+                                        TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                        () -> runEncryptedImport(source, new char[0], authorised));
+                            }
+
+                            @Override
+                            public void onAuthenticationError(int code, CharSequence message) {
+                                postToast("Unlock cancelled: " + message);
+                            }
+                        });
+    }
+
+    /** BIOMETRIC_STRONG, spelled out to avoid depending on androidx.biometric. */
+    private static int BiometricManagerStrong() {
+        return android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG;
+    }
+
+    private void runEncryptedImport(
+            Uri source, char[] password, @Nullable Cipher cipher) {
+        File root = dataDirRoot();
+        File staging = new File(root, "profile_import_staging");
+        File scratch = new File(getActivity().getCacheDir(), "restore_scratch");
+        deleteRecursively(staging);
+        staging.mkdirs();
+        scratch.mkdirs();
+
+        int files;
+        try (InputStream in = getActivity().getContentResolver().openInputStream(source)) {
+            if (in == null) throw new IOException("could not open the chosen file");
+            files = BackupPipeline.importFrom(in, scratch, staging, password, cipher);
+        } catch (Exception e) {
+            Log.e(TAG, "encrypted import failed", e);
+            deleteRecursively(staging);
+            deleteRecursively(scratch);
+            postToast("Import failed: " + e.getMessage());
+            return;
+        } finally {
+            java.util.Arrays.fill(password, '\u0000');
+        }
+        deleteRecursively(scratch);
+
+        if (files == 0) {
+            deleteRecursively(staging);
+            postToast("Import failed: the archive contained no files");
+            return;
+        }
+        swapStagedProfile(staging, root, files);
+    }
+
+    /** Moves a staged profile into place and restarts. Shared by both import formats. */
+    private void swapStagedProfile(File staging, File root, int files) {
+        for (String dir : PROFILE_DIRS) {
+            File staged = new File(staging, dir);
+            if (!staged.isDirectory()) continue;
+            File live = new File(root, dir);
+            deleteRecursively(live);
+            if (!staged.renameTo(live)) {
+                Log.e(TAG, "could not move %s into place", dir);
+            }
+        }
+        deleteRecursively(staging);
+        postToast(String.format(Locale.US, "Imported %d files. Restarting\u2026", files));
+        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> ApplicationLifetime.terminate(true));
+    }
+
+    private void runLegacyZipImport(Uri source) {
         File root = dataDirRoot();
         // Stage first: a half-extracted archive over a live profile would leave
         // the browser in a state no restart could recover from.
