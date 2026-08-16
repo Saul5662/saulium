@@ -1,0 +1,9 @@
+# Test data, not fixtures: recreated by running the servers.
+webdav-data/
+minio-data/
+sftp-data/
+*.log
+
+# Private key is regenerated locally; never commit it. See README.md.
+test_sftp_key
+__pycache__/
