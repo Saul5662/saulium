@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Ultimatum Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+
+androidx's EditTextPreference requires a dialog layout containing an EditText
+with the id @android:id/edit and throws IllegalStateException without one.
+Chromium supplies its own preference dialog theme, which has no such field, so
+opening any EditTextPreference in this build crashes the browser outright.
+
+The padding lives on the container rather than on the EditText: padding on the
+field itself insets the text but not the view, so its underline still ran the
+full width of the dialog and looked unfinished.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="4dp">
+
+        <EditText
+            android:id="@android:id/edit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</ScrollView>

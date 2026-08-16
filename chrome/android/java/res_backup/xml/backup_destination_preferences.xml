@@ -28,6 +28,7 @@ found in the LICENSE file.
         android:title="Server">
 
         <EditTextPreference
+            android:dialogLayout="@layout/backup_edittext_dialog"
             android:key="backup_url"
             android:title="Address"
             android:summary="The collection or bucket that holds your backups"
@@ -36,20 +37,22 @@ found in the LICENSE file.
             android:singleLine="true" />
 
         <EditTextPreference
+            android:dialogLayout="@layout/backup_edittext_dialog"
             android:key="backup_username"
             android:title="Username"
-            android:summary="Access key for S3"
-            android:dialogTitle="Username"
+                        android:dialogTitle="Username"
             android:selectAllOnFocus="true"
             android:singleLine="true" />
 
         <EditTextPreference
+            android:dialogLayout="@layout/backup_edittext_dialog"
             android:key="backup_password"
             android:title="Password"
-            android:summary="Secret key for S3. Stored on this device only."
+            android:summary="Stored on this device only."
             android:dialogTitle="Password" />
 
         <EditTextPreference
+            android:dialogLayout="@layout/backup_edittext_dialog"
             android:key="backup_bucket"
             android:title="Bucket"
             android:summary="S3 only"
@@ -58,6 +61,7 @@ found in the LICENSE file.
             android:singleLine="true" />
 
         <EditTextPreference
+            android:dialogLayout="@layout/backup_edittext_dialog"
             android:key="backup_region"
             android:title="Region"
             android:summary="S3 only. Use us-east-1 if your provider ignores it."

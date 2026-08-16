@@ -140,6 +140,10 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
         EditTextPreference username = findPreference(PREF_USERNAME);
         if (username != null) {
             username.setTitle(s3 ? "Access key" : "Username");
+            // Summaries are set here too, not just titles: a static summary in XML kept telling
+            // WebDAV users about S3 access keys.
+            username.setSummary(
+                    s3 ? "S3 access key" : (sftp ? "SSH account name" : "WebDAV account name"));
         }
         EditTextPreference password = findPreference(PREF_PASSWORD);
         if (password != null) {

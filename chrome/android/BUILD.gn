@@ -167,6 +167,19 @@ if (_is_default_toolchain) {
     ]
   }
 
+  # Resources for the backup settings screens. Deliberately separate from
+  # chrome_app_java_resources: that target has 101 dependents, so touching any file
+  # in it rebuilds roughly 1,700 steps. These screens are iterated on often, and
+  # keeping them here means a change costs chrome_java and the apk only.
+  android_resources("backup_settings_resources") {
+    sources = [
+      "java/res_backup/layout/backup_edittext_dialog.xml",
+      "java/res_backup/values/backup_arrays.xml",
+      "java/res_backup/xml/backup_destination_preferences.xml",
+      "java/res_backup/xml/profile_backup_preferences.xml",
+    ]
+  }
+
   android_resources("chrome_app_java_resources") {
     sources = chrome_java_resources
     sources += [
@@ -297,6 +310,7 @@ if (_is_default_toolchain) {
   android_library("chrome_java") {
     deps = [
       ":base_module_java",
+      ":backup_settings_resources",
       ":chrome_app_java_resources",
       ":chrome_public_apk_template_resources",
       ":google_api_keys_java",
