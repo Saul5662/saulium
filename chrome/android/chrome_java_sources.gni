@@ -215,6 +215,7 @@ chrome_java_sources = [
   "java/src/org/chromium/chrome/browser/backup/GoogleOAuth.java",
   "java/src/org/chromium/chrome/browser/backup/ProfileArchive.java",
   "java/src/org/chromium/chrome/browser/backup/S3Target.java",
+  "java/src/org/chromium/chrome/browser/backup/SftpTarget.java",
   "java/src/org/chromium/chrome/browser/backup/ChromeBackupAgentImpl.java",
   "java/src/org/chromium/chrome/browser/backup/ChromeBackupWatcher.java",
   "java/src/org/chromium/chrome/browser/backup/DictPrefBackupSerializer.java",
@@ -1036,6 +1037,7 @@ chrome_java_sources = [
   "java/src/org/chromium/chrome/browser/services/gcm/GCMNativeBackgroundTask.java",
   "java/src/org/chromium/chrome/browser/services/gcm/GcmUma.java",
   "java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java",
+  "java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java",
   "java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java",
   "java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
 
