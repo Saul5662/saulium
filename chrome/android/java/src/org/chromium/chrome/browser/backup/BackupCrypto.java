@@ -7,6 +7,7 @@ package org.chromium.chrome.browser.backup;
 import android.security.keystore.KeyGenParameterSpec;
 import android.security.keystore.KeyProperties;
 
+import org.chromium.base.Log;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 
@@ -64,16 +65,26 @@ import javax.crypto.spec.SecretKeySpec;
  */
 @NullMarked
 public final class BackupCrypto {
+    private static final String TAG = "BackupCrypto";
+
     /** File magic, so a wrong file is rejected before anything else is attempted. */
     private static final byte[] MAGIC = {'S', 'L', 'B', 'K'};
 
     private static final int FORMAT_VERSION = 1;
 
     /** Keystore entry holding the backup key pair. */
-    public static final String KEY_ALIAS = "saulium_backup_v1";
+    public static final String KEY_ALIAS = "saulium_backup_v2";
 
     private static final String KEYSTORE = "AndroidKeyStore";
-    private static final int RSA_KEY_SIZE = 3072;
+
+    /**
+     * Key sizes to try, strongest first.
+     *
+     * <p>Measured on a Samsung SM-S908U1: Keymaster rejects RSA-3072 outright with
+     * UNSUPPORTED_KEY_SIZE, in StrongBox and in the TEE. RSA-2048 is the size that is universally
+     * available and is ample here — it wraps a 32-byte key, and the archive itself is AES-256.
+     */
+    private static final int[] KEY_SIZES = {3072, 2048};
 
     /** Plaintext bytes per GCM chunk. Bounds memory on a 400 MB archive. */
     private static final int CHUNK_SIZE = 1 << 20;
@@ -113,21 +124,34 @@ public final class BackupCrypto {
         keyStore.load(null);
         if (keyStore.containsAlias(KEY_ALIAS)) return;
 
-        try {
-            generateKeyPair(/* strongBox= */ true);
-        } catch (GeneralSecurityException e) {
-            // Not all devices have a StrongBox; the TEE-backed key is still fine.
-            generateKeyPair(/* strongBox= */ false);
+        // Walk hardware and key size together, best first. Note the catch includes
+        // ProviderException: Keystore reports an unsupported key size through it, and it extends
+        // RuntimeException rather than GeneralSecurityException, so catching only the latter
+        // silently skipped every fallback and left backups without a device key.
+        Exception lastFailure = null;
+        for (boolean strongBox : new boolean[] {true, false}) {
+            for (int keySize : KEY_SIZES) {
+                try {
+                    generateKeyPair(strongBox, keySize);
+                    Log.i(TAG, "Backup key: RSA-%d strongbox=%b", keySize, strongBox);
+                    return;
+                } catch (GeneralSecurityException | java.security.ProviderException e) {
+                    lastFailure = e;
+                }
+            }
         }
+        throw new GeneralSecurityException(
+                "No usable Keystore key size; backups will be password-only", lastFailure);
     }
 
-    private static void generateKeyPair(boolean strongBox) throws GeneralSecurityException {
+    private static void generateKeyPair(boolean strongBox, int keySize)
+            throws GeneralSecurityException {
         KeyGenParameterSpec.Builder builder =
                 new KeyGenParameterSpec.Builder(
                                 KEY_ALIAS,
                                 KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
-                        .setKeySize(RSA_KEY_SIZE)
-                        .setDigests(KeyProperties.DIGEST_SHA256)
+                        .setKeySize(keySize)
+                        .setDigests(KeyProperties.DIGEST_SHA256, KeyProperties.DIGEST_SHA1)
                         .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_RSA_OAEP)
                         // Only the private half is gated; wrapping with the public half stays
                         // usable with no prompt, which is what lets backups run on app close.
@@ -179,11 +203,22 @@ public final class BackupCrypto {
         return cipher;
     }
 
+    /**
+     * OAEP with a SHA-256 digest but <b>MGF1 over SHA-1</b>.
+     *
+     * <p>The mismatch is deliberate and required. Wrapping runs in the default JCE provider, which
+     * honours whatever MGF1 digest is asked for, while unwrapping runs inside AndroidKeyStore,
+     * which uses SHA-1 for MGF1 regardless. Asking for MGF1-SHA256 therefore encrypts fine and
+     * fails at decrypt time with IllegalBlockSizeException — observed on device before this was
+     * pinned down. Both sides must be told SHA-1 explicitly, and the key must authorise SHA-1 as
+     * well as SHA-256.
+     *
+     * <p>This is not a weakness: MGF1 is a mask generator, and its security does not rest on the
+     * collision resistance of the hash. The OAEP digest itself stays SHA-256.
+     */
     private static OAEPParameterSpec oaepParams() {
-        // Spelled out rather than relying on the provider default: Android's RSA OAEP default
-        // mixes SHA-1 into MGF1, and mismatched parameters fail only at decrypt time.
         return new OAEPParameterSpec(
-                "SHA-256", "MGF1", MGF1ParameterSpec.SHA256, PSource.PSpecified.DEFAULT);
+                "SHA-256", "MGF1", MGF1ParameterSpec.SHA1, PSource.PSpecified.DEFAULT);
     }
 
     // ----------------------------------------------------------------- encrypt

@@ -14,6 +14,7 @@ import android.hardware.biometrics.BiometricPrompt;
 import android.os.Build;
 import android.os.CancellationSignal;
 import android.text.InputType;
+import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 
@@ -203,37 +204,52 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
         }
         final EditText repeat = second;
 
-        new AlertDialog.Builder(activity)
-                .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
-                .setMessage(
-                        confirm
-                                ? "This password is the only way to restore the backup on another"
-                                        + " device. It cannot be recovered if you forget it."
-                                : "The password this backup was created with.")
-                .setView(layout)
-                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
-                .setPositiveButton(
-                        "Continue",
-                        (dialog, which) -> {
-                            String value = first.getText().toString();
-                            if (value.length() < 10) {
-                                toast("Use at least 10 characters.");
-                                return;
-                            }
-                            if (repeat != null && !value.equals(repeat.getText().toString())) {
-                                toast("The passwords do not match.");
-                                return;
-                            }
-                            callback.onPassword(value.toCharArray());
-                        })
-                .show();
+        AlertDialog dialog =
+                new AlertDialog.Builder(activity)
+                        .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
+                        .setMessage(
+                                confirm
+                                        ? "This password is the only way to restore the backup on"
+                                                + " another device. It cannot be recovered if you"
+                                                + " forget it."
+                                        : "The password this backup was created with.")
+                        .setView(layout)
+                        .setNegativeButton("Cancel", (d, which) -> d.dismiss())
+                        .setPositiveButton("Continue", (d, which) -> {})
+                        .create();
+
+        // The positive button's listener is replaced after show(), because the stock one dismisses
+        // the dialog whatever the listener does — which would throw away what the user typed the
+        // moment validation rejected it.
+        dialog.setOnShowListener(
+                shown -> {
+                    Button positive = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
+                    positive.setOnClickListener(
+                            view -> {
+                                String value = first.getText().toString();
+                                if (value.length() < 10) {
+                                    toast("Use at least 10 characters.");
+                                    return;
+                                }
+                                if (repeat != null
+                                        && !value.equals(repeat.getText().toString())) {
+                                    toast("The passwords do not match.");
+                                    return;
+                                }
+                                dialog.dismiss();
+                                callback.onPassword(value.toCharArray());
+                            });
+                });
+        dialog.show();
     }
 
     private static String suggestedFileName() {
         // No date formatting dependency: the wall clock is only used to keep
         // successive exports from colliding in the file picker.
+        // .szb, not .zip: the contents are an encrypted Saulium backup, and naming it .zip
+        // invites someone to try opening it with an archiver and conclude it is corrupt.
         return String.format(
-                Locale.US, "saulium-profile-%d.zip", System.currentTimeMillis() / 1000);
+                Locale.US, "saulium-profile-%d.szb", System.currentTimeMillis() / 1000);
     }
 
     // ------------------------------------------------------------------ import
@@ -527,6 +543,24 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             Log.e(TAG, "encrypted import failed", e);
             deleteRecursively(staging);
             deleteRecursively(scratch);
+            if (cipher != null) {
+                // The device key could not open this archive: it may predate the current key, or
+                // a new fingerprint enrolment may have invalidated it. Neither is a dead end,
+                // because every archive also carries a password wrap - so offer that rather than
+                // leaving the user with a failure they cannot act on.
+                PostTask.postTask(
+                        TaskTraits.UI_DEFAULT,
+                        () -> {
+                            toast("Fingerprint could not open this backup; use the password.");
+                            promptForPassword(
+                                    /* confirm= */ false,
+                                    typed ->
+                                            PostTask.postTask(
+                                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                                    () -> runEncryptedImport(source, typed, null)));
+                        });
+                return;
+            }
             postToast("Import failed: " + e.getMessage());
             return;
         } finally {
