@@ -107,6 +107,9 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     /** Preference storing IndexedDB origins the user chose to leave out. */
     private static final String PREF_EXCLUDED_ORIGINS = "saulium_backup_excluded_origins";
 
+    /** When set, restoring on this device needs the password as well as a fingerprint. */
+    private static final String PREF_REQUIRE_BOTH = "saulium_backup_require_both";
+
     /** Held between the password prompt and the file picker returning. */
     private char[] mPendingPassword = new char[0];
 
@@ -119,6 +122,24 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             export.setOnPreferenceClickListener(
                     pref -> {
                         startExport();
+                        return true;
+                    });
+        }
+
+        // Wire the switch by hand rather than trusting the preference framework's own store:
+        // everything else here reads from app shared preferences, and two stores that disagree
+        // would silently mean the setting does nothing.
+        Preference requireBoth = findPreference("backup_require_both");
+        if (requireBoth instanceof androidx.preference.TwoStatePreference) {
+            androidx.preference.TwoStatePreference toggle =
+                    (androidx.preference.TwoStatePreference) requireBoth;
+            toggle.setChecked(requireBoth());
+            toggle.setOnPreferenceChangeListener(
+                    (pref, value) -> {
+                        org.chromium.base.ContextUtils.getAppSharedPreferences()
+                                .edit()
+                                .putBoolean(PREF_REQUIRE_BOTH, (Boolean) value)
+                                .apply();
                         return true;
                     });
         }
@@ -351,6 +372,11 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
         }
     }
 
+    private boolean requireBoth() {
+        return org.chromium.base.ContextUtils.getAppSharedPreferences()
+                .getBoolean(PREF_REQUIRE_BOTH, false);
+    }
+
     /** IndexedDB origins the user chose to leave out. Empty by default: everything is included. */
     private Set<String> excludedOrigins() {
         return new HashSet<>(
@@ -507,11 +533,27 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                             @Override
                             public void onAuthenticationSucceeded(
                                     BiometricPrompt.AuthenticationResult result) {
-                                Cipher authorised =
-                                        result.getCryptoObject().getCipher();
-                                PostTask.postTask(
-                                        TaskTraits.BEST_EFFORT_MAY_BLOCK,
-                                        () -> runEncryptedImport(source, new char[0], authorised));
+                                Cipher authorised = result.getCryptoObject().getCipher();
+                                if (!requireBoth()) {
+                                    PostTask.postTask(
+                                            TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                            () ->
+                                                    runEncryptedImport(
+                                                            source, new char[0], authorised));
+                                    return;
+                                }
+                                // Two factors: the fingerprint has been proven, now prove the
+                                // password. Decrypting through the password wrap is what actually
+                                // checks it - accepting a typed string and then ignoring it would
+                                // be theatre.
+                                promptForPassword(
+                                        /* confirm= */ false,
+                                        typed ->
+                                                PostTask.postTask(
+                                                        TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                                        () ->
+                                                                runEncryptedImport(
+                                                                        source, typed, null)));
                             }
 
                             @Override

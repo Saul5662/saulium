@@ -1,0 +1,21 @@
+Name: JSch (mwiede fork)
+Short Name: jsch
+URL: https://github.com/mwiede/jsch
+Version: 0.2.26
+License: BSD-3-Clause
+License File: LICENSE
+Security Critical: yes
+Shipped: yes
+
+Description:
+Pure-Java SSH2 implementation providing the SFTP client used to upload encrypted
+profile backups.
+
+The mwiede fork is used rather than the original com.jcraft:jsch, which has been
+unmaintained since 2018 (0.1.55) and lacks modern key exchange, ed25519 keys and
+current ciphers. The fork is API-compatible and actively maintained.
+
+Local Modifications:
+None. The jar is the unmodified artifact from Maven Central
+(com.github.mwiede:jsch:0.2.26), verified against its published SHA-1
+55225f67814475ef0a0095850500eedf70710385.

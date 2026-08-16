@@ -21,6 +21,17 @@ found in the LICENSE file.
         android:summary="Replace everything in this browser with the contents of a previously exported .zip file." />
 
     <Preference
+        android:fragment="org.chromium.chrome.browser.settings.BackupDestinationSettings"
+        android:key="backup_destination"
+        android:title="Backup destination"
+        android:summary="Upload backups to a server automatically. Off by default." />
+
+    <org.chromium.components.browser_ui.settings.ChromeSwitchPreference
+        android:key="backup_require_both"
+        android:title="Require password with fingerprint"
+        android:summary="Ask for the backup password as well as your fingerprint when restoring on this device. The password alone still restores a backup on another device." />
+
+    <Preference
         android:key="backup_site_data"
         android:title="Site data to include"
         android:summary="Choose which sites' stored data goes into backups. Everything is included by default." />
