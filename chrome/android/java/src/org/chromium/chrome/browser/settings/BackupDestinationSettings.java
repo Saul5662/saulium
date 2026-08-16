@@ -4,8 +4,12 @@
 
 package org.chromium.chrome.browser.settings;
 
-import android.content.SharedPreferences;
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
+import android.provider.Settings;
 import android.text.InputType;
 
 import androidx.preference.EditTextPreference;
@@ -14,7 +18,6 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.TwoStatePreference;
 
-import org.chromium.base.ContextUtils;
 import org.chromium.base.Log;
 import org.chromium.base.supplier.MonotonicObservableSupplier;
 import org.chromium.base.supplier.NonNullObservableSupplier;
@@ -24,10 +27,11 @@ import org.chromium.base.task.TaskTraits;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
+import org.chromium.chrome.browser.backup.BackupKeyVault;
+import org.chromium.chrome.browser.backup.BackupPrefs;
+import org.chromium.chrome.browser.backup.BackupScheduler;
 import org.chromium.chrome.browser.backup.BackupTarget;
-import org.chromium.chrome.browser.backup.S3Target;
-import org.chromium.chrome.browser.backup.SftpTarget;
-import org.chromium.chrome.browser.backup.WebDavTarget;
+import org.chromium.chrome.browser.backup.BackupTargets;
 import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
 import org.chromium.components.browser_ui.settings.SettingsUtils;
 import org.chromium.ui.widget.Toast;
@@ -48,20 +52,16 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
         implements EmbeddableSettingsPage {
     private static final String TAG = "BackupDestination";
 
-    static final String PREF_TYPE = "backup_target_type";
-    static final String PREF_URL = "backup_url";
-    static final String PREF_USERNAME = "backup_username";
-    static final String PREF_PASSWORD = "backup_password";
-    static final String PREF_BUCKET = "backup_bucket";
-    static final String PREF_REGION = "backup_region";
+    private static final String PREF_TYPE = BackupPrefs.TARGET_TYPE;
+    private static final String PREF_URL = BackupPrefs.URL;
+    private static final String PREF_USERNAME = BackupPrefs.USERNAME;
+    private static final String PREF_PASSWORD = BackupPrefs.PASSWORD;
+    private static final String PREF_BUCKET = BackupPrefs.BUCKET;
+    private static final String PREF_REGION = BackupPrefs.REGION;
 
-    static final String TYPE_NONE = "none";
-    static final String TYPE_WEBDAV = "webdav";
-    static final String TYPE_S3 = "s3";
-    static final String TYPE_SFTP = "sftp";
-
-    /** Host key pinned on first connection, checked on every later one. */
-    static final String PREF_HOST_KEY = "backup_sftp_host_key";
+    private static final String TYPE_NONE = BackupPrefs.TYPE_NONE;
+    private static final String TYPE_S3 = BackupPrefs.TYPE_S3;
+    private static final String TYPE_SFTP = BackupPrefs.TYPE_SFTP;
 
     private final NonNullObservableSupplier<String> mPageTitle =
             ObservableSuppliers.createNonNull("Backup destination");
@@ -108,7 +108,222 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
                     });
         }
 
+        wireOnClose();
+        wireAllowMetered();
+        wireUnrestricted();
         applyVisibility(currentType());
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        // The exemption is granted in the system's own dialog, so the answer only arrives when we
+        // come back. Re-read it rather than trusting what the row said when it was built.
+        wireUnrestricted();
+    }
+
+    // -------------------------------------------------------- automatic backups
+
+    /**
+     * Wires the on-close switch, which cannot simply be flipped.
+     *
+     * <p>Turning it on means storing key material that a manual export never stores, so the switch
+     * asks for consent and for the password before it will stay on. If either is declined it snaps
+     * back, rather than sitting on while doing nothing.
+     */
+    private void wireOnClose() {
+        TwoStatePreference toggle = findPreference(BackupPrefs.ON_CLOSE);
+        if (toggle == null) return;
+
+        // Read through to what actually governs behaviour. The preference framework's own value
+        // would say "on" after a failed enrolment, and the switch would then be a lie.
+        toggle.setChecked(BackupPrefs.bool(BackupPrefs.ON_CLOSE) && BackupKeyVault.isEnrolled());
+
+        toggle.setOnPreferenceChangeListener(
+                (pref, value) -> {
+                    if (!((Boolean) value)) {
+                        disableOnClose();
+                        return true;
+                    }
+                    // Do not accept the change yet: it is only real once a password is enrolled.
+                    confirmEnrolment(toggle);
+                    return false;
+                });
+    }
+
+    private void wireAllowMetered() {
+        TwoStatePreference toggle = findPreference(BackupPrefs.ALLOW_METERED);
+        if (toggle == null) return;
+        toggle.setChecked(BackupPrefs.bool(BackupPrefs.ALLOW_METERED));
+        toggle.setOnPreferenceChangeListener(
+                (pref, value) -> {
+                    BackupPrefs.get()
+                            .edit()
+                            .putBoolean(BackupPrefs.ALLOW_METERED, (Boolean) value)
+                            .apply();
+                    // The constraint is baked into the pending job, so a queued upload would keep
+                    // the old rule. Drop it; the next session end schedules one with the new one.
+                    BackupScheduler.cancel();
+                    return true;
+                });
+    }
+
+    /**
+     * Offers to lift the system's background restrictions.
+     *
+     * <p>By default a scheduled backup waits for a charger, which needs no permission and is sound
+     * anyway for a several-hundred-megabyte upload. The reason it is not merely a preference is
+     * that battery saver blocks a background app's network at the firewall, so without either a
+     * charger or this exemption the upload cannot connect at all — the job sits unrunnable.
+     *
+     * <p>Only offered when it would change something. Once granted, the row says so and stops
+     * inviting a second trip to a settings screen that has nothing left to do.
+     */
+    private void wireUnrestricted() {
+        Preference pref = findPreference("backup_unrestricted");
+        if (pref == null) return;
+
+        Activity activity = getActivity();
+        boolean granted =
+                activity != null && BackupScheduler.hasUnrestrictedBackgroundAccess(activity);
+
+        if (granted) {
+            pref.setSummary("Allowed. Backups can run on battery as well as while charging.");
+            pref.setOnPreferenceClickListener(null);
+            pref.setSelectable(false);
+            return;
+        }
+
+        pref.setSummary(
+                "Backups currently wait until the phone is charging, because battery saver blocks"
+                    + " background uploads. Tap to allow them any time.");
+        pref.setSelectable(true);
+        pref.setOnPreferenceClickListener(
+                preference -> {
+                    requestUnrestricted();
+                    return true;
+                });
+    }
+
+    @SuppressWarnings("BatteryLife") // Deliberate: see wireUnrestricted() for why waiting for a
+    // charger is otherwise the only option.
+    private void requestUnrestricted() {
+        Activity activity = getActivity();
+        if (activity == null) return;
+        try {
+            Intent intent =
+                    new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
+                            .setData(Uri.parse("package:" + activity.getPackageName()));
+            startActivity(intent);
+            // A pending job keeps the constraints it was scheduled with, and updateCurrent is off
+            // so scheduling again would not replace it. Drop it; the next session end schedules a
+            // fresh one that reflects whatever the user just chose.
+            BackupScheduler.cancel();
+        } catch (android.content.ActivityNotFoundException e) {
+            // Some builds hide the direct request. Fall back to the list and let the user find us.
+            Log.w(TAG, "No direct battery optimisation dialog; opening the list", e);
+            try {
+                startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+            } catch (android.content.ActivityNotFoundException ignored) {
+                Toast.makeText(
+                                activity,
+                                "This device has no battery optimisation settings screen",
+                                Toast.LENGTH_LONG)
+                        .show();
+            }
+        }
+    }
+
+    /**
+     * States the trade before enrolling, in the words that matter.
+     *
+     * <p>Automatic backups are the case where the phone is gone, so they have to be restorable
+     * without it — which means key material sits on the device where a manual export would have
+     * left none. That is a genuine reduction in security and the user is the one who gets to accept
+     * it.
+     */
+    private void confirmEnrolment(TwoStatePreference toggle) {
+        Activity activity = getActivity();
+        if (activity == null) return;
+
+        if (BackupTargets.fromPreferences() == null) {
+            Toast.makeText(activity, "Set a destination first", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        new AlertDialog.Builder(activity)
+                .setTitle("Back up automatically?")
+                .setMessage(
+                        "A backup made after you close the browser has nobody to ask for a"
+                            + " password, so one has to be kept on this phone — stretched and"
+                            + " sealed in hardware, never the password itself.\n\nThat is what"
+                            + " makes an automatic backup restorable if this phone is lost or"
+                            + " destroyed. It also means anything able to run as this browser on"
+                            + " an unlocked phone could decrypt those backups. Manual exports are"
+                            + " unaffected: they keep nothing behind.")
+                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
+                .setPositiveButton(
+                        "Continue",
+                        (dialog, which) -> {
+                            dialog.dismiss();
+                            BackupPasswordDialog.show(
+                                    activity,
+                                    /* confirm= */ true,
+                                    "Set the backup password",
+                                    "Automatic backups will be encrypted with this password. It is"
+                                        + " the only way to restore them on another device, and it"
+                                        + " cannot be recovered if you forget it.",
+                                    password -> enroll(toggle, password));
+                        })
+                .show();
+    }
+
+    private void enroll(TwoStatePreference toggle, char[] password) {
+        Activity activity = getActivity();
+        if (activity == null) return;
+        Toast.makeText(activity, "Preparing…", Toast.LENGTH_SHORT).show();
+
+        // PBKDF2 at 210,000 iterations takes a noticeable moment; off the UI thread it goes.
+        PostTask.postTask(
+                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                () -> {
+                    String message;
+                    boolean enrolled;
+                    try {
+                        BackupKeyVault.enroll(password);
+                        enrolled = true;
+                        message = "Backups will run after you close the browser";
+                    } catch (Exception e) {
+                        Log.w(TAG, "Could not enrol automatic backups", e);
+                        enrolled = false;
+                        message = "Could not set this up: " + e.getMessage();
+                    } finally {
+                        java.util.Arrays.fill(password, ' ');
+                    }
+
+                    final boolean succeeded = enrolled;
+                    final String toast = message;
+                    PostTask.postTask(
+                            TaskTraits.UI_DEFAULT,
+                            () -> {
+                                if (succeeded) {
+                                    BackupPrefs.get()
+                                            .edit()
+                                            .putBoolean(BackupPrefs.ON_CLOSE, true)
+                                            .apply();
+                                    toggle.setChecked(true);
+                                }
+                                if (getActivity() == null) return;
+                                Toast.makeText(getActivity(), toast, Toast.LENGTH_LONG).show();
+                            });
+                });
+    }
+
+    /** Turns the feature off and forgets the key material that made it possible. */
+    private void disableOnClose() {
+        BackupPrefs.get().edit().putBoolean(BackupPrefs.ON_CLOSE, false).apply();
+        BackupScheduler.cancel();
+        PostTask.postTask(TaskTraits.BEST_EFFORT_MAY_BLOCK, BackupKeyVault::clear);
     }
 
     @Override
@@ -172,78 +387,11 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
     }
 
     /**
-     * Builds the configured target, or null when the settings are incomplete.
-     *
-     * <p>Shared with the upload path, so a destination that tests clean is the same one that runs
-     * unattended.
-     */
-    static @Nullable BackupTarget buildTarget() {
-        SharedPreferences prefs = ContextUtils.getAppSharedPreferences();
-        String type = prefs.getString(PREF_TYPE, TYPE_NONE);
-        String url = prefs.getString(PREF_URL, "");
-        String user = prefs.getString(PREF_USERNAME, "");
-        String password = prefs.getString(PREF_PASSWORD, "");
-        if (url == null || url.isEmpty()) return null;
-
-        if (TYPE_WEBDAV.equals(type)) {
-            return new WebDavTarget(url, user == null ? "" : user, password == null ? "" : password);
-        }
-        if (TYPE_SFTP.equals(type)) {
-            // sftp://host[:port]/remote/dir
-            String rest = url.replaceFirst("^sftp://", "");
-            int slash = rest.indexOf('/');
-            String hostPart = slash == -1 ? rest : rest.substring(0, slash);
-            String remoteDir = slash == -1 ? "." : rest.substring(slash);
-            int port = 22;
-            int colon = hostPart.indexOf(':');
-            String host = hostPart;
-            if (colon > 0) {
-                host = hostPart.substring(0, colon);
-                try {
-                    port = Integer.parseInt(hostPart.substring(colon + 1));
-                } catch (NumberFormatException e) {
-                    port = 22;
-                }
-            }
-            String pinned = prefs.getString(PREF_HOST_KEY, null);
-            final String pinHost = host;
-            return new SftpTarget(
-                    host,
-                    port,
-                    user == null ? "" : user,
-                    remoteDir,
-                    password,
-                    /* privateKeyPath= */ null,
-                    pinned,
-                    (keyType, base64Key, fingerprint) ->
-                            // Trust on first use: remember what answered, so an impostor on a
-                            // later connection is refused rather than silently accepted.
-                            ContextUtils.getAppSharedPreferences()
-                                    .edit()
-                                    .putString(PREF_HOST_KEY, base64Key)
-                                    .apply());
-        }
-        if (TYPE_S3.equals(type)) {
-            String bucket = prefs.getString(PREF_BUCKET, "");
-            String region = prefs.getString(PREF_REGION, "us-east-1");
-            if (bucket == null || bucket.isEmpty()) return null;
-            return new S3Target(
-                    url,
-                    region == null || region.isEmpty() ? "us-east-1" : region,
-                    bucket,
-                    user == null ? "" : user,
-                    password == null ? "" : password,
-                    /* pathStyle= */ true);
-        }
-        return null;
-    }
-
-    /**
      * Checks the destination now, so a wrong address or credential fails here rather than during an
      * unattended upload when nobody is watching.
      */
     private void testConnection() {
-        BackupTarget target = buildTarget();
+        BackupTarget target = BackupTargets.fromPreferences();
         if (target == null) {
             Toast.makeText(getActivity(), "Fill in the address first", Toast.LENGTH_SHORT).show();
             return;

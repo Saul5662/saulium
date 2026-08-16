@@ -68,6 +68,16 @@ by a child template that "extends" this file.
     <!--  Needed for allowing downloaded APKs to be installed. -->
     <uses-permission-sdk-23 android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
 
+    <!--
+      Saulium: lets the backup settings offer to lift background restrictions.
+      Under battery saver the system blocks a background app's network at the
+      firewall, so a scheduled backup upload cannot connect at all; being on the
+      power-save allowlist is what clears it. Declaring the permission only makes
+      the request dialog available - the user still has to accept it, and the
+      feature works without it by waiting for a charger.
+    -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission android:name="android.permission.CAPTURE_KEYBOARD" />
     <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />

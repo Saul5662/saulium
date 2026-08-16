@@ -13,10 +13,6 @@ import android.os.Bundle;
 import android.hardware.biometrics.BiometricPrompt;
 import android.os.Build;
 import android.os.CancellationSignal;
-import android.text.InputType;
-import android.widget.Button;
-import android.widget.EditText;
-import android.widget.LinearLayout;
 
 import androidx.preference.Preference;
 
@@ -31,7 +27,13 @@ import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
 import org.chromium.chrome.browser.backup.BackupCrypto;
+import org.chromium.chrome.browser.backup.BackupProgress;
 import org.chromium.chrome.browser.backup.BackupPipeline;
+import org.chromium.chrome.browser.backup.BackupPrefs;
+import org.chromium.chrome.browser.backup.BackupTarget;
+import org.chromium.chrome.browser.backup.BackupTargets;
+import org.chromium.chrome.browser.backup.CrashReports;
+import org.chromium.chrome.browser.backup.IncrementalBackup;
 import org.chromium.chrome.browser.backup.ProfileArchive;
 import org.chromium.chrome.browser.lifetime.ApplicationLifetime;
 import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
@@ -75,6 +77,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
 
     private static final int REQUEST_EXPORT = 3001;
     private static final int REQUEST_IMPORT = 3002;
+    private static final int REQUEST_CRASH_EXPORT = 3003;
 
     // Non-translated strings, matching the convention DeveloperSettings uses for
     // pages that are not part of upstream Chrome.
@@ -88,27 +91,8 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
         "app_chrome", "app_tabs", "app_active_tabs", "shared_prefs", "databases",
     };
 
-    /**
-     * Directory names skipped anywhere in the tree. These are pure caches: they
-     * dominate the profile on disk (hundreds of MB) while carrying nothing the
-     * user would miss, and some contain absolute paths that would not survive
-     * being restored onto another device anyway.
-     */
-    private static final String[] SKIP_DIRS = {
-        "Cache", "Code Cache", "GPUCache", "DawnCache", "DawnGraphiteCache", "DawnWebGPUCache",
-        "GPUPersistentCache", "Crashpad", "Crash Reports", "component_crx_cache",
-        "extensions_crx_cache", "OnDeviceHeadSuggestModel", "Subresource Filter",
-        "Shared Dictionary", "blob_storage", "Service Worker",
-    };
-
     private final NonNullObservableSupplier<String> mPageTitle =
             ObservableSuppliers.createNonNull(MSG_TITLE);
-
-    /** Preference storing IndexedDB origins the user chose to leave out. */
-    private static final String PREF_EXCLUDED_ORIGINS = "saulium_backup_excluded_origins";
-
-    /** When set, restoring on this device needs the password as well as a fingerprint. */
-    private static final String PREF_REQUIRE_BOTH = "saulium_backup_require_both";
 
     /** Held between the password prompt and the file picker returning. */
     private char[] mPendingPassword = new char[0];
@@ -136,9 +120,9 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             toggle.setChecked(requireBoth());
             toggle.setOnPreferenceChangeListener(
                     (pref, value) -> {
-                        org.chromium.base.ContextUtils.getAppSharedPreferences()
+                        BackupPrefs.get()
                                 .edit()
-                                .putBoolean(PREF_REQUIRE_BOTH, (Boolean) value)
+                                .putBoolean(BackupPrefs.REQUIRE_BOTH, (Boolean) value)
                                 .apply();
                         return true;
                     });
@@ -149,6 +133,24 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             siteData.setOnPreferenceClickListener(
                     pref -> {
                         chooseExcludedOrigins();
+                        return true;
+                    });
+        }
+
+        Preference crash = findPreference("export_crash_report");
+        if (crash != null) {
+            crash.setOnPreferenceClickListener(
+                    pref -> {
+                        startCrashExport();
+                        return true;
+                    });
+        }
+
+        Preference restore = findPreference("restore_from_destination");
+        if (restore != null) {
+            restore.setOnPreferenceClickListener(
+                    pref -> {
+                        restoreFromDestination();
                         return true;
                     });
         }
@@ -190,78 +192,18 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                 });
     }
 
-    /** Callback carrying the password the user typed. */
-    private interface PasswordCallback {
-        void onPassword(char[] password);
-    }
-
-    /**
-     * Asks for the backup password.
-     *
-     * <p>Enforces a length floor rather than a character-class rule: length is what actually
-     * resists the offline attack this password has to survive, since an uploaded archive can be
-     * ground against indefinitely.
-     */
-    private void promptForPassword(boolean confirm, PasswordCallback callback) {
-        Activity activity = getActivity();
-        if (activity == null) return;
-
-        LinearLayout layout = new LinearLayout(activity);
-        layout.setOrientation(LinearLayout.VERTICAL);
-        int pad = Math.round(24 * activity.getResources().getDisplayMetrics().density);
-        layout.setPadding(pad, pad / 2, pad, 0);
-
-        EditText first = new EditText(activity);
-        first.setHint("Backup password");
-        first.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
-        layout.addView(first);
-
-        EditText second = null;
-        if (confirm) {
-            second = new EditText(activity);
-            second.setHint("Repeat password");
-            second.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
-            layout.addView(second);
-        }
-        final EditText repeat = second;
-
-        AlertDialog dialog =
-                new AlertDialog.Builder(activity)
-                        .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
-                        .setMessage(
-                                confirm
-                                        ? "This password is the only way to restore the backup on"
-                                                + " another device. It cannot be recovered if you"
-                                                + " forget it."
-                                        : "The password this backup was created with.")
-                        .setView(layout)
-                        .setNegativeButton("Cancel", (d, which) -> d.dismiss())
-                        .setPositiveButton("Continue", (d, which) -> {})
-                        .create();
-
-        // The positive button's listener is replaced after show(), because the stock one dismisses
-        // the dialog whatever the listener does — which would throw away what the user typed the
-        // moment validation rejected it.
-        dialog.setOnShowListener(
-                shown -> {
-                    Button positive = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
-                    positive.setOnClickListener(
-                            view -> {
-                                String value = first.getText().toString();
-                                if (value.length() < 10) {
-                                    toast("Use at least 10 characters.");
-                                    return;
-                                }
-                                if (repeat != null
-                                        && !value.equals(repeat.getText().toString())) {
-                                    toast("The passwords do not match.");
-                                    return;
-                                }
-                                dialog.dismiss();
-                                callback.onPassword(value.toCharArray());
-                            });
-                });
-        dialog.show();
+    /** Asks for the backup password; see {@link BackupPasswordDialog}. */
+    private void promptForPassword(
+            boolean confirm, BackupPasswordDialog.PasswordCallback callback) {
+        BackupPasswordDialog.show(
+                getActivity(),
+                confirm,
+                confirm ? "Set a backup password" : "Enter the backup password",
+                confirm
+                        ? "This password is the only way to restore the backup on another device."
+                                + " It cannot be recovered if you forget it."
+                        : "The password this backup was created with.",
+                callback);
     }
 
     private static String suggestedFileName() {
@@ -304,7 +246,10 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
         if (resultCode != Activity.RESULT_OK || data == null || data.getData() == null) return;
         Uri uri = data.getData();
 
-        if (requestCode == REQUEST_EXPORT) {
+        if (requestCode == REQUEST_CRASH_EXPORT) {
+            toast("Saving crash report…");
+            PostTask.postTask(TaskTraits.BEST_EFFORT_MAY_BLOCK, () -> runCrashExport(uri));
+        } else if (requestCode == REQUEST_EXPORT) {
             toast("Exporting profile…");
             PostTask.postTask(TaskTraits.BEST_EFFORT_MAY_BLOCK, () -> runExport(uri));
         } else if (requestCode == REQUEST_IMPORT) {
@@ -352,7 +297,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                                 root,
                                 scratch,
                                 out,
-                                excludedOrigins(),
+                                BackupPrefs.excludedOrigins(),
                                 password,
                                 publicKey,
                                 /* smallest= */ false);
@@ -373,15 +318,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     }
 
     private boolean requireBoth() {
-        return org.chromium.base.ContextUtils.getAppSharedPreferences()
-                .getBoolean(PREF_REQUIRE_BOTH, false);
-    }
-
-    /** IndexedDB origins the user chose to leave out. Empty by default: everything is included. */
-    private Set<String> excludedOrigins() {
-        return new HashSet<>(
-                org.chromium.base.ContextUtils.getAppSharedPreferences()
-                        .getStringSet(PREF_EXCLUDED_ORIGINS, java.util.Collections.emptySet()));
+        return BackupPrefs.bool(BackupPrefs.REQUIRE_BOTH);
     }
 
     /**
@@ -411,7 +348,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             toast("No site data stored yet.");
             return;
         }
-        Set<String> excluded = excludedOrigins();
+        Set<String> excluded = BackupPrefs.excludedOrigins();
         String[] labels = new String[origins.size()];
         boolean[] included = new boolean[origins.size()];
         for (int i = 0; i < origins.size(); i++) {
@@ -435,9 +372,9 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                             for (int i = 0; i < origins.size(); i++) {
                                 if (!included[i]) nowExcluded.add(origins.get(i).origin);
                             }
-                            org.chromium.base.ContextUtils.getAppSharedPreferences()
+                            BackupPrefs.get()
                                     .edit()
-                                    .putStringSet(PREF_EXCLUDED_ORIGINS, nowExcluded)
+                                    .putStringSet(BackupPrefs.EXCLUDED_ORIGINS, nowExcluded)
                                     .apply();
                             toast(
                                     nowExcluded.isEmpty()
@@ -462,14 +399,35 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             runLegacyZipImport(source);
             return;
         }
-        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> promptForRestore(source));
+        PostTask.postTask(
+                TaskTraits.UI_DEFAULT,
+                () ->
+                        promptForUnlock(
+                                (password, cipher) ->
+                                        PostTask.postTask(
+                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                                () ->
+                                                        runEncryptedImport(
+                                                                source, password, cipher))));
     }
 
     /**
      * Chooses how to unlock a restore: fingerprint if this device holds the key, otherwise the
      * password. The password is always offered, because a device key is lost with the device.
      */
-    private void promptForRestore(Uri source) {
+    /**
+     * Receives whichever credential the user proved.
+     *
+     * <p>Always invoked on the UI thread. It is the continuation of a dialog flow, and callers
+     * build UI from it — a progress dialog cannot be constructed off the UI thread. Each caller
+     * posts its own blocking work, so delivering on a background thread here would be both wrong
+     * and redundant.
+     */
+    private interface UnlockCallback {
+        void onUnlocked(char[] password, @Nullable Cipher cipher);
+    }
+
+    private void promptForUnlock(UnlockCallback callback) {
         Activity activity = getActivity();
         if (activity == null) return;
 
@@ -482,10 +440,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
         if (privateKey == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.P) {
             promptForPassword(
                     /* confirm= */ false,
-                    password ->
-                            PostTask.postTask(
-                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
-                                    () -> runEncryptedImport(source, password, null)));
+                    password -> callback.onUnlocked(password, null));
             return;
         }
 
@@ -497,10 +452,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
             Log.w(TAG, "Device key unusable, falling back to password", e);
             promptForPassword(
                     /* confirm= */ false,
-                    password ->
-                            PostTask.postTask(
-                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
-                                    () -> runEncryptedImport(source, password, null)));
+                    password -> callback.onUnlocked(password, null));
             return;
         }
 
@@ -519,10 +471,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                 (dialog, which) ->
                         promptForPassword(
                                 /* confirm= */ false,
-                                password ->
-                                        PostTask.postTask(
-                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
-                                                () -> runEncryptedImport(source, password, null))));
+                                password -> callback.onUnlocked(password, null)));
 
         builder.build()
                 .authenticate(
@@ -535,11 +484,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                                     BiometricPrompt.AuthenticationResult result) {
                                 Cipher authorised = result.getCryptoObject().getCipher();
                                 if (!requireBoth()) {
-                                    PostTask.postTask(
-                                            TaskTraits.BEST_EFFORT_MAY_BLOCK,
-                                            () ->
-                                                    runEncryptedImport(
-                                                            source, new char[0], authorised));
+                                    callback.onUnlocked(new char[0], authorised);
                                     return;
                                 }
                                 // Two factors: the fingerprint has been proven, now prove the
@@ -548,12 +493,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
                                 // be theatre.
                                 promptForPassword(
                                         /* confirm= */ false,
-                                        typed ->
-                                                PostTask.postTask(
-                                                        TaskTraits.BEST_EFFORT_MAY_BLOCK,
-                                                        () ->
-                                                                runEncryptedImport(
-                                                                        source, typed, null)));
+                                        typed -> callback.onUnlocked(typed, null));
                             }
 
                             @Override
@@ -566,6 +506,299 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     /** BIOMETRIC_STRONG, spelled out to avoid depending on androidx.biometric. */
     private static int BiometricManagerStrong() {
         return android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG;
+    }
+
+    // ------------------------------------------------------------ crash export
+
+    /**
+     * Offers to save whatever crash evidence exists.
+     *
+     * <p>Checked before the picker opens: sending someone to choose a filename and then telling
+     * them there was nothing to save is a worse experience than saying so up front.
+     */
+    private void startCrashExport() {
+        PostTask.postTask(
+                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                () -> {
+                    int count = CrashReports.list().size();
+                    PostTask.postTask(
+                            TaskTraits.UI_DEFAULT,
+                            () -> {
+                                if (count == 0) {
+                                    toast("No crash reports on this device");
+                                    return;
+                                }
+                                Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+                                intent.addCategory(Intent.CATEGORY_OPENABLE);
+                                intent.setType("application/zip");
+                                intent.putExtra(
+                                        Intent.EXTRA_TITLE,
+                                        String.format(
+                                                Locale.US,
+                                                "saulium-crash-%d.zip",
+                                                System.currentTimeMillis() / 1000));
+                                startActivityForResult(intent, REQUEST_CRASH_EXPORT);
+                            });
+                });
+    }
+
+    private void runCrashExport(Uri target) {
+        try (OutputStream out = getActivity().getContentResolver().openOutputStream(target)) {
+            if (out == null) throw new IOException("could not open the chosen file");
+            int written = CrashReports.exportTo(out, null);
+            postToast(
+                    written == 0
+                            ? "No crash reports to save"
+                            : String.format(Locale.US, "Saved %d crash report(s)", written));
+        } catch (Exception e) {
+            Log.e(TAG, "crash export failed", e);
+            postToast("Could not save the crash report: " + e.getMessage());
+        }
+    }
+
+    // --------------------------------------------------- restore from a server
+
+    /** Lists what the configured destination holds and offers to restore one of them. */
+    private void restoreFromDestination() {
+        BackupTarget target = BackupTargets.fromPreferences();
+        if (target == null) {
+            toast("Set a backup destination first");
+            return;
+        }
+        toast("Looking for backups…");
+        PostTask.postTask(
+                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                () -> {
+                    List<String> snapshots;
+                    try {
+                        snapshots = IncrementalBackup.listSnapshots(target);
+                    } catch (IOException e) {
+                        Log.w(TAG, "Could not list snapshots", e);
+                        postToast("Could not reach the destination: " + e.getMessage());
+                        return;
+                    }
+                    PostTask.postTask(
+                            TaskTraits.UI_DEFAULT, () -> showSnapshotPicker(target, snapshots));
+                });
+    }
+
+    private void showSnapshotPicker(BackupTarget target, List<String> snapshots) {
+        Activity activity = getActivity();
+        if (activity == null) return;
+        if (snapshots.isEmpty()) {
+            toast("No backups found at that destination");
+            return;
+        }
+
+        java.text.SimpleDateFormat format =
+                new java.text.SimpleDateFormat("d MMM yyyy, HH:mm", Locale.getDefault());
+        String[] labels = new String[snapshots.size()];
+        for (int i = 0; i < snapshots.size(); i++) {
+            long stamp = IncrementalBackup.timestampOf(snapshots.get(i));
+            labels[i] = stamp < 0 ? snapshots.get(i) : format.format(new java.util.Date(stamp));
+        }
+
+        new AlertDialog.Builder(activity)
+                .setTitle("Restore which backup?")
+                .setItems(
+                        labels,
+                        (dialog, which) -> confirmSnapshotRestore(target, snapshots.get(which)))
+                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
+                .show();
+    }
+
+    private void confirmSnapshotRestore(BackupTarget target, String snapshot) {
+        Activity activity = getActivity();
+        if (activity == null) return;
+        new AlertDialog.Builder(activity)
+                .setTitle("Replace this profile?")
+                .setMessage(
+                        "Everything currently in this browser is discarded and replaced with the"
+                            + " contents of the backup. This cannot be undone. The browser restarts"
+                            + " when the restore finishes.")
+                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
+                .setPositiveButton(
+                        "Restore",
+                        (dialog, which) -> {
+                            dialog.dismiss();
+                            promptForUnlock(
+                                    (password, cipher) -> {
+                                        DialogProgress progress =
+                                                new DialogProgress(activity, "Restoring backup");
+                                        PostTask.postTask(
+                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                                                () ->
+                                                        runSnapshotRestore(
+                                                                target,
+                                                                snapshot,
+                                                                password,
+                                                                cipher,
+                                                                progress));
+                                    });
+                        })
+                .show();
+    }
+
+    private void runSnapshotRestore(
+            BackupTarget target,
+            String snapshot,
+            char[] password,
+            @Nullable Cipher cipher,
+            DialogProgress progress) {
+        File root = dataDirRoot();
+        File staging = new File(root, "profile_import_staging");
+        File scratch = new File(getActivity().getCacheDir(), "restore_scratch");
+        deleteRecursively(staging);
+        staging.mkdirs();
+        scratch.mkdirs();
+
+        int files;
+        try {
+            files =
+                    IncrementalBackup.restore(
+                            target, snapshot, scratch, staging, password, cipher, progress);
+        } catch (Exception e) {
+            Log.e(TAG, "snapshot restore failed", e);
+            deleteRecursively(staging);
+            deleteRecursively(scratch);
+            progress.dismiss();
+            postToast("Restore failed: " + e.getMessage());
+            return;
+        } finally {
+            java.util.Arrays.fill(password, ' ');
+            deleteRecursively(scratch);
+        }
+
+        progress.dismiss();
+        if (files == 0) {
+            deleteRecursively(staging);
+            postToast("Restore failed: that backup contained no files");
+            return;
+        }
+        swapStagedProfile(staging, root, files);
+    }
+
+    /**
+     * A determinate progress dialog driven by {@link BackupProgress}.
+     *
+     * <p>In-app rather than a notification because a restore is something the user is sitting and
+     * waiting for, and because it ends by restarting the browser.
+     */
+    private class DialogProgress implements BackupProgress {
+        private final AlertDialog mDialog;
+        private final android.widget.TextView mLabel;
+        private final android.widget.TextView mPercent;
+        private final android.widget.ProgressBar mBar;
+        private final android.widget.ProgressBar mSpinner;
+
+        DialogProgress(Activity activity, String title) {
+            float density = activity.getResources().getDisplayMetrics().density;
+            int pad = Math.round(24 * density);
+            int gap = Math.round(12 * density);
+            int spinnerSize = Math.round(22 * density);
+
+            android.widget.LinearLayout layout = new android.widget.LinearLayout(activity);
+            layout.setOrientation(android.widget.LinearLayout.VERTICAL);
+            layout.setPadding(pad, gap, pad, gap);
+
+            // Spinner beside the stage name. The bar answers "how far through this stage", the
+            // spinner answers "is anything still happening" — a determinate bar that stops moving
+            // during a slow file looks identical to one that has hung.
+            android.widget.LinearLayout row = new android.widget.LinearLayout(activity);
+            row.setOrientation(android.widget.LinearLayout.HORIZONTAL);
+            row.setGravity(android.view.Gravity.CENTER_VERTICAL);
+
+            mSpinner = new android.widget.ProgressBar(activity);
+            mSpinner.setIndeterminate(true);
+            android.widget.LinearLayout.LayoutParams spinnerParams =
+                    new android.widget.LinearLayout.LayoutParams(spinnerSize, spinnerSize);
+            spinnerParams.setMarginEnd(gap);
+            row.addView(mSpinner, spinnerParams);
+
+            mLabel = new android.widget.TextView(activity);
+            row.addView(
+                    mLabel,
+                    new android.widget.LinearLayout.LayoutParams(
+                            0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+            layout.addView(row);
+
+            android.widget.LinearLayout barRow = new android.widget.LinearLayout(activity);
+            barRow.setOrientation(android.widget.LinearLayout.HORIZONTAL);
+            barRow.setGravity(android.view.Gravity.CENTER_VERTICAL);
+            android.widget.LinearLayout.LayoutParams barRowParams =
+                    new android.widget.LinearLayout.LayoutParams(
+                            android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
+            barRowParams.topMargin = gap;
+            layout.addView(barRow, barRowParams);
+
+            mBar =
+                    new android.widget.ProgressBar(
+                            activity, null, android.R.attr.progressBarStyleHorizontal);
+            mBar.setMax(100);
+            barRow.addView(
+                    mBar,
+                    new android.widget.LinearLayout.LayoutParams(
+                            0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+
+            mPercent = new android.widget.TextView(activity);
+            mPercent.setMinEms(3);
+            mPercent.setGravity(android.view.Gravity.END);
+            android.widget.LinearLayout.LayoutParams percentParams =
+                    new android.widget.LinearLayout.LayoutParams(
+                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
+            percentParams.setMarginStart(gap);
+            barRow.addView(mPercent, percentParams);
+
+            mDialog =
+                    new AlertDialog.Builder(activity)
+                            .setTitle(title)
+                            .setView(layout)
+                            .setCancelable(false)
+                            .create();
+            mDialog.show();
+        }
+
+        @Override
+        public void stage(String label, int index, int count) {
+            PostTask.postTask(
+                    TaskTraits.UI_DEFAULT,
+                    () -> {
+                        mLabel.setText(
+                                String.format(
+                                        Locale.US, "%s (%d of %d)", label, index + 1, count));
+                        mBar.setProgress(0);
+                        mPercent.setText("");
+                    });
+        }
+
+        @Override
+        public void progress(long done, long total) {
+            int percent = total > 0 ? (int) Math.min(100, (done * 100) / total) : 0;
+            PostTask.postTask(
+                    TaskTraits.UI_DEFAULT,
+                    () -> {
+                        boolean known = total > 0;
+                        mBar.setIndeterminate(!known);
+                        if (known) {
+                            mBar.setProgress(percent);
+                            mPercent.setText(String.format(Locale.US, "%d%%", percent));
+                        } else {
+                            // No denominator, so no number. Showing "0%" for an unknown total
+                            // reads as stalled.
+                            mPercent.setText("");
+                        }
+                    });
+        }
+
+        void dismiss() {
+            PostTask.postTask(
+                    TaskTraits.UI_DEFAULT,
+                    () -> {
+                        if (mDialog.isShowing()) mDialog.dismiss();
+                    });
+        }
     }
 
     private void runEncryptedImport(
@@ -698,20 +931,6 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
     }
 
     // ------------------------------------------------------------------ utils
-
-    private static boolean shouldSkip(String dirName) {
-        for (String skip : SKIP_DIRS) {
-            if (skip.equals(dirName)) return true;
-        }
-        return false;
-    }
-
-    private static @Nullable String relativePath(File root, File file) {
-        String rootPath = root.getAbsolutePath() + File.separator;
-        String filePath = file.getAbsolutePath();
-        if (!filePath.startsWith(rootPath)) return null;
-        return filePath.substring(rootPath.length());
-    }
 
     private static long copy(InputStream in, OutputStream out) throws IOException {
         byte[] buffer = new byte[16 * 1024];

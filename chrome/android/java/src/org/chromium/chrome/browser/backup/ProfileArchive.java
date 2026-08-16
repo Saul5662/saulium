@@ -141,6 +141,48 @@ public final class ProfileArchive {
     }
 
     /**
+     * Lists every file a backup would include, applying the same skip and exclusion rules {@link
+     * #pack} does.
+     *
+     * <p>Shared with the incremental store deliberately: if the two disagreed about what belongs in
+     * a profile, a full export and an incremental snapshot of the same device would restore to
+     * different browsers, and only one of them would be right.
+     *
+     * <p>Blocking; never call on the UI thread.
+     */
+    public static List<File> listFiles(File dataRoot, Set<String> excludedOrigins) {
+        List<File> files = new ArrayList<>();
+        for (String dir : PROFILE_DIRS) {
+            File start = new File(dataRoot, dir);
+            if (start.exists()) collect(start, dataRoot, excludedOrigins, files);
+        }
+        return files;
+    }
+
+    private static void collect(
+            File file, File dataRoot, Set<String> excludedOrigins, List<File> out) {
+        if (file.isDirectory()) {
+            if (SKIP_DIRS.contains(file.getName())) return;
+            if (isExcludedOrigin(file, dataRoot, excludedOrigins)) return;
+            File[] children = file.listFiles();
+            if (children == null) return;
+            for (File child : children) collect(child, dataRoot, excludedOrigins, out);
+            return;
+        }
+        out.add(file);
+    }
+
+    /** Path of {@code file} relative to the data root, as stored in an archive or manifest. */
+    public static String pathOf(File file, File dataRoot) {
+        return relativePath(file, dataRoot);
+    }
+
+    /** Resolves a stored path back to a file, refusing anything that escapes the root. */
+    public static File resolve(File dataRoot, String path) throws IOException {
+        return safeTarget(dataRoot, path);
+    }
+
+    /**
      * Writes every included file into {@code dest}.
      *
      * <p>Blocking; never call on the UI thread.

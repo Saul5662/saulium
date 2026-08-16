@@ -110,6 +110,63 @@ public final class BackupCrypto {
         }
     }
 
+    /**
+     * A password already stretched into a key-encryption key, together with the salt and iteration
+     * count that produced it.
+     *
+     * <p>Carrying the three together is what lets a backup be written without the password itself
+     * being present: the header records the salt and count, so {@link #decryptWithPassword} on any
+     * device re-derives the same KEK from the typed password. Separating them would produce an
+     * archive nothing could open.
+     *
+     * @see BackupKeyVault
+     */
+    public static final class PasswordKey {
+        final byte[] kek;
+        final byte[] salt;
+        final int iterations;
+
+        public PasswordKey(byte[] kek, byte[] salt, int iterations) {
+            // The header has a fixed-width salt field, so a salt of the wrong length would write
+            // an archive whose remaining fields are all misread. Fail at construction instead.
+            if (salt.length != SALT_LENGTH) {
+                throw new IllegalArgumentException("Salt must be " + SALT_LENGTH + " bytes");
+            }
+            if (kek.length != DATA_KEY_LENGTH) {
+                throw new IllegalArgumentException("Key must be " + DATA_KEY_LENGTH + " bytes");
+            }
+            this.kek = kek;
+            this.salt = salt;
+            this.iterations = iterations;
+        }
+
+        /** Wipes the key material. Call once the archive has been written. */
+        public void clear() {
+            java.util.Arrays.fill(kek, (byte) 0);
+        }
+    }
+
+    /**
+     * Stretches {@code password} against a fresh random salt.
+     *
+     * <p>Blocking, and deliberately slow — see {@link #PBKDF2_ITERATIONS}. Never call on the UI
+     * thread.
+     */
+    public static PasswordKey deriveKeyFromPassword(char[] password)
+            throws BackupCryptoException {
+        if (password.length == 0) {
+            throw new BackupCryptoException("A recovery password is required.", null);
+        }
+        byte[] salt = new byte[SALT_LENGTH];
+        new SecureRandom().nextBytes(salt);
+        try {
+            SecretKey kek = deriveKey(password, salt, PBKDF2_ITERATIONS);
+            return new PasswordKey(kek.getEncoded(), salt, PBKDF2_ITERATIONS);
+        } catch (GeneralSecurityException e) {
+            throw new BackupCryptoException("Could not derive a key from the password.", e);
+        }
+    }
+
     // ---------------------------------------------------------------- key pair
 
     /**
@@ -236,28 +293,44 @@ public final class BackupCrypto {
     public static void encrypt(
             File source, OutputStream dest, char[] password, @Nullable PublicKey publicKey)
             throws BackupCryptoException {
-        if (password.length == 0) {
-            throw new BackupCryptoException("A recovery password is required.", null);
+        PasswordKey key = deriveKeyFromPassword(password);
+        try {
+            encrypt(source, dest, key, publicKey);
+        } finally {
+            key.clear();
         }
+    }
+
+    /**
+     * Encrypts {@code source} into {@code dest} using an already-stretched password key.
+     *
+     * <p>This is the entry point the unattended on-close job uses: it holds a {@link PasswordKey}
+     * recovered from {@link BackupKeyVault} but never the password, and the archive it writes is
+     * nonetheless openable anywhere with that password. Behaviour is otherwise identical to {@link
+     * #encrypt(File, OutputStream, char[], PublicKey)}.
+     *
+     * <p>Blocking; never call on the UI thread. The caller owns {@code key} and should clear it.
+     */
+    public static void encrypt(
+            File source, OutputStream dest, PasswordKey key, @Nullable PublicKey publicKey)
+            throws BackupCryptoException {
         try (FileInputStream in = new FileInputStream(source);
                 DataOutputStream out = new DataOutputStream(new BufferedOutputStream(dest))) {
             SecureRandom random = new SecureRandom();
             byte[] dataKey = new byte[DATA_KEY_LENGTH];
             random.nextBytes(dataKey);
-            byte[] salt = new byte[SALT_LENGTH];
-            random.nextBytes(salt);
             byte[] noncePrefix = new byte[NONCE_PREFIX_LENGTH];
             random.nextBytes(noncePrefix);
 
-            byte[] passwordWrapped = wrapWithPassword(dataKey, password, salt);
+            byte[] passwordWrapped = wrapWithAes(dataKey, new SecretKeySpec(key.kek, "AES"));
             byte[] keyWrapped = publicKey == null ? new byte[0] : wrapWithPublicKey(dataKey, publicKey);
 
             out.write(MAGIC);
             out.writeInt(FORMAT_VERSION);
             out.writeInt(CHUNK_SIZE);
             out.write(noncePrefix);
-            out.writeInt(PBKDF2_ITERATIONS);
-            out.write(salt);
+            out.writeInt(key.iterations);
+            out.write(key.salt);
             out.writeInt(passwordWrapped.length);
             out.write(passwordWrapped);
             out.writeInt(keyWrapped.length);
@@ -311,6 +384,36 @@ public final class BackupCrypto {
         } catch (IOException | GeneralSecurityException e) {
             throw new BackupCryptoException(
                     "Could not decrypt the backup. Wrong password, or the file is damaged.", e);
+        }
+    }
+
+    /**
+     * Decrypts using an already-stretched password key rather than a typed password.
+     *
+     * <p>For unattended work that has to read its own archives back — retention, which must know
+     * which chunks a surviving snapshot still references, and has nobody to prompt.
+     *
+     * <p>Only works on an archive written under the same enrolment: the key encrypts nothing by
+     * itself, it is the output of PBKDF2 over a specific salt and iteration count, so a file whose
+     * header names different ones needs the password itself. That case is reported rather than
+     * guessed at, because the alternative — treating "cannot read" as "references nothing" — would
+     * collect chunks that snapshot still needs.
+     */
+    public static void decryptWithStoredKey(InputStream source, File dest, PasswordKey key)
+            throws BackupCryptoException {
+        try (DataInputStream in = new DataInputStream(new BufferedInputStream(source));
+                FileOutputStream out = new FileOutputStream(dest)) {
+            Header header = readHeader(in);
+            if (header.iterations != key.iterations
+                    || !java.util.Arrays.equals(header.salt, key.salt)) {
+                throw new BackupCryptoException(
+                        "This archive was written under a different password enrolment.", null);
+            }
+            byte[] dataKey = unwrapWithAes(header.passwordWrapped, new SecretKeySpec(key.kek, "AES"));
+            readChunks(in, out, dataKey, header.noncePrefix);
+            java.util.Arrays.fill(dataKey, (byte) 0);
+        } catch (IOException | GeneralSecurityException e) {
+            throw new BackupCryptoException("Could not decrypt the archive.", e);
         }
     }
 
@@ -409,14 +512,20 @@ public final class BackupCrypto {
         }
     }
 
-    private static byte[] wrapWithPassword(byte[] dataKey, char[] password, byte[] salt)
+    /**
+     * Seals {@code plaintext} under {@code kek} as {@code nonce || ciphertext}.
+     *
+     * <p>The nonce is chosen here, which is fine for an ordinary JCE key. A key held in
+     * AndroidKeyStore refuses a caller-supplied IV outright, so {@link BackupKeyVault} generates
+     * its own sealing rather than calling this.
+     */
+    private static byte[] wrapWithAes(byte[] plaintext, SecretKey kek)
             throws GeneralSecurityException {
-        SecretKey kek = deriveKey(password, salt, PBKDF2_ITERATIONS);
         Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
         byte[] nonce = new byte[NONCE_LENGTH];
         new SecureRandom().nextBytes(nonce);
         cipher.init(Cipher.ENCRYPT_MODE, kek, new GCMParameterSpec(GCM_TAG_BITS, nonce));
-        byte[] sealed = cipher.doFinal(dataKey);
+        byte[] sealed = cipher.doFinal(plaintext);
         byte[] out = new byte[nonce.length + sealed.length];
         System.arraycopy(nonce, 0, out, 0, nonce.length);
         System.arraycopy(sealed, 0, out, nonce.length, sealed.length);

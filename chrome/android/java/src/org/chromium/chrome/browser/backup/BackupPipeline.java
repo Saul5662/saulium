@@ -62,6 +62,31 @@ public final class BackupPipeline {
             @Nullable PublicKey publicKey,
             boolean smallest)
             throws IOException, BackupCrypto.BackupCryptoException {
+        BackupCrypto.PasswordKey key = BackupCrypto.deriveKeyFromPassword(password);
+        try {
+            return exportTo(dataRoot, scratchDir, dest, excludedOrigins, key, publicKey, smallest);
+        } finally {
+            key.clear();
+        }
+    }
+
+    /**
+     * Same as {@link #exportTo(File, File, OutputStream, Set, char[], PublicKey, boolean)}, driven
+     * by an already-stretched password key.
+     *
+     * <p>The unattended on-close job takes this path: it recovers a key from {@link BackupKeyVault}
+     * and never sees the password, yet the archive it writes opens on any device with that
+     * password. The caller owns {@code key} and should clear it.
+     */
+    public static Result exportTo(
+            File dataRoot,
+            File scratchDir,
+            OutputStream dest,
+            Set<String> excludedOrigins,
+            BackupCrypto.PasswordKey key,
+            @Nullable PublicKey publicKey,
+            boolean smallest)
+            throws IOException, BackupCrypto.BackupCryptoException {
         File packed = new File(scratchDir, "backup.pack");
         File compressed = new File(scratchDir, "backup.zst");
         try {
@@ -74,7 +99,7 @@ public final class BackupPipeline {
             }
             long bytes = compressed.length();
 
-            BackupCrypto.encrypt(compressed, dest, password, publicKey);
+            BackupCrypto.encrypt(compressed, dest, key, publicKey);
             return new Result(files, bytes);
         } finally {
             delete(packed);

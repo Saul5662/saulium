@@ -237,6 +237,11 @@ public abstract class BackgroundTaskSchedulerExternalUma {
                 return "PumaUpload";
             case TaskIds.STRUCTURED_METRICS_UPLOAD_JOB_ID:
                 return "StructuredMetricsUpload";
+            case TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID:
+                // Saulium. Needed even though this build reports no metrics: reportTaskFinished()
+                // runs for every completed task, and the assert below is live whenever
+                // enable_java_asserts is set, so an unlisted id crashes the browser process.
+                return "SauliumBackupUpload";
         }
         assert false;
         return null;

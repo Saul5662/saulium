@@ -20,6 +20,8 @@ import org.chromium.base.supplier.OneshotSupplier;
 import org.chromium.build.annotations.MonotonicNonNull;
 import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
+import org.chromium.chrome.browser.backup.BackupScheduler;
+import org.chromium.chrome.browser.backup.CrashReports;
 import org.chromium.chrome.browser.browsing_data.BrowsingDataBridge;
 import org.chromium.chrome.browser.browsing_data.BrowsingDataType;
 import org.chromium.chrome.browser.browsing_data.TimePeriod;
@@ -117,6 +119,10 @@ public class ChromeActivitySessionTracker {
 
         mVariationsSession.initializeWithNative();
         ApplicationStatus.registerApplicationStateListener(createApplicationStateListener());
+
+        // Record uncaught Java exceptions so they can be exported later. Chains to whatever handler
+        // is already installed rather than replacing it, so existing crash reporting is unaffected.
+        CrashReports.installJavaCrashHandler();
     }
 
     /**
@@ -208,6 +214,11 @@ public class ChromeActivitySessionTracker {
         IntentHandler.clearPendingReferrer();
         IntentHandler.clearPendingIncognitoUrl();
         DefaultBrowserInfo.resetDefaultInfoTask();
+
+        // Queue an encrypted profile backup, if one is configured. This only schedules a job; the
+        // work happens later, under system constraints. It is placed after the profile data flush
+        // above so the archive sees what was just written rather than a stale copy.
+        BackupScheduler.onForegroundSessionEnd();
 
         for (Profile profile : mStartupProfileTasksCompleted.getTrackedProfiles()) {
             Tracker tracker = TrackerFactory.getTrackerForProfile(profile);

@@ -1,0 +1,212 @@
+// Copyright 2026 The Ultimatum Authors
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+
+package org.chromium.chrome.browser.backup;
+
+import org.chromium.base.Log;
+import org.chromium.build.annotations.NullMarked;
+
+import java.io.DataInputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+import java.util.concurrent.TimeUnit;
+
+/**
+ * Keeps the destination from growing without limit.
+ *
+ * <p>Two rules. One snapshot per day is kept, because a dozen snapshots of an evening's browsing
+ * are not a dozen useful restore points; and snapshots older than the retention window are dropped.
+ * The most recent snapshot is never dropped whatever its age, so a phone left alone for two months
+ * still has something to restore from.
+ *
+ * <p>Chunks are then collected by reference, not by age. Chunks are shared — that sharing is the
+ * whole point of the store — so a chunk written for January's snapshot may be the only copy of a
+ * file that has not changed since. Deleting by age would quietly gut every older snapshot that
+ * still names it.
+ *
+ * <p>Everything here blocks. Never call it on the UI thread.
+ */
+@NullMarked
+public final class BackupRetention {
+    private static final String TAG = "BackupRetention";
+
+    /** How long snapshots are kept. */
+    public static final int DEFAULT_RETENTION_DAYS = 30;
+
+    private BackupRetention() {}
+
+    /** What a prune removed, for logging and for the settings screen. */
+    public static class Result {
+        public final int snapshotsDeleted;
+        public final int chunksDeleted;
+        public final int snapshotsKept;
+
+        Result(int snapshotsDeleted, int chunksDeleted, int snapshotsKept) {
+            this.snapshotsDeleted = snapshotsDeleted;
+            this.chunksDeleted = chunksDeleted;
+            this.snapshotsKept = snapshotsKept;
+        }
+    }
+
+    /**
+     * Applies both rules and collects whatever is then unreferenced.
+     *
+     * @param nowMillis current time, passed in so the caller owns the clock.
+     */
+    public static Result prune(
+            BackupTarget target,
+            File scratch,
+            BackupCrypto.PasswordKey passwordKey,
+            long nowMillis,
+            int retentionDays,
+            BackupProgress progress)
+            throws IOException, BackupCrypto.BackupCryptoException {
+        final int stages = 3;
+        progress.stage("Reviewing snapshots", 0, stages);
+
+        List<String> snapshots = IncrementalBackup.listSnapshots(target);
+        if (snapshots.isEmpty()) return new Result(0, 0, 0);
+
+        List<String> doomed = selectForDeletion(snapshots, nowMillis, retentionDays);
+        List<String> survivors = new ArrayList<>(snapshots);
+        survivors.removeAll(doomed);
+
+        // Read every survivor before deleting anything. If one cannot be read, stop: the reference
+        // set would be incomplete, and collecting against an incomplete set deletes chunks that a
+        // snapshot still needs. A store that is merely too large is recoverable; one with holes in
+        // it is not.
+        progress.stage("Checking what is still referenced", 1, stages);
+        Set<String> referenced = new HashSet<>();
+        boolean referencesComplete = true;
+        int index = 0;
+        for (String name : survivors) {
+            try {
+                referenced.addAll(chunkIdsOf(target, name, scratch, passwordKey));
+            } catch (BackupCrypto.BackupCryptoException e) {
+                // Written under a different password enrolment, so its chunk names cannot be
+                // derived here. Snapshots may still be pruned by age, but nothing may be collected:
+                // an incomplete reference set would delete data this snapshot still needs.
+                Log.w(TAG, "Cannot read snapshot %s; skipping chunk collection", name, e);
+                referencesComplete = false;
+            }
+            progress.progress(++index, survivors.size());
+        }
+
+        progress.stage("Removing what is no longer needed", 2, stages);
+        int snapshotsDeleted = 0;
+        for (String name : doomed) {
+            try {
+                target.delete(name);
+                snapshotsDeleted++;
+            } catch (IOException e) {
+                // Leaving a snapshot behind is harmless; its chunks simply stay referenced. Do not
+                // let one failure abort the rest.
+                Log.w(TAG, "Could not delete snapshot %s", name, e);
+            }
+        }
+
+        int chunksDeleted = 0;
+        for (BackupTarget.Entry entry : referencesComplete ? target.list() : NO_ENTRIES) {
+            if (!entry.name.startsWith(ChunkStore.CHUNK_PREFIX)) continue;
+            if (referenced.contains(entry.name)) continue;
+            try {
+                target.delete(entry.name);
+                chunksDeleted++;
+            } catch (IOException e) {
+                Log.w(TAG, "Could not delete chunk %s", entry.name, e);
+            }
+        }
+
+        Log.i(
+                TAG,
+                "Retention: kept %d snapshots, removed %d snapshots and %d chunks",
+                survivors.size(),
+                snapshotsDeleted,
+                chunksDeleted);
+        return new Result(snapshotsDeleted, chunksDeleted, survivors.size());
+    }
+
+    /**
+     * Chooses what to drop: everything past the window, and all but the newest of any day.
+     *
+     * <p>{@code snapshots} arrives newest first. The newest overall is always kept.
+     */
+    static List<String> selectForDeletion(
+            List<String> snapshots, long nowMillis, int retentionDays) {
+        long cutoff = nowMillis - TimeUnit.DAYS.toMillis(retentionDays);
+        List<String> doomed = new ArrayList<>();
+        Set<Long> daysSeen = new HashSet<>();
+        boolean first = true;
+        for (String name : snapshots) {
+            long stamp = IncrementalBackup.timestampOf(name);
+            if (stamp < 0) continue; // Not one of ours; leave it alone.
+            if (first) {
+                // Always keep the most recent, however old. A phone that has been off for two
+                // months should still have something to restore.
+                first = false;
+                daysSeen.add(TimeUnit.MILLISECONDS.toDays(stamp));
+                continue;
+            }
+            if (stamp < cutoff) {
+                doomed.add(name);
+                continue;
+            }
+            if (!daysSeen.add(TimeUnit.MILLISECONDS.toDays(stamp))) doomed.add(name);
+        }
+        return doomed;
+    }
+
+    /** Chunk names one snapshot references. */
+    private static Set<String> chunkIdsOf(
+            BackupTarget target, String manifestName, File scratch,
+            BackupCrypto.PasswordKey passwordKey)
+            throws IOException, BackupCrypto.BackupCryptoException {
+        File sealed = new File(scratch, "prune.enc");
+        File payload = new File(scratch, "prune.plain");
+        try {
+            target.download(manifestName, sealed);
+            try (java.io.InputStream in = new FileInputStream(sealed)) {
+                BackupCrypto.decryptWithStoredKey(in, payload, passwordKey);
+            }
+            try (DataInputStream in =
+                    new DataInputStream(
+                            new java.io.BufferedInputStream(new FileInputStream(payload)))) {
+                in.readInt(); // payload version
+                int keyLength = in.readInt();
+                byte[] storeKey = new byte[keyLength];
+                in.readFully(storeKey);
+                ChunkStore store = ChunkStore.fromStoreKey(storeKey);
+                java.util.Arrays.fill(storeKey, (byte) 0);
+                BackupManifest manifest = BackupManifest.readFrom(in);
+                Set<String> ids = new HashSet<>();
+                for (BackupManifest.Entry entry : manifest.entries()) {
+                    try {
+                        ids.add(store.idFor(entry.hash));
+                    } catch (java.security.GeneralSecurityException e) {
+                        throw new BackupCrypto.BackupCryptoException(
+                                "Could not derive a chunk name while pruning.", e);
+                    }
+                }
+                return ids;
+            }
+        } finally {
+            delete(sealed);
+            delete(payload);
+        }
+    }
+
+    /** Empty listing, used to skip collection when the reference set is known to be partial. */
+    private static final List<BackupTarget.Entry> NO_ENTRIES = new ArrayList<>();
+
+    private static void delete(File file) {
+        if (file.exists() && !file.delete()) {
+            Log.w(TAG, "Could not remove scratch file %s", file.getName());
+        }
+    }
+}
