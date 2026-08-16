@@ -13,6 +13,7 @@ import org.chromium.build.annotations.NullMarked;
 import org.chromium.chrome.browser.auxiliary_search.AuxiliarySearchBackgroundTask;
 import org.chromium.chrome.browser.background_sync.BackgroundSyncBackgroundTask;
 import org.chromium.chrome.browser.background_sync.PeriodicBackgroundSyncChromeWakeUpTask;
+import org.chromium.chrome.browser.backup.ProfileBackupTask;
 import org.chromium.chrome.browser.download.service.DownloadBackgroundTask;
 import org.chromium.chrome.browser.notifications.NotificationTriggerBackgroundTask;
 import org.chromium.chrome.browser.notifications.scheduler.NotificationSchedulerTask;
@@ -92,6 +93,8 @@ public class ChromeBackgroundTaskFactory implements BackgroundTaskFactory {
                 return new AuxiliarySearchBackgroundTask();
             case TaskIds.CHROME_SIGNALS_REPORTING_JOB_ID:
                 return new SignalsReportingBackgroundTask();
+            case TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID:
+                return new ProfileBackupTask();
             // End of Java tasks. All native tasks should be listed here.
             case TaskIds.QUERY_TILE_JOB_ID:
             case TaskIds.FEEDV2_REFRESH_JOB_ID:

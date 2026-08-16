@@ -84,6 +84,11 @@ found in the LICENSE file.
             android:title="Allow mobile data"
             android:summary="Off by default, so backups wait for Wi-Fi. A full backup can be hundreds of megabytes." />
 
+        <Preference
+            android:key="backup_unrestricted"
+            android:title="Back up without waiting for a charger"
+            android:summary="Checking…" />
+
     </PreferenceCategory>
 
     <PreferenceCategory android:title="Check">

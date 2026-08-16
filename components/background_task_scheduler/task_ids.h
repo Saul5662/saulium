@@ -160,6 +160,10 @@ enum class TaskIds {
   DWA_UPLOAD_JOB_ID = 117,
   PUMA_UPLOAD_JOB_ID = 118,
   STRUCTURED_METRICS_UPLOAD_JOB_ID = 119,
+  // Saulium: uploads an encrypted profile backup after the browser is closed.
+  // Numbered well clear of the upstream range so pulling in a new Chromium does
+  // not collide with ids added there in the meantime.
+  SAULIUM_BACKUP_UPLOAD_JOB_ID = 200,
 };
 
 }  // namespace background_task
