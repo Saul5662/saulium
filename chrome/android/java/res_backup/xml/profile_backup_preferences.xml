@@ -21,6 +21,11 @@ found in the LICENSE file.
         android:summary="Replace everything in this browser with the contents of a previously exported .zip file." />
 
     <Preference
+        android:key="restore_from_destination"
+        android:title="Restore from destination"
+        android:summary="Fetch a backup from the server you configured, instead of a file on this device." />
+
+    <Preference
         android:fragment="org.chromium.chrome.browser.settings.BackupDestinationSettings"
         android:key="backup_destination"
         android:title="Backup destination"
@@ -44,5 +49,15 @@ found in the LICENSE file.
         android:title="Importing replaces the current profile and cannot be undone. The browser restarts afterwards. Caches are not included in an export, so the file is much smaller than the profile on disk."
         app:allowDividerAbove="true"
         app:allowDividerBelow="false" />
+
+
+    <PreferenceCategory android:title="Diagnostics">
+
+        <Preference
+            android:key="export_crash_report"
+            android:title="Export crash report"
+            android:summary="Save recent crash data to a file you choose. Nothing is ever sent automatically." />
+
+    </PreferenceCategory>
 
 </PreferenceScreen>
