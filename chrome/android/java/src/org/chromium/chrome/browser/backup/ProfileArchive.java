@@ -86,6 +86,10 @@ public final class ProfileArchive {
             String name = origin;
             int trailing = name.lastIndexOf('_');
             if (trailing > 0) name = name.substring(0, trailing);
+            if (name.startsWith("chrome-extension_")) {
+                // A bare 32-character id tells the user nothing; at least say what it is.
+                return "Extension " + name.substring("chrome-extension_".length());
+            }
             return name.replaceFirst("^(https?)_", "$1://");
         }
     }

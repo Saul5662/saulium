@@ -120,7 +120,10 @@ public class WebDavTarget implements BackupTarget {
         String[] responses = xml.split("(?i)<[a-z0-9]*:?response[ >]");
         for (String response : responses) {
             String href = between(response, "href");
-            if (href == null || href.endsWith("/")) continue; // Skip the collection itself.
+            if (href == null) continue;
+            // Skip directories by resource type rather than by a trailing slash: servers are
+            // inconsistent about the slash, and the collection being listed came back without one.
+            if (response.contains(":collection") || response.contains("<collection")) continue;
             String name = href.substring(href.lastIndexOf('/') + 1);
             if (name.isEmpty()) continue;
             long size = 0;
@@ -190,11 +193,54 @@ public class WebDavTarget implements BackupTarget {
 
     private HttpURLConnection open(String url, String method) throws IOException {
         HttpURLConnection connection = (HttpURLConnection) new URL(url).openConnection();
-        connection.setRequestMethod(method);
+        setMethod(connection, method);
         connection.setConnectTimeout(TIMEOUT_MS);
         connection.setReadTimeout(TIMEOUT_MS);
         connection.setRequestProperty("Authorization", mAuthHeader);
         return connection;
+    }
+
+    /**
+     * Sets the HTTP method, falling back to reflection for WebDAV verbs.
+     *
+     * <p>{@link HttpURLConnection#setRequestMethod} validates against a fixed list that does not
+     * include PROPFIND or MKCOL, and throws before any request is made. The field behind it accepts
+     * anything, and the server never sees the difference. Ugly, but the alternative is hand-rolling
+     * HTTP over a socket for the sake of one verb.
+     */
+    private static void setMethod(HttpURLConnection connection, String method) throws IOException {
+        try {
+            connection.setRequestMethod(method);
+            return;
+        } catch (java.net.ProtocolException e) {
+            // Fall through to the reflective route.
+        }
+        Class<?> type = connection.getClass();
+        while (type != null) {
+            try {
+                java.lang.reflect.Field field = type.getDeclaredField("method");
+                field.setAccessible(true);
+                field.set(connection, method);
+                return;
+            } catch (NoSuchFieldException e) {
+                // Some implementations wrap another connection; follow the delegate.
+                try {
+                    java.lang.reflect.Field delegate = type.getDeclaredField("delegate");
+                    delegate.setAccessible(true);
+                    Object inner = delegate.get(connection);
+                    if (inner instanceof HttpURLConnection) {
+                        setMethod((HttpURLConnection) inner, method);
+                        return;
+                    }
+                } catch (ReflectiveOperationException ignored) {
+                    // Keep walking up.
+                }
+                type = type.getSuperclass();
+            } catch (ReflectiveOperationException e) {
+                throw new IOException("Cannot issue " + method + " on this platform", e);
+            }
+        }
+        throw new IOException("Cannot issue " + method + " on this platform");
     }
 
     private String url(String name) throws IOException {
