@@ -20,6 +20,11 @@ found in the LICENSE file.
         android:title="Import profile"
         android:summary="Replace everything in this browser with the contents of a previously exported .zip file." />
 
+    <Preference
+        android:key="backup_site_data"
+        android:title="Site data to include"
+        android:summary="Choose which sites' stored data goes into backups. Everything is included by default." />
+
     <org.chromium.components.browser_ui.settings.TextMessagePreference
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
