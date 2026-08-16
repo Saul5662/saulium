@@ -6,3 +6,9 @@ suite-*.js
 
 # Session handoff notes (local only)
 .handoff/
+
+# OAuth credentials — the real file lives at ~/.config/saulium/drive_oauth.json.
+# These patterns exist so a stray copy cannot be committed by accident.
+drive_oauth.json
+*client_secret*
+*.secret
