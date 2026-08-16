@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Ultimatum Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+<resources>
+    <!-- Destinations for encrypted profile backups. Not translated, matching the
+         convention the other pages this fork adds already use. -->
+    <string-array name="backup_target_names" translatable="false">
+        <item>Off</item>
+        <item>WebDAV (Nextcloud, ownCloud)</item>
+        <item>S3 (Backblaze, R2, MinIO, AWS)</item>
+        <item>SFTP (SSH server)</item>
+    </string-array>
+    <string-array name="backup_target_values" translatable="false">
+        <item>none</item>
+        <item>webdav</item>
+        <item>s3</item>
+        <item>sftp</item>
+    </string-array>
+</resources>

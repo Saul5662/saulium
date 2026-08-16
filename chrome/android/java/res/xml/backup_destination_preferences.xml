@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Ultimatum Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orderingFromXml="true">
+
+    <PreferenceCategory
+        android:title="Where backups go"
+        app:allowDividerAbove="false">
+
+        <ListPreference
+            android:key="backup_target_type"
+            android:title="Destination"
+            android:summary="%s"
+            android:entries="@array/backup_target_names"
+            android:entryValues="@array/backup_target_values"
+            android:defaultValue="none" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="backup_server_category"
+        android:title="Server">
+
+        <EditTextPreference
+            android:key="backup_url"
+            android:title="Address"
+            android:summary="The collection or bucket that holds your backups"
+            android:dialogTitle="Address"
+            android:selectAllOnFocus="true"
+            android:singleLine="true" />
+
+        <EditTextPreference
+            android:key="backup_username"
+            android:title="Username"
+            android:summary="Access key for S3"
+            android:dialogTitle="Username"
+            android:selectAllOnFocus="true"
+            android:singleLine="true" />
+
+        <EditTextPreference
+            android:key="backup_password"
+            android:title="Password"
+            android:summary="Secret key for S3. Stored on this device only."
+            android:dialogTitle="Password" />
+
+        <EditTextPreference
+            android:key="backup_bucket"
+            android:title="Bucket"
+            android:summary="S3 only"
+            android:dialogTitle="Bucket"
+            android:selectAllOnFocus="true"
+            android:singleLine="true" />
+
+        <EditTextPreference
+            android:key="backup_region"
+            android:title="Region"
+            android:summary="S3 only. Use us-east-1 if your provider ignores it."
+            android:dialogTitle="Region"
+            android:defaultValue="us-east-1"
+            android:selectAllOnFocus="true"
+            android:singleLine="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="When to upload">
+
+        <org.chromium.components.browser_ui.settings.ChromeSwitchPreference
+            android:key="backup_on_close"
+            android:title="Back up when the browser closes"
+            android:summary="Uploads the latest backup in the background after you leave." />
+
+        <org.chromium.components.browser_ui.settings.ChromeSwitchPreference
+            android:key="backup_allow_metered"
+            android:title="Allow mobile data"
+            android:summary="Off by default, so backups wait for Wi-Fi. A full backup can be hundreds of megabytes." />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Check">
+
+        <Preference
+            android:key="backup_test_connection"
+            android:title="Test connection"
+            android:summary="Verifies the address and credentials without uploading anything." />
+
+        <org.chromium.components.browser_ui.settings.TextMessagePreference
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:key="backup_destination_hint"
+            android:title="Backups are encrypted on this device before they are uploaded, so the server never sees your data. Credentials stay on this phone and are never included in a backup."
+            app:allowDividerAbove="true"
+            app:allowDividerBelow="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

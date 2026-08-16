@@ -1,0 +1,13 @@
+# Copyright 2026 The Ultimatum Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+import("//build/config/android/rules.gni")
+
+# SSH/SFTP client, used to upload encrypted profile backups to a server over
+# SFTP. Chromium ships no SSH implementation, and SFTP is the one backup
+# transport that cannot be reached with plain HTTP.
+java_prebuilt("jsch_java") {
+  supports_android = true
+  jar_path = "lib/jsch.jar"
+}
