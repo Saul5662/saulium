@@ -8,7 +8,9 @@
 
 namespace omnibox {
 
-BASE_FEATURE(kAimEnabled, base::FEATURE_ENABLED_BY_DEFAULT);
+// Saulium: off. AI Mode's kill switch; every AI Mode entry point checks it via
+// AimEligibilityService::IsAimAllowedByFeatureAndPolicy().
+BASE_FEATURE(kAimEnabled, base::FEATURE_DISABLED_BY_DEFAULT);
 
 BASE_FEATURE(kAimServerEligibilityEnabled, base::FEATURE_ENABLED_BY_DEFAULT);
 

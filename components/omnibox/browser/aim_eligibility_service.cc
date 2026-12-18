@@ -1111,6 +1111,12 @@ void AimEligibilityService::ScheduleServerEligibilityRequest(
 void AimEligibilityService::StartServerEligibilityRequest(
     RequestSource request_source,
     const std::string& locale) {
+  // Do not ask Google whether AI Mode is available when it is switched off or
+  // disallowed by policy. Upstream fetches anyway (at startup and on every
+  // cookie change), which sends a request for a feature that can never show.
+  if (!IsAimAllowedByFeatureAndPolicy()) {
+    return;
+  }
   if (IsManualOverrideActive() && request_source != RequestSource::kUser) {
     return;
   }
