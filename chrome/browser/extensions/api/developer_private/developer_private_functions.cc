@@ -60,6 +60,7 @@
 #include "extensions/browser/disable_reason.h"
 #include "extensions/browser/extension_file_task_runner.h"
 #include "extensions/browser/extension_prefs.h"
+#include "extensions/browser/install_prompt_data.h"
 #include "extensions/browser/extension_registrar.h"
 #include "extensions/browser/extension_registry.h"
 #include "extensions/browser/extension_system.h"
@@ -628,7 +629,10 @@ void DeveloperPrivateLoadCRXFunction::StartCrxInstall(
   // and the user has to go and enable it by hand. This is also what a .crx
   // downloaded from a website does.
   scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
-      browser_context(), std::make_unique<ExtensionInstallPrompt>(web_contents)));
+      browser_context(),
+      std::make_unique<ExtensionInstallPrompt>(
+          web_contents, std::make_unique<InstallPromptData>(
+                            InstallPromptData::UNSET_PROMPT_TYPE))));
   installer->set_error_on_unsupported_requirements(true);
   installer->AddInstallerCallback(
       base::BindOnce(&DeveloperPrivateLoadCRXFunction::OnCrxInstallComplete,

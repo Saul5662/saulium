@@ -19,6 +19,7 @@
 #include "content/public/browser/web_contents.h"
 #include "extensions/browser/crx_installer.h"
 #include "extensions/browser/install/crx_install_error.h"
+#include "extensions/browser/install_prompt_data.h"
 
 // Must come after all headers that specialize FromJniType() / ToJniType().
 #include "chrome/browser/ui/android/extensions/jni_headers/ExtensionInstallFromFileBridge_jni.h"
@@ -83,7 +84,9 @@ void InstallCopiedCrx(base::WeakPtr<content::WebContents> web_contents,
   // increase and the user would have to go and enable it by hand.
   scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
       web_contents->GetBrowserContext(),
-      std::make_unique<ExtensionInstallPrompt>(web_contents.get())));
+      std::make_unique<ExtensionInstallPrompt>(
+          web_contents.get(), std::make_unique<InstallPromptData>(
+                                  InstallPromptData::UNSET_PROMPT_TYPE))));
   installer->set_error_on_unsupported_requirements(true);
   installer->AddInstallerCallback(
       base::BindOnce(&OnInstallComplete, crx_path->DirName()));
