@@ -810,7 +810,7 @@ void WebRequestProxyingURLLoaderFactory::InProgressRequest::
       "WebRequestProxyingURLLoaderFactory::InProgressRequest::"
       "HandleResponse",
       TRACE_ID_WITH_SCOPE(kWebRequestProxyingURLLoaderFactoryScope,
-                          TRACE_ID_LOCAL(request_id_)),
+                          TRACE_ID_LOCAL(profile_request_id_)),
       TRACE_EVENT_FLAG_FLOW_IN | TRACE_EVENT_FLAG_FLOW_OUT);
 
 
@@ -848,7 +848,8 @@ void WebRequestProxyingURLLoaderFactory::InProgressRequest::
   target_client_->OnComplete(network::URLLoaderCompletionStatus(net::OK));
 
   // Deletes |this|.
-  // factory_->RemoveRequest(network_service_request_id_, request_id_);
+  // factory_->RemoveRequest(request_id_for_network_service_,
+  //                         profile_request_id_);
 }
 
 void WebRequestProxyingURLLoaderFactory::InProgressRequest::
