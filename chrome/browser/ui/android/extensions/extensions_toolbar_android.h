@@ -7,6 +7,8 @@
 
 #include "base/android/jni_android.h"
 #include "base/android/scoped_java_ref.h"
+#include <vector>
+
 #include "base/containers/span.h"
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
@@ -80,7 +82,10 @@ class ExtensionsToolbarAndroid : public ExtensionsToolbarViewModel::Delegate,
                    int canvas_height_dp,
                    float scale_factor);
   base::span<const ToolbarActionsModel::ActionId> GetAllActionIds();
-  base::span<const ToolbarActionsModel::ActionId> GetPinnedActionIds();
+  // Returns a new vector rather than a span: the pinned ids are filtered by
+  // whether the extension is enabled in incognito, so there is no underlying
+  // container to point at.
+  std::vector<ToolbarActionsModel::ActionId> GetPinnedActionIds(bool incognito);
   jni_zero::ScopedJavaLocalRef<jobject> GetMenuButtonState(
       JNIEnv* env,
       content::WebContents* web_contents,

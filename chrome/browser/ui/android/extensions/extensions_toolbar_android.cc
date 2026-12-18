@@ -22,6 +22,7 @@
 #include "chrome/browser/ui/toolbar/toolbar_actions_model.h"
 #include "content/public/browser/web_contents.h"
 #include "extensions/browser/extension_registry.h"
+#include "extensions/browser/extension_util.h"
 #include "extensions/browser/permissions_manager.h"
 #include "third_party/jni_zero/default_conversions.h"
 #include "third_party/jni_zero/jni_zero.h"
@@ -266,12 +267,22 @@ ExtensionsToolbarAndroid::GetAllActionIds() {
   return toolbar_view_model_->GetAllActionIds();
 }
 
-base::span<const ToolbarActionsModel::ActionId>
-ExtensionsToolbarAndroid::GetPinnedActionIds() {
+std::vector<ToolbarActionsModel::ActionId>
+ExtensionsToolbarAndroid::GetPinnedActionIds(bool incognito) {
   if (!ToolbarActionsModel::CanShowActionsInToolbar(*browser_)) {
     return {};
   }
-  return toolbar_view_model_->GetPinnedActionIds();
+  std::vector<ToolbarActionsModel::ActionId> actions;
+  for (const ToolbarActionsModel::ActionId& id :
+       toolbar_view_model_->GetPinnedActionIds()) {
+    // An extension the user has not allowed in incognito must not appear in an
+    // incognito window's toolbar, even though it stays pinned.
+    if (!incognito ||
+        extensions::util::IsIncognitoEnabled(id, browser_->GetProfile())) {
+      actions.push_back(id);
+    }
+  }
+  return actions;
 }
 
 namespace {
