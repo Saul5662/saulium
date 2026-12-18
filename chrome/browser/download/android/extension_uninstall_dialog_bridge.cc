@@ -64,7 +64,7 @@ void ExtensionUninstallDialogBridge::Show(const extensions::Extension* extension
       l10n_util::GetStringUTF16(
                   IDS_EXTENSION_PROMPT_UNINSTALL_BUTTON),
       l10n_util::GetStringUTF16(IDS_CANCEL),
-      ResourceMapper::MapToJavaDrawableId(IDR_ANDROID_INFOBAR_WARNING));
+      ResourceMapper::MapToJavaDrawableId(IDR_ANDROID_PERMISSION_WARNING));
 }
 
 void ExtensionUninstallDialogBridge::Accepted(JNIEnv* env) {

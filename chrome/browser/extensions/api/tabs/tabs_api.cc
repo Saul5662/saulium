@@ -2620,7 +2620,7 @@ ExtensionFunction::ResponseAction TabsGroupFunction::Run() {
     }
     if (!tab_handle.Get()) {
       error = ErrorUtils::FormatErrorMessage(
-        ExtensionTabUtil::kTabNotFoundError, base::NumberToString(tab_id));
+        kTabNotFoundError, base::NumberToString(tab_id));
       return RespondNow(Error(std::move(error)));
     }
 
@@ -2870,7 +2870,7 @@ bool TabsUngroupFunction::UngroupTab(int tab_id, std::string* error) {
 
   if (!found) {
     *error = extensions::ErrorUtils::FormatErrorMessage(
-        extensions::ExtensionTabUtil::kTabNotFoundError,
+        extensions::kTabNotFoundError,
         base::NumberToString(tab_id));
   }
 
