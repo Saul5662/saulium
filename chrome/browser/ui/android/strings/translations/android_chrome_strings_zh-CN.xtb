@@ -1215,7 +1215,7 @@
 <translation id="5793665092639000975">已使用 <ph name="SPACE_USED" />，共 <ph name="SPACE_AVAILABLE" /></translation>
 <translation id="580893287573699959">管理您感兴趣的主题和网站</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{# 小时前}other{# 小时前}}</translation>
-<translation id="5810288467834065221">版权所有 <ph name="YEAR" /> Google LLC. 保留所有权利。</translation>
+<translation id="6242139838162933710">版权所有 <ph name="YEAR" /> The Chromium Authors. 保留所有权利。</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{显示通知}other{显示通知}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />，已选择的多个固定标签页之一，已设为静音</translation>
 <translation id="5814872768903482128">180° 立体</translation>

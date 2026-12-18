@@ -1215,7 +1215,7 @@
 <translation id="5793665092639000975">Искористен простор: <ph name="SPACE_USED" /> од <ph name="SPACE_AVAILABLE" /></translation>
 <translation id="580893287573699959">Управувајте со темите и сајтовите што ве интересираат</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{Пред # час}one{Пред # час}other{Пред # часа}}</translation>
-<translation id="5810288467834065221">Авторски права <ph name="YEAR" /> Google LLC. Сите права се задржани.</translation>
+<translation id="6242139838162933710">Авторски права <ph name="YEAR" /> The Chromium Authors. Сите права се задржани.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Прикажи го известувањето}one{Прикажи ги известувањата}other{Прикажи ги известувањата}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, повеќекратно избрана прикачена картичка со исклучен звук</translation>
 <translation id="5814872768903482128">Стереоскопски од 180°</translation>

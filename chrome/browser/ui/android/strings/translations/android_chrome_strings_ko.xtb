@@ -1215,7 +1215,7 @@ Saulium 환경을 개선하는 데 데이터를 사용하는 설정을 더 보�
 <translation id="5793665092639000975"><ph name="SPACE_AVAILABLE" /> 중 <ph name="SPACE_USED" /> 사용 중</translation>
 <translation id="580893287573699959">관심 있는 주제 및 사이트 관리</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{#시간 전}other{#시간 전}}</translation>
-<translation id="5810288467834065221">Copyright <ph name="YEAR" /> Google LLC. All rights reserved.</translation>
+<translation id="6242139838162933710">Copyright <ph name="YEAR" /> The Chromium Authors. All rights reserved.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{알림 표시}other{알림 표시}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, 여러 개 선택되고 고정되고 음소거된 탭</translation>
 <translation id="5814872768903482128">180° 입체</translation>

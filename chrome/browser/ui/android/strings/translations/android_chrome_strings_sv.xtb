@@ -1216,7 +1216,7 @@ Det kan finnas andra former av webbhistorik i Google-kontot på <ph name="BEGIN_
 <translation id="5793665092639000975"><ph name="SPACE_USED" /> av <ph name="SPACE_AVAILABLE" /> används</translation>
 <translation id="580893287573699959">Hantera ämnen och webbplatser som du är intresserad av</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{för # timme sedan}other{för # timmar sedan}}</translation>
-<translation id="5810288467834065221">Copyright <ph name="YEAR" /> Google LLC. Med ensamrätt.</translation>
+<translation id="6242139838162933710">Copyright <ph name="YEAR" /> The Chromium Authors. Med ensamrätt.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Visa avisering}other{Visa aviseringar}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, fäst flik med ljud av som har valts tillsammans med andra</translation>
 <translation id="5814872768903482128">180° stereoskopisk</translation>

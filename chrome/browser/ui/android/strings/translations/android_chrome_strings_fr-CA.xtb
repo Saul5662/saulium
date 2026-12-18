@@ -1215,7 +1215,7 @@ D'autres formes d'historique de navigation, telles que les recherches et l'activ
 <translation id="5793665092639000975"><ph name="SPACE_USED" /> sur <ph name="SPACE_AVAILABLE" /> utilisés</translation>
 <translation id="580893287573699959">Gérez les sujets et les sites qui vous intéressent</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{Il y a # heure}one{Il y a # heure}other{Il y a # heures}}</translation>
-<translation id="5810288467834065221">© <ph name="YEAR" /> Google LLC. Tous droits réservés.</translation>
+<translation id="6242139838162933710">© <ph name="YEAR" /> The Chromium Authors. Tous droits réservés.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Afficher la notification}one{Afficher la notification}other{Afficher les notifications}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, onglet épinglé et multiséléctionné avec son désactivé</translation>
 <translation id="5814872768903482128">Stéréoscopique à 180°</translation>

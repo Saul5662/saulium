@@ -1215,7 +1215,7 @@
 <translation id="5793665092639000975">Використано <ph name="SPACE_USED" /> з <ph name="SPACE_AVAILABLE" /></translation>
 <translation id="580893287573699959">Керуйте темами й сайтами, які вас цікавлять</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{# годину тому}one{# годину тому}few{# години тому}many{# годин тому}other{# години тому}}</translation>
-<translation id="5810288467834065221">© Google LLC <ph name="YEAR" />. Усі права захищено.</translation>
+<translation id="6242139838162933710">© The Chromium Authors <ph name="YEAR" />. Усі права захищено.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Показати сповіщення}one{Показати сповіщення}few{Показати сповіщення}many{Показати сповіщення}other{Показати сповіщення}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" /> (одна з вибраних вкладок, яку закріплено й на якій вимкнено звук)</translation>
 <translation id="5814872768903482128">Стереоскопічний 180°</translation>

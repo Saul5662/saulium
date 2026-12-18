@@ -1215,7 +1215,7 @@ Saulium を使いやすくするためにデータを使用するその他の設
 <translation id="5793665092639000975"><ph name="SPACE_AVAILABLE" /> 中 <ph name="SPACE_USED" /> を使用中</translation>
 <translation id="580893287573699959">関心のあるトピックとサイトを管理する</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{# 時間前}other{# 時間前}}</translation>
-<translation id="5810288467834065221">Copyright <ph name="YEAR" /> Google LLC. All rights reserved.</translation>
+<translation id="6242139838162933710">Copyright <ph name="YEAR" /> The Chromium Authors. All rights reserved.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{通知を表示}other{通知を表示}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />、複数選択されたミュート中の固定のタブ</translation>
 <translation id="5814872768903482128">180° 立体画像</translation>

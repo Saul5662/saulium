@@ -1215,7 +1215,7 @@
 <translation id="5793665092639000975">Χρήση <ph name="SPACE_USED" /> από <ph name="SPACE_AVAILABLE" /></translation>
 <translation id="580893287573699959">Διαχειριστείτε τα θέματα και τους ιστοτόπους που σας ενδιαφέρουν</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{Πριν από # ώρα}other{Πριν από # ώρες}}</translation>
-<translation id="5810288467834065221">Πνευματικά δικαιώματα <ph name="YEAR" /> Google LLC. Με την επιφύλαξη παντός δικαιώματος.</translation>
+<translation id="6242139838162933710">Πνευματικά δικαιώματα <ph name="YEAR" /> The Chromium Authors. Με την επιφύλαξη παντός δικαιώματος.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Εμφάνιση ειδοποίησης}other{Εμφάνιση ειδοποιήσεων}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, Καρφιτσωμένη καρτέλα από πολλαπλή επιλογή που είναι σε σίγαση</translation>
 <translation id="5814872768903482128">Στερεοσκοπική 180°</translation>

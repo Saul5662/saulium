@@ -1215,7 +1215,7 @@
 <translation id="5793665092639000975">Използвано място: <ph name="SPACE_USED" /> от <ph name="SPACE_AVAILABLE" /></translation>
 <translation id="580893287573699959">Управлявайте темите и сайтовете, които ви интересуват</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{преди # час}other{преди # часа}}</translation>
-<translation id="5810288467834065221">Авторски права <ph name="YEAR" /> г. Google LLC. Всички права запазени.</translation>
+<translation id="6242139838162933710">Авторски права <ph name="YEAR" /> г. The Chromium Authors. Всички права запазени.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Показване на известието}other{Показване на известията}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE" /> – фиксиран раздел, чийто звук е спрян и който е избран заедно с други</translation>
 <translation id="5814872768903482128">180-градусово стереоскопично</translation>
