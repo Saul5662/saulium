@@ -8,6 +8,7 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Intent;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.text.InputType;
@@ -28,6 +29,7 @@ import org.chromium.build.annotations.NullMarked;
 import org.chromium.build.annotations.Nullable;
 import org.chromium.chrome.R;
 import org.chromium.chrome.browser.backup.BackupKeyVault;
+import org.chromium.chrome.browser.backup.BackupNotification;
 import org.chromium.chrome.browser.backup.BackupPrefs;
 import org.chromium.chrome.browser.backup.BackupScheduler;
 import org.chromium.chrome.browser.backup.BackupTarget;
@@ -58,6 +60,9 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
     private static final String PREF_PASSWORD = BackupPrefs.PASSWORD;
     private static final String PREF_BUCKET = BackupPrefs.BUCKET;
     private static final String PREF_REGION = BackupPrefs.REGION;
+
+    /** Request code for the POST_NOTIFICATIONS prompt shown after enrolling. */
+    private static final int REQUEST_NOTIFICATIONS = 3101;
 
     private static final String TYPE_NONE = BackupPrefs.TYPE_NONE;
     private static final String TYPE_S3 = BackupPrefs.TYPE_S3;
@@ -90,13 +95,15 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
                             editText.setInputType(
                                     InputType.TYPE_CLASS_TEXT
                                             | InputType.TYPE_TEXT_VARIATION_PASSWORD));
-            password.setSummaryProvider(
-                    pref -> {
-                        String value = ((EditTextPreference) pref).getText();
-                        return value == null || value.isEmpty()
-                                ? "Not set"
-                                : "Set • stored on this device only";
+            // Never let the preference framework persist this: its default behaviour writes the
+            // value to shared_prefs as readable text, where adb backup and any root shell get the
+            // user's actual server password. Take the value, seal it, and refuse the write.
+            password.setOnPreferenceChangeListener(
+                    (pref, value) -> {
+                        storeSecret(pref, BackupPrefs.PASSWORD, (String) value);
+                        return false;
                     });
+            password.setSummary(describeSecret(BackupPrefs.PASSWORD));
         }
 
         Preference test = findPreference("backup_test_connection");
@@ -278,6 +285,39 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
                 .show();
     }
 
+    private static String describeSecret(String key) {
+        return BackupPrefs.hasSecret(key) ? "Set • sealed on this device only" : "Not set";
+    }
+
+    /**
+     * Seals a destination credential off the UI thread.
+     *
+     * <p>Off-thread because the first write has to create the Keystore key, which tries StrongBox
+     * before the TEE and is slow enough to drop frames on a settings tap.
+     */
+    private void storeSecret(Preference pref, String key, @Nullable String value) {
+        PostTask.postTask(
+                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+                () -> {
+                    BackupPrefs.putSecret(key, value);
+                    boolean lost = value != null && !value.isEmpty() && !BackupPrefs.hasSecret(key);
+                    PostTask.postTask(
+                            TaskTraits.UI_DEFAULT,
+                            () -> {
+                                if (getActivity() == null) return;
+                                pref.setSummary(describeSecret(key));
+                                if (lost) {
+                                    Toast.makeText(
+                                                    getActivity(),
+                                                    "Could not store that securely on this device;"
+                                                            + " nothing was saved.",
+                                                    Toast.LENGTH_LONG)
+                                            .show();
+                                }
+                            });
+                });
+    }
+
     private void enroll(TwoStatePreference toggle, char[] password) {
         Activity activity = getActivity();
         if (activity == null) return;
@@ -312,11 +352,39 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
                                             .putBoolean(BackupPrefs.ON_CLOSE, true)
                                             .apply();
                                     toggle.setChecked(true);
+                                    requestNotificationPermission();
                                 }
                                 if (getActivity() == null) return;
                                 Toast.makeText(getActivity(), toast, Toast.LENGTH_LONG).show();
                             });
                 });
+    }
+
+    /**
+     * Asks for notification permission, once, right after enrolling.
+     *
+     * <p>This is the only honest moment to ask: the user has just opted into work that happens
+     * while they are not looking, and the notification is the only way they will see it happen.
+     * Asking earlier would be a prompt out of nowhere.
+     *
+     * <p>Deliberately not required. Since Android 13 {@code notify()} does not throw when the
+     * permission is denied, it silently drops the notification — so a backup would run correctly
+     * while appearing to do nothing. Backups still work either way; only the progress display is
+     * lost, and {@link BackupNotification} logs that it is unavailable rather than posting into
+     * the void.
+     */
+    private void requestNotificationPermission() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return;
+        Activity activity = getActivity();
+        if (activity == null) return;
+        if (BackupNotification.canShowProgress(activity)) return;
+        try {
+            requestPermissions(
+                    new String[] {android.Manifest.permission.POST_NOTIFICATIONS},
+                    REQUEST_NOTIFICATIONS);
+        } catch (RuntimeException e) {
+            Log.w(TAG, "Could not ask for notification permission", e);
+        }
     }
 
     /** Turns the feature off and forgets the key material that made it possible. */
@@ -366,15 +434,31 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
         }
         EditTextPreference url = findPreference(PREF_URL);
         if (url != null) {
+            // Point at the root, not at a backups folder. The folder below is created inside
+            // whatever this address names, so giving a folder here would nest one inside another.
             if (s3) {
                 url.setSummary("Endpoint, e.g. https://s3.eu-west-2.amazonaws.com");
             } else if (sftp) {
-                url.setSummary("sftp://host:port/path, e.g. sftp://nas.local:22/backups");
+                url.setSummary(
+                        "Your home directory on the server — not a backups folder."
+                                + " sftp://host:port/, e.g. sftp://nas.local:22/");
             } else {
                 url.setSummary(
-                        "Collection that holds your backups, e.g."
-                                + " https://cloud.example.com/remote.php/dav/files/me/backups");
+                        "The root of your files — not a backups folder. For Nextcloud that is"
+                                + " https://cloud.example.com/remote.php/dav/files/USERNAME");
             }
+        }
+
+        // The folder applies to every destination; for S3 it is a key prefix rather than a
+        // directory, but it means the same thing to the user.
+        setVisible(BackupPrefs.FOLDER, !TYPE_NONE.equals(type));
+        EditTextPreference folder = findPreference(BackupPrefs.FOLDER);
+        if (folder != null) {
+            folder.setSummary(
+                    s3
+                            ? "Key prefix for backups inside the bucket. Created automatically."
+                            : "Backups are kept in this folder, inside the address above. Created"
+                                    + " automatically.");
         }
 
         Preference test = findPreference("backup_test_connection");

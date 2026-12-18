@@ -23,14 +23,18 @@ public final class BackupTargets {
         String type = BackupPrefs.string(BackupPrefs.TARGET_TYPE, BackupPrefs.TYPE_NONE);
         String url = BackupPrefs.string(BackupPrefs.URL, "");
         String user = BackupPrefs.string(BackupPrefs.USERNAME, "");
-        String password = BackupPrefs.string(BackupPrefs.PASSWORD, "");
+        String password = BackupPrefs.secret(BackupPrefs.PASSWORD, "");
         if (url.isEmpty()) return null;
 
+        // Everything lands under a folder of its own. The address names the root of the user's
+        // storage, so writing chunks directly into it would litter their home directory.
+        String folder = folderName();
+
         if (BackupPrefs.TYPE_WEBDAV.equals(type)) {
-            return new WebDavTarget(url, user, password);
+            return new WebDavTarget(join(url, folder), user, password);
         }
         if (BackupPrefs.TYPE_SFTP.equals(type)) {
-            return sftpFrom(url, user, password);
+            return sftpFrom(url, user, password, folder);
         }
         if (BackupPrefs.TYPE_S3.equals(type)) {
             String bucket = BackupPrefs.string(BackupPrefs.BUCKET, "");
@@ -41,13 +45,29 @@ public final class BackupTargets {
                     bucket,
                     user,
                     password,
+                    folder,
                     /* pathStyle= */ true);
         }
         return null;
     }
 
+    /** The configured folder name, sanitised, never empty. */
+    public static String folderName() {
+        String folder = BackupPrefs.string(BackupPrefs.FOLDER, BackupPrefs.DEFAULT_FOLDER);
+        // Strip slashes rather than rejecting them: a user typing "/backups/" means the same thing
+        // as "backups", and a leading slash would otherwise escape to the storage root.
+        folder = folder.replaceAll("^/+|/+$", "").trim();
+        return folder.isEmpty() ? BackupPrefs.DEFAULT_FOLDER : folder;
+    }
+
+    private static String join(String base, String folder) {
+        String trimmed = base.endsWith("/") ? base.substring(0, base.length() - 1) : base;
+        return trimmed + "/" + folder;
+    }
+
     /** Parses {@code sftp://host[:port]/remote/dir} and pins the host key on first use. */
-    private static BackupTarget sftpFrom(String url, String user, String password) {
+    private static BackupTarget sftpFrom(
+            String url, String user, String password, String folder) {
         String rest = url.replaceFirst("^sftp://", "");
         int slash = rest.indexOf('/');
         String hostPart = slash == -1 ? rest : rest.substring(0, slash);
@@ -69,7 +89,7 @@ public final class BackupTargets {
                 host,
                 port,
                 user,
-                remoteDir,
+                join(remoteDir, folder),
                 password,
                 /* privateKeyPath= */ null,
                 BackupPrefs.stringOrNull(BackupPrefs.SFTP_HOST_KEY),

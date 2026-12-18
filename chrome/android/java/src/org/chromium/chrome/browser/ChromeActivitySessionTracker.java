@@ -237,7 +237,13 @@ public class ChromeActivitySessionTracker {
 
     private ApplicationStateListener createApplicationStateListener() {
         return newState -> {
-            if (newState == ApplicationState.HAS_STOPPED_ACTIVITIES) {
+            if (newState == ApplicationState.HAS_RUNNING_ACTIVITIES) {
+                // Stop any backup still uploading: the user is back and their session comes first.
+                // Hooked to the activity state rather than to startup, because a background backup
+                // starts this very process — hooking startup made every unattended run cancel
+                // itself a few seconds in.
+                BackupScheduler.onForegroundSessionStart();
+            } else if (newState == ApplicationState.HAS_STOPPED_ACTIVITIES) {
                 onForegroundSessionEnd();
             } else if (newState == ApplicationState.HAS_DESTROYED_ACTIVITIES) {
                 onForegroundActivityDestroyed();

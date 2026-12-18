@@ -77,14 +77,55 @@ public class WebDavTarget implements BackupTarget {
     }
 
     @Override
+    public void ensureFolder(String subPath) throws IOException {
+        // Each level in turn: WebDAV will not create intermediate collections, so asking for
+        // backups/2026-08-16 before backups exists simply fails.
+        mkcol(mBaseUrl);
+        StringBuilder walked = new StringBuilder();
+        for (String segment : subPath.split("/")) {
+            if (segment.isEmpty()) continue;
+            walked.append(walked.length() == 0 ? "" : "/").append(segment);
+            mkcol(url(walked.toString()));
+        }
+    }
+
+    private void mkcol(String target) throws IOException {
+        HttpURLConnection connection = open(target, "MKCOL");
+        try {
+            int status = connection.getResponseCode();
+            // 201 created; 405 means it is already a collection, which is the normal case on every
+            // run after the first. Anything else is a real problem worth surfacing now rather than
+            // as a puzzling upload failure later.
+            if (status != 201 && status != 405 && status != 301 && status != 200) {
+                throw new IOException("Could not create the backup folder: "
+                        + describe(status, connection));
+            }
+        } finally {
+            connection.disconnect();
+        }
+    }
+
+    @Override
     public void upload(String name, File file) throws IOException {
+        upload(name, file, written -> {});
+    }
+
+    @Override
+    public void upload(String name, File file, BytesWritten sink) throws IOException {
         HttpURLConnection connection = open(url(name), "PUT");
         connection.setDoOutput(true);
         connection.setFixedLengthStreamingMode(file.length());
         connection.setRequestProperty("Content-Type", "application/octet-stream");
         try (InputStream in = new BufferedInputStream(new FileInputStream(file));
                 OutputStream out = connection.getOutputStream()) {
-            copy(in, out);
+            byte[] buffer = new byte[64 * 1024];
+            long written = 0;
+            int read;
+            while ((read = in.read(buffer)) != -1) {
+                out.write(buffer, 0, read);
+                written += read;
+                sink.onBytes(written);
+            }
         } finally {
             // Reading the status is what actually completes the request.
             int status = connection.getResponseCode();
@@ -94,19 +135,63 @@ public class WebDavTarget implements BackupTarget {
         }
     }
 
+    /**
+     * Lists objects, walking one level into the dated folders.
+     *
+     * <p>Two levels by hand rather than {@code Depth: infinity}, which Nextcloud and most other
+     * servers refuse by default. Entries come back with their folder attached — {@code
+     * 2026-08-16/c_ab} — because that is the name every other method here takes.
+     *
+     * <p>Objects sitting directly in the root are still reported, so a store written before dated
+     * folders existed keeps working.
+     */
     @Override
     public List<Entry> list() throws IOException {
-        HttpURLConnection connection = open(mBaseUrl + "/", "PROPFIND");
+        String rootBody = propfind(mBaseUrl + "/");
+        List<Entry> entries = new ArrayList<>(parseListing(rootBody));
+        for (String folder : parseCollections(rootBody)) {
+            for (Entry entry : parseListing(propfind(url(folder) + "/"))) {
+                entries.add(new Entry(folder + "/" + entry.name, entry.bytes, entry.modifiedMillis));
+            }
+        }
+        return entries;
+    }
+
+    // Connection reuse was tried here and reverted. Replacing disconnect() with a drain-and-pool
+    // left okhttp's state machine inconsistent — a successful PUT leaves its response body unread,
+    // the socket returns to the pool in that state, and the next thread to take it dies with
+    // "IllegalStateException: state: 2" inside getResponseCode(). Concurrency made that certain
+    // rather than intermittent. Doing it properly means draining the response body on every path,
+    // success included; until that is written and tested, disconnect() is the correct behaviour and
+    // the cost is one handshake per object.
+
+    private String propfind(String target) throws IOException {
+        HttpURLConnection connection = open(target, "PROPFIND");
         connection.setRequestProperty("Depth", "1");
-        String body;
         try {
             int status = connection.getResponseCode();
             if (status != 207 && status != 200) throw new IOException(describe(status, connection));
-            body = readAll(connection.getInputStream());
+            return readAll(connection.getInputStream());
         } finally {
             connection.disconnect();
         }
-        return parseListing(body);
+    }
+
+    /** Names of collections inside the listed one, excluding the collection itself. */
+    private List<String> parseCollections(String xml) {
+        List<String> folders = new ArrayList<>();
+        String self = mBaseUrl.substring(mBaseUrl.lastIndexOf('/') + 1);
+        for (String response : xml.split("(?i)<[a-z0-9]*:?response[ >]")) {
+            String href = between(response, "href");
+            if (href == null) continue;
+            if (!response.contains(":collection") && !response.contains("<collection")) continue;
+            String trimmed = href.endsWith("/") ? href.substring(0, href.length() - 1) : href;
+            String name = decode(trimmed.substring(trimmed.lastIndexOf('/') + 1));
+            // The listed collection reports itself; including it would recurse into the root again.
+            if (name.isEmpty() || name.equals(decode(self))) continue;
+            folders.add(name);
+        }
+        return folders;
     }
 
     /**
@@ -243,8 +328,20 @@ public class WebDavTarget implements BackupTarget {
         throw new IOException("Cannot issue " + method + " on this platform");
     }
 
+    /**
+     * Builds an object URL, encoding each path segment separately.
+     *
+     * <p>Names now carry a dated folder — {@code 2026-08-16/c_ab} — and encoding the whole string
+     * would turn the separator into {@code %2F}, asking the server for one oddly-named file in the
+     * root instead of a file in a folder.
+     */
     private String url(String name) throws IOException {
-        return mBaseUrl + "/" + URLEncoder.encode(name, "UTF-8").replace("+", "%20");
+        StringBuilder path = new StringBuilder(mBaseUrl);
+        for (String segment : name.split("/")) {
+            if (segment.isEmpty()) continue;
+            path.append('/').append(URLEncoder.encode(segment, "UTF-8").replace("+", "%20"));
+        }
+        return path.toString();
     }
 
     /** Keeps the password out of any message that might reach a log or the screen. */

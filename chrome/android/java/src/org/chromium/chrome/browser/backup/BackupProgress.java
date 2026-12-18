@@ -44,4 +44,16 @@ public interface BackupProgress {
      * @param total zero when the size is genuinely unknown; render indeterminate in that case.
      */
     void progress(long done, long total);
+
+    /**
+     * Progress plus a human-readable count of the items behind it.
+     *
+     * <p>The bar is weighted by bytes because bytes are what take time — a hundred small files can
+     * land faster than one large one. That makes the bar jump when a big item completes, which
+     * looks wrong unless the count is visible alongside it, so stages that know their item count
+     * pass it here.
+     */
+    default void progress(long done, long total, String detail) {
+        progress(done, total);
+    }
 }
