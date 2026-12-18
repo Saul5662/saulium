@@ -155,6 +155,15 @@ public abstract class TabModelSelectorBase
     }
 
     @Override
+    public void selectModel(TabModel model) {
+        if (model == mLockedTabModel) {
+            selectLockedModel();
+        } else {
+            selectModel(model.isIncognito());
+        }
+    }
+
+    @Override
     public boolean isLockedModelSelected() {
         return mLockedTabModel != null && mTabModelSupplier.get() == mLockedTabModel;
     }

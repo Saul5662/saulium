@@ -4579,9 +4579,17 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
             RecordUserAction.record("MobileNewTabOpened");
             reportNewTabShortcutUsed(false);
             if (fromMenu) RecordUserAction.record("MobileMenuNewTab.AppMenu");
+            // Saulium: "New tab" is a regular tab, like from Incognito; "New locked tab" is
+            // separate. Leave the Locked section first, or the tab would open there.
+            if (getTabModelSelector().isLockedModelSelected()) {
+                getTabModelSelector().selectModel(/* incognito= */ false);
+            }
             TabCreatorUtil.launchNtp(getTabCreator(/* incognito= */ false));
 
             mLocaleManager.showSearchEnginePromoIfNeeded(this, null);
+        } else if (id == R.id.new_locked_tab_menu_id) {
+            getLockedTabsController().openNewLockedTab();
+            return true;
         } else if (id == R.id.new_incognito_tab_menu_id) {
             if (!mTabModelSelector.isTabStateInitialized()) {
                 RecordUserAction.record("MobileMenuNewIncognitoTab.BeforeTabRestore");
@@ -5395,7 +5403,12 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
         if (!tab.isInitialized() || tab.isClosing() || tab.isDestroyed()) {
             return false;
         }
-        TabModel tabModel = mTabModelSelector.getModel(tab.isIncognitoBranded());
+        // Saulium: owning model, so locked tabs are not looked up in the regular model.
+        TabModel ownerModel = mTabModelSelector.getModelForTabId(tab.getId());
+        TabModel tabModel =
+                ownerModel != null
+                        ? ownerModel
+                        : mTabModelSelector.getModel(tab.isIncognitoBranded());
         if (!DataSharingTabGroupUtils.getSyncedGroupsDestroyedByTabRemoval(
                         tabModel, Collections.singletonList(tab))
                 .collaborationGroupsDestroyed
@@ -5453,7 +5466,11 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
         }
 
         final TabModel currentModel = mTabModelSelector.getCurrentModel();
-        final TabModel tabToCloseModel = mTabModelSelector.getModel(tabToClose.isIncognito());
+        final TabModel ownerModel = mTabModelSelector.getModelForTabId(tabToClose.getId());
+        final TabModel tabToCloseModel =
+                ownerModel != null
+                        ? ownerModel
+                        : mTabModelSelector.getModel(tabToClose.isIncognito());
         if (currentModel != tabToCloseModel) {
             // This seems improbable; however, crbug.com/40067139 suggests otherwise. If
             // this happens, remain on the current tab and close the tab in the

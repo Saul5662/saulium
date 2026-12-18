@@ -35,6 +35,7 @@ import org.chromium.chrome.browser.layouts.LayoutStateProvider;
 import org.chromium.chrome.browser.lifecycle.ActivityLifecycleDispatcher;
 import org.chromium.chrome.browser.multiwindow.MultiWindowModeStateDispatcher;
 import org.chromium.chrome.browser.preferences.ChromeSharedPreferences;
+import org.chromium.chrome.browser.profiles.LockedProfile;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.tab.Tab;
 import org.chromium.chrome.browser.tab.TabId;
@@ -534,6 +535,12 @@ public class TabSwitcherMessageManager {
         TabListCoordinator tabListCoordinator = mTabListCoordinatorSupplier.get();
         assert tabListCoordinator != null;
         if (tabListCoordinator.specialItemExists(message.type)) return false;
+        // Saulium: no message cards in the Locked section; they describe the regular tabs
+        // (archived tabs, price tracking, promos).
+        TabModel currentModel = mCurrentTabModelSupplier.get();
+        if (currentModel != null && LockedProfile.isLockedProfile(currentModel.getProfile())) {
+            return false;
+        }
         PropertyModel messageModel = message.model;
 
         @MessageCardScope

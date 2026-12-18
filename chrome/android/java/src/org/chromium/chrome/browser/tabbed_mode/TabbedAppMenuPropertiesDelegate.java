@@ -371,6 +371,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
 
         if (!separateIncognitoWindow || isIncognito) {
             modelList.add(buildNewIncognitoTabItem());
+            modelList.add(buildNewLockedTabItem());
         }
 
         // Add to Group
@@ -608,6 +609,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
 
         if (!separateIncognitoWindow || isIncognito) {
             modelList.add(buildNewIncognitoTabItem());
+            modelList.add(buildNewLockedTabItem());
         }
 
         // Tab groups
@@ -816,6 +818,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
         }
         if (!IncognitoUtils.shouldOpenIncognitoAsWindow() || isIncognitoShowing()) {
             modelList.add(buildNewIncognitoTabItem());
+            modelList.add(buildNewLockedTabItem());
         }
         if (shouldShowNewIncognitoWindow()) {
             modelList.add(buildNewWindowItem(isIncognitoForced));
@@ -839,6 +842,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
             modelList.add(buildNewIncognitoWindowItem());
         } else {
             modelList.add(buildNewIncognitoTabItem());
+            modelList.add(buildNewLockedTabItem());
         }
         modelList.add(buildSettingsItem());
         if (shouldShowQuickDeleteItem()) modelList.add(buildQuickDeleteItem());
@@ -943,6 +947,19 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
         model.set(
                 AppMenuItemProperties.ENABLED, isIncognitoEnabled() && !isIncognitoReauthShowing());
         return new ListItem(TabbedAppMenuItemType.NEW_INCOGNITO, model);
+    }
+
+    /** Saulium: "New locked tab", which opens a tab in the Locked section, unlocking if needed. */
+    private ListItem buildNewLockedTabItem() {
+        return new ListItem(
+                AppMenuHandler.AppMenuItemType.STANDARD,
+                AppMenuItemUtils.buildModelForStandardMenuItem(
+                        mContext,
+                        getAppMenuItemTheme(),
+                        R.id.new_locked_tab_menu_id,
+                        R.string.locked_tabs_new_tab,
+                        shouldShowIconBeforeItem() ? R.drawable.ic_lock_24dp : Resources.ID_NULL,
+                        isMenuIconAtStart()));
     }
 
     private ListItem buildNewWindowItem(boolean isIncognitoForced) {

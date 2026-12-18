@@ -2586,7 +2586,11 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
      * @return A tab creator for the currently selected {@link TabModel}.
      */
     public TabCreator getCurrentTabCreator() {
-        return getTabCreator(getTabModelSelector().isIncognitoSelected());
+        TabModelSelector selector = getTabModelSelector();
+        // Saulium: the locked model is neither getTabCreator(true) nor getTabCreator(false).
+        TabCreator lockedTabCreator = selector.getLockedTabCreator();
+        if (selector.isLockedModelSelected() && lockedTabCreator != null) return lockedTabCreator;
+        return getTabCreator(selector.isIncognitoSelected());
     }
 
     /**
@@ -3335,7 +3339,7 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
                 if (urlString != null) {
                     GURL url = new GURL(urlString);
                     assert url.isValid();
-                    getTabCreator(getCurrentTabModel().isIncognito())
+                    getCurrentTabCreator()
                             .createNewTab(
                                     new LoadUrlParams(url),
                                     TabLaunchType.FROM_LINK,

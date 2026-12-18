@@ -1277,7 +1277,10 @@ base::expected<GURL, std::string> ExtensionTabUtil::PrepareURLForNavigation(
 void ExtensionTabUtil::ForEachTab(
     base::RepeatingCallback<void(WebContents*)> callback) {
   tabs::ForEachTabInterface([&callback](tabs::TabInterface* tab) {
-    callback.Run(tab->GetContents());
+    // Android: frozen (not yet loaded) tabs have no WebContents.
+    if (content::WebContents* contents = tab->GetContents()) {
+      callback.Run(contents);
+    }
     return true;
   });
 }

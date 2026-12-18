@@ -337,7 +337,8 @@ public class NewTabAnimationLayout extends Layout {
             float originY) {
         assert mTabModelSelector != null;
         mTopPadding = 0;
-        Tab newTab = mTabModelSelector.getModel(newIsIncognito).getTabById(id);
+        // By ID across all models: a locked tab is not incognito but not in getModel(false).
+        Tab newTab = mTabModelSelector.getTabById(id);
         if (newTab != null
                 && TabLaunchTypeUtils.shouldKeepCurrentTabOnAnimation(newTab.getLaunchType())) {
             // Tab selection will no-op for Tab.INVALID_TAB_ID. This operation should not change
@@ -808,7 +809,13 @@ public class NewTabAnimationLayout extends Layout {
                                         mAnimationHostView,
                                         false);
         assumeNonNull(mTabModelSelector);
-        int prevTabCount = mTabModelSelector.getModel(isIncognito).getCount() - 1;
+        TabModel animationTabModel = mTabModelSelector.getModelForTabId(animationTab.getId());
+        int prevTabCount =
+                (animationTabModel != null
+                                ? animationTabModel
+                                : mTabModelSelector.getModel(isIncognito))
+                        .getCount()
+                - 1;
         mOverridableTabCountToken = mOverridableTabCount.setCount(prevTabCount);
 
         Rect tabSwitcherRect = mNewBackgroundTabAnimationData.getTabSwitcherButtonRect();

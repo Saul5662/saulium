@@ -2771,9 +2771,14 @@ public class ToolbarManager
             newTabModel.set(
                     ActionProperties.ON_PRESS_CALLBACK,
                     v -> {
+                        org.chromium.chrome.browser.tabmodel.TabCreator lockedTabCreator =
+                                tabModelSelector.getLockedTabCreator();
                         TabCreatorUtil.launchNtp(
-                                mTabCreatorManager.getTabCreator(
-                                        tabModelSelector.isIncognitoSelected()));
+                                tabModelSelector.isLockedModelSelected()
+                                                && lockedTabCreator != null
+                                        ? lockedTabCreator
+                                        : mTabCreatorManager.getTabCreator(
+                                                tabModelSelector.isIncognitoSelected()));
                     });
 
             mGlicActionCoordinator =

@@ -1979,7 +1979,7 @@ public class TabCollectionTabModelImpl extends TabModelJniBridge {
         // the same time.
         try (ScopedServiceBindingBatch scope = ScopedServiceBindingBatch.scoped()) {
             // When activating a tab in this model it should become the active model.
-            if (!isActiveModel()) mModelDelegate.selectModel(isIncognito());
+            if (!isActiveModel()) mModelDelegate.selectModel(/* model= */ this);
 
             Tab oldSelectedTab = mCurrentTabSupplier.get();
             int lastId = (oldSelectedTab == null) ? Tab.INVALID_TAB_ID : oldSelectedTab.getId();

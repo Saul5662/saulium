@@ -87,6 +87,11 @@ public interface TabModelDelegate {
 
     void selectModel(boolean incognito);
 
+    /** Selects {@code model} itself; differs from the boolean form for Saulium's locked model. */
+    default void selectModel(TabModel model) {
+        selectModel(model.isIncognito());
+    }
+
     /**
      * Moves a tab to a new window.
      *

@@ -75,6 +75,7 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
 
     private @MonotonicNonNull TabContentManager mTabContentManager;
     private @MonotonicNonNull RecentlyClosedBridge mRecentlyClosedBridge;
+    private @Nullable RecentlyClosedBridge mLockedRecentlyClosedBridge;
     private @MonotonicNonNull TabModelSelectorTabObserver mTabModelSelectorTabObserver;
     private @MonotonicNonNull TabModelSelectorTabModelObserver mTabModelSelectorTabModelObserver;
     private @Nullable Tab mVisibleTab;
@@ -260,8 +261,20 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
                         mSupportedProfileType);
         lockedTabCreator.setTabModel(lockedModel);
         lockedTabCreator.setTabModelOrderController(mOrderController);
+        // Closed locked tabs are recorded by the locked profile's tab restore service.
+        mLockedRecentlyClosedBridge = new RecentlyClosedBridge(lockedProfile, this);
         addLockedModel(lockedModel, lockedTabCreator);
         return lockedModel;
+    }
+
+    /** Recently closed tabs of the profile that owns {@code tabModel}. */
+    private RecentlyClosedBridge getRecentlyClosedBridge(TabModel tabModel) {
+        if (tabModel == getLockedModel() && mLockedRecentlyClosedBridge != null) {
+            return mLockedRecentlyClosedBridge;
+        }
+        assert tabModel == getModel(false)
+                : "Trying to restore a tab from an off-the-record tab model.";
+        return assumeNonNull(mRecentlyClosedBridge);
     }
 
     @EnsuresNonNull("mTabContentManager")
@@ -318,7 +331,9 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
                     public void onActivityAttachmentChanged(
                             Tab tab, @Nullable WindowAndroid window) {
                         if (window == null && !isReparentingInProgress()) {
-                            TabModel tabModel = getModel(tab.isIncognito());
+                            TabModel ownerModel = getModelForTabId(tab.getId());
+                            TabModel tabModel =
+                                    ownerModel != null ? ownerModel : getModel(tab.isIncognito());
 
                             // Do not currently support moving grouped tabs.
                             if (tabModel.isTabInTabGroup(tab)) {
@@ -345,18 +360,13 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
 
     @Override
     public void openMostRecentlyClosedEntry(TabModel tabModel) {
-        assert tabModel == getModel(false)
-                : "Trying to restore a tab from an off-the-record tab model.";
-        assumeNonNull(mRecentlyClosedBridge);
-        mRecentlyClosedBridge.openMostRecentlyClosedEntry(tabModel);
+        getRecentlyClosedBridge(tabModel).openMostRecentlyClosedEntry(tabModel);
     }
 
     @Override
     public int[] restoreForUndo(
             TabModel tabModel, @TabRestoreEntryId int entryId, List<ClosedTab> tabs) {
-        assert tabModel == getModel(/* incognito= */ false)
-                : "Trying to restore a tab from an off-the-record tab model.";
-        assumeNonNull(mRecentlyClosedBridge);
+        RecentlyClosedBridge bridge = getRecentlyClosedBridge(tabModel);
 
         int tabCount = tabs.size();
         int[] tabIds = new int[tabCount];
@@ -369,7 +379,7 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
             pinned[i] = tab.pinned;
         }
         int[] restoredIds =
-                mRecentlyClosedBridge.restoreForUndo(tabModel, entryId, tabIds, indices, pinned);
+                bridge.restoreForUndo(tabModel, entryId, tabIds, indices, pinned);
         // An empty result means the entry no longer exists or the service is unavailable.
         if (restoredIds.length != tabCount) {
             int[] invalidTabIds = new int[tabCount];
@@ -391,6 +401,7 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
     @Override
     public @TabDestroyStatus int destroy() {
         if (mRecentlyClosedBridge != null) mRecentlyClosedBridge.destroy();
+        if (mLockedRecentlyClosedBridge != null) mLockedRecentlyClosedBridge.destroy();
         if (mTabModelSelectorTabObserver != null) mTabModelSelectorTabObserver.destroy();
         if (mTabModelSelectorTabModelObserver != null) mTabModelSelectorTabModelObserver.destroy();
         return super.destroy();
@@ -446,7 +457,10 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
 
     @Override
     public void moveTabToWindow(Tab tab, Activity activity, int newIndex) {
-        if (getModel(tab.isIncognito()).getTabById(tab.getId()) != tab) return;
+        TabModel ownerModel = getModelForTabId(tab.getId());
+        if (ownerModel == null || ownerModel.getTabById(tab.getId()) != tab) return;
+        // Saulium: other windows have no locked section; keep locked tabs in this window.
+        if (ownerModel == getLockedModel()) return;
 
         int destWindowId = TabWindowManagerSingleton.getInstance().getIdForWindow(activity);
         MultiInstanceOrchestratorFactory.getInstance()

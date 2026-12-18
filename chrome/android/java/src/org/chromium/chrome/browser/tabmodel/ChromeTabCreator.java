@@ -104,6 +104,16 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
 
     @Override
     public void launchNtp(@TabLaunchType int type) {
+        // Saulium: new-tab buttons pick the regular creator by isIncognito(); while the Locked
+        // section is current, the new tab belongs there.
+        if (mFixedProfile == null && !mIncognito) {
+            TabModelSelector selector = mTabModelSelectorSupplier.get();
+            ChromeTabCreator lockedCreator = getLockedTabCreator();
+            if (selector != null && selector.isLockedModelSelected() && lockedCreator != null) {
+                lockedCreator.launchNtp(type);
+                return;
+            }
+        }
         TabCreatorUtil.launchNtp(this, getProfile(), type);
     }
 
