@@ -68,8 +68,14 @@
 #endif  // BUILDFLAG(IS_LINUX)
 
 #include "chrome/common/importer/profile_import.mojom.h"
-#include "chrome/services/reading_mode_metrics/reading_mode_metrics_service.h"
 #include "chrome/utility/importer/profile_import_impl.h"
+
+#if !BUILDFLAG(IS_ANDROID)
+// Reading Mode's mojom is not generated on Android (//chrome/common/read_anything
+// asserts !is_android). Its only user, RunReadingModeMetricsService, is behind
+// the same guard below.
+#include "chrome/services/reading_mode_metrics/reading_mode_metrics_service.h"
+#endif  // !BUILDFLAG(IS_ANDROID)
 #if !BUILDFLAG(IS_ANDROID)
 #include "components/mirroring/service/mirroring_service.h"
 #include "services/proxy_resolver/proxy_resolver_factory_impl.h"  // nogncheck
