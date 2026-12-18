@@ -262,15 +262,15 @@ public class MoreToolsItemBuilder {
     }
 
     /** Builds the "Dev tools" menu item. */
-    public ListItem buildDevToolsItem() {
+    public ListItem buildDevToolsItem(boolean showIcon) {
         return AppMenuItemUtils.createStandardListItem(
                 AppMenuItemUtils.buildModelForStandardMenuItem(
                         mContext,
                         mAppMenuItemTheme,
                         R.id.dev_tools,
                         R.string.menu_dev_tools,
-                        Resources.ID_NULL,
+                        showIcon ? R.drawable.ic_dev_tools_24dp : Resources.ID_NULL,
                         mIsMenuIconAtStart),
-                /* showIcon= */ false);
+                showIcon);
     }
 }

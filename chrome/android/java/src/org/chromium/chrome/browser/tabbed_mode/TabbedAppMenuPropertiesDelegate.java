@@ -439,6 +439,11 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
             modelList.add(buildExtensionsMenuItem(shouldShowIconBeforeItem));
         }
 
+        // Saulium: DevTools as a top-level item, as in 151 (upstream hides it in More tools).
+        if (mMoreToolsItemBuilder.shouldShowDevToolsItem(currentTab)) {
+            modelList.add(mMoreToolsItemBuilder.buildDevToolsItem(shouldShowIconBeforeItem));
+        }
+
         // Divider
         modelList.add(
                 new ListItem(
@@ -658,6 +663,11 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
         // Extensions
         if (shouldShowExtensionsItem()) {
             modelList.add(buildExtensionsParentItem());
+        }
+
+        // Saulium: DevTools as a top-level item, as in 151 (upstream hides it in More tools).
+        if (mMoreToolsItemBuilder.shouldShowDevToolsItem(currentTab)) {
+            modelList.add(mMoreToolsItemBuilder.buildDevToolsItem(shouldShowIconBeforeItem()));
         }
 
         // Passwords and autofill
@@ -1246,10 +1256,6 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
 
                     if (TaskManager.isEnabled()) {
                         submenuItems.add(mMoreToolsItemBuilder.buildTaskManagerItem());
-                    }
-
-                    if (mMoreToolsItemBuilder.shouldShowDevToolsItem(currentTab)) {
-                        submenuItems.add(mMoreToolsItemBuilder.buildDevToolsItem());
                     }
 
                     if (!submenuItems.isEmpty()
