@@ -27,11 +27,6 @@ source_set("themes") {
     "theme_service_factory.cc",
     "theme_service_utils.cc",
   ]
-  # if (!is_android) {
-    sources += [
-      "theme_syncable_service.cc",
-    ]
-  # }
 
   deps = [
     "//chrome/browser:browser_process",
@@ -87,7 +82,9 @@ source_set("themes") {
     public_deps += [ "//extensions/common" ]
     deps += [ "//extensions/browser" ]
   }
-  if (enable_extensions) {
+  # Ultimatum: the theme-extension machinery (theme packs, theme sync) is
+  # wanted on desktop-android, where only extensions_core is enabled.
+  if (enable_extensions_core) {
     public += [
       "browser_theme_pack.h",
       "theme_local_data_batch_uploader.h",

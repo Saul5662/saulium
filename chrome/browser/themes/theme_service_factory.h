@@ -12,7 +12,7 @@
 class Profile;
 class ThemeService;
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 namespace extensions {
 class Extension;
 }
@@ -32,7 +32,7 @@ class ThemeServiceFactory : public ProfileKeyedServiceFactory {
   // already exist.
   static ThemeService* GetForProfileIfExists(Profile* profile);
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   // Returns the Extension that implements the theme associated with
   // |profile|. Returns NULL if the theme is no longer installed, if there is
   // no installed theme, or the theme was cleared.

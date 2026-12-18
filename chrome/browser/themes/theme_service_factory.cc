@@ -13,7 +13,7 @@
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 #include "extensions/buildflags/buildflags.h"
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 // //chrome/browser/extensions already depends on //chrome/browser/themes, so
 // this cannot be a real dep without introducing a cycle. It is allowed via
 // that target's allow_circular_includes_from, which is itself conditional.
@@ -64,7 +64,7 @@ ThemeService* ThemeServiceFactory::GetForProfileIfExists(Profile* profile) {
       GetInstance()->GetServiceForBrowserContext(profile, /*create=*/false));
 }
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 // static
 const extensions::Extension* ThemeServiceFactory::GetThemeForProfile(
     Profile* profile) {
@@ -97,7 +97,7 @@ ThemeServiceFactory::ThemeServiceFactory()
               // Ash Internals.
               .WithAshInternals(ProfileSelection::kRedirectedToOriginal)
               .Build()) {
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   DependsOn(extensions::ExtensionRegistrarFactory::GetInstance());
   DependsOn(extensions::ExtensionRegistryFactory::GetInstance());
   DependsOn(extensions::ExtensionPrefsFactory::GetInstance());

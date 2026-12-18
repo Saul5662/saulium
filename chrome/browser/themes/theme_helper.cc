@@ -25,7 +25,7 @@
 #include "ui/base/resource/resource_bundle.h"
 #endif  // !BUILDFLAG(IS_ANDROID)
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 #include "chrome/browser/themes/browser_theme_pack.h"
 #endif
 
@@ -86,7 +86,7 @@ bool ThemeHelper::IsCustomTheme(const CustomThemeSupplier* theme_supplier) {
 // static
 bool ThemeHelper::HasCustomImage(int id,
                                  const CustomThemeSupplier* theme_supplier) {
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   return BrowserThemePack::IsPersistentImageID(id) && theme_supplier &&
          theme_supplier->HasCustomImage(id);
 #else

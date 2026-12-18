@@ -29,7 +29,7 @@
 #include "ui/color/color_provider_key.h"
 #include "ui/color/system_theme.h"
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 #include "extensions/common/extension_id.h"
 #endif
 
@@ -41,7 +41,7 @@ class ThemeServiceObserver;
 class ThemeSyncableService;
 // #endif
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 namespace extensions {
 class Extension;
 }  // namespace extensions
@@ -244,7 +244,7 @@ class ThemeService : public KeyedService,
   // extension images) are suppressed.
   const ui::ThemeProvider& GetDefaultThemeProvider() const;
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   // This class keeps track of the number of existing |ThemeReinstaller|
   // objects. When that number reaches 0 then unused themes will be deleted.
   class ThemeReinstaller {
@@ -261,13 +261,16 @@ class ThemeService : public KeyedService,
     const raw_ptr<ThemeService> theme_service_;
   };
 
+#if BUILDFLAG(ENABLE_EXTENSIONS)
   // Displays the theme installed infobar for `profile` on the last active tab
-  // using the modern centralized infobar framework.
+  // using the modern centralized infobar framework. Desktop only: the infobar
+  // framework it uses is not built on desktop-android.
   static void ShowThemeInstalledInfoBar(
       Profile* profile,
       const std::string& theme_name,
       const std::string& theme_id,
       std::unique_ptr<ThemeReinstaller> prev_theme_reinstaller);
+#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
 
   // Set the current theme to the theme defined in |extension|.
   // |extension| must already be added to this profile's
@@ -292,7 +295,7 @@ class ThemeService : public KeyedService,
   static void DisableThemePackForTesting();
 
   void ResetThemeSyncableServiceForTest();
-#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
+#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 
  protected:
   // Set a custom default theme instead of the normal default theme.
@@ -416,7 +419,7 @@ class ThemeService : public KeyedService,
   void ClearThemePrefs();
   void SetThemePrefsForColor(SkColor color);
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   // virtual for testing.
   virtual void DoSetTheme(const extensions::Extension* extension,
                           bool suppress_infobar);
@@ -442,7 +445,7 @@ class ThemeService : public KeyedService,
   void SetThemePrefsForExtension(const extensions::Extension* extension);
 
   bool DisableExtension(const std::string& extension_id);
-#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
+#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 
   raw_ptr<Profile> profile_;
   PrefChangeRegistrar pref_change_registrar_;
@@ -501,7 +504,7 @@ class ThemeService : public KeyedService,
   BrowserThemeProvider incognito_theme_provider_;
   BrowserThemeProvider default_theme_provider_;
 
-#if BUILDFLAG(ENABLE_EXTENSIONS)
+#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   // Declared after |observers_|, because ThemeSyncableService removes itself
   // from the |observers_| list on destruction.
   std::unique_ptr<ThemeSyncableService> theme_syncable_service_;
@@ -519,7 +522,7 @@ class ThemeService : public KeyedService,
   // which closes the theme installed infobar, from a change to the current
   // theme, which keeps it.
   std::string notified_theme_id_;
-#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
+#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 
   raw_ptr<NtpCustomBackgroundService> ntp_custom_background_service_ = nullptr;
 
