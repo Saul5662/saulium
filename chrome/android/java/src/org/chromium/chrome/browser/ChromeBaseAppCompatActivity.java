@@ -596,6 +596,14 @@ public class ChromeBaseAppCompatActivity extends AppCompatActivity
             if (!maybeApplyCustomizedColors()) {
                 DynamicColors.applyToActivityIfAvailable(this);
             }
+
+            // Black out the surfaces for OLED panels, after the calls above and
+            // forced, because both of them rewrite the surface roles: whichever
+            // ran has just set the background to Material You's near-black grey.
+            // In daylight this overlay is empty. An activity that opts out of
+            // dynamic colors never reaches here and takes its black from the
+            // palette in ui/android instead.
+            applySingleThemeOverlay(R.style.ThemeOverlay_Saulium_Amoled);
         }
 
         // TODO(https://crbug.com/392634251): Explore setting elegantTextHeight to 'true' on older

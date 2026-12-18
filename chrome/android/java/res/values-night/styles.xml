@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Chromium Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+
+<resources>
+    <!-- Black surfaces for OLED panels.
+         The palette in ui/android color_palette.xml only decides these colors
+         when the system has no dynamic palette to give. From Android 12 the
+         browser calls DynamicColors, which replaces the surface roles with
+         Material You's near-black greys, so the palette alone leaves the
+         background at roughly #131314. This overlay is applied after that call
+         and forced, so it wins in both cases.
+
+         `colorSurface` is the one that matters: it is what the
+         `default_bg_color` macro resolves to, and so it paints the page
+         background, the toolbar and the tab switcher, the areas that are
+         large and stay on screen, which is where an OLED panel saves power.
+
+         The containers above it stay separated rather than going black too.
+         They are small and short-lived, so they save almost nothing, and they
+         are what gives a dialog, a menu or a bottom sheet a visible edge
+         against the page behind it. The steps are tighter than Google's so the
+         result still reads as black rather than dark grey. -->
+    <style name="ThemeOverlay.Saulium.Amoled" parent="">
+        <item name="android:colorBackground">#000000</item>
+        <item name="colorSurface">#000000</item>
+        <item name="colorSurfaceDim">#000000</item>
+        <item name="colorSurfaceContainerLowest">#000000</item>
+        <item name="colorSurfaceContainerLow">#0A0A0B</item>
+        <item name="colorSurfaceContainer">#121212</item>
+        <item name="colorSurfaceContainerHigh">#1C1D1F</item>
+        <item name="colorSurfaceContainerHighest">#26282A</item>
+        <item name="colorSurfaceBright">#2E3032</item>
+    </style>
+</resources>

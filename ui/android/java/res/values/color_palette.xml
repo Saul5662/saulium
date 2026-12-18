@@ -101,18 +101,29 @@ found in the LICENSE file.
     <!-- GM3 Baseline colors. See https://crbug.com/1410537. -->
     <color name="gm3_baseline_surface_tint_light">#6991D6</color>
     <color name="gm3_baseline_surface_tint_dark">#D1E1FF</color>
+    <!-- The dark surfaces are black rather than Google's near-black #131314.
+         An OLED panel spends no power on a black pixel, and this is a phone
+         browser, so the largest, longest-lived areas (the page background,
+         the toolbar, the tab switcher) are the ones worth making true black.
+
+         Only `surface` itself is #000000. The container steps above it stay
+         separated, because they are what makes a dialog, a bottom sheet or a
+         menu read as sitting above the page; flattening those to black too
+         would save almost no power (they cover little of the screen and are
+         short-lived) and would cost the edge that shows where a surface ends.
+         The steps are tighter than Google's so the result still reads black. -->
     <color name="gm3_baseline_surface_container_light">#F0F4F9</color>
-    <color name="gm3_baseline_surface_container_dark">#1E1F20</color>
+    <color name="gm3_baseline_surface_container_dark">#121212</color>
     <color name="gm3_baseline_surface_light">#FFFFFF</color>
-    <color name="gm3_baseline_surface_dark">#131314</color>
+    <color name="gm3_baseline_surface_dark">#000000</color>
     <color name="gm3_baseline_surface_container_low_light">#F8FAFD</color>
-    <color name="gm3_baseline_surface_container_low_dark">#1B1B1B</color>
+    <color name="gm3_baseline_surface_container_low_dark">#0A0A0B</color>
     <color name="gm3_baseline_surface_container_high_light">#E9EEF6</color>
-    <color name="gm3_baseline_surface_container_high_dark">#282A2C</color>
+    <color name="gm3_baseline_surface_container_high_dark">#1C1D1F</color>
     <color name="gm3_baseline_surface_container_highest_light">#DDE3EA</color>
-    <color name="gm3_baseline_surface_container_highest_dark">#333537</color>
+    <color name="gm3_baseline_surface_container_highest_dark">#26282A</color>
     <color name="gm3_baseline_surface_bright_light">@color/gm3_baseline_surface_light</color>
-    <color name="gm3_baseline_surface_bright_dark">#37393B</color>
+    <color name="gm3_baseline_surface_bright_dark">#2E3032</color>
     <color name="gm3_baseline_surface_dim_light">#D3DBE5</color>
     <color name="gm3_baseline_surface_dim_dark">@color/gm3_baseline_surface_dark</color>
 

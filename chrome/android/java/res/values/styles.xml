@@ -6,6 +6,11 @@ found in the LICENSE file.
 -->
 
 <resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Black surfaces for OLED panels, applied on top of whatever the system
+         theme produced. Empty here: in daylight there is nothing to make black.
+         The values-night copy carries the actual colors. -->
+    <style name="ThemeOverlay.Saulium.Amoled" parent="" />
+
     <!-- TODO(huayinz): Move themes to another xml file. -->
     <!-- Application themes -->
     <style name="LauncherTheme" parent="Theme.BrowserUI.NoDisplay" />
