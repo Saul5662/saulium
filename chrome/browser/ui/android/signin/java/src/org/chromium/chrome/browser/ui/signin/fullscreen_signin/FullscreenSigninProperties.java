@@ -143,6 +143,10 @@ class FullscreenSigninProperties {
                 .with(ENABLE_ACCOUNT_SELECTION, false)
                 .with(IS_SIGNIN_SUPPORTED, isSigninSupported)
                 .with(LOGO_DRAWABLE_ID, logoDrawableId)
+                // Bound at startup so the Lottie view, visible by default in every
+                // layout, is hidden until a sign-in actually runs. Otherwise frame 0
+                // of signin_spin (the upstream product logo) covers fre_product_logo.
+                .with(SHOW_ANIMATION, false)
                 .with(TITLE_STRING, titleString)
                 .with(SUBTITLE_STRING, subtitleString)
                 .with(DISMISS_BUTTON_STRING, dismissString)
