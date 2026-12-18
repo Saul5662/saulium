@@ -111,8 +111,13 @@ public final class BackupRetention {
             }
         }
 
+        // Held so the dated folders can be tidied afterwards: an empty collection is not reported
+        // by a listing, so once its contents are gone there is nothing left to notice it by.
+        List<BackupTarget.Entry> listing = referencesComplete ? target.list() : NO_ENTRIES;
+        Set<String> gone = new HashSet<>(doomed);
+
         int chunksDeleted = 0;
-        for (BackupTarget.Entry entry : referencesComplete ? target.list() : NO_ENTRIES) {
+        for (BackupTarget.Entry entry : listing) {
             if (!ChunkStore.isChunk(entry.name)) continue;
             // Packs are referenced by their full path, standalone blobs by their bare name; check
             // both, because a store can hold objects of either shape.
@@ -123,17 +128,21 @@ public final class BackupRetention {
             try {
                 target.delete(entry.name);
                 chunksDeleted++;
+                gone.add(entry.name);
             } catch (IOException e) {
                 Log.w(TAG, "Could not delete chunk %s", entry.name, e);
             }
         }
 
+        int foldersDeleted = emptyFolders(target, listing, gone);
+
         Log.i(
                 TAG,
-                "Retention: kept %d snapshots, removed %d snapshots and %d chunks",
+                "Retention: kept %d snapshots, removed %d snapshots, %d chunks and %d empty folders",
                 survivors.size(),
                 snapshotsDeleted,
-                chunksDeleted);
+                chunksDeleted,
+                foldersDeleted);
         return new Result(snapshotsDeleted, chunksDeleted, survivors.size());
     }
 
@@ -165,6 +174,49 @@ public final class BackupRetention {
             if (!daysSeen.add(TimeUnit.MILLISECONDS.toDays(stamp))) doomed.add(name);
         }
         return doomed;
+    }
+
+    /**
+     * Removes dated folders whose last object has just been deleted.
+     *
+     * <p>Retention empties a day's folder but nothing removed the folder itself, so a store gained
+     * one empty directory per day and never lost one — a year of backups left a year of stubs, and
+     * every listing walked all of them. Deleting an object is not enough on its own.
+     *
+     * <p>Worked out from the listing taken before the deletions, because an empty collection is not
+     * reported by a listing: once a folder's contents are gone, nothing names it any more. A folder
+     * is removed only when every object seen in it was deleted, so today's folder — which holds the
+     * snapshot just written — is never a candidate.
+     *
+     * @param gone names deleted in this pass, both snapshots and chunks.
+     * @return how many folders were removed.
+     */
+    private static int emptyFolders(
+            BackupTarget target, List<BackupTarget.Entry> listing, Set<String> gone) {
+        Set<String> folders = new HashSet<>();
+        Set<String> stillOccupied = new HashSet<>();
+        for (BackupTarget.Entry entry : listing) {
+            int slash = entry.name.indexOf('/');
+            // An object sitting in the root predates dated folders. It has no folder to tidy.
+            if (slash <= 0) continue;
+            String folder = entry.name.substring(0, slash);
+            folders.add(folder);
+            if (!gone.contains(entry.name)) stillOccupied.add(folder);
+        }
+
+        int deleted = 0;
+        for (String folder : folders) {
+            if (stillOccupied.contains(folder)) continue;
+            try {
+                target.delete(folder);
+                deleted++;
+            } catch (IOException e) {
+                // Not worth failing a prune over. On a store with no real directories — S3 keys
+                // only look like paths — there is nothing here to delete in the first place.
+                Log.w(TAG, "Could not delete the empty folder %s", folder, e);
+            }
+        }
+        return deleted;
     }
 
     /** Chunk names one snapshot references. */
