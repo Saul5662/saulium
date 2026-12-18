@@ -1,0 +1,710 @@
+From 8d081362c302a12c3e04eb57c01b287167fbcb91 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 16:15:47 +0000
+Subject: [PATCH 19/19] build: keep desktop browser UI out of the Android graph
+ on 159
+
+159 split the single //chrome/browser/ui library, which this fork widened for
+Android, into roughly twenty separate targets defined only under !is_android.
+Every desktop UI directory the fork's widened blocks reference therefore lost
+its deps, producing 126 unresolved dependencies at `gn gen`.
+
+GN generates every target in a BUILD.gn once anything references that file,
+test targets included, so referencing one label in a directory pulls in all of
+it. Widening the missing targets is not possible: toolkit_views is false on
+Android, so views code such as ui/views/page_info and ui/views/permissions/chip
+cannot compile here at all.
+
+Stop defining the desktop-only targets for Android instead, and drop the single
+dep edge (tabs -> views/permissions/chip) that dragged the views directories in.
+The fork's Android code uses TabModel/TabModelList from ui/android/tab_model,
+not the desktop TabStripModel, so nothing Android-visible depends on what is
+removed; gn confirms this, as anything that did would surface as a fresh
+unresolved dependency.
+
+Also relax two asserts that block the shared WebUI resources on Android, matching
+the treatment this fork already gives polymer/v3_0 and cr_components/app_management,
+and drop the duplicate instant_service sources that 159 added to a second block.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../suspicious_site_warnings/BUILD.gn         |  6 ++-
+ chrome/browser/search/BUILD.gn                | 16 +++++---
+ chrome/browser/ui/tabs/BUILD.gn               | 25 ++++++++---
+ chrome/browser/ui/tabs/organizer/BUILD.gn     | 26 ++++++++----
+ .../tab_strip_model_impl/BUILD.gn             | 14 ++++++-
+ .../tab_strip_model_impl/converters/BUILD.gn  |  5 +++
+ .../tree_builder/BUILD.gn                     |  5 +++
+ chrome/browser/ui/views/page_info/BUILD.gn    | 41 ++++++++++++-------
+ .../ui/views/permissions/chip/BUILD.gn        | 33 ++++++++++-----
+ chrome/browser/ui/web_applications/BUILD.gn   | 28 ++++++++++---
+ chrome/browser/ui/webui/tab_search/BUILD.gn   | 34 +++++++++++----
+ chrome/utility/BUILD.gn                       |  3 +-
+ third_party/lottie/BUILD.gn                   |  4 +-
+ .../cr_components/cr_lottie/BUILD.gn          |  5 ++-
+ 14 files changed, 181 insertions(+), 64 deletions(-)
+
+diff --git a/chrome/browser/safe_browsing/suspicious_site_warnings/BUILD.gn b/chrome/browser/safe_browsing/suspicious_site_warnings/BUILD.gn
+index c9b12e234825a..6406f9a7f8ca8 100644
+--- a/chrome/browser/safe_browsing/suspicious_site_warnings/BUILD.gn
++++ b/chrome/browser/safe_browsing/suspicious_site_warnings/BUILD.gn
+@@ -68,7 +68,9 @@ source_set("browser_tests") {
+     "//components/security_state/core",
+     "//content/test:test_support",
+     "//net:test_support",
+-    "//ui/views",
+-    "//ui/views:test_support",
++
++    # Views-only (assert(toolkit_views)); this dir is new in 159.
++    # "//ui/views",
++    # "//ui/views:test_support",
+   ]
+ }
+diff --git a/chrome/browser/search/BUILD.gn b/chrome/browser/search/BUILD.gn
+index 156f276dc454b..5d19b6fc75813 100644
+--- a/chrome/browser/search/BUILD.gn
++++ b/chrome/browser/search/BUILD.gn
+@@ -37,12 +37,16 @@ source_set("search") {
+     sources += [
+       "contextual_search_policy_handler_android.cc",
+       "contextual_search_policy_handler_android.h",
+-      "instant_service.cc",
+-      "instant_service.h",
+-      "instant_service_factory.cc",
+-      "instant_service_factory.h",
+-      "instant_service_observer.cc",
+-      "instant_service_observer.h",
++
++      # instant_service* comes from the enable_webui_ntp block below (this
++      # fork builds the WebUI NTP on Android); listing it here too made gn
++      # emit duplicate object files.
++      # "instant_service.cc",
++      # "instant_service.h",
++      # "instant_service_factory.cc",
++      # "instant_service_factory.h",
++      # "instant_service_observer.cc",
++      # "instant_service_observer.h",
+       # "most_visited_iframe_source.cc",
+       # "most_visited_iframe_source.h",
+     ]
+diff --git a/chrome/browser/ui/tabs/BUILD.gn b/chrome/browser/ui/tabs/BUILD.gn
+index 610127c22e7e9..6d9b79883462c 100644
+--- a/chrome/browser/ui/tabs/BUILD.gn
++++ b/chrome/browser/ui/tabs/BUILD.gn
+@@ -228,6 +228,8 @@ if (!is_android || enable_desktop_android_extensions) {
+     ]
+   }
+ 
++  # Desktop TabStripModel UI: deps are !is_android-only, cannot build here.
++  if (!is_android) {
+   source_set("tab_group_impl") {
+     sources = [
+       "shared_tab_group_version_upgrade_modal.cc",
+@@ -267,6 +269,7 @@ if (!is_android || enable_desktop_android_extensions) {
+       # "//ui/views:buildflags",
+     ]
+   }
++  }
+ 
+   source_set("tab_model") {
+     sources = [
+@@ -313,6 +316,8 @@ if (!is_android || enable_desktop_android_extensions) {
+     }
+   }
+ 
++  # Desktop TabStripModel UI: deps are !is_android-only, cannot build here.
++  if (!is_android) {
+   source_set("tab_model_impl") {
+     sources = [
+       "existing_base_sub_menu_model.cc",
+@@ -340,7 +345,9 @@ if (!is_android || enable_desktop_android_extensions) {
+       # "//chrome/browser/ui/commerce",
+       # "//chrome/browser/ui/tabs/saved_tab_groups",
+       # "//chrome/browser/ui/toasts",
+-      "//chrome/browser/ui/views/tabs/groups",
++      # Views-only (assert(toolkit_views)); 159 added it to this target, which
++      # this fork defines unconditionally so Android loads it too.
++      # "//chrome/browser/ui/views/tabs/groups",
+       # "//chrome/browser/ui/window_metadata",
+       "//components/saved_tab_groups/public",
+       "//components/tab_groups",
+@@ -364,6 +371,7 @@ if (!is_android || enable_desktop_android_extensions) {
+       ]
+     }
+   }
++  }
+ 
+   source_set("tab_strip") {
+     sources = [
+@@ -391,6 +399,8 @@ if (!is_android || enable_desktop_android_extensions) {
+     ]
+   }
+ 
++  # Desktop TabStripModel UI: deps are !is_android-only, cannot build here.
++  if (!is_android) {
+   source_set("tab_strip_impl") {
+     sources = [
+       "tab_close_types_data.cc",
+@@ -440,10 +450,13 @@ if (!is_android || enable_desktop_android_extensions) {
+       # "//chrome/browser/ui/send_tab_to_self",
+       "//chrome/browser/ui/tabs/alert:tab_alert",
+       # "//chrome/browser/ui/thumbnails",
+-      "//chrome/browser/ui/toasts",
++      # Desktop-only (asserts is_win||is_mac||is_linux||is_chromeos). 159 added
++      # it to this target, which this fork also builds for Android.
++      # "//chrome/browser/ui/toasts",
+       "//chrome/browser/ui/toasts/api:toasts",
+       # "//chrome/browser/ui/user_education",
+-      "//chrome/browser/ui/views/tabs/common",
++      # Views-only tab strip (new dir in 159; its deps assert(toolkit_views)).
++      # "//chrome/browser/ui/views/tabs/common",
+       # "//chrome/browser/ui/views/tabs/vertical",
+       "//chrome/browser/ui/web_applications",
+       "//chrome/browser/ui/web_applications:launch_utils",
+@@ -456,6 +469,7 @@ if (!is_android || enable_desktop_android_extensions) {
+       "//components/tab_groups",
+     ]
+   }
++  }
+ 
+   source_set("tabs") {
+     sources = [
+@@ -504,7 +518,7 @@ if (!is_android || enable_desktop_android_extensions) {
+       "//chrome/browser/ui/color:color_headers",
+       "//chrome/browser/ui/omnibox",
+       "//chrome/browser/ui/startup:startup_tab",
+-      "//chrome/browser/ui/views/permissions/chip",
++      # "//chrome/browser/ui/views/permissions/chip",  # views, desktop-only
+       "//components/collaboration/public",
+       "//components/keyed_service/core",
+       "//components/optimization_guide/content/browser:page_context_eligibility",
+@@ -519,7 +533,8 @@ if (!is_android || enable_desktop_android_extensions) {
+       "//ui/gfx:color_utils",
+       "//ui/gfx/geometry",
+       "//ui/menus",
+-      "//ui/views",
++      # Views-only (assert(toolkit_views)), added to this target by 159.
++      # "//ui/views",
+       "//url",
+     ]
+   }
+diff --git a/chrome/browser/ui/tabs/organizer/BUILD.gn b/chrome/browser/ui/tabs/organizer/BUILD.gn
+index 9a69d124f4626..fa40807c4e04c 100644
+--- a/chrome/browser/ui/tabs/organizer/BUILD.gn
++++ b/chrome/browser/ui/tabs/organizer/BUILD.gn
+@@ -11,8 +11,10 @@ source_set("organizer") {
+ 
+   public_deps = [
+     "//base",
+-    "//chrome/browser/ui/animation",
+-    "//chrome/browser/ui/views/tabs/organizer:organizer_panel_host",
++
++    # Desktop/views-only, this whole dir is new in 159.
++    # "//chrome/browser/ui/animation",
++    # "//chrome/browser/ui/views/tabs/organizer:organizer_panel_host",
+     "//components/site_engagement/content",
+     "//ui/base/unowned_user_data",
+   ]
+@@ -39,9 +41,11 @@ source_set("impl") {
+     "//chrome/browser/ui/browser_window",
+     "//chrome/browser/ui/tabs",
+     "//chrome/browser/ui/tabs:features",
+-    "//chrome/browser/ui/user_education",
+-    "//chrome/browser/ui/views/animations",
+-    "//chrome/browser/ui/views/tabs/organizer",
++
++    # Desktop/views-only, this whole dir is new in 159.
++    # "//chrome/browser/ui/user_education",
++    # "//chrome/browser/ui/views/animations",
++    # "//chrome/browser/ui/views/tabs/organizer",
+     "//chrome/browser/ui/webui:webui_util",
+     "//chrome/browser/ui/webui/top_chrome",
+     "//chrome/common:constants",
+@@ -51,10 +55,13 @@ source_set("impl") {
+     "//components/signin/public/identity_manager",
+     "//content/public/browser",
+     "//ui/base",
+-    "//ui/views",
++
++    # "//ui/views",
+   ]
+ }
+ 
++# Desktop-only: needs //chrome/browser/ui/tabs:test_support (!is_android).
++if (!is_android) {
+ source_set("unit_tests") {
+   testonly = true
+   sources = [ "organizer_panel_controller_unittest.cc" ]
+@@ -63,8 +70,10 @@ source_set("unit_tests") {
+     "//base/test:test_support",
+     "//chrome/browser/signin",
+     "//chrome/browser/ui/tabs:test_support",
+-    "//chrome/browser/ui/views/animations",
+-    "//chrome/browser/ui/views/tabs/organizer:unit_test_support",
++
++    # Desktop/views-only, this whole dir is new in 159.
++    # "//chrome/browser/ui/views/animations",
++    # "//chrome/browser/ui/views/tabs/organizer:unit_test_support",
+     "//chrome/browser/ui/webui/top_chrome",
+     "//chrome/test:test_support",
+     "//components/signin/public/base",
+@@ -74,3 +83,4 @@ source_set("unit_tests") {
+     "//ui/base",
+   ]
+ }
++}
+diff --git a/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/BUILD.gn b/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/BUILD.gn
+index ad7b2bc1712da..63c83f669e729 100644
+--- a/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/BUILD.gn
++++ b/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/BUILD.gn
+@@ -4,6 +4,10 @@
+ 
+ import("//build/config/ui.gni")
+ 
++# Desktop TabStripModel implementation; not built on Android (the Android
++# tab_strip_api uses android_tab_model_impl instead).
++if (!is_android) {
++
+ # This target contains all the tab strip model specific implementation.
+ source_set("tab_strip_model_impl") {
+   sources = [
+@@ -29,7 +33,9 @@ source_set("tab_strip_model_impl") {
+     "//chrome/browser/ui:browser_tabstrip",
+     "//chrome/browser/ui:browser_window_header",
+     "//chrome/browser/ui/browser_window",
+-    "//chrome/browser/ui/browser_window_theme_observer",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/browser_window_theme_observer",
+     "//chrome/browser/ui/tabs:tab_group",
+     "//chrome/browser/ui/tabs:tab_menu",
+     "//chrome/browser/ui/tabs:tab_strip",
+@@ -87,7 +93,9 @@ source_set("browser_tests") {
+     "//chrome/browser/ui:browser_window_header",
+     "//chrome/browser/ui:ui_features",
+     "//chrome/browser/ui/browser_window",
+-    "//chrome/browser/ui/browser_window_theme_observer",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/browser_window_theme_observer",
+     "//chrome/browser/ui/tabs:tab_strip",
+     "//chrome/browser/ui/tabs/tab_strip_api",
+     "//chrome/browser/ui/tabs/tab_strip_api/controllers",
+@@ -101,3 +109,5 @@ source_set("browser_tests") {
+     "//testing/gtest",
+   ]
+ }
++
++}
+diff --git a/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/converters/BUILD.gn b/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/converters/BUILD.gn
+index b0961b789608c..81e3baf716178 100644
+--- a/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/converters/BUILD.gn
++++ b/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/converters/BUILD.gn
+@@ -2,6 +2,9 @@
+ # Use of this source code is governed by a BSD-style license that can be
+ # found in the LICENSE file.
+ 
++# Desktop TabStripModel converters: not built on Android.
++if (!is_android) {
++
+ source_set("converters") {
+   sources = [
+     "event_transformation.cc",
+@@ -52,3 +55,5 @@ source_set("browser_tests") {
+     "//url",
+   ]
+ }
++
++}
+diff --git a/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/tree_builder/BUILD.gn b/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/tree_builder/BUILD.gn
+index 18397b7862dd2..e0b582249f8f5 100644
+--- a/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/tree_builder/BUILD.gn
++++ b/chrome/browser/ui/tabs/tab_strip_api/tab_strip_model_impl/tree_builder/BUILD.gn
+@@ -1,6 +1,9 @@
+ # Copyright 2025 The Chromium Authors
+ # Use of this source code is governed by a BSD-style license that can be
+ # found in the LICENSE file.
++# Desktop TabStripModel tree builder: not built on Android.
++if (!is_android) {
++
+ source_set("tree_builder") {
+   sources = [
+     "mojo_tree_builder.cc",
+@@ -39,3 +42,5 @@ source_set("browser_tests") {
+     "//testing/gtest",
+   ]
+ }
++
++}
+diff --git a/chrome/browser/ui/views/page_info/BUILD.gn b/chrome/browser/ui/views/page_info/BUILD.gn
+index 5d7a966c041a2..b010c7189fb87 100644
+--- a/chrome/browser/ui/views/page_info/BUILD.gn
++++ b/chrome/browser/ui/views/page_info/BUILD.gn
+@@ -39,11 +39,15 @@ source_set("page_info") {
+     "//chrome/browser/page_info",
+     "//chrome/browser/ui/page_info",
+     "//chrome/browser/ui/page_info:about_this_site_icon",
+-    "//chrome/browser/ui/views/controls",
++
++    # Views-only (assert(toolkit_views)), added to this target by 159.
++    # "//chrome/browser/ui/views/controls",
+     "//components/content_settings/core/common",
+     "//components/media_effects",
+     "//components/page_info/core",
+-    "//components/web_modal",
++
++    # Desktop-only (assert(!is_android && !is_ios)), added by 159.
++    # "//components/web_modal",
+     "//content/public/browser",
+     "//ui/base",
+     "//ui/base/metadata",
+@@ -96,13 +100,16 @@ source_set("impl") {
+     "//chrome/browser/ui/page_info",
+     "//chrome/browser/ui/side_panel",
+     "//chrome/browser/ui/side_panel:side_panel_views_dependent",
+-    "//chrome/browser/ui/views:bubble_anchor_util_views",
++
++    # Views-/desktop-only asserts, added to this target by 159.
++    # "//chrome/browser/ui/views:bubble_anchor_util_views",
+     # "//chrome/browser/ui/views:layout_provider",
+-    "//chrome/browser/ui/views:sub_apps_permission_explanation",
+-    "//chrome/browser/ui/views/accessibility",
++    # "//chrome/browser/ui/views:sub_apps_permission_explanation",
++    # "//chrome/browser/ui/views/accessibility",
+     # "//chrome/browser/ui/views/controls",
+     "//chrome/browser/ui/views/file_system_access",
+-    "//chrome/browser/ui/views/frame:browser_view_header",
++
++    # "//chrome/browser/ui/views/frame:browser_view_header",
+     "//chrome/browser/vr",
+     "//components/content_settings/browser/ui",
+     "//components/omnibox/browser:vector_icons",
+@@ -160,7 +167,9 @@ source_set("unit_tests") {
+     "//content/test:test_support",
+     "//testing/gtest",
+     "//third_party/blink/public/common",
+-    "//ui/views:test_support",
++
++    # Views-only (assert(toolkit_views)), added to this target by 159.
++    # "//ui/views:test_support",
+   ]
+   configs += [ "//build/config/compiler:no_exit_time_destructors" ]
+ 
+@@ -198,12 +207,14 @@ source_set("browser_tests") {
+     "//chrome/browser/ui/hats:test_support",
+     "//chrome/browser/ui/side_panel",
+     "//chrome/browser/ui/side_panel:side_panel_views_dependent",
+-    "//chrome/browser/ui/views:file_system_access_test_support",
+-    "//chrome/browser/ui/views/frame:browser_view_header",
+-    "//chrome/browser/ui/views/frame:contents_container_outline",
+-    "//chrome/browser/ui/views/frame:contents_container_view",
+-    "//chrome/browser/ui/views/frame:multi_contents_view",
+-    "//chrome/browser/web_applications:web_applications_test_support",
++
++    # Views-/desktop-only asserts, added to this target by 159.
++    # "//chrome/browser/ui/views:file_system_access_test_support",
++    # "//chrome/browser/ui/views/frame:browser_view_header",
++    # "//chrome/browser/ui/views/frame:contents_container_outline",
++    # "//chrome/browser/ui/views/frame:contents_container_view",
++    # "//chrome/browser/ui/views/frame:multi_contents_view",
++    # "//chrome/browser/web_applications:web_applications_test_support",
+     "//chrome/test:test_support",
+     "//components/lookalikes/core:proto_gen",
+     "//components/lookalikes/core:safety_tips",
+@@ -230,7 +241,9 @@ source_set("interactive_ui_tests") {
+   deps = [
+     ":page_info",
+     "//base",
+-    "//chrome/browser/ui/views/frame:browser_view_header",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/views/frame:browser_view_header",
+     "//chrome/test:test_support",
+     "//content/test:test_support",
+     "//third_party/blink/public:buildflags",
+diff --git a/chrome/browser/ui/views/permissions/chip/BUILD.gn b/chrome/browser/ui/views/permissions/chip/BUILD.gn
+index fa7edd010d79f..5d9d957e6cc65 100644
+--- a/chrome/browser/ui/views/permissions/chip/BUILD.gn
++++ b/chrome/browser/ui/views/permissions/chip/BUILD.gn
+@@ -23,7 +23,9 @@ source_set("chip") {
+   public_deps = [
+     "//base",
+     # "//chrome/browser/ui/content_settings",
+-    "//chrome/browser/ui/views/bubble:reopen_suppressor",
++
++    # Desktop/views-only (assert + //ui/views), added to this target by 159.
++    # "//chrome/browser/ui/views/bubble:reopen_suppressor",
+ 
+     # Only the tiny, dependency-free :style sub-target -- NOT the full
+     # :permissions, which itself depends on :chip for chip_controller.h
+@@ -54,9 +56,13 @@ source_set("impl") {
+     ":chip",
+     "//chrome/browser/themes",
+     "//chrome/browser/ui/browser_window",
+-    "//chrome/browser/ui/interaction",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/interaction",
+     "//chrome/browser/ui/page_info",
+-    "//chrome/browser/ui/views:content_setting_bubble_contents",
++
++    # Views-only (assert(toolkit_views)), added to this target by 159.
++    # "//chrome/browser/ui/views:content_setting_bubble_contents",
+     # "//chrome/browser/ui/views/location_bar",
+     "//chrome/browser/ui/views/page_info",
+ 
+@@ -80,7 +86,9 @@ source_set("unit_tests") {
+     ":chip",
+     "//chrome/browser/ui:browser_element_identifiers",
+     "//chrome/browser/ui/browser_window/test:test_support",
+-    "//chrome/browser/ui/interaction",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/interaction",
+     "//chrome/browser/ui/views/permissions",
+     "//chrome/test:test_support",
+     "//testing/gmock",
+@@ -101,10 +109,13 @@ source_set("browser_tests") {
+   deps = [
+     ":chip",
+     "//chrome/browser/ui:browser_window_header",
+-    "//chrome/browser/ui/views:content_setting_bubble_contents",
+-    "//chrome/browser/ui/views/frame:browser_view_header",
++
++    # Desktop/views-only asserts, added to this target by 159.
++    # "//chrome/browser/ui/views:content_setting_bubble_contents",
++    # "//chrome/browser/ui/views/frame:browser_view_header",
+     "//chrome/browser/ui/views/permissions",
+-    "//chrome/browser/ui/window_metadata",
++
++    # "//chrome/browser/ui/window_metadata",
+     "//chrome/test:test_support",
+     "//components/infobars/content",
+   ]
+@@ -127,9 +138,11 @@ if (!is_chromeos_device) {
+       "//chrome/browser/permissions",
+       "//chrome/browser/ui:browser_commands",
+       "//chrome/browser/ui:browser_window_header",
+-      "//chrome/browser/ui/views:content_setting_bubble_contents",
+-      "//chrome/browser/ui/views/frame:browser_view_header",
+-      "//chrome/browser/ui/views/location_bar:test_support",
++
++      # Desktop/views-only asserts, added to this target by 159.
++      # "//chrome/browser/ui/views:content_setting_bubble_contents",
++      # "//chrome/browser/ui/views/frame:browser_view_header",
++      # "//chrome/browser/ui/views/location_bar:test_support",
+       "//chrome/browser/ui/views/page_info",
+       "//chrome/browser/ui/views/permissions",
+       "//chrome/test:test_support",
+diff --git a/chrome/browser/ui/web_applications/BUILD.gn b/chrome/browser/ui/web_applications/BUILD.gn
+index 00881ea91adc8..9ccb3fd375c9c 100644
+--- a/chrome/browser/ui/web_applications/BUILD.gn
++++ b/chrome/browser/ui/web_applications/BUILD.gn
+@@ -109,6 +109,9 @@ source_set("launch_utils") {
+   }
+ }
+ 
++# Desktop PWA window UI: needs browser_commands / browser_window_header /
++# unload_controller, which are !is_android-only.
++if (!is_android) {
+ source_set("impl") {
+   sources = []
+   deps = [
+@@ -257,6 +260,7 @@ source_set("impl") {
+     }
+   }
+ }
++}
+ 
+ source_set("unit_tests") {
+   testonly = true
+@@ -283,6 +287,8 @@ source_set("unit_tests") {
+   ]
+ }
+ 
++# Desktop-only test targets (need ui_test_utils, browser_commands, ...).
++if (!is_android) {
+ source_set("browser_tests") {
+   testonly = true
+ 
+@@ -340,12 +346,17 @@ source_set("browser_tests") {
+     "//chrome/browser/ui:browser_window_header",
+     "//chrome/browser/ui:tab_ui_helper",
+     "//chrome/browser/ui:ui_features",
+-    "//chrome/browser/ui/browser_ui_controller",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/browser_ui_controller",
+     "//chrome/browser/ui/browser_web_contents_delegate",
+     "//chrome/browser/ui/page_info",
+     "//chrome/browser/ui/startup",
+-    "//chrome/browser/ui/views/picture_in_picture",
+-    "//chrome/browser/ui/web_applications/test:test_support_ui",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/views/picture_in_picture",
++    # Pulls desktop-only //chrome/browser/apps/app_service (assert(!is_android)).
++    # "//chrome/browser/ui/web_applications/test:test_support_ui",
+     # "//chrome/browser/ui/window_metadata",
+     # "//chrome/browser/ui/window_sizer",
+     # "//chrome/browser/web_applications:prevent_close_test_support",
+@@ -471,7 +482,9 @@ source_set("app_service_browser_tests") {
+     "//chrome/browser/ui:browser_tabstrip",
+     "//chrome/browser/ui:browser_window_header",
+     "//chrome/browser/ui/web_applications/diagnostics:app_service_browser_tests",
+-    "//chrome/browser/ui/web_applications/test:test_support_ui",
++
++    # Pulls desktop-only //chrome/browser/apps/app_service (assert(!is_android)).
++    # "//chrome/browser/ui/web_applications/test:test_support_ui",
+     # "//chrome/browser/web_applications",
+     # "//chrome/browser/web_applications:web_applications_test_support",
+     # "//chrome/test:test_support",
+@@ -505,8 +518,10 @@ source_set("test_support") {
+ 
+   public_deps = [
+     "//base",
+-    "//chrome/browser/web_applications",
+-    "//chrome/browser/web_applications:web_applications_test_support",
++
++    # Desktop-only (assert(!is_android)), this target is new in 159.
++    # "//chrome/browser/web_applications",
++    # "//chrome/browser/web_applications:web_applications_test_support",
+     "//chrome/test/base:mixin_based_in_process_browser_test",
+     "//chrome/test/base:ui_test_utils",
+     "//components/webapps/common",
+@@ -550,3 +565,4 @@ source_set("interactive_ui_tests") {
+     "//ui/display:test_support",
+   ]
+ }
++}
+diff --git a/chrome/browser/ui/webui/tab_search/BUILD.gn b/chrome/browser/ui/webui/tab_search/BUILD.gn
+index 2f32187a0baca..668fbbcf30ad6 100644
+--- a/chrome/browser/ui/webui/tab_search/BUILD.gn
++++ b/chrome/browser/ui/webui/tab_search/BUILD.gn
+@@ -19,6 +19,9 @@ mojom("mojo_bindings") {
+   webui_module_path = "/"
+ }
+ 
++# Desktop browser UI: needs TabStripModel/browser window targets absent on
++# Android. Only :mojo_bindings is usable here.
++if (!is_android) {
+ source_set("tab_search") {
+   sources = [
+     "search_handler.cc",
+@@ -43,8 +46,12 @@ source_set("tab_search") {
+     "//chrome/browser/favicon",
+     "//chrome/browser/glic/resources:grit",
+     "//chrome/browser/profiles:profile",
+-    "//chrome/browser/resources/tab_group_shared:resources",
+-    "//chrome/browser/resources/tab_search:resources",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/resources/tab_group_shared:resources",
++    # Desktop-only (assert(is_linux || is_chromeos || is_win || is_mac)),
++    # added to this target by 159.
++    # "//chrome/browser/resources/tab_search:resources",
+     "//chrome/browser/search",
+     "//chrome/browser/sessions",
+     "//chrome/browser/signin",
+@@ -52,7 +59,9 @@ source_set("tab_search") {
+     "//chrome/browser/ui:browser_window_header",
+     "//chrome/browser/ui:tab_ui_helper",
+     "//chrome/browser/ui:ui_features",
+-    "//chrome/browser/ui/interaction",
++
++    # Desktop-only (assert(!is_android)), added to this target by 159.
++    # "//chrome/browser/ui/interaction",
+     "//chrome/browser/ui/navigator",
+     "//chrome/browser/ui/tabs:tab_strip",
+     "//chrome/browser/ui/tabs/alert:tab_alert",
+@@ -66,7 +75,10 @@ source_set("tab_search") {
+     "//chrome/browser/ui/webui:webui_util",
+     "//chrome/browser/ui/webui/metrics_reporter",
+     "//chrome/browser/ui/webui/top_chrome",
+-    "//chrome/browser/ui/webui/util",
++
++    # Desktop-only (assert(is_win || is_mac || is_linux || is_chromeos)),
++    # added to this target by 159.
++    # "//chrome/browser/ui/webui/util",
+     "//chrome/browser/user_education",
+     "//chrome/common",
+     "//components/browser_apis/tab_strip:mojom",
+@@ -81,7 +93,9 @@ source_set("tab_search") {
+     "//components/tabs:public",
+     "//content/public/browser",
+     "//ui/base",
+-    "//ui/views",
++
++    # Views-only (assert(toolkit_views)), added to this target by 159.
++    # "//ui/views",
+     "//ui/webui",
+     "//url",
+   ]
+@@ -113,11 +127,14 @@ source_set("browser_tests") {
+     "//chrome/browser/ui:browser_tabstrip",
+     "//chrome/browser/ui:recently_audible_helper",
+     "//chrome/browser/ui:tab_ui_helper",
+-    "//chrome/browser/ui/browser_ui_controller",
+-    "//chrome/browser/ui/tabs/saved_tab_groups:test_support",
++
++    # Desktop-only asserts, added to this (new in 159) test target by 159.
++    # "//chrome/browser/ui/browser_ui_controller",
++    # "//chrome/browser/ui/tabs/saved_tab_groups:test_support",
+     "//chrome/browser/ui/webui:webui_util",
+     "//chrome/browser/ui/webui/metrics_reporter:test_support",
+-    "//chrome/browser/ui/webui/util",
++
++    # "//chrome/browser/ui/webui/util",
+     "//chrome/browser/vr",
+     "//chrome/test:test_support",
+     "//components/metrics:content",
+@@ -134,3 +151,4 @@ source_set("browser_tests") {
+     deps += [ "//ui/webui/resources:code_cache_resources" ]
+   }
+ }
++}
+diff --git a/chrome/utility/BUILD.gn b/chrome/utility/BUILD.gn
+index a093ad9283fbd..df29b8bb854b6 100644
+--- a/chrome/utility/BUILD.gn
++++ b/chrome/utility/BUILD.gn
+@@ -144,7 +144,8 @@ static_library("utility") {
+     deps += [
+       "//chrome/common:mojo_bindings",
+       "//chrome/common/importer:interfaces",
+-      "//chrome/services/reading_mode_metrics:lib",
++      # Desktop-only (assert(!is_android) in read_anything), new in 159.
++      # "//chrome/services/reading_mode_metrics:lib",
+       "//components/autofill/core/common",
+       "//components/user_data_importer/common",
+       "//components/user_data_importer/content",
+diff --git a/third_party/lottie/BUILD.gn b/third_party/lottie/BUILD.gn
+index 7844133f54ac0..69e149a561211 100644
+--- a/third_party/lottie/BUILD.gn
++++ b/third_party/lottie/BUILD.gn
+@@ -5,7 +5,9 @@
+ import("//third_party/node/node.gni")
+ import("//ui/webui/resources/tools/generate_grd.gni")
+ 
+-assert(!is_android && !is_ios)
++# Relaxed for enable_desktop_android_extensions: ui/webui/resources depends on
++# this grdp when the extensions WebUI is built on Android.
++# assert(!is_android && !is_ios)
+ 
+ node("minify") {
+   script = "minify_lottie.py"
+diff --git a/ui/webui/resources/cr_components/cr_lottie/BUILD.gn b/ui/webui/resources/cr_components/cr_lottie/BUILD.gn
+index 7d32b844e1e54..d7772c1839195 100644
+--- a/ui/webui/resources/cr_components/cr_lottie/BUILD.gn
++++ b/ui/webui/resources/cr_components/cr_lottie/BUILD.gn
+@@ -5,7 +5,10 @@
+ import("//ui/webui/resources/tools/build_webui.gni")
+ import("//ui/webui/webui_features.gni")
+ 
+-assert(!is_android && !is_ios)
++# Relaxed for enable_desktop_android_extensions, which pulls the shared WebUI
++# resources into an Android build. Same treatment as polymer/v3_0 and
++# cr_components/app_management, whose asserts this fork already comments out.
++# assert(!is_android && !is_ios)
+ 
+ build_webui("build") {
+   grd_prefix = "cr_components_cr_lottie"

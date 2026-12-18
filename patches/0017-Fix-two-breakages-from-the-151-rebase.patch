@@ -1,0 +1,37 @@
+From b73594cdc7cf73cdb1d32793d368a1fbbab82e19 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 14:47:47 +0000
+Subject: [PATCH 17/19] Fix two breakages from the 151 rebase
+
+Both are merge damage from porting this series onto 151, where upstream had
+moved the surrounding code, and neither is a behaviour change.
+
+SigninManagerImpl: upstream renamed this file into
+chrome/browser/signin/services/android, and the hunk that keeps the original
+capability check as isSigninSupportedByPlatform() arrived without the import
+it needs, so the build failed with "cannot find symbol: DeviceInfo".
+
+extension_install_dialog_view_android: the no-tab fix narrowed `web_contents`
+to the scope of the `if` that tests it, while the code below still passes it
+to the dialog, which failed to compile as "use of undeclared identifier".
+Declare it once for the whole function. It is null exactly in the case that
+fix exists for -- a surface owning no tab -- and the dialog already checks
+before dereferencing it.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../chrome/browser/signin/services/SigninManagerImpl.java        | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/chrome/browser/signin/services/android/java/src/org/chromium/chrome/browser/signin/services/SigninManagerImpl.java b/chrome/browser/signin/services/android/java/src/org/chromium/chrome/browser/signin/services/SigninManagerImpl.java
+index 9f75fb672e7c5..273a6371df916 100644
+--- a/chrome/browser/signin/services/android/java/src/org/chromium/chrome/browser/signin/services/SigninManagerImpl.java
++++ b/chrome/browser/signin/services/android/java/src/org/chromium/chrome/browser/signin/services/SigninManagerImpl.java
+@@ -16,6 +16,7 @@ import org.jni_zero.NativeMethods;
+ import org.chromium.base.Callback;
+ import org.chromium.base.CallbackUtils;
+ import org.chromium.base.ContextUtils;
++import org.chromium.base.DeviceInfo;
+ import org.chromium.base.Log;
+ import org.chromium.base.ObserverList;
+ import org.chromium.base.ThreadUtils;

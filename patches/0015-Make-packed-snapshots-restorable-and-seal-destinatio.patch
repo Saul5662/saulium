@@ -1,0 +1,2410 @@
+From aa55c28692e13268c1383533e69ca8854a7db1d6 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 11:10:27 +0000
+Subject: [PATCH 15/19] Make packed snapshots restorable, and seal destination
+ credentials
+
+Restoring a packed (manifest v2) snapshot had never been run. It fails:
+
+    java.io.IOException: Restored chunk does not match the hash the
+    manifest recorded.
+        at ChunkStore.decrypt(ChunkStore.java:217)
+
+The pack read path is not at fault. Reaching that check means AES-GCM
+had already authenticated the ciphertext, so a wrong offset, a short
+length, the wrong pack or a truncated download would all have thrown
+AEADBadTagException instead. The bytes extracted from the pack are
+exactly the bytes that were written.
+
+The fault is on the write side. export() hashes every file in one pass
+and encrypts it in a later one, and a live profile rewrites LevelDB and
+SQLite continuously in between; a background backup starts the browser
+process itself, so this is routine rather than rare. The chunk key is
+derived from the recorded hash, so both sides agree and nothing
+complains at backup time. The mismatch surfaces only at restore, which
+is the one point at which it can no longer be fixed.
+
+ChunkStore.encrypt now returns the SHA-256 of the bytes it actually
+read. export() compares that with the hash the manifest is about to
+record and, on a mismatch, adopts the real digest and re-encrypts under
+it. A file that will not settle on a second attempt is omitted like a
+vanished one: an honest gap beats a snapshot that refuses to restore.
+
+Snapshots written before this stay partly unrestorable. Nothing on the
+read side recovers them; they have to be rewritten.
+
+Also fixed, all found while getting the restore to work:
+
+* The WebDAV account password was stored in shared_prefs as readable
+  text, which adb backup or a root shell picks up directly. It is now
+  sealed with an AndroidKeyStore key under its own alias, deliberately
+  not the vault's, so clearing the vault cannot lock the user out of
+  their own server. The preference framework is no longer allowed to
+  persist the field. Existing installs migrate on first read. Sealing
+  never falls back to plaintext: the value is cleared and the UI says
+  so, because a credential silently stored in the clear is worse than
+  one the user is told to re-enter.
+
+* Packing had destroyed intra-snapshot dedup. There was no in-run hash
+  map, so two files holding the same bytes landed at different pack
+  offsets and were stored twice. Before packing they collided on one
+  content-addressed object name and cost nothing.
+
+* The progress count ran in objects, not files. One pack carries
+  hundreds, so the count crawled to single digits and read as stuck.
+  Each object now carries its file count and is credited on upload.
+
+* The progress bar could not fill. PER_OBJECT_COST_BYTES was charged
+  once per file when building the denominator but credited once per
+  object on the way up. On a 1388-file profile that packs into four
+  objects the total came out at 380 MB for 23 MB of data and the bar
+  stopped at 13%. It is now charged per estimated object.
+
+* uploadedBytes summed all pending entries, over-reporting every
+  deduplicated and vanished file. It now tracks bytes actually staged.
+
+Verified end to end on an API 35 x86_64 emulator against a real WebDAV
+destination: 1390 files into 4 pack objects, restored from those packs,
+with the progress count reaching 1390 of 1390 and the bar reaching 100%.
+The staged-tree replacement is confirmed with two controls - a marker
+planted after the snapshot is gone afterwards, while one inside the
+snapshot is restored - so the result cannot be explained by a restore
+that merely deleted files. Closing from the app switcher leaves the job
+running; returning to the browser stops it and leaves no snapshot.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../xml/backup_destination_preferences.xml    |  14 +-
+ .../browser/ChromeActivitySessionTracker.java |   8 +-
+ .../chrome/browser/backup/BackupKeyVault.java |  62 +-
+ .../chrome/browser/backup/BackupManifest.java |  74 +-
+ .../browser/backup/BackupNotification.java    | 100 ++-
+ .../chrome/browser/backup/BackupPrefs.java    |  66 ++
+ .../chrome/browser/backup/BackupProgress.java |  12 +
+ .../browser/backup/BackupRetention.java       |  25 +-
+ .../browser/backup/BackupScheduler.java       |  91 ++-
+ .../chrome/browser/backup/BackupTarget.java   |  32 +
+ .../chrome/browser/backup/BackupTargets.java  |  30 +-
+ .../chrome/browser/backup/ChunkStore.java     |  72 +-
+ .../browser/backup/IncrementalBackup.java     | 657 ++++++++++++++++--
+ .../browser/backup/ProfileBackupTask.java     |  40 +-
+ .../chrome/browser/backup/S3Target.java       |  21 +-
+ .../chrome/browser/backup/SftpTarget.java     |  70 +-
+ .../chrome/browser/backup/WebDavTarget.java   | 109 ++-
+ .../settings/BackupDestinationSettings.java   | 102 ++-
+ 18 files changed, 1436 insertions(+), 149 deletions(-)
+
+diff --git a/chrome/android/java/res_backup/xml/backup_destination_preferences.xml b/chrome/android/java/res_backup/xml/backup_destination_preferences.xml
+index 5806843faa040..f298691e4cfbb 100644
+--- a/chrome/android/java/res_backup/xml/backup_destination_preferences.xml
++++ b/chrome/android/java/res_backup/xml/backup_destination_preferences.xml
+@@ -31,11 +31,21 @@ found in the LICENSE file.
+             android:dialogLayout="@layout/backup_edittext_dialog"
+             android:key="backup_url"
+             android:title="Address"
+-            android:summary="The collection or bucket that holds your backups"
++            android:summary="The root of your storage, not a backups folder"
+             android:dialogTitle="Address"
+             android:selectAllOnFocus="true"
+             android:singleLine="true" />
+ 
++        <EditTextPreference
++            android:dialogLayout="@layout/backup_edittext_dialog"
++            android:key="backup_folder"
++            android:title="Folder"
++            android:summary="Backups are kept in this folder. Created automatically."
++            android:dialogTitle="Folder"
++            android:defaultValue="saulium-backups"
++            android:selectAllOnFocus="true"
++            android:singleLine="true" />
++
+         <EditTextPreference
+             android:dialogLayout="@layout/backup_edittext_dialog"
+             android:key="backup_username"
+@@ -103,7 +113,7 @@ found in the LICENSE file.
+             android:layout_height="wrap_content"
+             android:enabled="false"
+             android:key="backup_destination_hint"
+-            android:title="Backups are encrypted on this device before they are uploaded, so the server never sees your data. Credentials stay on this phone and are never included in a backup."
++            android:title="Set the address to the root of your storage — your home directory, files root or bucket — not a backups folder. A folder is created inside it automatically.\n\nBackups are encrypted on this device before they are uploaded, so the server never sees your data. Credentials stay on this phone and are never included in a backup."
+             app:allowDividerAbove="true"
+             app:allowDividerBelow="false" />
+ 
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java b/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java
+index 9542a85a16e47..5895aa8ac2eab 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java
+@@ -239,7 +239,13 @@ public class ChromeActivitySessionTracker {
+ 
+     private ApplicationStateListener createApplicationStateListener() {
+         return newState -> {
+-            if (newState == ApplicationState.HAS_STOPPED_ACTIVITIES) {
++            if (newState == ApplicationState.HAS_RUNNING_ACTIVITIES) {
++                // Stop any backup still uploading: the user is back and their session comes first.
++                // Hooked to the activity state rather than to startup, because a background backup
++                // starts this very process — hooking startup made every unattended run cancel
++                // itself a few seconds in.
++                BackupScheduler.onForegroundSessionStart();
++            } else if (newState == ApplicationState.HAS_STOPPED_ACTIVITIES) {
+                 onForegroundSessionEnd();
+             } else if (newState == ApplicationState.HAS_DESTROYED_ACTIVITIES) {
+                 onForegroundActivityDestroyed();
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java
+index e81d3a0a22369..92b2dfff978b2 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java
+@@ -61,6 +61,13 @@ public final class BackupKeyVault {
+     /** Keystore entry sealing the stretched password. Separate from the archive key pair. */
+     private static final String KEY_ALIAS = "saulium_backup_vault_v1";
+ 
++    /**
++     * Keystore entry sealing destination credentials, which are a different thing from the backup
++     * password and must not share its key: clearing the vault must not lock the user out of their
++     * own server.
++     */
++    private static final String SECRET_KEY_ALIAS = "saulium_backup_secret_v1";
++
+     private static final String PREF_BLOB = "saulium_backup_vault_blob";
+     private static final String PREF_SALT = "saulium_backup_vault_salt";
+     private static final String PREF_ITERATIONS = "saulium_backup_vault_iterations";
+@@ -147,12 +154,59 @@ public final class BackupKeyVault {
+         }
+     }
+ 
++    // ----------------------------------------------------------- destination secrets
++
++    /**
++     * Seals a destination credential — a WebDAV password, an S3 secret key — for storage.
++     *
++     * <p>These have to be replayed verbatim to a server, so unlike the backup password they cannot
++     * be stretched and must be recoverable as themselves. Sealing them is therefore about where the
++     * plaintext sits: without it the account password lives in {@code shared_prefs} as readable
++     * text, which {@code adb backup}, a root shell or anything reading app data picks up directly.
++     * Sealed, it takes code running as this app on an unlocked device — the same bar as the vault,
++     * and the same honest limit, since the key deliberately requires no user authentication so the
++     * unattended job can still upload.
++     *
++     * @return the sealed blob, Base64, or null if the Keystore would not cooperate.
++     */
++    public static @Nullable String sealSecret(String plaintext) {
++        try {
++            byte[] sealed = seal(plaintext.getBytes("UTF-8"), ensureSealingKey(SECRET_KEY_ALIAS));
++            return Base64.encodeToString(sealed, Base64.NO_WRAP);
++        } catch (GeneralSecurityException | IOException | ProviderException e) {
++            Log.w(TAG, "Could not seal a destination credential", e);
++            return null;
++        }
++    }
++
++    /** Opens what {@link #sealSecret} wrote, or null if it is gone or unreadable. */
++    public static @Nullable String openSecret(String blob) {
++        try {
++            KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++            keyStore.load(null);
++            SecretKey key = (SecretKey) keyStore.getKey(SECRET_KEY_ALIAS, null);
++            if (key == null) {
++                Log.w(TAG, "Secret key missing; the stored destination credential is unreadable.");
++                return null;
++            }
++            return new String(open(Base64.decode(blob, Base64.NO_WRAP), key), "UTF-8");
++        } catch (GeneralSecurityException | IOException | IllegalArgumentException e) {
++            Log.w(TAG, "Could not open a destination credential", e);
++            return null;
++        }
++    }
++
+     // ------------------------------------------------------------------ sealing
+ 
+     private static SecretKey ensureSealingKey() throws GeneralSecurityException, IOException {
++        return ensureSealingKey(KEY_ALIAS);
++    }
++
++    private static SecretKey ensureSealingKey(String alias)
++            throws GeneralSecurityException, IOException {
+         KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
+         keyStore.load(null);
+-        SecretKey existing = (SecretKey) keyStore.getKey(KEY_ALIAS, null);
++        SecretKey existing = (SecretKey) keyStore.getKey(alias, null);
+         if (existing != null) return existing;
+ 
+         // StrongBox first, then the TEE. Note the catch takes ProviderException as well:
+@@ -162,7 +216,7 @@ public final class BackupKeyVault {
+         Exception lastFailure = null;
+         for (boolean strongBox : new boolean[] {true, false}) {
+             try {
+-                return generateSealingKey(strongBox);
++                return generateSealingKey(strongBox, alias);
+             } catch (GeneralSecurityException | ProviderException e) {
+                 lastFailure = e;
+             }
+@@ -170,11 +224,11 @@ public final class BackupKeyVault {
+         throw new GeneralSecurityException("No usable Keystore AES key for the vault", lastFailure);
+     }
+ 
+-    private static SecretKey generateSealingKey(boolean strongBox)
++    private static SecretKey generateSealingKey(boolean strongBox, String alias)
+             throws GeneralSecurityException {
+         KeyGenParameterSpec.Builder builder =
+                 new KeyGenParameterSpec.Builder(
+-                                KEY_ALIAS,
++                                alias,
+                                 KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
+                         .setKeySize(256)
+                         .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java
+index d3047ebfd5806..746c312c9e387 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java
+@@ -45,7 +45,17 @@ import java.util.List;
+ @NullMarked
+ public final class BackupManifest {
+     private static final byte[] MAGIC = {'S', 'L', 'M', 'F'};
+-    private static final int FORMAT_VERSION = 1;
++
++    /**
++     * Version 2 records where each blob lives: which pack object, at what offset.
++     *
++     * <p>Version 1 entries had no such field because every blob was its own object. Those are still
++     * read — an empty pack name means "this blob is an object of its own" — so snapshots written
++     * before packing existed still restore.
++     */
++    private static final int FORMAT_VERSION = 2;
++
++    private static final int MIN_SUPPORTED_VERSION = 1;
+ 
+     /** SHA-256. */
+     public static final int HASH_LENGTH = 32;
+@@ -58,16 +68,57 @@ public final class BackupManifest {
+     /** One file in a snapshot. */
+     public static class Entry {
+         public final String path;
+-        public final long size;
++        public long size;
+         public final long modifiedMillis;
+         public final byte[] hash;
+ 
++        /**
++         * Object holding this blob's ciphertext, or empty when the blob is its own object.
++         *
++         * <p>Recorded per entry rather than derived, because it is the only way a later backup can
++         * know what is already stored without listing — and once blobs are bundled, a listing no
++         * longer names them.
++         */
++        public String pack = "";
++
++        /** Byte range of this blob's ciphertext within {@link #pack}. */
++        public long offset;
++
++        public long length;
++
+         public Entry(String path, long size, long modifiedMillis, byte[] hash) {
+             this.path = path;
+             this.size = size;
+             this.modifiedMillis = modifiedMillis;
+             this.hash = hash;
+         }
++
++        /**
++         * Re-points this entry at the bytes that were actually stored.
++         *
++         * <p>Used when a file changed between being hashed and being read for upload. The manifest
++         * has to describe what the store holds, not what the file said earlier: a restore checks
++         * each blob's content against the hash recorded here and refuses the whole snapshot on a
++         * mismatch.
++         */
++        public void adopt(byte[] storedHash, long storedSize) {
++            if (storedHash.length != HASH_LENGTH) {
++                throw new IllegalArgumentException("Hash must be " + HASH_LENGTH + " bytes");
++            }
++            System.arraycopy(storedHash, 0, hash, 0, HASH_LENGTH);
++            size = storedSize;
++        }
++
++        /** Where the ciphertext lives, for reuse by a later snapshot. */
++        public void locate(String pack, long offset, long length) {
++            this.pack = pack;
++            this.offset = offset;
++            this.length = length;
++        }
++
++        public boolean isPacked() {
++            return !pack.isEmpty();
++        }
+     }
+ 
+     private final List<Entry> mEntries = new ArrayList<>();
+@@ -112,6 +163,11 @@ public final class BackupManifest {
+                 out.writeLong(entry.size);
+                 out.writeLong(entry.modifiedMillis);
+                 out.write(entry.hash);
++                byte[] pack = entry.pack.getBytes("UTF-8");
++                out.writeInt(pack.length);
++                out.write(pack);
++                out.writeLong(entry.offset);
++                out.writeLong(entry.length);
+             }
+         }
+     }
+@@ -132,7 +188,7 @@ public final class BackupManifest {
+                 throw new IOException("Not a backup manifest.");
+             }
+             int version = in.readInt();
+-            if (version != FORMAT_VERSION) {
++            if (version < MIN_SUPPORTED_VERSION || version > FORMAT_VERSION) {
+                 throw new IOException("Manifest was written by a newer version of the browser.");
+             }
+             int count = in.readInt();
+@@ -153,7 +209,17 @@ public final class BackupManifest {
+                 if (size < 0) throw new IOException("Manifest is corrupt: negative size");
+                 byte[] hash = new byte[HASH_LENGTH];
+                 in.readFully(hash);
+-                manifest.add(new Entry(new String(path, "UTF-8"), size, modified, hash));
++                Entry entry = new Entry(new String(path, "UTF-8"), size, modified, hash);
++                if (version >= 2) {
++                    int packLength = in.readInt();
++                    if (packLength < 0 || packLength > MAX_PATH_LENGTH) {
++                        throw new IOException("Manifest is corrupt: bad pack name length");
++                    }
++                    byte[] pack = new byte[packLength];
++                    in.readFully(pack);
++                    entry.locate(new String(pack, "UTF-8"), in.readLong(), in.readLong());
++                }
++                manifest.add(entry);
+             }
+             return manifest;
+         }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java
+index 239c96f71fc77..ab9b0ec5a7b09 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java
+@@ -12,6 +12,7 @@ import android.os.Build;
+ 
+ import org.chromium.base.Log;
+ import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
+ 
+ /**
+  * Shows how a backup running in the background is getting on.
+@@ -33,14 +34,28 @@ public class BackupNotification implements BackupProgress {
+     /** Minimum gap between posts. Below roughly this, the shade coalesces updates anyway. */
+     private static final long MIN_INTERVAL_MS = 400;
+ 
+-    /** Minimum change in percent worth a repost, so a long stage does not spam identical bars. */
+-    private static final int MIN_PERCENT_STEP = 2;
++    /**
++     * Minimum change in percent worth a repost.
++     *
++     * <p>One, because the bar has a hundred steps and uploads now report per buffer rather than per
++     * file — anything coarser makes a long upload look stalled, which is what it did at two.
++     */
++    private static final int MIN_PERCENT_STEP = 1;
++
++    /**
++     * How long the completion notice lingers before removing itself.
++     *
++     * <p>A backup that finished is not news the user has to dismiss by hand. Long enough to be
++     * noticed if they are looking at the phone, short enough not to sit in the shade for hours.
++     */
++    private static final long COMPLETION_TIMEOUT_MS = 8000;
+ 
+     private final Context mContext;
+     private final NotificationManager mManager;
+     private final String mTitle;
+ 
+     private String mStage = "";
++    private String mDetail = "";
+     private int mStageIndex;
+     private int mStageCount;
+     private long mLastPostMs;
+@@ -52,9 +67,27 @@ public class BackupNotification implements BackupProgress {
+         mTitle = title;
+         mManager = context.getSystemService(NotificationManager.class);
+         ensureChannel();
++
++        // Check up front rather than posting into the void. Since Android 13 notify() does not
++        // throw when POST_NOTIFICATIONS is denied — it silently drops the notification — so
++        // without this the whole progress feature reports nothing and looks like it is working.
++        if (mManager != null && !mManager.areNotificationsEnabled()) {
++            Log.i(TAG, "Notifications are not permitted; backup progress will not be shown.");
++            mFailed = true;
++        }
++    }
++
++    /** Whether progress can actually be displayed. False when the user has denied notifications. */
++    public static boolean canShowProgress(Context context) {
++        NotificationManager manager = context.getSystemService(NotificationManager.class);
++        return manager != null && manager.areNotificationsEnabled();
+     }
+ 
+     private void ensureChannel() {
++        ensureChannel(mManager);
++    }
++
++    private static void ensureChannel(@Nullable NotificationManager mManager) {
+         if (mManager == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
+         NotificationChannel channel =
+                 new NotificationChannel(
+@@ -73,11 +106,18 @@ public class BackupNotification implements BackupProgress {
+         mStage = label;
+         mStageIndex = index;
+         mStageCount = count;
++        mDetail = "";
+         mLastPercent = -1;
+         mLastPostMs = 0; // A new stage is always worth showing immediately.
+         post(0, 0);
+     }
+ 
++    @Override
++    public void progress(long done, long total, String detail) {
++        mDetail = detail;
++        progress(done, total);
++    }
++
+     @Override
+     public void progress(long done, long total) {
+         int percent = total > 0 ? (int) Math.min(100, (done * 100) / total) : 0;
+@@ -92,23 +132,64 @@ public class BackupNotification implements BackupProgress {
+         post(done, total);
+     }
+ 
+-    /** Replaces the progress notification with a final one-line result. */
++    /**
++     * Replaces the progress notification with a final one-line result that clears itself.
++     *
++     * <p>{@code setTimeoutAfter} makes the system remove it, rather than a handler here doing it:
++     * this runs in a background job whose process may be gone seconds later, so anything we
++     * scheduled ourselves would simply never fire and the notice would stay forever.
++     */
+     public void finish(String message) {
+-        if (mManager == null) return;
++        if (mManager == null || mFailed) return;
+         try {
+-            Notification notification =
++            Notification.Builder builder =
+                     baseBuilder()
+                             .setContentTitle(mTitle)
+                             .setContentText(message)
+                             .setOngoing(false)
+-                            .setAutoCancel(true)
+-                            .build();
+-            mManager.notify(NOTIFICATION_ID, notification);
++                            .setAutoCancel(true);
++            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
++                builder.setTimeoutAfter(COMPLETION_TIMEOUT_MS);
++            }
++            mManager.notify(NOTIFICATION_ID, builder.build());
+         } catch (RuntimeException e) {
+             Log.w(TAG, "Could not post the final notification", e);
+         }
+     }
+ 
++    /**
++     * Posts a standalone notice explaining why no backup is happening.
++     *
++     * <p>Static because there is no run to attach it to: the whole point is that the job never
++     * started. Uses the same id as progress, so whenever a backup does get going its own
++     * notification replaces this one rather than stacking beside it.
++     *
++     * <p>No timeout. The condition it describes can last hours, and a message that vanishes after
++     * eight seconds would leave the user with the original mystery — a backup that silently is not
++     * happening.
++     */
++    public static void postBlocked(Context context, String reason) {
++        NotificationManager manager = context.getSystemService(NotificationManager.class);
++        if (manager == null || !manager.areNotificationsEnabled()) return;
++        try {
++            ensureChannel(manager);
++            Notification.Builder builder =
++                    (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
++                                    ? new Notification.Builder(context, CHANNEL_ID)
++                                    : new Notification.Builder(context))
++                            .setSmallIcon(android.R.drawable.stat_sys_upload)
++                            .setShowWhen(false)
++                            .setOnlyAlertOnce(true)
++                            .setContentTitle("Automatic backup")
++                            .setContentText(reason)
++                            .setOngoing(false)
++                            .setAutoCancel(true);
++            manager.notify(NOTIFICATION_ID, builder.build());
++        } catch (RuntimeException e) {
++            Log.w(TAG, "Could not post the postponed notice", e);
++        }
++    }
++
+     /** Removes the notification entirely, for a run nobody needs told about. */
+     public void dismiss() {
+         if (mManager == null) return;
+@@ -131,6 +212,9 @@ public class BackupNotification implements BackupProgress {
+                                     mStageIndex + 1,
+                                     mStageCount)
+                             : mStage;
++            // The count reconciles the bar with what is happening: the bar is weighted by bytes, so
++            // one large file moves it a long way while the number of items barely changes.
++            if (!mDetail.isEmpty()) stageText = stageText + " — " + mDetail;
+             Notification.Builder builder =
+                     baseBuilder().setContentTitle(mTitle).setContentText(stageText).setOngoing(true);
+             if (total > 0) {
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java
+index 2497ff783e9f8..bd2468a506e6c 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java
+@@ -37,6 +37,17 @@ public final class BackupPrefs {
+     /** Host key pinned on the first SFTP connection, checked on every later one. */
+     public static final String SFTP_HOST_KEY = "backup_sftp_host_key";
+ 
++    /**
++     * Folder that holds the backups, under the address the user gave.
++     *
++     * <p>The address is the root of their storage — a home directory, a bucket, a WebDAV files
++     * root — and backups go in a subfolder of it, so a backup store never scatters chunks across
++     * somebody's actual files.
++     */
++    public static final String FOLDER = "backup_folder";
++
++    public static final String DEFAULT_FOLDER = "saulium-backups";
++
+     // When to upload, written by backup_destination_preferences.xml.
+     public static final String ON_CLOSE = "backup_on_close";
+     public static final String ALLOW_METERED = "backup_allow_metered";
+@@ -74,6 +85,61 @@ public final class BackupPrefs {
+         return get().getBoolean(key, false);
+     }
+ 
++    /** Suffix of the sealed companion to a credential key. */
++    private static final String SEALED = "_sealed";
++
++    /**
++     * Reads a credential that must not sit on disk as readable text.
++     *
++     * <p>Migrates on the way past: an install that stored the plaintext before this existed is
++     * sealed and the plaintext removed the first time it is read, so nobody has to re-enter a
++     * password they already gave.
++     *
++     * <p>Touches the Keystore, so never call it on the UI thread. Use {@link #hasSecret} for the
++     * "is one set?" question, which needs no unsealing.
++     */
++    public static String secret(String key, String fallback) {
++        String sealed = stringOrNull(key + SEALED);
++        if (sealed != null) {
++            String opened = BackupKeyVault.openSecret(sealed);
++            // A null here means the Keystore entry has gone — a device restore, usually. Nothing
++            // recovers it, so report it as unset and let the user type it again.
++            if (opened != null) return opened;
++        }
++        String plain = stringOrNull(key);
++        if (plain != null) {
++            putSecret(key, plain);
++            return plain;
++        }
++        return fallback;
++    }
++
++    /** Seals and stores a credential, or clears it when {@code value} is null or empty. */
++    public static void putSecret(String key, @Nullable String value) {
++        SharedPreferences.Editor editor = get().edit();
++        // The plaintext key goes either way: on a clear because the credential is gone, and on a
++        // write because leaving it behind would defeat the entire point of sealing.
++        editor.remove(key);
++        if (value == null || value.isEmpty()) {
++            editor.remove(key + SEALED);
++        } else {
++            String sealed = BackupKeyVault.sealSecret(value);
++            if (sealed == null) {
++                // Refusing to fall back to plaintext: a credential silently stored in the clear is
++                // worse than one the user is told to re-enter.
++                editor.remove(key + SEALED);
++            } else {
++                editor.putString(key + SEALED, sealed);
++            }
++        }
++        editor.apply();
++    }
++
++    /** True when a credential is stored, without unsealing it. */
++    public static boolean hasSecret(String key) {
++        return stringOrNull(key + SEALED) != null || stringOrNull(key) != null;
++    }
++
+     /** IndexedDB origins to leave out of an archive. */
+     public static Set<String> excludedOrigins() {
+         return new HashSet<>(get().getStringSet(EXCLUDED_ORIGINS, Collections.emptySet()));
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java
+index 9a47270a089ac..eb346489a736c 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java
+@@ -44,4 +44,16 @@ public interface BackupProgress {
+      * @param total zero when the size is genuinely unknown; render indeterminate in that case.
+      */
+     void progress(long done, long total);
++
++    /**
++     * Progress plus a human-readable count of the items behind it.
++     *
++     * <p>The bar is weighted by bytes because bytes are what take time — a hundred small files can
++     * land faster than one large one. That makes the bar jump when a big item completes, which
++     * looks wrong unless the count is visible alongside it, so stages that know their item count
++     * pass it here.
++     */
++    default void progress(long done, long total, String detail) {
++        progress(done, total);
++    }
+ }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+index 07577cb162202..4303f83467606 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+@@ -113,8 +113,13 @@ public final class BackupRetention {
+ 
+         int chunksDeleted = 0;
+         for (BackupTarget.Entry entry : referencesComplete ? target.list() : NO_ENTRIES) {
+-            if (!entry.name.startsWith(ChunkStore.CHUNK_PREFIX)) continue;
+-            if (referenced.contains(entry.name)) continue;
++            if (!ChunkStore.isChunk(entry.name)) continue;
++            // Packs are referenced by their full path, standalone blobs by their bare name; check
++            // both, because a store can hold objects of either shape.
++            if (referenced.contains(entry.name)
++                    || referenced.contains(ChunkStore.baseName(entry.name))) {
++                continue;
++            }
+             try {
+                 target.delete(entry.name);
+                 chunksDeleted++;
+@@ -184,16 +189,24 @@ public final class BackupRetention {
+                 ChunkStore store = ChunkStore.fromStoreKey(storeKey);
+                 java.util.Arrays.fill(storeKey, (byte) 0);
+                 BackupManifest manifest = BackupManifest.readFrom(in);
+-                Set<String> ids = new HashSet<>();
++                Set<String> objects = new HashSet<>();
+                 for (BackupManifest.Entry entry : manifest.entries()) {
++                    if (entry.isPacked()) {
++                        // The object a blob lives in. A pack survives while any one of its blobs is
++                        // still wanted — blobs cannot be removed from it individually, so the
++                        // alternative would be rewriting packs, which costs more than the space it
++                        // reclaims.
++                        objects.add(entry.pack);
++                        continue;
++                    }
+                     try {
+-                        ids.add(store.idFor(entry.hash));
++                        objects.add(store.idFor(entry.hash));
+                     } catch (java.security.GeneralSecurityException e) {
+                         throw new BackupCrypto.BackupCryptoException(
+-                                "Could not derive a chunk name while pruning.", e);
++                                "Could not derive an object name while pruning.", e);
+                     }
+                 }
+-                return ids;
++                return objects;
+             }
+         } finally {
+             delete(sealed);
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java
+index 0ad7ac6a6905f..171d6ae4a8cb7 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java
+@@ -5,8 +5,10 @@
+ package org.chromium.chrome.browser.backup;
+ 
+ import android.content.Context;
++import android.os.Build;
+ import android.os.PowerManager;
+ 
++import org.chromium.base.ApplicationStatus;
+ import org.chromium.base.ContextUtils;
+ import org.chromium.base.Log;
+ import org.chromium.build.annotations.NullMarked;
+@@ -25,16 +27,22 @@ import java.util.concurrent.TimeUnit;
+  * anyway. Handing the work to the job scheduler also means the constraints — network type, battery
+  * — are enforced by the system instead of guessed at here.
+  *
+- * <p>The window opens a few minutes after the session ends so that flicking away from the browser
+- * and straight back does not start a several-hundred-megabyte upload. It closes hours later; within
+- * that window the system picks the moment.
++ * <p>The window opens immediately when the session ends and closes hours later; within it the
++ * system picks the moment. Returning to the browser cancels a run in flight — see {@link
++ * #onForegroundSessionStart()}.
+  */
+ @NullMarked
+ public final class BackupScheduler {
+     private static final String TAG = "BackupScheduler";
+ 
+-    /** Grace period, so a brief switch away from the browser does not trigger an upload. */
+-    private static final long WINDOW_START_MS = TimeUnit.MINUTES.toMillis(5);
++    /**
++     * No grace period: the backup starts as soon as the browser is closed.
++     *
++     * <p>A delay used to guard against someone flicking away and straight back starting a large
++     * upload. That is now handled properly instead — returning to the browser cancels the run and
++     * removes what it had uploaded — so waiting only made backups less likely to happen at all.
++     */
++    private static final long WINDOW_START_MS = 0;
+ 
+     /** Deadline. Long, because the default constraint is Wi-Fi and that may take a while. */
+     private static final long WINDOW_END_MS = TimeUnit.HOURS.toMillis(12);
+@@ -70,6 +78,31 @@ public final class BackupScheduler {
+             return;
+         }
+         schedule();
++        warnIfThermallyBlocked();
++    }
++
++    /**
++     * Says so when the system will not run the job because the phone is too hot.
++     *
++     * <p>Worth surfacing rather than leaving as a silent non-event. Android holds deferrable jobs
++     * from {@code THERMAL_STATUS_MODERATE} upwards and waits on temperature, not on a timer, so
++     * without this the backup simply never happens and nothing anywhere says why. Observed on a
++     * Samsung SM-S908U1 after sustained work: {@code Restricted due to: thermal} in {@code dumpsys
++     * jobscheduler}, holding the job indefinitely.
++     *
++     * <p>The job stays scheduled and runs by itself once the phone cools; this only explains the
++     * wait.
++     */
++    private static void warnIfThermallyBlocked() {
++        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return;
++        Context context = ContextUtils.getApplicationContext();
++        PowerManager power = context.getSystemService(PowerManager.class);
++        if (power == null) return;
++        int status = power.getCurrentThermalStatus();
++        if (status < PowerManager.THERMAL_STATUS_MODERATE) return;
++        Log.i(TAG, "Backup deferred: thermal status %d", status);
++        BackupNotification.postBlocked(
++                context, "Cannot auto-backup due to excessive temperature");
+     }
+ 
+     /**
+@@ -118,21 +151,51 @@ public final class BackupScheduler {
+                         // Survives a reboot: the phone being restarted is not a reason to skip a
+                         // backup, and the window is long enough to span one.
+                         .setIsPersisted(true)
+-                        // Leave an already-pending job alone rather than replacing it. Replacing
+-                        // looks equivalent — either way ten launches in an evening produce one
+-                        // upload — but it rebuilds the window from now every time, so somebody who
+-                        // returns to the browser more often than WINDOW_START_MS would push the
+-                        // start and the deadline back indefinitely and never be backed up at all.
+-                        // Silently. With updateCurrent false the scheduler skips scheduling when a
+-                        // job is already pending (BackgroundTaskSchedulerJobService:225), so the
+-                        // first session end after enabling sets the clock and it actually expires.
++                        // Leave an already-pending job alone rather than replacing it, so the
++                        // deadline set by the first close is the one that counts
++                        // (BackgroundTaskSchedulerJobService:225 skips when one is pending).
+                         .setUpdateCurrent(false)
+                         .build();
+         BackgroundTaskSchedulerFactory.getScheduler().schedule(context, task);
+     }
+ 
+-    /** Drops any pending upload. Called when the feature is switched off. */
++    /**
++     * Called when the browser comes back to the foreground.
++     *
++     * <p>Stops a backup that is in flight. The user's session takes priority over a background
++     * upload, and a half-finished snapshot is not left behind: cancelling makes the job's stop
++     * callback fire, and the run deletes the chunks it had uploaded before returning.
++     */
++    public static void onForegroundSessionStart() {
++        if (!BackupPrefs.bool(BackupPrefs.ON_CLOSE)) return;
++        // Belt and braces alongside the caller's activity-state check: a background backup runs in
++        // this same process, so "the browser is running" is not the same as "the user is looking at
++        // it", and cancelling on the wrong signal makes unattended backups impossible.
++        if (!ApplicationStatus.hasVisibleActivities()) return;
++        cancel();
++    }
++
++    /**
++     * Set just before a cancel we asked for, so the running job can tell who stopped it.
++     *
++     * <p>The distinction decides what happens to work already uploaded. If the user came back, the
++     * run tidies up and leaves the destination as it found it. If the system stopped us — thermal
++     * throttling is the common one, and a backup is quite capable of heating a phone into it —
++     * throwing the work away would mean the next attempt starts from nothing, heats the phone
++     * again, and is stopped again. That never converges.
++     */
++    private static volatile boolean sCancelledByUs;
++
++    /** True once, for the job to consume: was the last stop one we asked for? */
++    public static boolean consumeUserCancelled() {
++        boolean value = sCancelledByUs;
++        sCancelledByUs = false;
++        return value;
++    }
++
++    /** Drops any pending upload, and stops one already running. */
+     public static void cancel() {
++        sCancelledByUs = true;
+         BackgroundTaskSchedulerFactory.getScheduler()
+                 .cancel(ContextUtils.getApplicationContext(), TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID);
+     }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTarget.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTarget.java
+index 04a754461c2f2..0d82161d19812 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTarget.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTarget.java
+@@ -36,6 +36,19 @@ public interface BackupTarget {
+     /** Short label for settings, e.g. {@code "WebDAV (nextcloud.example.com)"}. */
+     String displayName();
+ 
++    /**
++     * Creates the backup folder if it is not already there.
++     *
++     * <p>Called before the first upload of a run. The address the user gives is the root of their
++     * storage, and backups live in a subfolder of it, so that folder has to be brought into
++     * existence — a WebDAV PUT into a collection that does not exist fails, and so does an SFTP
++     * write into a missing directory. Object stores have no directories, so for them this is
++     * nothing.
++     *
++     * <p>Must succeed quietly when the folder already exists, which is the usual case.
++     */
++    default void ensureFolder(String subPath) throws IOException {}
++
+     /**
+      * Checks the target is reachable and the credentials work, without transferring a backup.
+      *
+@@ -44,9 +57,28 @@ public interface BackupTarget {
+      */
+     void checkAccess() throws IOException;
+ 
++    /** Told how many bytes of the current object have gone out, so a bar can move mid-file. */
++    interface BytesWritten {
++        void onBytes(long written);
++    }
++
+     /** Stores {@code file} under {@code name}, replacing any existing object with that name. */
+     void upload(String name, File file) throws IOException;
+ 
++    /**
++     * Same, reporting progress as the bytes go out.
++     *
++     * <p>Worth having because chunk sizes are wildly uneven: most are a few kilobytes and land
++     * instantly, but a LevelDB table can be nine megabytes, and reporting only on completion leaves
++     * the bar frozen for seconds at a time on exactly the files that take longest.
++     *
++     * <p>Default ignores the sink, so a target that has not implemented it still works at
++     * per-object granularity.
++     */
++    default void upload(String name, File file, BytesWritten sink) throws IOException {
++        upload(name, file);
++    }
++
+     /** Lists stored objects. */
+     List<Entry> list() throws IOException;
+ 
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java
+index ed6e1994bda7f..d92e93adfb6f2 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java
+@@ -23,14 +23,18 @@ public final class BackupTargets {
+         String type = BackupPrefs.string(BackupPrefs.TARGET_TYPE, BackupPrefs.TYPE_NONE);
+         String url = BackupPrefs.string(BackupPrefs.URL, "");
+         String user = BackupPrefs.string(BackupPrefs.USERNAME, "");
+-        String password = BackupPrefs.string(BackupPrefs.PASSWORD, "");
++        String password = BackupPrefs.secret(BackupPrefs.PASSWORD, "");
+         if (url.isEmpty()) return null;
+ 
++        // Everything lands under a folder of its own. The address names the root of the user's
++        // storage, so writing chunks directly into it would litter their home directory.
++        String folder = folderName();
++
+         if (BackupPrefs.TYPE_WEBDAV.equals(type)) {
+-            return new WebDavTarget(url, user, password);
++            return new WebDavTarget(join(url, folder), user, password);
+         }
+         if (BackupPrefs.TYPE_SFTP.equals(type)) {
+-            return sftpFrom(url, user, password);
++            return sftpFrom(url, user, password, folder);
+         }
+         if (BackupPrefs.TYPE_S3.equals(type)) {
+             String bucket = BackupPrefs.string(BackupPrefs.BUCKET, "");
+@@ -41,13 +45,29 @@ public final class BackupTargets {
+                     bucket,
+                     user,
+                     password,
++                    folder,
+                     /* pathStyle= */ true);
+         }
+         return null;
+     }
+ 
++    /** The configured folder name, sanitised, never empty. */
++    public static String folderName() {
++        String folder = BackupPrefs.string(BackupPrefs.FOLDER, BackupPrefs.DEFAULT_FOLDER);
++        // Strip slashes rather than rejecting them: a user typing "/backups/" means the same thing
++        // as "backups", and a leading slash would otherwise escape to the storage root.
++        folder = folder.replaceAll("^/+|/+$", "").trim();
++        return folder.isEmpty() ? BackupPrefs.DEFAULT_FOLDER : folder;
++    }
++
++    private static String join(String base, String folder) {
++        String trimmed = base.endsWith("/") ? base.substring(0, base.length() - 1) : base;
++        return trimmed + "/" + folder;
++    }
++
+     /** Parses {@code sftp://host[:port]/remote/dir} and pins the host key on first use. */
+-    private static BackupTarget sftpFrom(String url, String user, String password) {
++    private static BackupTarget sftpFrom(
++            String url, String user, String password, String folder) {
+         String rest = url.replaceFirst("^sftp://", "");
+         int slash = rest.indexOf('/');
+         String hostPart = slash == -1 ? rest : rest.substring(0, slash);
+@@ -69,7 +89,7 @@ public final class BackupTargets {
+                 host,
+                 port,
+                 user,
+-                remoteDir,
++                join(remoteDir, folder),
+                 password,
+                 /* privateKeyPath= */ null,
+                 BackupPrefs.stringOrNull(BackupPrefs.SFTP_HOST_KEY),
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java
+index 8bf1580948230..8d409ec56906b 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java
+@@ -55,9 +55,57 @@ public final class ChunkStore {
+     /** Object name prefix for snapshot manifests. */
+     public static final String MANIFEST_PREFIX = "m_";
+ 
++    /** Object name prefix for packs: many small blobs bundled into one object. */
++    public static final String PACK_PREFIX = "p_";
++
++    /**
++     * Objects live under a folder named for the day they were written, e.g. {@code
++     * 2026-08-16/c_1f3a…}.
++     *
++     * <p>Dating the folders makes the store legible — you can see what was backed up when — but
++     * they are not independent. A chunk written on one day is reused by every later snapshot whose
++     * profile still contains that file, which is what keeps a daily backup small. Deleting an old
++     * day's folder by hand will therefore break newer snapshots; {@link BackupRetention} is what
++     * knows when a chunk has genuinely stopped being referenced.
++     */
++    public static String dayFolder(long millis) {
++        java.text.SimpleDateFormat format =
++                new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US);
++        return format.format(new java.util.Date(millis));
++    }
++
++    /** The part after the last slash: {@code 2026-08-16/c_ab} becomes {@code c_ab}. */
++    public static String baseName(String path) {
++        int slash = path.lastIndexOf('/');
++        return slash < 0 ? path : path.substring(slash + 1);
++    }
++
++    /** The part before the last slash, or empty when there is none. */
++    public static String folderOf(String path) {
++        int slash = path.lastIndexOf('/');
++        return slash < 0 ? "" : path.substring(0, slash);
++    }
++
++    public static boolean isChunk(String path) {
++        String name = baseName(path);
++        return name.startsWith(CHUNK_PREFIX) || name.startsWith(PACK_PREFIX);
++    }
++
++    public static boolean isManifest(String path) {
++        return baseName(path).startsWith(MANIFEST_PREFIX);
++    }
++
+     private static final String HMAC = "HmacSHA256";
+     private static final int GCM_TAG_BITS = 128;
+ 
++    /**
++     * Bytes a chunk gains when encrypted: the GCM tag, nothing else.
++     *
++     * <p>Lets a stored object's size be checked against what it should be, which is how a chunk
++     * left behind by an interrupted run is told from a complete one.
++     */
++    public static final int CIPHERTEXT_OVERHEAD = GCM_TAG_BITS / 8;
++
+     /**
+      * Fixed nonce. Safe only because every chunk has its own key; see the class comment. Do not
+      * reuse this pattern anywhere a key covers more than one plaintext.
+@@ -133,18 +181,36 @@ public final class ChunkStore {
+         return hmac(mStoreKey, concat("chunk-key", contentHash));
+     }
+ 
+-    /** Encrypts {@code source} into {@code dest}, ready to upload. */
+-    public void encrypt(File source, File dest, byte[] contentHash)
++    /**
++     * Encrypts {@code source} into {@code dest}, ready to upload.
++     *
++     * @return SHA-256 of the bytes actually read. The caller must compare it with the hash the
++     *     manifest is about to record: a live profile rewrites LevelDB and SQLite files
++     *     continuously, so a file hashed in an earlier pass can hold different bytes by the time it
++     *     is read here. Encryption and decryption would still agree — the key comes from the
++     *     expected hash either way — and the mismatch would only surface at restore, as a chunk
++     *     that fails {@link #decrypt}'s content check. That is far too late: the snapshot is
++     *     already stored, and nothing on the read side can recover it.
++     */
++    public byte[] encrypt(File source, File dest, byte[] contentHash)
+             throws IOException, GeneralSecurityException {
+         Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+         cipher.init(
+                 Cipher.ENCRYPT_MODE,
+                 new SecretKeySpec(keyFor(contentHash), "AES"),
+                 new GCMParameterSpec(GCM_TAG_BITS, FIXED_NONCE));
+-        try (InputStream in = new FileInputStream(source);
++        MessageDigest digest;
++        try {
++            digest = MessageDigest.getInstance("SHA-256");
++        } catch (GeneralSecurityException e) {
++            throw new IOException("SHA-256 unavailable", e);
++        }
++        try (InputStream in =
++                        new java.security.DigestInputStream(new FileInputStream(source), digest);
+                 OutputStream out = new CipherOutputStream(new FileOutputStream(dest), cipher)) {
+             copy(in, out);
+         }
++        return digest.digest();
+     }
+ 
+     /**
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java
+index 9ec455ea560af..b94b8d1ab3902 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java
+@@ -22,6 +22,7 @@ import java.util.Collections;
+ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Locale;
++import java.util.Map;
+ import java.util.Set;
+ 
+ import javax.crypto.Cipher;
+@@ -44,8 +45,72 @@ public final class IncrementalBackup {
+     /** How the payload of a manifest object is laid out, before it is encrypted. */
+     private static final int PAYLOAD_VERSION = 1;
+ 
++    /**
++     * What one upload costs before a single byte of content moves, expressed in bytes.
++     *
++     * <p>Progress used to be weighted purely by bytes, which made the bar sit at zero through
++     * dozens of small files and then leap when one large one landed. That is not a display quirk:
++     * measured against a real Nextcloud, a run moved 60 MB in 246 objects at roughly 350 KB/s and
++     * ~700 ms per object. For anything under a few hundred kilobytes the request overhead is the
++     * entire cost, so time tracks the number of objects, not their size.
++     *
++     * <p>Weighting each chunk as {@code size + this} models both ends: small files advance the bar
++     * by a visible, even amount, while a nine-megabyte table still takes proportionally longer.
++     * 250 KB is what 700 ms buys at the measured rate.
++     */
++    private static final long PER_OBJECT_COST_BYTES = 250 * 1024;
++
++    /**
++     * How many uploads run at once.
++     *
++     * <p>Four rather than more: the point is to overlap time the server spends thinking, not to
++     * saturate somebody's own machine, and a phone doing this on battery has thermal limits of its
++     * own — a backup is quite capable of throttling itself.
++     */
++    private static final int UPLOAD_CONCURRENCY = 4;
++
+     private IncrementalBackup() {}
+ 
++    /** Asked between chunks so a run can be stopped promptly when the user returns. */
++    public interface Abort {
++        boolean isAborted();
++
++        /**
++         * Whether the chunks already uploaded should be removed on the way out.
++         *
++         * <p>True only when the user came back and the run is standing aside for them, where
++         * leaving debris would be rude. False when the system took the job away — thermal
++         * throttling most often, which a backup is quite capable of causing — because the work is
++         * still wanted and discarding it would make the retry start from nothing, heat the phone
++         * again, and be stopped again. Kept chunks are inert: nothing references them until a
++         * manifest does, and the next run reuses them.
++         */
++        default boolean shouldDiscardUploads() {
++            return true;
++        }
++
++        /** Never aborts. */
++        Abort NEVER = () -> false;
++    }
++
++    /**
++     * Written last, once a snapshot is complete, and removed before a run begins.
++     *
++     * <p>Its presence is the only reliable way to know the store has no half-uploaded chunks. A
++     * flag inside a manifest cannot say this: a later run that dies partway leaves debris but
++     * writes no manifest, so the newest manifest would still be claiming the store is clean while
++     * it no longer is. A marker that is cleared at the start and restored at the end tracks the run
++     * itself rather than the snapshot.
++     */
++    static final String CLEAN_MARKER = "clean";
++
++    /** Thrown when a run was stopped on request. Distinct so callers do not treat it as failure. */
++    public static class AbortedException extends Exception {
++        AbortedException(String message) {
++            super(message);
++        }
++    }
++
+     /** What a snapshot cost, for reporting back. */
+     public static class Result {
+         public final int files;
+@@ -83,8 +148,9 @@ public final class IncrementalBackup {
+             @Nullable PublicKey publicKey,
+             Set<String> excludedOrigins,
+             long nowMillis,
+-            BackupProgress progress)
+-            throws IOException, BackupCrypto.BackupCryptoException {
++            BackupProgress progress,
++            Abort abort)
++            throws IOException, BackupCrypto.BackupCryptoException, AbortedException {
+         final int stages = 5;
+         ChunkStore store;
+         try {
+@@ -101,6 +167,7 @@ public final class IncrementalBackup {
+         progress.stage("Hashing", 1, stages);
+         BackupManifest manifest = new BackupManifest();
+         long hashed = 0;
++        int scanned = 0;
+         long totalToHash = 0;
+         for (File file : files) totalToHash += file.length();
+         for (File file : files) {
+@@ -118,60 +185,237 @@ public final class IncrementalBackup {
+                 Log.w(TAG, "Skipping unreadable file: %s", path);
+             }
+             hashed += file.length();
+-            progress.progress(hashed, totalToHash);
++            scanned++;
++            progress.progress(
++                    hashed, totalToHash, String.format(Locale.US, "%d of %d", scanned, files.size()));
+         }
+ 
+         progress.stage("Checking what is already stored", 2, stages);
+-        Set<String> present = existingChunkIds(target);
++        // Today's folder, created before anything is written: the address is the user's storage
++        // root, so neither it nor the dated folder inside it may exist yet, and a WebDAV PUT or
++        // SFTP write into a missing directory fails rather than creating one.
++        String day = ChunkStore.dayFolder(nowMillis);
++        target.ensureFolder(day);
++
++        // Where every already-stored blob lives, taken from the newest snapshot rather than from a
++        // directory listing. Once blobs are bundled into packs the listing no longer names them, so
++        // the manifest is the only thing that knows. It is also the safer source: manifests are
++        // written only after a run succeeds, so a half-uploaded pack from a failed run is named by
++        // nothing and can never be mistaken for stored data.
++        Map<String, BackupManifest.Entry> known =
++                previousLocations(target, scratch, passwordKey);
+ 
+-        progress.stage("Uploading", 3, stages);
+-        File sealed = new File(scratch, "chunk.enc");
+-        Set<String> uploadedThisRun = new HashSet<>();
+         List<BackupManifest.Entry> pending = new ArrayList<>();
+         long pendingBytes = 0;
+-        try {
+-            for (BackupManifest.Entry entry : manifest.entries()) {
+-                String id = idFor(store, entry.hash);
+-                // Two guards, not one: `present` covers earlier snapshots, `uploadedThisRun` covers
+-                // a file duplicated inside this one. Without the second, identical files would be
+-                // uploaded once each instead of once in total.
+-                if (present.contains(id) || !uploadedThisRun.add(id)) continue;
+-                pending.add(entry);
+-                pendingBytes += entry.size;
++        // Split so the per-object overhead below can be charged per object rather than per file.
++        long packedBytes = 0;
++        int standaloneCount = 0;
++        for (BackupManifest.Entry entry : manifest.entries()) {
++            BackupManifest.Entry prior = known.get(hex(entry.hash));
++            if (prior != null && prior.isPacked()) {
++                entry.locate(prior.pack, prior.offset, prior.length);
++                continue;
++            }
++            pending.add(entry);
++            pendingBytes += entry.size;
++            if (entry.size >= STANDALONE_THRESHOLD_BYTES) {
++                standaloneCount++;
++            } else {
++                packedBytes += entry.size;
+             }
++        }
++
++        progress.stage("Uploading", 3, stages);
++        // The fixed cost of writing an object — request, round trip, overhead — is charged once per
++        // object. Charging it per file, as this did before blobs were bundled, inflates the total
++        // by the packing ratio and nothing else changes to match: the upload side credits it once
++        // per object, so the bar cannot fill. Measured on a 1388-file profile that packs into four
++        // objects, the denominator came out at 380 MB for 23 MB of data and the bar stopped at 13%.
++        long estimatedObjects =
++                standaloneCount + (packedBytes + PACK_TARGET_BYTES - 1) / PACK_TARGET_BYTES;
++        final long totalToUpload = pendingBytes + estimatedObjects * PER_OBJECT_COST_BYTES;
++        final java.util.concurrent.atomic.AtomicLong doneWeight =
++                new java.util.concurrent.atomic.AtomicLong();
++        final java.util.concurrent.atomic.AtomicInteger finished =
++                new java.util.concurrent.atomic.AtomicInteger();
++        final List<String> written = java.util.Collections.synchronizedList(new ArrayList<>());
++        final Set<String> vanished = java.util.Collections.synchronizedSet(new HashSet<String>());
++        final java.util.concurrent.atomic.AtomicReference<Exception> failure =
++                new java.util.concurrent.atomic.AtomicReference<>();
++        final int totalItems = pending.size();
++
++        java.util.concurrent.ExecutorService pool =
++                java.util.concurrent.Executors.newFixedThreadPool(UPLOAD_CONCURRENCY);
++        // One scratch file per worker, claimed for the duration of an upload. Two threads sharing
++        // one would write over each other and send whichever half won the race.
++        final java.util.concurrent.BlockingQueue<Integer> slots =
++                new java.util.concurrent.ArrayBlockingQueue<>(UPLOAD_CONCURRENCY);
++        for (int k = 0; k < UPLOAD_CONCURRENCY; k++) slots.add(k);
+ 
+-            int uploaded = 0;
+-            long uploadedBytes = 0;
++        File blob = new File(scratch, "blob.enc");
++        // Where this run has already put each content, so two files holding the same bytes are
++        // stored once. Dedup against the previous snapshot cannot cover this: a duplicate that is
++        // new to the store has no prior location, and before packing the two simply collided on the
++        // same content-addressed object name and cost nothing. Bundled into packs they no longer
++        // collide, so without this a profile stores its duplicates twice — measured at 179 of 417
++        // files on a real profile, which is not a rounding error.
++        Map<String, BackupManifest.Entry> placed = new java.util.HashMap<>();
++        // Plaintext actually staged for upload. Not simply the sum over `pending`: a file that
++        // deduplicated against a twin in this same run, or vanished before it could be read, is
++        // pending but sends nothing.
++        long stagedBytes = 0;
++        Pack pack = null;
++        try {
+             for (BackupManifest.Entry entry : pending) {
++                if (abort.isAborted() || failure.get() != null) break;
++                BackupManifest.Entry twin = placed.get(hex(entry.hash));
++                if (twin != null) {
++                    // The twin's offset was fixed when it was appended, so this is valid whether or
++                    // not its object has finished uploading.
++                    entry.locate(twin.pack, twin.offset, twin.length);
++                    // Its bytes only; a twin rides in an object that is already being paid for.
++                    long at = doneWeight.addAndGet(entry.size);
++                    progress.progress(
++                            at,
++                            totalToUpload,
++                            String.format(Locale.US, "%d of %d files",
++                                    finished.incrementAndGet(), totalItems));
++                    continue;
++                }
+                 File source = ProfileArchive.resolve(dataRoot, entry.path);
+-                String id = idFor(store, entry.hash);
++                byte[] stored;
+                 try {
+-                    store.encrypt(source, sealed, entry.hash);
++                    stored = store.encrypt(source, blob, entry.hash);
++                } catch (java.io.FileNotFoundException e) {
++                    // Gone since it was hashed; a live profile rotates its own files. Drop it
++                    // rather than fail the backup, and keep it out of the manifest.
++                    Log.i(TAG, "File vanished mid-backup, omitting: %s", entry.path);
++                    vanished.add(entry.path);
++                    continue;
+                 } catch (GeneralSecurityException e) {
+-                    throw new BackupCrypto.BackupCryptoException("Could not encrypt a chunk.", e);
++                    throw new BackupCrypto.BackupCryptoException("Could not encrypt a blob.", e);
+                 }
+-                target.upload(id, sealed);
+-                uploaded++;
+-                uploadedBytes += entry.size;
+-                progress.progress(uploadedBytes, pendingBytes);
+-            }
+ 
+-            progress.stage("Finishing", 4, stages);
+-            String manifestName = uploadManifest(store, manifest, scratch, target, passwordKey,
+-                    publicKey, nowMillis);
+-            Log.i(
+-                    TAG,
+-                    "Snapshot %s: %d files, %d chunks uploaded (%d of %d MB)",
+-                    manifestName,
+-                    manifest.size(),
+-                    uploaded,
+-                    uploadedBytes / (1024 * 1024),
+-                    manifest.totalBytes() / (1024 * 1024));
+-            return new Result(
+-                    manifest.size(), manifest.totalBytes(), uploaded, uploadedBytes, manifestName);
++                // A file can change between the hashing pass and this one — LevelDB compacts and
++                // SQLite checkpoints while the profile is live, and a background backup runs with
++                // the browser process started. Storing those bytes under the earlier hash produces
++                // a snapshot that restores no further than this file: decryption succeeds, because
++                // both sides derive the key from the recorded hash, and then the content check
++                // rejects it. Caught here it is still fixable; caught at restore it is not.
++                if (!java.security.MessageDigest.isEqual(stored, entry.hash)) {
++                    Log.i(TAG, "File changed while being backed up, re-reading: %s", entry.path);
++                    entry.adopt(stored, source.length());
++                    try {
++                        byte[] again = store.encrypt(source, blob, entry.hash);
++                        if (!java.security.MessageDigest.isEqual(again, entry.hash)) {
++                            // Being written to to right now. One honest omission beats a snapshot
++                            // that refuses to restore.
++                            Log.w(TAG, "File will not settle, omitting: %s", entry.path);
++                            vanished.add(entry.path);
++                            continue;
++                        }
++                    } catch (java.io.FileNotFoundException e) {
++                        vanished.add(entry.path);
++                        continue;
++                    } catch (GeneralSecurityException e) {
++                        throw new BackupCrypto.BackupCryptoException(
++                                "Could not encrypt a blob.", e);
++                    }
++                }
++                long blobLength = blob.length();
++
++                // Keeps the bar moving through hashing-and-packing stretches where nothing is
++                // finishing an upload. The count itself belongs to the uploads; see submit().
++                progress.progress(
++                        doneWeight.get(),
++                        totalToUpload,
++                        String.format(Locale.US, "%d of %d files", finished.get(), totalItems));
++
++                // Big blobs go alone. They are already one request each, and bundling them would
++                // tie a pack's lifetime to a file that may outlive or predecease everything beside
++                // it — the whole pack then has to be kept for the sake of one member.
++                if (blobLength >= STANDALONE_THRESHOLD_BYTES) {
++                    String name = day + "/" + idFor(store, entry.hash);
++                    entry.locate(name, 0, blobLength);
++                    placed.put(hex(entry.hash), entry);
++                    stagedBytes += entry.size;
++                    submit(pool, slots, scratch, blob, blobLength, name, target, written, failure,
++                            doneWeight, finished, progress, totalToUpload, totalItems, entry.size,
++                            1);
++                    continue;
++                }
++
++                if (pack == null) pack = new Pack(scratch, day);
++                long offset = pack.append(blob);
++                entry.locate(pack.name, offset, blobLength);
++                placed.put(hex(entry.hash), entry);
++                stagedBytes += entry.size;
++                if (pack.length() >= PACK_TARGET_BYTES) {
++                    pack.close();
++                    submit(pool, slots, scratch, pack.file, pack.length(), pack.name, target,
++                            written, failure, doneWeight, finished, progress, totalToUpload,
++                            totalItems, pack.plaintextBytes, pack.blobs);
++                    pack = null;
++                }
++            }
++            if (pack != null && !abort.isAborted() && failure.get() == null) {
++                pack.close();
++                submit(pool, slots, scratch, pack.file, pack.length(), pack.name, target, written,
++                        failure, doneWeight, finished, progress, totalToUpload, totalItems,
++                        pack.plaintextBytes, pack.blobs);
++                pack = null;
++            }
++            pool.shutdown();
++            pool.awaitTermination(6, java.util.concurrent.TimeUnit.HOURS);
++        } catch (InterruptedException e) {
++            Thread.currentThread().interrupt();
++            throw new IOException("Interrupted while uploading", e);
+         } finally {
+-            delete(sealed);
++            pool.shutdownNow();
++            delete(blob);
+         }
++
++        Exception failed = failure.get();
++        if (failed != null) {
++            if (failed instanceof IOException) throw (IOException) failed;
++            throw new BackupCrypto.BackupCryptoException("Could not upload.", failed);
++        }
++        if (abort.isAborted()) {
++            if (abort.shouldDiscardUploads()) {
++                discard(target, written);
++                throw new AbortedException(
++                        "Backup stopped; " + written.size() + " partial object(s) removed.");
++            }
++            throw new AbortedException("Backup interrupted; " + written.size()
++                    + " uploaded object(s) kept for the next attempt.");
++        }
++
++        int uploaded = written.size();
++        long uploadedBytes = stagedBytes;
++
++        // Written after the uploads, so anything that disappeared along the way is simply not in
++        // the snapshot. A manifest naming a blob that was never stored would fail a restore loudly,
++        // which is worse than a snapshot honestly missing a log file.
++        if (!vanished.isEmpty()) {
++            Log.i(TAG, "%d file(s) vanished during the backup and were omitted", vanished.size());
++            manifest.entries().removeIf(entry -> vanished.contains(entry.path));
++        }
++
++        progress.stage("Finishing", 4, stages);
++        String manifestName =
++                uploadManifest(store, manifest, scratch, target, passwordKey, publicKey, nowMillis,
++                        day);
++        writeCleanMarker(target, scratch);
++        Log.i(
++                TAG,
++                "Snapshot %s: %d files, %d object(s) uploaded (%d of %d MB)",
++                manifestName,
++                manifest.size(),
++                uploaded,
++                uploadedBytes / (1024 * 1024),
++                manifest.totalBytes() / (1024 * 1024));
++        return new Result(
++                manifest.size(), manifest.totalBytes(), uploaded, uploadedBytes, manifestName);
+     }
+ 
+     /**
+@@ -188,7 +432,8 @@ public final class IncrementalBackup {
+             BackupTarget target,
+             BackupCrypto.PasswordKey passwordKey,
+             @Nullable PublicKey publicKey,
+-            long nowMillis)
++            long nowMillis,
++            String day)
+             throws IOException, BackupCrypto.BackupCryptoException {
+         File payload = new File(scratch, "manifest.plain");
+         File sealed = new File(scratch, "manifest.enc");
+@@ -208,7 +453,7 @@ public final class IncrementalBackup {
+             try (OutputStream out = new FileOutputStream(sealed)) {
+                 BackupCrypto.encrypt(payload, out, passwordKey, publicKey);
+             }
+-            String name = manifestName(nowMillis);
++            String name = day + "/" + manifestName(nowMillis);
+             target.upload(name, sealed);
+             return name;
+         } finally {
+@@ -223,7 +468,7 @@ public final class IncrementalBackup {
+     public static List<String> listSnapshots(BackupTarget target) throws IOException {
+         List<String> names = new ArrayList<>();
+         for (BackupTarget.Entry entry : target.list()) {
+-            if (entry.name.startsWith(ChunkStore.MANIFEST_PREFIX)) names.add(entry.name);
++            if (ChunkStore.isManifest(entry.name)) names.add(entry.name);
+         }
+         // Names embed a zero-padded timestamp, so lexical order is chronological order.
+         Collections.sort(names, Collections.reverseOrder());
+@@ -290,53 +535,99 @@ public final class IncrementalBackup {
+         }
+ 
+         progress.stage("Restoring", 1, stages);
+-        File chunk = new File(scratch, "chunk.enc");
++        // Grouped by the object each blob sits in, so a pack holding fifty files is fetched once
++        // rather than fifty times. Order within a pack does not matter; the manifest carries each
++        // blob's offset.
++        java.util.LinkedHashMap<String, List<BackupManifest.Entry>> byObject =
++                new java.util.LinkedHashMap<>();
++        List<BackupManifest.Entry> legacy = new ArrayList<>();
++        for (BackupManifest.Entry entry : manifest.entries()) {
++            if (entry.isPacked()) {
++                byObject.computeIfAbsent(entry.pack, k -> new ArrayList<>()).add(entry);
++            } else {
++                // Written before packing existed: the blob is its own object, named after its
++                // content. Still restorable, which is the point of keeping the old shape readable.
++                legacy.add(entry);
++            }
++        }
++
++        File object = new File(scratch, "object.bin");
++        File blob = new File(scratch, "blob.enc");
+         long done = 0;
+         long total = manifest.totalBytes();
+         int written = 0;
+         try {
+-            for (BackupManifest.Entry entry : manifest.entries()) {
+-                File dest = ProfileArchive.resolve(staging, entry.path);
+-                File parent = dest.getParentFile();
+-                if (parent != null) parent.mkdirs();
+-
+-                String id = idFor(store, entry.hash);
++            for (Map.Entry<String, List<BackupManifest.Entry>> group : byObject.entrySet()) {
+                 try {
+-                    target.download(id, chunk);
++                    target.download(group.getKey(), object);
+                 } catch (IOException e) {
+                     throw new IOException(
+-                            "This backup is incomplete: the stored data for "
+-                                    + entry.path
+-                                    + " is missing. Refusing to restore half a profile.",
++                            "This backup is incomplete: " + group.getKey()
++                                    + " is missing from the destination. Refusing to restore half a"
++                                    + " profile.",
+                             e);
+                 }
+-                try {
+-                    store.decrypt(chunk, dest, entry.hash);
+-                } catch (GeneralSecurityException e) {
+-                    throw new BackupCrypto.BackupCryptoException(
+-                            "Could not decrypt the stored data for " + entry.path, e);
++                for (BackupManifest.Entry entry : group.getValue()) {
++                    extract(object, entry.offset, entry.length, blob);
++                    writeBlob(store, blob, staging, entry);
++                    written++;
++                    done += entry.size;
++                    progress.progress(done, total);
+                 }
++            }
++
++            Map<String, BackupTarget.Entry> located =
++                    legacy.isEmpty() ? java.util.Collections.emptyMap() : existingChunks(target);
++            for (BackupManifest.Entry entry : legacy) {
++                BackupTarget.Entry stored = located.get(idFor(store, entry.hash));
++                if (stored == null) {
++                    throw new IOException(
++                            "This backup is incomplete: the stored data for " + entry.path
++                                    + " is not at the destination. Refusing to restore half a"
++                                    + " profile.");
++                }
++                target.download(stored.name, blob);
++                writeBlob(store, blob, staging, entry);
+                 written++;
+                 done += entry.size;
+                 progress.progress(done, total);
+             }
+         } finally {
+-            delete(chunk);
++            delete(object);
++            delete(blob);
+         }
+         return written;
+     }
+ 
+     // ------------------------------------------------------------------ utils
+ 
+-    /** Chunk names already at the destination. */
+-    private static Set<String> existingChunkIds(BackupTarget target) throws IOException {
+-        Set<String> present = new HashSet<>();
++    /**
++     * Every chunk at the destination, as bare id to the path it lives at.
++     *
++     * <p>The path matters because chunks are spread across dated folders and shared between them:
++     * a chunk written weeks ago is still the one a snapshot taken today refers to.
++     */
++    static Map<String, BackupTarget.Entry> existingChunks(BackupTarget target) throws IOException {
++        Map<String, BackupTarget.Entry> present = new java.util.HashMap<>();
+         for (BackupTarget.Entry entry : target.list()) {
+-            if (entry.name.startsWith(ChunkStore.CHUNK_PREFIX)) present.add(entry.name);
++            if (!ChunkStore.isChunk(entry.name)) continue;
++            present.put(ChunkStore.baseName(entry.name), entry);
+         }
+         return present;
+     }
+ 
++    /**
++     * Whether a stored object is the whole chunk rather than a cut-off upload.
++     *
++     * <p>Size only. Reading every chunk back would cost as much as uploading it again, and a
++     * truncated PUT is the failure this needs to catch. A target that does not report sizes says
++     * zero and is given the benefit of the doubt.
++     */
++    private static boolean isWholeChunk(BackupTarget.Entry stored, long plaintextSize) {
++        if (stored.bytes <= 0) return true;
++        return stored.bytes == plaintextSize + ChunkStore.CIPHERTEXT_OVERHEAD;
++    }
++
+     private static String idFor(ChunkStore store, byte[] hash)
+             throws BackupCrypto.BackupCryptoException {
+         try {
+@@ -354,14 +645,248 @@ public final class IncrementalBackup {
+ 
+     /** Epoch millis a manifest name encodes, or -1 when it is not one of ours. */
+     public static long timestampOf(String manifestName) {
+-        if (!manifestName.startsWith(ChunkStore.MANIFEST_PREFIX)) return -1;
++        String name = ChunkStore.baseName(manifestName);
++        if (!name.startsWith(ChunkStore.MANIFEST_PREFIX)) return -1;
+         try {
+-            return Long.parseLong(manifestName.substring(ChunkStore.MANIFEST_PREFIX.length()));
++            return Long.parseLong(name.substring(ChunkStore.MANIFEST_PREFIX.length()));
+         } catch (NumberFormatException e) {
+             return -1;
+         }
+     }
+ 
++    /** True when the last run finished, so nothing at the destination is half-written. */
++    public static boolean isStoreClean(BackupTarget target) throws IOException {
++        for (BackupTarget.Entry entry : target.list()) {
++            if (CLEAN_MARKER.equals(entry.name)) return true;
++        }
++        return false;
++    }
++
++    /** Marks the store complete. Content is irrelevant; only its presence means anything. */
++    private static void writeCleanMarker(BackupTarget target, File scratch) throws IOException {
++        File marker = new File(scratch, "clean");
++        try (FileOutputStream out = new FileOutputStream(marker)) {
++            out.write("ok".getBytes("UTF-8"));
++        }
++        try {
++            target.upload(CLEAN_MARKER, marker);
++        } finally {
++            delete(marker);
++        }
++    }
++
++    /** Copies {@code length} bytes at {@code offset} out of a pack into its own file. */
++    private static void extract(File pack, long offset, long length, File dest) throws IOException {
++        try (java.io.RandomAccessFile in = new java.io.RandomAccessFile(pack, "r");
++                java.io.OutputStream out = new FileOutputStream(dest)) {
++            in.seek(offset);
++            byte[] buffer = new byte[64 * 1024];
++            long remaining = length;
++            while (remaining > 0) {
++                int read = in.read(buffer, 0, (int) Math.min(buffer.length, remaining));
++                if (read == -1) throw new IOException("Pack ended early: " + pack.getName());
++                out.write(buffer, 0, read);
++                remaining -= read;
++            }
++        }
++    }
++
++    /** Decrypts one blob into its place in the staged profile. */
++    private static void writeBlob(
++            ChunkStore store, File blob, File staging, BackupManifest.Entry entry)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        File dest = ProfileArchive.resolve(staging, entry.path);
++        File parent = dest.getParentFile();
++        if (parent != null) parent.mkdirs();
++        try {
++            store.decrypt(blob, dest, entry.hash);
++        } catch (GeneralSecurityException e) {
++            throw new BackupCrypto.BackupCryptoException(
++                    "Could not decrypt the stored data for " + entry.path, e);
++        } catch (IOException e) {
++            // Name what failed and where it sits. Without this the content check reports only that
++            // some chunk did not match, which says nothing about whether the store is at fault or
++            // the manifest describes bytes that were never written.
++            throw new IOException(
++                    e.getMessage()
++                            + " [" + entry.path + " in " + (entry.isPacked() ? entry.pack : "its"
++                            + " own object") + " at " + entry.offset + "+" + entry.length + "]",
++                    e);
++        }
++    }
++
++    /** Target size for a pack. Big enough to amortise a request, small enough to lose little. */
++    private static final long PACK_TARGET_BYTES = 8L * 1024 * 1024;
++
++    /** Blobs at least this large are stored on their own rather than bundled. */
++    private static final long STANDALONE_THRESHOLD_BYTES = 1024 * 1024;
++
++    /**
++     * A pack under construction: encrypted blobs appended back to back into one object.
++     *
++     * <p>Each blob keeps its own key and GCM tag, so a pack is a container rather than a crypto
++     * unit — one blob can be read out of it without touching the rest, and a corrupt neighbour
++     * cannot spoil it.
++     */
++    private static final class Pack {
++        final File file;
++        final String name;
++        long plaintextBytes;
++
++        /** How many files ride in this object, for the progress count. */
++        int blobs;
++
++        private final java.io.OutputStream mOut;
++        private long mLength;
++
++        Pack(File scratch, String day) throws IOException {
++            // Named for when it was made plus a counter: pack contents depend on what happened to
++            // be new in this run, so there is nothing stable to address them by.
++            name = day + "/" + ChunkStore.PACK_PREFIX + java.util.UUID.randomUUID().toString()
++                    .replace("-", "").substring(0, 24);
++            file = new File(scratch, "pack-" + Math.abs(name.hashCode()) + ".bin");
++            mOut = new java.io.BufferedOutputStream(new FileOutputStream(file));
++        }
++
++        /** Appends one encrypted blob, returning the offset it starts at. */
++        long append(File blob) throws IOException {
++            long offset = mLength;
++            byte[] buffer = new byte[64 * 1024];
++            try (java.io.InputStream in = new java.io.FileInputStream(blob)) {
++                int read;
++                while ((read = in.read(buffer)) != -1) {
++                    mOut.write(buffer, 0, read);
++                    mLength += read;
++                }
++            }
++            plaintextBytes += blob.length();
++            blobs++;
++            return offset;
++        }
++
++        long length() {
++            return mLength;
++        }
++
++        void close() throws IOException {
++            mOut.close();
++        }
++    }
++
++    /** Uploads one finished object on the pool, borrowing a scratch slot for the duration. */
++    private static void submit(
++            java.util.concurrent.ExecutorService pool,
++            java.util.concurrent.BlockingQueue<Integer> slots,
++            File scratch,
++            File source,
++            long length,
++            String name,
++            BackupTarget target,
++            List<String> written,
++            java.util.concurrent.atomic.AtomicReference<Exception> failure,
++            java.util.concurrent.atomic.AtomicLong doneWeight,
++            java.util.concurrent.atomic.AtomicInteger finished,
++            BackupProgress progress,
++            long totalToUpload,
++            int totalItems,
++            long weight,
++            int fileCount)
++            throws IOException, InterruptedException {
++        // Hand the file to a worker under a name of its own, so the builder can start on the next
++        // pack immediately without overwriting what is still being sent.
++        int slot = slots.take();
++        File handoff = new File(scratch, "send-" + slot + ".bin");
++        delete(handoff);
++        if (!source.renameTo(handoff)) {
++            slots.put(slot);
++            throw new IOException("Could not stage " + name + " for upload");
++        }
++        pool.execute(
++                () -> {
++                    try {
++                        // The count is in files, not objects — one pack carries dozens, and a
++                        // per-object tick would crawl to fourteen and read as stuck. It is credited
++                        // here rather than where the blobs were prepared, because preparing is local
++                        // and fast: a builder-owned counter races to the total in seconds and then
++                        // sits there for the rest of the run, which reads as stuck just as badly.
++                        long at = doneWeight.addAndGet(PER_OBJECT_COST_BYTES);
++                        progress.progress(at, totalToUpload,
++                                String.format(Locale.US, "%d of %d files", finished.get(),
++                                        totalItems));
++                        target.upload(name, handoff);
++                        written.add(name);
++                        at = doneWeight.addAndGet(weight);
++                        progress.progress(at, totalToUpload,
++                                String.format(Locale.US, "%d of %d files",
++                                        finished.addAndGet(fileCount), totalItems));
++                    } catch (Exception e) {
++                        failure.compareAndSet(null, e);
++                    } finally {
++                        delete(handoff);
++                        slots.add(slot);
++                    }
++                });
++    }
++
++    /**
++     * Where the newest snapshot put every blob, keyed by content hash.
++     *
++     * <p>One small download instead of listing the destination. It also decides what dedup can
++     * trust: only blobs a completed snapshot vouches for, never an object that merely exists.
++     */
++    private static Map<String, BackupManifest.Entry> previousLocations(
++            BackupTarget target, File scratch, BackupCrypto.PasswordKey passwordKey) {
++        Map<String, BackupManifest.Entry> known = new java.util.HashMap<>();
++        File sealed = new File(scratch, "prev.enc");
++        File payload = new File(scratch, "prev.plain");
++        try {
++            List<String> snapshots = listSnapshots(target);
++            if (snapshots.isEmpty()) return known;
++            target.download(snapshots.get(0), sealed);
++            try (java.io.InputStream in = new java.io.FileInputStream(sealed)) {
++                BackupCrypto.decryptWithStoredKey(in, payload, passwordKey);
++            }
++            try (DataInputStream in = new DataInputStream(
++                    new java.io.BufferedInputStream(new java.io.FileInputStream(payload)))) {
++                in.readInt();
++                int keyLength = in.readInt();
++                in.readFully(new byte[keyLength]);
++                for (BackupManifest.Entry entry : BackupManifest.readFrom(in).entries()) {
++                    if (entry.isPacked()) known.put(hex(entry.hash), entry);
++                }
++            }
++            Log.i(TAG, "Reusing %d blob location(s) from %s", known.size(), snapshots.get(0));
++        } catch (IOException | BackupCrypto.BackupCryptoException e) {
++            // No usable previous snapshot: everything is uploaded afresh. Slower, never wrong.
++            Log.i(TAG, "No previous snapshot to reuse (%s)", e.getMessage());
++            known.clear();
++        } finally {
++            delete(sealed);
++            delete(payload);
++        }
++        return known;
++    }
++
++    private static String hex(byte[] bytes) {
++        StringBuilder out = new StringBuilder(bytes.length * 2);
++        for (byte b : bytes) {
++            out.append(Character.forDigit((b >> 4) & 0xF, 16));
++            out.append(Character.forDigit(b & 0xF, 16));
++        }
++        return out.toString();
++    }
++
++    /** Removes chunks an interrupted run had uploaded. Best effort; retention catches the rest. */
++    private static void discard(BackupTarget target, List<String> ids) {
++        for (String id : ids) {
++            try {
++                target.delete(id);
++            } catch (IOException e) {
++                Log.w(TAG, "Could not remove partial chunk %s", id, e);
++            }
++        }
++    }
++
+     private static void delete(File file) {
+         if (file.exists() && !file.delete()) {
+             Log.w(TAG, "Could not remove scratch file %s", file.getName());
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java
+index 8b85440d25657..c21cd8ebb506d 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java
+@@ -47,6 +47,15 @@ public class ProfileBackupTask extends NativeBackgroundTask {
+      */
+     private volatile boolean mStopped;
+ 
++    /**
++     * Whether the stop was one we asked for, rather than the system taking the job away.
++     *
++     * <p>Only a stop we asked for discards the chunks already uploaded. A system stop — thermal
++     * throttling above all, which a backup can trigger by itself — keeps them, because they are
++     * content addressed and the next attempt reuses them instead of starting from nothing.
++     */
++    private volatile boolean mUserCancelled;
++
+     @Override
+     protected int onStartTaskBeforeNativeLoaded(
+             Context context, TaskParameters taskParameters, TaskFinishedCallback callback) {
+@@ -67,16 +76,20 @@ public class ProfileBackupTask extends NativeBackgroundTask {
+ 
+     @Override
+     protected boolean onStopTaskBeforeNativeLoaded(Context context, TaskParameters taskParameters) {
++        mUserCancelled = BackupScheduler.consumeUserCancelled();
+         mStopped = true;
+-        return true;
++        return !mUserCancelled;
+     }
+ 
+     @Override
+     protected boolean onStopTaskWithNative(Context context, TaskParameters taskParameters) {
++        mUserCancelled = BackupScheduler.consumeUserCancelled();
+         mStopped = true;
+-        // Nothing was uploaded, or the upload was cut short and the target will be overwritten by
+-        // the next attempt under the same name. Either way the work still needs doing.
+-        return true;
++        // Reschedule unless the user themselves came back. Retrying then would fight them for the
++        // network on the device they are holding, and closing the browser schedules a fresh run
++        // anyway. Every other stop — thermal, connectivity, quota — is worth retrying, and the work
++        // already uploaded is kept so the retry has less to do.
++        return !mUserCancelled;
+     }
+ 
+     /**
+@@ -130,7 +143,18 @@ public class ProfileBackupTask extends NativeBackgroundTask {
+                             publicKey,
+                             BackupPrefs.excludedOrigins(),
+                             System.currentTimeMillis(),
+-                            notification);
++                            notification,
++                            new IncrementalBackup.Abort() {
++                                @Override
++                                public boolean isAborted() {
++                                    return mStopped;
++                                }
++
++                                @Override
++                                public boolean shouldDiscardUploads() {
++                                    return mUserCancelled;
++                                }
++                            });
+ 
+             // Prune after the upload, never before. Pruning first would spend the network budget
+             // deleting things and then possibly fail to write the snapshot that justified it,
+@@ -166,6 +190,12 @@ public class ProfileBackupTask extends NativeBackgroundTask {
+                     result.uploadedBytes / (1024 * 1024));
+             notification.finish(summary);
+             return false;
++        } catch (IncrementalBackup.AbortedException e) {
++            // Stopped on request, and it tidied up after itself. Not a failure, so no notice is
++            // left behind and nothing is rescheduled here.
++            Log.i(TAG, "Backup stopped: %s", e.getMessage());
++            notification.dismiss();
++            return false;
+         } catch (IOException e) {
+             // Network or server trouble: worth another attempt under the same constraints.
+             Log.w(TAG, "Backup upload failed; will retry", e);
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/S3Target.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/S3Target.java
+index b3203c100ec7a..37860e9efaebb 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/S3Target.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/S3Target.java
+@@ -59,6 +59,7 @@ public class S3Target implements BackupTarget {
+     private final String mEndpoint;
+     private final String mRegion;
+     private final String mBucket;
++    private final String mPrefix;
+     private final String mAccessKey;
+     private final String mSecretKey;
+     private final boolean mPathStyle;
+@@ -75,12 +76,17 @@ public class S3Target implements BackupTarget {
+             String bucket,
+             String accessKey,
+             String secretKey,
++            String prefix,
+             boolean pathStyle) {
+         mEndpoint = endpoint.endsWith("/") ? endpoint.substring(0, endpoint.length() - 1) : endpoint;
+         mRegion = region;
+         mBucket = bucket;
+         mAccessKey = accessKey;
+         mSecretKey = secretKey;
++        // Object stores have no folders, so the "folder" is simply a key prefix. Normalised here so
++        // every call site can concatenate without worrying about stray slashes.
++        String trimmed = prefix == null ? "" : prefix.replaceAll("^/+|/+$", "");
++        mPrefix = trimmed.isEmpty() ? "" : trimmed + "/";
+         mPathStyle = pathStyle;
+     }
+ 
+@@ -99,27 +105,28 @@ public class S3Target implements BackupTarget {
+     @Override
+     public void upload(String name, File file) throws IOException {
+         try (InputStream in = new BufferedInputStream(new FileInputStream(file))) {
+-            request("PUT", name, "", in, file.length(), null);
++            request("PUT", mPrefix + name, "", in, file.length(), null);
+         }
+     }
+ 
+     @Override
+     public List<Entry> list() throws IOException {
+         ByteArrayOutputStream body = new ByteArrayOutputStream();
+-        request("GET", "", "list-type=2", null, 0, body);
++        request("GET", "", "list-type=2" + (mPrefix.isEmpty() ? "" : "&prefix=" + encode(mPrefix)),
++                null, 0, body);
+         return parseListing(body.toString("UTF-8"));
+     }
+ 
+     @Override
+     public void download(String name, File dest) throws IOException {
+         try (OutputStream out = new FileOutputStream(dest)) {
+-            request("GET", name, "", null, 0, out);
++            request("GET", mPrefix + name, "", null, 0, out);
+         }
+     }
+ 
+     @Override
+     public void delete(String name) throws IOException {
+-        request("DELETE", name, "", null, 0, null);
++        request("DELETE", mPrefix + name, "", null, 0, null);
+     }
+ 
+     /** Pulls keys and sizes out of a ListObjectsV2 response. */
+@@ -128,6 +135,12 @@ public class S3Target implements BackupTarget {
+         for (String chunk : xml.split("<Contents>")) {
+             String key = tag(chunk, "Key");
+             if (key == null) continue;
++            // Callers deal in plain names; the prefix is this class's business alone.
++            if (!mPrefix.isEmpty()) {
++                if (!key.startsWith(mPrefix)) continue;
++                key = key.substring(mPrefix.length());
++            }
++            if (key.isEmpty()) continue;
+             long size = 0;
+             String sizeText = tag(chunk, "Size");
+             if (sizeText != null) {
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/SftpTarget.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/SftpTarget.java
+index e2ba59d00d038..0d2de99688b28 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/SftpTarget.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/SftpTarget.java
+@@ -95,6 +95,38 @@ public class SftpTarget implements BackupTarget {
+         }
+     }
+ 
++    @Override
++    public void ensureFolder(String subPath) throws IOException {
++        Connection connection = connect();
++        try {
++            // One level at a time: SFTP mkdir does not create intermediate directories, so asking
++            // for backups/2026-08-16 before backups exists just fails.
++            String path = mRemoteDir;
++            mkdirIfMissing(connection, path);
++            for (String segment : subPath.split("/")) {
++                if (segment.isEmpty()) continue;
++                path = path.endsWith("/") ? path + segment : path + "/" + segment;
++                mkdirIfMissing(connection, path);
++            }
++        } finally {
++            connection.close();
++        }
++    }
++
++    private void mkdirIfMissing(Connection connection, String path) throws IOException {
++        try {
++            connection.channel.stat(path);
++            return; // Already there, which is the usual case.
++        } catch (SftpException e) {
++            // Not there; fall through and create it.
++        }
++        try {
++            connection.channel.mkdir(path);
++        } catch (SftpException e) {
++            throw new IOException("Could not create " + path + ": " + e.getMessage(), e);
++        }
++    }
++
+     @Override
+     public void upload(String name, File file) throws IOException {
+         Connection connection = connect();
+@@ -122,18 +154,10 @@ public class SftpTarget implements BackupTarget {
+         Connection connection = connect();
+         List<Entry> entries = new ArrayList<>();
+         try {
+-            @SuppressWarnings("unchecked")
+-            Vector<ChannelSftp.LsEntry> listing = connection.channel.ls(mRemoteDir);
+-            for (ChannelSftp.LsEntry entry : listing) {
+-                SftpATTRS attributes = entry.getAttrs();
+-                if (attributes.isDir() || attributes.isLink()) continue;
+-                if (entry.getFilename().endsWith(".part")) continue; // Interrupted upload.
+-                entries.add(
+-                        new Entry(
+-                                entry.getFilename(),
+-                                attributes.getSize(),
+-                                attributes.getMTime() * 1000L));
+-            }
++            // Walks one level into the dated folders; entries come back with their folder attached,
++            // because that is the name every other method here takes. Files still sitting in the
++            // root are reported too, so a store written before dated folders keeps working.
++            collect(connection, mRemoteDir, "", entries);
+         } catch (SftpException e) {
+             throw new IOException("Listing failed: " + e.getMessage(), e);
+         } finally {
+@@ -169,6 +193,28 @@ public class SftpTarget implements BackupTarget {
+         }
+     }
+ 
++    @SuppressWarnings("unchecked")
++    private void collect(Connection connection, String dir, String prefix, List<Entry> entries)
++            throws SftpException {
++        Vector<ChannelSftp.LsEntry> listing = connection.channel.ls(dir);
++        for (ChannelSftp.LsEntry entry : listing) {
++            String name = entry.getFilename();
++            if (name.equals(".") || name.equals("..")) continue;
++            SftpATTRS attributes = entry.getAttrs();
++            if (attributes.isLink()) continue;
++            if (attributes.isDir()) {
++                // One level only. Nesting deeper is not something this store creates, and
++                // following arbitrary depth would turn a listing into a crawl.
++                if (!prefix.isEmpty()) continue;
++                collect(connection, dir + "/" + name, name + "/", entries);
++                continue;
++            }
++            if (name.endsWith(".part")) continue; // Interrupted upload.
++            entries.add(
++                    new Entry(prefix + name, attributes.getSize(), attributes.getMTime() * 1000L));
++        }
++    }
++
+     private String remotePath(String name) {
+         return mRemoteDir.endsWith("/") ? mRemoteDir + name : mRemoteDir + "/" + name;
+     }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/WebDavTarget.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/WebDavTarget.java
+index 8831def6733c0..852b050903c69 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/WebDavTarget.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/WebDavTarget.java
+@@ -76,15 +76,56 @@ public class WebDavTarget implements BackupTarget {
+         }
+     }
+ 
++    @Override
++    public void ensureFolder(String subPath) throws IOException {
++        // Each level in turn: WebDAV will not create intermediate collections, so asking for
++        // backups/2026-08-16 before backups exists simply fails.
++        mkcol(mBaseUrl);
++        StringBuilder walked = new StringBuilder();
++        for (String segment : subPath.split("/")) {
++            if (segment.isEmpty()) continue;
++            walked.append(walked.length() == 0 ? "" : "/").append(segment);
++            mkcol(url(walked.toString()));
++        }
++    }
++
++    private void mkcol(String target) throws IOException {
++        HttpURLConnection connection = open(target, "MKCOL");
++        try {
++            int status = connection.getResponseCode();
++            // 201 created; 405 means it is already a collection, which is the normal case on every
++            // run after the first. Anything else is a real problem worth surfacing now rather than
++            // as a puzzling upload failure later.
++            if (status != 201 && status != 405 && status != 301 && status != 200) {
++                throw new IOException("Could not create the backup folder: "
++                        + describe(status, connection));
++            }
++        } finally {
++            connection.disconnect();
++        }
++    }
++
+     @Override
+     public void upload(String name, File file) throws IOException {
++        upload(name, file, written -> {});
++    }
++
++    @Override
++    public void upload(String name, File file, BytesWritten sink) throws IOException {
+         HttpURLConnection connection = open(url(name), "PUT");
+         connection.setDoOutput(true);
+         connection.setFixedLengthStreamingMode(file.length());
+         connection.setRequestProperty("Content-Type", "application/octet-stream");
+         try (InputStream in = new BufferedInputStream(new FileInputStream(file));
+                 OutputStream out = connection.getOutputStream()) {
+-            copy(in, out);
++            byte[] buffer = new byte[64 * 1024];
++            long written = 0;
++            int read;
++            while ((read = in.read(buffer)) != -1) {
++                out.write(buffer, 0, read);
++                written += read;
++                sink.onBytes(written);
++            }
+         } finally {
+             // Reading the status is what actually completes the request.
+             int status = connection.getResponseCode();
+@@ -94,19 +135,63 @@ public class WebDavTarget implements BackupTarget {
+         }
+     }
+ 
++    /**
++     * Lists objects, walking one level into the dated folders.
++     *
++     * <p>Two levels by hand rather than {@code Depth: infinity}, which Nextcloud and most other
++     * servers refuse by default. Entries come back with their folder attached — {@code
++     * 2026-08-16/c_ab} — because that is the name every other method here takes.
++     *
++     * <p>Objects sitting directly in the root are still reported, so a store written before dated
++     * folders existed keeps working.
++     */
+     @Override
+     public List<Entry> list() throws IOException {
+-        HttpURLConnection connection = open(mBaseUrl + "/", "PROPFIND");
++        String rootBody = propfind(mBaseUrl + "/");
++        List<Entry> entries = new ArrayList<>(parseListing(rootBody));
++        for (String folder : parseCollections(rootBody)) {
++            for (Entry entry : parseListing(propfind(url(folder) + "/"))) {
++                entries.add(new Entry(folder + "/" + entry.name, entry.bytes, entry.modifiedMillis));
++            }
++        }
++        return entries;
++    }
++
++    // Connection reuse was tried here and reverted. Replacing disconnect() with a drain-and-pool
++    // left okhttp's state machine inconsistent — a successful PUT leaves its response body unread,
++    // the socket returns to the pool in that state, and the next thread to take it dies with
++    // "IllegalStateException: state: 2" inside getResponseCode(). Concurrency made that certain
++    // rather than intermittent. Doing it properly means draining the response body on every path,
++    // success included; until that is written and tested, disconnect() is the correct behaviour and
++    // the cost is one handshake per object.
++
++    private String propfind(String target) throws IOException {
++        HttpURLConnection connection = open(target, "PROPFIND");
+         connection.setRequestProperty("Depth", "1");
+-        String body;
+         try {
+             int status = connection.getResponseCode();
+             if (status != 207 && status != 200) throw new IOException(describe(status, connection));
+-            body = readAll(connection.getInputStream());
++            return readAll(connection.getInputStream());
+         } finally {
+             connection.disconnect();
+         }
+-        return parseListing(body);
++    }
++
++    /** Names of collections inside the listed one, excluding the collection itself. */
++    private List<String> parseCollections(String xml) {
++        List<String> folders = new ArrayList<>();
++        String self = mBaseUrl.substring(mBaseUrl.lastIndexOf('/') + 1);
++        for (String response : xml.split("(?i)<[a-z0-9]*:?response[ >]")) {
++            String href = between(response, "href");
++            if (href == null) continue;
++            if (!response.contains(":collection") && !response.contains("<collection")) continue;
++            String trimmed = href.endsWith("/") ? href.substring(0, href.length() - 1) : href;
++            String name = decode(trimmed.substring(trimmed.lastIndexOf('/') + 1));
++            // The listed collection reports itself; including it would recurse into the root again.
++            if (name.isEmpty() || name.equals(decode(self))) continue;
++            folders.add(name);
++        }
++        return folders;
+     }
+ 
+     /**
+@@ -243,8 +328,20 @@ public class WebDavTarget implements BackupTarget {
+         throw new IOException("Cannot issue " + method + " on this platform");
+     }
+ 
++    /**
++     * Builds an object URL, encoding each path segment separately.
++     *
++     * <p>Names now carry a dated folder — {@code 2026-08-16/c_ab} — and encoding the whole string
++     * would turn the separator into {@code %2F}, asking the server for one oddly-named file in the
++     * root instead of a file in a folder.
++     */
+     private String url(String name) throws IOException {
+-        return mBaseUrl + "/" + URLEncoder.encode(name, "UTF-8").replace("+", "%20");
++        StringBuilder path = new StringBuilder(mBaseUrl);
++        for (String segment : name.split("/")) {
++            if (segment.isEmpty()) continue;
++            path.append('/').append(URLEncoder.encode(segment, "UTF-8").replace("+", "%20"));
++        }
++        return path.toString();
+     }
+ 
+     /** Keeps the password out of any message that might reach a log or the screen. */
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java
+index 1b891f5b40a44..32e7060212666 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java
+@@ -8,6 +8,7 @@ import android.app.Activity;
+ import android.app.AlertDialog;
+ import android.content.Intent;
+ import android.net.Uri;
++import android.os.Build;
+ import android.os.Bundle;
+ import android.provider.Settings;
+ import android.text.InputType;
+@@ -28,6 +29,7 @@ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.build.annotations.Nullable;
+ import org.chromium.chrome.R;
+ import org.chromium.chrome.browser.backup.BackupKeyVault;
++import org.chromium.chrome.browser.backup.BackupNotification;
+ import org.chromium.chrome.browser.backup.BackupPrefs;
+ import org.chromium.chrome.browser.backup.BackupScheduler;
+ import org.chromium.chrome.browser.backup.BackupTarget;
+@@ -59,6 +61,9 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+     private static final String PREF_BUCKET = BackupPrefs.BUCKET;
+     private static final String PREF_REGION = BackupPrefs.REGION;
+ 
++    /** Request code for the POST_NOTIFICATIONS prompt shown after enrolling. */
++    private static final int REQUEST_NOTIFICATIONS = 3101;
++
+     private static final String TYPE_NONE = BackupPrefs.TYPE_NONE;
+     private static final String TYPE_S3 = BackupPrefs.TYPE_S3;
+     private static final String TYPE_SFTP = BackupPrefs.TYPE_SFTP;
+@@ -90,13 +95,15 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+                             editText.setInputType(
+                                     InputType.TYPE_CLASS_TEXT
+                                             | InputType.TYPE_TEXT_VARIATION_PASSWORD));
+-            password.setSummaryProvider(
+-                    pref -> {
+-                        String value = ((EditTextPreference) pref).getText();
+-                        return value == null || value.isEmpty()
+-                                ? "Not set"
+-                                : "Set • stored on this device only";
++            // Never let the preference framework persist this: its default behaviour writes the
++            // value to shared_prefs as readable text, where adb backup and any root shell get the
++            // user's actual server password. Take the value, seal it, and refuse the write.
++            password.setOnPreferenceChangeListener(
++                    (pref, value) -> {
++                        storeSecret(pref, BackupPrefs.PASSWORD, (String) value);
++                        return false;
+                     });
++            password.setSummary(describeSecret(BackupPrefs.PASSWORD));
+         }
+ 
+         Preference test = findPreference("backup_test_connection");
+@@ -278,6 +285,39 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+                 .show();
+     }
+ 
++    private static String describeSecret(String key) {
++        return BackupPrefs.hasSecret(key) ? "Set • sealed on this device only" : "Not set";
++    }
++
++    /**
++     * Seals a destination credential off the UI thread.
++     *
++     * <p>Off-thread because the first write has to create the Keystore key, which tries StrongBox
++     * before the TEE and is slow enough to drop frames on a settings tap.
++     */
++    private void storeSecret(Preference pref, String key, @Nullable String value) {
++        PostTask.postTask(
++                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                () -> {
++                    BackupPrefs.putSecret(key, value);
++                    boolean lost = value != null && !value.isEmpty() && !BackupPrefs.hasSecret(key);
++                    PostTask.postTask(
++                            TaskTraits.UI_DEFAULT,
++                            () -> {
++                                if (getActivity() == null) return;
++                                pref.setSummary(describeSecret(key));
++                                if (lost) {
++                                    Toast.makeText(
++                                                    getActivity(),
++                                                    "Could not store that securely on this device;"
++                                                            + " nothing was saved.",
++                                                    Toast.LENGTH_LONG)
++                                            .show();
++                                }
++                            });
++                });
++    }
++
+     private void enroll(TwoStatePreference toggle, char[] password) {
+         Activity activity = getActivity();
+         if (activity == null) return;
+@@ -312,6 +352,7 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+                                             .putBoolean(BackupPrefs.ON_CLOSE, true)
+                                             .apply();
+                                     toggle.setChecked(true);
++                                    requestNotificationPermission();
+                                 }
+                                 if (getActivity() == null) return;
+                                 Toast.makeText(getActivity(), toast, Toast.LENGTH_LONG).show();
+@@ -319,6 +360,33 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+                 });
+     }
+ 
++    /**
++     * Asks for notification permission, once, right after enrolling.
++     *
++     * <p>This is the only honest moment to ask: the user has just opted into work that happens
++     * while they are not looking, and the notification is the only way they will see it happen.
++     * Asking earlier would be a prompt out of nowhere.
++     *
++     * <p>Deliberately not required. Since Android 13 {@code notify()} does not throw when the
++     * permission is denied, it silently drops the notification — so a backup would run correctly
++     * while appearing to do nothing. Backups still work either way; only the progress display is
++     * lost, and {@link BackupNotification} logs that it is unavailable rather than posting into
++     * the void.
++     */
++    private void requestNotificationPermission() {
++        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return;
++        Activity activity = getActivity();
++        if (activity == null) return;
++        if (BackupNotification.canShowProgress(activity)) return;
++        try {
++            requestPermissions(
++                    new String[] {android.Manifest.permission.POST_NOTIFICATIONS},
++                    REQUEST_NOTIFICATIONS);
++        } catch (RuntimeException e) {
++            Log.w(TAG, "Could not ask for notification permission", e);
++        }
++    }
++
+     /** Turns the feature off and forgets the key material that made it possible. */
+     private void disableOnClose() {
+         BackupPrefs.get().edit().putBoolean(BackupPrefs.ON_CLOSE, false).apply();
+@@ -366,17 +434,33 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+         }
+         EditTextPreference url = findPreference(PREF_URL);
+         if (url != null) {
++            // Point at the root, not at a backups folder. The folder below is created inside
++            // whatever this address names, so giving a folder here would nest one inside another.
+             if (s3) {
+                 url.setSummary("Endpoint, e.g. https://s3.eu-west-2.amazonaws.com");
+             } else if (sftp) {
+-                url.setSummary("sftp://host:port/path, e.g. sftp://nas.local:22/backups");
++                url.setSummary(
++                        "Your home directory on the server — not a backups folder."
++                                + " sftp://host:port/, e.g. sftp://nas.local:22/");
+             } else {
+                 url.setSummary(
+-                        "Collection that holds your backups, e.g."
+-                                + " https://cloud.example.com/remote.php/dav/files/me/backups");
++                        "The root of your files — not a backups folder. For Nextcloud that is"
++                                + " https://cloud.example.com/remote.php/dav/files/USERNAME");
+             }
+         }
+ 
++        // The folder applies to every destination; for S3 it is a key prefix rather than a
++        // directory, but it means the same thing to the user.
++        setVisible(BackupPrefs.FOLDER, !TYPE_NONE.equals(type));
++        EditTextPreference folder = findPreference(BackupPrefs.FOLDER);
++        if (folder != null) {
++            folder.setSummary(
++                    s3
++                            ? "Key prefix for backups inside the bucket. Created automatically."
++                            : "Backups are kept in this folder, inside the address above. Created"
++                                    + " automatically.");
++        }
++
+         Preference test = findPreference("backup_test_connection");
+         if (test != null) test.setVisible(!TYPE_NONE.equals(type));
+     }

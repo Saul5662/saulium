@@ -1,7 +1,7 @@
-From 2283c3f8ab27091f2f864b967a2c38ca27febcdd Mon Sep 17 00:00:00 2001
+From 7811a9934ca4371cf4c38d9ee8b434e31fe4e043 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 26 Jul 2026 00:13:46 +0100
-Subject: [PATCH 10/12] fix(extensions): install a .crx picked in developer
+Subject: [PATCH 06/19] fix(extensions): install a .crx picked in developer
  mode
 
 chrome://extensions in developer mode has always shown a "load .crx" button on
@@ -50,12 +50,12 @@ so it needs testing on a device rather than a guess.
 
 Co-Authored-By: Claude <noreply@anthropic.com>
 ---
- .../developer_private_functions.cc            | 101 ++++++++++++++++--
+ .../developer_private_functions.cc            | 109 +++++++++++++++---
  .../developer_private_functions.h             |  17 +++
- 2 files changed, 109 insertions(+), 9 deletions(-)
+ 2 files changed, 109 insertions(+), 17 deletions(-)
 
 diff --git a/chrome/browser/extensions/api/developer_private/developer_private_functions.cc b/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
-index 0d04fd2870d3c..19669a39f5028 100644
+index 0519145ec27e6..0e0b1e74be5f0 100644
 --- a/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
 +++ b/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
 @@ -30,6 +30,7 @@
@@ -64,17 +64,18 @@ index 0d04fd2870d3c..19669a39f5028 100644
  #include "chrome/browser/extensions/extension_commands_global_registry.h"
 +#include "chrome/browser/extensions/extension_install_prompt.h"
  #include "chrome/browser/extensions/extension_management.h"
+ #include "chrome/browser/extensions/extension_service.h"
  #include "chrome/browser/extensions/extension_tab_util.h"
- #include "chrome/browser/extensions/extension_util.h"
-@@ -79,6 +80,7 @@
- #include "ui/base/l10n/l10n_util.h"
+@@ -86,6 +87,8 @@
+ #include "ui/base/mojom/window_open_disposition.mojom.h"
  
  #if BUILDFLAG(IS_ANDROID)
 +#include "base/functional/bind.h"
- #include "chrome/browser/ui/android/extensions/extension_developer_private_bridge.h"
++#include "chrome/browser/ui/android/extensions/extension_developer_private_bridge.h"
+ #include "chrome/browser/ui/android/extensions/extension_site_settings_android.h"
  #include "chrome/common/extensions/api/developer_private.h"
  #include "extensions/browser/extension_function.h"
-@@ -158,6 +160,41 @@ const char kCannotUpdateChildAccountProfileSettingsError[] =
+@@ -164,6 +167,41 @@ const char kCannotUpdateChildAccountProfileSettingsError[] =
  
  ui::FileInfo* g_drop_file_for_testing = nullptr;
  
@@ -116,13 +117,19 @@ index 0d04fd2870d3c..19669a39f5028 100644
  std::string ReadFileToString(const base::FilePath& path) {
    std::string data;
    // This call can fail, but it doesn't matter for our purposes. If it fails,
-@@ -546,17 +583,63 @@ void DeveloperPrivateLoadCRXFunction::FileSelectionCanceled() {
- 
+@@ -553,25 +591,62 @@ void DeveloperPrivateLoadCRXFunction::FileSelectionCanceled() {
  void DeveloperPrivateLoadCRXFunction::StartFileLoad(
      const base::FilePath file_path) {
--  scoped_refptr<CrxInstaller> installer(
--      CrxInstaller::CreateSilent(browser_context()));
-+#if BUILDFLAG(IS_ANDROID)
+ #if BUILDFLAG(IS_ANDROID)
+-  // SelectFileDialog returns a content URI so on Android we need to further
+-  // resolve it to a virtual document path
+-  // std::optional<base::FilePath> vp =
+-  //     base::ResolveToVirtualDocumentPath(file_path);
+-  // if (!vp) {
+-  //   OnLoadComplete(nullptr, file_path, u"Failed to resolve (removed?)");
+-  //   return;
+-  // }
+-  // file_path = *vp;
 +  // `file_path` is a content:// URI that CrxInstaller cannot open, so install
 +  // from a copy in app-private storage. Copying blocks, so it cannot run here.
 +  base::ThreadPool::PostTaskAndReplyWithResult(
@@ -133,12 +140,7 @@ index 0d04fd2870d3c..19669a39f5028 100644
 +  StartCrxInstall(file_path, /*scratch_dir=*/base::FilePath());
 +#endif  // BUILDFLAG(IS_ANDROID)
 +}
- 
--  installer->InstallCrx(file_path);
--  // installer->set_be_noisy_on_failure(!fail_quietly_);
--  // installer->set_completion_callback(base::BindOnce(
--  //     &DeveloperPrivateLoadCRXFunction::OnLoadComplete, this));
--  // installer->Load(file_path);
++
 +#if BUILDFLAG(IS_ANDROID)
 +void DeveloperPrivateLoadCRXFunction::OnCrxCopied(
 +    std::optional<base::FilePath> crx_path) {
@@ -148,7 +150,13 @@ index 0d04fd2870d3c..19669a39f5028 100644
 +  }
 +  StartCrxInstall(*crx_path, crx_path->DirName());
 +}
-+#endif  // BUILDFLAG(IS_ANDROID)
+ #endif  // BUILDFLAG(IS_ANDROID)
+-  scoped_refptr<UnpackedInstaller> installer(
+-      UnpackedInstaller::Create(browser_context()));
+-  installer->set_be_noisy_on_failure(!fail_quietly_);
+-  // installer->set_completion_callback(base::BindOnce(
+-  //     &DeveloperPrivateLoadUnpackedFunction::OnLoadComplete, this));
+-  // installer->Load(file_path);
  
 -  // retry_guid_ = DeveloperPrivateAPI::Get(browser_context())
 -  //                   ->AddUnpackedPath(GetSenderWebContents(), file_path);
@@ -190,18 +198,18 @@ index 0d04fd2870d3c..19669a39f5028 100644
  
  void DeveloperPrivateLoadCRXFunction::OnLoadComplete(
 diff --git a/chrome/browser/extensions/api/developer_private/developer_private_functions.h b/chrome/browser/extensions/api/developer_private/developer_private_functions.h
-index 2c55da87f88b1..e3c86fa757256 100644
+index 5623d4bd867b2..f340acdb3ba71 100644
 --- a/chrome/browser/extensions/api/developer_private/developer_private_functions.h
 +++ b/chrome/browser/extensions/api/developer_private/developer_private_functions.h
-@@ -17,6 +17,7 @@
+@@ -16,6 +16,7 @@
  #include "extensions/browser/extension_creator.h"
  #include "extensions/browser/extension_function.h"
  #include "extensions/browser/extension_registry_observer.h"
 +#include "extensions/browser/install/crx_install_error.h"
  #include "extensions/browser/load_error_reporter.h"
+ #include "extensions/browser/webstore_install_result.h"
  #include "extensions/buildflags/buildflags.h"
- #include "extensions/common/extension.h"
-@@ -845,6 +846,22 @@ class DeveloperPrivateLoadCRXFunction
+@@ -853,6 +854,22 @@ class DeveloperPrivateLoadCRXFunction
    // Starts loading the given `file_path`.
    void StartFileLoad(const base::FilePath file_path);
  

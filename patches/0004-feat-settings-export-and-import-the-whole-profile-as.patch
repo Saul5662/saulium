@@ -1,7 +1,7 @@
-From 9a983542fa2028823d8c4db0d12193d92398e52f Mon Sep 17 00:00:00 2001
+From ad5d9cc6c9692ad657f242b9c6be4b521f9b6d91 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:51:21 +0100
-Subject: [PATCH 07/12] feat(settings): export and import the whole profile as
+Subject: [PATCH 04/19] feat(settings): export and import the whole profile as
  a zip
 
 Google sync is unavailable to third-party Chromium builds, so there was no way
@@ -36,10 +36,10 @@ Co-Authored-By: Claude <noreply@anthropic.com>
  create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
 
 diff --git a/chrome/android/chrome_java_resources.gni b/chrome/android/chrome_java_resources.gni
-index 78a5b1ede9d16..e9d7d462d58e0 100644
+index e4aec7d7d846f..d859184164cd7 100644
 --- a/chrome/android/chrome_java_resources.gni
 +++ b/chrome/android/chrome_java_resources.gni
-@@ -642,6 +642,7 @@ chrome_java_resources = [
+@@ -665,6 +665,7 @@ chrome_java_resources = [
    "java/res/xml/clear_browsing_data_preferences.xml",
    "java/res/xml/contextual_search_preferences.xml",
    "java/res/xml/developer_preferences.xml",
@@ -48,31 +48,31 @@ index 78a5b1ede9d16..e9d7d462d58e0 100644
    "java/res/xml/google_services_preferences.xml",
    "java/res/xml/homepage_preferences.xml",
 diff --git a/chrome/android/chrome_java_sources.gni b/chrome/android/chrome_java_sources.gni
-index a65edb45fa979..79c956068c648 100644
+index d93b36d8005a3..20ec4770aff2f 100644
 --- a/chrome/android/chrome_java_sources.gni
 +++ b/chrome/android/chrome_java_sources.gni
-@@ -1026,6 +1026,7 @@ chrome_java_sources = [
-   "java/src/org/chromium/chrome/browser/services/gcm/GCMBackgroundServiceImpl.java",
+@@ -1085,6 +1085,7 @@ chrome_java_sources = [
    "java/src/org/chromium/chrome/browser/services/gcm/GCMNativeBackgroundTask.java",
    "java/src/org/chromium/chrome/browser/services/gcm/GcmUma.java",
+   "java/src/org/chromium/chrome/browser/settings/DetailedPaneSearchController.java",
 +  "java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java",
    "java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
+   "java/src/org/chromium/chrome/browser/settings/SettingsContainmentHelper.java",
  
-   # LINT.IfChange(MainSettingsBuildRule)
 diff --git a/chrome/android/java/res/xml/main_preferences.xml b/chrome/android/java/res/xml/main_preferences.xml
-index ec198633b253e..2eb35649b5a0c 100644
+index 17f7871f0f539..0eb66db5c889f 100644
 --- a/chrome/android/java/res/xml/main_preferences.xml
 +++ b/chrome/android/java/res/xml/main_preferences.xml
-@@ -146,6 +146,11 @@ found in the LICENSE file.
+@@ -115,6 +115,11 @@ found in the LICENSE file.
          android:key="downloads"
-         android:order="28"
+         android:order="29"
          android:title="@string/menu_downloads"/>
 +    <Preference
 +        android:fragment="org.chromium.chrome.browser.settings.ProfileBackupSettings"
 +        android:key="profile_backup"
 +        android:order="28"
 +        android:title="Back up profile"/>
-     <Preference
+     <org.chromium.components.browser_ui.settings.ChromeBasePreference
          android:fragment="org.chromium.chrome.browser.tracing.settings.DeveloperSettings"
          android:key="developer"
 diff --git a/chrome/android/java/res/xml/profile_backup_preferences.xml b/chrome/android/java/res/xml/profile_backup_preferences.xml

@@ -1,0 +1,169 @@
+From d47d48cbaaca84eac3a2100002f8365e5a9eae4a Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 14:56:14 +0000
+Subject: [PATCH 18/19] feat(theme): black surfaces in dark mode for OLED
+ panels
+
+An OLED panel draws no power for a black pixel, and Chromium's dark theme
+sits at #131314, which is dark grey. This makes the surface black, so the
+areas that are large and stay on screen all day (the page background, the
+toolbar, the tab switcher) cost nothing to display.
+
+It has to be done twice, because the colour arrives by two routes. Below
+Android 12 the surface roles come from the baseline palette in ui/android,
+so that is where the first change is. From Android 12 the browser calls
+DynamicColors, which replaces those roles with Material You's own near-black
+greys and discards the palette; a theme overlay applied after that call, and
+forced, is what survives. Activities that opt out of dynamic colours never
+reach the overlay and take their black from the palette instead.
+
+The container roles above the surface stay separated rather than going black
+with it. They cover little of the screen and are short-lived, so blacking
+them saves almost nothing, and they are what gives a dialog, a menu or a
+bottom sheet a visible edge against the page behind it. Their steps are
+tighter than Google's, so the result still reads as black rather than grey.
+
+Dark mode only; the daylight overlay is empty. Compiles; the appearance
+itself has not been checked on a device yet.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ chrome/android/chrome_java_resources.gni      |  1 +
+ .../android/java/res/values-night/styles.xml  | 38 +++++++++++++++++++
+ chrome/android/java/res/values/styles.xml     |  5 +++
+ .../browser/ChromeBaseAppCompatActivity.java  |  8 ++++
+ ui/android/java/res/values/color_palette.xml  | 23 ++++++++---
+ 5 files changed, 69 insertions(+), 6 deletions(-)
+ create mode 100644 chrome/android/java/res/values-night/styles.xml
+
+diff --git a/chrome/android/chrome_java_resources.gni b/chrome/android/chrome_java_resources.gni
+index 4d371e5385cd2..bc3506d9bd9db 100644
+--- a/chrome/android/chrome_java_resources.gni
++++ b/chrome/android/chrome_java_resources.gni
+@@ -637,6 +637,7 @@ chrome_java_resources = [
+   "java/res/values-ldrtl/drawables.xml",
+   "java/res/values-night/colors.xml",
+   "java/res/values-night/drawables.xml",
++  "java/res/values-night/styles.xml",
+   "java/res/values-sw600dp-v30/styles.xml",
+   "java/res/values-sw600dp/dimens.xml",
+   "java/res/values-sw600dp/styles.xml",
+diff --git a/chrome/android/java/res/values-night/styles.xml b/chrome/android/java/res/values-night/styles.xml
+new file mode 100644
+index 0000000000000..e9cfc11fd3df3
+--- /dev/null
++++ b/chrome/android/java/res/values-night/styles.xml
+@@ -0,0 +1,38 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++Copyright 2026 The Chromium Authors
++Use of this source code is governed by a BSD-style license that can be
++found in the LICENSE file.
++-->
++
++<resources>
++    <!-- Black surfaces for OLED panels.
++         The palette in ui/android color_palette.xml only decides these colors
++         when the system has no dynamic palette to give. From Android 12 the
++         browser calls DynamicColors, which replaces the surface roles with
++         Material You's near-black greys, so the palette alone leaves the
++         background at roughly #131314. This overlay is applied after that call
++         and forced, so it wins in both cases.
++
++         `colorSurface` is the one that matters: it is what the
++         `default_bg_color` macro resolves to, and so it paints the page
++         background, the toolbar and the tab switcher, the areas that are
++         large and stay on screen, which is where an OLED panel saves power.
++
++         The containers above it stay separated rather than going black too.
++         They are small and short-lived, so they save almost nothing, and they
++         are what gives a dialog, a menu or a bottom sheet a visible edge
++         against the page behind it. The steps are tighter than Google's so the
++         result still reads as black rather than dark grey. -->
++    <style name="ThemeOverlay.Saulium.Amoled" parent="">
++        <item name="android:colorBackground">#000000</item>
++        <item name="colorSurface">#000000</item>
++        <item name="colorSurfaceDim">#000000</item>
++        <item name="colorSurfaceContainerLowest">#000000</item>
++        <item name="colorSurfaceContainerLow">#0A0A0B</item>
++        <item name="colorSurfaceContainer">#121212</item>
++        <item name="colorSurfaceContainerHigh">#1C1D1F</item>
++        <item name="colorSurfaceContainerHighest">#26282A</item>
++        <item name="colorSurfaceBright">#2E3032</item>
++    </style>
++</resources>
+diff --git a/chrome/android/java/res/values/styles.xml b/chrome/android/java/res/values/styles.xml
+index e0ee877e2ec2e..34f8171975140 100644
+--- a/chrome/android/java/res/values/styles.xml
++++ b/chrome/android/java/res/values/styles.xml
+@@ -6,6 +6,11 @@ found in the LICENSE file.
+ -->
+ 
+ <resources xmlns:tools="http://schemas.android.com/tools">
++    <!-- Black surfaces for OLED panels, applied on top of whatever the system
++         theme produced. Empty here: in daylight there is nothing to make black.
++         The values-night copy carries the actual colors. -->
++    <style name="ThemeOverlay.Saulium.Amoled" parent="" />
++
+     <!-- TODO(huayinz): Move themes to another xml file. -->
+     <!-- Application themes -->
+     <style name="LauncherTheme" parent="Theme.BrowserUI.NoDisplay" />
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/ChromeBaseAppCompatActivity.java b/chrome/android/java/src/org/chromium/chrome/browser/ChromeBaseAppCompatActivity.java
+index 1cc6c425d0959..3e8078eeac2c3 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/ChromeBaseAppCompatActivity.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/ChromeBaseAppCompatActivity.java
+@@ -596,6 +596,14 @@ public class ChromeBaseAppCompatActivity extends AppCompatActivity
+             if (!maybeApplyCustomizedColors()) {
+                 DynamicColors.applyToActivityIfAvailable(this);
+             }
++
++            // Black out the surfaces for OLED panels, after the calls above and
++            // forced, because both of them rewrite the surface roles: whichever
++            // ran has just set the background to Material You's near-black grey.
++            // In daylight this overlay is empty. An activity that opts out of
++            // dynamic colors never reaches here and takes its black from the
++            // palette in ui/android instead.
++            applySingleThemeOverlay(R.style.ThemeOverlay_Saulium_Amoled);
+         }
+ 
+         // TODO(https://crbug.com/392634251): Explore setting elegantTextHeight to 'true' on older
+diff --git a/ui/android/java/res/values/color_palette.xml b/ui/android/java/res/values/color_palette.xml
+index 24896316cdf62..cf0517c8b8396 100644
+--- a/ui/android/java/res/values/color_palette.xml
++++ b/ui/android/java/res/values/color_palette.xml
+@@ -101,18 +101,29 @@ found in the LICENSE file.
+     <!-- GM3 Baseline colors. See https://crbug.com/1410537. -->
+     <color name="gm3_baseline_surface_tint_light">#6991D6</color>
+     <color name="gm3_baseline_surface_tint_dark">#D1E1FF</color>
++    <!-- The dark surfaces are black rather than Google's near-black #131314.
++         An OLED panel spends no power on a black pixel, and this is a phone
++         browser, so the largest, longest-lived areas (the page background,
++         the toolbar, the tab switcher) are the ones worth making true black.
++
++         Only `surface` itself is #000000. The container steps above it stay
++         separated, because they are what makes a dialog, a bottom sheet or a
++         menu read as sitting above the page; flattening those to black too
++         would save almost no power (they cover little of the screen and are
++         short-lived) and would cost the edge that shows where a surface ends.
++         The steps are tighter than Google's so the result still reads black. -->
+     <color name="gm3_baseline_surface_container_light">#F0F4F9</color>
+-    <color name="gm3_baseline_surface_container_dark">#1E1F20</color>
++    <color name="gm3_baseline_surface_container_dark">#121212</color>
+     <color name="gm3_baseline_surface_light">#FFFFFF</color>
+-    <color name="gm3_baseline_surface_dark">#131314</color>
++    <color name="gm3_baseline_surface_dark">#000000</color>
+     <color name="gm3_baseline_surface_container_low_light">#F8FAFD</color>
+-    <color name="gm3_baseline_surface_container_low_dark">#1B1B1B</color>
++    <color name="gm3_baseline_surface_container_low_dark">#0A0A0B</color>
+     <color name="gm3_baseline_surface_container_high_light">#E9EEF6</color>
+-    <color name="gm3_baseline_surface_container_high_dark">#282A2C</color>
++    <color name="gm3_baseline_surface_container_high_dark">#1C1D1F</color>
+     <color name="gm3_baseline_surface_container_highest_light">#DDE3EA</color>
+-    <color name="gm3_baseline_surface_container_highest_dark">#333537</color>
++    <color name="gm3_baseline_surface_container_highest_dark">#26282A</color>
+     <color name="gm3_baseline_surface_bright_light">@color/gm3_baseline_surface_light</color>
+-    <color name="gm3_baseline_surface_bright_dark">#37393B</color>
++    <color name="gm3_baseline_surface_bright_dark">#2E3032</color>
+     <color name="gm3_baseline_surface_dim_light">#D3DBE5</color>
+     <color name="gm3_baseline_surface_dim_dark">@color/gm3_baseline_surface_dark</color>
+ 

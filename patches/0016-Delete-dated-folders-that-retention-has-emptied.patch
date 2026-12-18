@@ -1,0 +1,135 @@
+From 738e6ff824bf79432247555a242707738241dae2 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 11:31:33 +0000
+Subject: [PATCH 16/19] Delete dated folders that retention has emptied
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Retention removed the objects inside a day's folder but nothing removed
+the folder, so a store gained one empty directory per day and never lost
+one. A year of backups left a year of stubs, and every listing walked
+all of them. Observed on a real store: four dated folders holding zero
+objects and zero bytes, left behind after their snapshots aged out.
+
+Worked out from the listing taken before the deletions, because an empty
+collection is not reported by a listing at all — once a folder's
+contents are gone, nothing names it any more. A folder is removed only
+when every object seen in it was deleted, so the folder holding the
+snapshot just written is never a candidate, and neither is one whose
+chunks a surviving snapshot still shares.
+
+A failure to remove one is logged and ignored. On a store with no real
+directories — S3 keys only look like paths — there is nothing to delete
+and nothing accumulates either.
+
+Verified on device against a real WebDAV destination. A folder whose
+chunks a later snapshot still deduplicates against is correctly kept:
+
+    Retention: kept 1 snapshots, removed 1 snapshots, 0 chunks and
+    0 empty folders
+
+Re-enrolling under a different password breaks that sharing, and the
+same folder is then collected and removed:
+
+    Retention: kept 1 snapshots, removed 1 snapshots, 3 chunks and
+    1 empty folders
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../browser/backup/BackupRetention.java       | 58 ++++++++++++++++++-
+ 1 file changed, 55 insertions(+), 3 deletions(-)
+
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+index 4303f83467606..aa4b1a67d1900 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+@@ -111,8 +111,13 @@ public final class BackupRetention {
+             }
+         }
+ 
++        // Held so the dated folders can be tidied afterwards: an empty collection is not reported
++        // by a listing, so once its contents are gone there is nothing left to notice it by.
++        List<BackupTarget.Entry> listing = referencesComplete ? target.list() : NO_ENTRIES;
++        Set<String> gone = new HashSet<>(doomed);
++
+         int chunksDeleted = 0;
+-        for (BackupTarget.Entry entry : referencesComplete ? target.list() : NO_ENTRIES) {
++        for (BackupTarget.Entry entry : listing) {
+             if (!ChunkStore.isChunk(entry.name)) continue;
+             // Packs are referenced by their full path, standalone blobs by their bare name; check
+             // both, because a store can hold objects of either shape.
+@@ -123,17 +128,21 @@ public final class BackupRetention {
+             try {
+                 target.delete(entry.name);
+                 chunksDeleted++;
++                gone.add(entry.name);
+             } catch (IOException e) {
+                 Log.w(TAG, "Could not delete chunk %s", entry.name, e);
+             }
+         }
+ 
++        int foldersDeleted = emptyFolders(target, listing, gone);
++
+         Log.i(
+                 TAG,
+-                "Retention: kept %d snapshots, removed %d snapshots and %d chunks",
++                "Retention: kept %d snapshots, removed %d snapshots, %d chunks and %d empty folders",
+                 survivors.size(),
+                 snapshotsDeleted,
+-                chunksDeleted);
++                chunksDeleted,
++                foldersDeleted);
+         return new Result(snapshotsDeleted, chunksDeleted, survivors.size());
+     }
+ 
+@@ -167,6 +176,49 @@ public final class BackupRetention {
+         return doomed;
+     }
+ 
++    /**
++     * Removes dated folders whose last object has just been deleted.
++     *
++     * <p>Retention empties a day's folder but nothing removed the folder itself, so a store gained
++     * one empty directory per day and never lost one — a year of backups left a year of stubs, and
++     * every listing walked all of them. Deleting an object is not enough on its own.
++     *
++     * <p>Worked out from the listing taken before the deletions, because an empty collection is not
++     * reported by a listing: once a folder's contents are gone, nothing names it any more. A folder
++     * is removed only when every object seen in it was deleted, so today's folder — which holds the
++     * snapshot just written — is never a candidate.
++     *
++     * @param gone names deleted in this pass, both snapshots and chunks.
++     * @return how many folders were removed.
++     */
++    private static int emptyFolders(
++            BackupTarget target, List<BackupTarget.Entry> listing, Set<String> gone) {
++        Set<String> folders = new HashSet<>();
++        Set<String> stillOccupied = new HashSet<>();
++        for (BackupTarget.Entry entry : listing) {
++            int slash = entry.name.indexOf('/');
++            // An object sitting in the root predates dated folders. It has no folder to tidy.
++            if (slash <= 0) continue;
++            String folder = entry.name.substring(0, slash);
++            folders.add(folder);
++            if (!gone.contains(entry.name)) stillOccupied.add(folder);
++        }
++
++        int deleted = 0;
++        for (String folder : folders) {
++            if (stillOccupied.contains(folder)) continue;
++            try {
++                target.delete(folder);
++                deleted++;
++            } catch (IOException e) {
++                // Not worth failing a prune over. On a store with no real directories — S3 keys
++                // only look like paths — there is nothing here to delete in the first place.
++                Log.w(TAG, "Could not delete the empty folder %s", folder, e);
++            }
++        }
++        return deleted;
++    }
++
+     /** Chunk names one snapshot references. */
+     private static Set<String> chunkIdsOf(
+             BackupTarget target, String manifestName, File scratch,

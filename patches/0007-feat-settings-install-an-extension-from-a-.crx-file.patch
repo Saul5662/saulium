@@ -1,7 +1,7 @@
-From 4b2859ab3794f2261096362d53793c3539ea854a Mon Sep 17 00:00:00 2001
+From dd28b99c8614f13cd0ff6fcad917360e83e4223e Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 26 Jul 2026 00:36:35 +0100
-Subject: [PATCH 12/12] feat(settings): install an extension from a .crx file
+Subject: [PATCH 07/19] feat(settings): install an extension from a .crx file
 
 The web store is not available to this build, and the only other way in is the
 "load .crx" button on chrome://extensions, which appears after turning on
@@ -37,21 +37,20 @@ Co-Authored-By: Claude <noreply@anthropic.com>
  .../res/xml/install_extension_preferences.xml |  27 ++++
  .../android/java/res/xml/main_preferences.xml |   5 +
  .../settings/InstallExtensionSettings.java    |  97 ++++++++++++++
- chrome/browser/ui/BUILD.gn                    |   1 +
- chrome/browser/ui/android/extensions/BUILD.gn |   2 +
+ chrome/browser/ui/android/extensions/BUILD.gn |   3 +
  .../extension_install_from_file_bridge.cc     | 125 ++++++++++++++++++
  .../ExtensionInstallFromFileBridge.java       |  40 ++++++
- 9 files changed, 299 insertions(+)
+ 8 files changed, 299 insertions(+)
  create mode 100644 chrome/android/java/res/xml/install_extension_preferences.xml
  create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java
  create mode 100644 chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
  create mode 100644 chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java
 
 diff --git a/chrome/android/chrome_java_resources.gni b/chrome/android/chrome_java_resources.gni
-index e9d7d462d58e0..d0c3d83141e20 100644
+index d859184164cd7..6af6ac482021c 100644
 --- a/chrome/android/chrome_java_resources.gni
 +++ b/chrome/android/chrome_java_resources.gni
-@@ -642,6 +642,7 @@ chrome_java_resources = [
+@@ -665,6 +665,7 @@ chrome_java_resources = [
    "java/res/xml/clear_browsing_data_preferences.xml",
    "java/res/xml/contextual_search_preferences.xml",
    "java/res/xml/developer_preferences.xml",
@@ -60,17 +59,17 @@ index e9d7d462d58e0..d0c3d83141e20 100644
    "java/res/xml/do_not_track_preferences.xml",
    "java/res/xml/google_services_preferences.xml",
 diff --git a/chrome/android/chrome_java_sources.gni b/chrome/android/chrome_java_sources.gni
-index 79c956068c648..2d8b0b2d9e2d1 100644
+index 20ec4770aff2f..f0b119731b386 100644
 --- a/chrome/android/chrome_java_sources.gni
 +++ b/chrome/android/chrome_java_sources.gni
-@@ -1026,6 +1026,7 @@ chrome_java_sources = [
-   "java/src/org/chromium/chrome/browser/services/gcm/GCMBackgroundServiceImpl.java",
+@@ -1085,6 +1085,7 @@ chrome_java_sources = [
    "java/src/org/chromium/chrome/browser/services/gcm/GCMNativeBackgroundTask.java",
    "java/src/org/chromium/chrome/browser/services/gcm/GcmUma.java",
+   "java/src/org/chromium/chrome/browser/settings/DetailedPaneSearchController.java",
 +  "java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java",
    "java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java",
    "java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
- 
+   "java/src/org/chromium/chrome/browser/settings/SettingsContainmentHelper.java",
 diff --git a/chrome/android/java/res/xml/install_extension_preferences.xml b/chrome/android/java/res/xml/install_extension_preferences.xml
 new file mode 100644
 index 0000000000000..a57221757ff9b
@@ -105,12 +104,12 @@ index 0000000000000..a57221757ff9b
 +
 +</PreferenceScreen>
 diff --git a/chrome/android/java/res/xml/main_preferences.xml b/chrome/android/java/res/xml/main_preferences.xml
-index 2eb35649b5a0c..b9c725f1c6a87 100644
+index 0eb66db5c889f..9cd59ec75acb1 100644
 --- a/chrome/android/java/res/xml/main_preferences.xml
 +++ b/chrome/android/java/res/xml/main_preferences.xml
-@@ -146,6 +146,11 @@ found in the LICENSE file.
+@@ -115,6 +115,11 @@ found in the LICENSE file.
          android:key="downloads"
-         android:order="28"
+         android:order="29"
          android:title="@string/menu_downloads"/>
 +    <Preference
 +        android:fragment="org.chromium.chrome.browser.settings.InstallExtensionSettings"
@@ -223,23 +222,19 @@ index 0000000000000..253723f0e63fc
 +                .show();
 +    }
 +}
-diff --git a/chrome/browser/ui/BUILD.gn b/chrome/browser/ui/BUILD.gn
-index 8f6de690e98be..e913a9306e739 100644
---- a/chrome/browser/ui/BUILD.gn
-+++ b/chrome/browser/ui/BUILD.gn
-@@ -1052,6 +1052,7 @@ static_library("ui") {
-         "android/extensions/extension_developer_private_bridge.h",
-         "android/extensions/extension_install_dialog_view_android.cc",
-         "android/extensions/extension_install_dialog_view_android.h",
-+        "android/extensions/extension_install_from_file_bridge.cc",
-         "android/extensions/extension_keybinding_registry_android.cc",
-         "android/extensions/extension_keybinding_registry_android.h",
-         "android/extensions/extension_util_bridge.cc",
 diff --git a/chrome/browser/ui/android/extensions/BUILD.gn b/chrome/browser/ui/android/extensions/BUILD.gn
-index 8e8f38c1a8314..0c02abdab6dcf 100644
+index 2944d5a778983..c315e01d59a04 100644
 --- a/chrome/browser/ui/android/extensions/BUILD.gn
 +++ b/chrome/browser/ui/android/extensions/BUILD.gn
-@@ -48,6 +48,7 @@ android_library("java") {
+@@ -35,6 +35,7 @@ if (enable_extensions_core) {
+       "extension_developer_private_bridge.h",
+       "extension_install_dialog_view_android.cc",
+       "extension_install_dialog_view_android.h",
++      "extension_install_from_file_bridge.cc",
+       "extension_keybinding_registry_android.cc",
+       "extension_keybinding_registry_android.h",
+       "extension_site_settings_android.cc",
+@@ -127,6 +128,7 @@ android_library("java") {
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionActionsBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionDeveloperPrivateBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallDialogBridge.java",
@@ -247,14 +242,14 @@ index 8e8f38c1a8314..0c02abdab6dcf 100644
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionUiBackendImpl.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionUtilBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuBridge.java",
-@@ -75,6 +76,7 @@ if (enable_extensions_core) {
+@@ -155,6 +157,7 @@ if (enable_extensions_core) {
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionActionsBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionDeveloperPrivateBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallDialogBridge.java",
 +      "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionInstallFromFileBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionUtilBridge.java",
        "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuBridge.java",
-       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuTypes.java",
+       "java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuButtonState.java",
 diff --git a/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc b/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
 new file mode 100644
 index 0000000000000..bca9142ab17ec

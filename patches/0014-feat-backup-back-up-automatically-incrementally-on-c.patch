@@ -1,0 +1,3907 @@
+From e7b4572aeab65cc73195fe3d0a6c46af896514e9 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 16 Aug 2026 21:52:48 +0100
+Subject: [PATCH 14/19] feat(backup): back up automatically, incrementally, on
+ close
+
+Backups so far have been a manual export: the user remembers, or there is no
+backup. This adds the unattended half, and the storage model that makes it
+affordable to run often.
+
+Automatic backups on close. A one-off job is scheduled when the last activity
+stops, rather than doing the work in onDestroy, because the browser process is
+killed too readily for teardown to be reliable and a backup that only sometimes
+happens is worse than none - it gets trusted anyway.
+
+The blocker was key material. An unattended backup has nobody to prompt for the
+recovery password, so without one it could only carry the device-bound public
+key wrap, leaving it unreadable if the handset were lost, which is precisely the
+case it exists for. BackupKeyVault therefore stores the PBKDF2 output - not the
+password - sealed by a Keystore AES key that requires no authentication. That is
+a real reduction in security and the settings screen says so before enrolling:
+anything running as this browser on an unlocked phone can unseal it. Manual
+exports are unaffected and keep nothing behind.
+
+Deduplicated storage. A full export of a real profile is 439 MB, and 385 MB of
+that is IndexedDB blobs written once and never touched again, with LevelDB SSTs
+immutable by design. A snapshot is now an encrypted manifest plus content
+addressed chunks, and only contents the destination lacks are uploaded. Measured
+on device: the first snapshot pushed 238 chunks, the second pushed 4.
+
+Chunk encryption is deterministic so that dedup works against a remote the
+device holds no index of. Each chunk's key is derived from its content, so every
+distinct content has a distinct key and a fixed nonce is safe. Object names are
+HMACs rather than bare hashes, so the server cannot confirm a guessed file by
+looking for its hash.
+
+Retention keeps one snapshot per day for 30 days, never dropping the newest
+whatever its age. Chunks are collected by reference, never by age - they are
+shared, so age-based deletion would gut older snapshots that still name them. If
+any surviving manifest cannot be read, snapshots are still pruned but nothing is
+collected, because an incomplete reference set deletes data that is still in use.
+
+Restore refuses loudly when a chunk is missing rather than producing a partial
+profile, and re-checks each chunk's hash after decrypting, which catches a store
+returning the wrong object under the right name.
+
+Constraints. The job requires charging unless the user grants unrestricted
+background access, because battery saver blocks a background app's network at
+the firewall and the upload cannot connect at all - JobScheduler will not treat
+connectivity as satisfiable while that holds. Charging clears it without needing
+any permission. The deadline is deliberately not relied on to rescue a blocked
+job: an override deadline dispatches regardless of other constraints, so the job
+would fire into the block, fail and retry.
+
+Also here: progress reporting with real denominators for both the background
+upload and the in-app restore, and crash report export. The crash handler chains
+to the existing one rather than replacing it, since Chromium installs its own
+and displacing it would silently disable the reporting the browser already does.
+Nothing is ever uploaded automatically - a minidump is a slice of browser memory.
+
+One upstream fix was required: BackgroundTaskSchedulerExternalUma ends in an
+assert for unknown task ids and runs on every completed task, so an unlisted id
+crashes the browser in any build with java asserts enabled.
+
+Verified on device: 144 API conformance tests with 0 regressions, uBlock still
+blocking, six-site stability pass clean, snapshot restore round-tripped, and an
+unattended archive decrypted off-device with the password alone.
+
+Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+---
+ chrome/android/chrome_java_sources.gni        |  13 +
+ chrome/android/java/AndroidManifest.xml       |  10 +
+ .../xml/backup_destination_preferences.xml    |   5 +
+ .../xml/profile_backup_preferences.xml        |  15 +
+ .../browser/ChromeActivitySessionTracker.java |  11 +
+ .../ChromeBackgroundTaskFactory.java          |   3 +
+ .../chrome/browser/backup/BackupCrypto.java   | 129 ++++-
+ .../chrome/browser/backup/BackupKeyVault.java | 223 ++++++++
+ .../chrome/browser/backup/BackupManifest.java | 161 ++++++
+ .../browser/backup/BackupNotification.java    | 161 ++++++
+ .../chrome/browser/backup/BackupPipeline.java |  27 +-
+ .../chrome/browser/backup/BackupPrefs.java    |  81 +++
+ .../chrome/browser/backup/BackupProgress.java |  47 ++
+ .../browser/backup/BackupRetention.java       | 212 +++++++
+ .../browser/backup/BackupScheduler.java       | 139 +++++
+ .../chrome/browser/backup/BackupTargets.java  |  84 +++
+ .../chrome/browser/backup/ChunkStore.java     | 203 +++++++
+ .../chrome/browser/backup/CrashReports.java   | 201 +++++++
+ .../browser/backup/IncrementalBackup.java     | 370 +++++++++++++
+ .../chrome/browser/backup/ProfileArchive.java |  42 ++
+ .../browser/backup/ProfileBackupTask.java     | 205 +++++++
+ .../settings/BackupDestinationSettings.java   | 320 ++++++++---
+ .../settings/BackupPasswordDialog.java        | 113 ++++
+ .../settings/ProfileBackupSettings.java       | 519 +++++++++++++-----
+ .../BackgroundTaskSchedulerExternalUma.java   |   5 +
+ .../background_task_scheduler/task_ids.h      |   4 +
+ 26 files changed, 3056 insertions(+), 247 deletions(-)
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/CrashReports.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/settings/BackupPasswordDialog.java
+
+diff --git a/chrome/android/chrome_java_sources.gni b/chrome/android/chrome_java_sources.gni
+index 5241b3368c43d..ef3ffbeeab480 100644
+--- a/chrome/android/chrome_java_sources.gni
++++ b/chrome/android/chrome_java_sources.gni
+@@ -245,6 +245,18 @@ chrome_java_sources = [
+   "java/src/org/chromium/chrome/browser/background_task_scheduler/ProxyNativeTask.java",
+   "java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java",
+   "java/src/org/chromium/chrome/browser/backup/BackupCrypto.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupManifest.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupNotification.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupRetention.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupProgress.java",
++  "java/src/org/chromium/chrome/browser/backup/ChunkStore.java",
++  "java/src/org/chromium/chrome/browser/backup/CrashReports.java",
++  "java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupPrefs.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupScheduler.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupTargets.java",
++  "java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java",
+   "java/src/org/chromium/chrome/browser/backup/BackupPipeline.java",
+   "java/src/org/chromium/chrome/browser/backup/BackupTarget.java",
+   "java/src/org/chromium/chrome/browser/backup/WebDavTarget.java",
+@@ -1097,6 +1109,7 @@ chrome_java_sources = [
+   "java/src/org/chromium/chrome/browser/settings/DetailedPaneSearchController.java",
+   "java/src/org/chromium/chrome/browser/settings/InstallExtensionSettings.java",
+   "java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java",
++  "java/src/org/chromium/chrome/browser/settings/BackupPasswordDialog.java",
+   "java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java",
+   "java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
+   "java/src/org/chromium/chrome/browser/settings/SettingsContainmentHelper.java",
+diff --git a/chrome/android/java/AndroidManifest.xml b/chrome/android/java/AndroidManifest.xml
+index 6b86cc11595f2..12c588e7cf816 100644
+--- a/chrome/android/java/AndroidManifest.xml
++++ b/chrome/android/java/AndroidManifest.xml
+@@ -68,6 +68,16 @@ by a child template that "extends" this file.
+     <!--  Needed for allowing downloaded APKs to be installed. -->
+     <uses-permission-sdk-23 android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+ 
++    <!--
++      Saulium: lets the backup settings offer to lift background restrictions.
++      Under battery saver the system blocks a background app's network at the
++      firewall, so a scheduled backup upload cannot connect at all; being on the
++      power-save allowlist is what clears it. Declaring the permission only makes
++      the request dialog available - the user still has to accept it, and the
++      feature works without it by waiting for a charger.
++    -->
++    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
++
+     <uses-permission android:name="android.permission.CAMERA" />
+     <uses-permission android:name="android.permission.CAPTURE_KEYBOARD" />
+     <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
+diff --git a/chrome/android/java/res_backup/xml/backup_destination_preferences.xml b/chrome/android/java/res_backup/xml/backup_destination_preferences.xml
+index d891a26334976..5806843faa040 100644
+--- a/chrome/android/java/res_backup/xml/backup_destination_preferences.xml
++++ b/chrome/android/java/res_backup/xml/backup_destination_preferences.xml
+@@ -84,6 +84,11 @@ found in the LICENSE file.
+             android:title="Allow mobile data"
+             android:summary="Off by default, so backups wait for Wi-Fi. A full backup can be hundreds of megabytes." />
+ 
++        <Preference
++            android:key="backup_unrestricted"
++            android:title="Back up without waiting for a charger"
++            android:summary="Checking…" />
++
+     </PreferenceCategory>
+ 
+     <PreferenceCategory android:title="Check">
+diff --git a/chrome/android/java/res_backup/xml/profile_backup_preferences.xml b/chrome/android/java/res_backup/xml/profile_backup_preferences.xml
+index f66fedb73105b..e614f08805212 100644
+--- a/chrome/android/java/res_backup/xml/profile_backup_preferences.xml
++++ b/chrome/android/java/res_backup/xml/profile_backup_preferences.xml
+@@ -20,6 +20,11 @@ found in the LICENSE file.
+         android:title="Import profile"
+         android:summary="Replace everything in this browser with the contents of a previously exported .zip file." />
+ 
++    <Preference
++        android:key="restore_from_destination"
++        android:title="Restore from destination"
++        android:summary="Fetch a backup from the server you configured, instead of a file on this device." />
++
+     <Preference
+         android:fragment="org.chromium.chrome.browser.settings.BackupDestinationSettings"
+         android:key="backup_destination"
+@@ -45,4 +50,14 @@ found in the LICENSE file.
+         app:allowDividerAbove="true"
+         app:allowDividerBelow="false" />
+ 
++
++    <PreferenceCategory android:title="Diagnostics">
++
++        <Preference
++            android:key="export_crash_report"
++            android:title="Export crash report"
++            android:summary="Save recent crash data to a file you choose. Nothing is ever sent automatically." />
++
++    </PreferenceCategory>
++
+ </PreferenceScreen>
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java b/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java
+index b317d0ad4d9c6..9542a85a16e47 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/ChromeActivitySessionTracker.java
+@@ -21,6 +21,8 @@ import org.chromium.build.annotations.MonotonicNonNull;
+ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.build.annotations.Nullable;
+ import org.chromium.chrome.browser.accessibility.settings.DeviceAccessibilitySettingsHandlerFactory;
++import org.chromium.chrome.browser.backup.BackupScheduler;
++import org.chromium.chrome.browser.backup.CrashReports;
+ import org.chromium.chrome.browser.browsing_data.BrowsingDataBridge;
+ import org.chromium.chrome.browser.browsing_data.BrowsingDataType;
+ import org.chromium.chrome.browser.browsing_data.TimePeriod;
+@@ -118,6 +120,10 @@ public class ChromeActivitySessionTracker {
+ 
+         mVariationsSession.initializeWithNative();
+         ApplicationStatus.registerApplicationStateListener(createApplicationStateListener());
++
++        // Record uncaught Java exceptions so they can be exported later. Chains to whatever handler
++        // is already installed rather than replacing it, so existing crash reporting is unaffected.
++        CrashReports.installJavaCrashHandler();
+     }
+ 
+     /**
+@@ -211,6 +217,11 @@ public class ChromeActivitySessionTracker {
+         IntentHandler.clearPendingIncognitoUrl();
+         DefaultBrowserInfo.resetDefaultInfoTask();
+ 
++        // Queue an encrypted profile backup, if one is configured. This only schedules a job; the
++        // work happens later, under system constraints. It is placed after the profile data flush
++        // above so the archive sees what was just written rather than a stale copy.
++        BackupScheduler.onForegroundSessionEnd();
++
+         for (Profile profile : mStartupProfileTasksCompleted.getTrackedProfiles()) {
+             Tracker tracker = TrackerFactory.getTrackerForProfile(profile);
+             tracker.notifyEvent(EventConstants.FOREGROUND_SESSION_DESTROYED);
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeBackgroundTaskFactory.java b/chrome/android/java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeBackgroundTaskFactory.java
+index 288071cd334d4..5e55868116812 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeBackgroundTaskFactory.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeBackgroundTaskFactory.java
+@@ -13,6 +13,7 @@ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.chrome.browser.auxiliary_search.AuxiliarySearchBackgroundTask;
+ import org.chromium.chrome.browser.background_sync.BackgroundSyncBackgroundTask;
+ import org.chromium.chrome.browser.background_sync.PeriodicBackgroundSyncChromeWakeUpTask;
++import org.chromium.chrome.browser.backup.ProfileBackupTask;
+ import org.chromium.chrome.browser.download.service.DownloadBackgroundTask;
+ import org.chromium.chrome.browser.notifications.NotificationTriggerBackgroundTask;
+ import org.chromium.chrome.browser.notifications.scheduler.NotificationSchedulerTask;
+@@ -91,6 +92,8 @@ public class ChromeBackgroundTaskFactory implements BackgroundTaskFactory {
+                 return new AuxiliarySearchBackgroundTask();
+             case TaskIds.CHROME_SIGNALS_REPORTING_JOB_ID:
+                 return new SignalsReportingBackgroundTask();
++            case TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID:
++                return new ProfileBackupTask();
+             // End of Java tasks. All native tasks should be listed here.
+             case TaskIds.QUERY_TILE_JOB_ID:
+             case TaskIds.FEEDV2_REFRESH_JOB_ID:
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+index ccb82dae40c88..c7819c8dc9744 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+@@ -110,6 +110,63 @@ public final class BackupCrypto {
+         }
+     }
+ 
++    /**
++     * A password already stretched into a key-encryption key, together with the salt and iteration
++     * count that produced it.
++     *
++     * <p>Carrying the three together is what lets a backup be written without the password itself
++     * being present: the header records the salt and count, so {@link #decryptWithPassword} on any
++     * device re-derives the same KEK from the typed password. Separating them would produce an
++     * archive nothing could open.
++     *
++     * @see BackupKeyVault
++     */
++    public static final class PasswordKey {
++        final byte[] kek;
++        final byte[] salt;
++        final int iterations;
++
++        public PasswordKey(byte[] kek, byte[] salt, int iterations) {
++            // The header has a fixed-width salt field, so a salt of the wrong length would write
++            // an archive whose remaining fields are all misread. Fail at construction instead.
++            if (salt.length != SALT_LENGTH) {
++                throw new IllegalArgumentException("Salt must be " + SALT_LENGTH + " bytes");
++            }
++            if (kek.length != DATA_KEY_LENGTH) {
++                throw new IllegalArgumentException("Key must be " + DATA_KEY_LENGTH + " bytes");
++            }
++            this.kek = kek;
++            this.salt = salt;
++            this.iterations = iterations;
++        }
++
++        /** Wipes the key material. Call once the archive has been written. */
++        public void clear() {
++            java.util.Arrays.fill(kek, (byte) 0);
++        }
++    }
++
++    /**
++     * Stretches {@code password} against a fresh random salt.
++     *
++     * <p>Blocking, and deliberately slow — see {@link #PBKDF2_ITERATIONS}. Never call on the UI
++     * thread.
++     */
++    public static PasswordKey deriveKeyFromPassword(char[] password)
++            throws BackupCryptoException {
++        if (password.length == 0) {
++            throw new BackupCryptoException("A recovery password is required.", null);
++        }
++        byte[] salt = new byte[SALT_LENGTH];
++        new SecureRandom().nextBytes(salt);
++        try {
++            SecretKey kek = deriveKey(password, salt, PBKDF2_ITERATIONS);
++            return new PasswordKey(kek.getEncoded(), salt, PBKDF2_ITERATIONS);
++        } catch (GeneralSecurityException e) {
++            throw new BackupCryptoException("Could not derive a key from the password.", e);
++        }
++    }
++
+     // ---------------------------------------------------------------- key pair
+ 
+     /**
+@@ -236,28 +293,44 @@ public final class BackupCrypto {
+     public static void encrypt(
+             File source, OutputStream dest, char[] password, @Nullable PublicKey publicKey)
+             throws BackupCryptoException {
+-        if (password.length == 0) {
+-            throw new BackupCryptoException("A recovery password is required.", null);
++        PasswordKey key = deriveKeyFromPassword(password);
++        try {
++            encrypt(source, dest, key, publicKey);
++        } finally {
++            key.clear();
+         }
++    }
++
++    /**
++     * Encrypts {@code source} into {@code dest} using an already-stretched password key.
++     *
++     * <p>This is the entry point the unattended on-close job uses: it holds a {@link PasswordKey}
++     * recovered from {@link BackupKeyVault} but never the password, and the archive it writes is
++     * nonetheless openable anywhere with that password. Behaviour is otherwise identical to {@link
++     * #encrypt(File, OutputStream, char[], PublicKey)}.
++     *
++     * <p>Blocking; never call on the UI thread. The caller owns {@code key} and should clear it.
++     */
++    public static void encrypt(
++            File source, OutputStream dest, PasswordKey key, @Nullable PublicKey publicKey)
++            throws BackupCryptoException {
+         try (FileInputStream in = new FileInputStream(source);
+                 DataOutputStream out = new DataOutputStream(new BufferedOutputStream(dest))) {
+             SecureRandom random = new SecureRandom();
+             byte[] dataKey = new byte[DATA_KEY_LENGTH];
+             random.nextBytes(dataKey);
+-            byte[] salt = new byte[SALT_LENGTH];
+-            random.nextBytes(salt);
+             byte[] noncePrefix = new byte[NONCE_PREFIX_LENGTH];
+             random.nextBytes(noncePrefix);
+ 
+-            byte[] passwordWrapped = wrapWithPassword(dataKey, password, salt);
++            byte[] passwordWrapped = wrapWithAes(dataKey, new SecretKeySpec(key.kek, "AES"));
+             byte[] keyWrapped = publicKey == null ? new byte[0] : wrapWithPublicKey(dataKey, publicKey);
+ 
+             out.write(MAGIC);
+             out.writeInt(FORMAT_VERSION);
+             out.writeInt(CHUNK_SIZE);
+             out.write(noncePrefix);
+-            out.writeInt(PBKDF2_ITERATIONS);
+-            out.write(salt);
++            out.writeInt(key.iterations);
++            out.write(key.salt);
+             out.writeInt(passwordWrapped.length);
+             out.write(passwordWrapped);
+             out.writeInt(keyWrapped.length);
+@@ -314,6 +387,36 @@ public final class BackupCrypto {
+         }
+     }
+ 
++    /**
++     * Decrypts using an already-stretched password key rather than a typed password.
++     *
++     * <p>For unattended work that has to read its own archives back — retention, which must know
++     * which chunks a surviving snapshot still references, and has nobody to prompt.
++     *
++     * <p>Only works on an archive written under the same enrolment: the key encrypts nothing by
++     * itself, it is the output of PBKDF2 over a specific salt and iteration count, so a file whose
++     * header names different ones needs the password itself. That case is reported rather than
++     * guessed at, because the alternative — treating "cannot read" as "references nothing" — would
++     * collect chunks that snapshot still needs.
++     */
++    public static void decryptWithStoredKey(InputStream source, File dest, PasswordKey key)
++            throws BackupCryptoException {
++        try (DataInputStream in = new DataInputStream(new BufferedInputStream(source));
++                FileOutputStream out = new FileOutputStream(dest)) {
++            Header header = readHeader(in);
++            if (header.iterations != key.iterations
++                    || !java.util.Arrays.equals(header.salt, key.salt)) {
++                throw new BackupCryptoException(
++                        "This archive was written under a different password enrolment.", null);
++            }
++            byte[] dataKey = unwrapWithAes(header.passwordWrapped, new SecretKeySpec(key.kek, "AES"));
++            readChunks(in, out, dataKey, header.noncePrefix);
++            java.util.Arrays.fill(dataKey, (byte) 0);
++        } catch (IOException | GeneralSecurityException e) {
++            throw new BackupCryptoException("Could not decrypt the archive.", e);
++        }
++    }
++
+     /**
+      * Decrypts using a Cipher already authorised by {@code BiometricPrompt}.
+      *
+@@ -409,14 +512,20 @@ public final class BackupCrypto {
+         }
+     }
+ 
+-    private static byte[] wrapWithPassword(byte[] dataKey, char[] password, byte[] salt)
++    /**
++     * Seals {@code plaintext} under {@code kek} as {@code nonce || ciphertext}.
++     *
++     * <p>The nonce is chosen here, which is fine for an ordinary JCE key. A key held in
++     * AndroidKeyStore refuses a caller-supplied IV outright, so {@link BackupKeyVault} generates
++     * its own sealing rather than calling this.
++     */
++    private static byte[] wrapWithAes(byte[] plaintext, SecretKey kek)
+             throws GeneralSecurityException {
+-        SecretKey kek = deriveKey(password, salt, PBKDF2_ITERATIONS);
+         Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+         byte[] nonce = new byte[NONCE_LENGTH];
+         new SecureRandom().nextBytes(nonce);
+         cipher.init(Cipher.ENCRYPT_MODE, kek, new GCMParameterSpec(GCM_TAG_BITS, nonce));
+-        byte[] sealed = cipher.doFinal(dataKey);
++        byte[] sealed = cipher.doFinal(plaintext);
+         byte[] out = new byte[nonce.length + sealed.length];
+         System.arraycopy(nonce, 0, out, 0, nonce.length);
+         System.arraycopy(sealed, 0, out, nonce.length, sealed.length);
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java
+new file mode 100644
+index 0000000000000..e81d3a0a22369
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupKeyVault.java
+@@ -0,0 +1,223 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import android.security.keystore.KeyGenParameterSpec;
++import android.security.keystore.KeyProperties;
++import android.util.Base64;
++
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++import org.chromium.chrome.browser.backup.BackupCrypto.PasswordKey;
++
++import java.io.IOException;
++import java.security.GeneralSecurityException;
++import java.security.KeyStore;
++import java.security.ProviderException;
++
++import javax.crypto.Cipher;
++import javax.crypto.KeyGenerator;
++import javax.crypto.SecretKey;
++import javax.crypto.spec.GCMParameterSpec;
++
++/**
++ * Holds the stretched recovery password so backups can be written when nobody is present.
++ *
++ * <h2>Why this exists, and what it costs</h2>
++ *
++ * <p>A backup written on app close has nobody to prompt for a password. Without one it could only
++ * carry the device-bound public-key wrap, which makes it unreadable if the handset is lost — the
++ * exact case an automatic backup exists for. So automatic backups need password material available
++ * unattended.
++ *
++ * <p>What is stored is the PBKDF2 output, not the password: the salt and iteration count are kept
++ * alongside it, so the archives written from it are opened on any other device by typing the
++ * password as usual. The password itself is never written to disk and cannot be recovered from
++ * here.
++ *
++ * <p>That is a real reduction in security and is not dressed up as anything else. The stretched key
++ * is sealed with an AndroidKeyStore AES key that requires no user authentication — it has to, or the
++ * unattended job could not use it — so code running as this app on an unlocked device can unseal it
++ * and decrypt every automatic backup. It is hardware-bound and cannot be copied off the phone, and
++ * an attacker holding only an uploaded archive still faces the password. Enrolment is therefore
++ * explicit opt-in, and the settings screen states this trade before asking.
++ *
++ * <p>Manual exports never consult this class; they use the password typed at the time.
++ *
++ * <p>One consequence of stretching once and reusing: every automatic archive carries the same salt,
++ * so a single PBKDF2 grind would open all of them rather than one. That costs nothing real — they
++ * share a password, so cracking it opens them all anyway — and each archive still gets its own
++ * random data key and its own nonce, so no key or nonce is ever reused across two files.
++ */
++@NullMarked
++public final class BackupKeyVault {
++    private static final String TAG = "BackupKeyVault";
++
++    private static final String KEYSTORE = "AndroidKeyStore";
++
++    /** Keystore entry sealing the stretched password. Separate from the archive key pair. */
++    private static final String KEY_ALIAS = "saulium_backup_vault_v1";
++
++    private static final String PREF_BLOB = "saulium_backup_vault_blob";
++    private static final String PREF_SALT = "saulium_backup_vault_salt";
++    private static final String PREF_ITERATIONS = "saulium_backup_vault_iterations";
++
++    private static final int GCM_TAG_BITS = 128;
++
++    private BackupKeyVault() {}
++
++    /** True when an automatic backup could produce a recoverable archive right now. */
++    public static boolean isEnrolled() {
++        return BackupPrefs.stringOrNull(PREF_BLOB) != null
++                && BackupPrefs.stringOrNull(PREF_SALT) != null;
++    }
++
++    /**
++     * Stretches {@code password} and seals the result for unattended use.
++     *
++     * <p>Blocking — PBKDF2 is deliberately slow. Never call on the UI thread. Replaces any previous
++     * enrolment; archives already written under the old one stay readable, since each carries its
++     * own salt.
++     */
++    public static void enroll(char[] password)
++            throws BackupCrypto.BackupCryptoException, GeneralSecurityException, IOException {
++        PasswordKey key = BackupCrypto.deriveKeyFromPassword(password);
++        try {
++            SecretKey sealingKey = ensureSealingKey();
++            byte[] sealed = seal(key.kek, sealingKey);
++            BackupPrefs.get()
++                    .edit()
++                    .putString(PREF_BLOB, Base64.encodeToString(sealed, Base64.NO_WRAP))
++                    .putString(PREF_SALT, Base64.encodeToString(key.salt, Base64.NO_WRAP))
++                    .putInt(PREF_ITERATIONS, key.iterations)
++                    .apply();
++        } finally {
++            key.clear();
++        }
++    }
++
++    /**
++     * Returns the stretched password for an unattended backup, or null when none is stored or the
++     * Keystore key has gone.
++     *
++     * <p>Blocking; never call on the UI thread. The caller owns the result and must clear it.
++     */
++    public static @Nullable PasswordKey load() {
++        String blob = BackupPrefs.stringOrNull(PREF_BLOB);
++        String salt = BackupPrefs.stringOrNull(PREF_SALT);
++        int iterations = BackupPrefs.get().getInt(PREF_ITERATIONS, 0);
++        if (blob == null || salt == null || iterations <= 0) return null;
++
++        try {
++            KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++            keyStore.load(null);
++            SecretKey sealingKey = (SecretKey) keyStore.getKey(KEY_ALIAS, null);
++            if (sealingKey == null) {
++                // The entry is gone — a device restore, or the user clearing app data on a path
++                // that spared shared preferences. Nothing here can be recovered; say so rather
++                // than writing archives that cannot be opened.
++                Log.w(TAG, "Vault key missing; automatic backups cannot be made recoverable.");
++                return null;
++            }
++            byte[] kek = open(Base64.decode(blob, Base64.NO_WRAP), sealingKey);
++            return new PasswordKey(kek, Base64.decode(salt, Base64.NO_WRAP), iterations);
++        } catch (GeneralSecurityException | IOException | IllegalArgumentException e) {
++            Log.w(TAG, "Could not open the backup vault", e);
++            return null;
++        }
++    }
++
++    /** Forgets the stored key material and the Keystore entry behind it. */
++    public static void clear() {
++        BackupPrefs.get()
++                .edit()
++                .remove(PREF_BLOB)
++                .remove(PREF_SALT)
++                .remove(PREF_ITERATIONS)
++                .apply();
++        try {
++            KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++            keyStore.load(null);
++            if (keyStore.containsAlias(KEY_ALIAS)) keyStore.deleteEntry(KEY_ALIAS);
++        } catch (GeneralSecurityException | IOException e) {
++            Log.w(TAG, "Could not remove the vault key", e);
++        }
++    }
++
++    // ------------------------------------------------------------------ sealing
++
++    private static SecretKey ensureSealingKey() throws GeneralSecurityException, IOException {
++        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++        keyStore.load(null);
++        SecretKey existing = (SecretKey) keyStore.getKey(KEY_ALIAS, null);
++        if (existing != null) return existing;
++
++        // StrongBox first, then the TEE. Note the catch takes ProviderException as well:
++        // Keystore reports unsupported parameters through it, and it extends RuntimeException, so
++        // catching only GeneralSecurityException would skip the fallback entirely — the same trap
++        // that once left backups without a device key.
++        Exception lastFailure = null;
++        for (boolean strongBox : new boolean[] {true, false}) {
++            try {
++                return generateSealingKey(strongBox);
++            } catch (GeneralSecurityException | ProviderException e) {
++                lastFailure = e;
++            }
++        }
++        throw new GeneralSecurityException("No usable Keystore AES key for the vault", lastFailure);
++    }
++
++    private static SecretKey generateSealingKey(boolean strongBox)
++            throws GeneralSecurityException {
++        KeyGenParameterSpec.Builder builder =
++                new KeyGenParameterSpec.Builder(
++                                KEY_ALIAS,
++                                KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
++                        .setKeySize(256)
++                        .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
++                        .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
++                        // No authentication requirement, by necessity: the whole point is a key
++                        // usable while the user is absent. This is the cost documented above.
++                        .setUserAuthenticationRequired(false);
++        if (strongBox) builder.setIsStrongBoxBacked(true);
++
++        KeyGenerator generator = KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, KEYSTORE);
++        generator.init(builder.build());
++        return generator.generateKey();
++    }
++
++    /**
++     * Seals as {@code ivLength || iv || ciphertext}.
++     *
++     * <p>The IV comes from the Keystore rather than from us: a Keystore key created with the
++     * default {@code setRandomizedEncryptionRequired(true)} rejects a caller-supplied IV, so it
++     * must be read back off the Cipher and stored.
++     */
++    private static byte[] seal(byte[] plaintext, SecretKey key) throws GeneralSecurityException {
++        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++        cipher.init(Cipher.ENCRYPT_MODE, key);
++        byte[] iv = cipher.getIV();
++        byte[] sealed = cipher.doFinal(plaintext);
++        byte[] out = new byte[1 + iv.length + sealed.length];
++        out[0] = (byte) iv.length;
++        System.arraycopy(iv, 0, out, 1, iv.length);
++        System.arraycopy(sealed, 0, out, 1 + iv.length, sealed.length);
++        return out;
++    }
++
++    private static byte[] open(byte[] stored, SecretKey key) throws GeneralSecurityException {
++        if (stored.length < 2) throw new GeneralSecurityException("Vault blob is truncated");
++        int ivLength = stored[0] & 0xFF;
++        if (ivLength == 0 || stored.length <= 1 + ivLength) {
++            throw new GeneralSecurityException("Vault blob is malformed");
++        }
++        byte[] iv = java.util.Arrays.copyOfRange(stored, 1, 1 + ivLength);
++        byte[] sealed = java.util.Arrays.copyOfRange(stored, 1 + ivLength, stored.length);
++        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++        cipher.init(Cipher.DECRYPT_MODE, key, new GCMParameterSpec(GCM_TAG_BITS, iv));
++        return cipher.doFinal(sealed);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java
+new file mode 100644
+index 0000000000000..d3047ebfd5806
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupManifest.java
+@@ -0,0 +1,161 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.build.annotations.NullMarked;
++
++import java.io.DataInputStream;
++import java.io.DataOutputStream;
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.FileOutputStream;
++import java.io.IOException;
++import java.util.ArrayList;
++import java.util.List;
++
++/**
++ * What one snapshot contains: a list of files and the content each holds.
++ *
++ * <p>A snapshot is a manifest plus the chunks it names. The manifest is the only part that is
++ * rewritten every time; chunks are shared between snapshots, which is what makes a routine backup
++ * small. Measured on a real profile, 385 MB of it is IndexedDB blobs written once and never
++ * mutated, and LevelDB SSTs are immutable by design, so a second snapshot re-uploads almost
++ * nothing.
++ *
++ * <p>Entries carry size and modification time as well as the hash. Neither is trusted for
++ * correctness — the hash decides what a file contains — but together they let a re-scan skip
++ * re-reading a file whose metadata has not moved.
++ *
++ * <p>Layout, all big-endian, repeated {@code count} times after the header:
++ *
++ * <pre>
++ *   bytes  magic "SLMF"
++ *   int    format version
++ *   int    entry count
++ *   ---
++ *   int    path length
++ *   bytes  path, UTF-8, relative to the data root, '/' separated
++ *   long   file size
++ *   long   modified time, millis since the epoch
++ *   bytes  content hash, 32 bytes of SHA-256
++ * </pre>
++ */
++@NullMarked
++public final class BackupManifest {
++    private static final byte[] MAGIC = {'S', 'L', 'M', 'F'};
++    private static final int FORMAT_VERSION = 1;
++
++    /** SHA-256. */
++    public static final int HASH_LENGTH = 32;
++
++    /** Guards against a corrupt length being turned into an enormous allocation. */
++    private static final int MAX_PATH_LENGTH = 4096;
++
++    private static final int MAX_ENTRIES = 5_000_000;
++
++    /** One file in a snapshot. */
++    public static class Entry {
++        public final String path;
++        public final long size;
++        public final long modifiedMillis;
++        public final byte[] hash;
++
++        public Entry(String path, long size, long modifiedMillis, byte[] hash) {
++            this.path = path;
++            this.size = size;
++            this.modifiedMillis = modifiedMillis;
++            this.hash = hash;
++        }
++    }
++
++    private final List<Entry> mEntries = new ArrayList<>();
++
++    public void add(Entry entry) {
++        mEntries.add(entry);
++    }
++
++    public List<Entry> entries() {
++        return mEntries;
++    }
++
++    public int size() {
++        return mEntries.size();
++    }
++
++    /** Total bytes the snapshot represents, whether or not they need uploading. */
++    public long totalBytes() {
++        long total = 0;
++        for (Entry entry : mEntries) total += entry.size;
++        return total;
++    }
++
++    public void writeTo(File dest) throws IOException {
++        try (DataOutputStream out =
++                new DataOutputStream(
++                        new java.io.BufferedOutputStream(new FileOutputStream(dest)))) {
++            writeTo(out);
++        }
++    }
++
++    /** Writes into an open stream, so a caller can put its own header in front. */
++    public void writeTo(DataOutputStream out) throws IOException {
++        {
++            out.write(MAGIC);
++            out.writeInt(FORMAT_VERSION);
++            out.writeInt(mEntries.size());
++            for (Entry entry : mEntries) {
++                byte[] path = entry.path.getBytes("UTF-8");
++                out.writeInt(path.length);
++                out.write(path);
++                out.writeLong(entry.size);
++                out.writeLong(entry.modifiedMillis);
++                out.write(entry.hash);
++            }
++        }
++    }
++
++    public static BackupManifest readFrom(File source) throws IOException {
++        try (DataInputStream in =
++                new DataInputStream(new java.io.BufferedInputStream(new FileInputStream(source)))) {
++            return readFrom(in);
++        }
++    }
++
++    /** Reads from an open stream positioned at the manifest's magic. */
++    public static BackupManifest readFrom(DataInputStream in) throws IOException {
++        {
++            byte[] magic = new byte[MAGIC.length];
++            in.readFully(magic);
++            if (!java.util.Arrays.equals(magic, MAGIC)) {
++                throw new IOException("Not a backup manifest.");
++            }
++            int version = in.readInt();
++            if (version != FORMAT_VERSION) {
++                throw new IOException("Manifest was written by a newer version of the browser.");
++            }
++            int count = in.readInt();
++            if (count < 0 || count > MAX_ENTRIES) {
++                throw new IOException("Manifest is corrupt: entry count " + count);
++            }
++
++            BackupManifest manifest = new BackupManifest();
++            for (int i = 0; i < count; i++) {
++                int pathLength = in.readInt();
++                if (pathLength <= 0 || pathLength > MAX_PATH_LENGTH) {
++                    throw new IOException("Manifest is corrupt: path length " + pathLength);
++                }
++                byte[] path = new byte[pathLength];
++                in.readFully(path);
++                long size = in.readLong();
++                long modified = in.readLong();
++                if (size < 0) throw new IOException("Manifest is corrupt: negative size");
++                byte[] hash = new byte[HASH_LENGTH];
++                in.readFully(hash);
++                manifest.add(new Entry(new String(path, "UTF-8"), size, modified, hash));
++            }
++            return manifest;
++        }
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java
+new file mode 100644
+index 0000000000000..239c96f71fc77
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupNotification.java
+@@ -0,0 +1,161 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import android.app.Notification;
++import android.app.NotificationChannel;
++import android.app.NotificationManager;
++import android.content.Context;
++import android.os.Build;
++
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++
++/**
++ * Shows how a backup running in the background is getting on.
++ *
++ * <p>Every stage reports a real denominator — file count from the scan, byte counts from the
++ * manifest and from what dedup left to send — so the bar means something. Nothing here invents a
++ * percentage; a stage with an unknown total is shown as indeterminate instead.
++ *
++ * <p>Updates are rate limited. Hashing a profile calls back once per file, thousands of times, and
++ * posting a notification per call would cost more than the hashing.
++ */
++@NullMarked
++public class BackupNotification implements BackupProgress {
++    private static final String TAG = "BackupNotification";
++
++    private static final String CHANNEL_ID = "saulium_backup";
++    private static final int NOTIFICATION_ID = 0x5A17;
++
++    /** Minimum gap between posts. Below roughly this, the shade coalesces updates anyway. */
++    private static final long MIN_INTERVAL_MS = 400;
++
++    /** Minimum change in percent worth a repost, so a long stage does not spam identical bars. */
++    private static final int MIN_PERCENT_STEP = 2;
++
++    private final Context mContext;
++    private final NotificationManager mManager;
++    private final String mTitle;
++
++    private String mStage = "";
++    private int mStageIndex;
++    private int mStageCount;
++    private long mLastPostMs;
++    private int mLastPercent = -1;
++    private boolean mFailed;
++
++    public BackupNotification(Context context, String title) {
++        mContext = context;
++        mTitle = title;
++        mManager = context.getSystemService(NotificationManager.class);
++        ensureChannel();
++    }
++
++    private void ensureChannel() {
++        if (mManager == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
++        NotificationChannel channel =
++                new NotificationChannel(
++                        CHANNEL_ID,
++                        "Profile backups",
++                        // Low: this is a progress report for work the user already asked for, not
++                        // something to interrupt them with.
++                        NotificationManager.IMPORTANCE_LOW);
++        channel.setDescription("Progress while a profile backup is uploaded or restored.");
++        channel.setShowBadge(false);
++        mManager.createNotificationChannel(channel);
++    }
++
++    @Override
++    public void stage(String label, int index, int count) {
++        mStage = label;
++        mStageIndex = index;
++        mStageCount = count;
++        mLastPercent = -1;
++        mLastPostMs = 0; // A new stage is always worth showing immediately.
++        post(0, 0);
++    }
++
++    @Override
++    public void progress(long done, long total) {
++        int percent = total > 0 ? (int) Math.min(100, (done * 100) / total) : 0;
++        long now = android.os.SystemClock.elapsedRealtime();
++        if (mLastPercent >= 0
++                && percent - mLastPercent < MIN_PERCENT_STEP
++                && now - mLastPostMs < MIN_INTERVAL_MS) {
++            return;
++        }
++        mLastPercent = percent;
++        mLastPostMs = now;
++        post(done, total);
++    }
++
++    /** Replaces the progress notification with a final one-line result. */
++    public void finish(String message) {
++        if (mManager == null) return;
++        try {
++            Notification notification =
++                    baseBuilder()
++                            .setContentTitle(mTitle)
++                            .setContentText(message)
++                            .setOngoing(false)
++                            .setAutoCancel(true)
++                            .build();
++            mManager.notify(NOTIFICATION_ID, notification);
++        } catch (RuntimeException e) {
++            Log.w(TAG, "Could not post the final notification", e);
++        }
++    }
++
++    /** Removes the notification entirely, for a run nobody needs told about. */
++    public void dismiss() {
++        if (mManager == null) return;
++        try {
++            mManager.cancel(NOTIFICATION_ID);
++        } catch (RuntimeException e) {
++            Log.w(TAG, "Could not dismiss the notification", e);
++        }
++    }
++
++    private void post(long done, long total) {
++        if (mManager == null || mFailed) return;
++        try {
++            String stageText =
++                    mStageCount > 0
++                            ? String.format(
++                                    java.util.Locale.US,
++                                    "%s (%d of %d)",
++                                    mStage,
++                                    mStageIndex + 1,
++                                    mStageCount)
++                            : mStage;
++            Notification.Builder builder =
++                    baseBuilder().setContentTitle(mTitle).setContentText(stageText).setOngoing(true);
++            if (total > 0) {
++                builder.setProgress(100, (int) Math.min(100, (done * 100) / total), false);
++            } else {
++                // Genuinely unknown, so say so rather than showing a bar that means nothing.
++                builder.setProgress(0, 0, true);
++            }
++            mManager.notify(NOTIFICATION_ID, builder.build());
++        } catch (RuntimeException e) {
++            // Posting can fail if notifications are denied. Progress is a courtesy; the backup
++            // itself must not be affected, so give up quietly rather than retry every callback.
++            Log.w(TAG, "Could not post progress; continuing without it", e);
++            mFailed = true;
++        }
++    }
++
++    @SuppressWarnings("deprecation") // The no-channel constructor is correct below O.
++    private Notification.Builder baseBuilder() {
++        Notification.Builder builder =
++                Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
++                        ? new Notification.Builder(mContext, CHANNEL_ID)
++                        : new Notification.Builder(mContext);
++        return builder.setSmallIcon(android.R.drawable.stat_sys_upload)
++                .setOnlyAlertOnce(true)
++                .setShowWhen(false);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java
+index 593f921a3f2b7..7fb41134a86e2 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java
+@@ -62,6 +62,31 @@ public final class BackupPipeline {
+             @Nullable PublicKey publicKey,
+             boolean smallest)
+             throws IOException, BackupCrypto.BackupCryptoException {
++        BackupCrypto.PasswordKey key = BackupCrypto.deriveKeyFromPassword(password);
++        try {
++            return exportTo(dataRoot, scratchDir, dest, excludedOrigins, key, publicKey, smallest);
++        } finally {
++            key.clear();
++        }
++    }
++
++    /**
++     * Same as {@link #exportTo(File, File, OutputStream, Set, char[], PublicKey, boolean)}, driven
++     * by an already-stretched password key.
++     *
++     * <p>The unattended on-close job takes this path: it recovers a key from {@link BackupKeyVault}
++     * and never sees the password, yet the archive it writes opens on any device with that
++     * password. The caller owns {@code key} and should clear it.
++     */
++    public static Result exportTo(
++            File dataRoot,
++            File scratchDir,
++            OutputStream dest,
++            Set<String> excludedOrigins,
++            BackupCrypto.PasswordKey key,
++            @Nullable PublicKey publicKey,
++            boolean smallest)
++            throws IOException, BackupCrypto.BackupCryptoException {
+         File packed = new File(scratchDir, "backup.pack");
+         File compressed = new File(scratchDir, "backup.zst");
+         try {
+@@ -74,7 +99,7 @@ public final class BackupPipeline {
+             }
+             long bytes = compressed.length();
+ 
+-            BackupCrypto.encrypt(compressed, dest, password, publicKey);
++            BackupCrypto.encrypt(compressed, dest, key, publicKey);
+             return new Result(files, bytes);
+         } finally {
+             delete(packed);
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java
+new file mode 100644
+index 0000000000000..2497ff783e9f8
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPrefs.java
+@@ -0,0 +1,81 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import android.content.SharedPreferences;
++
++import org.chromium.base.ContextUtils;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++import java.util.Collections;
++import java.util.HashSet;
++import java.util.Set;
++
++/**
++ * Every shared preference the backup feature reads or writes, in one place.
++ *
++ * <p>The settings screens and the unattended upload job all consult these, and the two disagreeing
++ * would mean a switch that silently does nothing. Keys are spelled once here rather than repeated
++ * as literals at each site.
++ *
++ * <p>The destination keys are the ones the preference framework itself writes, so their names are
++ * fixed by the XML and must not be renamed without migrating existing installs.
++ */
++@NullMarked
++public final class BackupPrefs {
++    // Destination, written directly by backup_destination_preferences.xml.
++    public static final String TARGET_TYPE = "backup_target_type";
++    public static final String URL = "backup_url";
++    public static final String USERNAME = "backup_username";
++    public static final String PASSWORD = "backup_password";
++    public static final String BUCKET = "backup_bucket";
++    public static final String REGION = "backup_region";
++
++    /** Host key pinned on the first SFTP connection, checked on every later one. */
++    public static final String SFTP_HOST_KEY = "backup_sftp_host_key";
++
++    // When to upload, written by backup_destination_preferences.xml.
++    public static final String ON_CLOSE = "backup_on_close";
++    public static final String ALLOW_METERED = "backup_allow_metered";
++
++    /** IndexedDB origins the user chose to leave out. Empty means everything is included. */
++    public static final String EXCLUDED_ORIGINS = "saulium_backup_excluded_origins";
++
++    /** When set, restoring on this device needs the password as well as a fingerprint. */
++    public static final String REQUIRE_BOTH = "saulium_backup_require_both";
++
++    // Destination type values, matching @array/backup_target_values.
++    public static final String TYPE_NONE = "none";
++    public static final String TYPE_WEBDAV = "webdav";
++    public static final String TYPE_S3 = "s3";
++    public static final String TYPE_SFTP = "sftp";
++
++    private BackupPrefs() {}
++
++    public static SharedPreferences get() {
++        return ContextUtils.getAppSharedPreferences();
++    }
++
++    /** Returns the stored string, or {@code fallback} when unset or blank. */
++    public static String string(String key, String fallback) {
++        String value = get().getString(key, null);
++        return value == null || value.isEmpty() ? fallback : value;
++    }
++
++    public static @Nullable String stringOrNull(String key) {
++        String value = get().getString(key, null);
++        return value == null || value.isEmpty() ? null : value;
++    }
++
++    public static boolean bool(String key) {
++        return get().getBoolean(key, false);
++    }
++
++    /** IndexedDB origins to leave out of an archive. */
++    public static Set<String> excludedOrigins() {
++        return new HashSet<>(get().getStringSet(EXCLUDED_ORIGINS, Collections.emptySet()));
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java
+new file mode 100644
+index 0000000000000..9a47270a089ac
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupProgress.java
+@@ -0,0 +1,47 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.build.annotations.NullMarked;
++
++/**
++ * Reports how far a backup or restore has got.
++ *
++ * <p>Every stage here knows its own total before it starts — the file count from the scan, the
++ * byte count from the manifest, the upload size from what dedup left to send. So the bars are real
++ * percentages, not an animation that pretends. A stage that genuinely cannot know its size should
++ * report a total of zero and be rendered indeterminate rather than invent a denominator.
++ *
++ * <p>Called from the worker thread, often. Implementations must be cheap and must not block: rate
++ * limiting belongs in the implementation, not at the call sites.
++ */
++@NullMarked
++public interface BackupProgress {
++    /** Does nothing. For callers that want no reporting. */
++    BackupProgress NONE =
++            new BackupProgress() {
++                @Override
++                public void stage(String label, int index, int count) {}
++
++                @Override
++                public void progress(long done, long total) {}
++            };
++
++    /**
++     * Starts a new stage.
++     *
++     * @param label human-readable, e.g. "Uploading".
++     * @param index zero-based position of this stage.
++     * @param count how many stages this run has in total.
++     */
++    void stage(String label, int index, int count);
++
++    /**
++     * Progress within the current stage.
++     *
++     * @param total zero when the size is genuinely unknown; render indeterminate in that case.
++     */
++    void progress(long done, long total);
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+new file mode 100644
+index 0000000000000..07577cb162202
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupRetention.java
+@@ -0,0 +1,212 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++
++import java.io.DataInputStream;
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.IOException;
++import java.util.ArrayList;
++import java.util.HashSet;
++import java.util.List;
++import java.util.Set;
++import java.util.concurrent.TimeUnit;
++
++/**
++ * Keeps the destination from growing without limit.
++ *
++ * <p>Two rules. One snapshot per day is kept, because a dozen snapshots of an evening's browsing
++ * are not a dozen useful restore points; and snapshots older than the retention window are dropped.
++ * The most recent snapshot is never dropped whatever its age, so a phone left alone for two months
++ * still has something to restore from.
++ *
++ * <p>Chunks are then collected by reference, not by age. Chunks are shared — that sharing is the
++ * whole point of the store — so a chunk written for January's snapshot may be the only copy of a
++ * file that has not changed since. Deleting by age would quietly gut every older snapshot that
++ * still names it.
++ *
++ * <p>Everything here blocks. Never call it on the UI thread.
++ */
++@NullMarked
++public final class BackupRetention {
++    private static final String TAG = "BackupRetention";
++
++    /** How long snapshots are kept. */
++    public static final int DEFAULT_RETENTION_DAYS = 30;
++
++    private BackupRetention() {}
++
++    /** What a prune removed, for logging and for the settings screen. */
++    public static class Result {
++        public final int snapshotsDeleted;
++        public final int chunksDeleted;
++        public final int snapshotsKept;
++
++        Result(int snapshotsDeleted, int chunksDeleted, int snapshotsKept) {
++            this.snapshotsDeleted = snapshotsDeleted;
++            this.chunksDeleted = chunksDeleted;
++            this.snapshotsKept = snapshotsKept;
++        }
++    }
++
++    /**
++     * Applies both rules and collects whatever is then unreferenced.
++     *
++     * @param nowMillis current time, passed in so the caller owns the clock.
++     */
++    public static Result prune(
++            BackupTarget target,
++            File scratch,
++            BackupCrypto.PasswordKey passwordKey,
++            long nowMillis,
++            int retentionDays,
++            BackupProgress progress)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        final int stages = 3;
++        progress.stage("Reviewing snapshots", 0, stages);
++
++        List<String> snapshots = IncrementalBackup.listSnapshots(target);
++        if (snapshots.isEmpty()) return new Result(0, 0, 0);
++
++        List<String> doomed = selectForDeletion(snapshots, nowMillis, retentionDays);
++        List<String> survivors = new ArrayList<>(snapshots);
++        survivors.removeAll(doomed);
++
++        // Read every survivor before deleting anything. If one cannot be read, stop: the reference
++        // set would be incomplete, and collecting against an incomplete set deletes chunks that a
++        // snapshot still needs. A store that is merely too large is recoverable; one with holes in
++        // it is not.
++        progress.stage("Checking what is still referenced", 1, stages);
++        Set<String> referenced = new HashSet<>();
++        boolean referencesComplete = true;
++        int index = 0;
++        for (String name : survivors) {
++            try {
++                referenced.addAll(chunkIdsOf(target, name, scratch, passwordKey));
++            } catch (BackupCrypto.BackupCryptoException e) {
++                // Written under a different password enrolment, so its chunk names cannot be
++                // derived here. Snapshots may still be pruned by age, but nothing may be collected:
++                // an incomplete reference set would delete data this snapshot still needs.
++                Log.w(TAG, "Cannot read snapshot %s; skipping chunk collection", name, e);
++                referencesComplete = false;
++            }
++            progress.progress(++index, survivors.size());
++        }
++
++        progress.stage("Removing what is no longer needed", 2, stages);
++        int snapshotsDeleted = 0;
++        for (String name : doomed) {
++            try {
++                target.delete(name);
++                snapshotsDeleted++;
++            } catch (IOException e) {
++                // Leaving a snapshot behind is harmless; its chunks simply stay referenced. Do not
++                // let one failure abort the rest.
++                Log.w(TAG, "Could not delete snapshot %s", name, e);
++            }
++        }
++
++        int chunksDeleted = 0;
++        for (BackupTarget.Entry entry : referencesComplete ? target.list() : NO_ENTRIES) {
++            if (!entry.name.startsWith(ChunkStore.CHUNK_PREFIX)) continue;
++            if (referenced.contains(entry.name)) continue;
++            try {
++                target.delete(entry.name);
++                chunksDeleted++;
++            } catch (IOException e) {
++                Log.w(TAG, "Could not delete chunk %s", entry.name, e);
++            }
++        }
++
++        Log.i(
++                TAG,
++                "Retention: kept %d snapshots, removed %d snapshots and %d chunks",
++                survivors.size(),
++                snapshotsDeleted,
++                chunksDeleted);
++        return new Result(snapshotsDeleted, chunksDeleted, survivors.size());
++    }
++
++    /**
++     * Chooses what to drop: everything past the window, and all but the newest of any day.
++     *
++     * <p>{@code snapshots} arrives newest first. The newest overall is always kept.
++     */
++    static List<String> selectForDeletion(
++            List<String> snapshots, long nowMillis, int retentionDays) {
++        long cutoff = nowMillis - TimeUnit.DAYS.toMillis(retentionDays);
++        List<String> doomed = new ArrayList<>();
++        Set<Long> daysSeen = new HashSet<>();
++        boolean first = true;
++        for (String name : snapshots) {
++            long stamp = IncrementalBackup.timestampOf(name);
++            if (stamp < 0) continue; // Not one of ours; leave it alone.
++            if (first) {
++                // Always keep the most recent, however old. A phone that has been off for two
++                // months should still have something to restore.
++                first = false;
++                daysSeen.add(TimeUnit.MILLISECONDS.toDays(stamp));
++                continue;
++            }
++            if (stamp < cutoff) {
++                doomed.add(name);
++                continue;
++            }
++            if (!daysSeen.add(TimeUnit.MILLISECONDS.toDays(stamp))) doomed.add(name);
++        }
++        return doomed;
++    }
++
++    /** Chunk names one snapshot references. */
++    private static Set<String> chunkIdsOf(
++            BackupTarget target, String manifestName, File scratch,
++            BackupCrypto.PasswordKey passwordKey)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        File sealed = new File(scratch, "prune.enc");
++        File payload = new File(scratch, "prune.plain");
++        try {
++            target.download(manifestName, sealed);
++            try (java.io.InputStream in = new FileInputStream(sealed)) {
++                BackupCrypto.decryptWithStoredKey(in, payload, passwordKey);
++            }
++            try (DataInputStream in =
++                    new DataInputStream(
++                            new java.io.BufferedInputStream(new FileInputStream(payload)))) {
++                in.readInt(); // payload version
++                int keyLength = in.readInt();
++                byte[] storeKey = new byte[keyLength];
++                in.readFully(storeKey);
++                ChunkStore store = ChunkStore.fromStoreKey(storeKey);
++                java.util.Arrays.fill(storeKey, (byte) 0);
++                BackupManifest manifest = BackupManifest.readFrom(in);
++                Set<String> ids = new HashSet<>();
++                for (BackupManifest.Entry entry : manifest.entries()) {
++                    try {
++                        ids.add(store.idFor(entry.hash));
++                    } catch (java.security.GeneralSecurityException e) {
++                        throw new BackupCrypto.BackupCryptoException(
++                                "Could not derive a chunk name while pruning.", e);
++                    }
++                }
++                return ids;
++            }
++        } finally {
++            delete(sealed);
++            delete(payload);
++        }
++    }
++
++    /** Empty listing, used to skip collection when the reference set is known to be partial. */
++    private static final List<BackupTarget.Entry> NO_ENTRIES = new ArrayList<>();
++
++    private static void delete(File file) {
++        if (file.exists() && !file.delete()) {
++            Log.w(TAG, "Could not remove scratch file %s", file.getName());
++        }
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java
+new file mode 100644
+index 0000000000000..0ad7ac6a6905f
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupScheduler.java
+@@ -0,0 +1,139 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import android.content.Context;
++import android.os.PowerManager;
++
++import org.chromium.base.ContextUtils;
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.components.background_task_scheduler.BackgroundTaskSchedulerFactory;
++import org.chromium.components.background_task_scheduler.TaskIds;
++import org.chromium.components.background_task_scheduler.TaskInfo;
++
++import java.util.concurrent.TimeUnit;
++
++/**
++ * Asks the system to upload a backup once the browser has been closed.
++ *
++ * <p>Scheduled through {@link org.chromium.components.background_task_scheduler.TaskInfo} rather
++ * than run in {@code onDestroy}: the browser process is killed too readily for teardown work to be
++ * reliable, and a backup that only sometimes happens is worse than none, because it is trusted
++ * anyway. Handing the work to the job scheduler also means the constraints — network type, battery
++ * — are enforced by the system instead of guessed at here.
++ *
++ * <p>The window opens a few minutes after the session ends so that flicking away from the browser
++ * and straight back does not start a several-hundred-megabyte upload. It closes hours later; within
++ * that window the system picks the moment.
++ */
++@NullMarked
++public final class BackupScheduler {
++    private static final String TAG = "BackupScheduler";
++
++    /** Grace period, so a brief switch away from the browser does not trigger an upload. */
++    private static final long WINDOW_START_MS = TimeUnit.MINUTES.toMillis(5);
++
++    /** Deadline. Long, because the default constraint is Wi-Fi and that may take a while. */
++    private static final long WINDOW_END_MS = TimeUnit.HOURS.toMillis(12);
++
++    private BackupScheduler() {}
++
++    /**
++     * Called when the last browser activity stops.
++     *
++     * <p>Cheap and silent when the feature is off, which is the usual case: it reads a couple of
++     * preferences and returns.
++     */
++    public static void onForegroundSessionEnd() {
++        if (!BackupPrefs.bool(BackupPrefs.ON_CLOSE)) {
++            return;
++        }
++        // Check the type before building anything. This runs on the UI thread as the last activity
++        // stops, and constructing an SFTP target pulls in JSch — no work worth doing here to
++        // discover the destination is "none".
++        if (BackupPrefs.TYPE_NONE.equals(
++                BackupPrefs.string(BackupPrefs.TARGET_TYPE, BackupPrefs.TYPE_NONE))) {
++            return;
++        }
++        if (BackupTargets.fromPreferences() == null) {
++            Log.w(TAG, "Backup on close is on but no destination is configured.");
++            return;
++        }
++        if (!BackupKeyVault.isEnrolled()) {
++            // Without stored key material the job could only write a device-bound archive, which
++            // would be worthless if the phone were lost. Refuse rather than upload something that
++            // looks like a backup and is not.
++            Log.w(TAG, "Backup on close is on but no recovery key is enrolled.");
++            return;
++        }
++        schedule();
++    }
++
++    /**
++     * True when the user has granted this app unrestricted background access.
++     *
++     * <p>This is not a nicety. Under battery saver the system blocks a background app's network at
++     * the firewall — {@code blocked=BATTERY_SAVER|APP_BACKGROUND} in {@code dumpsys netpolicy} —
++     * and JobScheduler will not treat the connectivity constraint as satisfiable while that holds.
++     * Measured on a Samsung SM-S908U1: the job sat unrunnable until the app was allowlisted, at
++     * which point it dispatched immediately.
++     */
++    public static boolean hasUnrestrictedBackgroundAccess(Context context) {
++        PowerManager power = context.getSystemService(PowerManager.class);
++        return power != null && power.isIgnoringBatteryOptimizations(context.getPackageName());
++    }
++
++    private static void schedule() {
++        boolean allowMetered = BackupPrefs.bool(BackupPrefs.ALLOW_METERED);
++        Context context = ContextUtils.getApplicationContext();
++
++        // Require charging unless the user has lifted background restrictions.
++        //
++        // Charging is what makes this work without any permission at all: battery saver disengages
++        // once the phone is on power, which clears the firewall block that would otherwise make the
++        // upload impossible. It also happens to be the right default on its own merits, since a
++        // full backup is hundreds of megabytes.
++        //
++        // Deliberately not relying on the deadline to rescue an unrunnable job: an override
++        // deadline makes JobScheduler dispatch regardless of the other constraints, so a job left
++        // waiting on a blocked network would eventually fire into that block, fail to connect, and
++        // retry with backoff — a guaranteed failure dressed up as a schedule.
++        boolean unrestricted = hasUnrestrictedBackgroundAccess(context);
++
++        TaskInfo.TimingInfo timing =
++                TaskInfo.OneOffInfo.create()
++                        .setWindowStartTimeMs(WINDOW_START_MS)
++                        .setWindowEndTimeMs(WINDOW_END_MS)
++                        .build();
++        TaskInfo task =
++                TaskInfo.createTask(TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID, timing)
++                        .setRequiresCharging(!unrestricted)
++                        .setRequiredNetworkType(
++                                allowMetered
++                                        ? TaskInfo.NetworkType.ANY
++                                        : TaskInfo.NetworkType.UNMETERED)
++                        // Survives a reboot: the phone being restarted is not a reason to skip a
++                        // backup, and the window is long enough to span one.
++                        .setIsPersisted(true)
++                        // Leave an already-pending job alone rather than replacing it. Replacing
++                        // looks equivalent — either way ten launches in an evening produce one
++                        // upload — but it rebuilds the window from now every time, so somebody who
++                        // returns to the browser more often than WINDOW_START_MS would push the
++                        // start and the deadline back indefinitely and never be backed up at all.
++                        // Silently. With updateCurrent false the scheduler skips scheduling when a
++                        // job is already pending (BackgroundTaskSchedulerJobService:225), so the
++                        // first session end after enabling sets the clock and it actually expires.
++                        .setUpdateCurrent(false)
++                        .build();
++        BackgroundTaskSchedulerFactory.getScheduler().schedule(context, task);
++    }
++
++    /** Drops any pending upload. Called when the feature is switched off. */
++    public static void cancel() {
++        BackgroundTaskSchedulerFactory.getScheduler()
++                .cancel(ContextUtils.getApplicationContext(), TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java
+new file mode 100644
+index 0000000000000..ed6e1994bda7f
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupTargets.java
+@@ -0,0 +1,84 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++/**
++ * Builds the configured {@link BackupTarget} from stored settings.
++ *
++ * <p>Lives here rather than in the settings screen so the unattended upload job can reach it
++ * without settings code being loaded, and so that the destination which tests clean from the
++ * settings screen is byte-for-byte the one that runs when nobody is watching.
++ */
++@NullMarked
++public final class BackupTargets {
++    private BackupTargets() {}
++
++    /** Returns the configured target, or null when the settings are absent or incomplete. */
++    public static @Nullable BackupTarget fromPreferences() {
++        String type = BackupPrefs.string(BackupPrefs.TARGET_TYPE, BackupPrefs.TYPE_NONE);
++        String url = BackupPrefs.string(BackupPrefs.URL, "");
++        String user = BackupPrefs.string(BackupPrefs.USERNAME, "");
++        String password = BackupPrefs.string(BackupPrefs.PASSWORD, "");
++        if (url.isEmpty()) return null;
++
++        if (BackupPrefs.TYPE_WEBDAV.equals(type)) {
++            return new WebDavTarget(url, user, password);
++        }
++        if (BackupPrefs.TYPE_SFTP.equals(type)) {
++            return sftpFrom(url, user, password);
++        }
++        if (BackupPrefs.TYPE_S3.equals(type)) {
++            String bucket = BackupPrefs.string(BackupPrefs.BUCKET, "");
++            if (bucket.isEmpty()) return null;
++            return new S3Target(
++                    url,
++                    BackupPrefs.string(BackupPrefs.REGION, "us-east-1"),
++                    bucket,
++                    user,
++                    password,
++                    /* pathStyle= */ true);
++        }
++        return null;
++    }
++
++    /** Parses {@code sftp://host[:port]/remote/dir} and pins the host key on first use. */
++    private static BackupTarget sftpFrom(String url, String user, String password) {
++        String rest = url.replaceFirst("^sftp://", "");
++        int slash = rest.indexOf('/');
++        String hostPart = slash == -1 ? rest : rest.substring(0, slash);
++        String remoteDir = slash == -1 ? "." : rest.substring(slash);
++
++        int port = 22;
++        String host = hostPart;
++        int colon = hostPart.indexOf(':');
++        if (colon > 0) {
++            host = hostPart.substring(0, colon);
++            try {
++                port = Integer.parseInt(hostPart.substring(colon + 1));
++            } catch (NumberFormatException e) {
++                port = 22;
++            }
++        }
++
++        return new SftpTarget(
++                host,
++                port,
++                user,
++                remoteDir,
++                password,
++                /* privateKeyPath= */ null,
++                BackupPrefs.stringOrNull(BackupPrefs.SFTP_HOST_KEY),
++                (keyType, base64Key, fingerprint) ->
++                        // Trust on first use: remember what answered, so an impostor on a later
++                        // connection is refused rather than silently accepted.
++                        BackupPrefs.get()
++                                .edit()
++                                .putString(BackupPrefs.SFTP_HOST_KEY, base64Key)
++                                .apply());
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java
+new file mode 100644
+index 0000000000000..8bf1580948230
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ChunkStore.java
+@@ -0,0 +1,203 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.build.annotations.NullMarked;
++
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.FileOutputStream;
++import java.io.IOException;
++import java.io.InputStream;
++import java.io.OutputStream;
++import java.security.GeneralSecurityException;
++import java.security.MessageDigest;
++
++import javax.crypto.Cipher;
++import javax.crypto.CipherInputStream;
++import javax.crypto.CipherOutputStream;
++import javax.crypto.Mac;
++import javax.crypto.spec.GCMParameterSpec;
++import javax.crypto.spec.SecretKeySpec;
++
++/**
++ * Names and encrypts the deduplicated file contents a snapshot is built from.
++ *
++ * <h2>Why the encryption is deterministic</h2>
++ *
++ * <p>Dedup only helps if the device can tell what the destination already holds without keeping a
++ * local index — an index is lost the moment app data is cleared, and is wrong the moment a second
++ * device writes to the same store. So the destination is content-addressed: identical file contents
++ * must always produce the identical object, which rules out a random key or nonce per upload.
++ *
++ * <p>Each chunk therefore gets a key derived from what it contains: {@code HMAC(storeKey,
++ * "chunk-key" || contentHash)}. Because every distinct content has a distinct key, a fixed nonce is
++ * safe — the dangerous case for GCM is one key with a repeated nonce over different plaintexts, and
++ * that cannot arise here. Identical content re-encrypts to identical bytes, which is exactly the
++ * property dedup needs.
++ *
++ * <p>The object name is {@code HMAC(storeKey, "chunk-id" || contentHash)} rather than the hash
++ * itself. Both name the content, but the bare hash would let whoever holds the server test a guess:
++ * hash a candidate file, look for it, and learn whether the user has it. Running it through the
++ * store key leaves the server with opaque identifiers.
++ *
++ * <p>The trade convergent encryption always makes, stated plainly: someone who holds both the store
++ * key and a candidate file can confirm that file is present. For a personal backup that is a fair
++ * price for turning a 439 MB upload into a few megabytes. Nobody without the key learns anything.
++ */
++@NullMarked
++public final class ChunkStore {
++    /** Object name prefix for chunks. Flat namespace: no target needs to create directories. */
++    public static final String CHUNK_PREFIX = "c_";
++
++    /** Object name prefix for snapshot manifests. */
++    public static final String MANIFEST_PREFIX = "m_";
++
++    private static final String HMAC = "HmacSHA256";
++    private static final int GCM_TAG_BITS = 128;
++
++    /**
++     * Fixed nonce. Safe only because every chunk has its own key; see the class comment. Do not
++     * reuse this pattern anywhere a key covers more than one plaintext.
++     */
++    private static final byte[] FIXED_NONCE = new byte[12];
++
++    private static final int BUFFER = 1 << 16;
++
++    /** Length of the store key, and of the copy carried in each manifest. */
++    public static final int STORE_KEY_LENGTH = 32;
++
++    private final byte[] mStoreKey;
++
++    private ChunkStore(byte[] storeKey) {
++        mStoreKey = storeKey;
++    }
++
++    /**
++     * Derives the store key from the stretched recovery password, which both the attended and the
++     * unattended paths already hold. Nothing extra needs backing up.
++     */
++    public static ChunkStore fromPasswordKey(BackupCrypto.PasswordKey passwordKey)
++            throws GeneralSecurityException {
++        return new ChunkStore(
++                hmac(
++                        passwordKey.kek,
++                        "saulium-chunk-store-v1".getBytes(
++                                java.nio.charset.StandardCharsets.UTF_8)));
++    }
++
++    /**
++     * Rebuilds the store from a key recovered elsewhere.
++     *
++     * <p>Needed because a fingerprint restore never sees the password: the device wrap yields the
++     * manifest's contents but not the password key the store key is derived from. Each manifest
++     * therefore carries a copy of the store key inside its encrypted payload, and this is how that
++     * copy is used.
++     */
++    public static ChunkStore fromStoreKey(byte[] storeKey) {
++        if (storeKey.length != STORE_KEY_LENGTH) {
++            throw new IllegalArgumentException("Store key must be " + STORE_KEY_LENGTH + " bytes");
++        }
++        return new ChunkStore(storeKey.clone());
++    }
++
++    /** The store key, for embedding in a manifest. Treat as secret. */
++    public byte[] storeKey() {
++        return mStoreKey.clone();
++    }
++
++    /** SHA-256 of a file's contents. Streams, so a large file costs no extra memory. */
++    public static byte[] hashOf(File file) throws IOException {
++        MessageDigest digest;
++        try {
++            digest = MessageDigest.getInstance("SHA-256");
++        } catch (GeneralSecurityException e) {
++            throw new IOException("SHA-256 unavailable", e);
++        }
++        byte[] buffer = new byte[BUFFER];
++        try (FileInputStream in = new FileInputStream(file)) {
++            int read;
++            while ((read = in.read(buffer)) != -1) digest.update(buffer, 0, read);
++        }
++        return digest.digest();
++    }
++
++    /** Destination object name for the given content. */
++    public String idFor(byte[] contentHash) throws GeneralSecurityException {
++        return CHUNK_PREFIX + hex(hmac(mStoreKey, concat("chunk-id", contentHash)));
++    }
++
++    private byte[] keyFor(byte[] contentHash) throws GeneralSecurityException {
++        return hmac(mStoreKey, concat("chunk-key", contentHash));
++    }
++
++    /** Encrypts {@code source} into {@code dest}, ready to upload. */
++    public void encrypt(File source, File dest, byte[] contentHash)
++            throws IOException, GeneralSecurityException {
++        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++        cipher.init(
++                Cipher.ENCRYPT_MODE,
++                new SecretKeySpec(keyFor(contentHash), "AES"),
++                new GCMParameterSpec(GCM_TAG_BITS, FIXED_NONCE));
++        try (InputStream in = new FileInputStream(source);
++                OutputStream out = new CipherOutputStream(new FileOutputStream(dest), cipher)) {
++            copy(in, out);
++        }
++    }
++
++    /**
++     * Decrypts a downloaded chunk into {@code dest} and checks it really is what was asked for.
++     *
++     * <p>The hash is re-checked rather than trusted. GCM already rejects tampering, but the check
++     * also catches the store handing back the wrong object under the right name — a silent
++     * corruption that would otherwise be written into the restored profile.
++     */
++    public void decrypt(File source, File dest, byte[] contentHash)
++            throws IOException, GeneralSecurityException {
++        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++        cipher.init(
++                Cipher.DECRYPT_MODE,
++                new SecretKeySpec(keyFor(contentHash), "AES"),
++                new GCMParameterSpec(GCM_TAG_BITS, FIXED_NONCE));
++        try (InputStream in = new CipherInputStream(new FileInputStream(source), cipher);
++                OutputStream out = new FileOutputStream(dest)) {
++            copy(in, out);
++        }
++        if (!MessageDigest.isEqual(hashOf(dest), contentHash)) {
++            throw new IOException("Restored chunk does not match the hash the manifest recorded.");
++        }
++    }
++
++    // ------------------------------------------------------------------ utils
++
++    private static byte[] hmac(byte[] key, byte[] data) throws GeneralSecurityException {
++        Mac mac = Mac.getInstance(HMAC);
++        mac.init(new SecretKeySpec(key, HMAC));
++        return mac.doFinal(data);
++    }
++
++    private static byte[] concat(String label, byte[] tail) {
++        byte[] head = label.getBytes(java.nio.charset.StandardCharsets.UTF_8);
++        byte[] out = new byte[head.length + tail.length];
++        System.arraycopy(head, 0, out, 0, head.length);
++        System.arraycopy(tail, 0, out, head.length, tail.length);
++        return out;
++    }
++
++    private static String hex(byte[] bytes) {
++        StringBuilder builder = new StringBuilder(bytes.length * 2);
++        for (byte b : bytes) {
++            builder.append(Character.forDigit((b >> 4) & 0xF, 16));
++            builder.append(Character.forDigit(b & 0xF, 16));
++        }
++        return builder.toString();
++    }
++
++    private static void copy(InputStream in, OutputStream out) throws IOException {
++        byte[] buffer = new byte[BUFFER];
++        int read;
++        while ((read = in.read(buffer)) != -1) out.write(buffer, 0, read);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/CrashReports.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/CrashReports.java
+new file mode 100644
+index 0000000000000..ecb284e435d28
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/CrashReports.java
+@@ -0,0 +1,201 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.base.Log;
++import org.chromium.base.PathUtils;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.IOException;
++import java.io.OutputStream;
++import java.io.PrintWriter;
++import java.io.StringWriter;
++import java.util.ArrayList;
++import java.util.Arrays;
++import java.util.List;
++import java.util.Locale;
++import java.util.zip.ZipEntry;
++import java.util.zip.ZipOutputStream;
++
++/**
++ * Collects crash evidence so it can be handed to someone who can read it.
++ *
++ * <p>Nothing here is uploaded, ever. A minidump is a slice of the browser's memory at the moment it
++ * died, so it can contain page contents, form input and cookies; sending that anywhere without
++ * being asked would be indefensible. It is written to a file only when the user explicitly exports
++ * one, and it is their choice where it goes.
++ *
++ * <p>Two sources, because the browser can die two ways. Crashpad already writes minidumps for
++ * native crashes into the profile — the backup deliberately skips that directory, since restoring
++ * old crash dumps onto a new device helps nobody. Java exceptions never reach Crashpad, so an
++ * uncaught-exception handler records those separately as plain text.
++ *
++ * <p>The export is a plain zip rather than the encrypted backup format: it is meant to be opened by
++ * a person, possibly on a desktop, and a format only this browser can read would defeat the point.
++ */
++@NullMarked
++public final class CrashReports {
++    private static final String TAG = "CrashReports";
++
++    /** Where Crashpad puts native minidumps, relative to the data root. */
++    private static final String[] MINIDUMP_DIRS = {
++        "app_chrome/Crashpad/pending", "app_chrome/Crashpad/completed", "app_chrome/Crash Reports",
++    };
++
++    /** Our own Java stack traces, relative to the data root. */
++    private static final String JAVA_CRASH_DIR = "app_chrome/saulium_java_crashes";
++
++    /** Keep the directory from growing without limit; oldest go first. */
++    private static final int MAX_JAVA_TRACES = 20;
++
++    private static boolean sHandlerInstalled;
++
++    private CrashReports() {}
++
++    // ------------------------------------------------------- java crash capture
++
++    /**
++     * Records uncaught Java exceptions to a file, then lets the existing handler run.
++     *
++     * <p>Chaining rather than replacing is the whole trick: Chromium installs its own handler, and
++     * displacing it would silently disable the crash reporting the browser already does. This adds
++     * a record and then defers.
++     *
++     * <p>Safe to call more than once; only the first call installs anything.
++     */
++    public static synchronized void installJavaCrashHandler() {
++        if (sHandlerInstalled) return;
++        sHandlerInstalled = true;
++
++        final Thread.UncaughtExceptionHandler previous =
++                Thread.getDefaultUncaughtExceptionHandler();
++        Thread.setDefaultUncaughtExceptionHandler(
++                (thread, throwable) -> {
++                    try {
++                        writeTrace(thread, throwable);
++                    } catch (Throwable t) {
++                        // A crash handler that crashes replaces a useful report with a useless
++                        // one. Swallow everything and hand over to whoever was here first.
++                        Log.w(TAG, "Could not record the crash", t);
++                    }
++                    if (previous != null) previous.uncaughtException(thread, throwable);
++                });
++    }
++
++    private static void writeTrace(Thread thread, Throwable throwable) throws IOException {
++        File dir = new File(dataRoot(), JAVA_CRASH_DIR);
++        if (!dir.isDirectory() && !dir.mkdirs()) return;
++        prune(dir);
++
++        StringWriter text = new StringWriter();
++        try (PrintWriter writer = new PrintWriter(text)) {
++            writer.println("thread: " + thread.getName());
++            writer.println("time: " + System.currentTimeMillis());
++            writer.println();
++            throwable.printStackTrace(writer);
++        }
++
++        File out = new File(dir, String.format(Locale.US, "java-%d.txt", System.currentTimeMillis()));
++        try (OutputStream stream = new java.io.FileOutputStream(out)) {
++            stream.write(text.toString().getBytes("UTF-8"));
++        }
++    }
++
++    /** Drops the oldest traces once there are too many. */
++    private static void prune(File dir) {
++        File[] existing = dir.listFiles();
++        if (existing == null || existing.length < MAX_JAVA_TRACES) return;
++        Arrays.sort(existing, (a, b) -> Long.compare(a.lastModified(), b.lastModified()));
++        for (int i = 0; i <= existing.length - MAX_JAVA_TRACES; i++) {
++            if (!existing[i].delete()) Log.w(TAG, "Could not prune %s", existing[i].getName());
++        }
++    }
++
++    // ------------------------------------------------------------------ export
++
++    /** A crash record found on disk. */
++    public static class Report {
++        public final File file;
++        public final boolean isNative;
++
++        Report(File file, boolean isNative) {
++            this.file = file;
++            this.isNative = isNative;
++        }
++    }
++
++    /** Everything currently worth exporting, newest first. */
++    public static List<Report> list() {
++        List<Report> reports = new ArrayList<>();
++        File root = dataRoot();
++        for (String dir : MINIDUMP_DIRS) {
++            File[] files = new File(root, dir).listFiles();
++            if (files == null) continue;
++            for (File file : files) {
++                if (file.isFile()) reports.add(new Report(file, true));
++            }
++        }
++        File[] traces = new File(root, JAVA_CRASH_DIR).listFiles();
++        if (traces != null) {
++            for (File file : traces) {
++                if (file.isFile()) reports.add(new Report(file, false));
++            }
++        }
++        java.util.Collections.sort(
++                reports, (a, b) -> Long.compare(b.file.lastModified(), a.file.lastModified()));
++        return reports;
++    }
++
++    /**
++     * Writes every report into {@code dest} as a zip.
++     *
++     * <p>Blocking; never call on the UI thread.
++     *
++     * @return how many reports were written.
++     */
++    public static int exportTo(OutputStream dest, @Nullable BackupProgress progress)
++            throws IOException {
++        List<Report> reports = list();
++        if (reports.isEmpty()) return 0;
++
++        BackupProgress report = progress == null ? BackupProgress.NONE : progress;
++        report.stage("Collecting crash reports", 0, 1);
++
++        int written = 0;
++        try (ZipOutputStream zip = new ZipOutputStream(dest)) {
++            for (Report entry : reports) {
++                String name =
++                        (entry.isNative ? "native/" : "java/") + entry.file.getName();
++                zip.putNextEntry(new ZipEntry(name));
++                try (FileInputStream in = new FileInputStream(entry.file)) {
++                    byte[] buffer = new byte[1 << 16];
++                    int read;
++                    while ((read = in.read(buffer)) != -1) zip.write(buffer, 0, read);
++                } catch (IOException e) {
++                    // A dump being written as we read it should not lose the rest of the report.
++                    Log.w(TAG, "Skipping unreadable crash file %s", entry.file.getName());
++                }
++                zip.closeEntry();
++                written++;
++                report.progress(written, reports.size());
++            }
++        }
++        return written;
++    }
++
++    /** Removes every collected report. */
++    public static void clear() {
++        for (Report entry : list()) {
++            if (!entry.file.delete()) Log.w(TAG, "Could not delete %s", entry.file.getName());
++        }
++    }
++
++    private static File dataRoot() {
++        return new File(PathUtils.getDataDirectory()).getParentFile();
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java
+new file mode 100644
+index 0000000000000..9ec455ea560af
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/IncrementalBackup.java
+@@ -0,0 +1,370 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++import java.io.DataInputStream;
++import java.io.DataOutputStream;
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.FileOutputStream;
++import java.io.IOException;
++import java.io.OutputStream;
++import java.security.GeneralSecurityException;
++import java.security.PublicKey;
++import java.util.ArrayList;
++import java.util.Collections;
++import java.util.HashSet;
++import java.util.List;
++import java.util.Locale;
++import java.util.Set;
++
++import javax.crypto.Cipher;
++
++/**
++ * Snapshots the profile as a manifest plus deduplicated chunks, and puts it back again.
++ *
++ * <p>The point is the second backup, not the first. A full export of a real profile is 439 MB and
++ * pushing that on every close is untenable; 385 MB of it is IndexedDB blobs written once and never
++ * touched again, and LevelDB SSTs are immutable by design. Uploading only contents the destination
++ * lacks turns a routine snapshot into a few megabytes, so whole-file dedup is enough and sub-file
++ * chunking is not needed.
++ *
++ * <p>Everything here blocks. Never call it on the UI thread.
++ */
++@NullMarked
++public final class IncrementalBackup {
++    private static final String TAG = "IncrementalBackup";
++
++    /** How the payload of a manifest object is laid out, before it is encrypted. */
++    private static final int PAYLOAD_VERSION = 1;
++
++    private IncrementalBackup() {}
++
++    /** What a snapshot cost, for reporting back. */
++    public static class Result {
++        public final int files;
++        public final long totalBytes;
++        public final int uploadedChunks;
++        public final long uploadedBytes;
++        public final String manifestName;
++
++        Result(
++                int files,
++                long totalBytes,
++                int uploadedChunks,
++                long uploadedBytes,
++                String manifestName) {
++            this.files = files;
++            this.totalBytes = totalBytes;
++            this.uploadedChunks = uploadedChunks;
++            this.uploadedBytes = uploadedBytes;
++            this.manifestName = manifestName;
++        }
++    }
++
++    // ------------------------------------------------------------------ write
++
++    /**
++     * Builds a snapshot and uploads what the destination does not already hold.
++     *
++     * @param nowMillis timestamp for the snapshot name; passed in so the caller decides the clock.
++     */
++    public static Result export(
++            File dataRoot,
++            File scratch,
++            BackupTarget target,
++            BackupCrypto.PasswordKey passwordKey,
++            @Nullable PublicKey publicKey,
++            Set<String> excludedOrigins,
++            long nowMillis,
++            BackupProgress progress)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        final int stages = 5;
++        ChunkStore store;
++        try {
++            store = ChunkStore.fromPasswordKey(passwordKey);
++        } catch (GeneralSecurityException e) {
++            throw new BackupCrypto.BackupCryptoException("Could not derive the store key.", e);
++        }
++
++        progress.stage("Scanning", 0, stages);
++        List<File> files = ProfileArchive.listFiles(dataRoot, excludedOrigins);
++        if (files.isEmpty()) throw new IOException("Nothing to back up.");
++        progress.progress(files.size(), files.size());
++
++        progress.stage("Hashing", 1, stages);
++        BackupManifest manifest = new BackupManifest();
++        long hashed = 0;
++        long totalToHash = 0;
++        for (File file : files) totalToHash += file.length();
++        for (File file : files) {
++            String path = ProfileArchive.pathOf(file, dataRoot);
++            try {
++                // Read the length once and reuse it. A live profile is being read while the browser
++                // may still write to it, so asking twice can give two answers and put a size in the
++                // manifest that does not match the bytes that were hashed.
++                long size = file.length();
++                byte[] hash = ChunkStore.hashOf(file);
++                manifest.add(new BackupManifest.Entry(path, size, file.lastModified(), hash));
++            } catch (IOException e) {
++                // One unreadable file should not cost the whole snapshot; it is left out, and its
++                // absence is visible because the manifest simply does not mention it.
++                Log.w(TAG, "Skipping unreadable file: %s", path);
++            }
++            hashed += file.length();
++            progress.progress(hashed, totalToHash);
++        }
++
++        progress.stage("Checking what is already stored", 2, stages);
++        Set<String> present = existingChunkIds(target);
++
++        progress.stage("Uploading", 3, stages);
++        File sealed = new File(scratch, "chunk.enc");
++        Set<String> uploadedThisRun = new HashSet<>();
++        List<BackupManifest.Entry> pending = new ArrayList<>();
++        long pendingBytes = 0;
++        try {
++            for (BackupManifest.Entry entry : manifest.entries()) {
++                String id = idFor(store, entry.hash);
++                // Two guards, not one: `present` covers earlier snapshots, `uploadedThisRun` covers
++                // a file duplicated inside this one. Without the second, identical files would be
++                // uploaded once each instead of once in total.
++                if (present.contains(id) || !uploadedThisRun.add(id)) continue;
++                pending.add(entry);
++                pendingBytes += entry.size;
++            }
++
++            int uploaded = 0;
++            long uploadedBytes = 0;
++            for (BackupManifest.Entry entry : pending) {
++                File source = ProfileArchive.resolve(dataRoot, entry.path);
++                String id = idFor(store, entry.hash);
++                try {
++                    store.encrypt(source, sealed, entry.hash);
++                } catch (GeneralSecurityException e) {
++                    throw new BackupCrypto.BackupCryptoException("Could not encrypt a chunk.", e);
++                }
++                target.upload(id, sealed);
++                uploaded++;
++                uploadedBytes += entry.size;
++                progress.progress(uploadedBytes, pendingBytes);
++            }
++
++            progress.stage("Finishing", 4, stages);
++            String manifestName = uploadManifest(store, manifest, scratch, target, passwordKey,
++                    publicKey, nowMillis);
++            Log.i(
++                    TAG,
++                    "Snapshot %s: %d files, %d chunks uploaded (%d of %d MB)",
++                    manifestName,
++                    manifest.size(),
++                    uploaded,
++                    uploadedBytes / (1024 * 1024),
++                    manifest.totalBytes() / (1024 * 1024));
++            return new Result(
++                    manifest.size(), manifest.totalBytes(), uploaded, uploadedBytes, manifestName);
++        } finally {
++            delete(sealed);
++        }
++    }
++
++    /**
++     * Writes the manifest, sealed the same way a full export is.
++     *
++     * <p>The store key rides inside the encrypted payload. It has to: a fingerprint restore unwraps
++     * the archive with the device key and never sees the password the store key is derived from, so
++     * without this copy the manifest would be readable while every chunk it names stayed shut.
++     */
++    private static String uploadManifest(
++            ChunkStore store,
++            BackupManifest manifest,
++            File scratch,
++            BackupTarget target,
++            BackupCrypto.PasswordKey passwordKey,
++            @Nullable PublicKey publicKey,
++            long nowMillis)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        File payload = new File(scratch, "manifest.plain");
++        File sealed = new File(scratch, "manifest.enc");
++        try {
++            byte[] storeKey = store.storeKey();
++            try (DataOutputStream out =
++                    new DataOutputStream(
++                            new java.io.BufferedOutputStream(new FileOutputStream(payload)))) {
++                out.writeInt(PAYLOAD_VERSION);
++                out.writeInt(storeKey.length);
++                out.write(storeKey);
++                manifest.writeTo(out);
++            } finally {
++                java.util.Arrays.fill(storeKey, (byte) 0);
++            }
++
++            try (OutputStream out = new FileOutputStream(sealed)) {
++                BackupCrypto.encrypt(payload, out, passwordKey, publicKey);
++            }
++            String name = manifestName(nowMillis);
++            target.upload(name, sealed);
++            return name;
++        } finally {
++            delete(payload);
++            delete(sealed);
++        }
++    }
++
++    // ------------------------------------------------------------------- read
++
++    /** Snapshot names at the destination, newest first. */
++    public static List<String> listSnapshots(BackupTarget target) throws IOException {
++        List<String> names = new ArrayList<>();
++        for (BackupTarget.Entry entry : target.list()) {
++            if (entry.name.startsWith(ChunkStore.MANIFEST_PREFIX)) names.add(entry.name);
++        }
++        // Names embed a zero-padded timestamp, so lexical order is chronological order.
++        Collections.sort(names, Collections.reverseOrder());
++        return names;
++    }
++
++    /**
++     * Rebuilds a snapshot into {@code staging}.
++     *
++     * <p>A chunk the manifest names but the store no longer holds is fatal, not a warning. Half a
++     * profile that looks restored is worse than a restore that refused: the browser would come back
++     * with a database missing files it believes exist. Retention is what could cause this, by
++     * deleting a chunk a live manifest still references, which is why pruning is refcounted.
++     *
++     * @return number of files written.
++     */
++    public static int restore(
++            BackupTarget target,
++            String manifestName,
++            File scratch,
++            File staging,
++            char[] password,
++            @Nullable Cipher authorisedCipher,
++            BackupProgress progress)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        final int stages = 2;
++        progress.stage("Fetching the index", 0, stages);
++
++        File sealed = new File(scratch, "manifest.enc");
++        File payload = new File(scratch, "manifest.plain");
++        BackupManifest manifest;
++        ChunkStore store;
++        try {
++            target.download(manifestName, sealed);
++            try (java.io.InputStream in = new FileInputStream(sealed)) {
++                if (authorisedCipher != null) {
++                    BackupCrypto.decryptWithBiometricCipher(in, payload, authorisedCipher);
++                } else if (password.length > 0) {
++                    BackupCrypto.decryptWithPassword(in, payload, password);
++                } else {
++                    throw new IOException("No way to decrypt: no password and no device key.");
++                }
++            }
++            try (DataInputStream in =
++                    new DataInputStream(
++                            new java.io.BufferedInputStream(new FileInputStream(payload)))) {
++                int version = in.readInt();
++                if (version != PAYLOAD_VERSION) {
++                    throw new IOException("Snapshot was written by a newer version of the browser.");
++                }
++                int keyLength = in.readInt();
++                if (keyLength != ChunkStore.STORE_KEY_LENGTH) {
++                    throw new IOException("Snapshot index is corrupt: bad store key length.");
++                }
++                byte[] storeKey = new byte[keyLength];
++                in.readFully(storeKey);
++                store = ChunkStore.fromStoreKey(storeKey);
++                java.util.Arrays.fill(storeKey, (byte) 0);
++                manifest = BackupManifest.readFrom(in);
++            }
++        } finally {
++            delete(sealed);
++            delete(payload);
++        }
++
++        progress.stage("Restoring", 1, stages);
++        File chunk = new File(scratch, "chunk.enc");
++        long done = 0;
++        long total = manifest.totalBytes();
++        int written = 0;
++        try {
++            for (BackupManifest.Entry entry : manifest.entries()) {
++                File dest = ProfileArchive.resolve(staging, entry.path);
++                File parent = dest.getParentFile();
++                if (parent != null) parent.mkdirs();
++
++                String id = idFor(store, entry.hash);
++                try {
++                    target.download(id, chunk);
++                } catch (IOException e) {
++                    throw new IOException(
++                            "This backup is incomplete: the stored data for "
++                                    + entry.path
++                                    + " is missing. Refusing to restore half a profile.",
++                            e);
++                }
++                try {
++                    store.decrypt(chunk, dest, entry.hash);
++                } catch (GeneralSecurityException e) {
++                    throw new BackupCrypto.BackupCryptoException(
++                            "Could not decrypt the stored data for " + entry.path, e);
++                }
++                written++;
++                done += entry.size;
++                progress.progress(done, total);
++            }
++        } finally {
++            delete(chunk);
++        }
++        return written;
++    }
++
++    // ------------------------------------------------------------------ utils
++
++    /** Chunk names already at the destination. */
++    private static Set<String> existingChunkIds(BackupTarget target) throws IOException {
++        Set<String> present = new HashSet<>();
++        for (BackupTarget.Entry entry : target.list()) {
++            if (entry.name.startsWith(ChunkStore.CHUNK_PREFIX)) present.add(entry.name);
++        }
++        return present;
++    }
++
++    private static String idFor(ChunkStore store, byte[] hash)
++            throws BackupCrypto.BackupCryptoException {
++        try {
++            return store.idFor(hash);
++        } catch (GeneralSecurityException e) {
++            throw new BackupCrypto.BackupCryptoException("Could not derive a chunk name.", e);
++        }
++    }
++
++    /** Zero-padded so the names sort chronologically as plain strings. */
++    public static String manifestName(long millis) {
++        return String.format(
++                Locale.US, "%s%013d", ChunkStore.MANIFEST_PREFIX, millis);
++    }
++
++    /** Epoch millis a manifest name encodes, or -1 when it is not one of ours. */
++    public static long timestampOf(String manifestName) {
++        if (!manifestName.startsWith(ChunkStore.MANIFEST_PREFIX)) return -1;
++        try {
++            return Long.parseLong(manifestName.substring(ChunkStore.MANIFEST_PREFIX.length()));
++        } catch (NumberFormatException e) {
++            return -1;
++        }
++    }
++
++    private static void delete(File file) {
++        if (file.exists() && !file.delete()) {
++            Log.w(TAG, "Could not remove scratch file %s", file.getName());
++        }
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java
+index 6be01d3adc9df..9297c172f7c5b 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java
+@@ -140,6 +140,48 @@ public final class ProfileArchive {
+         return total;
+     }
+ 
++    /**
++     * Lists every file a backup would include, applying the same skip and exclusion rules {@link
++     * #pack} does.
++     *
++     * <p>Shared with the incremental store deliberately: if the two disagreed about what belongs in
++     * a profile, a full export and an incremental snapshot of the same device would restore to
++     * different browsers, and only one of them would be right.
++     *
++     * <p>Blocking; never call on the UI thread.
++     */
++    public static List<File> listFiles(File dataRoot, Set<String> excludedOrigins) {
++        List<File> files = new ArrayList<>();
++        for (String dir : PROFILE_DIRS) {
++            File start = new File(dataRoot, dir);
++            if (start.exists()) collect(start, dataRoot, excludedOrigins, files);
++        }
++        return files;
++    }
++
++    private static void collect(
++            File file, File dataRoot, Set<String> excludedOrigins, List<File> out) {
++        if (file.isDirectory()) {
++            if (SKIP_DIRS.contains(file.getName())) return;
++            if (isExcludedOrigin(file, dataRoot, excludedOrigins)) return;
++            File[] children = file.listFiles();
++            if (children == null) return;
++            for (File child : children) collect(child, dataRoot, excludedOrigins, out);
++            return;
++        }
++        out.add(file);
++    }
++
++    /** Path of {@code file} relative to the data root, as stored in an archive or manifest. */
++    public static String pathOf(File file, File dataRoot) {
++        return relativePath(file, dataRoot);
++    }
++
++    /** Resolves a stored path back to a file, refusing anything that escapes the root. */
++    public static File resolve(File dataRoot, String path) throws IOException {
++        return safeTarget(dataRoot, path);
++    }
++
+     /**
+      * Writes every included file into {@code dest}.
+      *
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java
+new file mode 100644
+index 0000000000000..8b85440d25657
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileBackupTask.java
+@@ -0,0 +1,205 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import android.content.Context;
++
++import org.chromium.base.Log;
++import org.chromium.base.PathUtils;
++import org.chromium.base.task.PostTask;
++import org.chromium.base.task.TaskTraits;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.components.background_task_scheduler.NativeBackgroundTask;
++import org.chromium.components.background_task_scheduler.TaskParameters;
++
++import java.io.File;
++import java.io.IOException;
++import java.security.PublicKey;
++import java.util.Locale;
++
++/**
++ * Writes a backup and uploads it, with the browser closed.
++ *
++ * <p>Scheduled by {@link BackupScheduler} when the last activity stops. It extends {@link
++ * NativeBackgroundTask} so that the browser's own machinery — paths, threading — is up before any
++ * of the profile is read.
++ *
++ * <p>Writes a deduplicated snapshot rather than a whole archive; see {@link IncrementalBackup} for
++ * why. The snapshot index is sealed exactly as a manual export is, so it opens the same way: the
++ * recovery password on any device, or a fingerprint on this one. What differs is only where the
++ * password material came from — see {@link BackupKeyVault}.
++ *
++ * <p>Every failure is reported by rescheduling or by giving up, never by leaving something partial
++ * that would masquerade as a backup.
++ */
++@NullMarked
++public class ProfileBackupTask extends NativeBackgroundTask {
++    private static final String TAG = "ProfileBackupTask";
++
++    /**
++     * Set when the system withdraws the job — usually because Wi-Fi dropped.
++     *
++     * <p>Checked between stages rather than inside them: packing and compressing take whole seconds
++     * on a large profile and have no cancellation of their own, so a stop can waste the work
++     * already done. It cannot waste the upload, which is the expensive part.
++     */
++    private volatile boolean mStopped;
++
++    @Override
++    protected int onStartTaskBeforeNativeLoaded(
++            Context context, TaskParameters taskParameters, TaskFinishedCallback callback) {
++        // Compression is native, so there is nothing useful to do before it is up.
++        return StartBeforeNativeResult.LOAD_NATIVE;
++    }
++
++    @Override
++    protected void onStartTaskWithNative(
++            Context context, TaskParameters taskParameters, TaskFinishedCallback callback) {
++        PostTask.postTask(
++                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                () -> {
++                    boolean reschedule = run(context);
++                    callback.taskFinished(reschedule);
++                });
++    }
++
++    @Override
++    protected boolean onStopTaskBeforeNativeLoaded(Context context, TaskParameters taskParameters) {
++        mStopped = true;
++        return true;
++    }
++
++    @Override
++    protected boolean onStopTaskWithNative(Context context, TaskParameters taskParameters) {
++        mStopped = true;
++        // Nothing was uploaded, or the upload was cut short and the target will be overwritten by
++        // the next attempt under the same name. Either way the work still needs doing.
++        return true;
++    }
++
++    /**
++     * Does the whole job.
++     *
++     * @return whether the task should be rescheduled.
++     */
++    private boolean run(Context context) {
++        BackupTarget target = BackupTargets.fromPreferences();
++        if (target == null) {
++            Log.w(TAG, "No destination configured; dropping the scheduled backup.");
++            return false;
++        }
++
++        BackupCrypto.PasswordKey key = BackupKeyVault.load();
++        if (key == null) {
++            // Enrolment has gone since the job was scheduled. Retrying cannot help — only the user
++            // re-enrolling can — so do not reschedule.
++            Log.w(TAG, "No recovery key available; dropping the scheduled backup.");
++            return false;
++        }
++
++        File scratch = new File(context.getCacheDir(), "backup_auto");
++        deleteRecursively(scratch);
++        if (!scratch.mkdirs()) {
++            Log.e(TAG, "Could not create the scratch directory.");
++            key.clear();
++            return true;
++        }
++
++        BackupNotification notification = new BackupNotification(context, "Backing up profile");
++        try {
++            // Best effort. Without a device key the snapshot is still fully restorable with the
++            // password; it just cannot be unlocked here by fingerprint.
++            PublicKey publicKey = null;
++            try {
++                BackupCrypto.ensureKeyPair();
++                publicKey = BackupCrypto.getPublicKey();
++            } catch (Exception e) {
++                Log.w(TAG, "No device key; password-only backup", e);
++            }
++
++            if (mStopped) return true;
++
++            IncrementalBackup.Result result =
++                    IncrementalBackup.export(
++                            dataRoot(),
++                            scratch,
++                            target,
++                            key,
++                            publicKey,
++                            BackupPrefs.excludedOrigins(),
++                            System.currentTimeMillis(),
++                            notification);
++
++            // Prune after the upload, never before. Pruning first would spend the network budget
++            // deleting things and then possibly fail to write the snapshot that justified it,
++            // leaving fewer restore points than we started with.
++            if (!mStopped) {
++                try {
++                    BackupRetention.prune(
++                            target,
++                            scratch,
++                            key,
++                            System.currentTimeMillis(),
++                            BackupRetention.DEFAULT_RETENTION_DAYS,
++                            notification);
++                } catch (IOException | BackupCrypto.BackupCryptoException e) {
++                    // The backup is already safely stored; failing to tidy up is not worth
++                    // reporting as a failed backup or retrying the whole job for.
++                    Log.w(TAG, "Snapshot stored but pruning failed", e);
++                }
++            }
++
++            String summary =
++                    String.format(
++                            Locale.US,
++                            "%d files, %d MB uploaded",
++                            result.files,
++                            result.uploadedBytes / (1024 * 1024));
++            Log.i(
++                    TAG,
++                    "Backed up %d files to %s; %d chunks (%d MB) were new",
++                    result.files,
++                    target.displayName(),
++                    result.uploadedChunks,
++                    result.uploadedBytes / (1024 * 1024));
++            notification.finish(summary);
++            return false;
++        } catch (IOException e) {
++            // Network or server trouble: worth another attempt under the same constraints.
++            Log.w(TAG, "Backup upload failed; will retry", e);
++            notification.dismiss();
++            return true;
++        } catch (BackupCrypto.BackupCryptoException e) {
++            // Retrying would fail identically.
++            Log.e(TAG, "Backup could not be encrypted", e);
++            notification.finish("Backup failed: " + e.getMessage());
++            return false;
++        } catch (RuntimeException e) {
++            Log.e(TAG, "Backup failed", e);
++            notification.finish("Backup failed");
++            return false;
++        } finally {
++            key.clear();
++            deleteRecursively(scratch);
++        }
++    }
++
++    /**
++     * The profile spans several siblings of the Chrome data directory, so operate on the parent —
++     * the same root a manual export uses.
++     */
++    private static File dataRoot() {
++        return new File(PathUtils.getDataDirectory()).getParentFile();
++    }
++
++    private static void deleteRecursively(File target) {
++        if (!target.exists()) return;
++        File[] children = target.listFiles();
++        if (children != null) {
++            for (File child : children) deleteRecursively(child);
++        }
++        if (!target.delete()) Log.w(TAG, "Could not delete %s", target);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java
+index 52804ea5e49d5..1b891f5b40a44 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupDestinationSettings.java
+@@ -4,8 +4,12 @@
+ 
+ package org.chromium.chrome.browser.settings;
+ 
+-import android.content.SharedPreferences;
++import android.app.Activity;
++import android.app.AlertDialog;
++import android.content.Intent;
++import android.net.Uri;
+ import android.os.Bundle;
++import android.provider.Settings;
+ import android.text.InputType;
+ 
+ import androidx.preference.EditTextPreference;
+@@ -14,7 +18,6 @@ import androidx.preference.Preference;
+ import androidx.preference.PreferenceCategory;
+ import androidx.preference.TwoStatePreference;
+ 
+-import org.chromium.base.ContextUtils;
+ import org.chromium.base.Log;
+ import org.chromium.base.supplier.MonotonicObservableSupplier;
+ import org.chromium.base.supplier.NonNullObservableSupplier;
+@@ -24,10 +27,11 @@ import org.chromium.base.task.TaskTraits;
+ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.build.annotations.Nullable;
+ import org.chromium.chrome.R;
++import org.chromium.chrome.browser.backup.BackupKeyVault;
++import org.chromium.chrome.browser.backup.BackupPrefs;
++import org.chromium.chrome.browser.backup.BackupScheduler;
+ import org.chromium.chrome.browser.backup.BackupTarget;
+-import org.chromium.chrome.browser.backup.S3Target;
+-import org.chromium.chrome.browser.backup.SftpTarget;
+-import org.chromium.chrome.browser.backup.WebDavTarget;
++import org.chromium.chrome.browser.backup.BackupTargets;
+ import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
+ import org.chromium.components.browser_ui.settings.SettingsUtils;
+ import org.chromium.ui.widget.Toast;
+@@ -48,20 +52,16 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+         implements EmbeddableSettingsPage {
+     private static final String TAG = "BackupDestination";
+ 
+-    static final String PREF_TYPE = "backup_target_type";
+-    static final String PREF_URL = "backup_url";
+-    static final String PREF_USERNAME = "backup_username";
+-    static final String PREF_PASSWORD = "backup_password";
+-    static final String PREF_BUCKET = "backup_bucket";
+-    static final String PREF_REGION = "backup_region";
++    private static final String PREF_TYPE = BackupPrefs.TARGET_TYPE;
++    private static final String PREF_URL = BackupPrefs.URL;
++    private static final String PREF_USERNAME = BackupPrefs.USERNAME;
++    private static final String PREF_PASSWORD = BackupPrefs.PASSWORD;
++    private static final String PREF_BUCKET = BackupPrefs.BUCKET;
++    private static final String PREF_REGION = BackupPrefs.REGION;
+ 
+-    static final String TYPE_NONE = "none";
+-    static final String TYPE_WEBDAV = "webdav";
+-    static final String TYPE_S3 = "s3";
+-    static final String TYPE_SFTP = "sftp";
+-
+-    /** Host key pinned on first connection, checked on every later one. */
+-    static final String PREF_HOST_KEY = "backup_sftp_host_key";
++    private static final String TYPE_NONE = BackupPrefs.TYPE_NONE;
++    private static final String TYPE_S3 = BackupPrefs.TYPE_S3;
++    private static final String TYPE_SFTP = BackupPrefs.TYPE_SFTP;
+ 
+     private final NonNullObservableSupplier<String> mPageTitle =
+             ObservableSuppliers.createNonNull("Backup destination");
+@@ -108,9 +108,224 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+                     });
+         }
+ 
++        wireOnClose();
++        wireAllowMetered();
++        wireUnrestricted();
+         applyVisibility(currentType());
+     }
+ 
++    @Override
++    public void onResume() {
++        super.onResume();
++        // The exemption is granted in the system's own dialog, so the answer only arrives when we
++        // come back. Re-read it rather than trusting what the row said when it was built.
++        wireUnrestricted();
++    }
++
++    // -------------------------------------------------------- automatic backups
++
++    /**
++     * Wires the on-close switch, which cannot simply be flipped.
++     *
++     * <p>Turning it on means storing key material that a manual export never stores, so the switch
++     * asks for consent and for the password before it will stay on. If either is declined it snaps
++     * back, rather than sitting on while doing nothing.
++     */
++    private void wireOnClose() {
++        TwoStatePreference toggle = findPreference(BackupPrefs.ON_CLOSE);
++        if (toggle == null) return;
++
++        // Read through to what actually governs behaviour. The preference framework's own value
++        // would say "on" after a failed enrolment, and the switch would then be a lie.
++        toggle.setChecked(BackupPrefs.bool(BackupPrefs.ON_CLOSE) && BackupKeyVault.isEnrolled());
++
++        toggle.setOnPreferenceChangeListener(
++                (pref, value) -> {
++                    if (!((Boolean) value)) {
++                        disableOnClose();
++                        return true;
++                    }
++                    // Do not accept the change yet: it is only real once a password is enrolled.
++                    confirmEnrolment(toggle);
++                    return false;
++                });
++    }
++
++    private void wireAllowMetered() {
++        TwoStatePreference toggle = findPreference(BackupPrefs.ALLOW_METERED);
++        if (toggle == null) return;
++        toggle.setChecked(BackupPrefs.bool(BackupPrefs.ALLOW_METERED));
++        toggle.setOnPreferenceChangeListener(
++                (pref, value) -> {
++                    BackupPrefs.get()
++                            .edit()
++                            .putBoolean(BackupPrefs.ALLOW_METERED, (Boolean) value)
++                            .apply();
++                    // The constraint is baked into the pending job, so a queued upload would keep
++                    // the old rule. Drop it; the next session end schedules one with the new one.
++                    BackupScheduler.cancel();
++                    return true;
++                });
++    }
++
++    /**
++     * Offers to lift the system's background restrictions.
++     *
++     * <p>By default a scheduled backup waits for a charger, which needs no permission and is sound
++     * anyway for a several-hundred-megabyte upload. The reason it is not merely a preference is
++     * that battery saver blocks a background app's network at the firewall, so without either a
++     * charger or this exemption the upload cannot connect at all — the job sits unrunnable.
++     *
++     * <p>Only offered when it would change something. Once granted, the row says so and stops
++     * inviting a second trip to a settings screen that has nothing left to do.
++     */
++    private void wireUnrestricted() {
++        Preference pref = findPreference("backup_unrestricted");
++        if (pref == null) return;
++
++        Activity activity = getActivity();
++        boolean granted =
++                activity != null && BackupScheduler.hasUnrestrictedBackgroundAccess(activity);
++
++        if (granted) {
++            pref.setSummary("Allowed. Backups can run on battery as well as while charging.");
++            pref.setOnPreferenceClickListener(null);
++            pref.setSelectable(false);
++            return;
++        }
++
++        pref.setSummary(
++                "Backups currently wait until the phone is charging, because battery saver blocks"
++                    + " background uploads. Tap to allow them any time.");
++        pref.setSelectable(true);
++        pref.setOnPreferenceClickListener(
++                preference -> {
++                    requestUnrestricted();
++                    return true;
++                });
++    }
++
++    @SuppressWarnings("BatteryLife") // Deliberate: see wireUnrestricted() for why waiting for a
++    // charger is otherwise the only option.
++    private void requestUnrestricted() {
++        Activity activity = getActivity();
++        if (activity == null) return;
++        try {
++            Intent intent =
++                    new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
++                            .setData(Uri.parse("package:" + activity.getPackageName()));
++            startActivity(intent);
++            // A pending job keeps the constraints it was scheduled with, and updateCurrent is off
++            // so scheduling again would not replace it. Drop it; the next session end schedules a
++            // fresh one that reflects whatever the user just chose.
++            BackupScheduler.cancel();
++        } catch (android.content.ActivityNotFoundException e) {
++            // Some builds hide the direct request. Fall back to the list and let the user find us.
++            Log.w(TAG, "No direct battery optimisation dialog; opening the list", e);
++            try {
++                startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
++            } catch (android.content.ActivityNotFoundException ignored) {
++                Toast.makeText(
++                                activity,
++                                "This device has no battery optimisation settings screen",
++                                Toast.LENGTH_LONG)
++                        .show();
++            }
++        }
++    }
++
++    /**
++     * States the trade before enrolling, in the words that matter.
++     *
++     * <p>Automatic backups are the case where the phone is gone, so they have to be restorable
++     * without it — which means key material sits on the device where a manual export would have
++     * left none. That is a genuine reduction in security and the user is the one who gets to accept
++     * it.
++     */
++    private void confirmEnrolment(TwoStatePreference toggle) {
++        Activity activity = getActivity();
++        if (activity == null) return;
++
++        if (BackupTargets.fromPreferences() == null) {
++            Toast.makeText(activity, "Set a destination first", Toast.LENGTH_SHORT).show();
++            return;
++        }
++
++        new AlertDialog.Builder(activity)
++                .setTitle("Back up automatically?")
++                .setMessage(
++                        "A backup made after you close the browser has nobody to ask for a"
++                            + " password, so one has to be kept on this phone — stretched and"
++                            + " sealed in hardware, never the password itself.\n\nThat is what"
++                            + " makes an automatic backup restorable if this phone is lost or"
++                            + " destroyed. It also means anything able to run as this browser on"
++                            + " an unlocked phone could decrypt those backups. Manual exports are"
++                            + " unaffected: they keep nothing behind.")
++                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
++                .setPositiveButton(
++                        "Continue",
++                        (dialog, which) -> {
++                            dialog.dismiss();
++                            BackupPasswordDialog.show(
++                                    activity,
++                                    /* confirm= */ true,
++                                    "Set the backup password",
++                                    "Automatic backups will be encrypted with this password. It is"
++                                        + " the only way to restore them on another device, and it"
++                                        + " cannot be recovered if you forget it.",
++                                    password -> enroll(toggle, password));
++                        })
++                .show();
++    }
++
++    private void enroll(TwoStatePreference toggle, char[] password) {
++        Activity activity = getActivity();
++        if (activity == null) return;
++        Toast.makeText(activity, "Preparing…", Toast.LENGTH_SHORT).show();
++
++        // PBKDF2 at 210,000 iterations takes a noticeable moment; off the UI thread it goes.
++        PostTask.postTask(
++                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                () -> {
++                    String message;
++                    boolean enrolled;
++                    try {
++                        BackupKeyVault.enroll(password);
++                        enrolled = true;
++                        message = "Backups will run after you close the browser";
++                    } catch (Exception e) {
++                        Log.w(TAG, "Could not enrol automatic backups", e);
++                        enrolled = false;
++                        message = "Could not set this up: " + e.getMessage();
++                    } finally {
++                        java.util.Arrays.fill(password, ' ');
++                    }
++
++                    final boolean succeeded = enrolled;
++                    final String toast = message;
++                    PostTask.postTask(
++                            TaskTraits.UI_DEFAULT,
++                            () -> {
++                                if (succeeded) {
++                                    BackupPrefs.get()
++                                            .edit()
++                                            .putBoolean(BackupPrefs.ON_CLOSE, true)
++                                            .apply();
++                                    toggle.setChecked(true);
++                                }
++                                if (getActivity() == null) return;
++                                Toast.makeText(getActivity(), toast, Toast.LENGTH_LONG).show();
++                            });
++                });
++    }
++
++    /** Turns the feature off and forgets the key material that made it possible. */
++    private void disableOnClose() {
++        BackupPrefs.get().edit().putBoolean(BackupPrefs.ON_CLOSE, false).apply();
++        BackupScheduler.cancel();
++        PostTask.postTask(TaskTraits.BEST_EFFORT_MAY_BLOCK, BackupKeyVault::clear);
++    }
++
+     @Override
+     public MonotonicObservableSupplier<String> getPageTitle() {
+         return mPageTitle;
+@@ -171,79 +386,12 @@ public class BackupDestinationSettings extends ChromeBaseSettingsFragment
+         if (preference != null) preference.setVisible(visible);
+     }
+ 
+-    /**
+-     * Builds the configured target, or null when the settings are incomplete.
+-     *
+-     * <p>Shared with the upload path, so a destination that tests clean is the same one that runs
+-     * unattended.
+-     */
+-    static @Nullable BackupTarget buildTarget() {
+-        SharedPreferences prefs = ContextUtils.getAppSharedPreferences();
+-        String type = prefs.getString(PREF_TYPE, TYPE_NONE);
+-        String url = prefs.getString(PREF_URL, "");
+-        String user = prefs.getString(PREF_USERNAME, "");
+-        String password = prefs.getString(PREF_PASSWORD, "");
+-        if (url == null || url.isEmpty()) return null;
+-
+-        if (TYPE_WEBDAV.equals(type)) {
+-            return new WebDavTarget(url, user == null ? "" : user, password == null ? "" : password);
+-        }
+-        if (TYPE_SFTP.equals(type)) {
+-            // sftp://host[:port]/remote/dir
+-            String rest = url.replaceFirst("^sftp://", "");
+-            int slash = rest.indexOf('/');
+-            String hostPart = slash == -1 ? rest : rest.substring(0, slash);
+-            String remoteDir = slash == -1 ? "." : rest.substring(slash);
+-            int port = 22;
+-            int colon = hostPart.indexOf(':');
+-            String host = hostPart;
+-            if (colon > 0) {
+-                host = hostPart.substring(0, colon);
+-                try {
+-                    port = Integer.parseInt(hostPart.substring(colon + 1));
+-                } catch (NumberFormatException e) {
+-                    port = 22;
+-                }
+-            }
+-            String pinned = prefs.getString(PREF_HOST_KEY, null);
+-            final String pinHost = host;
+-            return new SftpTarget(
+-                    host,
+-                    port,
+-                    user == null ? "" : user,
+-                    remoteDir,
+-                    password,
+-                    /* privateKeyPath= */ null,
+-                    pinned,
+-                    (keyType, base64Key, fingerprint) ->
+-                            // Trust on first use: remember what answered, so an impostor on a
+-                            // later connection is refused rather than silently accepted.
+-                            ContextUtils.getAppSharedPreferences()
+-                                    .edit()
+-                                    .putString(PREF_HOST_KEY, base64Key)
+-                                    .apply());
+-        }
+-        if (TYPE_S3.equals(type)) {
+-            String bucket = prefs.getString(PREF_BUCKET, "");
+-            String region = prefs.getString(PREF_REGION, "us-east-1");
+-            if (bucket == null || bucket.isEmpty()) return null;
+-            return new S3Target(
+-                    url,
+-                    region == null || region.isEmpty() ? "us-east-1" : region,
+-                    bucket,
+-                    user == null ? "" : user,
+-                    password == null ? "" : password,
+-                    /* pathStyle= */ true);
+-        }
+-        return null;
+-    }
+-
+     /**
+      * Checks the destination now, so a wrong address or credential fails here rather than during an
+      * unattended upload when nobody is watching.
+      */
+     private void testConnection() {
+-        BackupTarget target = buildTarget();
++        BackupTarget target = BackupTargets.fromPreferences();
+         if (target == null) {
+             Toast.makeText(getActivity(), "Fill in the address first", Toast.LENGTH_SHORT).show();
+             return;
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupPasswordDialog.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupPasswordDialog.java
+new file mode 100644
+index 0000000000000..00978f4fbc7e0
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/BackupPasswordDialog.java
+@@ -0,0 +1,113 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.settings;
++
++import android.app.Activity;
++import android.app.AlertDialog;
++import android.text.InputType;
++import android.widget.Button;
++import android.widget.EditText;
++import android.widget.LinearLayout;
++
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++import org.chromium.ui.widget.Toast;
++
++/**
++ * Asks for the backup password.
++ *
++ * <p>Shared by the export flow and by enrolling automatic backups, so the two cannot drift apart on
++ * what counts as an acceptable password.
++ *
++ * <p>Enforces a length floor rather than a character-class rule: length is what actually resists the
++ * offline attack this password has to survive, since an uploaded archive can be ground against
++ * indefinitely.
++ */
++@NullMarked
++public final class BackupPasswordDialog {
++    /** Shortest password accepted anywhere in the backup feature. */
++    private static final int MINIMUM_LENGTH = 10;
++
++    /** Callback carrying the password the user typed. The caller owns and should clear it. */
++    public interface PasswordCallback {
++        void onPassword(char[] password);
++    }
++
++    private BackupPasswordDialog() {}
++
++    /**
++     * @param confirm whether to require the password twice, for cases where a typo would produce an
++     *     archive nobody can open.
++     */
++    public static void show(
++            @Nullable Activity activity,
++            boolean confirm,
++            String title,
++            String message,
++            PasswordCallback callback) {
++        if (activity == null) return;
++
++        LinearLayout layout = new LinearLayout(activity);
++        layout.setOrientation(LinearLayout.VERTICAL);
++        int pad = Math.round(24 * activity.getResources().getDisplayMetrics().density);
++        layout.setPadding(pad, pad / 2, pad, 0);
++
++        EditText first = new EditText(activity);
++        first.setHint("Backup password");
++        first.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
++        layout.addView(first);
++
++        EditText second = null;
++        if (confirm) {
++            second = new EditText(activity);
++            second.setHint("Repeat password");
++            second.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
++            layout.addView(second);
++        }
++        final EditText repeat = second;
++
++        AlertDialog dialog =
++                new AlertDialog.Builder(activity)
++                        .setTitle(title)
++                        .setMessage(message)
++                        .setView(layout)
++                        .setNegativeButton("Cancel", (d, which) -> d.dismiss())
++                        .setPositiveButton("Continue", (d, which) -> {})
++                        .create();
++
++        // The positive button's listener is replaced after show(), because the stock one dismisses
++        // the dialog whatever the listener does — which would throw away what the user typed the
++        // moment validation rejected it.
++        dialog.setOnShowListener(
++                shown -> {
++                    Button positive = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
++                    positive.setOnClickListener(
++                            view -> {
++                                String value = first.getText().toString();
++                                if (value.length() < MINIMUM_LENGTH) {
++                                    Toast.makeText(
++                                                    activity,
++                                                    "Use at least "
++                                                            + MINIMUM_LENGTH
++                                                            + " characters.",
++                                                    Toast.LENGTH_SHORT)
++                                            .show();
++                                    return;
++                                }
++                                if (repeat != null && !value.equals(repeat.getText().toString())) {
++                                    Toast.makeText(
++                                                    activity,
++                                                    "The passwords do not match.",
++                                                    Toast.LENGTH_SHORT)
++                                            .show();
++                                    return;
++                                }
++                                dialog.dismiss();
++                                callback.onPassword(value.toCharArray());
++                            });
++                });
++        dialog.show();
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
+index bd4d291f67ceb..ce52a4e824418 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
+@@ -13,10 +13,6 @@ import android.os.Bundle;
+ import android.hardware.biometrics.BiometricPrompt;
+ import android.os.Build;
+ import android.os.CancellationSignal;
+-import android.text.InputType;
+-import android.widget.Button;
+-import android.widget.EditText;
+-import android.widget.LinearLayout;
+ 
+ import androidx.preference.Preference;
+ 
+@@ -31,7 +27,13 @@ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.build.annotations.Nullable;
+ import org.chromium.chrome.R;
+ import org.chromium.chrome.browser.backup.BackupCrypto;
++import org.chromium.chrome.browser.backup.BackupProgress;
+ import org.chromium.chrome.browser.backup.BackupPipeline;
++import org.chromium.chrome.browser.backup.BackupPrefs;
++import org.chromium.chrome.browser.backup.BackupTarget;
++import org.chromium.chrome.browser.backup.BackupTargets;
++import org.chromium.chrome.browser.backup.CrashReports;
++import org.chromium.chrome.browser.backup.IncrementalBackup;
+ import org.chromium.chrome.browser.backup.ProfileArchive;
+ import org.chromium.chrome.browser.lifetime.ApplicationLifetime;
+ import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
+@@ -75,6 +77,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+ 
+     private static final int REQUEST_EXPORT = 3001;
+     private static final int REQUEST_IMPORT = 3002;
++    private static final int REQUEST_CRASH_EXPORT = 3003;
+ 
+     // Non-translated strings, matching the convention DeveloperSettings uses for
+     // pages that are not part of upstream Chrome.
+@@ -88,28 +91,9 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+         "app_chrome", "app_tabs", "app_active_tabs", "shared_prefs", "databases",
+     };
+ 
+-    /**
+-     * Directory names skipped anywhere in the tree. These are pure caches: they
+-     * dominate the profile on disk (hundreds of MB) while carrying nothing the
+-     * user would miss, and some contain absolute paths that would not survive
+-     * being restored onto another device anyway.
+-     */
+-    private static final String[] SKIP_DIRS = {
+-        "Cache", "Code Cache", "GPUCache", "DawnCache", "DawnGraphiteCache", "DawnWebGPUCache",
+-        "GPUPersistentCache", "Crashpad", "Crash Reports", "component_crx_cache",
+-        "extensions_crx_cache", "OnDeviceHeadSuggestModel", "Subresource Filter",
+-        "Shared Dictionary", "blob_storage", "Service Worker",
+-    };
+-
+     private final NonNullObservableSupplier<String> mPageTitle =
+             ObservableSuppliers.createNonNull(MSG_TITLE);
+ 
+-    /** Preference storing IndexedDB origins the user chose to leave out. */
+-    private static final String PREF_EXCLUDED_ORIGINS = "saulium_backup_excluded_origins";
+-
+-    /** When set, restoring on this device needs the password as well as a fingerprint. */
+-    private static final String PREF_REQUIRE_BOTH = "saulium_backup_require_both";
+-
+     /** Held between the password prompt and the file picker returning. */
+     private char[] mPendingPassword = new char[0];
+ 
+@@ -136,9 +120,9 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+             toggle.setChecked(requireBoth());
+             toggle.setOnPreferenceChangeListener(
+                     (pref, value) -> {
+-                        org.chromium.base.ContextUtils.getAppSharedPreferences()
++                        BackupPrefs.get()
+                                 .edit()
+-                                .putBoolean(PREF_REQUIRE_BOTH, (Boolean) value)
++                                .putBoolean(BackupPrefs.REQUIRE_BOTH, (Boolean) value)
+                                 .apply();
+                         return true;
+                     });
+@@ -153,6 +137,24 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                     });
+         }
+ 
++        Preference crash = findPreference("export_crash_report");
++        if (crash != null) {
++            crash.setOnPreferenceClickListener(
++                    pref -> {
++                        startCrashExport();
++                        return true;
++                    });
++        }
++
++        Preference restore = findPreference("restore_from_destination");
++        if (restore != null) {
++            restore.setOnPreferenceClickListener(
++                    pref -> {
++                        restoreFromDestination();
++                        return true;
++                    });
++        }
++
+         Preference importPref = findPreference(PREF_IMPORT);
+         if (importPref != null) {
+             importPref.setOnPreferenceClickListener(
+@@ -190,78 +192,18 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                 });
+     }
+ 
+-    /** Callback carrying the password the user typed. */
+-    private interface PasswordCallback {
+-        void onPassword(char[] password);
+-    }
+-
+-    /**
+-     * Asks for the backup password.
+-     *
+-     * <p>Enforces a length floor rather than a character-class rule: length is what actually
+-     * resists the offline attack this password has to survive, since an uploaded archive can be
+-     * ground against indefinitely.
+-     */
+-    private void promptForPassword(boolean confirm, PasswordCallback callback) {
+-        Activity activity = getActivity();
+-        if (activity == null) return;
+-
+-        LinearLayout layout = new LinearLayout(activity);
+-        layout.setOrientation(LinearLayout.VERTICAL);
+-        int pad = Math.round(24 * activity.getResources().getDisplayMetrics().density);
+-        layout.setPadding(pad, pad / 2, pad, 0);
+-
+-        EditText first = new EditText(activity);
+-        first.setHint("Backup password");
+-        first.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+-        layout.addView(first);
+-
+-        EditText second = null;
+-        if (confirm) {
+-            second = new EditText(activity);
+-            second.setHint("Repeat password");
+-            second.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+-            layout.addView(second);
+-        }
+-        final EditText repeat = second;
+-
+-        AlertDialog dialog =
+-                new AlertDialog.Builder(activity)
+-                        .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
+-                        .setMessage(
+-                                confirm
+-                                        ? "This password is the only way to restore the backup on"
+-                                                + " another device. It cannot be recovered if you"
+-                                                + " forget it."
+-                                        : "The password this backup was created with.")
+-                        .setView(layout)
+-                        .setNegativeButton("Cancel", (d, which) -> d.dismiss())
+-                        .setPositiveButton("Continue", (d, which) -> {})
+-                        .create();
+-
+-        // The positive button's listener is replaced after show(), because the stock one dismisses
+-        // the dialog whatever the listener does — which would throw away what the user typed the
+-        // moment validation rejected it.
+-        dialog.setOnShowListener(
+-                shown -> {
+-                    Button positive = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
+-                    positive.setOnClickListener(
+-                            view -> {
+-                                String value = first.getText().toString();
+-                                if (value.length() < 10) {
+-                                    toast("Use at least 10 characters.");
+-                                    return;
+-                                }
+-                                if (repeat != null
+-                                        && !value.equals(repeat.getText().toString())) {
+-                                    toast("The passwords do not match.");
+-                                    return;
+-                                }
+-                                dialog.dismiss();
+-                                callback.onPassword(value.toCharArray());
+-                            });
+-                });
+-        dialog.show();
++    /** Asks for the backup password; see {@link BackupPasswordDialog}. */
++    private void promptForPassword(
++            boolean confirm, BackupPasswordDialog.PasswordCallback callback) {
++        BackupPasswordDialog.show(
++                getActivity(),
++                confirm,
++                confirm ? "Set a backup password" : "Enter the backup password",
++                confirm
++                        ? "This password is the only way to restore the backup on another device."
++                                + " It cannot be recovered if you forget it."
++                        : "The password this backup was created with.",
++                callback);
+     }
+ 
+     private static String suggestedFileName() {
+@@ -304,7 +246,10 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+         if (resultCode != Activity.RESULT_OK || data == null || data.getData() == null) return;
+         Uri uri = data.getData();
+ 
+-        if (requestCode == REQUEST_EXPORT) {
++        if (requestCode == REQUEST_CRASH_EXPORT) {
++            toast("Saving crash report…");
++            PostTask.postTask(TaskTraits.BEST_EFFORT_MAY_BLOCK, () -> runCrashExport(uri));
++        } else if (requestCode == REQUEST_EXPORT) {
+             toast("Exporting profile…");
+             PostTask.postTask(TaskTraits.BEST_EFFORT_MAY_BLOCK, () -> runExport(uri));
+         } else if (requestCode == REQUEST_IMPORT) {
+@@ -352,7 +297,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                                 root,
+                                 scratch,
+                                 out,
+-                                excludedOrigins(),
++                                BackupPrefs.excludedOrigins(),
+                                 password,
+                                 publicKey,
+                                 /* smallest= */ false);
+@@ -373,15 +318,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+     }
+ 
+     private boolean requireBoth() {
+-        return org.chromium.base.ContextUtils.getAppSharedPreferences()
+-                .getBoolean(PREF_REQUIRE_BOTH, false);
+-    }
+-
+-    /** IndexedDB origins the user chose to leave out. Empty by default: everything is included. */
+-    private Set<String> excludedOrigins() {
+-        return new HashSet<>(
+-                org.chromium.base.ContextUtils.getAppSharedPreferences()
+-                        .getStringSet(PREF_EXCLUDED_ORIGINS, java.util.Collections.emptySet()));
++        return BackupPrefs.bool(BackupPrefs.REQUIRE_BOTH);
+     }
+ 
+     /**
+@@ -411,7 +348,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+             toast("No site data stored yet.");
+             return;
+         }
+-        Set<String> excluded = excludedOrigins();
++        Set<String> excluded = BackupPrefs.excludedOrigins();
+         String[] labels = new String[origins.size()];
+         boolean[] included = new boolean[origins.size()];
+         for (int i = 0; i < origins.size(); i++) {
+@@ -435,9 +372,9 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                             for (int i = 0; i < origins.size(); i++) {
+                                 if (!included[i]) nowExcluded.add(origins.get(i).origin);
+                             }
+-                            org.chromium.base.ContextUtils.getAppSharedPreferences()
++                            BackupPrefs.get()
+                                     .edit()
+-                                    .putStringSet(PREF_EXCLUDED_ORIGINS, nowExcluded)
++                                    .putStringSet(BackupPrefs.EXCLUDED_ORIGINS, nowExcluded)
+                                     .apply();
+                             toast(
+                                     nowExcluded.isEmpty()
+@@ -462,14 +399,35 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+             runLegacyZipImport(source);
+             return;
+         }
+-        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> promptForRestore(source));
++        PostTask.postTask(
++                TaskTraits.UI_DEFAULT,
++                () ->
++                        promptForUnlock(
++                                (password, cipher) ->
++                                        PostTask.postTask(
++                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                                () ->
++                                                        runEncryptedImport(
++                                                                source, password, cipher))));
+     }
+ 
+     /**
+      * Chooses how to unlock a restore: fingerprint if this device holds the key, otherwise the
+      * password. The password is always offered, because a device key is lost with the device.
+      */
+-    private void promptForRestore(Uri source) {
++    /**
++     * Receives whichever credential the user proved.
++     *
++     * <p>Always invoked on the UI thread. It is the continuation of a dialog flow, and callers
++     * build UI from it — a progress dialog cannot be constructed off the UI thread. Each caller
++     * posts its own blocking work, so delivering on a background thread here would be both wrong
++     * and redundant.
++     */
++    private interface UnlockCallback {
++        void onUnlocked(char[] password, @Nullable Cipher cipher);
++    }
++
++    private void promptForUnlock(UnlockCallback callback) {
+         Activity activity = getActivity();
+         if (activity == null) return;
+ 
+@@ -482,10 +440,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+         if (privateKey == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.P) {
+             promptForPassword(
+                     /* confirm= */ false,
+-                    password ->
+-                            PostTask.postTask(
+-                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
+-                                    () -> runEncryptedImport(source, password, null)));
++                    password -> callback.onUnlocked(password, null));
+             return;
+         }
+ 
+@@ -497,10 +452,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+             Log.w(TAG, "Device key unusable, falling back to password", e);
+             promptForPassword(
+                     /* confirm= */ false,
+-                    password ->
+-                            PostTask.postTask(
+-                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
+-                                    () -> runEncryptedImport(source, password, null)));
++                    password -> callback.onUnlocked(password, null));
+             return;
+         }
+ 
+@@ -519,10 +471,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                 (dialog, which) ->
+                         promptForPassword(
+                                 /* confirm= */ false,
+-                                password ->
+-                                        PostTask.postTask(
+-                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
+-                                                () -> runEncryptedImport(source, password, null))));
++                                password -> callback.onUnlocked(password, null)));
+ 
+         builder.build()
+                 .authenticate(
+@@ -535,11 +484,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                                     BiometricPrompt.AuthenticationResult result) {
+                                 Cipher authorised = result.getCryptoObject().getCipher();
+                                 if (!requireBoth()) {
+-                                    PostTask.postTask(
+-                                            TaskTraits.BEST_EFFORT_MAY_BLOCK,
+-                                            () ->
+-                                                    runEncryptedImport(
+-                                                            source, new char[0], authorised));
++                                    callback.onUnlocked(new char[0], authorised);
+                                     return;
+                                 }
+                                 // Two factors: the fingerprint has been proven, now prove the
+@@ -548,12 +493,7 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                                 // be theatre.
+                                 promptForPassword(
+                                         /* confirm= */ false,
+-                                        typed ->
+-                                                PostTask.postTask(
+-                                                        TaskTraits.BEST_EFFORT_MAY_BLOCK,
+-                                                        () ->
+-                                                                runEncryptedImport(
+-                                                                        source, typed, null)));
++                                        typed -> callback.onUnlocked(typed, null));
+                             }
+ 
+                             @Override
+@@ -568,6 +508,299 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+         return android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG;
+     }
+ 
++    // ------------------------------------------------------------ crash export
++
++    /**
++     * Offers to save whatever crash evidence exists.
++     *
++     * <p>Checked before the picker opens: sending someone to choose a filename and then telling
++     * them there was nothing to save is a worse experience than saying so up front.
++     */
++    private void startCrashExport() {
++        PostTask.postTask(
++                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                () -> {
++                    int count = CrashReports.list().size();
++                    PostTask.postTask(
++                            TaskTraits.UI_DEFAULT,
++                            () -> {
++                                if (count == 0) {
++                                    toast("No crash reports on this device");
++                                    return;
++                                }
++                                Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
++                                intent.addCategory(Intent.CATEGORY_OPENABLE);
++                                intent.setType("application/zip");
++                                intent.putExtra(
++                                        Intent.EXTRA_TITLE,
++                                        String.format(
++                                                Locale.US,
++                                                "saulium-crash-%d.zip",
++                                                System.currentTimeMillis() / 1000));
++                                startActivityForResult(intent, REQUEST_CRASH_EXPORT);
++                            });
++                });
++    }
++
++    private void runCrashExport(Uri target) {
++        try (OutputStream out = getActivity().getContentResolver().openOutputStream(target)) {
++            if (out == null) throw new IOException("could not open the chosen file");
++            int written = CrashReports.exportTo(out, null);
++            postToast(
++                    written == 0
++                            ? "No crash reports to save"
++                            : String.format(Locale.US, "Saved %d crash report(s)", written));
++        } catch (Exception e) {
++            Log.e(TAG, "crash export failed", e);
++            postToast("Could not save the crash report: " + e.getMessage());
++        }
++    }
++
++    // --------------------------------------------------- restore from a server
++
++    /** Lists what the configured destination holds and offers to restore one of them. */
++    private void restoreFromDestination() {
++        BackupTarget target = BackupTargets.fromPreferences();
++        if (target == null) {
++            toast("Set a backup destination first");
++            return;
++        }
++        toast("Looking for backups…");
++        PostTask.postTask(
++                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                () -> {
++                    List<String> snapshots;
++                    try {
++                        snapshots = IncrementalBackup.listSnapshots(target);
++                    } catch (IOException e) {
++                        Log.w(TAG, "Could not list snapshots", e);
++                        postToast("Could not reach the destination: " + e.getMessage());
++                        return;
++                    }
++                    PostTask.postTask(
++                            TaskTraits.UI_DEFAULT, () -> showSnapshotPicker(target, snapshots));
++                });
++    }
++
++    private void showSnapshotPicker(BackupTarget target, List<String> snapshots) {
++        Activity activity = getActivity();
++        if (activity == null) return;
++        if (snapshots.isEmpty()) {
++            toast("No backups found at that destination");
++            return;
++        }
++
++        java.text.SimpleDateFormat format =
++                new java.text.SimpleDateFormat("d MMM yyyy, HH:mm", Locale.getDefault());
++        String[] labels = new String[snapshots.size()];
++        for (int i = 0; i < snapshots.size(); i++) {
++            long stamp = IncrementalBackup.timestampOf(snapshots.get(i));
++            labels[i] = stamp < 0 ? snapshots.get(i) : format.format(new java.util.Date(stamp));
++        }
++
++        new AlertDialog.Builder(activity)
++                .setTitle("Restore which backup?")
++                .setItems(
++                        labels,
++                        (dialog, which) -> confirmSnapshotRestore(target, snapshots.get(which)))
++                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
++                .show();
++    }
++
++    private void confirmSnapshotRestore(BackupTarget target, String snapshot) {
++        Activity activity = getActivity();
++        if (activity == null) return;
++        new AlertDialog.Builder(activity)
++                .setTitle("Replace this profile?")
++                .setMessage(
++                        "Everything currently in this browser is discarded and replaced with the"
++                            + " contents of the backup. This cannot be undone. The browser restarts"
++                            + " when the restore finishes.")
++                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
++                .setPositiveButton(
++                        "Restore",
++                        (dialog, which) -> {
++                            dialog.dismiss();
++                            promptForUnlock(
++                                    (password, cipher) -> {
++                                        DialogProgress progress =
++                                                new DialogProgress(activity, "Restoring backup");
++                                        PostTask.postTask(
++                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                                () ->
++                                                        runSnapshotRestore(
++                                                                target,
++                                                                snapshot,
++                                                                password,
++                                                                cipher,
++                                                                progress));
++                                    });
++                        })
++                .show();
++    }
++
++    private void runSnapshotRestore(
++            BackupTarget target,
++            String snapshot,
++            char[] password,
++            @Nullable Cipher cipher,
++            DialogProgress progress) {
++        File root = dataDirRoot();
++        File staging = new File(root, "profile_import_staging");
++        File scratch = new File(getActivity().getCacheDir(), "restore_scratch");
++        deleteRecursively(staging);
++        staging.mkdirs();
++        scratch.mkdirs();
++
++        int files;
++        try {
++            files =
++                    IncrementalBackup.restore(
++                            target, snapshot, scratch, staging, password, cipher, progress);
++        } catch (Exception e) {
++            Log.e(TAG, "snapshot restore failed", e);
++            deleteRecursively(staging);
++            deleteRecursively(scratch);
++            progress.dismiss();
++            postToast("Restore failed: " + e.getMessage());
++            return;
++        } finally {
++            java.util.Arrays.fill(password, ' ');
++            deleteRecursively(scratch);
++        }
++
++        progress.dismiss();
++        if (files == 0) {
++            deleteRecursively(staging);
++            postToast("Restore failed: that backup contained no files");
++            return;
++        }
++        swapStagedProfile(staging, root, files);
++    }
++
++    /**
++     * A determinate progress dialog driven by {@link BackupProgress}.
++     *
++     * <p>In-app rather than a notification because a restore is something the user is sitting and
++     * waiting for, and because it ends by restarting the browser.
++     */
++    private class DialogProgress implements BackupProgress {
++        private final AlertDialog mDialog;
++        private final android.widget.TextView mLabel;
++        private final android.widget.TextView mPercent;
++        private final android.widget.ProgressBar mBar;
++        private final android.widget.ProgressBar mSpinner;
++
++        DialogProgress(Activity activity, String title) {
++            float density = activity.getResources().getDisplayMetrics().density;
++            int pad = Math.round(24 * density);
++            int gap = Math.round(12 * density);
++            int spinnerSize = Math.round(22 * density);
++
++            android.widget.LinearLayout layout = new android.widget.LinearLayout(activity);
++            layout.setOrientation(android.widget.LinearLayout.VERTICAL);
++            layout.setPadding(pad, gap, pad, gap);
++
++            // Spinner beside the stage name. The bar answers "how far through this stage", the
++            // spinner answers "is anything still happening" — a determinate bar that stops moving
++            // during a slow file looks identical to one that has hung.
++            android.widget.LinearLayout row = new android.widget.LinearLayout(activity);
++            row.setOrientation(android.widget.LinearLayout.HORIZONTAL);
++            row.setGravity(android.view.Gravity.CENTER_VERTICAL);
++
++            mSpinner = new android.widget.ProgressBar(activity);
++            mSpinner.setIndeterminate(true);
++            android.widget.LinearLayout.LayoutParams spinnerParams =
++                    new android.widget.LinearLayout.LayoutParams(spinnerSize, spinnerSize);
++            spinnerParams.setMarginEnd(gap);
++            row.addView(mSpinner, spinnerParams);
++
++            mLabel = new android.widget.TextView(activity);
++            row.addView(
++                    mLabel,
++                    new android.widget.LinearLayout.LayoutParams(
++                            0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
++            layout.addView(row);
++
++            android.widget.LinearLayout barRow = new android.widget.LinearLayout(activity);
++            barRow.setOrientation(android.widget.LinearLayout.HORIZONTAL);
++            barRow.setGravity(android.view.Gravity.CENTER_VERTICAL);
++            android.widget.LinearLayout.LayoutParams barRowParams =
++                    new android.widget.LinearLayout.LayoutParams(
++                            android.view.ViewGroup.LayoutParams.MATCH_PARENT,
++                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
++            barRowParams.topMargin = gap;
++            layout.addView(barRow, barRowParams);
++
++            mBar =
++                    new android.widget.ProgressBar(
++                            activity, null, android.R.attr.progressBarStyleHorizontal);
++            mBar.setMax(100);
++            barRow.addView(
++                    mBar,
++                    new android.widget.LinearLayout.LayoutParams(
++                            0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
++
++            mPercent = new android.widget.TextView(activity);
++            mPercent.setMinEms(3);
++            mPercent.setGravity(android.view.Gravity.END);
++            android.widget.LinearLayout.LayoutParams percentParams =
++                    new android.widget.LinearLayout.LayoutParams(
++                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
++                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
++            percentParams.setMarginStart(gap);
++            barRow.addView(mPercent, percentParams);
++
++            mDialog =
++                    new AlertDialog.Builder(activity)
++                            .setTitle(title)
++                            .setView(layout)
++                            .setCancelable(false)
++                            .create();
++            mDialog.show();
++        }
++
++        @Override
++        public void stage(String label, int index, int count) {
++            PostTask.postTask(
++                    TaskTraits.UI_DEFAULT,
++                    () -> {
++                        mLabel.setText(
++                                String.format(
++                                        Locale.US, "%s (%d of %d)", label, index + 1, count));
++                        mBar.setProgress(0);
++                        mPercent.setText("");
++                    });
++        }
++
++        @Override
++        public void progress(long done, long total) {
++            int percent = total > 0 ? (int) Math.min(100, (done * 100) / total) : 0;
++            PostTask.postTask(
++                    TaskTraits.UI_DEFAULT,
++                    () -> {
++                        boolean known = total > 0;
++                        mBar.setIndeterminate(!known);
++                        if (known) {
++                            mBar.setProgress(percent);
++                            mPercent.setText(String.format(Locale.US, "%d%%", percent));
++                        } else {
++                            // No denominator, so no number. Showing "0%" for an unknown total
++                            // reads as stalled.
++                            mPercent.setText("");
++                        }
++                    });
++        }
++
++        void dismiss() {
++            PostTask.postTask(
++                    TaskTraits.UI_DEFAULT,
++                    () -> {
++                        if (mDialog.isShowing()) mDialog.dismiss();
++                    });
++        }
++    }
++
+     private void runEncryptedImport(
+             Uri source, char[] password, @Nullable Cipher cipher) {
+         File root = dataDirRoot();
+@@ -699,20 +932,6 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+ 
+     // ------------------------------------------------------------------ utils
+ 
+-    private static boolean shouldSkip(String dirName) {
+-        for (String skip : SKIP_DIRS) {
+-            if (skip.equals(dirName)) return true;
+-        }
+-        return false;
+-    }
+-
+-    private static @Nullable String relativePath(File root, File file) {
+-        String rootPath = root.getAbsolutePath() + File.separator;
+-        String filePath = file.getAbsolutePath();
+-        if (!filePath.startsWith(rootPath)) return null;
+-        return filePath.substring(rootPath.length());
+-    }
+-
+     private static long copy(InputStream in, OutputStream out) throws IOException {
+         byte[] buffer = new byte[16 * 1024];
+         long total = 0;
+diff --git a/components/background_task_scheduler/android/java/src/org/chromium/components/background_task_scheduler/BackgroundTaskSchedulerExternalUma.java b/components/background_task_scheduler/android/java/src/org/chromium/components/background_task_scheduler/BackgroundTaskSchedulerExternalUma.java
+index 40968c0f099c9..84bd5fceb3ac3 100644
+--- a/components/background_task_scheduler/android/java/src/org/chromium/components/background_task_scheduler/BackgroundTaskSchedulerExternalUma.java
++++ b/components/background_task_scheduler/android/java/src/org/chromium/components/background_task_scheduler/BackgroundTaskSchedulerExternalUma.java
+@@ -237,6 +237,11 @@ public abstract class BackgroundTaskSchedulerExternalUma {
+                 return "PumaUpload";
+             case TaskIds.STRUCTURED_METRICS_UPLOAD_JOB_ID:
+                 return "StructuredMetricsUpload";
++            case TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID:
++                // Saulium. Needed even though this build reports no metrics: reportTaskFinished()
++                // runs for every completed task, and the assert below is live whenever
++                // enable_java_asserts is set, so an unlisted id crashes the browser process.
++                return "SauliumBackupUpload";
+         }
+         assert false;
+         return null;
+diff --git a/components/background_task_scheduler/task_ids.h b/components/background_task_scheduler/task_ids.h
+index b73f051b5768e..5e9869d436aea 100644
+--- a/components/background_task_scheduler/task_ids.h
++++ b/components/background_task_scheduler/task_ids.h
+@@ -156,6 +156,10 @@ enum class TaskIds {
+   DWA_UPLOAD_JOB_ID = 117,
+   PUMA_UPLOAD_JOB_ID = 118,
+   STRUCTURED_METRICS_UPLOAD_JOB_ID = 119,
++  // Saulium: uploads an encrypted profile backup after the browser is closed.
++  // Numbered well clear of the upstream range so pulling in a new Chromium does
++  // not collide with ids added there in the meantime.
++  SAULIUM_BACKUP_UPLOAD_JOB_ID = 200,
+ };
+ 
+ }  // namespace background_task

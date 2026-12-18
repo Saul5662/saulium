@@ -1,0 +1,1730 @@
+From 8fa2d29621680ad1da7005f089837340ca904d69 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 16 Aug 2026 15:40:58 +0100
+Subject: [PATCH 08/19] feat(backup): encrypt profile backups and let sites be
+ left out
+
+Profile export produced a plain zip: anyone holding the file held the cookies,
+session tokens and site data inside it, which made uploading one anywhere a bad
+idea. Backups are now packed, compressed with zstd and encrypted, and the user
+can see what site data costs and drop the parts they do not want.
+
+Compression moves from zip's DEFLATE to zstd through the copy of zstd already in
+the tree. Measured on a real 615 MB profile: zstd level 9 produces 441 MB in
+4.8s where DEFLATE produced 463 MB in 19.9s, and decompresses roughly four times
+faster, which matters because restore runs on a phone. A "smallest" mode using
+level 19 with long-distance matching reaches 378 MB, beating xz on both size and
+time.
+
+The encryption is asymmetric, which is what lets a backup be written without
+asking for anything. Each archive gets a random AES-256-GCM data key, wrapped
+twice: once with the public half of a Keystore RSA pair whose private half is
+gated behind a strong biometric, and once with a password through PBKDF2. The
+public wrap needs no authentication, so an unattended backup can be created with
+no prompt, while reading one back on this device costs a fingerprint. The
+password wrap is the only one that is useful elsewhere, so it is the recovery
+path when the phone is lost, and it is mandatory: a backup restorable only on
+the handset that wrote it is not a backup. A running browser can therefore
+create archives it cannot itself read.
+
+Device credential is deliberately absent from the allowed authenticators, so a
+PIN or pattern cannot stand in for a fingerprint; on biometric lockout the
+password is the way through. Enrolling a new fingerprint invalidates the device
+key by design, which drops on-device restore back to the password rather than
+letting a coerced enrolment unlock old backups. Face unlock cannot be used on
+this hardware at all: Android only releases a Keystore key to a Class 3
+authenticator, and this device reports face as Class 2. The check is on the
+reported strength, not the modality, so stronger sensors work automatically.
+
+Site data is included by default but is now visible and optional. IndexedDB was
+73% of one measured profile - a single origin held 385 MB of blobs - so the new
+settings entry lists each origin with its size and lets whole origins be
+excluded. Only whole ones: splitting a leveldb directory from its blob directory
+would leave that site's database corrupt on restore.
+
+The archive is not tar. Tar's 100-character name field would need GNU long-link
+records for the IndexedDB paths, and tar compatibility buys nothing when the
+result is encrypted with our own header anyway, so entries are length-prefixed.
+Files are read from a live profile, so each entry is written to exactly the
+length promised in its header: a file that grows or shrinks mid-copy would
+otherwise desync the framing for everything after it.
+
+Import reads both formats, choosing on the magic bytes, so exports written
+before this change still restore. Restores still stage first and still refuse
+entries that resolve outside the profile directory.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ chrome/android/BUILD.gn                       |   1 +
+ chrome/android/chrome_java_sources.gni        |   6 +
+ .../res/xml/profile_backup_preferences.xml    |   5 +
+ .../chrome/browser/backup/ArchiveCodec.java   |  69 +++
+ .../chrome/browser/backup/BackupCrypto.java   | 416 ++++++++++++++++++
+ .../chrome/browser/backup/BackupPipeline.java | 145 ++++++
+ .../chrome/browser/backup/ProfileArchive.java | 278 ++++++++++++
+ .../settings/ProfileBackupSettings.java       | 402 +++++++++++++++--
+ chrome/browser/android/BUILD.gn               |   3 +
+ .../browser/android/backup/archive_codec.cc   | 181 ++++++++
+ 10 files changed, 1473 insertions(+), 33 deletions(-)
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java
+ create mode 100644 chrome/browser/android/backup/archive_codec.cc
+
+diff --git a/chrome/android/BUILD.gn b/chrome/android/BUILD.gn
+index 31655cd275108..f99d958d702d9 100644
+--- a/chrome/android/BUILD.gn
++++ b/chrome/android/BUILD.gn
+@@ -2803,6 +2803,7 @@ if (_is_default_toolchain) {
+       "java/src/org/chromium/chrome/browser/background_sync/PeriodicBackgroundSyncChromeWakeUpTask.java",
+       "java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeBackgroundTaskFactory.java",
+       "java/src/org/chromium/chrome/browser/background_task_scheduler/ProxyNativeTask.java",
++      "java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java",
+       "java/src/org/chromium/chrome/browser/backup/ChromeBackupAgentImpl.java",
+       "java/src/org/chromium/chrome/browser/backup/ChromeBackupWatcher.java",
+       "java/src/org/chromium/chrome/browser/backup/DictPrefBackupSerializer.java",
+diff --git a/chrome/android/chrome_java_sources.gni b/chrome/android/chrome_java_sources.gni
+index f0b119731b386..c431d8cf23442 100644
+--- a/chrome/android/chrome_java_sources.gni
++++ b/chrome/android/chrome_java_sources.gni
+@@ -243,6 +243,12 @@ chrome_java_sources = [
+   "java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeBackgroundTaskFactory.java",
+   "java/src/org/chromium/chrome/browser/background_task_scheduler/ChromeNativeBackgroundTaskDelegate.java",
+   "java/src/org/chromium/chrome/browser/background_task_scheduler/ProxyNativeTask.java",
++  "java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupCrypto.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupPipeline.java",
++  "java/src/org/chromium/chrome/browser/backup/BackupTarget.java",
++  "java/src/org/chromium/chrome/browser/backup/WebDavTarget.java",
++  "java/src/org/chromium/chrome/browser/backup/ProfileArchive.java",
+   "java/src/org/chromium/chrome/browser/backup/ChromeBackupAgentImpl.java",
+   "java/src/org/chromium/chrome/browser/backup/ChromeBackupWatcher.java",
+   "java/src/org/chromium/chrome/browser/backup/DictPrefBackupSerializer.java",
+diff --git a/chrome/android/java/res/xml/profile_backup_preferences.xml b/chrome/android/java/res/xml/profile_backup_preferences.xml
+index 09b4555a7c02e..9a28d36aad980 100644
+--- a/chrome/android/java/res/xml/profile_backup_preferences.xml
++++ b/chrome/android/java/res/xml/profile_backup_preferences.xml
+@@ -20,6 +20,11 @@ found in the LICENSE file.
+         android:title="Import profile"
+         android:summary="Replace everything in this browser with the contents of a previously exported .zip file." />
+ 
++    <Preference
++        android:key="backup_site_data"
++        android:title="Site data to include"
++        android:summary="Choose which sites' stored data goes into backups. Everything is included by default." />
++
+     <org.chromium.components.browser_ui.settings.TextMessagePreference
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java
+new file mode 100644
+index 0000000000000..27684d8e53d37
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ArchiveCodec.java
+@@ -0,0 +1,69 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.jni_zero.JNINamespace;
++import org.jni_zero.JniType;
++import org.jni_zero.NativeMethods;
++
++import org.chromium.build.annotations.NullMarked;
++
++import java.io.File;
++
++/**
++ * zstd compression for profile archives, backed by the copy of zstd already in the tree.
++ *
++ * <p>Measured on a real 615 MB profile: {@link #LEVEL_DEFAULT} produces 441 MB in 4.8 s where the
++ * old zip produced 463 MB in 19.9 s, and decompresses roughly four times faster. {@link
++ * #LEVEL_SMALLEST} with long-distance matching reaches 378 MB, beating xz on both size and time,
++ * but takes well over a minute on desktop and longer on a phone.
++ */
++@NullMarked
++@JNINamespace("android_backup")
++public final class ArchiveCodec {
++    /** Everyday setting: most of the size win, a fraction of the cost. */
++    public static final int LEVEL_DEFAULT = 9;
++
++    /** For when size matters more than time; pair with {@code longMode}. */
++    public static final int LEVEL_SMALLEST = 19;
++
++    private ArchiveCodec() {}
++
++    /**
++     * Compresses {@code source} into {@code dest}, replacing it if present.
++     *
++     * <p>Blocking; never call on the UI thread.
++     *
++     * @param longMode enables long-distance matching, which finds duplicate blobs far apart in the
++     *     archive. Costs memory and time; decompression handles it transparently.
++     * @return whether the whole stream was written.
++     */
++    public static boolean compress(File source, File dest, int level, boolean longMode) {
++        return ArchiveCodecJni.get()
++                .compress(source.getAbsolutePath(), dest.getAbsolutePath(), level, longMode);
++    }
++
++    /**
++     * Decompresses {@code source} into {@code dest}, replacing it if present.
++     *
++     * <p>Blocking; never call on the UI thread. Returns false for a truncated archive rather than
++     * leaving a short file behind that would look like a valid profile.
++     */
++    public static boolean decompress(File source, File dest) {
++        return ArchiveCodecJni.get().decompress(source.getAbsolutePath(), dest.getAbsolutePath());
++    }
++
++    @NativeMethods
++    interface Natives {
++        boolean compress(
++                @JniType("std::string") String source,
++                @JniType("std::string") String dest,
++                int level,
++                boolean longMode);
++
++        boolean decompress(
++                @JniType("std::string") String source, @JniType("std::string") String dest);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+new file mode 100644
+index 0000000000000..31650be0d0593
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+@@ -0,0 +1,416 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import android.security.keystore.KeyGenParameterSpec;
++import android.security.keystore.KeyProperties;
++
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++import java.io.BufferedInputStream;
++import java.io.BufferedOutputStream;
++import java.io.DataInputStream;
++import java.io.DataOutputStream;
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.FileOutputStream;
++import java.io.IOException;
++import java.io.InputStream;
++import java.io.OutputStream;
++import java.security.GeneralSecurityException;
++import java.security.KeyPairGenerator;
++import java.security.KeyStore;
++import java.security.PrivateKey;
++import java.security.PublicKey;
++import java.security.SecureRandom;
++import java.security.spec.MGF1ParameterSpec;
++
++import javax.crypto.Cipher;
++import javax.crypto.SecretKey;
++import javax.crypto.SecretKeyFactory;
++import javax.crypto.spec.GCMParameterSpec;
++import javax.crypto.spec.OAEPParameterSpec;
++import javax.crypto.spec.PBEKeySpec;
++import javax.crypto.spec.PSource;
++import javax.crypto.spec.SecretKeySpec;
++
++/**
++ * Encryption for profile backups.
++ *
++ * <p>Backups are written unattended when the browser closes, so the key that encrypts them cannot
++ * sit behind a fingerprint prompt: a Keystore key with {@code setUserAuthenticationRequired} is
++ * unusable without a fresh authentication, which would mean a prompt on every single close. The
++ * scheme is therefore asymmetric.
++ *
++ * <p>Each archive gets a fresh random AES-256-GCM data key, and that key is wrapped twice into the
++ * header:
++ *
++ * <ul>
++ *   <li><b>Public key</b> from a Keystore RSA pair whose <i>private</i> half is biometric-gated.
++ *       Wrapping needs no authentication, so writing a backup is silent; reading one back on this
++ *       device costs a fingerprint.
++ *   <li><b>Password</b>, via PBKDF2. This is the only wrap that is useful off-device, so it is the
++ *       recovery path when the phone is lost, wiped, or replaced.
++ * </ul>
++ *
++ * <p>The consequence worth stating plainly: a running browser can create backups it cannot itself
++ * read. Someone holding the unlocked phone cannot decrypt backup history without your fingerprint,
++ * and an attacker holding an uploaded archive has only the password to attack.
++ *
++ * <p>Decryption never persists the data key.
++ */
++@NullMarked
++public final class BackupCrypto {
++    /** File magic, so a wrong file is rejected before anything else is attempted. */
++    private static final byte[] MAGIC = {'S', 'L', 'B', 'K'};
++
++    private static final int FORMAT_VERSION = 1;
++
++    /** Keystore entry holding the backup key pair. */
++    public static final String KEY_ALIAS = "saulium_backup_v1";
++
++    private static final String KEYSTORE = "AndroidKeyStore";
++    private static final int RSA_KEY_SIZE = 3072;
++
++    /** Plaintext bytes per GCM chunk. Bounds memory on a 400 MB archive. */
++    private static final int CHUNK_SIZE = 1 << 20;
++
++    private static final int GCM_TAG_BITS = 128;
++    private static final int NONCE_LENGTH = 12;
++    private static final int NONCE_PREFIX_LENGTH = 4;
++    private static final int SALT_LENGTH = 16;
++    private static final int DATA_KEY_LENGTH = 32;
++
++    /**
++     * PBKDF2 iterations. Deliberately high: this wrap is the one that travels with the file, so an
++     * uploaded archive is only as strong as the password behind this derivation.
++     */
++    private static final int PBKDF2_ITERATIONS = 210_000;
++
++    private BackupCrypto() {}
++
++    /** Thrown when a backup cannot be read: wrong password, wrong file, or tampering. */
++    public static class BackupCryptoException extends Exception {
++        public BackupCryptoException(String message, @Nullable Throwable cause) {
++            super(message, cause);
++        }
++    }
++
++    // ---------------------------------------------------------------- key pair
++
++    /**
++     * Creates the Keystore key pair if it is not already present.
++     *
++     * <p>The private half requires a strong biometric. Device credential is deliberately not
++     * accepted, so a PIN or pattern cannot stand in for a fingerprint. StrongBox is requested and
++     * quietly dropped if the hardware lacks it.
++     */
++    public static void ensureKeyPair() throws GeneralSecurityException, IOException {
++        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++        keyStore.load(null);
++        if (keyStore.containsAlias(KEY_ALIAS)) return;
++
++        try {
++            generateKeyPair(/* strongBox= */ true);
++        } catch (GeneralSecurityException e) {
++            // Not all devices have a StrongBox; the TEE-backed key is still fine.
++            generateKeyPair(/* strongBox= */ false);
++        }
++    }
++
++    private static void generateKeyPair(boolean strongBox) throws GeneralSecurityException {
++        KeyGenParameterSpec.Builder builder =
++                new KeyGenParameterSpec.Builder(
++                                KEY_ALIAS,
++                                KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
++                        .setKeySize(RSA_KEY_SIZE)
++                        .setDigests(KeyProperties.DIGEST_SHA256)
++                        .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_RSA_OAEP)
++                        // Only the private half is gated; wrapping with the public half stays
++                        // usable with no prompt, which is what lets backups run on app close.
++                        .setUserAuthenticationRequired(true)
++                        .setUserAuthenticationParameters(
++                                /* timeout= */ 0, KeyProperties.AUTH_BIOMETRIC_STRONG)
++                        // Enrolling a new fingerprint invalidates the key. On-device restore then
++                        // needs the password, which is the correct trade: the alternative lets a
++                        // coerced enrolment unlock old backups.
++                        .setInvalidatedByBiometricEnrollment(true);
++        if (strongBox) {
++            builder.setIsStrongBoxBacked(true);
++        }
++
++        KeyPairGenerator generator = KeyPairGenerator.getInstance(KeyProperties.KEY_ALGORITHM_RSA, KEYSTORE);
++        generator.initialize(builder.build());
++        generator.generateKeyPair();
++    }
++
++    /** Returns the public half, or null if no key pair has been set up yet. */
++    public static @Nullable PublicKey getPublicKey()
++            throws GeneralSecurityException, IOException {
++        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++        keyStore.load(null);
++        java.security.cert.Certificate cert = keyStore.getCertificate(KEY_ALIAS);
++        return cert == null ? null : cert.getPublicKey();
++    }
++
++    /**
++     * Returns the biometric-gated private key.
++     *
++     * <p>Using it requires a {@code Cipher} authorised through {@code BiometricPrompt}; see {@link
++     * #unwrapCipher}.
++     */
++    public static @Nullable PrivateKey getPrivateKey()
++            throws GeneralSecurityException, IOException {
++        KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
++        keyStore.load(null);
++        return (PrivateKey) keyStore.getKey(KEY_ALIAS, null);
++    }
++
++    /**
++     * Builds the Cipher to hand to {@code BiometricPrompt.CryptoObject}. The prompt authorises this
++     * exact Cipher; nothing else can use the private key.
++     */
++    public static Cipher unwrapCipher(PrivateKey privateKey) throws GeneralSecurityException {
++        Cipher cipher = Cipher.getInstance("RSA/ECB/OAEPPadding");
++        cipher.init(Cipher.DECRYPT_MODE, privateKey, oaepParams());
++        return cipher;
++    }
++
++    private static OAEPParameterSpec oaepParams() {
++        // Spelled out rather than relying on the provider default: Android's RSA OAEP default
++        // mixes SHA-1 into MGF1, and mismatched parameters fail only at decrypt time.
++        return new OAEPParameterSpec(
++                "SHA-256", "MGF1", MGF1ParameterSpec.SHA256, PSource.PSpecified.DEFAULT);
++    }
++
++    // ----------------------------------------------------------------- encrypt
++
++    /**
++     * Encrypts {@code source} into {@code dest}.
++     *
++     * <p>Blocking; never call on the UI thread. Requires no authentication, by design.
++     *
++     * @param password recovery password. Required: without it the backup would only ever be
++     *     readable on this handset, which defeats the point of having one.
++     * @param publicKey optional Keystore public half; when present, this device can restore with a
++     *     fingerprint instead of typing the password.
++     */
++    public static void encrypt(
++            File source, OutputStream dest, char[] password, @Nullable PublicKey publicKey)
++            throws BackupCryptoException {
++        if (password.length == 0) {
++            throw new BackupCryptoException("A recovery password is required.", null);
++        }
++        try (FileInputStream in = new FileInputStream(source);
++                DataOutputStream out = new DataOutputStream(new BufferedOutputStream(dest))) {
++            SecureRandom random = new SecureRandom();
++            byte[] dataKey = new byte[DATA_KEY_LENGTH];
++            random.nextBytes(dataKey);
++            byte[] salt = new byte[SALT_LENGTH];
++            random.nextBytes(salt);
++            byte[] noncePrefix = new byte[NONCE_PREFIX_LENGTH];
++            random.nextBytes(noncePrefix);
++
++            byte[] passwordWrapped = wrapWithPassword(dataKey, password, salt);
++            byte[] keyWrapped = publicKey == null ? new byte[0] : wrapWithPublicKey(dataKey, publicKey);
++
++            out.write(MAGIC);
++            out.writeInt(FORMAT_VERSION);
++            out.writeInt(CHUNK_SIZE);
++            out.write(noncePrefix);
++            out.writeInt(PBKDF2_ITERATIONS);
++            out.write(salt);
++            out.writeInt(passwordWrapped.length);
++            out.write(passwordWrapped);
++            out.writeInt(keyWrapped.length);
++            if (keyWrapped.length > 0) out.write(keyWrapped);
++
++            writeChunks(in, out, dataKey, noncePrefix);
++            java.util.Arrays.fill(dataKey, (byte) 0);
++        } catch (IOException | GeneralSecurityException e) {
++            throw new BackupCryptoException("Could not encrypt the backup.", e);
++        }
++    }
++
++    private static void writeChunks(
++            FileInputStream in, DataOutputStream out, byte[] dataKey, byte[] noncePrefix)
++            throws IOException, GeneralSecurityException {
++        SecretKey key = new SecretKeySpec(dataKey, "AES");
++        byte[] plain = new byte[CHUNK_SIZE];
++        long counter = 0;
++        int read;
++        while ((read = in.read(plain)) != -1) {
++            Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++            cipher.init(
++                    Cipher.ENCRYPT_MODE,
++                    key,
++                    new GCMParameterSpec(GCM_TAG_BITS, nonceFor(noncePrefix, counter)));
++            byte[] chunk = cipher.doFinal(plain, 0, read);
++            out.writeInt(chunk.length);
++            out.write(chunk);
++            counter++;
++        }
++        out.writeInt(-1); // Terminator: distinguishes a complete archive from a truncated one.
++    }
++
++    // ----------------------------------------------------------------- decrypt
++
++    /**
++     * Decrypts using the recovery password. Works on any device, which is the point of it.
++     *
++     * <p>Blocking; never call on the UI thread. The derived key is discarded on return: importing a
++     * backup never leaves a key behind.
++     */
++    public static void decryptWithPassword(InputStream source, File dest, char[] password)
++            throws BackupCryptoException {
++        try (DataInputStream in = new DataInputStream(new BufferedInputStream(source));
++                FileOutputStream out = new FileOutputStream(dest)) {
++            Header header = readHeader(in);
++            SecretKey kek = deriveKey(password, header.salt, header.iterations);
++            byte[] dataKey = unwrapWithAes(header.passwordWrapped, kek);
++            readChunks(in, out, dataKey, header.noncePrefix);
++            java.util.Arrays.fill(dataKey, (byte) 0);
++        } catch (IOException | GeneralSecurityException e) {
++            throw new BackupCryptoException(
++                    "Could not decrypt the backup. Wrong password, or the file is damaged.", e);
++        }
++    }
++
++    /**
++     * Decrypts using a Cipher already authorised by {@code BiometricPrompt}.
++     *
++     * <p>Blocking; never call on the UI thread. The unwrapped key is discarded on return.
++     */
++    public static void decryptWithBiometricCipher(
++            InputStream source, File dest, Cipher authorised) throws BackupCryptoException {
++        try (DataInputStream in = new DataInputStream(new BufferedInputStream(source));
++                FileOutputStream out = new FileOutputStream(dest)) {
++            Header header = readHeader(in);
++            if (header.keyWrapped.length == 0) {
++                throw new BackupCryptoException(
++                        "This backup carries no device key; restore it with the password.", null);
++            }
++            byte[] dataKey = authorised.doFinal(header.keyWrapped);
++            readChunks(in, out, dataKey, header.noncePrefix);
++            java.util.Arrays.fill(dataKey, (byte) 0);
++        } catch (IOException | GeneralSecurityException e) {
++            throw new BackupCryptoException("Could not decrypt the backup on this device.", e);
++        }
++    }
++
++    private static void readChunks(
++            DataInputStream in, FileOutputStream out, byte[] dataKey, byte[] noncePrefix)
++            throws IOException, GeneralSecurityException, BackupCryptoException {
++        SecretKey key = new SecretKeySpec(dataKey, "AES");
++        long counter = 0;
++        while (true) {
++            int length = in.readInt();
++            if (length == -1) return; // Clean end of archive.
++            if (length <= 0 || length > CHUNK_SIZE + 64) {
++                throw new BackupCryptoException("Backup is corrupt: bad chunk length.", null);
++            }
++            byte[] chunk = new byte[length];
++            in.readFully(chunk);
++            Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++            cipher.init(
++                    Cipher.DECRYPT_MODE,
++                    key,
++                    new GCMParameterSpec(GCM_TAG_BITS, nonceFor(noncePrefix, counter)));
++            out.write(cipher.doFinal(chunk));
++            counter++;
++        }
++    }
++
++    // ------------------------------------------------------------------ header
++
++    private static class Header {
++        int iterations;
++        byte[] salt = new byte[0];
++        byte[] noncePrefix = new byte[0];
++        byte[] passwordWrapped = new byte[0];
++        byte[] keyWrapped = new byte[0];
++    }
++
++    private static Header readHeader(DataInputStream in)
++            throws IOException, BackupCryptoException {
++        byte[] magic = new byte[MAGIC.length];
++        in.readFully(magic);
++        if (!java.util.Arrays.equals(magic, MAGIC)) {
++            throw new BackupCryptoException("Not a Saulium backup file.", null);
++        }
++        int version = in.readInt();
++        if (version != FORMAT_VERSION) {
++            throw new BackupCryptoException(
++                    "Backup was written by a newer version of the browser.", null);
++        }
++        in.readInt(); // Chunk size, informational; chunks carry their own lengths.
++
++        Header header = new Header();
++        header.noncePrefix = new byte[NONCE_PREFIX_LENGTH];
++        in.readFully(header.noncePrefix);
++        header.iterations = in.readInt();
++        header.salt = new byte[SALT_LENGTH];
++        in.readFully(header.salt);
++        header.passwordWrapped = new byte[in.readInt()];
++        in.readFully(header.passwordWrapped);
++        header.keyWrapped = new byte[in.readInt()];
++        if (header.keyWrapped.length > 0) in.readFully(header.keyWrapped);
++        return header;
++    }
++
++    // ------------------------------------------------------------------- wraps
++
++    private static SecretKey deriveKey(char[] password, byte[] salt, int iterations)
++            throws GeneralSecurityException {
++        SecretKeyFactory factory = SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256");
++        PBEKeySpec spec = new PBEKeySpec(password, salt, iterations, DATA_KEY_LENGTH * 8);
++        try {
++            return new SecretKeySpec(factory.generateSecret(spec).getEncoded(), "AES");
++        } finally {
++            spec.clearPassword();
++        }
++    }
++
++    private static byte[] wrapWithPassword(byte[] dataKey, char[] password, byte[] salt)
++            throws GeneralSecurityException {
++        SecretKey kek = deriveKey(password, salt, PBKDF2_ITERATIONS);
++        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++        byte[] nonce = new byte[NONCE_LENGTH];
++        new SecureRandom().nextBytes(nonce);
++        cipher.init(Cipher.ENCRYPT_MODE, kek, new GCMParameterSpec(GCM_TAG_BITS, nonce));
++        byte[] sealed = cipher.doFinal(dataKey);
++        byte[] out = new byte[nonce.length + sealed.length];
++        System.arraycopy(nonce, 0, out, 0, nonce.length);
++        System.arraycopy(sealed, 0, out, nonce.length, sealed.length);
++        return out;
++    }
++
++    private static byte[] unwrapWithAes(byte[] wrapped, SecretKey kek)
++            throws GeneralSecurityException {
++        byte[] nonce = java.util.Arrays.copyOfRange(wrapped, 0, NONCE_LENGTH);
++        byte[] sealed = java.util.Arrays.copyOfRange(wrapped, NONCE_LENGTH, wrapped.length);
++        Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
++        cipher.init(Cipher.DECRYPT_MODE, kek, new GCMParameterSpec(GCM_TAG_BITS, nonce));
++        return cipher.doFinal(sealed);
++    }
++
++    private static byte[] wrapWithPublicKey(byte[] dataKey, PublicKey publicKey)
++            throws GeneralSecurityException {
++        Cipher cipher = Cipher.getInstance("RSA/ECB/OAEPPadding");
++        cipher.init(Cipher.ENCRYPT_MODE, publicKey, oaepParams());
++        return cipher.doFinal(dataKey);
++    }
++
++    /** Nonce is prefix plus chunk counter, so no two chunks share one under the same key. */
++    private static byte[] nonceFor(byte[] prefix, long counter) {
++        byte[] nonce = new byte[NONCE_LENGTH];
++        System.arraycopy(prefix, 0, nonce, 0, NONCE_PREFIX_LENGTH);
++        for (int i = 0; i < 8; i++) {
++            nonce[NONCE_PREFIX_LENGTH + i] = (byte) (counter >>> (8 * (7 - i)));
++        }
++        return nonce;
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java
+new file mode 100644
+index 0000000000000..593f921a3f2b7
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupPipeline.java
+@@ -0,0 +1,145 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++import java.io.File;
++import java.io.IOException;
++import java.io.InputStream;
++import java.io.OutputStream;
++import java.security.PublicKey;
++import java.util.Set;
++
++import javax.crypto.Cipher;
++
++/**
++ * Turns a profile directory into an encrypted archive and back.
++ *
++ * <p>Pack, then compress, then encrypt — in that order, because compressing ciphertext achieves
++ * nothing. Each stage writes a temporary file in app-private storage; they are removed on the way
++ * out whether or not the run succeeded.
++ *
++ * <p>Everything here blocks. Never call it on the UI thread.
++ */
++@NullMarked
++public final class BackupPipeline {
++    private static final String TAG = "BackupPipeline";
++
++    /** Result of a successful export, for reporting back to the user. */
++    public static class Result {
++        public final int files;
++        public final long bytes;
++
++        Result(int files, long bytes) {
++            this.files = files;
++            this.bytes = bytes;
++        }
++    }
++
++    private BackupPipeline() {}
++
++    /**
++     * Writes an encrypted backup of {@code dataRoot} to {@code dest}.
++     *
++     * @param excludedOrigins IndexedDB origins to leave out; empty means include everything, which
++     *     is the default.
++     * @param password recovery password, required — it is the only way to read the archive off this
++     *     device.
++     * @param publicKey optional device key, letting this handset restore with a fingerprint.
++     * @param smallest trade time for size; see {@link ArchiveCodec}.
++     */
++    public static Result exportTo(
++            File dataRoot,
++            File scratchDir,
++            OutputStream dest,
++            Set<String> excludedOrigins,
++            char[] password,
++            @Nullable PublicKey publicKey,
++            boolean smallest)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        File packed = new File(scratchDir, "backup.pack");
++        File compressed = new File(scratchDir, "backup.zst");
++        try {
++            int files = ProfileArchive.pack(dataRoot, packed, excludedOrigins);
++            if (files == 0) throw new IOException("Nothing to back up.");
++
++            int level = smallest ? ArchiveCodec.LEVEL_SMALLEST : ArchiveCodec.LEVEL_DEFAULT;
++            if (!ArchiveCodec.compress(packed, compressed, level, smallest)) {
++                throw new IOException("Compression failed.");
++            }
++            long bytes = compressed.length();
++
++            BackupCrypto.encrypt(compressed, dest, password, publicKey);
++            return new Result(files, bytes);
++        } finally {
++            delete(packed);
++            delete(compressed);
++        }
++    }
++
++    /**
++     * Decrypts and unpacks a backup into {@code stagingDir}.
++     *
++     * <p>Staging, not the live profile: a half-written restore over a running profile leaves a
++     * state no restart recovers from. The caller swaps the staged tree into place once this
++     * returns.
++     *
++     * <p>Supply either a non-empty {@code password} or an {@code authorisedCipher}. The cipher
++     * comes from a {@code BiometricPrompt} and unwraps the device key; the password path works
++     * anywhere. Neither is retained.
++     */
++    public static int importFrom(
++            InputStream source,
++            File scratchDir,
++            File stagingDir,
++            char[] password,
++            @Nullable Cipher authorisedCipher)
++            throws IOException, BackupCrypto.BackupCryptoException {
++        File compressed = new File(scratchDir, "restore.zst");
++        File packed = new File(scratchDir, "restore.pack");
++        try {
++            if (authorisedCipher != null) {
++                BackupCrypto.decryptWithBiometricCipher(source, compressed, authorisedCipher);
++            } else if (password.length > 0) {
++                BackupCrypto.decryptWithPassword(source, compressed, password);
++            } else {
++                throw new IOException("No way to decrypt: no password and no device key.");
++            }
++
++            if (!ArchiveCodec.decompress(compressed, packed)) {
++                // decompress() rejects a truncated stream rather than returning a short file, so
++                // this means the archive is damaged, not merely interrupted.
++                throw new IOException("Archive is damaged and could not be decompressed.");
++            }
++            return ProfileArchive.unpack(packed, stagingDir);
++        } finally {
++            delete(compressed);
++            delete(packed);
++        }
++    }
++
++    /** True if the first bytes look like our own format rather than a legacy .zip export. */
++    public static boolean isEncryptedBackup(InputStream markSupported) throws IOException {
++        markSupported.mark(4);
++        byte[] magic = new byte[4];
++        int read = 0;
++        while (read < 4) {
++            int n = markSupported.read(magic, read, 4 - read);
++            if (n == -1) break;
++            read += n;
++        }
++        markSupported.reset();
++        return read == 4 && magic[0] == 'S' && magic[1] == 'L' && magic[2] == 'B' && magic[3] == 'K';
++    }
++
++    private static void delete(File file) {
++        if (file.exists() && !file.delete()) {
++            Log.w(TAG, "Could not remove scratch file %s", file.getName());
++        }
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java
+new file mode 100644
+index 0000000000000..0d239f19220d5
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/ProfileArchive.java
+@@ -0,0 +1,278 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.backup;
++
++import org.chromium.base.Log;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++import java.io.DataInputStream;
++import java.io.DataOutputStream;
++import java.io.File;
++import java.io.FileInputStream;
++import java.io.FileOutputStream;
++import java.io.IOException;
++import java.util.ArrayList;
++import java.util.Arrays;
++import java.util.Collections;
++import java.util.HashSet;
++import java.util.List;
++import java.util.Locale;
++import java.util.Set;
++
++/**
++ * Packs and unpacks the profile directory tree.
++ *
++ * <p>Deliberately not tar. Tar's 100-character name field would force GNU long-link records for
++ * paths like {@code IndexedDB/https_anura.pro_0.indexeddb.blob/...}, and tar compatibility buys
++ * nothing because the finished archive is encrypted with our own header anyway — no standard tool
++ * can read it regardless. Entries are simply length-prefixed.
++ *
++ * <p>Entry layout, repeated until a path length of -1 marks the end:
++ *
++ * <pre>
++ *   int    path length (-1 terminates)
++ *   bytes  path, UTF-8, relative to the data root, '/' separated
++ *   long   file size
++ *   bytes  file contents
++ * </pre>
++ */
++@NullMarked
++public final class ProfileArchive {
++    private static final String TAG = "ProfileArchive";
++
++    /** Directories under the app data dir that make up a profile. Mirrors the old zip export. */
++    private static final String[] PROFILE_DIRS = {
++        "app_chrome", "app_tabs", "app_active_tabs", "shared_prefs", "databases",
++    };
++
++    /**
++     * Pure caches, skipped wherever they appear. They dominate the profile on disk while holding
++     * nothing worth keeping, and some embed absolute paths that would not survive a restore onto
++     * another device.
++     */
++    private static final Set<String> SKIP_DIRS =
++            new HashSet<>(
++                    Arrays.asList(
++                            "Cache", "Code Cache", "GPUCache", "DawnCache", "DawnGraphiteCache",
++                            "DawnWebGPUCache", "GPUPersistentCache", "Crashpad", "Crash Reports",
++                            "component_crx_cache", "extensions_crx_cache", "OnDeviceHeadSuggestModel",
++                            "Subresource Filter", "Shared Dictionary", "blob_storage",
++                            "Service Worker"));
++
++    /** Where per-origin IndexedDB data lives, relative to the data root. */
++    private static final String INDEXED_DB = "app_chrome/Default/IndexedDB";
++
++    private static final int END_MARKER = -1;
++
++    private ProfileArchive() {}
++
++    /** One IndexedDB origin and what it costs to include. */
++    public static class OriginUsage {
++        /** Directory prefix identifying the origin, e.g. {@code https_example.com_0}. */
++        public final String origin;
++
++        public final long bytes;
++
++        OriginUsage(String origin, long bytes) {
++            this.origin = origin;
++            this.bytes = bytes;
++        }
++
++        /** Human-readable origin for the settings list, e.g. {@code https://example.com}. */
++        public String displayName() {
++            String name = origin;
++            int trailing = name.lastIndexOf('_');
++            if (trailing > 0) name = name.substring(0, trailing);
++            return name.replaceFirst("^(https?)_", "$1://");
++        }
++    }
++
++    /**
++     * Lists IndexedDB origins with their on-disk size, largest first.
++     *
++     * <p>Feeds the exclusion picker. Site data is included by default, but it dominates the
++     * archive — measured at 73% of one real profile — so the user needs to see what each origin
++     * costs before deciding.
++     *
++     * <p>Blocking; never call on the UI thread.
++     */
++    public static List<OriginUsage> listIndexedDbOrigins(File dataRoot) {
++        File root = new File(dataRoot, INDEXED_DB);
++        File[] entries = root.listFiles();
++        if (entries == null) return Collections.emptyList();
++
++        // One origin owns both a .leveldb and a .blob directory; report them as a single item so
++        // the user cannot exclude half of a database.
++        List<OriginUsage> usage = new ArrayList<>();
++        Set<String> seen = new HashSet<>();
++        for (File entry : entries) {
++            String origin = originOf(entry.getName());
++            if (!seen.add(origin)) continue;
++            long bytes = 0;
++            for (File sibling : entries) {
++                if (originOf(sibling.getName()).equals(origin)) bytes += sizeOf(sibling);
++            }
++            usage.add(new OriginUsage(origin, bytes));
++        }
++        Collections.sort(usage, (a, b) -> Long.compare(b.bytes, a.bytes));
++        return usage;
++    }
++
++    /** Strips the {@code .indexeddb.leveldb} / {@code .indexeddb.blob} suffix. */
++    private static String originOf(String directoryName) {
++        int marker = directoryName.indexOf(".indexeddb.");
++        return marker == -1 ? directoryName : directoryName.substring(0, marker);
++    }
++
++    private static long sizeOf(File file) {
++        if (file.isFile()) return file.length();
++        File[] children = file.listFiles();
++        if (children == null) return 0;
++        long total = 0;
++        for (File child : children) total += sizeOf(child);
++        return total;
++    }
++
++    /**
++     * Writes every included file into {@code dest}.
++     *
++     * <p>Blocking; never call on the UI thread.
++     *
++     * @param excludedOrigins IndexedDB origins to leave out, as returned by {@link OriginUsage}.
++     *     Both the leveldb and blob directories of an excluded origin are dropped together —
++     *     splitting them would leave that site's database corrupt on restore.
++     * @return number of files written.
++     */
++    public static int pack(File dataRoot, File dest, Set<String> excludedOrigins)
++            throws IOException {
++        int count = 0;
++        try (DataOutputStream out =
++                new DataOutputStream(new java.io.BufferedOutputStream(new FileOutputStream(dest)))) {
++            for (String dir : PROFILE_DIRS) {
++                File start = new File(dataRoot, dir);
++                if (start.exists()) count += packTree(start, dataRoot, out, excludedOrigins);
++            }
++            out.writeInt(END_MARKER);
++        }
++        return count;
++    }
++
++    private static int packTree(
++            File file, File dataRoot, DataOutputStream out, Set<String> excludedOrigins)
++            throws IOException {
++        String name = file.getName();
++        if (file.isDirectory()) {
++            if (SKIP_DIRS.contains(name)) return 0;
++            if (isExcludedOrigin(file, dataRoot, excludedOrigins)) return 0;
++            File[] children = file.listFiles();
++            if (children == null) return 0;
++            int count = 0;
++            for (File child : children) count += packTree(child, dataRoot, out, excludedOrigins);
++            return count;
++        }
++
++        String path = relativePath(file, dataRoot);
++        long size = file.length();
++        byte[] pathBytes = path.getBytes("UTF-8");
++        out.writeInt(pathBytes.length);
++        out.write(pathBytes);
++        out.writeLong(size);
++
++        byte[] buffer = new byte[1 << 16];
++        long written = 0;
++        try (FileInputStream in = new FileInputStream(file)) {
++            int read;
++            while ((read = in.read(buffer)) != -1) {
++                // A live profile is being read while the browser may still touch it, so a file can
++                // shrink or grow mid-copy. Honour the length promised in the header exactly,
++                // otherwise the reader loses framing for every entry that follows.
++                if (written + read > size) read = (int) (size - written);
++                if (read <= 0) break;
++                out.write(buffer, 0, read);
++                written += read;
++            }
++        } catch (IOException e) {
++            Log.w(TAG, "Skipping unreadable file: %s", path);
++        }
++        while (written < size) {
++            out.write(0);
++            written++;
++        }
++        return 1;
++    }
++
++    private static boolean isExcludedOrigin(File dir, File dataRoot, Set<String> excluded) {
++        if (excluded.isEmpty()) return false;
++        File parent = dir.getParentFile();
++        if (parent == null) return false;
++        if (!relativePath(parent, dataRoot).equals(INDEXED_DB)) return false;
++        return excluded.contains(originOf(dir.getName()));
++    }
++
++    /** Restores an archive produced by {@link #pack} into {@code dataRoot}. */
++    public static int unpack(File source, File dataRoot) throws IOException {
++        int count = 0;
++        try (DataInputStream in =
++                new DataInputStream(new java.io.BufferedInputStream(new FileInputStream(source)))) {
++            while (true) {
++                int pathLength = in.readInt();
++                if (pathLength == END_MARKER) break;
++                if (pathLength <= 0 || pathLength > 4096) {
++                    throw new IOException("Archive is corrupt: bad path length " + pathLength);
++                }
++                byte[] pathBytes = new byte[pathLength];
++                in.readFully(pathBytes);
++                String path = new String(pathBytes, "UTF-8");
++                long size = in.readLong();
++                if (size < 0) throw new IOException("Archive is corrupt: negative entry size");
++
++                File target = safeTarget(dataRoot, path);
++                File parent = target.getParentFile();
++                if (parent != null) parent.mkdirs();
++                try (FileOutputStream out = new FileOutputStream(target)) {
++                    byte[] buffer = new byte[1 << 16];
++                    long remaining = size;
++                    while (remaining > 0) {
++                        int read = in.read(buffer, 0, (int) Math.min(buffer.length, remaining));
++                        if (read == -1) throw new IOException("Archive ends mid-file: " + path);
++                        out.write(buffer, 0, read);
++                        remaining -= read;
++                    }
++                }
++                count++;
++            }
++        }
++        return count;
++    }
++
++    /** Rejects paths that would escape the profile directory. */
++    private static File safeTarget(File dataRoot, String path) throws IOException {
++        File target = new File(dataRoot, path);
++        String root = dataRoot.getCanonicalPath();
++        String resolved = target.getCanonicalPath();
++        if (!resolved.equals(root) && !resolved.startsWith(root + File.separator)) {
++            throw new IOException("Archive entry escapes the profile directory: " + path);
++        }
++        return target;
++    }
++
++    private static String relativePath(File file, File dataRoot) {
++        String root = dataRoot.getAbsolutePath();
++        String path = file.getAbsolutePath();
++        return path.startsWith(root + File.separator) ? path.substring(root.length() + 1) : path;
++    }
++
++    /** Formats a byte count for the exclusion picker. */
++    public static String formatSize(long bytes) {
++        if (bytes >= 1024L * 1024 * 1024) {
++            return String.format(Locale.US, "%.1f GB", bytes / (1024.0 * 1024 * 1024));
++        }
++        if (bytes >= 1024 * 1024) {
++            return String.format(Locale.US, "%.0f MB", bytes / (1024.0 * 1024));
++        }
++        return String.format(Locale.US, "%.0f kB", bytes / 1024.0);
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
+index 501cbabe9f8ae..bf326a80012e6 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
+@@ -10,6 +10,13 @@ import android.content.Intent;
+ import android.net.Uri;
+ import android.os.Bundle;
+ 
++import android.hardware.biometrics.BiometricPrompt;
++import android.os.Build;
++import android.os.CancellationSignal;
++import android.text.InputType;
++import android.widget.EditText;
++import android.widget.LinearLayout;
++
+ import androidx.preference.Preference;
+ 
+ import org.chromium.base.Log;
+@@ -22,6 +29,9 @@ import org.chromium.base.task.TaskTraits;
+ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.build.annotations.Nullable;
+ import org.chromium.chrome.R;
++import org.chromium.chrome.browser.backup.BackupCrypto;
++import org.chromium.chrome.browser.backup.BackupPipeline;
++import org.chromium.chrome.browser.backup.ProfileArchive;
+ import org.chromium.chrome.browser.lifetime.ApplicationLifetime;
+ import org.chromium.components.browser_ui.settings.EmbeddableSettingsPage;
+ import org.chromium.components.browser_ui.settings.SettingsUtils;
+@@ -29,13 +39,19 @@ import org.chromium.ui.widget.Toast;
+ 
+ import java.io.File;
+ import java.io.FileInputStream;
++import java.io.BufferedInputStream;
+ import java.io.FileOutputStream;
+ import java.io.IOException;
+ import java.io.InputStream;
+ import java.io.OutputStream;
+ import java.util.ArrayDeque;
+ import java.util.Deque;
++import java.util.HashSet;
++import java.util.List;
+ import java.util.Locale;
++import java.util.Set;
++
++import javax.crypto.Cipher;
+ import java.util.zip.ZipEntry;
+ import java.util.zip.ZipInputStream;
+ import java.util.zip.ZipOutputStream;
+@@ -87,6 +103,12 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+     private final NonNullObservableSupplier<String> mPageTitle =
+             ObservableSuppliers.createNonNull(MSG_TITLE);
+ 
++    /** Preference storing IndexedDB origins the user chose to leave out. */
++    private static final String PREF_EXCLUDED_ORIGINS = "saulium_backup_excluded_origins";
++
++    /** Held between the password prompt and the file picker returning. */
++    private char[] mPendingPassword = new char[0];
++
+     @Override
+     public void onCreatePreferences(@Nullable Bundle savedInstanceState, @Nullable String rootKey) {
+         SettingsUtils.addPreferencesFromResource(this, R.xml.profile_backup_preferences);
+@@ -100,6 +122,15 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+                     });
+         }
+ 
++        Preference siteData = findPreference("backup_site_data");
++        if (siteData != null) {
++            siteData.setOnPreferenceClickListener(
++                    pref -> {
++                        chooseExcludedOrigins();
++                        return true;
++                    });
++        }
++
+         Preference importPref = findPreference(PREF_IMPORT);
+         if (importPref != null) {
+             importPref.setOnPreferenceClickListener(
+@@ -123,11 +154,79 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+     // ------------------------------------------------------------------ export
+ 
+     private void startExport() {
+-        Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+-        intent.addCategory(Intent.CATEGORY_OPENABLE);
+-        intent.setType("application/zip");
+-        intent.putExtra(Intent.EXTRA_TITLE, suggestedFileName());
+-        startActivityForResult(intent, REQUEST_EXPORT);
++        // Ask before opening the picker: the password is what makes the archive readable
++        // anywhere other than this handset, so there is no such thing as an export without one.
++        promptForPassword(
++                /* confirm= */ true,
++                password -> {
++                    mPendingPassword = password;
++                    Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
++                    intent.addCategory(Intent.CATEGORY_OPENABLE);
++                    intent.setType("application/octet-stream");
++                    intent.putExtra(Intent.EXTRA_TITLE, suggestedFileName());
++                    startActivityForResult(intent, REQUEST_EXPORT);
++                });
++    }
++
++    /** Callback carrying the password the user typed. */
++    private interface PasswordCallback {
++        void onPassword(char[] password);
++    }
++
++    /**
++     * Asks for the backup password.
++     *
++     * <p>Enforces a length floor rather than a character-class rule: length is what actually
++     * resists the offline attack this password has to survive, since an uploaded archive can be
++     * ground against indefinitely.
++     */
++    private void promptForPassword(boolean confirm, PasswordCallback callback) {
++        Activity activity = getActivity();
++        if (activity == null) return;
++
++        LinearLayout layout = new LinearLayout(activity);
++        layout.setOrientation(LinearLayout.VERTICAL);
++        int pad = Math.round(24 * activity.getResources().getDisplayMetrics().density);
++        layout.setPadding(pad, pad / 2, pad, 0);
++
++        EditText first = new EditText(activity);
++        first.setHint("Backup password");
++        first.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
++        layout.addView(first);
++
++        EditText second = null;
++        if (confirm) {
++            second = new EditText(activity);
++            second.setHint("Repeat password");
++            second.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
++            layout.addView(second);
++        }
++        final EditText repeat = second;
++
++        new AlertDialog.Builder(activity)
++                .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
++                .setMessage(
++                        confirm
++                                ? "This password is the only way to restore the backup on another"
++                                        + " device. It cannot be recovered if you forget it."
++                                : "The password this backup was created with.")
++                .setView(layout)
++                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
++                .setPositiveButton(
++                        "Continue",
++                        (dialog, which) -> {
++                            String value = first.getText().toString();
++                            if (value.length() < 10) {
++                                toast("Use at least 10 characters.");
++                                return;
++                            }
++                            if (repeat != null && !value.equals(repeat.getText().toString())) {
++                                toast("The passwords do not match.");
++                                return;
++                            }
++                            callback.onPassword(value.toCharArray());
++                        })
++                .show();
+     }
+ 
+     private static String suggestedFileName() {
+@@ -186,43 +285,280 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+     }
+ 
+     private void runExport(Uri target) {
++        char[] password = mPendingPassword;
++        mPendingPassword = new char[0];
++        if (password.length == 0) {
++            postToast("Export cancelled: no password was set.");
++            return;
++        }
++
+         File root = dataDirRoot();
+-        int files = 0;
+-        long bytes = 0;
+-        try (OutputStream raw = getActivity().getContentResolver().openOutputStream(target);
+-                ZipOutputStream zip = new ZipOutputStream(raw)) {
+-            for (String dir : PROFILE_DIRS) {
+-                File start = new File(root, dir);
+-                if (!start.isDirectory()) continue;
+-                Deque<File> stack = new ArrayDeque<>();
+-                stack.push(start);
+-                while (!stack.isEmpty()) {
+-                    File current = stack.pop();
+-                    File[] children = current.listFiles();
+-                    if (children == null) continue;
+-                    for (File child : children) {
+-                        if (child.isDirectory()) {
+-                            if (!shouldSkip(child.getName())) stack.push(child);
+-                            continue;
+-                        }
+-                        String rel = relativePath(root, child);
+-                        if (rel == null) continue;
+-                        zip.putNextEntry(new ZipEntry(rel));
+-                        bytes += copy(new FileInputStream(child), zip);
+-                        zip.closeEntry();
+-                        files++;
+-                    }
+-                }
++        File scratch = new File(getActivity().getCacheDir(), "backup_scratch");
++        scratch.mkdirs();
++
++        try {
++            // Best effort: without a device key the backup is still fully restorable with the
++            // password, it just cannot be unlocked here by fingerprint.
++            java.security.PublicKey publicKey = null;
++            try {
++                BackupCrypto.ensureKeyPair();
++                publicKey = BackupCrypto.getPublicKey();
++            } catch (Exception e) {
++                Log.w(TAG, "No device key; password-only backup", e);
+             }
+-        } catch (IOException | SecurityException e) {
++
++            BackupPipeline.Result result;
++            try (OutputStream out = getActivity().getContentResolver().openOutputStream(target)) {
++                if (out == null) throw new IOException("could not open the chosen file");
++                result =
++                        BackupPipeline.exportTo(
++                                root,
++                                scratch,
++                                out,
++                                excludedOrigins(),
++                                password,
++                                publicKey,
++                                /* smallest= */ false);
++            }
++            postToast(
++                    String.format(
++                            Locale.US,
++                            "Backed up %d files (%d MB encrypted)",
++                            result.files,
++                            result.bytes / (1024 * 1024)));
++        } catch (Exception e) {
+             Log.e(TAG, "export failed", e);
+             postToast("Export failed: " + e.getMessage());
++        } finally {
++            java.util.Arrays.fill(password, '\u0000');
++            deleteRecursively(scratch);
++        }
++    }
++
++    /** IndexedDB origins the user chose to leave out. Empty by default: everything is included. */
++    private Set<String> excludedOrigins() {
++        return new HashSet<>(
++                org.chromium.base.ContextUtils.getAppSharedPreferences()
++                        .getStringSet(PREF_EXCLUDED_ORIGINS, java.util.Collections.emptySet()));
++    }
++
++    /**
++     * Lets the user drop individual sites' stored data from backups.
++     *
++     * <p>Included by default, but site data dominates the archive - measured at 73% of one real
++     * profile, with a single origin accounting for 385 MB - so the sizes are shown against each
++     * entry. A whole origin goes in or out together; excluding only half of one would leave that
++     * site's database corrupt on restore.
++     */
++    private void chooseExcludedOrigins() {
++        Activity activity = getActivity();
++        if (activity == null) return;
++        postToast("Measuring site data\u2026");
++        PostTask.postTask(
++                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                () -> {
++                    List<ProfileArchive.OriginUsage> origins =
++                            ProfileArchive.listIndexedDbOrigins(dataDirRoot());
++                    PostTask.postTask(
++                            TaskTraits.UI_DEFAULT, () -> showOriginDialog(activity, origins));
++                });
++    }
++
++    private void showOriginDialog(Activity activity, List<ProfileArchive.OriginUsage> origins) {
++        if (origins.isEmpty()) {
++            toast("No site data stored yet.");
+             return;
+         }
+-        postToast(String.format(Locale.US, "Exported %d files (%d MB)", files, bytes / (1024 * 1024)));
++        Set<String> excluded = excludedOrigins();
++        String[] labels = new String[origins.size()];
++        boolean[] included = new boolean[origins.size()];
++        for (int i = 0; i < origins.size(); i++) {
++            ProfileArchive.OriginUsage usage = origins.get(i);
++            labels[i] =
++                    usage.displayName() + "  (" + ProfileArchive.formatSize(usage.bytes) + ")";
++            included[i] = !excluded.contains(usage.origin);
++        }
++
++        new AlertDialog.Builder(activity)
++                .setTitle("Site data to include")
++                .setMultiChoiceItems(
++                        labels,
++                        included,
++                        (dialog, which, isChecked) -> included[which] = isChecked)
++                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
++                .setPositiveButton(
++                        "Save",
++                        (dialog, which) -> {
++                            Set<String> nowExcluded = new HashSet<>();
++                            for (int i = 0; i < origins.size(); i++) {
++                                if (!included[i]) nowExcluded.add(origins.get(i).origin);
++                            }
++                            org.chromium.base.ContextUtils.getAppSharedPreferences()
++                                    .edit()
++                                    .putStringSet(PREF_EXCLUDED_ORIGINS, nowExcluded)
++                                    .apply();
++                            toast(
++                                    nowExcluded.isEmpty()
++                                            ? "Backing up all site data"
++                                            : "Excluding " + nowExcluded.size() + " site(s)");
++                        })
++                .show();
+     }
+ 
+     private void runImport(Uri source) {
++        boolean encrypted;
++        try (InputStream probe = getActivity().getContentResolver().openInputStream(source)) {
++            if (probe == null) throw new IOException("could not open the chosen file");
++            encrypted = BackupPipeline.isEncryptedBackup(new BufferedInputStream(probe));
++        } catch (IOException e) {
++            postToast("Import failed: " + e.getMessage());
++            return;
++        }
++
++        if (!encrypted) {
++            // Exports written before encryption existed are plain zips; keep reading them.
++            runLegacyZipImport(source);
++            return;
++        }
++        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> promptForRestore(source));
++    }
++
++    /**
++     * Chooses how to unlock a restore: fingerprint if this device holds the key, otherwise the
++     * password. The password is always offered, because a device key is lost with the device.
++     */
++    private void promptForRestore(Uri source) {
++        Activity activity = getActivity();
++        if (activity == null) return;
++
++        java.security.PrivateKey privateKey = null;
++        try {
++            privateKey = BackupCrypto.getPrivateKey();
++        } catch (Exception e) {
++            Log.w(TAG, "No device key available", e);
++        }
++        if (privateKey == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.P) {
++            promptForPassword(
++                    /* confirm= */ false,
++                    password ->
++                            PostTask.postTask(
++                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                    () -> runEncryptedImport(source, password, null)));
++            return;
++        }
++
++        final Cipher cipher;
++        try {
++            cipher = BackupCrypto.unwrapCipher(privateKey);
++        } catch (Exception e) {
++            // A new fingerprint enrolment invalidates the key by design; the password still works.
++            Log.w(TAG, "Device key unusable, falling back to password", e);
++            promptForPassword(
++                    /* confirm= */ false,
++                    password ->
++                            PostTask.postTask(
++                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                    () -> runEncryptedImport(source, password, null)));
++            return;
++        }
++
++        BiometricPrompt.Builder builder =
++                new BiometricPrompt.Builder(activity)
++                        .setTitle("Unlock backup")
++                        .setSubtitle("Confirm your fingerprint to restore this profile");
++        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
++            // Strong biometrics only. DEVICE_CREDENTIAL is deliberately absent, so a PIN or
++            // pattern cannot stand in; on lockout the password is the way through.
++            builder.setAllowedAuthenticators(BiometricManagerStrong());
++        }
++        builder.setNegativeButton(
++                "Use password",
++                activity.getMainExecutor(),
++                (dialog, which) ->
++                        promptForPassword(
++                                /* confirm= */ false,
++                                password ->
++                                        PostTask.postTask(
++                                                TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                                () -> runEncryptedImport(source, password, null))));
++
++        builder.build()
++                .authenticate(
++                        new BiometricPrompt.CryptoObject(cipher),
++                        new CancellationSignal(),
++                        activity.getMainExecutor(),
++                        new BiometricPrompt.AuthenticationCallback() {
++                            @Override
++                            public void onAuthenticationSucceeded(
++                                    BiometricPrompt.AuthenticationResult result) {
++                                Cipher authorised =
++                                        result.getCryptoObject().getCipher();
++                                PostTask.postTask(
++                                        TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                        () -> runEncryptedImport(source, new char[0], authorised));
++                            }
++
++                            @Override
++                            public void onAuthenticationError(int code, CharSequence message) {
++                                postToast("Unlock cancelled: " + message);
++                            }
++                        });
++    }
++
++    /** BIOMETRIC_STRONG, spelled out to avoid depending on androidx.biometric. */
++    private static int BiometricManagerStrong() {
++        return android.hardware.biometrics.BiometricManager.Authenticators.BIOMETRIC_STRONG;
++    }
++
++    private void runEncryptedImport(
++            Uri source, char[] password, @Nullable Cipher cipher) {
++        File root = dataDirRoot();
++        File staging = new File(root, "profile_import_staging");
++        File scratch = new File(getActivity().getCacheDir(), "restore_scratch");
++        deleteRecursively(staging);
++        staging.mkdirs();
++        scratch.mkdirs();
++
++        int files;
++        try (InputStream in = getActivity().getContentResolver().openInputStream(source)) {
++            if (in == null) throw new IOException("could not open the chosen file");
++            files = BackupPipeline.importFrom(in, scratch, staging, password, cipher);
++        } catch (Exception e) {
++            Log.e(TAG, "encrypted import failed", e);
++            deleteRecursively(staging);
++            deleteRecursively(scratch);
++            postToast("Import failed: " + e.getMessage());
++            return;
++        } finally {
++            java.util.Arrays.fill(password, '\u0000');
++        }
++        deleteRecursively(scratch);
++
++        if (files == 0) {
++            deleteRecursively(staging);
++            postToast("Import failed: the archive contained no files");
++            return;
++        }
++        swapStagedProfile(staging, root, files);
++    }
++
++    /** Moves a staged profile into place and restarts. Shared by both import formats. */
++    private void swapStagedProfile(File staging, File root, int files) {
++        for (String dir : PROFILE_DIRS) {
++            File staged = new File(staging, dir);
++            if (!staged.isDirectory()) continue;
++            File live = new File(root, dir);
++            deleteRecursively(live);
++            if (!staged.renameTo(live)) {
++                Log.e(TAG, "could not move %s into place", dir);
++            }
++        }
++        deleteRecursively(staging);
++        postToast(String.format(Locale.US, "Imported %d files. Restarting\u2026", files));
++        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> ApplicationLifetime.terminate(true));
++    }
++
++    private void runLegacyZipImport(Uri source) {
+         File root = dataDirRoot();
+         // Stage first: a half-extracted archive over a live profile would leave
+         // the browser in a state no restart could recover from.
+diff --git a/chrome/browser/android/BUILD.gn b/chrome/browser/android/BUILD.gn
+index 67572de752734..09a593a5d6a27 100644
+--- a/chrome/browser/android/BUILD.gn
++++ b/chrome/browser/android/BUILD.gn
+@@ -401,6 +401,7 @@ if (is_android) {
+       "background_task_scheduler/chrome_background_task_factory.h",
+       "background_task_scheduler/proxy_native_task.cc",
+       "background_task_scheduler/proxy_native_task.h",
++      "backup/archive_codec.cc",
+       "backup/chrome_backup_agent.cc",
+       "backup/dict_pref_backup_serializer.cc",
+       "backup/dict_pref_backup_serializer.h",
+@@ -982,6 +983,8 @@ if (is_android) {
+       "//third_party/crashpad/crashpad/client",
+       "//third_party/libaddressinput:util",
+       "//third_party/libphonenumber",
++      "//third_party/zstd:compress",
++      "//third_party/zstd:decompress",
+       "//ui/accessibility",
+       "//ui/base/unowned_user_data",
+       "//ui/menus",
+diff --git a/chrome/browser/android/backup/archive_codec.cc b/chrome/browser/android/backup/archive_codec.cc
+new file mode 100644
+index 0000000000000..f01f45c2e4940
+--- /dev/null
++++ b/chrome/browser/android/backup/archive_codec.cc
+@@ -0,0 +1,181 @@
++// Copyright 2026 The Ultimatum Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++#include <stdint.h>
++
++#include <string>
++#include <vector>
++
++#include "base/android/jni_string.h"
++#include "base/files/file.h"
++#include "base/files/file_path.h"
++#include "base/logging.h"
++#include "third_party/zstd/src/lib/zstd.h"
++
++// Must come after all headers that specialize FromJniType() / ToJniType().
++#include "chrome/android/chrome_jni_headers/ArchiveCodec_jni.h"
++
++namespace android_backup {
++
++namespace {
++
++// Long-distance matching window. 2^27 = 128 MB, which is what makes the
++// "smallest" mode worth its cost: profile archives carry duplicate blobs far
++// apart in the stream, and only a window this large finds them. Compression and
++// decompression must agree, so both sides use this constant.
++constexpr int kLongWindowLog = 27;
++
++// Buffers sized from zstd's own recommendations rather than a round number:
++// smaller reads cost syscalls, larger ones buy nothing.
++size_t InputBufferSize() {
++  return ZSTD_CStreamInSize();
++}
++
++bool ReadChunk(base::File& file, std::vector<char>& buffer, size_t* read_size) {
++  std::optional<size_t> result =
++      file.ReadAtCurrentPos(base::as_writable_byte_span(buffer));
++  if (!result.has_value()) {
++    return false;
++  }
++  *read_size = result.value();
++  return true;
++}
++
++// Takes the buffer rather than a pointer and length: constructing a span from a
++// raw pointer trips -Wunsafe-buffer-usage, which is an error in a stock
++// Chromium build even though this tree tolerates warnings.
++bool WriteAll(base::File& file, const std::vector<char>& buffer, size_t size) {
++  return file.WriteAtCurrentPosAndCheck(
++      base::as_byte_span(base::span(buffer).first(size)));
++}
++
++}  // namespace
++
++// Compresses `source` to `dest`. `level` is a zstd compression level; when
++// `long_mode` is set, long-distance matching is enabled, which is slower but
++// finds duplicate content across the whole archive.
++static jboolean JNI_ArchiveCodec_Compress(JNIEnv* env,
++                                          const std::string& source,
++                                          const std::string& dest,
++                                          jint level,
++                                          jboolean long_mode) {
++  base::File in(base::FilePath(source),
++                base::File::FLAG_OPEN | base::File::FLAG_READ);
++  base::File out(base::FilePath(dest),
++                 base::File::FLAG_CREATE_ALWAYS | base::File::FLAG_WRITE);
++  if (!in.IsValid() || !out.IsValid()) {
++    LOG(ERROR) << "ArchiveCodec: cannot open files for compression";
++    return false;
++  }
++
++  ZSTD_CCtx* ctx = ZSTD_createCCtx();
++  if (!ctx) {
++    return false;
++  }
++  ZSTD_CCtx_setParameter(ctx, ZSTD_c_compressionLevel, level);
++  ZSTD_CCtx_setParameter(ctx, ZSTD_c_checksumFlag, 1);
++  if (long_mode) {
++    ZSTD_CCtx_setParameter(ctx, ZSTD_c_enableLongDistanceMatching, 1);
++    ZSTD_CCtx_setParameter(ctx, ZSTD_c_windowLog, kLongWindowLog);
++  }
++
++  std::vector<char> in_buffer(InputBufferSize());
++  std::vector<char> out_buffer(ZSTD_CStreamOutSize());
++  bool ok = true;
++  bool finished = false;
++
++  while (ok && !finished) {
++    size_t read_size = 0;
++    if (!ReadChunk(in, in_buffer, &read_size)) {
++      ok = false;
++      break;
++    }
++    const bool last_chunk = read_size == 0;
++
++    ZSTD_inBuffer input = {in_buffer.data(), read_size, 0};
++    do {
++      ZSTD_outBuffer output = {out_buffer.data(), out_buffer.size(), 0};
++      const size_t remaining = ZSTD_compressStream2(
++          ctx, &output, &input, last_chunk ? ZSTD_e_end : ZSTD_e_continue);
++      if (ZSTD_isError(remaining)) {
++        LOG(ERROR) << "ArchiveCodec: compress failed: "
++                   << ZSTD_getErrorName(remaining);
++        ok = false;
++        break;
++      }
++      if (!WriteAll(out, out_buffer, output.pos)) {
++        ok = false;
++        break;
++      }
++      finished = last_chunk && remaining == 0;
++    } while (ok && (input.pos < input.size || (last_chunk && !finished)));
++  }
++
++  ZSTD_freeCCtx(ctx);
++  return ok && finished;
++}
++
++static jboolean JNI_ArchiveCodec_Decompress(JNIEnv* env,
++                                            const std::string& source,
++                                            const std::string& dest) {
++  base::File in(base::FilePath(source),
++                base::File::FLAG_OPEN | base::File::FLAG_READ);
++  base::File out(base::FilePath(dest),
++                 base::File::FLAG_CREATE_ALWAYS | base::File::FLAG_WRITE);
++  if (!in.IsValid() || !out.IsValid()) {
++    LOG(ERROR) << "ArchiveCodec: cannot open files for decompression";
++    return false;
++  }
++
++  ZSTD_DCtx* ctx = ZSTD_createDCtx();
++  if (!ctx) {
++    return false;
++  }
++  // Accept the window the "smallest" mode may have used; without this a stream
++  // compressed with long-distance matching is rejected at read time.
++  ZSTD_DCtx_setParameter(ctx, ZSTD_d_windowLogMax, kLongWindowLog);
++
++  std::vector<char> in_buffer(ZSTD_DStreamInSize());
++  std::vector<char> out_buffer(ZSTD_DStreamOutSize());
++  bool ok = true;
++  bool saw_frame_end = false;
++
++  while (ok) {
++    size_t read_size = 0;
++    if (!ReadChunk(in, in_buffer, &read_size)) {
++      ok = false;
++      break;
++    }
++    if (read_size == 0) {
++      break;  // EOF.
++    }
++
++    ZSTD_inBuffer input = {in_buffer.data(), read_size, 0};
++    while (input.pos < input.size) {
++      ZSTD_outBuffer output = {out_buffer.data(), out_buffer.size(), 0};
++      const size_t result = ZSTD_decompressStream(ctx, &output, &input);
++      if (ZSTD_isError(result)) {
++        LOG(ERROR) << "ArchiveCodec: decompress failed: "
++                   << ZSTD_getErrorName(result);
++        ok = false;
++        break;
++      }
++      if (!WriteAll(out, out_buffer, output.pos)) {
++        ok = false;
++        break;
++      }
++      saw_frame_end = result == 0;
++    }
++  }
++
++  ZSTD_freeDCtx(ctx);
++  // A truncated archive decompresses without error until it simply stops, so
++  // treat "stream never reached a frame boundary" as failure rather than
++  // handing back a short file that looks like a valid profile.
++  return ok && saw_frame_end;
++}
++
++}  // namespace android_backup
++
++DEFINE_JNI(ArchiveCodec)

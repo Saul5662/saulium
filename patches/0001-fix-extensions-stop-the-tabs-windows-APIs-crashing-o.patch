@@ -1,7 +1,7 @@
-From 9ffb45defe65fad8c216c08e814d6bcaec191f07 Mon Sep 17 00:00:00 2001
+From c33a2e57fd3bff5616ee8f14f979fa6683fde6cb Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:03 +0100
-Subject: [PATCH 03/12] fix(extensions): stop the tabs/windows APIs crashing or
+Subject: [PATCH 01/19] fix(extensions): stop the tabs/windows APIs crashing or
  hanging the browser
 
 Five defects reachable by any extension, found by an on-device conformance
@@ -35,77 +35,27 @@ Android task registers, and the platform may reuse the existing one).
 
 Co-Authored-By: Claude <noreply@anthropic.com>
 ---
- .../browser/extensions/api/tabs/tabs_api.cc   | 193 ++++++++++++++++--
- chrome/browser/extensions/api/tabs/tabs_api.h |  15 ++
- .../browser_extension_window_controller.cc    |  17 +-
- .../browser/ui/android/tab_model/tab_model.cc |  67 +++++-
- 4 files changed, 267 insertions(+), 25 deletions(-)
+ .../browser/extensions/api/tabs/tabs_api.cc   | 78 ++++++++++++++++---
+ chrome/browser/extensions/api/tabs/tabs_api.h |  5 ++
+ .../extensions/api/tabs/windows_api.cc        | 43 ++++++++++
+ .../browser/extensions/api/tabs/windows_api.h | 10 +++
+ .../browser_extension_window_controller.cc    | 17 +++-
+ .../browser/ui/android/tab_model/tab_model.cc | 67 ++++++++++++++--
+ 6 files changed, 200 insertions(+), 20 deletions(-)
 
 diff --git a/chrome/browser/extensions/api/tabs/tabs_api.cc b/chrome/browser/extensions/api/tabs/tabs_api.cc
-index 758421d0d6b03..5590b4973c0ad 100644
+index f2344a0c1102a..30f399cfcfc2e 100644
 --- a/chrome/browser/extensions/api/tabs/tabs_api.cc
 +++ b/chrome/browser/extensions/api/tabs/tabs_api.cc
-@@ -825,6 +825,14 @@ ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
-       if (!include_incognito_information() && model->IsOffTheRecord()) {
-         continue;
-       }
-+      // A TabModel that was never registered with the session service has an
-+      // invalid (non-positive) SessionID. CreateWindowValueForExtension() uses
-+      // that id verbatim, and the windows.Window schema requires `id` >= 0, so
-+      // reporting such a model makes the renderer-side response validator hit a
-+      // NOTREACHED and kill the extension's process. Skip it instead.
-+      if (!model->GetSessionId().is_valid()) {
-+        continue;
-+      }
-       base::DictValue window = model->CreateWindowValueForExtension(
-         extension(), populate_tab_behavior, source_context_type());
-       window_list.Append(std::move(window));
-@@ -1087,6 +1095,18 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
-       std::move(create_params),
-       base::BindOnce(
-           &WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously, this));
-+
-+  // Bound the wait. Window creation only reports back when a new Android task
-+  // registers itself; if the platform reuses the existing task instead, the
-+  // callback never runs and the extension is left waiting on a promise that can
-+  // never settle.
-+  static constexpr base::TimeDelta kWindowCreationTimeout = base::Seconds(10);
-+  content::GetUIThreadTaskRunner({})->PostDelayedTask(
-+      FROM_HERE,
-+      base::BindOnce(&WindowsCreateFunction::OnBrowserWindowCreationTimeout,
-+                     this),
-+      kWindowCreationTimeout);
-+
-   return RespondLater();
- #endif  // BUILDFLAG(IS_ANDROID)
- }
-@@ -1094,10 +1114,25 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
- #if BUILDFLAG(IS_ANDROID)
- void WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously(
-     BrowserWindowInterface* new_window) {
-+  // The timeout may have already answered the caller.
-+  if (window_creation_settled_) {
-+    return;
-+  }
-+  window_creation_settled_ = true;
-   ExtensionFunction::ResponseValue response =
-       OnBrowserWindowCreated(new_window);
-   Respond(std::move(response));
- }
-+
-+void WindowsCreateFunction::OnBrowserWindowCreationTimeout() {
-+  if (window_creation_settled_) {
-+    return;
-+  }
-+  window_creation_settled_ = true;
-+  Respond(Error(
-+      "Timed out waiting for the new window to be created. Android may have "
-+      "reused the existing window instead of creating a new one."));
-+}
- #endif
- 
- ExtensionFunction::ResponseValue WindowsCreateFunction::OnBrowserWindowCreated(
-@@ -1877,7 +1912,10 @@ ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
+@@ -12,6 +12,7 @@
+ #include "base/strings/string_number_conversions.h"
+ #include "base/strings/utf_string_conversions.h"
+ #include "base/task/bind_post_task.h"
++#include "base/task/single_thread_task_runner.h"
+ #include "base/task/thread_pool.h"
+ #include "base/time/time.h"
+ #include "base/types/expected.h"
+@@ -773,7 +774,10 @@ ExtensionFunction::ResponseAction TabsQueryFunction::Run() {
        if (index >= tab_count)
          continue;
        from = index;
@@ -117,7 +67,7 @@ index 758421d0d6b03..5590b4973c0ad 100644
      }
      for (int i = from; i < tab_count; i++) {
        content::WebContents* web_contents = model->GetWebContentsAt(i);
-@@ -2191,12 +2229,23 @@ ExtensionFunction::ResponseAction TabsCreateFunction::Run() {
+@@ -1129,12 +1133,23 @@ ExtensionFunction::ResponseAction TabsCreateFunction::Run() {
          ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED);
      nav_params.has_user_gesture = true;
      contents->GetController().LoadURLWithParams(nav_params);
@@ -147,130 +97,7 @@ index 758421d0d6b03..5590b4973c0ad 100644
        ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
            ExtensionTabUtil::GetScrubTabBehavior(extension(), source_context_type(),
                                                  new_contents);
-@@ -2400,6 +2449,56 @@ ExtensionFunction::ResponseAction TabsDuplicateFunction::Run() {
-   EXTENSION_FUNCTION_VALIDATE(params);
-   int tab_id = params->tab_id;
- 
-+#if BUILDFLAG(IS_ANDROID)
-+  // Android has no TabStripModel/TabListInterface, which the desktop path below
-+  // requires. Duplicate by creating a tab in the same TabModel that loads the
-+  // source tab's current URL, inserted immediately after it as desktop does.
-+  for (TabModel* model : TabModelList::models()) {
-+    if (!include_incognito_information() && model->IsOffTheRecord()) {
-+      continue;
-+    }
-+    for (int i = 0; i < model->GetTabCount(); ++i) {
-+      TabAndroid* tab = model->GetTabAt(i);
-+      if (!tab) {
-+        continue;
-+      }
-+      content::WebContents* source = tab->web_contents();
-+      if (!source || ExtensionTabUtil::GetTabId(source) != tab_id) {
-+        continue;
-+      }
-+
-+      std::unique_ptr<content::WebContents> contents =
-+          content::WebContents::Create(content::WebContents::CreateParams(
-+              Profile::FromBrowserContext(browser_context())));
-+      content::NavigationController::LoadURLParams nav_params(
-+          source->GetLastCommittedURL());
-+      nav_params.transition_type =
-+          ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED);
-+      nav_params.has_user_gesture = true;
-+      contents->GetController().LoadURLWithParams(nav_params);
-+      // Hold the pointer from before the move: CreateTab() takes ownership but
-+      // keeps the WebContents alive, and this identifies the duplicate exactly
-+      // rather than inferring it from which tab happens to be active.
-+      content::WebContents* new_contents = contents.get();
-+      model->CreateTab(tab, std::move(contents), i + 1,
-+                       TabModel::TabLaunchType::FROM_RECENT_TABS_FOREGROUND,
-+                       /*should_pin=*/false);
-+      if (!has_callback() || !new_contents) {
-+        return RespondNow(NoArguments());
-+      }
-+      ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
-+          ExtensionTabUtil::GetScrubTabBehavior(
-+              extension(), source_context_type(), new_contents);
-+      return RespondNow(WithArguments(
-+          ExtensionTabUtil::CreateTabObject(new_contents, scrub_tab_behavior,
-+                                           extension())
-+              .ToValue()));
-+    }
-+  }
-+  return RespondNow(Error(tabs_constants::kCannotDuplicateTab,
-+                          base::NumberToString(tab_id)));
-+#else
-+
-   WindowController* window = nullptr;
-   int tab_index = -1;
-   std::string error;
-@@ -2459,6 +2558,7 @@ ExtensionFunction::ResponseAction TabsDuplicateFunction::Run() {
-       ArgumentList(tabs::Get::Results::Create(ExtensionTabUtil::CreateTabObject(
-           new_contents, scrub_tab_behavior, extension(), new_tab_list,
-           new_tab_index))));
-+#endif  // BUILDFLAG(IS_ANDROID)
- }
- 
- #if BUILDFLAG(IS_ANDROID)
-@@ -2668,16 +2768,27 @@ ExtensionFunction::ResponseAction TabsUpdateFunction::Run() {
-   for (TabModel* model : TabModelList::models()) {
-     for (int i = 0; i < model->GetTabCount(); i++) {
-       TabAndroid* tab = model->GetTabAt(i);
--      if (tab->GetTabId().id() == tab_id) {
-+      // GetTabAt() can return null for tabs that are not currently inflated.
-+      if (tab && tab->GetTabId().id() == tab_id) {
-         tab_index = i;
-         tab_list = model;
-         contents = model->GetWebContentsAt(i);
-         break;
-       }
-     }
-+    if (tab_list) {
-+      break;
-+    }
-   }
- 
--  CHECK(tab_list);
-+  // An extension can legitimately pass a tab id that no longer exists (a stale
-+  // id from an earlier query, or simply a wrong one). That is an API error to be
-+  // reported to the caller, not a browser invariant: CHECK()ing here let any
-+  // extension abort the browser process with chrome.tabs.update(staleId, ...).
-+  if (!tab_list || !contents) {
-+    return RespondNow(Error(ErrorUtils::FormatErrorMessage(
-+        ExtensionTabUtil::kTabNotFoundError, base::NumberToString(tab_id))));
-+  }
- 
-   // Cache the original web contents.
-   content::WebContents* original_contents = contents;
-@@ -3383,15 +3494,24 @@ bool TabsRemoveFunction::RemoveTab(int tab_id, std::string* error) {
-     int tabs_count = model->GetTabCount();
-     for (int i = 0; i < tabs_count; i++) {
-       TabAndroid* tab = model->GetTabAt(i);
--      // int regular_tab_id = ExtensionTabUtil::GetTabId(web_contents);
--      if (tab_id == tab->GetTabId().id()) {
-+      // GetTabAt() returns null for tabs that are not currently inflated.
-+      if (tab && tab_id == tab->GetTabId().id()) {
-         content::WebContents* web_contents = tab->web_contents();
-         contents = web_contents;
-         break;
-       }
-     }
-     if (contents) break;
--    // TODO else return error
-+  }
-+
-+  // Without this, an unknown/stale tab id (or a matching tab that has no live
-+  // WebContents) left `contents` null and execution fell through to
-+  // contents->Close() below, crashing the browser process on a plain
-+  // chrome::tabs.remove(staleId).
-+  if (!contents) {
-+    *error = ErrorUtils::FormatErrorMessage(ExtensionTabUtil::kTabNotFoundError,
-+                                            base::NumberToString(tab_id));
-+    return false;
-   }
- #else
-   WindowController* window = nullptr;
-@@ -3942,6 +4062,20 @@ TabsDetectLanguageFunction::StartLanguageDetection(
+@@ -3118,6 +3133,20 @@ TabsDetectLanguageFunction::StartLanguageDetection(
    chrome_translate_client->GetTranslateDriver()->AddLanguageDetectionObserver(
        this);
    is_observing_ = true;
@@ -291,7 +118,7 @@ index 758421d0d6b03..5590b4973c0ad 100644
    return RespondLater();
  }
  
-@@ -3973,6 +4107,13 @@ void TabsDetectLanguageFunction::OnLanguageDetermined(
+@@ -3149,6 +3178,13 @@ void TabsDetectLanguageFunction::OnLanguageDetermined(
  
  void TabsDetectLanguageFunction::RespondWithLanguage(
      const std::string& language) {
@@ -305,7 +132,7 @@ index 758421d0d6b03..5590b4973c0ad 100644
    // Stop observing.
    if (is_observing_) {
      ChromeTranslateClient::FromWebContents(web_contents())
-@@ -4434,6 +4575,21 @@ ExtensionFunction::ResponseAction TabsSetZoomSettingsFunction::Run() {
+@@ -3603,6 +3639,21 @@ ExtensionFunction::ResponseAction TabsSetZoomSettingsFunction::Run() {
      return RespondNow(Error(tabs_constants::kPerOriginOnlyInAutomaticError));
    }
  
@@ -327,7 +154,7 @@ index 758421d0d6b03..5590b4973c0ad 100644
    // Determine the correct internal zoom mode to set |web_contents| to from the
    // user-specified |zoom_settings|.
    zoom::ZoomController::ZoomMode zoom_mode =
-@@ -4528,9 +4684,18 @@ ExtensionFunction::ResponseAction TabsDiscardFunction::Run() {
+@@ -3696,9 +3747,18 @@ ExtensionFunction::ResponseAction TabsDiscardFunction::Run() {
      }
  
      TabListInterface* tab_list = TabListInterface::From(browser_window);
@@ -346,13 +173,122 @@ index 758421d0d6b03..5590b4973c0ad 100644
 -    contents = tab_list->DiscardTab(tab_list->GetTab(tab_index)->GetHandle());
 +    contents = tab_list->DiscardTab(tab_to_discard->GetHandle());
    } else {
-     contents = resource_coordinator::DiscardLeastImportantTab(
-         ::mojom::LifecycleUnitDiscardReason::EXTERNAL);
+     // Make sure we only discard tabs from profiles the extension is allowed to
+     // access.
 diff --git a/chrome/browser/extensions/api/tabs/tabs_api.h b/chrome/browser/extensions/api/tabs/tabs_api.h
-index 5d90ca8c3de00..c8c98c5c79a81 100644
+index b2c49734e5ff5..85c86dbd81322 100644
 --- a/chrome/browser/extensions/api/tabs/tabs_api.h
 +++ b/chrome/browser/extensions/api/tabs/tabs_api.h
-@@ -209,6 +209,16 @@ class WindowsCreateFunction : public ExtensionFunction {
+@@ -271,6 +271,11 @@ class TabsDetectLanguageFunction
+   // ContentTranslateDriver, in which case the observers must be unregistered.
+   bool is_observing_ = false;
+ 
++  // RespondWithLanguage() must be idempotent: a bounded fallback timer races
++  // with the real language-detection callback, and only one of them may respond
++  // and release the reference taken in StartLanguageDetection().
++  bool responded_ = false;
++
+   DECLARE_EXTENSION_FUNCTION("tabs.detectLanguage", TABS_DETECTLANGUAGE)
+ };
+ 
+diff --git a/chrome/browser/extensions/api/tabs/windows_api.cc b/chrome/browser/extensions/api/tabs/windows_api.cc
+index 69f7667e942a5..935d4fe296181 100644
+--- a/chrome/browser/extensions/api/tabs/windows_api.cc
++++ b/chrome/browser/extensions/api/tabs/windows_api.cc
+@@ -37,6 +37,8 @@
+ #include "chrome/browser/ui/navigator/browser_navigator_params.h"
+ #include "chrome/browser/web_applications/web_app_helpers.h"
+ #include "components/sessions/core/session_id.h"
++#include "content/public/browser/browser_task_traits.h"
++#include "content/public/browser/browser_thread.h"
+ #include "content/public/browser/navigation_handle.h"
+ #include "extensions/common/extension.h"
+ #include "extensions/common/mojom/api_permission_id.mojom-shared.h"
+@@ -449,6 +451,9 @@ ExtensionFunction::ResponseAction WindowsGetCurrentFunction::Run() {
+     if (!include_incognito_information() && model->IsOffTheRecord()) {
+       continue;
+     }
++    if (!model->GetSessionId().is_valid()) {
++      continue;
++    }
+     if (model->IsActiveModel()) {
+       base::DictValue window = model->CreateWindowValueForExtension(
+           extension(), populate_tab_behavior, source_context_type());
+@@ -496,6 +501,9 @@ ExtensionFunction::ResponseAction WindowsGetLastFocusedFunction::Run() {
+       if (!include_incognito_information() && model->IsOffTheRecord()) {
+         continue;
+       }
++      if (!model->GetSessionId().is_valid()) {
++        continue;
++      }
+       if (model->IsActiveModel()) {
+         base::DictValue window = model->CreateWindowValueForExtension(
+             extension(), populate_tab_behavior, source_context_type());
+@@ -551,6 +559,14 @@ ExtensionFunction::ResponseAction WindowsGetAllFunction::Run() {
+       if (!include_incognito_information() && model->IsOffTheRecord()) {
+         continue;
+       }
++      // A TabModel that was never registered with the session service has an
++      // invalid (non-positive) SessionID. CreateWindowValueForExtension() uses
++      // that id verbatim, and the windows.Window schema requires `id` >= 0, so
++      // reporting such a model makes the renderer-side response validator hit a
++      // NOTREACHED and kill the extension's process. Skip it instead.
++      if (!model->GetSessionId().is_valid()) {
++        continue;
++      }
+       window_list.Append(model->CreateWindowValueForExtension(
+           extension(), populate_tab_behavior, source_context_type()));
+     }
+@@ -787,6 +803,18 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
+       std::move(create_params),
+       base::BindOnce(
+           &WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously, this));
++
++  // Bound the wait. Window creation only reports back when a new Android task
++  // registers itself; if the platform reuses the existing task instead, the
++  // callback never runs and the extension is left waiting on a promise that can
++  // never settle.
++  static constexpr base::TimeDelta kWindowCreationTimeout = base::Seconds(10);
++  content::GetUIThreadTaskRunner({})->PostDelayedTask(
++      FROM_HERE,
++      base::BindOnce(&WindowsCreateFunction::OnBrowserWindowCreationTimeout,
++                     this),
++      kWindowCreationTimeout);
++
+   return RespondLater();
+ #endif  // BUILDFLAG(IS_ANDROID)
+ }
+@@ -794,10 +822,25 @@ ExtensionFunction::ResponseAction WindowsCreateFunction::Run() {
+ #if BUILDFLAG(IS_ANDROID)
+ void WindowsCreateFunction::OnBrowserWindowCreatedAsynchronously(
+     BrowserWindowInterface* new_window) {
++  // The timeout may have already answered the caller.
++  if (window_creation_settled_) {
++    return;
++  }
++  window_creation_settled_ = true;
+   ExtensionFunction::ResponseValue response =
+       OnBrowserWindowCreated(new_window);
+   Respond(std::move(response));
+ }
++
++void WindowsCreateFunction::OnBrowserWindowCreationTimeout() {
++  if (window_creation_settled_) {
++    return;
++  }
++  window_creation_settled_ = true;
++  Respond(Error(
++      "Timed out waiting for the new window to be created. Android may have "
++      "reused the existing window instead of creating a new one."));
++}
+ #endif
+ 
+ ExtensionFunction::ResponseValue WindowsCreateFunction::OnBrowserWindowCreated(
+diff --git a/chrome/browser/extensions/api/tabs/windows_api.h b/chrome/browser/extensions/api/tabs/windows_api.h
+index 01b97ee53e730..9632a35abc922 100644
+--- a/chrome/browser/extensions/api/tabs/windows_api.h
++++ b/chrome/browser/extensions/api/tabs/windows_api.h
+@@ -70,6 +70,16 @@ class WindowsCreateFunction : public ExtensionFunction {
  
  #if BUILDFLAG(IS_ANDROID)
    void OnBrowserWindowCreatedAsynchronously(BrowserWindowInterface* new_window);
@@ -369,32 +305,20 @@ index 5d90ca8c3de00..c8c98c5c79a81 100644
  #endif
  
    // Handles post-creation window initialization. `new_window` is the newly-
-@@ -455,6 +465,11 @@ class TabsDetectLanguageFunction
-   // ContentTranslateDriver, in which case the observers must be unregistered.
-   bool is_observing_ = false;
- 
-+  // RespondWithLanguage() must be idempotent: a bounded fallback timer races
-+  // with the real language-detection callback, and only one of them may respond
-+  // and release the reference taken in StartLanguageDetection().
-+  bool responded_ = false;
-+
-   DECLARE_EXTENSION_FUNCTION("tabs.detectLanguage", TABS_DETECTLANGUAGE)
- };
- 
 diff --git a/chrome/browser/extensions/browser_extension_window_controller.cc b/chrome/browser/extensions/browser_extension_window_controller.cc
-index a5ac4f66aa189..28cf18a5e31f5 100644
+index 43265deed6a9e..c8f957eebad51 100644
 --- a/chrome/browser/extensions/browser_extension_window_controller.cc
 +++ b/chrome/browser/extensions/browser_extension_window_controller.cc
-@@ -18,6 +18,8 @@
- #include "chrome/browser/ui/browser_navigator_params.h"
- #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+@@ -19,6 +19,8 @@
+ #include "chrome/browser/ui/browser_window/public/create_browser_window.h"
+ #include "chrome/browser/ui/navigator/browser_navigator_params.h"
  #include "chrome/common/extensions/api/tabs.h"
 +#include "ui/display/display.h"
 +#include "ui/display/screen.h"
  #include "chrome/common/webui_url_constants.h"
  #include "components/sessions/core/session_id.h"
  #include "content/public/common/content_features.h"
-@@ -218,9 +220,18 @@ base::DictValue BrowserExtensionWindowController::CreateWindowValueForExtension(
+@@ -238,9 +240,18 @@ base::DictValue BrowserExtensionWindowController::CreateWindowValueForExtension(
    }();
    dict.Set(kShowStateKey, window_state);
  
@@ -417,10 +341,10 @@ index a5ac4f66aa189..28cf18a5e31f5 100644
    dict.Set(kTopKey, bounds.y());
    dict.Set(kWidthKey, bounds.width());
 diff --git a/chrome/browser/ui/android/tab_model/tab_model.cc b/chrome/browser/ui/android/tab_model/tab_model.cc
-index 7bade1d7949fa..d67468abcc430 100644
+index 21119a652892f..6aa4b2f11de08 100644
 --- a/chrome/browser/ui/android/tab_model/tab_model.cc
 +++ b/chrome/browser/ui/android/tab_model/tab_model.cc
-@@ -111,9 +111,44 @@ TabModel::CreateWindowValueForExtension(
+@@ -106,9 +106,44 @@ TabModel::CreateWindowValueForExtension(
  
    dict.Set(kShowStateKey, kShowStateValueNormal);
  
@@ -468,7 +392,7 @@ index 7bade1d7949fa..d67468abcc430 100644
      dict.Set(kLeftKey, bounds.x());
      dict.Set(kTopKey, bounds.y());
      dict.Set(kWidthKey, bounds.width());
-@@ -132,11 +167,27 @@ base::ListValue TabModel::CreateTabList(
+@@ -127,11 +162,27 @@ base::ListValue TabModel::CreateTabList(
      extensions::mojom::ContextType context) {
    base::ListValue tab_list;
    for (int i = 0; i < GetTabCount(); ++i) {

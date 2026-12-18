@@ -1,0 +1,272 @@
+From 961dbd7124b53000a8f1ded69a1f8aabcba69f65 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Sun, 16 Aug 2026 17:29:04 +0100
+Subject: [PATCH 10/19] fix(backup): make the device key work on real hardware
+
+Encrypting a backup worked; unlocking one with a fingerprint never did. Three
+faults, all of which only appear on a device, so none could have been caught by
+the desktop testing that covers the rest of this feature.
+
+RSA-3072 does not exist on this Keymaster. Key generation failed with
+UNSUPPORTED_KEY_SIZE in StrongBox and in the TEE, so every backup was written
+without a device wrap and fingerprint restore was impossible. Try sizes and
+hardware together, best first, and settle for RSA-2048, which is universally
+available and ample: it wraps a 32-byte key, and the archive itself is AES-256.
+This device now reports RSA-2048 in StrongBox.
+
+The fallback that was supposed to handle exactly that never ran. Keystore
+reports an unsupported key size through ProviderException, which extends
+RuntimeException rather than GeneralSecurityException, so catching the latter
+skipped every retry and the first failure escaped as if nothing could be done.
+
+OAEP parameters disagreed across the two halves of the wrap. Wrapping runs in
+the default JCE provider, which honours the requested MGF1 digest; unwrapping
+runs inside AndroidKeyStore, which uses SHA-1 for MGF1 whatever it is told. Ask
+for MGF1-SHA256 and the archive encrypts happily and can never be decrypted --
+IllegalBlockSizeException at doFinal, observed on device. Both sides now specify
+MGF1-SHA1 with a SHA-256 OAEP digest, and the key authorises both digests. This
+is not a weakness: MGF1 is a mask generator and does not rest on collision
+resistance.
+
+The key alias moves to v2, because a key's authorised digests cannot be changed
+after generation. Archives wrapped with the old key can still be restored with
+the password, and a device key that cannot open an archive -- wrong generation,
+or invalidated by a new fingerprint enrolment -- now offers the password instead
+of dead-ending on a failure the user cannot act on.
+
+Verified on device: fingerprint unlock restores a profile, with the archive's
+9 MB immutable .ldb rewritten at the moment of the restore, staging removed and
+scratch cleaned. The same archive still decrypts on a desktop with the password
+alone.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
+---
+ .../chrome/browser/backup/BackupCrypto.java   | 61 +++++++++++---
+ .../settings/ProfileBackupSettings.java       | 84 +++++++++++++------
+ 2 files changed, 107 insertions(+), 38 deletions(-)
+
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+index 31650be0d0593..ccb82dae40c88 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/backup/BackupCrypto.java
+@@ -7,6 +7,7 @@ package org.chromium.chrome.browser.backup;
+ import android.security.keystore.KeyGenParameterSpec;
+ import android.security.keystore.KeyProperties;
+ 
++import org.chromium.base.Log;
+ import org.chromium.build.annotations.NullMarked;
+ import org.chromium.build.annotations.Nullable;
+ 
+@@ -64,16 +65,26 @@ import javax.crypto.spec.SecretKeySpec;
+  */
+ @NullMarked
+ public final class BackupCrypto {
++    private static final String TAG = "BackupCrypto";
++
+     /** File magic, so a wrong file is rejected before anything else is attempted. */
+     private static final byte[] MAGIC = {'S', 'L', 'B', 'K'};
+ 
+     private static final int FORMAT_VERSION = 1;
+ 
+     /** Keystore entry holding the backup key pair. */
+-    public static final String KEY_ALIAS = "saulium_backup_v1";
++    public static final String KEY_ALIAS = "saulium_backup_v2";
+ 
+     private static final String KEYSTORE = "AndroidKeyStore";
+-    private static final int RSA_KEY_SIZE = 3072;
++
++    /**
++     * Key sizes to try, strongest first.
++     *
++     * <p>Measured on a Samsung SM-S908U1: Keymaster rejects RSA-3072 outright with
++     * UNSUPPORTED_KEY_SIZE, in StrongBox and in the TEE. RSA-2048 is the size that is universally
++     * available and is ample here — it wraps a 32-byte key, and the archive itself is AES-256.
++     */
++    private static final int[] KEY_SIZES = {3072, 2048};
+ 
+     /** Plaintext bytes per GCM chunk. Bounds memory on a 400 MB archive. */
+     private static final int CHUNK_SIZE = 1 << 20;
+@@ -113,21 +124,34 @@ public final class BackupCrypto {
+         keyStore.load(null);
+         if (keyStore.containsAlias(KEY_ALIAS)) return;
+ 
+-        try {
+-            generateKeyPair(/* strongBox= */ true);
+-        } catch (GeneralSecurityException e) {
+-            // Not all devices have a StrongBox; the TEE-backed key is still fine.
+-            generateKeyPair(/* strongBox= */ false);
++        // Walk hardware and key size together, best first. Note the catch includes
++        // ProviderException: Keystore reports an unsupported key size through it, and it extends
++        // RuntimeException rather than GeneralSecurityException, so catching only the latter
++        // silently skipped every fallback and left backups without a device key.
++        Exception lastFailure = null;
++        for (boolean strongBox : new boolean[] {true, false}) {
++            for (int keySize : KEY_SIZES) {
++                try {
++                    generateKeyPair(strongBox, keySize);
++                    Log.i(TAG, "Backup key: RSA-%d strongbox=%b", keySize, strongBox);
++                    return;
++                } catch (GeneralSecurityException | java.security.ProviderException e) {
++                    lastFailure = e;
++                }
++            }
+         }
++        throw new GeneralSecurityException(
++                "No usable Keystore key size; backups will be password-only", lastFailure);
+     }
+ 
+-    private static void generateKeyPair(boolean strongBox) throws GeneralSecurityException {
++    private static void generateKeyPair(boolean strongBox, int keySize)
++            throws GeneralSecurityException {
+         KeyGenParameterSpec.Builder builder =
+                 new KeyGenParameterSpec.Builder(
+                                 KEY_ALIAS,
+                                 KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
+-                        .setKeySize(RSA_KEY_SIZE)
+-                        .setDigests(KeyProperties.DIGEST_SHA256)
++                        .setKeySize(keySize)
++                        .setDigests(KeyProperties.DIGEST_SHA256, KeyProperties.DIGEST_SHA1)
+                         .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_RSA_OAEP)
+                         // Only the private half is gated; wrapping with the public half stays
+                         // usable with no prompt, which is what lets backups run on app close.
+@@ -179,11 +203,22 @@ public final class BackupCrypto {
+         return cipher;
+     }
+ 
++    /**
++     * OAEP with a SHA-256 digest but <b>MGF1 over SHA-1</b>.
++     *
++     * <p>The mismatch is deliberate and required. Wrapping runs in the default JCE provider, which
++     * honours whatever MGF1 digest is asked for, while unwrapping runs inside AndroidKeyStore,
++     * which uses SHA-1 for MGF1 regardless. Asking for MGF1-SHA256 therefore encrypts fine and
++     * fails at decrypt time with IllegalBlockSizeException — observed on device before this was
++     * pinned down. Both sides must be told SHA-1 explicitly, and the key must authorise SHA-1 as
++     * well as SHA-256.
++     *
++     * <p>This is not a weakness: MGF1 is a mask generator, and its security does not rest on the
++     * collision resistance of the hash. The OAEP digest itself stays SHA-256.
++     */
+     private static OAEPParameterSpec oaepParams() {
+-        // Spelled out rather than relying on the provider default: Android's RSA OAEP default
+-        // mixes SHA-1 into MGF1, and mismatched parameters fail only at decrypt time.
+         return new OAEPParameterSpec(
+-                "SHA-256", "MGF1", MGF1ParameterSpec.SHA256, PSource.PSpecified.DEFAULT);
++                "SHA-256", "MGF1", MGF1ParameterSpec.SHA1, PSource.PSpecified.DEFAULT);
+     }
+ 
+     // ----------------------------------------------------------------- encrypt
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java b/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
+index bf326a80012e6..0348df95a1830 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/settings/ProfileBackupSettings.java
+@@ -14,6 +14,7 @@ import android.hardware.biometrics.BiometricPrompt;
+ import android.os.Build;
+ import android.os.CancellationSignal;
+ import android.text.InputType;
++import android.widget.Button;
+ import android.widget.EditText;
+ import android.widget.LinearLayout;
+ 
+@@ -203,37 +204,52 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+         }
+         final EditText repeat = second;
+ 
+-        new AlertDialog.Builder(activity)
+-                .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
+-                .setMessage(
+-                        confirm
+-                                ? "This password is the only way to restore the backup on another"
+-                                        + " device. It cannot be recovered if you forget it."
+-                                : "The password this backup was created with.")
+-                .setView(layout)
+-                .setNegativeButton("Cancel", (dialog, which) -> dialog.dismiss())
+-                .setPositiveButton(
+-                        "Continue",
+-                        (dialog, which) -> {
+-                            String value = first.getText().toString();
+-                            if (value.length() < 10) {
+-                                toast("Use at least 10 characters.");
+-                                return;
+-                            }
+-                            if (repeat != null && !value.equals(repeat.getText().toString())) {
+-                                toast("The passwords do not match.");
+-                                return;
+-                            }
+-                            callback.onPassword(value.toCharArray());
+-                        })
+-                .show();
++        AlertDialog dialog =
++                new AlertDialog.Builder(activity)
++                        .setTitle(confirm ? "Set a backup password" : "Enter the backup password")
++                        .setMessage(
++                                confirm
++                                        ? "This password is the only way to restore the backup on"
++                                                + " another device. It cannot be recovered if you"
++                                                + " forget it."
++                                        : "The password this backup was created with.")
++                        .setView(layout)
++                        .setNegativeButton("Cancel", (d, which) -> d.dismiss())
++                        .setPositiveButton("Continue", (d, which) -> {})
++                        .create();
++
++        // The positive button's listener is replaced after show(), because the stock one dismisses
++        // the dialog whatever the listener does — which would throw away what the user typed the
++        // moment validation rejected it.
++        dialog.setOnShowListener(
++                shown -> {
++                    Button positive = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
++                    positive.setOnClickListener(
++                            view -> {
++                                String value = first.getText().toString();
++                                if (value.length() < 10) {
++                                    toast("Use at least 10 characters.");
++                                    return;
++                                }
++                                if (repeat != null
++                                        && !value.equals(repeat.getText().toString())) {
++                                    toast("The passwords do not match.");
++                                    return;
++                                }
++                                dialog.dismiss();
++                                callback.onPassword(value.toCharArray());
++                            });
++                });
++        dialog.show();
+     }
+ 
+     private static String suggestedFileName() {
+         // No date formatting dependency: the wall clock is only used to keep
+         // successive exports from colliding in the file picker.
++        // .szb, not .zip: the contents are an encrypted Saulium backup, and naming it .zip
++        // invites someone to try opening it with an archiver and conclude it is corrupt.
+         return String.format(
+-                Locale.US, "saulium-profile-%d.zip", System.currentTimeMillis() / 1000);
++                Locale.US, "saulium-profile-%d.szb", System.currentTimeMillis() / 1000);
+     }
+ 
+     // ------------------------------------------------------------------ import
+@@ -527,6 +543,24 @@ public class ProfileBackupSettings extends ChromeBaseSettingsFragment
+             Log.e(TAG, "encrypted import failed", e);
+             deleteRecursively(staging);
+             deleteRecursively(scratch);
++            if (cipher != null) {
++                // The device key could not open this archive: it may predate the current key, or
++                // a new fingerprint enrolment may have invalidated it. Neither is a dead end,
++                // because every archive also carries a password wrap - so offer that rather than
++                // leaving the user with a failure they cannot act on.
++                PostTask.postTask(
++                        TaskTraits.UI_DEFAULT,
++                        () -> {
++                            toast("Fingerprint could not open this backup; use the password.");
++                            promptForPassword(
++                                    /* confirm= */ false,
++                                    typed ->
++                                            PostTask.postTask(
++                                                    TaskTraits.BEST_EFFORT_MAY_BLOCK,
++                                                    () -> runEncryptedImport(source, typed, null)));
++                        });
++                return;
++            }
+             postToast("Import failed: " + e.getMessage());
+             return;
+         } finally {
