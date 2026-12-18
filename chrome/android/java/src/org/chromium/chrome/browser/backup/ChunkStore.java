@@ -55,8 +55,56 @@ public final class ChunkStore {
     /** Object name prefix for snapshot manifests. */
     public static final String MANIFEST_PREFIX = "m_";
 
+    /** Object name prefix for packs: many small blobs bundled into one object. */
+    public static final String PACK_PREFIX = "p_";
+
+    /**
+     * Objects live under a folder named for the day they were written, e.g. {@code
+     * 2026-08-16/c_1f3a…}.
+     *
+     * <p>Dating the folders makes the store legible — you can see what was backed up when — but
+     * they are not independent. A chunk written on one day is reused by every later snapshot whose
+     * profile still contains that file, which is what keeps a daily backup small. Deleting an old
+     * day's folder by hand will therefore break newer snapshots; {@link BackupRetention} is what
+     * knows when a chunk has genuinely stopped being referenced.
+     */
+    public static String dayFolder(long millis) {
+        java.text.SimpleDateFormat format =
+                new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US);
+        return format.format(new java.util.Date(millis));
+    }
+
+    /** The part after the last slash: {@code 2026-08-16/c_ab} becomes {@code c_ab}. */
+    public static String baseName(String path) {
+        int slash = path.lastIndexOf('/');
+        return slash < 0 ? path : path.substring(slash + 1);
+    }
+
+    /** The part before the last slash, or empty when there is none. */
+    public static String folderOf(String path) {
+        int slash = path.lastIndexOf('/');
+        return slash < 0 ? "" : path.substring(0, slash);
+    }
+
+    public static boolean isChunk(String path) {
+        String name = baseName(path);
+        return name.startsWith(CHUNK_PREFIX) || name.startsWith(PACK_PREFIX);
+    }
+
+    public static boolean isManifest(String path) {
+        return baseName(path).startsWith(MANIFEST_PREFIX);
+    }
+
     private static final String HMAC = "HmacSHA256";
     private static final int GCM_TAG_BITS = 128;
+
+    /**
+     * Bytes a chunk gains when encrypted: the GCM tag, nothing else.
+     *
+     * <p>Lets a stored object's size be checked against what it should be, which is how a chunk
+     * left behind by an interrupted run is told from a complete one.
+     */
+    public static final int CIPHERTEXT_OVERHEAD = GCM_TAG_BITS / 8;
 
     /**
      * Fixed nonce. Safe only because every chunk has its own key; see the class comment. Do not
@@ -133,18 +181,36 @@ public final class ChunkStore {
         return hmac(mStoreKey, concat("chunk-key", contentHash));
     }
 
-    /** Encrypts {@code source} into {@code dest}, ready to upload. */
-    public void encrypt(File source, File dest, byte[] contentHash)
+    /**
+     * Encrypts {@code source} into {@code dest}, ready to upload.
+     *
+     * @return SHA-256 of the bytes actually read. The caller must compare it with the hash the
+     *     manifest is about to record: a live profile rewrites LevelDB and SQLite files
+     *     continuously, so a file hashed in an earlier pass can hold different bytes by the time it
+     *     is read here. Encryption and decryption would still agree — the key comes from the
+     *     expected hash either way — and the mismatch would only surface at restore, as a chunk
+     *     that fails {@link #decrypt}'s content check. That is far too late: the snapshot is
+     *     already stored, and nothing on the read side can recover it.
+     */
+    public byte[] encrypt(File source, File dest, byte[] contentHash)
             throws IOException, GeneralSecurityException {
         Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
         cipher.init(
                 Cipher.ENCRYPT_MODE,
                 new SecretKeySpec(keyFor(contentHash), "AES"),
                 new GCMParameterSpec(GCM_TAG_BITS, FIXED_NONCE));
-        try (InputStream in = new FileInputStream(source);
+        MessageDigest digest;
+        try {
+            digest = MessageDigest.getInstance("SHA-256");
+        } catch (GeneralSecurityException e) {
+            throw new IOException("SHA-256 unavailable", e);
+        }
+        try (InputStream in =
+                        new java.security.DigestInputStream(new FileInputStream(source), digest);
                 OutputStream out = new CipherOutputStream(new FileOutputStream(dest), cipher)) {
             copy(in, out);
         }
+        return digest.digest();
     }
 
     /**

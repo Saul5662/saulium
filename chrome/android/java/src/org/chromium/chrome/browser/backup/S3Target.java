@@ -59,6 +59,7 @@ public class S3Target implements BackupTarget {
     private final String mEndpoint;
     private final String mRegion;
     private final String mBucket;
+    private final String mPrefix;
     private final String mAccessKey;
     private final String mSecretKey;
     private final boolean mPathStyle;
@@ -75,12 +76,17 @@ public class S3Target implements BackupTarget {
             String bucket,
             String accessKey,
             String secretKey,
+            String prefix,
             boolean pathStyle) {
         mEndpoint = endpoint.endsWith("/") ? endpoint.substring(0, endpoint.length() - 1) : endpoint;
         mRegion = region;
         mBucket = bucket;
         mAccessKey = accessKey;
         mSecretKey = secretKey;
+        // Object stores have no folders, so the "folder" is simply a key prefix. Normalised here so
+        // every call site can concatenate without worrying about stray slashes.
+        String trimmed = prefix == null ? "" : prefix.replaceAll("^/+|/+$", "");
+        mPrefix = trimmed.isEmpty() ? "" : trimmed + "/";
         mPathStyle = pathStyle;
     }
 
@@ -99,27 +105,28 @@ public class S3Target implements BackupTarget {
     @Override
     public void upload(String name, File file) throws IOException {
         try (InputStream in = new BufferedInputStream(new FileInputStream(file))) {
-            request("PUT", name, "", in, file.length(), null);
+            request("PUT", mPrefix + name, "", in, file.length(), null);
         }
     }
 
     @Override
     public List<Entry> list() throws IOException {
         ByteArrayOutputStream body = new ByteArrayOutputStream();
-        request("GET", "", "list-type=2", null, 0, body);
+        request("GET", "", "list-type=2" + (mPrefix.isEmpty() ? "" : "&prefix=" + encode(mPrefix)),
+                null, 0, body);
         return parseListing(body.toString("UTF-8"));
     }
 
     @Override
     public void download(String name, File dest) throws IOException {
         try (OutputStream out = new FileOutputStream(dest)) {
-            request("GET", name, "", null, 0, out);
+            request("GET", mPrefix + name, "", null, 0, out);
         }
     }
 
     @Override
     public void delete(String name) throws IOException {
-        request("DELETE", name, "", null, 0, null);
+        request("DELETE", mPrefix + name, "", null, 0, null);
     }
 
     /** Pulls keys and sizes out of a ListObjectsV2 response. */
@@ -128,6 +135,12 @@ public class S3Target implements BackupTarget {
         for (String chunk : xml.split("<Contents>")) {
             String key = tag(chunk, "Key");
             if (key == null) continue;
+            // Callers deal in plain names; the prefix is this class's business alone.
+            if (!mPrefix.isEmpty()) {
+                if (!key.startsWith(mPrefix)) continue;
+                key = key.substring(mPrefix.length());
+            }
+            if (key.isEmpty()) continue;
             long size = 0;
             String sizeText = tag(chunk, "Size");
             if (sizeText != null) {

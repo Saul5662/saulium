@@ -5,8 +5,10 @@
 package org.chromium.chrome.browser.backup;
 
 import android.content.Context;
+import android.os.Build;
 import android.os.PowerManager;
 
+import org.chromium.base.ApplicationStatus;
 import org.chromium.base.ContextUtils;
 import org.chromium.base.Log;
 import org.chromium.build.annotations.NullMarked;
@@ -25,16 +27,22 @@ import java.util.concurrent.TimeUnit;
  * anyway. Handing the work to the job scheduler also means the constraints — network type, battery
  * — are enforced by the system instead of guessed at here.
  *
- * <p>The window opens a few minutes after the session ends so that flicking away from the browser
- * and straight back does not start a several-hundred-megabyte upload. It closes hours later; within
- * that window the system picks the moment.
+ * <p>The window opens immediately when the session ends and closes hours later; within it the
+ * system picks the moment. Returning to the browser cancels a run in flight — see {@link
+ * #onForegroundSessionStart()}.
  */
 @NullMarked
 public final class BackupScheduler {
     private static final String TAG = "BackupScheduler";
 
-    /** Grace period, so a brief switch away from the browser does not trigger an upload. */
-    private static final long WINDOW_START_MS = TimeUnit.MINUTES.toMillis(5);
+    /**
+     * No grace period: the backup starts as soon as the browser is closed.
+     *
+     * <p>A delay used to guard against someone flicking away and straight back starting a large
+     * upload. That is now handled properly instead — returning to the browser cancels the run and
+     * removes what it had uploaded — so waiting only made backups less likely to happen at all.
+     */
+    private static final long WINDOW_START_MS = 0;
 
     /** Deadline. Long, because the default constraint is Wi-Fi and that may take a while. */
     private static final long WINDOW_END_MS = TimeUnit.HOURS.toMillis(12);
@@ -70,6 +78,31 @@ public final class BackupScheduler {
             return;
         }
         schedule();
+        warnIfThermallyBlocked();
+    }
+
+    /**
+     * Says so when the system will not run the job because the phone is too hot.
+     *
+     * <p>Worth surfacing rather than leaving as a silent non-event. Android holds deferrable jobs
+     * from {@code THERMAL_STATUS_MODERATE} upwards and waits on temperature, not on a timer, so
+     * without this the backup simply never happens and nothing anywhere says why. Observed on a
+     * Samsung SM-S908U1 after sustained work: {@code Restricted due to: thermal} in {@code dumpsys
+     * jobscheduler}, holding the job indefinitely.
+     *
+     * <p>The job stays scheduled and runs by itself once the phone cools; this only explains the
+     * wait.
+     */
+    private static void warnIfThermallyBlocked() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return;
+        Context context = ContextUtils.getApplicationContext();
+        PowerManager power = context.getSystemService(PowerManager.class);
+        if (power == null) return;
+        int status = power.getCurrentThermalStatus();
+        if (status < PowerManager.THERMAL_STATUS_MODERATE) return;
+        Log.i(TAG, "Backup deferred: thermal status %d", status);
+        BackupNotification.postBlocked(
+                context, "Cannot auto-backup due to excessive temperature");
     }
 
     /**
@@ -118,21 +151,51 @@ public final class BackupScheduler {
                         // Survives a reboot: the phone being restarted is not a reason to skip a
                         // backup, and the window is long enough to span one.
                         .setIsPersisted(true)
-                        // Leave an already-pending job alone rather than replacing it. Replacing
-                        // looks equivalent — either way ten launches in an evening produce one
-                        // upload — but it rebuilds the window from now every time, so somebody who
-                        // returns to the browser more often than WINDOW_START_MS would push the
-                        // start and the deadline back indefinitely and never be backed up at all.
-                        // Silently. With updateCurrent false the scheduler skips scheduling when a
-                        // job is already pending (BackgroundTaskSchedulerJobService:225), so the
-                        // first session end after enabling sets the clock and it actually expires.
+                        // Leave an already-pending job alone rather than replacing it, so the
+                        // deadline set by the first close is the one that counts
+                        // (BackgroundTaskSchedulerJobService:225 skips when one is pending).
                         .setUpdateCurrent(false)
                         .build();
         BackgroundTaskSchedulerFactory.getScheduler().schedule(context, task);
     }
 
-    /** Drops any pending upload. Called when the feature is switched off. */
+    /**
+     * Called when the browser comes back to the foreground.
+     *
+     * <p>Stops a backup that is in flight. The user's session takes priority over a background
+     * upload, and a half-finished snapshot is not left behind: cancelling makes the job's stop
+     * callback fire, and the run deletes the chunks it had uploaded before returning.
+     */
+    public static void onForegroundSessionStart() {
+        if (!BackupPrefs.bool(BackupPrefs.ON_CLOSE)) return;
+        // Belt and braces alongside the caller's activity-state check: a background backup runs in
+        // this same process, so "the browser is running" is not the same as "the user is looking at
+        // it", and cancelling on the wrong signal makes unattended backups impossible.
+        if (!ApplicationStatus.hasVisibleActivities()) return;
+        cancel();
+    }
+
+    /**
+     * Set just before a cancel we asked for, so the running job can tell who stopped it.
+     *
+     * <p>The distinction decides what happens to work already uploaded. If the user came back, the
+     * run tidies up and leaves the destination as it found it. If the system stopped us — thermal
+     * throttling is the common one, and a backup is quite capable of heating a phone into it —
+     * throwing the work away would mean the next attempt starts from nothing, heats the phone
+     * again, and is stopped again. That never converges.
+     */
+    private static volatile boolean sCancelledByUs;
+
+    /** True once, for the job to consume: was the last stop one we asked for? */
+    public static boolean consumeUserCancelled() {
+        boolean value = sCancelledByUs;
+        sCancelledByUs = false;
+        return value;
+    }
+
+    /** Drops any pending upload, and stops one already running. */
     public static void cancel() {
+        sCancelledByUs = true;
         BackgroundTaskSchedulerFactory.getScheduler()
                 .cancel(ContextUtils.getApplicationContext(), TaskIds.SAULIUM_BACKUP_UPLOAD_JOB_ID);
     }

@@ -47,6 +47,15 @@ public class ProfileBackupTask extends NativeBackgroundTask {
      */
     private volatile boolean mStopped;
 
+    /**
+     * Whether the stop was one we asked for, rather than the system taking the job away.
+     *
+     * <p>Only a stop we asked for discards the chunks already uploaded. A system stop — thermal
+     * throttling above all, which a backup can trigger by itself — keeps them, because they are
+     * content addressed and the next attempt reuses them instead of starting from nothing.
+     */
+    private volatile boolean mUserCancelled;
+
     @Override
     protected int onStartTaskBeforeNativeLoaded(
             Context context, TaskParameters taskParameters, TaskFinishedCallback callback) {
@@ -67,16 +76,20 @@ public class ProfileBackupTask extends NativeBackgroundTask {
 
     @Override
     protected boolean onStopTaskBeforeNativeLoaded(Context context, TaskParameters taskParameters) {
+        mUserCancelled = BackupScheduler.consumeUserCancelled();
         mStopped = true;
-        return true;
+        return !mUserCancelled;
     }
 
     @Override
     protected boolean onStopTaskWithNative(Context context, TaskParameters taskParameters) {
+        mUserCancelled = BackupScheduler.consumeUserCancelled();
         mStopped = true;
-        // Nothing was uploaded, or the upload was cut short and the target will be overwritten by
-        // the next attempt under the same name. Either way the work still needs doing.
-        return true;
+        // Reschedule unless the user themselves came back. Retrying then would fight them for the
+        // network on the device they are holding, and closing the browser schedules a fresh run
+        // anyway. Every other stop — thermal, connectivity, quota — is worth retrying, and the work
+        // already uploaded is kept so the retry has less to do.
+        return !mUserCancelled;
     }
 
     /**
@@ -130,7 +143,18 @@ public class ProfileBackupTask extends NativeBackgroundTask {
                             publicKey,
                             BackupPrefs.excludedOrigins(),
                             System.currentTimeMillis(),
-                            notification);
+                            notification,
+                            new IncrementalBackup.Abort() {
+                                @Override
+                                public boolean isAborted() {
+                                    return mStopped;
+                                }
+
+                                @Override
+                                public boolean shouldDiscardUploads() {
+                                    return mUserCancelled;
+                                }
+                            });
 
             // Prune after the upload, never before. Pruning first would spend the network budget
             // deleting things and then possibly fail to write the snapshot that justified it,
@@ -165,6 +189,12 @@ public class ProfileBackupTask extends NativeBackgroundTask {
                     result.uploadedChunks,
                     result.uploadedBytes / (1024 * 1024));
             notification.finish(summary);
+            return false;
+        } catch (IncrementalBackup.AbortedException e) {
+            // Stopped on request, and it tidied up after itself. Not a failure, so no notice is
+            // left behind and nothing is rescheduled here.
+            Log.i(TAG, "Backup stopped: %s", e.getMessage());
+            notification.dismiss();
             return false;
         } catch (IOException e) {
             // Network or server trouble: worth another attempt under the same constraints.
