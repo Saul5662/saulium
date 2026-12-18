@@ -1544,8 +1544,9 @@ WebRequestInternalEventHandledFunction::Run() {
     if (response_value) {
       // Don't allow response mixed with other keys.
       if (dict_value.size() != 1) {
-        OnError(event_name, sub_event_name, request_id, render_process_id,
-                web_view_instance_id, std::move(response));
+        RouteEventResponse(event_name, sub_event_name, request_id,
+                           render_process_id, web_view_instance_id,
+                           extra_info_spec, std::move(response));
         return RespondNow(Error(keys::kInvalidBlockingResponse));
       }
       EXTENSION_FUNCTION_VALIDATE(response_value->is_dict());
@@ -1583,18 +1584,21 @@ WebRequestInternalEventHandledFunction::Run() {
           if (!FromHeaderDictionary(header_value, &name, &value)) {
             std::string serialized_header;
             base::JSONWriter::Write(header_value, &serialized_header);
-            OnError(event_name, sub_event_name, request_id, render_process_id,
-                    web_view_instance_id, std::move(response));
+            RouteEventResponse(event_name, sub_event_name, request_id,
+                               render_process_id, web_view_instance_id,
+                               extra_info_spec, std::move(response));
             return RespondNow(Error(keys::kInvalidHeader, serialized_header));
           }
           if (!net::HttpUtil::IsValidHeaderName(name)) {
-            OnError(event_name, sub_event_name, request_id, render_process_id,
-                    web_view_instance_id, std::move(response));
+            RouteEventResponse(event_name, sub_event_name, request_id,
+                               render_process_id, web_view_instance_id,
+                               extra_info_spec, std::move(response));
             return RespondNow(Error(keys::kInvalidHeaderName));
           }
           if (!net::HttpUtil::IsValidHeaderValue(value)) {
-            OnError(event_name, sub_event_name, request_id, render_process_id,
-                    web_view_instance_id, std::move(response));
+            RouteEventResponse(event_name, sub_event_name, request_id,
+                               render_process_id, web_view_instance_id,
+                               extra_info_spec, std::move(response));
             return RespondNow(Error(keys::kInvalidHeaderValue, name));
           }
           response_headers->push_back(helpers::ResponseHeader(name, value));
