@@ -2368,9 +2368,10 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry,
   variations::VariationsService::RegisterProfilePrefs(registry);
   webapps::InstallPromptPrefs::RegisterProfilePrefs(registry);
   bookmarks_webui::RegisterProfilePrefs(registry);
-  ManagementUI::RegisterProfilePrefs(registry);
   // settings::SettingsUI::RegisterProfilePrefs(registry);
-  ThemeService::RegisterProfilePrefs(registry);
+  // ManagementUI and ThemeService prefs are registered for every platform
+  // further down since 159; registering them here too trips the
+  // already-registered DCHECK at startup.
 #else   // BUILDFLAG(IS_ANDROID)
   bookmarks_webui::RegisterProfilePrefs(registry);
   browser_sync::ForeignSessionHandler::RegisterProfilePrefs(registry);

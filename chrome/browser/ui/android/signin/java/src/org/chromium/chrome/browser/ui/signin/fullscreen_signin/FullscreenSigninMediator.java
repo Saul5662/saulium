@@ -442,7 +442,11 @@ class FullscreenSigninMediator
     }
 
     private boolean isSigninSupported(Profile profile) {
-        return ExternalAuthUtils.getInstance().canUseGooglePlayServices()
+        // SigninManager.isSigninSupported() is this fork's single sign-in chokepoint
+        // and reports false in this build. This screen kept its own copy of the
+        // checks, so without consulting it first run still offered "Add account".
+        return mSigninManager.isSigninSupported(/* requireUpdatedPlayServices= */ false)
+                && ExternalAuthUtils.getInstance().canUseGooglePlayServices()
                 && UserPrefs.get(profile).getBoolean(Pref.SIGNIN_ALLOWED)
                 && !mConfig.shouldDisableSignin;
     }
