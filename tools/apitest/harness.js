@@ -16,6 +16,11 @@
 
 export const CALL_TIMEOUT_MS = 5000;
 export const EVENT_TIMEOUT_MS = 6000;
+// Backstop for a whole test body, which may make several calls in sequence.
+// It has to exceed a few CALL_TIMEOUT_MS in a row, or a test that is merely
+// slow is recorded as a failure and looks like a regression. The per-call
+// timeouts above are what normally catch a hang; this only bounds the rest.
+export const TEST_TIMEOUT_MS = 30000;
 // Deliberately conservative. Dropping to the last tab tears down
 // ChromeTabbedActivity and the browser cold-starts, losing the run, so the
 // suite keeps a comfortable margin rather than flirting with the limit.
@@ -81,7 +86,10 @@ export async function assertRejects(fn, substr, what) {
   try {
     resolved = await withTimeout(Promise.resolve().then(fn));
   } catch (e) {
-    if (e instanceof AssertionError && /never settled/.test(e.message)) throw e;
+    // Only a rejection from the call under test counts. An AssertionError comes
+    // from this harness (a timeout, or an assert inside `fn`), and treating one
+    // as "it rejected" would turn a failed assertion into a pass.
+    if (e instanceof AssertionError) throw e;
     const msg = e && e.message ? e.message : String(e);
     if (substr && !msg.toLowerCase().includes(substr.toLowerCase())) {
       throw new AssertionError(`${what || 'call'}: rejected but message ${JSON.stringify(msg)} lacks ${JSON.stringify(substr)}`);
@@ -312,11 +320,16 @@ export async function runAll({ onResult, onProgress } = {}) {
     if (onProgress) await onProgress({ index: i, total: tests.length, group: t.group, name: t.name });
 
     let row;
-    if (t.fn.length > 0 && !chrome[t.group.split('.')[0]]) {
-      row = { ...meta(t), status: 'skip', outcome: 'SKIP', detail: `chrome.${t.group.split('.')[0]} namespace absent` };
+    // An absent namespace is reported as SKIP, not as a failure: without this
+    // every test of a missing API counts as a REGRESSION, which buries the real
+    // regressions when comparing two browser versions. 'namespaces' is exempt
+    // because that group exists precisely to assert which APIs are present.
+    const ns = t.group.split('.')[0];
+    if (ns !== 'namespaces' && !chrome[ns]) {
+      row = { ...meta(t), status: 'skip', detail: `chrome.${ns} namespace absent` };
     } else {
       try {
-        const detail = await withTimeout(Promise.resolve().then(t.fn), CALL_TIMEOUT_MS + EVENT_TIMEOUT_MS + 2000);
+        const detail = await withTimeout(Promise.resolve().then(t.fn), TEST_TIMEOUT_MS);
         row = { ...meta(t), status: 'pass', detail: typeof detail === 'string' ? detail : 'ok' };
       } catch (e) {
         row = { ...meta(t), status: 'fail', detail: (e && e.message ? e.message : String(e)).slice(0, 300) };
