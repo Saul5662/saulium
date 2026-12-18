@@ -1,0 +1,77 @@
+From 8fa889b5d27a1a312f038f6f6ef6f8ca1448154d Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 20:24:23 +0000
+Subject: [PATCH 36/37] feat: remove Gemini and AI Mode from the browser
+
+Turns off the two master switches:
+- kGlic (Gemini in Chrome) is now off on Android. Every Gemini entry point
+  (toolbar and bottom-bar button, app menu, context menu, text selection,
+  tab strip, settings) checks it through GlicEnabling.
+- kAimEnabled (AI Mode) is now off. Every AI Mode entry point checks it
+  through AimEligibilityService::IsAimAllowedByFeatureAndPolicy().
+
+AimEligibilityService also stops asking Google whether AI Mode is
+available while AI Mode is off or disallowed by policy. Upstream sent
+that request at startup and on every cookie change, even when the
+feature could never show.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/common/chrome_features.cc                            | 6 ++++--
+ components/omnibox/browser/aim_eligibility_service.cc       | 6 ++++++
+ .../omnibox/browser/aim_eligibility_service_features.cc     | 4 +++-
+ 3 files changed, 13 insertions(+), 3 deletions(-)
+
+diff --git a/chrome/common/chrome_features.cc b/chrome/common/chrome_features.cc
+index cae451ce504ce..cbdfaa225a16b 100644
+--- a/chrome/common/chrome_features.cc
++++ b/chrome/common/chrome_features.cc
+@@ -538,9 +538,11 @@ BASE_FEATURE(kGlicMessageFirstFre, base::FEATURE_DISABLED_BY_DEFAULT);
+ // IMPORTANT: this feature should never be expired! It is used as the main
+ // kill-switch for Glic and can be used in the future to handle unsupported
+ // Chrome versions.
++// Saulium: off on Android. This is the master switch for every Gemini surface
++// (toolbar and bottom-bar button, app menu, context menu, text selection, tab
++// strip, settings); all of them go through GlicEnabling, which requires it.
+ BASE_FEATURE(kGlic,
+-#if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_CHROMEOS) || \
+-    BUILDFLAG(IS_ANDROID)
++#if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_CHROMEOS)
+              base::FEATURE_ENABLED_BY_DEFAULT
+ #else
+              base::FEATURE_DISABLED_BY_DEFAULT
+diff --git a/components/omnibox/browser/aim_eligibility_service.cc b/components/omnibox/browser/aim_eligibility_service.cc
+index 1337973db070b..0d375a289d9ef 100644
+--- a/components/omnibox/browser/aim_eligibility_service.cc
++++ b/components/omnibox/browser/aim_eligibility_service.cc
+@@ -1111,6 +1111,12 @@ void AimEligibilityService::ScheduleServerEligibilityRequest(
+ void AimEligibilityService::StartServerEligibilityRequest(
+     RequestSource request_source,
+     const std::string& locale) {
++  // Do not ask Google whether AI Mode is available when it is switched off or
++  // disallowed by policy. Upstream fetches anyway (at startup and on every
++  // cookie change), which sends a request for a feature that can never show.
++  if (!IsAimAllowedByFeatureAndPolicy()) {
++    return;
++  }
+   if (IsManualOverrideActive() && request_source != RequestSource::kUser) {
+     return;
+   }
+diff --git a/components/omnibox/browser/aim_eligibility_service_features.cc b/components/omnibox/browser/aim_eligibility_service_features.cc
+index c23cef8903ea8..7e07c4cfb180c 100644
+--- a/components/omnibox/browser/aim_eligibility_service_features.cc
++++ b/components/omnibox/browser/aim_eligibility_service_features.cc
+@@ -8,7 +8,9 @@
+ 
+ namespace omnibox {
+ 
+-BASE_FEATURE(kAimEnabled, base::FEATURE_ENABLED_BY_DEFAULT);
++// Saulium: off. AI Mode's kill switch; every AI Mode entry point checks it via
++// AimEligibilityService::IsAimAllowedByFeatureAndPolicy().
++BASE_FEATURE(kAimEnabled, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kAimServerEligibilityEnabled, base::FEATURE_ENABLED_BY_DEFAULT);
+ 
+-- 
+2.56.1
+

@@ -54,7 +54,17 @@ GRD_ROOTS = ["chrome", "components", "ui", "extensions", "content"]
 SKIP_PARTS = ("google_chrome", "/test/", "testdata", "_test", "unittest")
 
 
-def rebrand(text):
+# The About screen's copyright notice. Upstream names Google LLC even in
+# Chromium builds; the code's copyright holder is The Chromium Authors (see
+# every LICENSE header). English: only right before ". All rights reserved".
+COPYRIGHT_EN = re.compile(r"Google LLC(?=\. All rights reserved)")
+# Translations translate "All rights reserved", so instead require the notice's
+# year placeholder; "Google LLC" itself is never translated.
+COPYRIGHT_YEAR_PH = re.compile(r'<ph name="(?:YEAR|year)"')
+HOLDER = "The Chromium Authors"
+
+
+def rebrand(text, translation=False):
     masks = []
 
     def mask(m):
@@ -64,6 +74,9 @@ def rebrand(text):
     out = PROTECTED_RE.sub(mask, text)
     for rx, rep in SUBS:
         out = rx.sub(rep, out)
+    out = COPYRIGHT_EN.sub(HOLDER, out)
+    if translation and COPYRIGHT_YEAR_PH.search(out):
+        out = out.replace("Google LLC", HOLDER)
     return re.sub(r"\x00(\d+)\x00", lambda m: masks[int(m.group(1))], out)
 
 
@@ -130,7 +143,7 @@ def rewrite_xtbs(grd, idmap):
             seen.add(new)
             if new != old:
                 moved += 1
-                body = rebrand(body)
+                body = rebrand(body, translation=True)
             return f'<translation id="{new}"{attrs}>{body}</translation>'
 
         out = XTB_RE.sub(fix, src)
@@ -175,9 +188,17 @@ def self_test():
         "Open chrome://settings in Google Chrome": "Open chrome://settings in Saulium",
         "Your Chromebook runs ChromeOS": "Your Chromebook runs ChromeOS",
         "Chrome's settings": "Saulium's settings",
+        'Copyright <ph name="YEAR">{0}</ph> Google LLC. All rights reserved.':
+            'Copyright <ph name="YEAR">{0}</ph> The Chromium Authors. All rights reserved.',
+        "Google LLC privacy policy": "Google LLC privacy policy",
     }
     for given, want in cases.items():
         assert rebrand(given) == want, (given, rebrand(given))
+    assert rebrand('Copyright <ph name="YEAR"/> Google LLC. Alle Rechte vorbehalten.',
+                   translation=True) == \
+        'Copyright <ph name="YEAR"/> The Chromium Authors. Alle Rechte vorbehalten.'
+    assert rebrand("Von Google LLC bereitgestellt", translation=True) == \
+        "Von Google LLC bereitgestellt"
     assert SCRIPT_SUBS[1][0].sub("S", "क्रोमबुक") == "क्रोमबुक"
     assert SCRIPT_SUBS[2][0].sub("S", "کروم\u200cبوک") == "کروم\u200cبوک"
 

@@ -3,7 +3,8 @@
 #
 # Required for the build to work at all, or for Saulium to be Saulium:
 #   enable_desktop_android_extensions, enable_webui_ntp, enable_guest_view,
-#   enable_platform_apps, proprietary_codecs, ffmpeg_branding.
+#   enable_platform_apps, proprietary_codecs, ffmpeg_branding,
+#   disable_fieldtrial_testing_config.
 # Everything else is local build speed and can be changed freely.
 
 target_os = "android"
@@ -48,6 +49,12 @@ enable_platform_apps = false
 # and "Chrome" is the set that includes H.264 and AAC.
 proprietary_codecs = true
 ffmpeg_branding = "Chrome"
+
+# Do not apply testing/variations/fieldtrial_testing_config.json at startup.
+# It is Google's experiment matrix for test bots, and non-official builds apply
+# it by default: it force-enabled Gemini, the bottom bar and dozens of other
+# experiments here. Chrome-branded Android builds always skip it.
+disable_fieldtrial_testing_config = true
 
 cc_wrapper = "ccache"
 

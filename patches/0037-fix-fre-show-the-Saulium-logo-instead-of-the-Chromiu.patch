@@ -1,0 +1,34 @@
+From 2392e831949c03a0e26b9ab7d1af86007a0f4009 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 20:24:25 +0000
+Subject: [PATCH 37/37] fix(fre): show the Saulium logo instead of the Chromium
+ sign-in animation
+
+The Lottie sign-in animation view is visible by default in every first-run
+layout. SHOW_ANIMATION was only bound once a sign-in started, so on a
+device without accounts frame 0 of signin_spin (the upstream product
+logo) covered fre_product_logo. Bind it to false when the model is built.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ .../signin/fullscreen_signin/FullscreenSigninProperties.java  | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninProperties.java b/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninProperties.java
+index d8fe97dd2bf5d..8d32db231d393 100644
+--- a/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninProperties.java
++++ b/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninProperties.java
+@@ -143,6 +143,10 @@ class FullscreenSigninProperties {
+                 .with(ENABLE_ACCOUNT_SELECTION, false)
+                 .with(IS_SIGNIN_SUPPORTED, isSigninSupported)
+                 .with(LOGO_DRAWABLE_ID, logoDrawableId)
++                // Bound at startup so the Lottie view, visible by default in every
++                // layout, is hidden until a sign-in actually runs. Otherwise frame 0
++                // of signin_spin (the upstream product logo) covers fre_product_logo.
++                .with(SHOW_ANIMATION, false)
+                 .with(TITLE_STRING, titleString)
+                 .with(SUBTITLE_STRING, subtitleString)
+                 .with(DISMISS_BUTTON_STRING, dismissString)
+-- 
+2.56.1
+
