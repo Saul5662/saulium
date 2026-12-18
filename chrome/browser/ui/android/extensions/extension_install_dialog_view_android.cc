@@ -36,9 +36,12 @@ void ShowExtensionInstallDialogAndroid(
     std::unique_ptr<ExtensionInstallPromptShowParams> show_params,
     ExtensionInstallPrompt::DoneCallback done_callback,
     std::unique_ptr<ExtensionInstallPrompt::Prompt> prompt) {
+  // Stays in scope for the dialog below, which keeps it to open links from the
+  // prompt. It is null for a surface that owns no tab, and the dialog already
+  // checks for that before using it.
+  content::WebContents* web_contents = show_params->GetParentWebContents();
   ui::WindowAndroid* window_android = nullptr;
-  if (content::WebContents* web_contents =
-          show_params->GetParentWebContents()) {
+  if (web_contents) {
     ui::ViewAndroid* view_android = web_contents->GetNativeView();
     DCHECK(view_android);
     window_android = view_android->GetWindowAndroid();
