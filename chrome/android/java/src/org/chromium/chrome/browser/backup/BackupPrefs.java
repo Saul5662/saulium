@@ -37,6 +37,17 @@ public final class BackupPrefs {
     /** Host key pinned on the first SFTP connection, checked on every later one. */
     public static final String SFTP_HOST_KEY = "backup_sftp_host_key";
 
+    /**
+     * Folder that holds the backups, under the address the user gave.
+     *
+     * <p>The address is the root of their storage — a home directory, a bucket, a WebDAV files
+     * root — and backups go in a subfolder of it, so a backup store never scatters chunks across
+     * somebody's actual files.
+     */
+    public static final String FOLDER = "backup_folder";
+
+    public static final String DEFAULT_FOLDER = "saulium-backups";
+
     // When to upload, written by backup_destination_preferences.xml.
     public static final String ON_CLOSE = "backup_on_close";
     public static final String ALLOW_METERED = "backup_allow_metered";
@@ -72,6 +83,61 @@ public final class BackupPrefs {
 
     public static boolean bool(String key) {
         return get().getBoolean(key, false);
+    }
+
+    /** Suffix of the sealed companion to a credential key. */
+    private static final String SEALED = "_sealed";
+
+    /**
+     * Reads a credential that must not sit on disk as readable text.
+     *
+     * <p>Migrates on the way past: an install that stored the plaintext before this existed is
+     * sealed and the plaintext removed the first time it is read, so nobody has to re-enter a
+     * password they already gave.
+     *
+     * <p>Touches the Keystore, so never call it on the UI thread. Use {@link #hasSecret} for the
+     * "is one set?" question, which needs no unsealing.
+     */
+    public static String secret(String key, String fallback) {
+        String sealed = stringOrNull(key + SEALED);
+        if (sealed != null) {
+            String opened = BackupKeyVault.openSecret(sealed);
+            // A null here means the Keystore entry has gone — a device restore, usually. Nothing
+            // recovers it, so report it as unset and let the user type it again.
+            if (opened != null) return opened;
+        }
+        String plain = stringOrNull(key);
+        if (plain != null) {
+            putSecret(key, plain);
+            return plain;
+        }
+        return fallback;
+    }
+
+    /** Seals and stores a credential, or clears it when {@code value} is null or empty. */
+    public static void putSecret(String key, @Nullable String value) {
+        SharedPreferences.Editor editor = get().edit();
+        // The plaintext key goes either way: on a clear because the credential is gone, and on a
+        // write because leaving it behind would defeat the entire point of sealing.
+        editor.remove(key);
+        if (value == null || value.isEmpty()) {
+            editor.remove(key + SEALED);
+        } else {
+            String sealed = BackupKeyVault.sealSecret(value);
+            if (sealed == null) {
+                // Refusing to fall back to plaintext: a credential silently stored in the clear is
+                // worse than one the user is told to re-enter.
+                editor.remove(key + SEALED);
+            } else {
+                editor.putString(key + SEALED, sealed);
+            }
+        }
+        editor.apply();
+    }
+
+    /** True when a credential is stored, without unsealing it. */
+    public static boolean hasSecret(String key) {
+        return stringOrNull(key + SEALED) != null || stringOrNull(key) != null;
     }
 
     /** IndexedDB origins to leave out of an archive. */

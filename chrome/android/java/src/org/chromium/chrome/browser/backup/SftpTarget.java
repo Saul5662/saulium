@@ -96,6 +96,38 @@ public class SftpTarget implements BackupTarget {
     }
 
     @Override
+    public void ensureFolder(String subPath) throws IOException {
+        Connection connection = connect();
+        try {
+            // One level at a time: SFTP mkdir does not create intermediate directories, so asking
+            // for backups/2026-08-16 before backups exists just fails.
+            String path = mRemoteDir;
+            mkdirIfMissing(connection, path);
+            for (String segment : subPath.split("/")) {
+                if (segment.isEmpty()) continue;
+                path = path.endsWith("/") ? path + segment : path + "/" + segment;
+                mkdirIfMissing(connection, path);
+            }
+        } finally {
+            connection.close();
+        }
+    }
+
+    private void mkdirIfMissing(Connection connection, String path) throws IOException {
+        try {
+            connection.channel.stat(path);
+            return; // Already there, which is the usual case.
+        } catch (SftpException e) {
+            // Not there; fall through and create it.
+        }
+        try {
+            connection.channel.mkdir(path);
+        } catch (SftpException e) {
+            throw new IOException("Could not create " + path + ": " + e.getMessage(), e);
+        }
+    }
+
+    @Override
     public void upload(String name, File file) throws IOException {
         Connection connection = connect();
         try {
@@ -122,18 +154,10 @@ public class SftpTarget implements BackupTarget {
         Connection connection = connect();
         List<Entry> entries = new ArrayList<>();
         try {
-            @SuppressWarnings("unchecked")
-            Vector<ChannelSftp.LsEntry> listing = connection.channel.ls(mRemoteDir);
-            for (ChannelSftp.LsEntry entry : listing) {
-                SftpATTRS attributes = entry.getAttrs();
-                if (attributes.isDir() || attributes.isLink()) continue;
-                if (entry.getFilename().endsWith(".part")) continue; // Interrupted upload.
-                entries.add(
-                        new Entry(
-                                entry.getFilename(),
-                                attributes.getSize(),
-                                attributes.getMTime() * 1000L));
-            }
+            // Walks one level into the dated folders; entries come back with their folder attached,
+            // because that is the name every other method here takes. Files still sitting in the
+            // root are reported too, so a store written before dated folders keeps working.
+            collect(connection, mRemoteDir, "", entries);
         } catch (SftpException e) {
             throw new IOException("Listing failed: " + e.getMessage(), e);
         } finally {
@@ -166,6 +190,28 @@ public class SftpTarget implements BackupTarget {
             }
         } finally {
             connection.close();
+        }
+    }
+
+    @SuppressWarnings("unchecked")
+    private void collect(Connection connection, String dir, String prefix, List<Entry> entries)
+            throws SftpException {
+        Vector<ChannelSftp.LsEntry> listing = connection.channel.ls(dir);
+        for (ChannelSftp.LsEntry entry : listing) {
+            String name = entry.getFilename();
+            if (name.equals(".") || name.equals("..")) continue;
+            SftpATTRS attributes = entry.getAttrs();
+            if (attributes.isLink()) continue;
+            if (attributes.isDir()) {
+                // One level only. Nesting deeper is not something this store creates, and
+                // following arbitrary depth would turn a listing into a crawl.
+                if (!prefix.isEmpty()) continue;
+                collect(connection, dir + "/" + name, name + "/", entries);
+                continue;
+            }
+            if (name.endsWith(".part")) continue; // Interrupted upload.
+            entries.add(
+                    new Entry(prefix + name, attributes.getSize(), attributes.getMTime() * 1000L));
         }
     }
 

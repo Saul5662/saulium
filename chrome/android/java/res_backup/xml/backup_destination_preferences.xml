@@ -31,8 +31,18 @@ found in the LICENSE file.
             android:dialogLayout="@layout/backup_edittext_dialog"
             android:key="backup_url"
             android:title="Address"
-            android:summary="The collection or bucket that holds your backups"
+            android:summary="The root of your storage, not a backups folder"
             android:dialogTitle="Address"
+            android:selectAllOnFocus="true"
+            android:singleLine="true" />
+
+        <EditTextPreference
+            android:dialogLayout="@layout/backup_edittext_dialog"
+            android:key="backup_folder"
+            android:title="Folder"
+            android:summary="Backups are kept in this folder. Created automatically."
+            android:dialogTitle="Folder"
+            android:defaultValue="saulium-backups"
             android:selectAllOnFocus="true"
             android:singleLine="true" />
 
@@ -103,7 +113,7 @@ found in the LICENSE file.
             android:layout_height="wrap_content"
             android:enabled="false"
             android:key="backup_destination_hint"
-            android:title="Backups are encrypted on this device before they are uploaded, so the server never sees your data. Credentials stay on this phone and are never included in a backup."
+            android:title="Set the address to the root of your storage — your home directory, files root or bucket — not a backups folder. A folder is created inside it automatically.\n\nBackups are encrypted on this device before they are uploaded, so the server never sees your data. Credentials stay on this phone and are never included in a backup."
             app:allowDividerAbove="true"
             app:allowDividerBelow="false" />
 

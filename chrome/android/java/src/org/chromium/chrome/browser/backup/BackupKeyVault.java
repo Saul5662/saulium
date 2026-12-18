@@ -61,6 +61,13 @@ public final class BackupKeyVault {
     /** Keystore entry sealing the stretched password. Separate from the archive key pair. */
     private static final String KEY_ALIAS = "saulium_backup_vault_v1";
 
+    /**
+     * Keystore entry sealing destination credentials, which are a different thing from the backup
+     * password and must not share its key: clearing the vault must not lock the user out of their
+     * own server.
+     */
+    private static final String SECRET_KEY_ALIAS = "saulium_backup_secret_v1";
+
     private static final String PREF_BLOB = "saulium_backup_vault_blob";
     private static final String PREF_SALT = "saulium_backup_vault_salt";
     private static final String PREF_ITERATIONS = "saulium_backup_vault_iterations";
@@ -147,12 +154,59 @@ public final class BackupKeyVault {
         }
     }
 
+    // ----------------------------------------------------------- destination secrets
+
+    /**
+     * Seals a destination credential — a WebDAV password, an S3 secret key — for storage.
+     *
+     * <p>These have to be replayed verbatim to a server, so unlike the backup password they cannot
+     * be stretched and must be recoverable as themselves. Sealing them is therefore about where the
+     * plaintext sits: without it the account password lives in {@code shared_prefs} as readable
+     * text, which {@code adb backup}, a root shell or anything reading app data picks up directly.
+     * Sealed, it takes code running as this app on an unlocked device — the same bar as the vault,
+     * and the same honest limit, since the key deliberately requires no user authentication so the
+     * unattended job can still upload.
+     *
+     * @return the sealed blob, Base64, or null if the Keystore would not cooperate.
+     */
+    public static @Nullable String sealSecret(String plaintext) {
+        try {
+            byte[] sealed = seal(plaintext.getBytes("UTF-8"), ensureSealingKey(SECRET_KEY_ALIAS));
+            return Base64.encodeToString(sealed, Base64.NO_WRAP);
+        } catch (GeneralSecurityException | IOException | ProviderException e) {
+            Log.w(TAG, "Could not seal a destination credential", e);
+            return null;
+        }
+    }
+
+    /** Opens what {@link #sealSecret} wrote, or null if it is gone or unreadable. */
+    public static @Nullable String openSecret(String blob) {
+        try {
+            KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
+            keyStore.load(null);
+            SecretKey key = (SecretKey) keyStore.getKey(SECRET_KEY_ALIAS, null);
+            if (key == null) {
+                Log.w(TAG, "Secret key missing; the stored destination credential is unreadable.");
+                return null;
+            }
+            return new String(open(Base64.decode(blob, Base64.NO_WRAP), key), "UTF-8");
+        } catch (GeneralSecurityException | IOException | IllegalArgumentException e) {
+            Log.w(TAG, "Could not open a destination credential", e);
+            return null;
+        }
+    }
+
     // ------------------------------------------------------------------ sealing
 
     private static SecretKey ensureSealingKey() throws GeneralSecurityException, IOException {
+        return ensureSealingKey(KEY_ALIAS);
+    }
+
+    private static SecretKey ensureSealingKey(String alias)
+            throws GeneralSecurityException, IOException {
         KeyStore keyStore = KeyStore.getInstance(KEYSTORE);
         keyStore.load(null);
-        SecretKey existing = (SecretKey) keyStore.getKey(KEY_ALIAS, null);
+        SecretKey existing = (SecretKey) keyStore.getKey(alias, null);
         if (existing != null) return existing;
 
         // StrongBox first, then the TEE. Note the catch takes ProviderException as well:
@@ -162,7 +216,7 @@ public final class BackupKeyVault {
         Exception lastFailure = null;
         for (boolean strongBox : new boolean[] {true, false}) {
             try {
-                return generateSealingKey(strongBox);
+                return generateSealingKey(strongBox, alias);
             } catch (GeneralSecurityException | ProviderException e) {
                 lastFailure = e;
             }
@@ -170,11 +224,11 @@ public final class BackupKeyVault {
         throw new GeneralSecurityException("No usable Keystore AES key for the vault", lastFailure);
     }
 
-    private static SecretKey generateSealingKey(boolean strongBox)
+    private static SecretKey generateSealingKey(boolean strongBox, String alias)
             throws GeneralSecurityException {
         KeyGenParameterSpec.Builder builder =
                 new KeyGenParameterSpec.Builder(
-                                KEY_ALIAS,
+                                alias,
                                 KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
                         .setKeySize(256)
                         .setBlockModes(KeyProperties.BLOCK_MODE_GCM)

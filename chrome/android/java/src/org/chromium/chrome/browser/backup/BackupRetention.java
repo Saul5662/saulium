@@ -113,8 +113,13 @@ public final class BackupRetention {
 
         int chunksDeleted = 0;
         for (BackupTarget.Entry entry : referencesComplete ? target.list() : NO_ENTRIES) {
-            if (!entry.name.startsWith(ChunkStore.CHUNK_PREFIX)) continue;
-            if (referenced.contains(entry.name)) continue;
+            if (!ChunkStore.isChunk(entry.name)) continue;
+            // Packs are referenced by their full path, standalone blobs by their bare name; check
+            // both, because a store can hold objects of either shape.
+            if (referenced.contains(entry.name)
+                    || referenced.contains(ChunkStore.baseName(entry.name))) {
+                continue;
+            }
             try {
                 target.delete(entry.name);
                 chunksDeleted++;
@@ -184,16 +189,24 @@ public final class BackupRetention {
                 ChunkStore store = ChunkStore.fromStoreKey(storeKey);
                 java.util.Arrays.fill(storeKey, (byte) 0);
                 BackupManifest manifest = BackupManifest.readFrom(in);
-                Set<String> ids = new HashSet<>();
+                Set<String> objects = new HashSet<>();
                 for (BackupManifest.Entry entry : manifest.entries()) {
+                    if (entry.isPacked()) {
+                        // The object a blob lives in. A pack survives while any one of its blobs is
+                        // still wanted — blobs cannot be removed from it individually, so the
+                        // alternative would be rewriting packs, which costs more than the space it
+                        // reclaims.
+                        objects.add(entry.pack);
+                        continue;
+                    }
                     try {
-                        ids.add(store.idFor(entry.hash));
+                        objects.add(store.idFor(entry.hash));
                     } catch (java.security.GeneralSecurityException e) {
                         throw new BackupCrypto.BackupCryptoException(
-                                "Could not derive a chunk name while pruning.", e);
+                                "Could not derive an object name while pruning.", e);
                     }
                 }
-                return ids;
+                return objects;
             }
         } finally {
             delete(sealed);
