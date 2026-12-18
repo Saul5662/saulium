@@ -109,12 +109,12 @@ bool ManifestV2HandlerFactory::ServiceIsCreatedWithBrowserContext() const {
 
 // Returns true if legacy extensions should be disabled.
 bool ShouldDisableLegacyExtensions() {
-  if (g_allow_mv2_for_testing) {
-    // We allow legacy MV2 extensions for testing purposes.
-    return false;
-  }
-
-  return true;
+  // Saulium keeps Manifest V2 extensions working. Upstream hard-codes this to
+  // true (MV2 is past its deprecation), but the MV2 runtime is still in the
+  // tree behind g_allow_mv2_for_testing, and this is the single gate that both
+  // install (ShouldBlockExtensionInstallation) and enable
+  // (ShouldBlockExtensionEnable) consult.
+  return false;
 }
 
 }  // namespace
