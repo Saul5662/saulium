@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Ultimatum WebExtensions API Test Suite",
-  "version": "1.7",
+  "version": "1.11",
   "description": "Extensive conformance tests for the chrome.* APIs on Ultimatum/Android.",
   "permissions": [
     "tabs",
@@ -33,7 +33,7 @@
     "<all_urls>"
   ],
   "background": {
-    "service_worker": "suite-1f92d24d3a.js"
+    "service_worker": "suite-292924c866.js"
   },
   "action": {
     "default_title": "API Tests",

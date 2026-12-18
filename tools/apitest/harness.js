@@ -197,7 +197,7 @@ export async function cleanupTabs(log) {
       break;
     }
     if (all.length <= MIN_TABS) {
-      notes.push(`stopped: only ${all.length} tab(s) left, refusing to close the last one`);
+      notes.push(`stopped at ${all.length} tab(s): keeping MIN_TABS=${MIN_TABS} open so the activity survives`);
       break;
     }
     try {

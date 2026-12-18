@@ -415,7 +415,7 @@ test('tabs.zoom', 'getZoom(bogusId) rejects', 'pass', async () => {
 
 // =========================================================== tabs.discard
 
-test('tabs.discard', 'discard(id) discards a background tab', 'known-gap', async () => {
+test('tabs.discard', 'discard(id) discards a background tab', 'pass', async () => {
   const t = await makeTab(BLANK);
   const d = await withTimeout(chrome.tabs.discard(t.id));
   assert(d, 'discard returned nothing');
@@ -424,7 +424,9 @@ test('tabs.discard', 'discard(id) discards a background tab', 'known-gap', async
 // ==================================================== tabs.detectLanguage
 
 test('tabs.detectLanguage', 'detectLanguage settles (must not hang)', 'pass', async () => {
-  const t = await activeTab();
+  // Its own loaded http page, not activeTab(): whatever happened to be in front
+  // could be about:blank or the NTP, which Chromium rejects as untranslatable.
+  const t = await zoomTab();
   // Must exceed the browser-side fallback (10s) or this test times out before
   // the implementation gets its chance to respond.
   const lang = await withTimeout(chrome.tabs.detectLanguage(t.id), 13000);
@@ -763,7 +765,7 @@ test('action', 'getUserSettings() reports isOnToolbar', 'pass', async () => {
   assertShape(s, { isOnToolbar: 'boolean' }, 'user settings');
 });
 
-test('action', 'openPopup() opens the popup', 'known-gap', async () => {
+test('action', 'openPopup() opens the popup', 'pass', async () => {
   await withTimeout(chrome.action.openPopup());
 });
 
@@ -912,7 +914,7 @@ test('topSites', 'get() returns an array', 'pass', async () => {
 
 // ======================================================== fontSettings
 
-test('fontSettings', 'getFontList() returns a non-empty list', 'known-gap', async () => {
+test('fontSettings', 'getFontList() returns a non-empty list', 'pass', async () => {
   const fonts = await withTimeout(chrome.fontSettings.getFontList());
   assertArray(fonts, 'font list');
   assert(fonts.length > 0, 'font list is empty (Android returns an empty list)');
@@ -1046,6 +1048,14 @@ test('windows.create', 'create({url}) settles and yields a usable window', 'pass
 
 test('tabs.detectLanguage', 'detectLanguage settles on a blank tab too', 'pass', async () => {
   const t = await makeTab(BLANK, false);
-  const lang = await withTimeout(chrome.tabs.detectLanguage(t.id), 13000);
-  return `settled: ${JSON.stringify(lang)}`;
+  // The point is that the call settles instead of hanging. Chromium rejects
+  // about:blank on purpose (TranslateService::IsTranslatableURL), so a
+  // rejection settles too; only withTimeout's AssertionError is a failure.
+  try {
+    const lang = await withTimeout(chrome.tabs.detectLanguage(t.id), 13000);
+    return `settled: resolved ${JSON.stringify(lang)}`;
+  } catch (e) {
+    if (e instanceof AssertionError) throw e;
+    return `settled: rejected "${e && e.message}"`;
+  }
 });
