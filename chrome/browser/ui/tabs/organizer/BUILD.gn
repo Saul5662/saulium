@@ -11,8 +11,10 @@ source_set("organizer") {
 
   public_deps = [
     "//base",
-    "//chrome/browser/ui/animation",
-    "//chrome/browser/ui/views/tabs/organizer:organizer_panel_host",
+
+    # Desktop/views-only, this whole dir is new in 159.
+    # "//chrome/browser/ui/animation",
+    # "//chrome/browser/ui/views/tabs/organizer:organizer_panel_host",
     "//components/site_engagement/content",
     "//ui/base/unowned_user_data",
   ]
@@ -39,9 +41,11 @@ source_set("impl") {
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/tabs",
     "//chrome/browser/ui/tabs:features",
-    "//chrome/browser/ui/user_education",
-    "//chrome/browser/ui/views/animations",
-    "//chrome/browser/ui/views/tabs/organizer",
+
+    # Desktop/views-only, this whole dir is new in 159.
+    # "//chrome/browser/ui/user_education",
+    # "//chrome/browser/ui/views/animations",
+    # "//chrome/browser/ui/views/tabs/organizer",
     "//chrome/browser/ui/webui:webui_util",
     "//chrome/browser/ui/webui/top_chrome",
     "//chrome/common:constants",
@@ -51,10 +55,13 @@ source_set("impl") {
     "//components/signin/public/identity_manager",
     "//content/public/browser",
     "//ui/base",
-    "//ui/views",
+
+    # "//ui/views",
   ]
 }
 
+# Desktop-only: needs //chrome/browser/ui/tabs:test_support (!is_android).
+if (!is_android) {
 source_set("unit_tests") {
   testonly = true
   sources = [ "organizer_panel_controller_unittest.cc" ]
@@ -63,8 +70,10 @@ source_set("unit_tests") {
     "//base/test:test_support",
     "//chrome/browser/signin",
     "//chrome/browser/ui/tabs:test_support",
-    "//chrome/browser/ui/views/animations",
-    "//chrome/browser/ui/views/tabs/organizer:unit_test_support",
+
+    # Desktop/views-only, this whole dir is new in 159.
+    # "//chrome/browser/ui/views/animations",
+    # "//chrome/browser/ui/views/tabs/organizer:unit_test_support",
     "//chrome/browser/ui/webui/top_chrome",
     "//chrome/test:test_support",
     "//components/signin/public/base",
@@ -73,4 +82,5 @@ source_set("unit_tests") {
     "//testing/gtest",
     "//ui/base",
   ]
+}
 }

@@ -68,7 +68,9 @@ source_set("browser_tests") {
     "//components/security_state/core",
     "//content/test:test_support",
     "//net:test_support",
-    "//ui/views",
-    "//ui/views:test_support",
+
+    # Views-only (assert(toolkit_views)); this dir is new in 159.
+    # "//ui/views",
+    # "//ui/views:test_support",
   ]
 }

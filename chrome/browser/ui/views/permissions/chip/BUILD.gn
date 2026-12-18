@@ -23,7 +23,9 @@ source_set("chip") {
   public_deps = [
     "//base",
     # "//chrome/browser/ui/content_settings",
-    "//chrome/browser/ui/views/bubble:reopen_suppressor",
+
+    # Desktop/views-only (assert + //ui/views), added to this target by 159.
+    # "//chrome/browser/ui/views/bubble:reopen_suppressor",
 
     # Only the tiny, dependency-free :style sub-target -- NOT the full
     # :permissions, which itself depends on :chip for chip_controller.h
@@ -54,9 +56,13 @@ source_set("impl") {
     ":chip",
     "//chrome/browser/themes",
     "//chrome/browser/ui/browser_window",
-    "//chrome/browser/ui/interaction",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/ui/interaction",
     "//chrome/browser/ui/page_info",
-    "//chrome/browser/ui/views:content_setting_bubble_contents",
+
+    # Views-only (assert(toolkit_views)), added to this target by 159.
+    # "//chrome/browser/ui/views:content_setting_bubble_contents",
     # "//chrome/browser/ui/views/location_bar",
     "//chrome/browser/ui/views/page_info",
 
@@ -80,7 +86,9 @@ source_set("unit_tests") {
     ":chip",
     "//chrome/browser/ui:browser_element_identifiers",
     "//chrome/browser/ui/browser_window/test:test_support",
-    "//chrome/browser/ui/interaction",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/ui/interaction",
     "//chrome/browser/ui/views/permissions",
     "//chrome/test:test_support",
     "//testing/gmock",
@@ -101,10 +109,13 @@ source_set("browser_tests") {
   deps = [
     ":chip",
     "//chrome/browser/ui:browser_window_header",
-    "//chrome/browser/ui/views:content_setting_bubble_contents",
-    "//chrome/browser/ui/views/frame:browser_view_header",
+
+    # Desktop/views-only asserts, added to this target by 159.
+    # "//chrome/browser/ui/views:content_setting_bubble_contents",
+    # "//chrome/browser/ui/views/frame:browser_view_header",
     "//chrome/browser/ui/views/permissions",
-    "//chrome/browser/ui/window_metadata",
+
+    # "//chrome/browser/ui/window_metadata",
     "//chrome/test:test_support",
     "//components/infobars/content",
   ]
@@ -127,9 +138,11 @@ if (!is_chromeos_device) {
       "//chrome/browser/permissions",
       "//chrome/browser/ui:browser_commands",
       "//chrome/browser/ui:browser_window_header",
-      "//chrome/browser/ui/views:content_setting_bubble_contents",
-      "//chrome/browser/ui/views/frame:browser_view_header",
-      "//chrome/browser/ui/views/location_bar:test_support",
+
+      # Desktop/views-only asserts, added to this target by 159.
+      # "//chrome/browser/ui/views:content_setting_bubble_contents",
+      # "//chrome/browser/ui/views/frame:browser_view_header",
+      # "//chrome/browser/ui/views/location_bar:test_support",
       "//chrome/browser/ui/views/page_info",
       "//chrome/browser/ui/views/permissions",
       "//chrome/test:test_support",

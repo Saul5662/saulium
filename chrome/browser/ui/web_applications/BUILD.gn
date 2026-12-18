@@ -109,6 +109,9 @@ source_set("launch_utils") {
   }
 }
 
+# Desktop PWA window UI: needs browser_commands / browser_window_header /
+# unload_controller, which are !is_android-only.
+if (!is_android) {
 source_set("impl") {
   sources = []
   deps = [
@@ -257,6 +260,7 @@ source_set("impl") {
     }
   }
 }
+}
 
 source_set("unit_tests") {
   testonly = true
@@ -283,6 +287,8 @@ source_set("unit_tests") {
   ]
 }
 
+# Desktop-only test targets (need ui_test_utils, browser_commands, ...).
+if (!is_android) {
 source_set("browser_tests") {
   testonly = true
 
@@ -340,12 +346,17 @@ source_set("browser_tests") {
     "//chrome/browser/ui:browser_window_header",
     "//chrome/browser/ui:tab_ui_helper",
     "//chrome/browser/ui:ui_features",
-    "//chrome/browser/ui/browser_ui_controller",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/ui/browser_ui_controller",
     "//chrome/browser/ui/browser_web_contents_delegate",
     "//chrome/browser/ui/page_info",
     "//chrome/browser/ui/startup",
-    "//chrome/browser/ui/views/picture_in_picture",
-    "//chrome/browser/ui/web_applications/test:test_support_ui",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/ui/views/picture_in_picture",
+    # Pulls desktop-only //chrome/browser/apps/app_service (assert(!is_android)).
+    # "//chrome/browser/ui/web_applications/test:test_support_ui",
     # "//chrome/browser/ui/window_metadata",
     # "//chrome/browser/ui/window_sizer",
     # "//chrome/browser/web_applications:prevent_close_test_support",
@@ -471,7 +482,9 @@ source_set("app_service_browser_tests") {
     "//chrome/browser/ui:browser_tabstrip",
     "//chrome/browser/ui:browser_window_header",
     "//chrome/browser/ui/web_applications/diagnostics:app_service_browser_tests",
-    "//chrome/browser/ui/web_applications/test:test_support_ui",
+
+    # Pulls desktop-only //chrome/browser/apps/app_service (assert(!is_android)).
+    # "//chrome/browser/ui/web_applications/test:test_support_ui",
     # "//chrome/browser/web_applications",
     # "//chrome/browser/web_applications:web_applications_test_support",
     # "//chrome/test:test_support",
@@ -505,8 +518,10 @@ source_set("test_support") {
 
   public_deps = [
     "//base",
-    "//chrome/browser/web_applications",
-    "//chrome/browser/web_applications:web_applications_test_support",
+
+    # Desktop-only (assert(!is_android)), this target is new in 159.
+    # "//chrome/browser/web_applications",
+    # "//chrome/browser/web_applications:web_applications_test_support",
     "//chrome/test/base:mixin_based_in_process_browser_test",
     "//chrome/test/base:ui_test_utils",
     "//components/webapps/common",
@@ -549,4 +564,5 @@ source_set("interactive_ui_tests") {
     "//testing/gtest",
     "//ui/display:test_support",
   ]
+}
 }

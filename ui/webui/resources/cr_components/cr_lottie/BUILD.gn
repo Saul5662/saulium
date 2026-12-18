@@ -5,7 +5,10 @@
 import("//ui/webui/resources/tools/build_webui.gni")
 import("//ui/webui/webui_features.gni")
 
-assert(!is_android && !is_ios)
+# Relaxed for enable_desktop_android_extensions, which pulls the shared WebUI
+# resources into an Android build. Same treatment as polymer/v3_0 and
+# cr_components/app_management, whose asserts this fork already comments out.
+# assert(!is_android && !is_ios)
 
 build_webui("build") {
   grd_prefix = "cr_components_cr_lottie"

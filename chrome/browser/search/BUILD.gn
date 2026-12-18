@@ -37,12 +37,16 @@ source_set("search") {
     sources += [
       "contextual_search_policy_handler_android.cc",
       "contextual_search_policy_handler_android.h",
-      "instant_service.cc",
-      "instant_service.h",
-      "instant_service_factory.cc",
-      "instant_service_factory.h",
-      "instant_service_observer.cc",
-      "instant_service_observer.h",
+
+      # instant_service* comes from the enable_webui_ntp block below (this
+      # fork builds the WebUI NTP on Android); listing it here too made gn
+      # emit duplicate object files.
+      # "instant_service.cc",
+      # "instant_service.h",
+      # "instant_service_factory.cc",
+      # "instant_service_factory.h",
+      # "instant_service_observer.cc",
+      # "instant_service_observer.h",
       # "most_visited_iframe_source.cc",
       # "most_visited_iframe_source.h",
     ]

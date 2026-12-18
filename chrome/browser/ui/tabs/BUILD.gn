@@ -228,6 +228,8 @@ if (!is_android || enable_desktop_android_extensions) {
     ]
   }
 
+  # Desktop TabStripModel UI: deps are !is_android-only, cannot build here.
+  if (!is_android) {
   source_set("tab_group_impl") {
     sources = [
       "shared_tab_group_version_upgrade_modal.cc",
@@ -266,6 +268,7 @@ if (!is_android || enable_desktop_android_extensions) {
       "//components/tab_groups",
       # "//ui/views:buildflags",
     ]
+  }
   }
 
   source_set("tab_model") {
@@ -313,6 +316,8 @@ if (!is_android || enable_desktop_android_extensions) {
     }
   }
 
+  # Desktop TabStripModel UI: deps are !is_android-only, cannot build here.
+  if (!is_android) {
   source_set("tab_model_impl") {
     sources = [
       "existing_base_sub_menu_model.cc",
@@ -340,7 +345,9 @@ if (!is_android || enable_desktop_android_extensions) {
       # "//chrome/browser/ui/commerce",
       # "//chrome/browser/ui/tabs/saved_tab_groups",
       # "//chrome/browser/ui/toasts",
-      "//chrome/browser/ui/views/tabs/groups",
+      # Views-only (assert(toolkit_views)); 159 added it to this target, which
+      # this fork defines unconditionally so Android loads it too.
+      # "//chrome/browser/ui/views/tabs/groups",
       # "//chrome/browser/ui/window_metadata",
       "//components/saved_tab_groups/public",
       "//components/tab_groups",
@@ -363,6 +370,7 @@ if (!is_android || enable_desktop_android_extensions) {
         # "//chrome/browser/ui/commerce:commerce",
       ]
     }
+  }
   }
 
   source_set("tab_strip") {
@@ -391,6 +399,8 @@ if (!is_android || enable_desktop_android_extensions) {
     ]
   }
 
+  # Desktop TabStripModel UI: deps are !is_android-only, cannot build here.
+  if (!is_android) {
   source_set("tab_strip_impl") {
     sources = [
       "tab_close_types_data.cc",
@@ -440,10 +450,13 @@ if (!is_android || enable_desktop_android_extensions) {
       # "//chrome/browser/ui/send_tab_to_self",
       "//chrome/browser/ui/tabs/alert:tab_alert",
       # "//chrome/browser/ui/thumbnails",
-      "//chrome/browser/ui/toasts",
+      # Desktop-only (asserts is_win||is_mac||is_linux||is_chromeos). 159 added
+      # it to this target, which this fork also builds for Android.
+      # "//chrome/browser/ui/toasts",
       "//chrome/browser/ui/toasts/api:toasts",
       # "//chrome/browser/ui/user_education",
-      "//chrome/browser/ui/views/tabs/common",
+      # Views-only tab strip (new dir in 159; its deps assert(toolkit_views)).
+      # "//chrome/browser/ui/views/tabs/common",
       # "//chrome/browser/ui/views/tabs/vertical",
       "//chrome/browser/ui/web_applications",
       "//chrome/browser/ui/web_applications:launch_utils",
@@ -455,6 +468,7 @@ if (!is_android || enable_desktop_android_extensions) {
       "//components/reading_list/core",
       "//components/tab_groups",
     ]
+  }
   }
 
   source_set("tabs") {
@@ -504,7 +518,7 @@ if (!is_android || enable_desktop_android_extensions) {
       "//chrome/browser/ui/color:color_headers",
       "//chrome/browser/ui/omnibox",
       "//chrome/browser/ui/startup:startup_tab",
-      "//chrome/browser/ui/views/permissions/chip",
+      # "//chrome/browser/ui/views/permissions/chip",  # views, desktop-only
       "//components/collaboration/public",
       "//components/keyed_service/core",
       "//components/optimization_guide/content/browser:page_context_eligibility",
@@ -519,7 +533,8 @@ if (!is_android || enable_desktop_android_extensions) {
       "//ui/gfx:color_utils",
       "//ui/gfx/geometry",
       "//ui/menus",
-      "//ui/views",
+      # Views-only (assert(toolkit_views)), added to this target by 159.
+      # "//ui/views",
       "//url",
     ]
   }

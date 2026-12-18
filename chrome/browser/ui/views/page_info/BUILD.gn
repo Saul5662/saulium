@@ -39,11 +39,15 @@ source_set("page_info") {
     "//chrome/browser/page_info",
     "//chrome/browser/ui/page_info",
     "//chrome/browser/ui/page_info:about_this_site_icon",
-    "//chrome/browser/ui/views/controls",
+
+    # Views-only (assert(toolkit_views)), added to this target by 159.
+    # "//chrome/browser/ui/views/controls",
     "//components/content_settings/core/common",
     "//components/media_effects",
     "//components/page_info/core",
-    "//components/web_modal",
+
+    # Desktop-only (assert(!is_android && !is_ios)), added by 159.
+    # "//components/web_modal",
     "//content/public/browser",
     "//ui/base",
     "//ui/base/metadata",
@@ -96,13 +100,16 @@ source_set("impl") {
     "//chrome/browser/ui/page_info",
     "//chrome/browser/ui/side_panel",
     "//chrome/browser/ui/side_panel:side_panel_views_dependent",
-    "//chrome/browser/ui/views:bubble_anchor_util_views",
+
+    # Views-/desktop-only asserts, added to this target by 159.
+    # "//chrome/browser/ui/views:bubble_anchor_util_views",
     # "//chrome/browser/ui/views:layout_provider",
-    "//chrome/browser/ui/views:sub_apps_permission_explanation",
-    "//chrome/browser/ui/views/accessibility",
+    # "//chrome/browser/ui/views:sub_apps_permission_explanation",
+    # "//chrome/browser/ui/views/accessibility",
     # "//chrome/browser/ui/views/controls",
     "//chrome/browser/ui/views/file_system_access",
-    "//chrome/browser/ui/views/frame:browser_view_header",
+
+    # "//chrome/browser/ui/views/frame:browser_view_header",
     "//chrome/browser/vr",
     "//components/content_settings/browser/ui",
     "//components/omnibox/browser:vector_icons",
@@ -160,7 +167,9 @@ source_set("unit_tests") {
     "//content/test:test_support",
     "//testing/gtest",
     "//third_party/blink/public/common",
-    "//ui/views:test_support",
+
+    # Views-only (assert(toolkit_views)), added to this target by 159.
+    # "//ui/views:test_support",
   ]
   configs += [ "//build/config/compiler:no_exit_time_destructors" ]
 
@@ -198,12 +207,14 @@ source_set("browser_tests") {
     "//chrome/browser/ui/hats:test_support",
     "//chrome/browser/ui/side_panel",
     "//chrome/browser/ui/side_panel:side_panel_views_dependent",
-    "//chrome/browser/ui/views:file_system_access_test_support",
-    "//chrome/browser/ui/views/frame:browser_view_header",
-    "//chrome/browser/ui/views/frame:contents_container_outline",
-    "//chrome/browser/ui/views/frame:contents_container_view",
-    "//chrome/browser/ui/views/frame:multi_contents_view",
-    "//chrome/browser/web_applications:web_applications_test_support",
+
+    # Views-/desktop-only asserts, added to this target by 159.
+    # "//chrome/browser/ui/views:file_system_access_test_support",
+    # "//chrome/browser/ui/views/frame:browser_view_header",
+    # "//chrome/browser/ui/views/frame:contents_container_outline",
+    # "//chrome/browser/ui/views/frame:contents_container_view",
+    # "//chrome/browser/ui/views/frame:multi_contents_view",
+    # "//chrome/browser/web_applications:web_applications_test_support",
     "//chrome/test:test_support",
     "//components/lookalikes/core:proto_gen",
     "//components/lookalikes/core:safety_tips",
@@ -230,7 +241,9 @@ source_set("interactive_ui_tests") {
   deps = [
     ":page_info",
     "//base",
-    "//chrome/browser/ui/views/frame:browser_view_header",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/ui/views/frame:browser_view_header",
     "//chrome/test:test_support",
     "//content/test:test_support",
     "//third_party/blink/public:buildflags",

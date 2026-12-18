@@ -2,6 +2,9 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
+# Desktop TabStripModel converters: not built on Android.
+if (!is_android) {
+
 source_set("converters") {
   sources = [
     "event_transformation.cc",
@@ -51,4 +54,6 @@ source_set("browser_tests") {
     "//ui/color",
     "//url",
   ]
+}
+
 }

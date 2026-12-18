@@ -19,6 +19,9 @@ mojom("mojo_bindings") {
   webui_module_path = "/"
 }
 
+# Desktop browser UI: needs TabStripModel/browser window targets absent on
+# Android. Only :mojo_bindings is usable here.
+if (!is_android) {
 source_set("tab_search") {
   sources = [
     "search_handler.cc",
@@ -43,8 +46,12 @@ source_set("tab_search") {
     "//chrome/browser/favicon",
     "//chrome/browser/glic/resources:grit",
     "//chrome/browser/profiles:profile",
-    "//chrome/browser/resources/tab_group_shared:resources",
-    "//chrome/browser/resources/tab_search:resources",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/resources/tab_group_shared:resources",
+    # Desktop-only (assert(is_linux || is_chromeos || is_win || is_mac)),
+    # added to this target by 159.
+    # "//chrome/browser/resources/tab_search:resources",
     "//chrome/browser/search",
     "//chrome/browser/sessions",
     "//chrome/browser/signin",
@@ -52,7 +59,9 @@ source_set("tab_search") {
     "//chrome/browser/ui:browser_window_header",
     "//chrome/browser/ui:tab_ui_helper",
     "//chrome/browser/ui:ui_features",
-    "//chrome/browser/ui/interaction",
+
+    # Desktop-only (assert(!is_android)), added to this target by 159.
+    # "//chrome/browser/ui/interaction",
     "//chrome/browser/ui/navigator",
     "//chrome/browser/ui/tabs:tab_strip",
     "//chrome/browser/ui/tabs/alert:tab_alert",
@@ -66,7 +75,10 @@ source_set("tab_search") {
     "//chrome/browser/ui/webui:webui_util",
     "//chrome/browser/ui/webui/metrics_reporter",
     "//chrome/browser/ui/webui/top_chrome",
-    "//chrome/browser/ui/webui/util",
+
+    # Desktop-only (assert(is_win || is_mac || is_linux || is_chromeos)),
+    # added to this target by 159.
+    # "//chrome/browser/ui/webui/util",
     "//chrome/browser/user_education",
     "//chrome/common",
     "//components/browser_apis/tab_strip:mojom",
@@ -81,7 +93,9 @@ source_set("tab_search") {
     "//components/tabs:public",
     "//content/public/browser",
     "//ui/base",
-    "//ui/views",
+
+    # Views-only (assert(toolkit_views)), added to this target by 159.
+    # "//ui/views",
     "//ui/webui",
     "//url",
   ]
@@ -113,11 +127,14 @@ source_set("browser_tests") {
     "//chrome/browser/ui:browser_tabstrip",
     "//chrome/browser/ui:recently_audible_helper",
     "//chrome/browser/ui:tab_ui_helper",
-    "//chrome/browser/ui/browser_ui_controller",
-    "//chrome/browser/ui/tabs/saved_tab_groups:test_support",
+
+    # Desktop-only asserts, added to this (new in 159) test target by 159.
+    # "//chrome/browser/ui/browser_ui_controller",
+    # "//chrome/browser/ui/tabs/saved_tab_groups:test_support",
     "//chrome/browser/ui/webui:webui_util",
     "//chrome/browser/ui/webui/metrics_reporter:test_support",
-    "//chrome/browser/ui/webui/util",
+
+    # "//chrome/browser/ui/webui/util",
     "//chrome/browser/vr",
     "//chrome/test:test_support",
     "//components/metrics:content",
@@ -133,4 +150,5 @@ source_set("browser_tests") {
   if (enable_webui_generate_code_cache) {
     deps += [ "//ui/webui/resources:code_cache_resources" ]
   }
+}
 }
