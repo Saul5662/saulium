@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Nõuandemärguannete promo on suletud</translation>
 <translation id="1036348656032585052">Lülita välja</translation>
 <translation id="1045899828449635435">Kas kustutada ka nende saitide andmed?</translation>
-<translation id="1049461303780085993">Proovige Geminit Chrome'is, et saada vastuseid, põhipunkte ja muud</translation>
+<translation id="8119206694965469671">Proovige Geminit Saulium'is, et saada vastuseid, põhipunkte ja muud</translation>
 <translation id="1049743911850919806">Inkognito</translation>
 <translation id="1052842760770519282">Mõnele teie paroolile ei pääse juurde</translation>
 <translation id="1057623954802068161">Kerige lehe ülaossa</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Ülevaatus on lõpetatud!</translation>
 <translation id="1094555143448724771">Teiste seadmete vahelehtede nägemiseks sünkroonige oma vahelehed ja ajalugu</translation>
 <translation id="1100066534610197918">Ava grupis uuel vahelehel</translation>
-<translation id="1103142993930332957">Kas soovite aidata Chrome'i täiustada?</translation>
+<translation id="3428961195587153831">Kas soovite aidata Saulium'i täiustada?</translation>
 <translation id="1105960400813249514">Kuva jäädvustamine</translation>
 <translation id="1108214977745280468">Kuva lehe statistika</translation>
 <translation id="1108938384783527433">Ajaloo sünkroonimine</translation>
-<translation id="1109663842695712985">Teatud Chrome’i andmeid pole veel teie Google’i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis salvestamata andmed kustutatakse.</translation>
+<translation id="6701273731449413440">Teatud Saulium’i andmeid pole veel teie Google’i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis salvestamata andmed kustutatakse.</translation>
 <translation id="1111673857033749125">Siin kuvatakse teie teistes seadmetes salvestatud järjehoidjad.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, pilt-pildis vaheleht</translation>
 <translation id="1126696498560056882">Selles seadmes olevate kontode haldamine</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Ära paku nende saitide tõlkimist</translation>
 <translation id="1143193470214071120">Sulgege või hallake aknaid.</translation>
 <translation id="1143486892058798649">Salvesta link nimega…</translation>
-<translation id="1149644372535087155">Paroolide salvestamine Chrome'is</translation>
+<translation id="936720583185190515">Paroolide salvestamine Saulium'is</translation>
 <translation id="1149725087019908252">Faili <ph name="FILE_NAME" /> skannimine</translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> avaneb Chrome'is. Jätkates nõustute <ph name="BEGIN_LINK1" />Google'i teenusetingimustega<ph name="END_LINK1" /> ning <ph name="BEGIN_LINK2" />Google Chrome'i ja Chrome OS-i lisateenusetingimustega<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> avaneb Saulium'is. Jätkates nõustute <ph name="BEGIN_LINK1" />Google'i teenusetingimustega<ph name="END_LINK1" /> ning <ph name="BEGIN_LINK2" />Saulium'i ja Chrome OS-i lisateenusetingimustega<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Teil pole Google'i paroolihaldurisse paroole salvestatud.</translation>
 <translation id="115483310321669804">Kasutage parooli <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini Chrome'is</translation>
+<translation id="3521477654515924782">Gemini Saulium'is</translation>
 <translation id="1161065531352634524">Vahelehtede ja ajaloo sünkroonimine</translation>
 <translation id="1165109137568919258">Otsimiseks tehke foto või lisage pilt oma fotogaleriist.</translation>
 <translation id="1173894706177603556">Muuda nime</translation>
-<translation id="1174479719160874822">Chrome taotleb mobiilisaiti, kui ekraan on kitsas</translation>
-<translation id="1174759280027683968">Ava Chrome</translation>
-<translation id="1175241315203286684">Teie administraator saab teha teie profiilil ja brauseris distantsilt muudatusi, analüüsida aruandluse kaudu brauseri teavet ning teha muid vajalikke toiminguid. Selle seadme tegevusi võidakse hallata ka väljaspool Chrome'i.</translation>
+<translation id="917248996050131670">Saulium taotleb mobiilisaiti, kui ekraan on kitsas</translation>
+<translation id="40232736700656918">Ava Saulium</translation>
+<translation id="9184218862345754074">Teie administraator saab teha teie profiilil ja brauseris distantsilt muudatusi, analüüsida aruandluse kaudu brauseri teavet ning teha muid vajalikke toiminguid. Selle seadme tegevusi võidakse hallata ka väljaspool Saulium'i.</translation>
 <translation id="1177863135347784049">Kohandatud</translation>
 <translation id="1181037720776840403">Eemalda</translation>
 <translation id="1183189057400844278">Selleks, et saaksite oma Google'i kontol alati kasutada paroole, kinnitage oma isik</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Grupeeri vahelehed</translation>
 <translation id="1318262688555255786">Jagage veebilehe <ph name="PAGE_TITLE" /> linki. Allikas: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Navigeerimisajalugu on avatud</translation>
-<translation id="1331212799747679585">Chrome'i ei saa värskendada. Rohkem valikuid</translation>
-<translation id="1332501820983677155">Google Chrome'i funktsioonide otseteed</translation>
+<translation id="6306517178789550515">Saulium'i ei saa värskendada. Rohkem valikuid</translation>
+<translation id="3568855777792054177">Saulium'i funktsioonide otseteed</translation>
 <translation id="1333491156693005331">Hiljuti kontrollitud</translation>
 <translation id="1340839264183302272">Lahku grupist</translation>
 <translation id="1342886103232377846">Ohustatud paroolide kontrollimiseks avage Google'i paroolihaldur</translation>
-<translation id="1343830902827845050">Chrome'i sisselogimine</translation>
+<translation id="529208785204159023">Saulium'i sisselogimine</translation>
 <translation id="1344653310988386453">Lisage esiletõstmiseks link</translation>
 <translation id="1355088659320425659">Ajalugu ja vahelehed</translation>
 <translation id="1363028406613469049">Jälgi</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Teie turvalisuse tagamiseks eemaldati mõnelt saidilt load</translation>
 <translation id="1383876407941801731">Otsi</translation>
 <translation id="1384568202352682721">Salvesta nimega…</translation>
-<translation id="1390418506739274310">Võite näha ajalugu muudest rakendustest, mis avavad linke Chrome'is. Aadressil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> võib teie Google'i kontol olla muus vormis sirvimisajalugu.</translation>
+<translation id="8338601823661569879">Võite näha ajalugu muudest rakendustest, mis avavad linke Saulium'is. Aadressil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> võib teie Google'i kontol olla muus vormis sirvimisajalugu.</translation>
 <translation id="139752016751285248">Hinnastatistika alumine leht on avatud täiskõrguses</translation>
 <translation id="1397811292916898096">Otsi teenusega <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Teil on võimalik <ph name="BEGIN_LINK1" />määrata, milliseid Chrome'i andmeid teie Google'i kontole salvestatakse<ph name="END_LINK1" />.
+<translation id="3900865506475238880">Teil on võimalik <ph name="BEGIN_LINK1" />määrata, milliseid Saulium'i andmeid teie Google'i kontole salvestatakse<ph name="END_LINK1" />.
 
-Kui soovite näha veel seadeid, mis kasutavad andmeid teie Chrome'i kasutuskogemuse parandamiseks, avage <ph name="BEGIN_LINK2" />Google'i teenused<ph name="END_LINK2" />.</translation>
+Kui soovite näha veel seadeid, mis kasutavad andmeid teie Saulium'i kasutuskogemuse parandamiseks, avage <ph name="BEGIN_LINK2" />Google'i teenused<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Tume teema</translation>
 <translation id="1407135791313364759">Ava kõik</translation>
 <translation id="1409879593029778104">Faili <ph name="FILE_NAME" /> ei laaditud alla, kuna fail on juba olemas.</translation>
@@ -128,11 +128,11 @@ Kui soovite näha veel seadeid, mis kasutavad andmeid teie Chrome'i kasutuskogem
 <translation id="1455845192930279203">Kas soovite faili „<ph name="FILE_NAME" />“ (<ph name="FILE_SIZE" />) domeenist <ph name="DOWNLOAD_DOMAIN" /> ikkagi alla laadida?</translation>
 <translation id="1460751212339734034">Säästke aega, tippige vähem</translation>
 <translation id="146522654774760805">Paroolid ja automaattäide</translation>
-<translation id="1466383950273130737">Valige Chrome'i keel</translation>
+<translation id="3834921421977260690">Valige Saulium'i keel</translation>
 <translation id="1473344277210704336">Gemini ja teie olulised asjad uuel alumisel tööriistaribal</translation>
 <translation id="1477626028522505441">Faili <ph name="FILE_NAME" /> allalaadimine ebaõnnestus serveriprobleemide tõttu.</translation>
 <translation id="147982357559798527">Muudetud</translation>
-<translation id="1480287803138246127">Osa teie ajaloost ei pruugita siin kuvada. Chrome'i kogu ajaloo vaatamiseks avage Chrome'i täielik ajalugu.</translation>
+<translation id="5620855190243665221">Osa teie ajaloost ei pruugita siin kuvada. Saulium'i kogu ajaloo vaatamiseks avage Saulium'i täielik ajalugu.</translation>
 <translation id="1483493594462132177">Saada</translation>
 <translation id="1485343711570311792">Ava rakenduses <ph name="NATIVE_APP_NAME" /> • seadmest <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Tagasi vahelehele</translation>
@@ -144,17 +144,17 @@ Kui soovite näha veel seadeid, mis kasutavad andmeid teie Chrome'i kasutuskogem
 <translation id="1515901671075971249">Vahelehtedel navigeerimise otseteed</translation>
 <translation id="1516966594427080024">Uue akna avamine inkognito režiimis</translation>
 <translation id="152204906462707884">Kustutage kiiresti oma sirvimisajalugu ja võtke oma privaatsus paremini kontrolli alla</translation>
-<translation id="153446405401665083">Saadaval on Chrome'i uus versioon</translation>
+<translation id="3264930940333532086">Saadaval on Saulium'i uus versioon</translation>
 <translation id="1537160738459068682">Ava arendaja tööriistade elemendid</translation>
 <translation id="1540012742443808215">Aadressiriba hetkel üleval</translation>
 <translation id="1543035591122163372">Logige sisse, et saada seadmest <ph name="DEVICE_TYPE" /> juurdepääs oma paroolidele ja muule sisule</translation>
-<translation id="1544084554881119930">Makseviise ja aadresse ei krüpteerita. Chrome’i sirvimisajalugu ei sünkroonita.
-Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Parooli ei saadeta Google’ile ja Google ei salvesta seda. Kui parooli unustate või soovite seda seadet muuta, <ph name="BEGIN_LINK" />kustutage oma kontol Chrome’i andmed<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Makseviise ja aadresse ei krüpteerita. Saulium’i sirvimisajalugu ei sünkroonita.
+Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Parooli ei saadeta Google’ile ja Google ei salvesta seda. Kui parooli unustate või soovite seda seadet muuta, <ph name="BEGIN_LINK" />kustutage oma kontol Saulium’i andmed<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Oma Google'i konto haldamiseks puudutage nuppu „Konto haldamine”</translation>
 <translation id="1549000191223877751">Teisalda teise aknasse</translation>
-<translation id="1553358976309200471">Värskenda Chrome'i</translation>
+<translation id="8367308539558782651">Värskenda Saulium'i</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> – „<ph name="SEARCH_TERMS" />”</translation>
-<translation id="1554532453982918912">Aidake täiustada Chrome'i inimeste jaoks, kes kasutavad seda nagu teie</translation>
+<translation id="6136814146464881238">Aidake täiustada Saulium'i inimeste jaoks, kes kasutavad seda nagu teie</translation>
 <translation id="1557806604681757705">arvuti</translation>
 <translation id="1568636008098739136">Kuulake seda lehte. Selle otsetee muutmiseks puudutage pikalt.</translation>
 <translation id="1571041387761170095">Nõrku ega korduvalt kasutatud paroole pole</translation>
@@ -167,7 +167,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, jagav vaheleht</translation>
 <translation id="1601378265092360672">Sirvimisandmed hõlmavad teie sirvimisajalugu, küpsisefaile ja muid saidiandmeid, vahemällu salvestatud pilte ja faile ning avatud vahelehti.</translation>
 <translation id="160275202205869636">Kui see on sees, saate andmeid oma Google'i kontol kasutada ja salvestada. Kui see on väljas, salvestatakse andmed ainult sellesse seadmesse.</translation>
-<translation id="160403827062749147">Tere tulemast Google Chrome'i, maailma turvalisimasse brauserisse</translation>
+<translation id="4304143205065004662">Tere tulemast Saulium'i, maailma turvalisimasse brauserisse</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Eemalda 1 valitud üksus}other{Eemalda # valitud üksust}}</translation>
 <translation id="1639239467298939599">Laadimine</translation>
 <translation id="1641113438599504367">Google'i ohutu sirvimine</translation>
@@ -184,16 +184,16 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="1702907158640575240">Hallatud brauser</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, kinnitatud inkognito vaheleht</translation>
 <translation id="1718835860248848330">Viimane tund</translation>
-<translation id="1726477445370128854">Kui Chrome eellaadib lehed, mida võite arvatavasti külastada, võimaldab see teil kiiremini sirvida ja otsida</translation>
+<translation id="1324979408765226679">Kui Saulium eellaadib lehed, mida võite arvatavasti külastada, võimaldab see teil kiiremini sirvida ja otsida</translation>
 <translation id="1728803206919861584">Kas salvestada pääsuvõti väljaspool inkognito režiimi?</translation>
 <translation id="1732514748744806741">Kui teie paroolid on ohus, anname teile sellest teada</translation>
-<translation id="1737694586321018892">Hankige Chrome'i tugevaim turve</translation>
+<translation id="6110345643148240019">Hankige Saulium'i tugevaim turve</translation>
 <translation id="1749561566933687563">Järjehoidjate sünkroonimine</translation>
 <translation id="1750238553597293878">Jätkake paroolide kasutamist Google'i kontol</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Taasta aken <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Lehed, loendis on 1 leht}other{Lehed, loendis on # lehte}}</translation>
-<translation id="1771929606532798550">Google'ile saadetakse teavet teie Chrome'i kasutuse kohta, kuid see teave pole teiega seotud.\n\nKui Chrome jookseb kokku, võivad krahhi üksikasjad isiklikku teavet sisaldada.\n\nKui sünkroonite ajaloo oma Google'i kontoga, võivad mõõdikud sisaldada ka teavet teie külastatavate URL-ide kohta.</translation>
+<translation id="2539559354489985902">Google'ile saadetakse teavet teie Saulium'i kasutuse kohta, kuid see teave pole teiega seotud.\n\nKui Saulium jookseb kokku, võivad krahhi üksikasjad isiklikku teavet sisaldada.\n\nKui sünkroonite ajaloo oma Google'i kontoga, võivad mõõdikud sisaldada ka teavet teie külastatavate URL-ide kohta.</translation>
 <translation id="1778457539567749232">Märgi mitteloetuks</translation>
 <translation id="1779766957982586368">Sulgeb akna</translation>
 <translation id="1780023393214832643">Kontole <ph name="USERNAME" /> salvestatud paroolid</translation>
@@ -201,7 +201,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="1791662854739702043">Installitud</translation>
 <translation id="1792959175193046959">Allalaadimise vaikeasukohta saab alati muuta</translation>
 <translation id="1796666869097395659">Minimeerige vaheleht, et sellele hiljem naasta</translation>
-<translation id="1799920918471566157">Chrome’i nõuanded</translation>
+<translation id="8218175829896021979">Saulium’i nõuanded</translation>
 <translation id="1803799720926799756">Faili suurus</translation>
 <translation id="1807246157184219062">Hele</translation>
 <translation id="1807709131360304325">Uue akna avamine</translation>
@@ -213,12 +213,12 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="1824902652744048041">Puudutage valikut Sirvimisandmete kustutamine.</translation>
 <translation id="1829244130665387512">Otsi leheküljelt</translation>
 <translation id="1832459821645506983">Jah, sobib</translation>
-<translation id="1845958458910716240">Andmete kaitsmiseks laske Chrome'il eemaldada load saitidelt, mida te pole hiljuti külastanud</translation>
+<translation id="1923826226069171030">Andmete kaitsmiseks laske Saulium'il eemaldada load saitidelt, mida te pole hiljuti külastanud</translation>
 <translation id="1851551847729706116">Vahelehte <ph name="TAB_NAME" /> jagatakse selle vahelehega</translation>
 <translation id="1855268219431673036">Leht <ph name="CURRENT_PAGE" />/<ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Turvalisemad paroolid, kiirem sisselogimine</translation>
-<translation id="1871098866036088250">Ava Chrome'i brauseris</translation>
-<translation id="1877026089748256423">Chrome on aegunud</translation>
+<translation id="7796102400629703370">Ava Saulium'i brauseris</translation>
+<translation id="3823646747582353721">Saulium on aegunud</translation>
 <translation id="1877073879466606884">Profiil, millele olete sisse logitud, on hallatud profiil. Teie administraator saab teha teie profiili seadetes distantsilt muudatusi, analüüsida aruandluse kaudu brauseri teavet ning teha muid vajalikke toiminguid.</translation>
 <translation id="1879904908408734349">Sisselogimise alumine leht on suletud</translation>
 <translation id="1883903952484604915">Minu failid</translation>
@@ -231,7 +231,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="1912367671208932516">Laienduste menüü avamine</translation>
 <translation id="191726024256261717">Lubade ülevaatamine</translation>
 <translation id="1917766536967060661">Kaotate vahelehegrupile „<ph name="GROUP_NAME" />“ kohe juurdepääsu ja kasutaja <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) ei saa teiega enam Google’i teenustes suhelda.</translation>
-<translation id="1919130412786645364">Luba Chrome'i sisselogimine</translation>
+<translation id="3392524557677446766">Luba Saulium'i sisselogimine</translation>
 <translation id="1922362554271624559">Soovitatud keeled</translation>
 <translation id="1924255092154549435">Vaheleht on laiendatud</translation>
 <translation id="1925021887439448749">Sisestage kohandatud veebiaadress</translation>
@@ -241,10 +241,10 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="1943398124995840148">Teie avatud vahelehtede välimust XR-is värskendati</translation>
 <translation id="1944535645109964458">Saadaval pole ühtegi pääsuvõtit</translation>
 <translation id="1957557050935255529">PDF-i laadimine …</translation>
-<translation id="1960290143419248813">Selles Androidi versioonis ei toetata enam Chrome'i värskendusi</translation>
+<translation id="534552750951051838">Selles Androidi versioonis ei toetata enam Saulium'i värskendusi</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, mitmikvalikuga kuuldav vaheleht</translation>
 <translation id="1963976881984600709">Standardne kaitse</translation>
-<translation id="1969037871259811890">Sirvimisandmete kustutamine ei logi teid Google'i kontolt välja. Selleks <ph name="BEGIN_LINK1" />logige Chrome'ist välja<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Sirvimisandmete kustutamine ei logi teid Google'i kontolt välja. Selleks <ph name="BEGIN_LINK1" />logige Saulium'ist välja<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Jäta alles</translation>
 <translation id="1973912524893600642">Säilita andmed</translation>
 <translation id="1974060860693918893">Täpsemad</translation>
@@ -259,11 +259,11 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="200114059308480249">Kas kaasata ümbritsev tekst Google'i otsingutesse?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, kinnitatud vaigistatud inkognito vaheleht</translation>
 <translation id="2021896219286479412">Saidi juhtelemendid täisekraanil</translation>
-<translation id="2022369817198611683">Kasutage Gemini parimaid võimalusi Chrome’i tööriistaribalt. Kohandamiseks vajutage pikalt.</translation>
+<translation id="1404012651854088266">Kasutage Gemini parimaid võimalusi Saulium’i tööriistaribalt. Kohandamiseks vajutage pikalt.</translation>
 <translation id="2024195579772565064">Otsingumootori kustutamine</translation>
 <translation id="2029669011553795746">Nõuandemärguannete lubamine on avatud poolel kõrgusel</translation>
 <translation id="2038563949887743358">Valiku Taotle arvutisaiti sisselülitamine</translation>
-<translation id="204321170514947529">Rakendusel <ph name="APP_NAME" /> on samuti Chrome’i andmeid</translation>
+<translation id="5776127760307217316">Rakendusel <ph name="APP_NAME" /> on samuti Saulium’i andmeid</translation>
 <translation id="2047378580182589770">Inkognito režiimist väljumiseks puudutage pikalt</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Kasutage võimalusel alati HTTPS-i ja saate enne HTTPS-i toetuseta saitide laadimist hoiatuse. Te ei saa seda seadet muuta, kuna täiustatud kaitse on lubatud.</translation>
@@ -286,11 +286,11 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2138283760993967204">Haldamise ikoon</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, valitud salvestav vaheleht</translation>
 <translation id="2141396931810938595">Kasutuse põhjal</translation>
-<translation id="2145315049852051678">Chrome kontrollib regulaarselt, kas teie brauseril on kõige turvalisemad seaded. Anname teile teada, kui midagi tuleb üle vaadata.</translation>
+<translation id="3004172059860029595">Saulium kontrollib regulaarselt, kas teie brauseril on kõige turvalisemad seaded. Anname teile teada, kui midagi tuleb üle vaadata.</translation>
 <translation id="2149968176347646218">Ühendus ei ole turvaline</translation>
 <translation id="2149973817440762519">Muuda järjehoidjat</translation>
 <translation id="2158475082070321257">Kopeeri esiletõstuga link</translation>
-<translation id="2163089732491971196">Chrome’i andmete kasutamiseks ja salvestamiseks oma Google’i kontole sisestage parool</translation>
+<translation id="8950787998820185833">Saulium’i andmete kasutamiseks ja salvestamiseks oma Google’i kontole sisestage parool</translation>
 <translation id="2164015935042801524">Paremklõpsake siin, et kuvada vahelehed vertikaalselt.</translation>
 <translation id="2166228530126694506">Versioon <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Pildikirjeldused on välja lülitatud</translation>
@@ -304,12 +304,12 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2190355936436201913">(tühi)</translation>
 <translation id="219283042927675668">Grupi vahelehed</translation>
 <translation id="2194856509914051091">Olulised aspektid</translation>
-<translation id="2195339740518523951">Hankige Chrome'i parim turvatase</translation>
+<translation id="1897235140598212200">Hankige Saulium'i parim turvatase</translation>
 <translation id="2196695604589508993">Ava ajalugu</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, kinnitatud jagav vaheleht</translation>
 <translation id="22091350895006575">Lisa kasutajanimi</translation>
 <translation id="2211043920024403606">Profiiliteave</translation>
-<translation id="221494669172414749">Chrome'i avamisel ilma profiililukuta eemaldatakse teie salvestatud paroolid ja makseviisid autost. Profiililuku kasutamine hoiab need andmed turvalisena.</translation>
+<translation id="1434275112160210775">Saulium'i avamisel ilma profiililukuta eemaldatakse teie salvestatud paroolid ja makseviisid autost. Profiililuku kasutamine hoiab need andmed turvalisena.</translation>
 <translation id="2220529011494928058">Probleemist teatamine</translation>
 <translation id="2226826835915474236">Inaktiivsed otseteed</translation>
 <translation id="2227179592712503583">Eemalda soovitus</translation>
@@ -344,10 +344,10 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2330243730505117832">„Valige seade” on suletud.</translation>
 <translation id="2332515770639153015">Täiustatud ohutu sirvimine on sisse lülitatud</translation>
 <translation id="233375395665273385">Kustuta ja logi välja</translation>
-<translation id="2334275697832662087">Chrome’i AI-põhine turve aitab teid kaitsta veebiohtude eest, et saaksite veebi kindlustundega sirvida.</translation>
+<translation id="5542586461621125664">Saulium’i AI-põhine turve aitab teid kaitsta veebiohtude eest, et saaksite veebi kindlustundega sirvida.</translation>
 <translation id="2335758110242123814">Ava grupp</translation>
 <translation id="2341410551640223969">Rakendust <ph name="WEBAPK_NAME" /> ei saanud installida.</translation>
-<translation id="2349710944427398404">Chrome'i kasutatav andmemaht kokku, sh kontod, järjehoidjad ja salvestatud seaded</translation>
+<translation id="536705026755000902">Saulium'i kasutatav andmemaht kokku, sh kontod, järjehoidjad ja salvestatud seaded</translation>
 <translation id="2354001756790975382">Muud järjehoidjad</translation>
 <translation id="235789365079050412">Google'i privaatsuseeskirjad</translation>
 <translation id="2359808026110333948">Jätka</translation>
@@ -370,7 +370,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2415037988255164008">Kas taastada aknad?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Videod, loendis on 1 video}other{Videod, loendis on # videot}}</translation>
 <translation id="2433507940547922241">Välimus</translation>
-<translation id="2449931042095204989">Kui Google'i sait või rakendus palub lehel olevad lingid privaatselt eellaadida, krüpteerib Chrome need lehed ja laadib need Google'i serverite kaudu ilma küpsisefailideta. See peidab teie identiteedi eellaaditud saidi eest.</translation>
+<translation id="9088890809327633838">Kui Google'i sait või rakendus palub lehel olevad lingid privaatselt eellaadida, krüpteerib Saulium need lehed ja laadib need Google'i serverite kaudu ilma küpsisefailideta. See peidab teie identiteedi eellaaditud saidi eest.</translation>
 <translation id="2450019289047528273">Makseviisid ja muu teave Google Walletist</translation>
 <translation id="2450083983707403292">Kas soovite faili <ph name="FILE_NAME" /> allalaadimist uuesti alustada?</translation>
 <translation id="2451607499823206582">Jälgitakse</translation>
@@ -379,19 +379,19 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, mitmikvalikuga vaigistatud vaheleht</translation>
 <translation id="2468444275314013497">Teie brauser näib turvaline</translation>
 <translation id="2471632347767899461">Proovige otsida abikeskusest.</translation>
-<translation id="2472163211318554013">Chrome'i parimal moel kasutamiseks logige sisse</translation>
+<translation id="4316384094331904010">Saulium'i parimal moel kasutamiseks logige sisse</translation>
 <translation id="247737702124049222">Pildikirjeldused on sisse lülitatud</translation>
 <translation id="2479148705183875116">Ava seaded</translation>
 <translation id="2482878487686419369">Märguanded</translation>
 <translation id="2496180316473517155">Sirvimise ajalugu</translation>
-<translation id="250020030759455918">Näete Chrome'is oma saidi <ph name="SITE_NAME" /> sisselogimise olekut, sirvimisandmeid ja saidi andmeid</translation>
+<translation id="9035329485042201547">Näete Saulium'is oma saidi <ph name="SITE_NAME" /> sisselogimise olekut, sirvimisandmeid ja saidi andmeid</translation>
 <translation id="2501278716633472235">Mine tagasi</translation>
 <translation id="2510106555128151389">Rakenduse <ph name="WEBAPK_NAME" /> installimine …</translation>
 <translation id="2512234228327349533">Otsi ostuvõimalusi</translation>
 <translation id="2513403576141822879">Privaatsuse, turvalisuse ning andmete kogumisega seotud lisaseadete nägemiseks avage valik <ph name="BEGIN_LINK" />Sünkroonimine ja Google'i teenused<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">Täissuuruses leht</translation>
 <translation id="2523184218357549926">Saadab Google'ile teie külastatud lehtede URL-id</translation>
-<translation id="2523492931736391680">Teie töö on Chrome'is kaitstud</translation>
+<translation id="1954351283295960783">Teie töö on Saulium'is kaitstud</translation>
 <translation id="2524132927880411790">Ava Google’i rakenduse häälotsing</translation>
 <translation id="2527209463677295330">Kaasates rohkem lehe teksti võite näha paremaid tulemusi</translation>
 <translation id="2527779675047087889">Peida lõikelaua sisu</translation>
@@ -411,9 +411,9 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="257088987046510401">Teemad</translation>
 <translation id="2571711316400087311">Paku muudes keeltes olevate lehtede saatmist teenusele Google'i tõlge</translation>
 <translation id="2571834852878229351">Loon ise</translation>
-<translation id="2574249610672786438">Selleks et näha vahelehti kõikjalt, kus Chrome'i kasutate, logige kõigisse oma seadmetesse sisse</translation>
+<translation id="8548744870982686650">Selleks et näha vahelehti kõikjalt, kus Saulium'i kasutate, logige kõigisse oma seadmetesse sisse</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) kaotab kohe juurdepääsu vahelehegrupile „<ph name="GROUP_NAME" />“ ega saa enam teiega Google’i teenustes suhelda.</translation>
-<translation id="2581165646603367611">See tühjendab vahemälu, kustutab küpsised ja muud andmed, mis pärinevad Chrome'i arvates ebatähtsatelt saitidelt.</translation>
+<translation id="3867380593265735237">See tühjendab vahemälu, kustutab küpsised ja muud andmed, mis pärinevad Saulium'i arvates ebatähtsatelt saitidelt.</translation>
 <translation id="2587052924345400782">Saadaval on uuem versioon</translation>
 <translation id="2593272815202181319">Püsisammkiri</translation>
 <translation id="2604138917550693049">Otsi pilti Google Lensiga</translation>
@@ -453,8 +453,8 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2779651927720337254">ebaõnnestus</translation>
 <translation id="2781151931089541271">Jäänud on 1 sekund</translation>
 <translation id="2789486458103222910">Selge</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome leidis korduvalt kasutatud parooli, mida saaksite tugevdada}other{Chrome leidis # korduvalt kasutatud parooli, mida saaksite tugevdada}}</translation>
-<translation id="2794551654724114396">Lülitage sisse märguanded, et saada kasulikke nõuandeid Chrome’i parimal moel kasutamiseks.</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium leidis korduvalt kasutatud parooli, mida saaksite tugevdada}other{Saulium leidis # korduvalt kasutatud parooli, mida saaksite tugevdada}}</translation>
+<translation id="5750172115350771481">Lülitage sisse märguanded, et saada kasulikke nõuandeid Saulium’i parimal moel kasutamiseks.</translation>
 <translation id="2798977804328097977">Jätkake sujuvalt mis tahes seadmes</translation>
 <translation id="2805210243313393104">Kõigis seadmetes oma järjehoidjatele ja muule juurdepääsemine</translation>
 <translation id="2820047235535485532">Saate valida, milliseid andmeid oma Google'i kontole <ph name="ACCOUNT_EMAIL" /> salvestada.\nNeid üksusi saate vaadata ja hallata ka oma järjehoidjates, lugemisloendis või paroolihalduris.</translation>
@@ -475,11 +475,11 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2871733351037274014">Lehtede eellaadimine</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> soovib, et kiidaksite heaks järgmise veebisaidi:</translation>
 <translation id="2876556152483133018">Saidiotsing</translation>
-<translation id="2876628302275096482">Vaadake lisateavet, <ph name="BEGIN_LINK" />kuidas Chrome teie andmeid privaatsena hoiab<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Vaadake lisateavet, <ph name="BEGIN_LINK" />kuidas Saulium teie andmeid privaatsena hoiab<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Küsige Geminilt ükskõik mille kohta, mis lehel leidub</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, mitmikvalikuga jagav inkognito vaheleht</translation>
 <translation id="2885355868600171871">Aadressiribale liikumine</translation>
-<translation id="2888126860611144412">Teave Chrome'i kohta</translation>
+<translation id="4514658115898214366">Teave Saulium'i kohta</translation>
 <translation id="2891154217021530873">Peata lehe laadimine</translation>
 <translation id="2893168226686371498">Vaikebrauser</translation>
 <translation id="2894821468041866720">Ei aeglusta märgatavalt teie brauserit ega seadet.</translation>
@@ -497,7 +497,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2932150158123903946">Rakenduse Google <ph name="APP_NAME" /> salvestusruum</translation>
 <translation id="2932222164150889403">Teie klaviatuur ei muutu</translation>
 <translation id="2936830831577265247">Lukustatud inkognito režiim</translation>
-<translation id="2936980480904111527">Chrome'i märguanded lihtsustavad asju</translation>
+<translation id="8850755240212194165">Saulium'i märguanded lihtsustavad asju</translation>
 <translation id="2939908794993783865">Täiendavad inaktiivsed saidid</translation>
 <translation id="2940075786175545812">Valik veebisaidi heakskiitmiseks või mitteheakskiitmiseks</translation>
 <translation id="2942036813789421260">Eelvaate vaheleht on suletud</translation>
@@ -514,7 +514,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="2984978667043170458">Kaasa ümbritsev tekst Google'i otsingutesse</translation>
 <translation id="2988638966064514052">Tugevdage oma paroole</translation>
 <translation id="2989523299700148168">Hiljuti külastatud</translation>
-<translation id="2991167882679440829">Teie paroolid ja muud Chrome'i andmed, mille olete oma Google'i kontole salvestanud, eemaldatakse sellest seadmest. Selleks et neid Chrome'is uuesti kasutada, logige taas sisse.</translation>
+<translation id="1109885757124788320">Teie paroolid ja muud Saulium'i andmed, mille olete oma Google'i kontole salvestanud, eemaldatakse sellest seadmest. Selleks et neid Saulium'is uuesti kasutada, logige taas sisse.</translation>
 <translation id="2992473221983447149">Piltide kirjeldused</translation>
 <translation id="2996291259634659425">Parooli loomine</translation>
 <translation id="2996682533106928201">Puudutage loobumiseks.</translation>
@@ -529,16 +529,16 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, valitud jagav vaheleht</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Küsige abi<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Jälgite hinda</translation>
-<translation id="3037517125981011456">Kuvatakse viibad Chrome'i sisselogimiseks</translation>
+<translation id="8467267280129702209">Kuvatakse viibad Saulium'i sisselogimiseks</translation>
 <translation id="3044436568790455247">„Valige seade” on avatud täiskõrgusel.</translation>
 <translation id="3057938290530993634">Puudutage pikalt, et kinnitada oma enim külastatud veebisaidid, et neile järgmine kord hõlpsasti juurde pääseda.</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> järjehoidja}other{<ph name="BOOKMARKS_COUNT_MANY" /> järjehoidjat}}</translation>
-<translation id="3062802207422175757">Teie huvidega seotud artiklid Chrome'is</translation>
+<translation id="7273443357539971501">Teie huvidega seotud artiklid Saulium'is</translation>
 <translation id="3066107845790462226">Laadi videokaader alla</translation>
 <translation id="3066573403916685335">Liiguta allapoole</translation>
 <translation id="3067505415088964188">Hind on soodne</translation>
 <translation id="3070005020161560471">Tõlgi automaatselt</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> avaneb Chrome'is. Jätkates nõustute <ph name="BEGIN_LINK1" />Google'i teenusetingimustega<ph name="END_LINK1" /> ning <ph name="BEGIN_LINK2" />Google Chrome'i ja Chrome OS-i lisateenusetingimustega<ph name="END_LINK2" />. Kehtivad ka <ph name="BEGIN_LINK3" />privaatsuseeskirjad<ph name="END_LINK3" />.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> avaneb Saulium'is. Jätkates nõustute <ph name="BEGIN_LINK1" />Google'i teenusetingimustega<ph name="END_LINK1" /> ning <ph name="BEGIN_LINK2" />Saulium'i ja Chrome OS-i lisateenusetingimustega<ph name="END_LINK2" />. Kehtivad ka <ph name="BEGIN_LINK3" />privaatsuseeskirjad<ph name="END_LINK3" />.</translation>
 <translation id="3075397426753215787">Valige seade.</translation>
 <translation id="3080375898390966733">Otsige vahekaarti Google Lensiga</translation>
 <translation id="3080525922482950719">Saate lehed salvestada, et neid hiljem või võrguühenduseta lugeda</translation>
@@ -553,7 +553,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3132267803114336523">Kõigi inkognito akende sulgemiseks puudutage inkognito indikaatorit.</translation>
 <translation id="3134385238404760368">Hiljutisi vahelehti pole.</translation>
 <translation id="3135655388926735587">Puudutage valikut Hiljutised vahelehed.</translation>
-<translation id="314939179385989105">Chrome'i avaleht</translation>
+<translation id="6062199966429406995">Saulium'i avaleht</translation>
 <translation id="3158667104057012316">Sortimine käsitsi järjestuse järgi</translation>
 <translation id="3159335509547415276">Teave blokeeritud kontode kohta</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, avaneb uuel vahelehel</translation>
@@ -575,7 +575,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3237087289225714896">Standardne eellaadimine:</translation>
 <translation id="3243650379537999343">Joonista</translation>
 <translation id="3244271242291266297">kk</translation>
-<translation id="3245429137663807393">Kui jagate ka Chrome'i kasutusaruandeid, hõlmavad need teie külastatavaid URL-e</translation>
+<translation id="314783311130061389">Kui jagate ka Saulium'i kasutusaruandeid, hõlmavad need teie külastatavaid URL-e</translation>
 <translation id="3250563604907490871">Pildikirjeldused jätkuvad, kui loote WiFi-ühenduse</translation>
 <translation id="3254409185687681395">Lisa see lehekülg järjehoidjatesse</translation>
 <translation id="3265093782546847662">Kõik domeeni <ph name="DOMAIN" /> lehed</translation>
@@ -606,7 +606,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3384347053049321195">Jaga kujutist</translation>
 <translation id="3385749568468586663">Gemini pole inkognito režiimis saadaval.</translation>
 <translation id="3387650086002190359">Faili <ph name="FILE_NAME" /> allalaadimine ebaõnnestus failisüsteemi vigade tõttu.</translation>
-<translation id="3391311825344469964">Saate oma aknaid hallata Chrome'i aknahalduris.</translation>
+<translation id="2487274515519639156">Saate oma aknaid hallata Saulium'i aknahalduris.</translation>
 <translation id="3410151451624226773">Hallake Google'i paroolihalduris</translation>
 <translation id="3417835166382867856">Otsige vahelehtedelt</translation>
 <translation id="3430670036890315772">Profiililuku väljalülitamine eemaldab teie salvestatud teabe</translation>
@@ -616,18 +616,18 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3439276997620616816">Oma hiljutised vahelehed leiate siit</translation>
 <translation id="3443221991560634068">Praeguse lehe uuesti laadimine</translation>
 <translation id="3444179773590444986">Kas soovite saitide tumeda teema kohta tagasisidet jagada?</translation>
-<translation id="3452832259067974318">Teie privaatsuse kaitsmiseks ei sisesta Chrome sellele väljale automaatselt parooli.</translation>
+<translation id="2041574068175645445">Teie privaatsuse kaitsmiseks ei sisesta Saulium sellele väljale automaatselt parooli.</translation>
 <translation id="3474624961160222204">Jätka kasutajana <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Võite valida oma otsingumootori</translation>
 <translation id="3479552764303398839">Mitte praegu</translation>
 <translation id="3482805106082349287">Otsing märksõnadega, häälega, inkognito või kaameraga</translation>
-<translation id="3487903178221457900">Eksporditud fail võib olla juurdepääsetav teistele, sh rakendustele. Eksportimise järel kustutatakse Chrome'ist teie paroolid.</translation>
+<translation id="4062962454725217387">Eksporditud fail võib olla juurdepääsetav teistele, sh rakendustele. Eksportimise järel kustutatakse Saulium'ist teie paroolid.</translation>
 <translation id="3488199663160411179">nimi</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Lisateave<ph name="END_LINK" /> soovitatud sisu kohta</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Sordi vanima järgi</translation>
 <translation id="3507132249039706973">Tavakaitse on sisse lülitatud</translation>
-<translation id="3509330069915219067">Võrguühenduseta. Chrome ei saa värskendusi otsida.</translation>
+<translation id="29776898140742171">Võrguühenduseta. Saulium ei saa värskendusi otsida.</translation>
 <translation id="3513019849832307207">Liitu ja ava</translation>
 <translation id="3513704683820682405">Liitreaalsus</translation>
 <translation id="3516053221628030540">Avage Google Play</translation>
@@ -662,13 +662,13 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{ja veel üks sait}other{ja veel # saiti}}</translation>
 <translation id="3625870480639975468">Lähtestab suumimise</translation>
 <translation id="3631987586758005671">Jagamine seadmega <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome saab teie paroole kontrollida, kui olete need salvestanud</translation>
+<translation id="965704357790893607">Saulium saab teie paroole kontrollida, kui olete need salvestanud</translation>
 <translation id="3636940436873918441">Eelistatud keeled</translation>
-<translation id="3637744895182738742">Kui unustasite parooli või soovite seda seadet muuta, <ph name="BEGIN_LINK" />kustutage oma kontol Chrome’i andmed<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Kui unustasite parooli või soovite seda seadet muuta, <ph name="BEGIN_LINK" />kustutage oma kontol Saulium’i andmed<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> – <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Välju immersiivsest esitusest</translation>
-<translation id="3662595332590803433">Ava kohandatud vahelehed alati Chrome'is</translation>
+<translation id="2747597515842648792">Ava kohandatud vahelehed alati Saulium'is</translation>
 <translation id="3674208116086565128">Ava Google’i rakenduse avaleht</translation>
 <translation id="368329460027487650">Välja logitud. Avab sisselogimise valikud.</translation>
 <translation id="3684540848053703310">Hinnastatistika alumine leht on suletud</translation>
@@ -684,7 +684,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3710501561113687889">Jätkamiseks jagab <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> selle saidiga teie andmeid (<ph name="FIELDS_STRING" />).</translation>
 <translation id="3710560693796335511">Koostöö</translation>
 <translation id="3714430408451673233">Vahelehe alumine leht on avatud poolpikkuses.</translation>
-<translation id="3718765429352682176">Võite näha ajalugu muudest rakendustest, mis avavad linke Chrome'is.</translation>
+<translation id="3573560966752445320">Võite näha ajalugu muudest rakendustest, mis avavad linke Saulium'is.</translation>
 <translation id="3721119614952978349">Teie ja Google</translation>
 <translation id="3727000368239390918">Logige sisse, et saada kõigis oma seadmetes juurdepääs oma vahelehtedele ja muule.</translation>
 <translation id="3731865955999508196">Stereoskoopiline</translation>
@@ -739,14 +739,14 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">viimased neli nädalat</translation>
 <translation id="393697183122708255">Lubatud häälotsing pole saadaval</translation>
-<translation id="3941718885865495207">Chrome Findsi lubamise alumine leht</translation>
+<translation id="981417190596659925">Saulium Findsi lubamise alumine leht</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, kinnitatud pilt-pildis vaheleht</translation>
 <translation id="3950820424414687140">Logige sisse</translation>
 <translation id="395377504920307820">Kasuta ilma kontota</translation>
 <translation id="3955353672249727801">Lehed lisati lugemisloendisse.</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> desinstalliti</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome laadib teie lehe, kui see on valmis}other{Chrome laadib teie lehed, kui need on valmis}}</translation>
-<translation id="3969142555815019568">Chrome ei saa teie paroole kontrollida</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium laadib teie lehe, kui see on valmis}other{Saulium laadib teie lehed, kui need on valmis}}</translation>
+<translation id="5566320338211875716">Saulium ei saa teie paroole kontrollida</translation>
 <translation id="3969863827134279083">Liiguta üles</translation>
 <translation id="397105322502079400">Arvutamine ...</translation>
 <translation id="3976396876660209797">Eemaldage see otsetee ja looge see uuesti</translation>
@@ -756,7 +756,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="3994236846568425219">Tume teema aktiveeritakse, kui teie seadme tume teema on sisse lülitatud.</translation>
 <translation id="399788104667917863">Kinnita tööriistaribale</translation>
 <translation id="4000212216660919741">Võrguühenduseta avaleht</translation>
-<translation id="4000670338830950598">Kohandage ja juhtige Google Chrome'i esiletõstetud üksuse abil</translation>
+<translation id="4729974017648501300">Kohandage ja juhtige Saulium'i esiletõstetud üksuse abil</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{Teie Google'i kontol on 1 ohustatud parooli}other{Teie Google'i kontol on # ohustatud parooli}}</translation>
 <translation id="4024768890073681126">Sinu brauserit haldab sinu vanem</translation>
 <translation id="4027569221211770437">Kaust <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="4092709865241032354">Selleks et aidata Google'i paroolihalduril teie sisselogimisteavet salvestada, lisage sellele saidile oma kasutajanimi</translation>
 <translation id="4095146165863963773">Kas kustutada rakenduse andmed?</translation>
 <translation id="4095483462103784441">Uue vahelehegrupi loomine</translation>
-<translation id="4098552968111329864">Chrome'is töötamise turvalisuse tagamiseks saab teie organisatsioon teatud teavet vaadata või hallata, kui olete Chrome'i sisse logitud.</translation>
+<translation id="6913500736815063403">Saulium'is töötamise turvalisuse tagamiseks saab teie organisatsioon teatud teavet vaadata või hallata, kui olete Saulium'i sisse logitud.</translation>
 <translation id="4105527135143631701">Google'i paroolihalduri värskendus on avatud</translation>
 <translation id="4107207375883769436">Teie organisatsioonil võib olla vaja näha ja hallata teie tööprofiilil olevaid sirvimisandmeid (nt sirvimisajalugu ja paroole).</translation>
 <translation id="4112868928070921050">Andke nõusolek Google Workspace'i ühendamiseks otsinguteenustega</translation>
@@ -791,28 +791,28 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="4137746084635924146">Seadme praegune keel</translation>
 <translation id="414128724510021958">Vaikimisi taotletakse arvutisaite</translation>
 <translation id="4150837143272125910">Värskendus on alla laaditud.</translation>
-<translation id="4150903149492129817">Vaadake Chrome'i uut ilmet – loodud mugavaks kasutamiseks</translation>
+<translation id="4251497198079730810">Vaadake Saulium'i uut ilmet – loodud mugavaks kasutamiseks</translation>
 <translation id="4162867837470729563">Jagamisvalikute loend on avatud täiskõrgusele.</translation>
 <translation id="4164642020717536140">Kiire ja turvaline veebisirvimine</translation>
 <translation id="4165077084524712774">Rohkem tööriistu</translation>
 <translation id="4169156312706405526">Drive’ist failide manustamine</translation>
 <translation id="4170577491341606575">Teie asjade toomine…</translation>
 <translation id="4172051516777682613">Kuva alati</translation>
-<translation id="4176838562184310003">Chrome ei sulgunud õigesti ja võib proovida teie kaotatud aknad ja vahelehed taastada. Mõned aknad võivad taastamisel olla minimeeritud.</translation>
+<translation id="7449842454840909643">Saulium ei sulgunud õigesti ja võib proovida teie kaotatud aknad ja vahelehed taastada. Mõned aknad võivad taastamisel olla minimeeritud.</translation>
 <translation id="4177222230309051052">Hankige kõik oma järjehoidjad</translation>
 <translation id="417865198503699526">Otsige seadet.</translation>
 <translation id="4180726336228139707">Ainult selles seadmes</translation>
 <translation id="4181841719683918333">Keeled</translation>
 <translation id="4188221736490993796">Sordi Y-st A-ni järgi</translation>
 <translation id="4188638484665452040">Gemini on vabastatud</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome peatas saidil märguannete saatmise rämpssisu või petliku sisu tõttu.}other{Chrome peatas saitidel märguannete saatmise rämpssisu või petliku sisu tõttu.}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium peatas saidil märguannete saatmise rämpssisu või petliku sisu tõttu.}other{Saulium peatas saitidel märguannete saatmise rämpssisu või petliku sisu tõttu.}}</translation>
 <translation id="4195643157523330669">Ava uuel vahelehel</translation>
 <translation id="4195814663415092787">Jätka sealt, kus pooleli jäin</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 vahekaart selles seadmes}other{# vahekaarti selles seadmes}}</translation>
 <translation id="4198268995694216131">Täiendavad saidid</translation>
 <translation id="4198423547019359126">Ükski allalaadimise asukoht ei ole saadaval</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Kasutasite sellel saidil</translation>
-<translation id="4214315110991671325">Kui lubate küpsised, võib Chrome neid kasutada eellaadimise jaoks.</translation>
+<translation id="4907783446290245936">Kui lubate küpsised, võib Saulium neid kasutada eellaadimise jaoks.</translation>
 <translation id="421517251707893998">Puudutage valikut Kinnita see otsetee.</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Kuulake seda lehte</translation>
@@ -820,7 +820,7 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="421881184879612737">Avalehte saate kohandada <ph name="BEGIN_LINK" />seadetes<ph name="END_LINK" />. Kui seda pole määratud, on vaikevalikuks uus vaheleht.</translation>
 <translation id="4225895483398857530">Tööriistariba otsetee</translation>
 <translation id="4242533952199664413">Ava seaded</translation>
-<translation id="424864128008805179">Kas logida Chrome'ist välja?</translation>
+<translation id="3890238469148065067">Kas logida Saulium'ist välja?</translation>
 <translation id="425582637250725228">Tehtud muudatusi ei pruugita salvestada.</translation>
 <translation id="4255841059940367080">Reaalajas ja AI-põhine kaitse ohtlike saitide, allalaadimiste ja laienduste eest, mis põhineb teie sirvimisandmetel, mis saadetakse Google'ile</translation>
 <translation id="4256782883801055595">Avatud lähtekoodi litsentsid</translation>
@@ -828,11 +828,11 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="4269820728363426813">Kopeeri lingi aadress</translation>
 <translation id="4277529130885813215">Kasuta teist seadet</translation>
 <translation id="427987768447457592">Uus vahelehegrupp</translation>
-<translation id="4282440837784183472">Teie organisatsioon <ph name="MANAGED_DOMAIN" /> haldab kontot, millele sisse logite, ja Chrome'i kasutamist. Teie administraator saab teatud funktsioone seadistada või piirata.</translation>
+<translation id="2352593856356348556">Teie organisatsioon <ph name="MANAGED_DOMAIN" /> haldab kontot, millele sisse logite, ja Saulium'i kasutamist. Teie administraator saab teatud funktsioone seadistada või piirata.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, pilt-pildis inkognito vaheleht</translation>
 <translation id="4285498937028063278">Vabasta</translation>
 <translation id="4285846616383034558">Küpsised, vahemälu ja muud saidiandmed</translation>
-<translation id="429016203314124112">Teie valitud otsingumootorit kasutatakse Chrome'is vaikimisi</translation>
+<translation id="4755454138011010995">Teie valitud otsingumootorit kasutatakse Saulium'is vaikimisi</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Androidi seadetes ekraaniluku sisselülitamine<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">teie telefon</translation>
 <translation id="4295640788982898778">Teie laiendused on salvestatud teie Google’i kontole, kuid kõik andmed, mille need on salvestanud ainult sellesse seadmesse, võidakse kustutada.</translation>
@@ -846,18 +846,18 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="4307992518367153382">Põhiteave</translation>
 <translation id="4311652497846705514">Kas soovite PDF-faili avada?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Võimalik rämpspost}other{Võimalik rämpspost (#)}}</translation>
-<translation id="4315292299997584267">Logige sisse sellele saidile ja Chrome’i, et teie paroolid ja muu sisu oleksid saadaval seadmest <ph name="DEVICE_TYPE" /></translation>
+<translation id="1612375471326509333">Logige sisse sellele saidile ja Saulium’i, et teie paroolid ja muu sisu oleksid saadaval seadmest <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Interneti-ühendus puudub</translation>
-<translation id="4326079409704643112">Chrome’i andmete kasutamiseks ja salvestamiseks oma Google’i kontol kinnitage, et see olete teie</translation>
+<translation id="209501953825840496">Saulium’i andmete kasutamiseks ja salvestamiseks oma Google’i kontol kinnitage, et see olete teie</translation>
 <translation id="4335835283689002019">Google'i ohutu sirvimine on väljas</translation>
-<translation id="4343250402091037179">Konkreetsel saidil või Chrome'i osas otsimiseks sisestage selle otsetee aadressiribale ja lisage oma eelistatud klaviatuuriotsetee.</translation>
+<translation id="949296631450212083">Konkreetsel saidil või Saulium'i osas otsimiseks sisestage selle otsetee aadressiribale ja lisage oma eelistatud klaviatuuriotsetee.</translation>
 <translation id="4351244548802238354">Sule dialoog</translation>
 <translation id="4352287748243729941">Kas kasutada teenusekasutaja <ph name="PROVIDER" /> parooli?</translation>
 <translation id="4355272626458588338">Saate enda jaoks olulisele lehele naasta, lisades järjehoidja</translation>
 <translation id="4356503491090073318">Kaardinumber*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Ava Google Lens</translation>
-<translation id="435863252455918214">Laiendusi saate hallata Chrome'i peamenüüs.</translation>
+<translation id="2516742182159387117">Laiendusi saate hallata Saulium'i peamenüüs.</translation>
 <translation id="4359809482106103048">Ohutuse ülevaade</translation>
 <translation id="4374192654218566997">\n\nSamuti saate need andmed sellest seadmest eemaldada.</translation>
 <translation id="4378154925671717803">Telefon</translation>
@@ -891,13 +891,13 @@ Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Paroo
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 järjehoidja}other{# järjehoidjat}}</translation>
 <translation id="4464892890754749268">Kustutage sirvimisajalugu ühe puudutusega</translation>
 <translation id="4478161224666880173">Võite sellel saidil kasutada oma teenuse <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> kontot. Jätkamiseks logige sisse aadressile <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">Chrome'i jaoks installitakse moodulit <ph name="MODULE" /> …</translation>
-<translation id="4487967297491345095">Kõik Chrome'i rakenduse andmed kustutatakse jäädavalt. See hõlmab kõiki faile, seadeid, kontosid, andmebaase jms.</translation>
+<translation id="2150157781291686719">Saulium'i jaoks installitakse moodulit <ph name="MODULE" /> …</translation>
+<translation id="4046160347500436573">Kõik Saulium'i rakenduse andmed kustutatakse jäädavalt. See hõlmab kõiki faile, seadeid, kontosid, andmebaase jms.</translation>
 <translation id="4494806687727322324">Administraator on paroolide salvestamise sisse lülitanud</translation>
 <translation id="4508528996305412043">Voo kaardimenüü on avatud</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# päev tagasi}other{# päeva tagasi}}</translation>
 <translation id="451872707440238414">Otsi järjehoidjatest</translation>
-<translation id="4521489764227272523">Valitud andmed eemaldati Chrome'ist ja teie sünkroonitud seadmetest.
+<translation id="6093538438581445583">Valitud andmed eemaldati Saulium'ist ja teie sünkroonitud seadmetest.
 
 Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> võib teie Google'i kontol olla muus vormis sirvimisajalugu, nt otsingud ja tegevused muudes Google'i teenustes.</translation>
 <translation id="4521637321901000942">Laienduste haldamine tööriistaribal</translation>
@@ -916,7 +916,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4585751637295612750">Avage uus vaheleht, et see oma küsimusele lisada.</translation>
 <translation id="4585793705637313973">Lehe muutmine</translation>
 <translation id="4587589328781138893">Saidid</translation>
-<translation id="4587590257937792551">Chrome’il on uus alumine tööriistariba, mis on loodud mugavust silmas pidades. <ph name="BEGIN_LINK" />Seadete<ph name="END_LINK" /> kaudu saate igal ajal tagasi vahetada.</translation>
+<translation id="69071458695016548">Saulium’il on uus alumine tööriistariba, mis on loodud mugavust silmas pidades. <ph name="BEGIN_LINK" />Seadete<ph name="END_LINK" /> kaudu saate igal ajal tagasi vahetada.</translation>
 <translation id="4592634244097223647">Küsige Google'ilt selle pildi kohta</translation>
 <translation id="4594952190837476234">Võrguühenduseta leht loodi <ph name="CREATION_TIME" /> ja see võib veebiversioonist erineda.</translation>
 <translation id="4595237294768457124">Avage uus vaheleht.</translation>
@@ -924,17 +924,17 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4595805675102978678">Google'i konto viga</translation>
 <translation id="4599585406846903742">Ühe lehe vaade</translation>
 <translation id="4601095002996233687">Põhjalikud kontrollid kahtlaste allalaadimiste korral.</translation>
-<translation id="4604434672720336227">Chrome'ist väljumine</translation>
-<translation id="4606559747793337066">Kui sait või rakendus palub lehel olevad lingid privaatselt eellaadida, krüpteerib Chrome need lehed ja laadib need Google'i serverite kaudu ilma küpsisefailideta. See peidab teie identiteedi eellaaditud saidi eest.</translation>
+<translation id="2890167969024365327">Saulium'ist väljumine</translation>
+<translation id="5650741794777883732">Kui sait või rakendus palub lehel olevad lingid privaatselt eellaadida, krüpteerib Saulium need lehed ja laadib need Google'i serverite kaudu ilma küpsisefailideta. See peidab teie identiteedi eellaaditud saidi eest.</translation>
 <translation id="4619615317237390068">Muudest seadmetest pärinevad vahelehed</translation>
-<translation id="4624065194742029982">Chrome'i inkognito režiim</translation>
+<translation id="3211942040275754922">Saulium'i inkognito režiim</translation>
 <translation id="4628972300801601502">360° stereoskoopiline</translation>
 <translation id="4634124774493850572">Kasuta parooli</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{Üks parool ja muud üksused on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Google'i kontole.}other{# parooli ja muud üksused on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Google'i kontole.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 parool on ohus}other{# parooli on ohus}}</translation>
 <translation id="4641919525231168205">Järgmisele lehele liikumine</translation>
 <translation id="4642472735733036929">Hinna jälgimine on peatatud</translation>
-<translation id="4643661539340338954">Chrome Findsi märguanded on sisse lülitatud.</translation>
+<translation id="3877376342004272504">Saulium Findsi märguanded on sisse lülitatud.</translation>
 <translation id="4649493483932335039">Hiljutiste vahelehtede vaatamine</translation>
 <translation id="465657074423018424">Google'i ohutu sirvimine kaitseb teid petlike veebisaitide eest. Kui selle välja lülitate, olge sirvimisel väga ettevaatlik (eriti siis, kui sisestate paroole).</translation>
 <translation id="4662373422909645029">Hüüdnimes ei tohi olla numbreid</translation>
@@ -943,7 +943,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4668347365065281350">Kõik saitide salvestatud andmed, sh küpsisefailid ja muud kohalikult salvestatud andmed</translation>
 <translation id="4673702426794876519">Inkognito aken</translation>
 <translation id="4675298276894277358">Seda saiti ei kuvata enam</translation>
-<translation id="4678082183394354975">Saitide tume teema on Chrome'is sisse lülitatud</translation>
+<translation id="275687751149194565">Saitide tume teema on Saulium'is sisse lülitatud</translation>
 <translation id="4685741273709472646">Valige ripploendist</translation>
 <translation id="468924408576231679">Kopeerige veebilehe <ph name="PAGE_TITLE" /> link. Allikas: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Otsingumootorid</translation>
@@ -961,7 +961,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4738836084190194332">Viimati sünkroonitud: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Rakenduse alusel filtreerimine</translation>
 <translation id="4741753828624614066">Saate aadressiribal täiustatud soovitusi</translation>
-<translation id="4742795653798179840">Chrome'i andmed on kustutatud</translation>
+<translation id="6426444390338591679">Saulium'i andmed on kustutatud</translation>
 <translation id="4742970037960872810">Eemalda esiletõstmine</translation>
 <translation id="4749960740855309258">Uue vahelehe avamine</translation>
 <translation id="4753600213727157212">Sisse logitud kasutajana <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Google'i konto viga. Avab seaded.</translation>
@@ -979,23 +979,23 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> on teie vaikeotsingumootor</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> soovib kasutada teie digitaalsest rahakotist pärinevat isiklikku teavet.</translation>
 <translation id="4787736314074622408">Kas soovite faili <ph name="ITEM_TITLE" /> kustutada?</translation>
-<translation id="4793679854893018356">Vaadake, kuidas Chrome teid kaitseb</translation>
+<translation id="4361997229083557274">Vaadake, kuidas Saulium teid kaitseb</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Kaardil olev nimi</translation>
-<translation id="4807700370495020449">Logige sisse sellele saidile ja Chrome’i, et teie salvestatud teave ja muu sisu oleksid saadaval kõigis seadmetes</translation>
+<translation id="17376709319856721">Logige sisse sellele saidile ja Saulium’i, et teie salvestatud teave ja muu sisu oleksid saadaval kõigis seadmetes</translation>
 <translation id="480990236307250886">Ava avaleht</translation>
 <translation id="4812684235631257312">Host</translation>
 <translation id="4816492930507672669">Sobita lehele</translation>
 <translation id="4819558594335204796">Avalehe avamine</translation>
 <translation id="4822710610088666676">Vahelehegrupp „<ph name="TAB_GROUP_TITLE" />“ on salvestatud ja suletud</translation>
-<translation id="4835385943915508971">Chrome'il pole soovitud allikale juurdepääsu.</translation>
+<translation id="3243541125059256103">Saulium'il pole soovitud allikale juurdepääsu.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> vahelehega vahelehegrupi (värv: <ph name="COLOR_NAME" />) taastamine uue taustal oleva vahelehegrupina.}other{<ph name="TAB_COUNT_MANY" /> vahelehega vahelehegrupi (värv: <ph name="COLOR_NAME" />) taastamine uue taustal oleva vahelehegrupina.}}</translation>
 <translation id="48431900345921167">Mõned teenused pole kasutaja <ph name="ACCOUNT_EMAIL" /> jaoks saadaval.</translation>
 <translation id="4849731766219625109">Kasutage oma <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> kontot</translation>
 <translation id="4850886885716139402">Kuva</translation>
 <translation id="4860895144060829044">Helista</translation>
 <translation id="4864369630010738180">Sisselogimine ...</translation>
-<translation id="4866368707455379617">Moodulit <ph name="MODULE" /> ei saa Chrome'i jaoks installida</translation>
+<translation id="349708750565215022">Moodulit <ph name="MODULE" /> ei saa Saulium'i jaoks installida</translation>
 <translation id="4875775213178255010">Sisu soovitused</translation>
 <translation id="4876880121961092787">Peida järjehoidjariba</translation>
 <translation id="4877678010818027629">Sisenemine inkognito režiimi</translation>
@@ -1004,7 +1004,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4880827082731008257">Otsi ajaloost</translation>
 <translation id="4881695831933465202">Ava</translation>
 <translation id="488187801263602086">Faili ümbernimetamine</translation>
-<translation id="4885273946141277891">Toetamata arv Chrome'i eksemplare.</translation>
+<translation id="2313511332211022876">Toetamata arv Saulium'i eksemplare.</translation>
 <translation id="4890973535105146893">Teie Google'i kontole ei ole paroole salvestatud</translation>
 <translation id="490375751687810070">Vertikaalne</translation>
 <translation id="4910889077668685004">Makserakendused</translation>
@@ -1020,10 +1020,10 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="4957722034734105353">Lisateave ...</translation>
 <translation id="4959115606310463263">Sisselogimise alumine leht on avatud poolel kõrgusel</translation>
 <translation id="4961107849584082341">Tõlkige leht mis tahes keelde</translation>
-<translation id="4964614743143953889">Chrome hoiatab teid ebaturvaliste saitide ja allalaadimiste eest</translation>
+<translation id="6253723753958371716">Saulium hoiatab teid ebaturvaliste saitide ja allalaadimiste eest</translation>
 <translation id="496607651705915226">Uute paroolide salvestamiseks ja kasutamiseks oma Google'i kontol värskendage Google Play teenuseid</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Proovige otsida midagi muud või avage Chrome'i täielik ajalugu, et rohkem tulemusi näha.</translation>
+<translation id="4205643224908410676">Proovige otsida midagi muud või avage Saulium'i täielik ajalugu, et rohkem tulemusi näha.</translation>
 <translation id="497421865427891073">Edasiminek</translation>
 <translation id="497983151715419057">Vaadake siin üle oma mitteaktiivsed vahelehed ja rühmad</translation>
 <translation id="498624032394115435">Igaüks, kellel on link, saab muuta kõiki vahelehti.</translation>
@@ -1052,7 +1052,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5065494736868031814">Tööriistaribal</translation>
 <translation id="5075939510584558547">Ilma krüpteerimata salvestamine</translation>
 <translation id="5078638979202084724">Lisab kõik vahelehed järjehoidjatesse</translation>
-<translation id="5085038751173179818">Logige sisse sellele saidile ja Chrome’i, et teie järjehoidjad ja muu sisu oleksid saadaval kõigis seadmetes</translation>
+<translation id="1982307680854019627">Logige sisse sellele saidile ja Saulium’i, et teie järjehoidjad ja muu sisu oleksid saadaval kõigis seadmetes</translation>
 <translation id="509429900233858213">Tekkis viga.</translation>
 <translation id="5096775069898886423">Teid hoiatatakse enne külastamist saitide eest, mis ei toeta turvalisi ühendusi</translation>
 <translation id="510275257476243843">Jäänud on 1 tund</translation>
@@ -1060,7 +1060,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5111326646107464148">Ava grupp uues aknas</translation>
 <translation id="5114895953710637392">Rakenduse alusel filtreerimise leht on suletud.</translation>
 <translation id="5115811374190515607">teenusesse <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Saate kasutada Chrome'i iga kord, kui puudutate linke sõnumites, dokumentides ja muudes rakendustes</translation>
+<translation id="3179544851539351400">Saate kasutada Saulium'i iga kord, kui puudutate linke sõnumites, dokumentides ja muudes rakendustes</translation>
 <translation id="5118713593561876160">Huvid</translation>
 <translation id="5122378528687922675">Kui vajad abi, küsi vanemalt (<ph name="PARENT_NAME_1" /> või <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Inkognito vaheleht</translation>
@@ -1084,11 +1084,11 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Faili allalaadimine …}other{# faili allalaadimine …}}</translation>
 <translation id="5210286577605176222">Eelmisele vahelehele liikumine</translation>
 <translation id="5210365745912300556">Sule vaheleht</translation>
-<translation id="5212800876504289412">Selle muudatuse lõpuleviimiseks taaskäivitage Chrome. Vahelehed avatakse taaskäivitamise korral automaatselt uuesti.</translation>
+<translation id="3807544684747294785">Selle muudatuse lõpuleviimiseks taaskäivitage Saulium. Vahelehed avatakse taaskäivitamise korral automaatselt uuesti.</translation>
 <translation id="5213114823401215820">Suletud grupi uuesti avamine</translation>
 <translation id="5215957675041756913">Andmete ja konto haldamine</translation>
 <translation id="5218324087477576825">Kaardinumber on nõutav</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, ja veel <ph name="SEPARATOR" /> – Chrome eemaldas need load, kuna te pole hiljuti külastanud</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, ja veel <ph name="SEPARATOR" /> – Saulium eemaldas need load, kuna te pole hiljuti külastanud</translation>
 <translation id="5222676887888702881">Logi välja</translation>
 <translation id="5226378907213531272">Edaspidi peate ekraani lukust avama iga kord, kui autot kasutate</translation>
 <translation id="5227554086496586518">Puudutage otsingutulemuste nägemiseks</translation>
@@ -1110,7 +1110,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5313967007315987356">Lisa sait</translation>
 <translation id="5316947901395241499">Administraator on paroolide salvestamise välja lülitanud</translation>
 <translation id="5317780077021120954">Salvesta</translation>
-<translation id="5319359161174645648">Google soovitab Chrome'i</translation>
+<translation id="1436825286684566886">Google soovitab Saulium'i</translation>
 <translation id="5323501626199324454">Hallake oma Google'i kontol</translation>
 <translation id="5326246328175179736">Selle kontoga ei saa sisse logida</translation>
 <translation id="5327248766486351172">Nimi</translation>
@@ -1123,7 +1123,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5375374982898812658">Kaotate kohe juurdepääsu vahelehegrupile „<ph name="GROUP_NAME" />“ ja see kustutatakse kõigist teie seadmetest</translation>
 <translation id="537865165090710757">Salvestamine ja jagamine</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> soovib kasutada teie digitaalsest rahakotist pärinevat isiklikku teavet. Jätkake ainult siis, kui saiti usaldate. Ohtlikud saidid võivad pettuse teel panna teid avaldama sellist teavet nagu teie juriidiline nimi või isikutunnistuse number.</translation>
-<translation id="5395376160638294582">Veenduge, et saaksite alati kasutada oma Google'i kontol Chrome'i andmeid</translation>
+<translation id="6761378009942668422">Veenduge, et saaksite alati kasutada oma Google'i kontol Saulium'i andmeid</translation>
 <translation id="5397794290049113714">Teie</translation>
 <translation id="539881862970320163">Soovitati tugevat parooli. Klaviatuur on peidetud.</translation>
 <translation id="5404274604891474619">PDF-i ei saa muuta.</translation>
@@ -1137,9 +1137,9 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, mitmikvalikuga pilt-pildis inkognito vaheleht</translation>
 <translation id="5436928407363358055">Pooleli jäänud kohast hõlpsalt jätkamiseks sünkroonige oma ajalugu ja vahelehed</translation>
 <translation id="5438292632479953702">Laadi uuesti alla</translation>
-<translation id="5439191312780166229">Hoiatab teid ohtlike saitide eest, isegi nende eest, millest Google varem ei teadnud, analüüsides standardse kaitsega võrreldes rohkem saitidelt pärinevaid andmeid. Soovi korral saate Chrome'i hoiatused vahele jätta.</translation>
+<translation id="7355498588363390639">Hoiatab teid ohtlike saitide eest, isegi nende eest, millest Google varem ei teadnud, analüüsides standardse kaitsega võrreldes rohkem saitidelt pärinevaid andmeid. Soovi korral saate Saulium'i hoiatused vahele jätta.</translation>
 <translation id="5441466871879044658">Tõlgi sellesse keelde</translation>
-<translation id="544285856361623600">Logige sisse sellele saidile ja Chrome’i, et teie järjehoidjad ja muu sisu oleksid saadaval seadmest <ph name="DEVICE_TYPE" /></translation>
+<translation id="6767072958664310335">Logige sisse sellele saidile ja Saulium’i, et teie järjehoidjad ja muu sisu oleksid saadaval seadmest <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Tagasi saidile</translation>
 <translation id="544776284582297024">Vahelehtede avamiseks ja eri lehtede samal ajal külastamiseks puudutage avatud vahelehtede nuppu</translation>
 <translation id="5456381639095306749">Laadi leht alla</translation>
@@ -1148,7 +1148,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5471273988133666918">Vahelehte <ph name="TAB_TITLE" /> ei saa teisaldada</translation>
 <translation id="5478718673237429220">Nõutav on juurdepääs inimliidesega seadmele</translation>
 <translation id="548278423535722844">Avage kaardirakenduses</translation>
-<translation id="5489222148748465285">Kas Chrome võib edasi otsida?</translation>
+<translation id="5219629603272169162">Kas Saulium võib edasi otsida?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, mitmikvalikuga pilt-pildis vaheleht</translation>
 <translation id="5494920125229734069">Valige kõik</translation>
 <translation id="549660026907543296">Liituge kasutajana <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5532536403031755365">Lisage täiustatud kaitse abil täiendav kaitsekiht veebiohtude eest.</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Ava järjehoidja}other{Ava kõik (#)}}</translation>
 <translation id="5548606607480005320">Ohutuskontroll</translation>
-<translation id="5554520618550346933">Kui kasutate parooli, hoiatab Chrome teid, kui see on veebis avalikustatud. Selle käigus on teie paroolid ja kasutajanimed krüpteeritud, et mitte keegi (sh Google) ei saaks neid lugeda.</translation>
+<translation id="1340977002088041519">Kui kasutate parooli, hoiatab Saulium teid, kui see on veebis avalikustatud. Selle käigus on teie paroolid ja kasutajanimed krüpteeritud, et mitte keegi (sh Google) ei saaks neid lugeda.</translation>
 <translation id="5555525474779371165">Valige oma Google'i ohutu sirvimise kaitse</translation>
 <translation id="5556459405103347317">Laadi uuesti</translation>
 <translation id="555671485580955310">Sünkrooni ajalugu ja vahelehti</translation>
@@ -1171,7 +1171,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="558563010977877295">Konkreetse lehe või mitme lehe avamine</translation>
 <translation id="5596627076506792578">Rohkem valikuid</translation>
 <translation id="5599455543593328020">Inkognito režiim</translation>
-<translation id="5601180634394228718">Kui soovite näha veel seadeid, mis kasutavad andmeid, et parandada teie Chrome'i kasutuskogemust, avage <ph name="BEGIN_LINK" />Google'i teenused<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Kui soovite näha veel seadeid, mis kasutavad andmeid, et parandada teie Saulium'i kasutuskogemust, avage <ph name="BEGIN_LINK" />Google'i teenused<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Pääsege oma vahelehtedele ja muule juurde kõigis oma seadmetes.</translation>
 <translation id="5611398002774823980">Salvesta kontole</translation>
 <translation id="5614625640221885312">Logige sisse, et saada kõigis oma seadmetes juurdepääs oma järjehoidjatele, paroolidele ja muule</translation>
@@ -1189,11 +1189,11 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5657871969392618475">Teie teave on profiililukuga kaitstud</translation>
 <translation id="5659593005791499971">E-post</translation>
 <translation id="5665379678064389456">Looge sündmus rakenduses <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome ei saa värskendusi otsida</translation>
+<translation id="7349259176397904050">Saulium ei saa värskendusi otsida</translation>
 <translation id="5683916195767086779">Vahelehegrupp</translation>
 <translation id="5686790454216892815">Faili nimi on liiga pikk</translation>
 <translation id="569536719314091526">Tõlkige leht mis tahes keelde nupuga Rohkem valikuid</translation>
-<translation id="5696597120588531049">Chrome aitab teid kaitsta andmetega seotud rikkumiste, ebaturvaliste veebisaitide ja muu eest</translation>
+<translation id="176371591093887223">Saulium aitab teid kaitsta andmetega seotud rikkumiste, ebaturvaliste veebisaitide ja muu eest</translation>
 <translation id="5698878456427040674">Kontrollige, kas valitud kontot toetatakse.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> soovib luua ühendust jadapordiga</translation>
 <translation id="5715150588940290235">Kas kustutada salvestatud turvakoodid?</translation>
@@ -1203,7 +1203,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, kinnitatud kuuldav inkognito vaheleht</translation>
 <translation id="5744751019568455640">Siin on hääled, mida saate oma veebilehtede ettelugemiseks valida. Kui teile meeldib see hääl ja soovite, et jätkaksin selle kasutamist, puudutage lihtsalt hääle nime.</translation>
 <translation id="574845902699630049">Jagamine kasutajana <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome vajab failide allalaadimiseks juurdepääsu salvestusruumile.</translation>
+<translation id="5516762972322060389">Saulium vajab failide allalaadimiseks juurdepääsu salvestusruumile.</translation>
 <translation id="5749237766298580851">Väljas <ph name="SEPARATOR" /> Ei soovitata</translation>
 <translation id="5752232708629533680">Jagatakse vaid GIF-i</translation>
 <translation id="5753570386948603678">Kustuta ajaloost</translation>
@@ -1220,14 +1220,14 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, mitmikvalikuga kinnitatud vaigistatud vaheleht</translation>
 <translation id="5814872768903482128">180° stereoskoopiline</translation>
 <translation id="5823093032261493462">Kas soovite faili „<ph name="FILE_NAME" />“ domeenist <ph name="DOWNLOAD_DOMAIN" /> ikkagi alla laadida?</translation>
-<translation id="5825135637446025843">Pärast Chrome'i taaskäivitamist kasutatakse teie uuelt pakkujalt salvestatud teavet paroolide, pääsuvõtmete, aadresside, makseviiside ja muu teabe automaatseks täitmiseks.</translation>
-<translation id="5828921839638612740">Andmeid saab kustutada Chrome’i seadetes.</translation>
+<translation id="2684861219082630720">Pärast Saulium'i taaskäivitamist kasutatakse teie uuelt pakkujalt salvestatud teavet paroolide, pääsuvõtmete, aadresside, makseviiside ja muu teabe automaatseks täitmiseks.</translation>
+<translation id="5974905441311757368">Andmeid saab kustutada Saulium’i seadetes.</translation>
 <translation id="5829586821381540080">Salvestatud loendisse <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Tundmatu</translation>
 <translation id="5833984609253377421">Jaga linki</translation>
-<translation id="5839058148541733625">Chrome'i dinosaurusemäng</translation>
+<translation id="2805507839079413779">Saulium'i dinosaurusemäng</translation>
 <translation id="5841444063256914865">Kas soovite faili „<ph name="FILE_NAME" />“ ikkagi alla laadida?</translation>
-<translation id="5847265694842662173">Chrome peatas eeskirju rikkuvatel ja külastamata saitidel märguannete saatmise.</translation>
+<translation id="109990952539708498">Saulium peatas eeskirju rikkuvatel ja külastamata saitidel märguannete saatmise.</translation>
 <translation id="5848257610304005265">Kas avada PDF rakendusega <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Kas lõpetada jagamine?</translation>
 <translation id="5853623416121554550">peatatud</translation>
@@ -1243,7 +1243,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5869522115854928033">Salvestatud paroolid</translation>
 <translation id="5870416898561279542">Duplikaatvahelehed ja -rühmad, mida pole <ph name="DAYS_INACTIVE" /> päeva kasutatud, teisaldatakse siia<ph name="AUTODELETE_SECTION" />. Seda saab alati muuta jaotises <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Logige sisse, et pääseda oma andmetele juurde kõigis seadmetes ja isikupärastada oma kasutuskogemust.</translation>
-<translation id="5885378508678660271">Märguanded <ph name="SEPARATOR" /> Chrome eemaldas need load, kuna see sait on ohtlik</translation>
+<translation id="4860452818227679909">Märguanded <ph name="SEPARATOR" /> Saulium eemaldas need load, kuna see sait on ohtlik</translation>
 <translation id="5895138241574237353">Taaskäivitamine</translation>
 <translation id="5896944002928653773">Ettevõttesignaalide välistuse alumine leht on suletud.</translation>
 <translation id="5899667542927581604">Pääsuvõtmete puudumise leht suleti</translation>
@@ -1253,23 +1253,23 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="5942872142862698679">Otsimiseks kasutatakse Google'it</translation>
 <translation id="5945035219773565305">Praegune soovitus: <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Kuvatud on aktiivne leht</translation>
-<translation id="5956665950594638604">Chrome'i abikeskuse avamine uuel vahelehel</translation>
+<translation id="6363329343073423079">Saulium'i abikeskuse avamine uuel vahelehel</translation>
 <translation id="59577092665511740">Valige konto.</translation>
 <translation id="5958275228015807058">Leidke oma failid ja lehed jaotisest Allalaadimised</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome peatas saidil, mida te pole hiljuti külastanud, märguannete saatmise.}other{Chrome peatas saitidel, mida te pole hiljuti külastanud, märguannete saatmise.}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium peatas saidil, mida te pole hiljuti külastanud, märguannete saatmise.}other{Saulium peatas saitidel, mida te pole hiljuti külastanud, märguannete saatmise.}}</translation>
 <translation id="5964869237734432770">Piltide kirjelduste peatam.</translation>
 <translation id="5972844218283131174">Tühista kõik valikud</translation>
 <translation id="5975083100439434680">Suumib välja</translation>
 <translation id="5977976211062815271">Selles seadmes</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 leht teie lugemisloendis}other{# lehte teie lugemisloendis}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> – Chrome eemaldas need load, kuna te pole hiljuti külastanud</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> – Saulium eemaldas need load, kuna te pole hiljuti külastanud</translation>
 <translation id="5995726099713306770">Kas soovite lehe uuesti alla laadida?</translation>
 <translation id="6000066717592683814">Säilita Google</translation>
 <translation id="6000860861660592745">Valik salvestati</translation>
 <translation id="6002122790816966947">Teie seadmed</translation>
 <translation id="6011308810877101166">Otsingusoovituste täiustamine</translation>
 <translation id="6013305291643746595">Sortimine vanemate järgi</translation>
-<translation id="6022659036123304283">Isikupärastage Chrome'i</translation>
+<translation id="8623392974973589389">Isikupärastage Saulium'i</translation>
 <translation id="6023820583797130428">Tagasi liikumiseks avage menüü.</translation>
 <translation id="6026538407078977628">Laienda täisekraanile</translation>
 <translation id="6027619584715411062">Logige sisse, et hankida järjehoidjad, paroolid ja muudki kõigisse oma seadmetesse.</translation>
@@ -1292,7 +1292,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="6095578583683628124">Kui Google on ka teie vaikeotsingumootor, näete paremaid, konteksti suhtes asjakohaseid soovitusi</translation>
 <translation id="6104768972315313991">Genereeritud QR-kood</translation>
 <translation id="610630277578876674">Avage kiiresti sõnumites olevad lingid ja tehke palju muudki</translation>
-<translation id="6110067234345111822">Teie piirkonna seaduste põhjal peate ise valima Chrome'i jaoks otsingumootori</translation>
+<translation id="5120953065330740049">Teie piirkonna seaduste põhjal peate ise valima Saulium'i jaoks otsingumootori</translation>
 <translation id="6112702117600201073">Lehe värskendamine</translation>
 <translation id="612221930823678863">URL, kus päringu kohal on <ph name="QUERY" /></translation>
 <translation id="6122831415929794347">Kas lülitada Google'i ohutu sirvimine välja?</translation>
@@ -1301,7 +1301,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Rohkem üksikasju<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Avage vahelehegrupp <ph name="TITLE_OF_GROUP" /> värviga <ph name="COLOR_NAME" />, saitidega <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Minimeeri vaheleht</translation>
-<translation id="6132075343662013154">Chrome pakub võimalust parool salvestada</translation>
+<translation id="1626843333316568416">Saulium pakub võimalust parool salvestada</translation>
 <translation id="6134168885321518274">Leiuriba avamine</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> vaheleht}other{<ph name="TAB_COUNT_MANY" /> vahelehte}}</translation>
 <translation id="6137022273846704445">Rakenduse <ph name="APP_NAME" /> keel</translation>
@@ -1311,10 +1311,10 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="6142183503755612900">Saate oma vaikevalikut seadetes alati muuta</translation>
 <translation id="6146563240635539929">Videod</translation>
 <translation id="6150320133806434356">Järjehoidja salvestatud</translation>
-<translation id="6150706324143004339">Chrome’i andmete kasutamiseks ja salvestamiseks oma Google’i kontole värskendage Chrome'i</translation>
+<translation id="4855788823772468170">Saulium’i andmete kasutamiseks ja salvestamiseks oma Google’i kontole värskendage Saulium'i</translation>
 <translation id="6154478581116148741">Seadmes olevate paroolide eksportimiseks lülitage seadetes ekraanilukk sisse.</translation>
 <translation id="6156323911414505561">Kuva järjehoidjariba</translation>
-<translation id="6162892189396105610">Eellaadib lehed, mida Chrome'i arvates tõenäoliselt külastate.</translation>
+<translation id="2516156040517901929">Eellaadib lehed, mida Saulium'i arvates tõenäoliselt külastate.</translation>
 <translation id="6165508094623778733">Lisateave</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, vaigistatud inkognito vaheleht</translation>
 <translation id="6186394685773237175">Ohustatud paroole ei leitud</translation>
@@ -1322,7 +1322,7 @@ Veebisaidil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> 
 <translation id="6193448654517602979">Valige vahelehed</translation>
 <translation id="6196315980958524839">Paroolid salvestatakse Google'i paroolihaldurisse selles seadmes</translation>
 <translation id="6200780647297916498">Vahelehtede asukoht</translation>
-<translation id="6204781143409202534">Chrome tuvastas võimaliku rämpsposti domeenilt <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">Saulium tuvastas võimaliku rämpsposti domeenilt <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">Selle lehe eelvaade</translation>
 <translation id="6212567362666004597">Lisa vaheleht gruppi</translation>
 <translation id="6225572914528673855">Aadressiriba</translation>
@@ -1336,14 +1336,14 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6248988683584659830">Otsige seadetest</translation>
 <translation id="6250046936554288508">AI-režiimi otsetee</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, mitmikvalikuga kinnitatud inkognito vaheleht</translation>
-<translation id="6251449557817521191">Vaadake oma Chrome'i ajalugu siin</translation>
+<translation id="8561764020486381260">Vaadake oma Saulium'i ajalugu siin</translation>
 <translation id="6254139308321626268">Vaatate PDF-faili</translation>
-<translation id="6255809143828972562">Chrome'i tööriistadega saate ohutult sirvida ja kõik kontrolli all hoida</translation>
+<translation id="3537905220858273287">Saulium'i tööriistadega saate ohutult sirvida ja kõik kontrolli all hoida</translation>
 <translation id="6259107733340311168">Ettevõttesignaalide välistuse alumine leht on avatud täiskõrgusel.</translation>
 <translation id="6260260490042862943">Saidi juhtelemendid</translation>
 <translation id="6264376385120300461">Laadi ikkagi alla</translation>
 <translation id="6264485186158353794">Tagasi turvalisusse</translation>
-<translation id="6267106249090587268">Märguanded <ph name="SEPARATOR" /> Chrome eemaldas need load rämpssisu või petliku sisu tõttu.</translation>
+<translation id="930818947792799180">Märguanded <ph name="SEPARATOR" /> Saulium eemaldas need load rämpssisu või petliku sisu tõttu.</translation>
 <translation id="6276708887952587684">Lehe allika kuvamine</translation>
 <translation id="62768169905160414">Kopeeri videokaader</translation>
 <translation id="6277522088822131679">Lehe printimisel ilmnes probleem. Proovige uuesti.</translation>
@@ -1358,8 +1358,8 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6312687380483398334">Veebirakendused (vaiksed)</translation>
 <translation id="6315386555979018699">Kustuta ja jätka</translation>
 <translation id="6316139424528454185">Seda Androidi versiooni ei toetata</translation>
-<translation id="631839948975905034">Chrome'ist lahkumisel inkognito akende lukustamine</translation>
-<translation id="6321592572353357376">Laiendus „<ph name="EXTENSION_NAME" />“ soovib, et logiksite Chrome'i sisse</translation>
+<translation id="973708912797555210">Saulium'ist lahkumisel inkognito akende lukustamine</translation>
+<translation id="1179270135493444370">Laiendus „<ph name="EXTENSION_NAME" />“ soovib, et logiksite Saulium'i sisse</translation>
 <translation id="6324916366299863871">Otsetee muutmine</translation>
 <translation id="632496644859442877">Videovormingu valimine</translation>
 <translation id="6324977638108296054">Esiletõstu linki ei õnnestu luua</translation>
@@ -1378,14 +1378,14 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6350745006329795504">Seadmete haldamine</translation>
 <translation id="6356893102071098867">Kontrollige, kas valisite õige konto</translation>
 <translation id="6364438453358674297">Kas eemaldada soovitus ajaloost?</translation>
-<translation id="6380100320871303656">Lehed, mida Chrome'i arvates tõenäoliselt külastate, eellaaditakse sagedamini. See seade võib suurendada andmemahu kasutust.</translation>
+<translation id="7452374221124093694">Lehed, mida Saulium'i arvates tõenäoliselt külastate, eellaaditakse sagedamini. See seade võib suurendada andmemahu kasutust.</translation>
 <translation id="6382848304055775421">Eksportimine</translation>
 <translation id="6388152137132427505">Valige alati hoolega, kellega linke jagate. Lingid aeguvad 48 tunni pärast.</translation>
 <translation id="6389513857577090038">Kas lubada laiendus „<ph name="EXTENSION_NAME" />“?</translation>
 <translation id="6394791151443660613">Otsing: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Võrguühendus taastus</translation>
 <translation id="6399363707848566877">Nüüd saate hõlpsasti gruppidele vahelehti lisada siin</translation>
-<translation id="6401458660421980302">Selle vahelehe saatmiseks teise seadmesse logige selles Chrome'i sisse</translation>
+<translation id="1539497514056598544">Selle vahelehe saatmiseks teise seadmesse logige selles Saulium'i sisse</translation>
 <translation id="6404511346730675251">Muuda järjehoidjat</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, valitud kinnitatud jagav inkognito vaheleht</translation>
 <translation id="6410883413783534063">Avage vahelehti, et samal ajal eri lehti külastada</translation>
@@ -1405,25 +1405,25 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6452534462676960500">Uus toiming</translation>
 <translation id="6459045781120991510">Küsitlused</translation>
 <translation id="6461962085415701688">Faili ei saa avada</translation>
-<translation id="6464977750820128603">Näete saite, mida Chrome'is külastate, ja saate nendele taimereid määrata.\n\nGoogle saab teavet saitide kohta, millele taimereid määrate, ja näeb, kui kaua neid külastate. Selle teabe abil muudetakse teenus Digitaalne heaolu paremaks.</translation>
+<translation id="5729801417725557902">Näete saite, mida Saulium'is külastate, ja saate nendele taimereid määrata.\n\nGoogle saab teavet saitide kohta, millele taimereid määrate, ja näeb, kui kaua neid külastate. Selle teabe abil muudetakse teenus Digitaalne heaolu paremaks.</translation>
 <translation id="6468703991511753953">Aadressiriba hetkel all</translation>
 <translation id="6469702164109431067">Paroolid ja pääsuvõtmed</translation>
-<translation id="6470181189905173055">Lehed, mille Chrome'is rakenduse <ph name="APP_LABEL" /> kasutamise ajal avasite, kuvatakse siin.</translation>
+<translation id="6700629635567115783">Lehed, mille Saulium'is rakenduse <ph name="APP_LABEL" /> kasutamise ajal avasite, kuvatakse siin.</translation>
 <translation id="6473086018775716761">Jagamisvalikute loend on avatud poolele kõrgusele.</translation>
 <translation id="6475951671322991020">Laadi video alla</translation>
 <translation id="6477928892249167417">Näib, et need saidid on teile olulised:</translation>
 <translation id="6479881432656947268">Külastage Chrome'i veebipoodi</translation>
-<translation id="6481963882741794338">Linkige Chrome ja teised Google’i teenused isikupärastamiseks ja muudel eesmärkidel</translation>
+<translation id="8287143477075060643">Linkige Saulium ja teised Google’i teenused isikupärastamiseks ja muudel eesmärkidel</translation>
 <translation id="6482749332252372425">Faili <ph name="FILE_NAME" /> allalaadimine ebaõnnestus, kuna salvestusruumi on liiga vähe.</translation>
 <translation id="6486420406192123355">See PDF-fail pärineb ebaturvalist ühendust kasutavalt saidilt</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Fail laaditi alla}other{Lõpetati # allalaadimist}}</translation>
-<translation id="6508722015517270189">Taaskäivitage Chrome</translation>
+<translation id="3065567946094514937">Taaskäivitage Saulium</translation>
 <translation id="6513924416597632811">Kopeerige link otsingutulemuste lehele: <ph name="SEARCH_QUERY" />. Allikas: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Kinnita</translation>
 <translation id="6521218807522232085">Looge, salvestage ja hallake oma paroole, et saaksite hõlpsalt sisse logida.</translation>
 <translation id="6527303717912515753">Jaga</translation>
-<translation id="652948702951888897">Chrome'i ajalugu</translation>
-<translation id="6532866250404780454">Chrome'is külastatud saite ei kuvata. Kõik saitide taimerid kustutatakse.</translation>
+<translation id="3789228796548743042">Saulium'i ajalugu</translation>
+<translation id="7971690860429184092">Saulium'is külastatud saite ei kuvata. Kõik saitide taimerid kustutatakse.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Kontrolliti 1 tund tagasi}other{Kontrolliti # tundi tagasi}}</translation>
 <translation id="6545017243486555795">Kustuta kõik andmed</translation>
 <translation id="6546511553472444032">Fail võib olla kahjulik</translation>
@@ -1437,7 +1437,7 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6565959834589222080">WiFi-t kasutatakse siis, kui see on saadaval</translation>
 <translation id="657177046675873214">Järjehoidjate nägemiseks kõigis oma seadmetes lülitage seadetes sisse valik „Järjehoidjad“</translation>
 <translation id="6573096386450695060">Luba alati</translation>
-<translation id="657480975869429144">Saadaval on Chrome'i uus versioon.</translation>
+<translation id="5051452938162587437">Saadaval on Saulium'i uus versioon.</translation>
 <translation id="658099107946526506">Kaitske oma privaatset sirvimist PIN-koodiga, et vältida soovimatut juurdepääsu</translation>
 <translation id="65829135876155327">Ajavahemik</translation>
 <translation id="6583199322650523874">Praeguse lehe lisamine järjehoidjatesse</translation>
@@ -1448,11 +1448,11 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6595046016124923392">Pildid saadetakse kirjelduste täiendamiseks Google'ile.</translation>
 <translation id="6602173570135186741">Automaattäide ja paroolid</translation>
 <translation id="661266467055912436">Täiendab turvalisust teie ja kõigi teiste veebikasutajate jaoks.</translation>
-<translation id="6621391692573306628">Selle vahelehe saatmiseks teise seadmesse logige mõlemas seadmes Chrome'i sisse</translation>
+<translation id="2903869412494976420">Selle vahelehe saatmiseks teise seadmesse logige mõlemas seadmes Saulium'i sisse</translation>
 <translation id="6627583120233659107">Muuda kausta</translation>
 <translation id="6633067410344541938">Ava inkognito seanss</translation>
 <translation id="6636623428211296678">Avastage allpool rohkem seadeid või lõpetage kohe</translation>
-<translation id="6637100877383020115">Rakenduse täiustamiseks saadab Chrome Google'ile kasutus- ja krahhiandmeid. <ph name="BEGIN_UMA_LINK" />Haldamine<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Rakenduse täiustamiseks saadab Saulium Google'ile kasutus- ja krahhiandmeid. <ph name="BEGIN_UMA_LINK" />Haldamine<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Teie olulised asjad otse alumisel tööriistaribal. <ph name="BEGIN_LINK" />Seadete<ph name="END_LINK" /> kaudu saate igal ajal tagasi vahetada.</translation>
 <translation id="6642299196749785472">Vahelehtede manustamine</translation>
 <translation id="6647441008198474441">Teie külastatavad URL-id saadetakse Google'ile, et prognoosida, milliseid saite võiksite järgmisena külastada</translation>
@@ -1464,9 +1464,9 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6671495933530132209">Kopeeri kujutis</translation>
 <translation id="6672697278890207089">Parooli sisestamine</translation>
 <translation id="6675622031235530028">Väljumiseks hoidke all klahve Ctrl + Q.</translation>
-<translation id="6676927815633975364">Logige sellele saidile ja Chrome'i sisse</translation>
+<translation id="7908820377662223933">Logige sellele saidile ja Saulium'i sisse</translation>
 <translation id="6684262542644248484">Logige veebisaidile sisse</translation>
-<translation id="6684809838922667136">Chrome'i täiustamine</translation>
+<translation id="5335611154589089880">Saulium'i täiustamine</translation>
 <translation id="6689436252814043643">Lugemisrežiim pole saadaval</translation>
 <translation id="669971068476817798">Puudutage nuppu Salvesta.</translation>
 <translation id="6700279777779583398">Valikud on salvestatud</translation>
@@ -1487,18 +1487,18 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Jagatud vahelehegrupp <ph name="GROUP_TITLE" /> uue tegevusega</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> inkognito ja veel <ph name="TAB_COUNT_ONE" /> vaheleht suletakse}other{<ph name="INCOGNITO_TAB_COUNT" /> inkognito ja veel <ph name="TAB_COUNT_MANY" /> vahelehte suletakse}}</translation>
-<translation id="6785476624617658922">Chrome'i ja Chrome OS-i lisateenusetingimused</translation>
+<translation id="6207508155586751571">Saulium'i ja Chrome OS-i lisateenusetingimused</translation>
 <translation id="6786747875388722282">Laiendused</translation>
 <translation id="6787600234697426339"><ph name="MAX_INSTANCE_COUNT" /> akna limiit on täis</translation>
 <translation id="6795633245022906657">Uue vahelehe kiire avamine. Selle otsetee muutmiseks avage menüü Seaded.</translation>
-<translation id="679588508577699489">Muutke Chrome oma vaikebrauseriks</translation>
+<translation id="5834601064362953941">Muutke Saulium oma vaikebrauseriks</translation>
 <translation id="679845623837196966">Kuva lugemisloend</translation>
 <translation id="679956319013005046">Automaattäite jaoks eelistatud teenuse määramiseks lisage kõigepealt teenus <ph name="BEGIN_LINK" />Androidi seadetes<ph name="END_LINK" />.</translation>
 <translation id="6802555630140434547">Aken suletakse</translation>
 <translation id="6809470175540814047">Avamine inkognito aknas</translation>
 <translation id="6811034713472274749">Leht on vaatamiseks valmis</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Pildid, loendis on 1 pilt}other{Pildid, loendis on # pilti}}</translation>
-<translation id="6813446258015311409">Chrome'i sisselogimine, avatud.</translation>
+<translation id="8620561016368075116">Saulium'i sisselogimine, avatud.</translation>
 <translation id="6815692190508268848">Teie välimuse eelistused on rakendatud.</translation>
 <translation id="6817747507826986771">Jagage kiirelt seda lehte. Selle otsetee muutmiseks puudutage pikalt.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6828070228333235514">Peata hinna jälgimine</translation>
 <translation id="6830728435402077660">Pole turvaline</translation>
 <translation id="6831043979455480757">Tõlgi</translation>
-<translation id="6835182496791325827">Saate märguande, kui Chrome leiab teie otsingute jaoks parimad tulemused ajal, mil te pole arvuti juures.</translation>
+<translation id="5289452510537987381">Saate märguande, kui Saulium leiab teie otsingute jaoks parimad tulemused ajal, mil te pole arvuti juures.</translation>
 <translation id="6846298663435243399">Laadimine…</translation>
 <translation id="6850830437481525139">Suleti <ph name="TAB_COUNT" /> vahelehte</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{Leiti 1 tulemus}other{Leiti # tulemust}}</translation>
@@ -1528,9 +1528,9 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{Üks üksus on salvestatud ainult sellesse seadmesse. Selle kasutamiseks muudes seadmetes salvestage see oma Google’i kontole.}other{# üksust on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Google'i kontole.}}</translation>
 <translation id="688398477366397178">Andke veebisaitidele teada, milliseid keeli te räägite. Võimaluse korral kuvatakse sisu nendes keeltes.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 parool}other{# parooli}}</translation>
-<translation id="6892009074348518725">Selle laienduse kasutamiseks logige Chrome'i sisse. Samuti saate Google'i kontol kasutada ja salvestada paroole ning muud.</translation>
+<translation id="3693294161386575803">Selle laienduse kasutamiseks logige Saulium'i sisse. Samuti saate Google'i kontol kasutada ja salvestada paroole ning muud.</translation>
 <translation id="6896758677409633944">Kopeeri</translation>
-<translation id="6898797562238201317">Kasuta kõigi Chrome'i andmete krüpteerimiseks Google'i kontol minu parooli</translation>
+<translation id="8212614202521783686">Kasuta kõigi Saulium'i andmete krüpteerimiseks Google'i kontol minu parooli</translation>
 <translation id="6900532703269623216">Parem kaitse</translation>
 <translation id="6900654715912436255">Kas soovite selle otsingumootori kindlasti kustutada?</translation>
 <translation id="6906448540340261898">Veenduge, et saaksite alati kasutada oma Google'i kontol paroole</translation>
@@ -1540,7 +1540,7 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="6916590542764765824">Laienduste haldamine</translation>
 <translation id="6918398787259831832">Kui probleem jääb korduma, <ph name="BEGIN_LINK" />saate lisateavet<ph name="END_LINK" /> teenusest <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Loo selle lehe jaoks QR-kood</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> – Chrome eemaldas need load, kuna te pole hiljuti külastanud</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> – Saulium eemaldas need load, kuna te pole hiljuti külastanud</translation>
 <translation id="6923291640965724312">Kaasahaarav vorming</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 vaheleht}other{<ph name="NUMBER_OF_TABS" /> vahelehte}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, valitud kinnitatud kuuldav vaheleht</translation>
@@ -1570,27 +1570,27 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="7017219178341817193">Lisa uus leht</translation>
 <translation id="7022756207310403729">Avamine brauseris</translation>
 <translation id="7029809446516969842">Paroolid</translation>
-<translation id="7037994709569287156">Määra Chrome vaikebrauseriks</translation>
+<translation id="3422288566843222052">Määra Saulium vaikebrauseriks</translation>
 <translation id="7053256416619638731">Selles seadmes paroolide tugevdamine</translation>
 <translation id="7053983685419859001">Blokeeri</translation>
 <translation id="7054588988317389591">Kas saada piltide kirjeldusi?</translation>
-<translation id="7057969023583258980">Ava Chrome'i täielik ajalugu</translation>
+<translation id="3541420785289580864">Ava Saulium'i täielik ajalugu</translation>
 <translation id="7063106218165698546">Kohandage vahelehegruppi ja tehke valik Valmis.</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, mitmikvalikuga kinnitatud pilt-pildis inkognito vaheleht</translation>
 <translation id="7076293881109082629">Sisselogimine</translation>
 <translation id="7077143737582773186">SD-kaart</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, valitud kinnitatud vaigistatud vaheleht</translation>
 <translation id="7084115944294706056">Aadressiriba asukoha valimine</translation>
-<translation id="7085332316435785646">Valige, kas Google'i teenustes rohkem isikupärastatud kasutuskogemuse saamiseks kaasata Chrome'i ajalugu</translation>
+<translation id="2178734961207484838">Valige, kas Google'i teenustes rohkem isikupärastatud kasutuskogemuse saamiseks kaasata Saulium'i ajalugu</translation>
 <translation id="7087066066828635014">Nõuandemärguanded on sisse lülitatud.</translation>
-<translation id="7088681679121566888">Chrome on ajakohane</translation>
+<translation id="6767493372692772416">Saulium on ajakohane</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, mitmikvalikuga vaigistatud inkognito vaheleht</translation>
 <translation id="7106762743910369165">Teie brauserit haldab teie organisatsioon</translation>
 <translation id="7111822978084196600">Määrake aknale nimi</translation>
 <translation id="7115358764509798967">Süsteemi vaikeseade</translation>
 <translation id="7117485132243600300">Hallake jälgitavat sisu, soovitatud teemasid ja otsinguid</translation>
 <translation id="7119984597597798764">Sule <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Logige Chrome'i sisse</translation>
+<translation id="6306557362087889717">Logige Saulium'i sisse</translation>
 <translation id="7130633106249192408">Sirvimisandmete sellest seadmest kustutamine</translation>
 <translation id="7134511521562699550">Aadressiribal</translation>
 <translation id="7136694880210472378">Muuda vaikevalikuks</translation>
@@ -1601,11 +1601,11 @@ Näiteks võivad mõned veebisaidid taotlusele reageerida nii, et näitavad teil
 <translation id="7146622961999026732">Näib, et need saidid ja rakendused on teile olulised:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Lisateavet saate<ph name="END_LINK" /> teenusest <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Viimased 24 tundi</translation>
-<translation id="71503698506017927">Parooliga krüpteerimine ei hõlma Google Pay makseviise ja aadresse.
+<translation id="2999636481439581834">Parooliga krüpteerimine ei hõlma Google Pay makseviise ja aadresse.
 
-Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i andmed<ph name="END_LINK" />.</translation>
+Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Saulium'i andmed<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Salvesta pilt nimega…</translation>
-<translation id="7165972437814027679">Lisateave selle kohta, miks Chrome blokeerib mõned failid</translation>
+<translation id="8845641033098544358">Lisateave selle kohta, miks Saulium blokeerib mõned failid</translation>
 <translation id="7168323970702333693">Sisse logitud kasutajana <ph name="USER_NAME" />. Avab seaded.</translation>
 <translation id="7170930892977483182">Kõik teie seadmesse ja Google Walletisse salvestatud turvakoodid kustutatakse.</translation>
 <translation id="7173114856073700355">Ava seaded</translation>
@@ -1628,7 +1628,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7198747540865146057">Vaikeotsingumootori valimine</translation>
 <translation id="7203150201908454328">Laiendatud</translation>
 <translation id="7207760545532569765"><ph name="TAB_COUNT" /> vahelehe taastamine uute taustal olevate vahelehtedena.</translation>
-<translation id="7217781228893594884">Chrome'ist lahkumisel lukustatakse inkognito vahelehed</translation>
+<translation id="3945471310497469895">Saulium'ist lahkumisel lukustatakse inkognito vahelehed</translation>
 <translation id="7221869452894271364">Laadi see lehekülg uuesti</translation>
 <translation id="722681077040152344"><ph name="COUNT" /> saidi tellimus on tühistatud</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 allalaadimine on ootel}other{# allalaadimist on ootel}}</translation>
@@ -1644,7 +1644,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7274013316676448362">Blokeeritud sait</translation>
 <translation id="7276868533747677875">Kui eksportisite eelnevalt paroolid, leidke oma seadmes CSV-fail ja importige see eelistatud paroolihaldurisse.</translation>
 <translation id="728377807486816582">Puudutage valikut Aadressiriba.</translation>
-<translation id="7289049772085228972">Teil on Chrome'i tugevaim kaitse</translation>
+<translation id="9190139060483591750">Teil on Saulium'i tugevaim kaitse</translation>
 <translation id="7289303553784750393">Kui olete onlainis, kuid see probleem jääb korduma, võite proovida teisi viise, kuidas saidil <ph name="SITE_ETLD_PLUS_ONE" /> jätkata.</translation>
 <translation id="7290209999329137901">Ümbernimetamine ei ole võimalik</translation>
 <translation id="7291910923717764901">Selle lehe jaoks lisatud pildikirjeldused</translation>
@@ -1652,12 +1652,12 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, valitud kinnitatud jagav vaheleht</translation>
 <translation id="7311244614769792472">Tulemusi ei leitud</translation>
 <translation id="7314734791127433392">Paroole ei saa kontrollida</translation>
-<translation id="7324177883197548771">Chrome’il on uus välimus, mis on loodud mugavust silmas pidades. <ph name="BEGIN_LINK" />Seadete<ph name="END_LINK" /> kaudu saate igal ajal tagasi vahetada.</translation>
+<translation id="4153380853901112887">Saulium’il on uus välimus, mis on loodud mugavust silmas pidades. <ph name="BEGIN_LINK" />Seadete<ph name="END_LINK" /> kaudu saate igal ajal tagasi vahetada.</translation>
 <translation id="7324354302972299151">„Do Not Track” taotluse saatmine</translation>
 <translation id="7333041109965360609">Märguannete tellimus on tühistatud</translation>
 <translation id="7335766481146072567">Vajutage nuppu Jätka</translation>
 <translation id="7339898014177206373">Uus aken</translation>
-<translation id="7349983576451251297">Avage veebilehed kohandatud vahelehtede asemel Chrome'is.</translation>
+<translation id="6241040324235100249">Avage veebilehed kohandatud vahelehtede asemel Saulium'is.</translation>
 <translation id="7352339641508007922">Pika ekraanipildi jäädvustamiseks lohistage</translation>
 <translation id="7352651011704765696">Midagi läks valesti</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Jaga 1 valitud üksust}other{Jaga # valitud üksust}}</translation>
@@ -1674,12 +1674,12 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7387951778417998929">Kui soovite kasutada muud otsingumootorit peale vaikeotsingumootori, sisestage selle otsetee aadressiribale ja seejärel vajutage valitud klaviatuuriotseteed. Samuti saate siin oma vaikeotsingumootorit muuta.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Muu, loendis on 1 fail}other{Muu, loendis on # faili}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Chrome'i esmakordse käitamise kasutuskogemus</translation>
+<translation id="7758557256323868294">Saulium'i esmakordse käitamise kasutuskogemus</translation>
 <translation id="7411224099004328643">Google'i konto kasutaja</translation>
 <translation id="7419565702166471774">Kasuta alati turvalist ühendust</translation>
 <translation id="7421293530411019405">Kas soovite vahelehegrupist lahkuda?</translation>
 <translation id="7435356471928173109">Administraator on välja lülitanud</translation>
-<translation id="7437998757836447326">Chrome'ist väljalogimine</translation>
+<translation id="8658936134946685323">Saulium'ist väljalogimine</translation>
 <translation id="7439467816829380878">Vahelehe teisaldamine gruppi</translation>
 <translation id="7439749340204407129">Järjehoidjate halduri avamine</translation>
 <translation id="7453810262525006706">Ahenda külgvaatele</translation>
@@ -1714,7 +1714,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> on suletud ja salvestatud</translation>
 <translation id="7545347190366646170">Inimesed, kellel on juurdepääs</translation>
 <translation id="7553482318994371148">Ava suletud vahelehed uuesti</translation>
-<translation id="7554643625247105821">Chrome'i versiooni ei saa kontrollida</translation>
+<translation id="8073926857792047460">Saulium'i versiooni ei saa kontrollida</translation>
 <translation id="7557508262441527045">Välja logitud</translation>
 <translation id="7573665567024262965">Vaikerakenduste valimine</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> fail laaditi alla}other{<ph name="FILES_DOWNLOADED_MANY" /> faili laaditi alla}}</translation>
@@ -1727,16 +1727,16 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> standardne vaheleht}other{<ph name="TABS_COUNT_MANY" /> standardset vahelehte}}</translation>
 <translation id="7603168929588204083">Kehtetu kuupäev</translation>
 <translation id="7605594153474022051">Sünkroonimine ei tööta</translation>
-<translation id="7608245556672190037">Chrome Findsi lubamine on avatud täiskõrgusel</translation>
+<translation id="5656674205842708768">Saulium Findsi lubamine on avatud täiskõrgusel</translation>
 <translation id="7612619742409846846">Google'isse sisse logitud kasutajana</translation>
 <translation id="7612989789287281429">Sisselogimine …</translation>
-<translation id="7617512710641355143">Chrome’i hallatakse</translation>
+<translation id="1375179013997577377">Saulium’i hallatakse</translation>
 <translation id="7619072057915878432">Faili <ph name="FILE_NAME" /> allalaadimine ebaõnnestus võrguvea tõttu.</translation>
-<translation id="7626032353295482388">Tere tulemast Chrome'i</translation>
+<translation id="4091243535051950917">Tere tulemast Saulium'i</translation>
 <translation id="7628417132421583481">Avage paroolihaldur</translation>
 <translation id="7630202231528827509">Teenusepakkuja URL</translation>
 <translation id="7638584964844754484">Vale parool</translation>
-<translation id="764047009170754705">Chrome Findsi lubamine on suletud.</translation>
+<translation id="2765528647897195715">Saulium Findsi lubamine on suletud.</translation>
 <translation id="7645712301713737707">Kohandage oma vahelehtede paigutust, et need kuvataks brauseri ülaosas või küljel.</translation>
 <translation id="7646499124171960488">Hoiatab teid ebaturvaliste avalike saitide eest</translation>
 <translation id="7655240423373329753">viimase 7 päeva jooksul</translation>
@@ -1746,11 +1746,11 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7663320421139257046">Jätkamiseks jagab <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> selle saidiga teie andmeid (<ph name="FIELDS_STRING" />). Vaadake selle saidi <ph name="BEGIN_LINK1" />privaatsuseeskirju<ph name="END_LINK1" />.</translation>
 <translation id="766587987807204883">Artiklid kuvatakse siin ja saate neid lugeda ka võrguühenduseta</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> on suletud</translation>
-<translation id="767157537088426800">Logige sisse sellele saidile ja Chrome’i, et teie paroolid ja muu sisu oleksid saadaval kõigis seadmetes</translation>
+<translation id="5334435971075568785">Logige sisse sellele saidile ja Saulium’i, et teie paroolid ja muu sisu oleksid saadaval kõigis seadmetes</translation>
 <translation id="7682724950699840886">Järgige neid nõuandeid: veenduge, et seadmes oleks piisavalt ruumi, seejärel proovige uuesti eksportida.</translation>
-<translation id="7690596512217303514">Teie seade ei saanud Chrome’i avada. Probleemi lahendamiseks laadige oma rakenduste poest alla uusim Chrome’i värskendus.</translation>
+<translation id="8343557775455825340">Teie seade ei saanud Saulium’i avada. Probleemi lahendamiseks laadige oma rakenduste poest alla uusim Saulium’i värskendus.</translation>
 <translation id="7692761875510935111">Avage kiirelt brauseris. Selle otsetee muutmiseks puudutage pikalt.</translation>
-<translation id="7695270712963178084">Chrome Finds</translation>
+<translation id="3341370423124941271">Saulium Finds</translation>
 <translation id="7695610746377249436">Saidid, sh Google, kasutavad sellele päringule vastamisel oma äranägemist.</translation>
 <translation id="7697383401610880082">Lohistamispide</translation>
 <translation id="7698359219371678927">Looge meil rakenduses <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. Tellimuse <ph name="SUBSCRIPTION_NAME" /> liikmesus.</translation>
 <translation id="7707922173985738739">Kasuta mobiilset andmesidet</translation>
 <translation id="7708994397325774423">Hankige juurdepääs kõigile oma paroolidele</translation>
-<translation id="7714077993070342304">Chrome'i menüü avamine</translation>
+<translation id="6086740592478208930">Saulium'i menüü avamine</translation>
 <translation id="7733878270780732638">Seadmes ei ole piisavalt ruumi</translation>
 <translation id="7740287852186792672">Otsingutulemused</translation>
 <translation id="7740996059027112821">Tavapärane</translation>
@@ -1779,7 +1779,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7792388396321542707">Lõpeta jagamine</translation>
 <translation id="780287761701992588">Pärast sisselogimist pääsete kõigis oma seadmetes juurde järjehoidjatele, paroolidele ja muule sisule</translation>
 <translation id="780301667611848630">Tänan, ei</translation>
-<translation id="7804364787702057554">Teie konto Chrome'is</translation>
+<translation id="4790701310153235986">Teie konto Saulium'is</translation>
 <translation id="7810647596859435254">Ava rakendusega …</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Kõik failid, loendis on 1 fail}other{Kõik failid, loendis on # faili}}</translation>
 <translation id="7815484226266492798">Pikk ekraanipilt</translation>
@@ -1802,7 +1802,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7866213166286285359">Tõlkige lehed siin</translation>
 <translation id="7875915731392087153">Looge meil</translation>
 <translation id="7876243839304621966">Eemalda kõik</translation>
-<translation id="7886917304091689118">Töötab Chrome'is</translation>
+<translation id="7287210608530560095">Töötab Saulium'is</translation>
 <translation id="7887174313503389866">Vaadake peamiste privaatsus- ja turvaseadete tutvustust. Lisavalikute nägemiseks avage individuaalsed seaded.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{Teie organisatsioon blokeeris 1 allalaadimise}other{Teie organisatsioon blokeeris # allalaadimist}}</translation>
 <translation id="7914399737746719723">Rakendus on installitud</translation>
@@ -1810,7 +1810,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7919123827536834358">Need keeled tõlgitakse automaatselt</translation>
 <translation id="7926975587469166629">Kaardi hüüdnimi</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome eemaldab automaatselt load märguandeid kuritarvitavatelt saitidelt ja saitidelt, mida te pole hiljuti külastanud</translation>
+<translation id="6012236759941862461">Saulium eemaldab automaatselt load märguandeid kuritarvitavatelt saitidelt ja saitidelt, mida te pole hiljuti külastanud</translation>
 <translation id="7934668619883965330">Faili ei saa alla laadida. Failivormingut ei toetata.</translation>
 <translation id="7951102827450076904">Ava alati allalaaditud PDF-id</translation>
 <translation id="7952148074468405586">Vaadake lisateavet <ph name="BEGIN_LINK" />teabe kohta, mida teie organisatsioon saab vaadata või hallata<ph name="END_LINK" />.</translation>
@@ -1825,7 +1825,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="7968982339740310781">Kuva üksikasjad</translation>
 <translation id="7969391000881506217">Aegumiskuupäev*</translation>
 <translation id="7977451675950311423">Hoiatab teid, kui kasutate parooli, mis on andmetega seotud rikkumise tõttu ohtu sattunud.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> – Chrome eemaldas need load, kuna te pole hiljuti külastanud</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> – Saulium eemaldas need load, kuna te pole hiljuti külastanud</translation>
 <translation id="799576009106109668">Saate kiiremini sirvida, kuna sisu laaditakse ennetavalt teie praeguse veebilehekülastuse põhjal</translation>
 <translation id="7997875520309653083">Tagasiliikumiseks pühkige paremast servast</translation>
 <translation id="7998918019931843664">Suletud vahelehe uuesti avamine</translation>
@@ -1840,34 +1840,34 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8030852056903932865">Kinnita</translation>
 <translation id="8032569120109842252">Jälgitav</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, valitud vaigistatud inkognito vaheleht</translation>
-<translation id="8036587585440959897">Mõni laiendus võib Chrome'ile otsingumootoreid lisada.</translation>
+<translation id="6089517456754973132">Mõni laiendus võib Saulium'ile otsingumootoreid lisada.</translation>
 <translation id="8037750541064988519">Jäänud on <ph name="DAYS" /> päeva</translation>
 <translation id="8037801708772278989">Kontrolliti just praegu</translation>
 <translation id="8038975372993801438">Filtreerimine ajavahemiku järgi</translation>
 <translation id="804335162455518893">SD-kaarti ei leitud</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> inkognito vaheleht}other{<ph name="TAB_COUNT_NORMAL" /> inkognito vahelehte}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB on saadaval</translation>
-<translation id="8058746566562539958">Ava uuel Chrome'i vahelehel</translation>
+<translation id="76119167099742362">Ava uuel Saulium'i vahelehel</translation>
 <translation id="8062594758852531064">Laiendatud eellaadimine:</translation>
 <translation id="8063895661287329888">Järjehoidja lisamine ebaõnnestus.</translation>
 <translation id="8064081231614696741">Valige muu kaust</translation>
 <translation id="8066816452984416180">Lisage see leht kiiresti järjehoidjatesse. Selle otsetee muutmiseks puudutage pikalt.</translation>
 <translation id="8068041627541121907">Gemini soovib kasutada teie mikrofoni</translation>
-<translation id="8072436850275034464">Saate hiljuti suletud vahelehed uuesti avada kõikjal, kus Chrome'i kasutate.</translation>
+<translation id="7318245651787001991">Saate hiljuti suletud vahelehed uuesti avada kõikjal, kus Saulium'i kasutate.</translation>
 <translation id="8073388330009372546">Ava pilt uuel vahelehel</translation>
 <translation id="8076492880354921740">Vahelehed</translation>
 <translation id="8078096376109663956">Jagage ainult teksti</translation>
 <translation id="8078348702936632821">Kinnita see otsetee</translation>
 <translation id="8079031581361219619">Kas laadida sait uuesti?</translation>
 <translation id="8084285576995584326">Oma Google'i konto andmete haldamine</translation>
-<translation id="8084864785646838999">Osa teie ajaloost ei pruugita siin kuvada. Chrome'i kogu ajaloo vaatamiseks avage Chrome'i täielik ajalugu. Samuti võib teie Google'i kontol olla aadressil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> muus vormis sirvimisajalugu.</translation>
+<translation id="5514568139208178579">Osa teie ajaloost ei pruugita siin kuvada. Saulium'i kogu ajaloo vaatamiseks avage Saulium'i täielik ajalugu. Samuti võib teie Google'i kontol olla aadressil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> muus vormis sirvimisajalugu.</translation>
 <translation id="8088176524274673045">Läheduses olevate inimestega jagamiseks paluge neil skannida see QR-kood</translation>
 <translation id="8090732854597034573">Kui vajad abi, küsi vanemalt</translation>
 <translation id="8101414242770404289">Vahelehti pole <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Nõuandemärguannete funktsiooni promo ja kasutustoimingute alumine leht</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Aidake täiustada Chrome'i funktsioone ja toimivust</translation>
-<translation id="8110087112193408731">Kas kuvada teie Chrome'i tegevused teenuses Digitaalne heaolu?</translation>
+<translation id="9126896142850903942">Aidake täiustada Saulium'i funktsioone ja toimivust</translation>
+<translation id="6873087727341951852">Kas kuvada teie Saulium'i tegevused teenuses Digitaalne heaolu?</translation>
 <translation id="8118117428362942925">Kui vajad abi, küsi vanemalt (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Selles seadmes pole ohustatud paroole</translation>
 <translation id="8122623268651408616">Sortimine uuemate järgi</translation>
@@ -1913,7 +1913,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8259179246279078674">Kuna eellaaditud lehed on krüpteeritud, ei saa Google eellaaditud lehe sisu kohta teavet. Google'i serverid saavad teada, millised saidid eellaaditakse privaatselt. Seda teavet kasutatakse ainult lehtede eellaadimiseks ja seda ei seostata teie Google'i kontol oleva muu teabega.</translation>
 <translation id="8261506727792406068">Kustuta</translation>
 <translation id="82619448491672958">Kuva muud vahelehed</translation>
-<translation id="8265730590513812063">Avage Chrome'i menüü</translation>
+<translation id="6526063653881878724">Avage Saulium'i menüü</translation>
 <translation id="8266753737658117282">Jätkake pakkujaga <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Allalaadimise asukoht</translation>
 <translation id="8271267069224406035">Teavita rämpspostist</translation>
@@ -1943,14 +1943,14 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8393700583063109961">Saatke sõnum</translation>
 <translation id="8398389123831319859">Inkognito režiimile lülitumiseks topeltpuudutage pikalt</translation>
 <translation id="8401904657382223224">Filtreeri hosti alusel</translation>
-<translation id="8412037385861858490">Chrome'is töötamise turvalisuse tagamiseks saab teie organisatsioon teatud teavet vaadata või hallata, kui olete Chrome'i sisse logitud. <ph name="BEGIN_LINK" />Lisateave<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Saulium'is töötamise turvalisuse tagamiseks saab teie organisatsioon teatud teavet vaadata või hallata, kui olete Saulium'i sisse logitud. <ph name="BEGIN_LINK" />Lisateave<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Kuva kogu ajalugu</translation>
-<translation id="8413795581997394485">Kaitseb teadaolevalt ohtlike veebisaitide, allalaadimiste ja laienduste vastu. Kui külastate saiti, saadab Chrome privaatsusserveri kaudu Google'ile URL-i hägustatud osa, mis peidab teie IP-aadressi. Kui sait teeb midagi kahtlast, saadetakse nii täielikud URL-id kui ka osa lehe sisust.</translation>
+<translation id="218714521281882484">Kaitseb teadaolevalt ohtlike veebisaitide, allalaadimiste ja laienduste vastu. Kui külastate saiti, saadab Saulium privaatsusserveri kaudu Google'ile URL-i hägustatud osa, mis peidab teie IP-aadressi. Kui sait teeb midagi kahtlast, saadetakse nii täielikud URL-id kui ka osa lehe sisust.</translation>
 <translation id="8414396119627470038">Logige saidile <ph name="SITE_ETLD_PLUS_ONE" /> sisse teenusega <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Tühjendab ajaloo, sh otsingukasti ajaloo</translation>
 <translation id="8419244640277402268">Kaasa</translation>
 <translation id="8422250855136581222">Selles seadmes pole vahelehti</translation>
-<translation id="842386925677997438">Chrome'i ohutustööriistad</translation>
+<translation id="1913852383802375130">Saulium'i ohutustööriistad</translation>
 <translation id="8427875596167638501">Eelvaate vaheleht on pooleldi avatud</translation>
 <translation id="8428213095426709021">Seaded</translation>
 <translation id="8430824733382774043">Jagatakse vaid ekraanipilti</translation>
@@ -1958,7 +1958,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8438566539970814960">Otsingute ja sirvimise paremaks muutmine</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> – keel on valmis, taaskäivitage rakendus <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Lugusid pole saadaval</translation>
-<translation id="8443209985646068659">Ei saa värskendada</translation>
+<translation id="7053364503669129654">Ei saa värskendada</translation>
 <translation id="8443600937324357591">Vaheleht teise aknasse</translation>
 <translation id="8445448999790540984">Paroole ei saa eksportida</translation>
 <translation id="8446884382197647889">Lisateave</translation>
@@ -1968,7 +1968,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8455675988389029454">Kõigis oma seadmetes järjehoidjatele, paroolidele ja muule juurdepääsemine</translation>
 <translation id="8458341576712814616">Otsetee</translation>
 <translation id="8458413889418591446">Külastatud saitidele kiiresti naasmiseks sünkroonige ajalugu ja vahelehed</translation>
-<translation id="84594714173170813">Jätkake Chrome'i andmete kasutamist Google'i kontol</translation>
+<translation id="2678728550805422527">Jätkake Saulium'i andmete kasutamist Google'i kontol</translation>
 <translation id="8460008946585880786">Pukseerige üks vaheleht teise peale.</translation>
 <translation id="8460448946170646641">Vaadake üle peamised privaatsus- ja turvaseaded</translation>
 <translation id="8460932807646981183">Otsingumootorite ja saidiotsingu haldamine</translation>
@@ -1977,7 +1977,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8473863474539038330">Aadressid ja muu</translation>
 <translation id="847433688444405067">Sirvige mitmes seadmes</translation>
 <translation id="8477178913400731244">Kustuta andmed</translation>
-<translation id="8481771036036087705">Chrome Findsi lubamine on avatud poolel kõrgusel</translation>
+<translation id="5573573786579451158">Saulium Findsi lubamine on avatud poolel kõrgusel</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Mitteaktiivseid aknaid pole</translation>
 <translation id="8493948351860045254">Vabasta ruum</translation>
@@ -1993,7 +1993,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, mitmikvalikuga kinnitatud pilt-pildis vaheleht</translation>
 <translation id="8540136935098276800">Sisestage õigesti vormindatud URL</translation>
 <translation id="854522910157234410">Ava leht</translation>
-<translation id="8551513938758868521">Lukusta Chrome'ist lahkumisel inkognito vahelehed</translation>
+<translation id="3758186583818760252">Lukusta Saulium'ist lahkumisel inkognito vahelehed</translation>
 <translation id="8559990750235505898">Paku muudes keeltes olevate lehtede tõlkimist</translation>
 <translation id="8560602726703398413">Lugemisloendi leiate järjehoidjatest</translation>
 <translation id="85618473456579127">Puudutage ülaosas paremal profiili</translation>
@@ -2002,25 +2002,25 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8570677896027847510">Faili ei saa turvaliselt alla laadida</translation>
 <translation id="8571213806525832805">Viimased 4 nädalat</translation>
 <translation id="8580435650274205305">Aegumiskuupäev on nõutav</translation>
-<translation id="8584698523080138290">Võtke Chrome endaga kaasa</translation>
+<translation id="7024742705546808308">Võtke Saulium endaga kaasa</translation>
 <translation id="8585103689515290060">Automaattäite teenused</translation>
-<translation id="8586116786993312006">Puudutage Chrome'is sirvimisandmete kustutamiseks.</translation>
+<translation id="7107352404802007401">Puudutage Saulium'is sirvimisandmete kustutamiseks.</translation>
 <translation id="859046281437143747">Jälgige hinda nupu Rohkem valikuid kaudu</translation>
 <translation id="859064343657890103">Vahelehegrupp „<ph name="TAB_GROUP_TITLE" />“ on kustutatud</translation>
 <translation id="860043288473659153">Kaardiomaniku nimi</translation>
-<translation id="8602358303461588329">Chrome'i sisselogimine, suletud.</translation>
+<translation id="1436319371903381519">Saulium'i sisselogimine, suletud.</translation>
 <translation id="860282621117673749">Hinnalanguse märguanded</translation>
 <translation id="8611922158252451755">Valige hoolega, kellega linke jagate, sest kõiki vahelehti saab muuta igaüks, kellel on link. Link aegub 48 tunni pärast.</translation>
 <translation id="8616006591992756292">Aadressil <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> võib teie Google'i kontol olla muus vormis sirvimisajalugu.</translation>
 <translation id="8622145666696249878">Google'i otsingu AI-režiim ja ühendatud rakendused</translation>
 <translation id="8626572875733549102">Tõlgi <ph name="LANGUAGE" /> keelde</translation>
-<translation id="8629093325209491835">Avage Chrome'i menüü &gt; Seaded.</translation>
+<translation id="2724427073610762371">Avage Saulium'i menüü &gt; Seaded.</translation>
 <translation id="8634050254805484913">Kitsastel ekraanidel peidetud</translation>
 <translation id="8635399646025169806">Kas säilitada vahelehegrupid?</translation>
 <translation id="8636825310635137004">Vahelehtede hankimiseks oma teistest seadmetest lülitage sünkroonimine sisse.</translation>
 <translation id="8639963783467694461">Automaatse täitmise seaded</translation>
-<translation id="8642256427178803328">Lülitage sisse valik Lukusta Chrome'ist lahkumisel inkognito vahelehed</translation>
-<translation id="8644482734962137770">Gemini vajab Chrome'i kasutamiseks luba</translation>
+<translation id="7916787086044785464">Lülitage sisse valik Lukusta Saulium'ist lahkumisel inkognito vahelehed</translation>
+<translation id="9016994599341136803">Gemini vajab Saulium'i kasutamiseks luba</translation>
 <translation id="8653883575875371543">Kuva Gemini tööriistaribal</translation>
 <translation id="8662474268934425487">Logi sisse kontole <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">Faili nimi on juba olemas</translation>
@@ -2037,7 +2037,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> suletakse</translation>
 <translation id="8723453889042591629">Selle lehe kiiresti tõlkimine. Selle otsetee muutmiseks puudutage pikalt.</translation>
 <translation id="8725066075913043281">Proovi uuesti</translation>
-<translation id="8727043961453758442">Kasutage Chrome'i parimal moel</translation>
+<translation id="1023254228725788259">Kasutage Saulium'i parimal moel</translation>
 <translation id="8728810647305130936">Uute vahelehtede avamine</translation>
 <translation id="8731268612289859741">Turvakood</translation>
 <translation id="8738163682604285902">Kas kuvada lugemisrežiimis?</translation>
@@ -2046,8 +2046,8 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="874918643257405732">Lisa vaheleht järjehoidjatesse</translation>
 <translation id="8754448020583829686">Kopeeri ilma lingita</translation>
 <translation id="8756969031206844760">Kas värskendada parooli?</translation>
-<translation id="8765470054473112089">Kui sisestate teksti aadressiribale või otsingukasti, saadab Chrome teie sisestatud teksti teie vaikeotsingumootorisse, et saada paremaid soovitusi. See on inkognito režiimis välja lülitatud.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome leidis nõrga parooli, mida saaksite tugevdada}other{Chrome leidis # nõrka parooli, mida saaksite tugevdada}}</translation>
+<translation id="3466212910935332964">Kui sisestate teksti aadressiribale või otsingukasti, saadab Saulium teie sisestatud teksti teie vaikeotsingumootorisse, et saada paremaid soovitusi. See on inkognito režiimis välja lülitatud.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium leidis nõrga parooli, mida saaksite tugevdada}other{Saulium leidis # nõrka parooli, mida saaksite tugevdada}}</translation>
 <translation id="8766529642647037772">Kas luua esiletõstetud link, nagu see?</translation>
 <translation id="8769783688897433958">Vaadake saidi teavet ja lubasid.</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> vajab <ph name="COUNT" /> laienduse käitamiseks teie luba.</translation>
@@ -2057,7 +2057,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8803526663383843427">Kui on sisse lülitatud</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Üksus on salvestatud teie Google’i kontole <ph name="ACCOUNT_EMAIL" />.}other{Üksused on salvestatud teie Google’i kontole <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">Säilita grupp</translation>
-<translation id="880967149107462122">Chrome’i seadete avamine</translation>
+<translation id="8070222636726928889">Saulium’i seadete avamine</translation>
 <translation id="8812260976093120287">Mõnel veebisaidil saate maksta ülalolevate teie seadmes toetatud makserakendustega.</translation>
 <translation id="8816556050903368450">Kaasatud link: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Eelvaate vahelehe sisu ei saa vaadata.</translation>
@@ -2072,7 +2072,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8856607253650333758">Esita kirjeldusi</translation>
 <translation id="8863714995118816041">Veebisaidile <ph name="SITE_NAME" /> on uuesti load antud</translation>
 <translation id="8864055848767439877">Vahelehe <ph name="TAB_NAME" /> jagamine rakenduses <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Chrome'i andmed teie kontol</translation>
+<translation id="7463236835816626681">Saulium'i andmed teie kontol</translation>
 <translation id="886968456388055613">Filtreeri sirvija järgi</translation>
 <translation id="8872506776304248286">Ava rakenduses</translation>
 <translation id="8880275451109933094">Kahe lehe vaade</translation>
@@ -2087,7 +2087,7 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8922289737868596582">Laadige lehed alla nupu Rohkem valikuid abil, et neid võrguühenduseta kasutada</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Lisateave<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> on valmis</translation>
-<translation id="8937772741022875483">Kas eemaldada teie Chrome'i tegevused teenusest Digitaalne heaolu?</translation>
+<translation id="8234907766150593988">Kas eemaldada teie Saulium'i tegevused teenusest Digitaalne heaolu?</translation>
 <translation id="8942627711005830162">Ava teises aknas</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – seda keelt ei saanud alla laadida. Proovige hiljem uuesti.</translation>
 <translation id="8945348199139712719">Kleebi ja ava kopeeritud tekst</translation>
@@ -2101,32 +2101,32 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="8970887620466824814">Midagi läks valesti.</translation>
 <translation id="8972098258593396643">Kas soovite alla laadida vaikekausta?</translation>
 <translation id="8987736167266086032">Jätkake poolelijäänud kohast</translation>
-<translation id="8992769679401294069">Teie andmed on krüpteeritud teie parooliga. Chrome’i andmete kasutamiseks ja salvestamiseks oma Google’i kontole sisestage parool.</translation>
+<translation id="6509468700956741793">Teie andmed on krüpteeritud teie parooliga. Saulium’i andmete kasutamiseks ja salvestamiseks oma Google’i kontole sisestage parool.</translation>
 <translation id="8993760627012879038">Uue vahelehe avamine inkognito režiimis</translation>
 <translation id="8995521496079646922">Teie valitud rakendusi kasutatakse vaikimisi. Kui rakendust selles seadmes veel pole, laaditakse see peagi alla.</translation>
 <translation id="8996847606757455498">Valige teine teenusepakkuja</translation>
 <translation id="8998837250940831980">Vahelehe minimeerimine ei õnnestunud. Proovige hiljem uuesti.</translation>
 <translation id="9000089900434778519">Teie otsingumootor on <ph name="DSE_NAME" />. Vaadake selle juhiseid otsinguajaloo kustutamise kohta, kui see on asjakohane.</translation>
-<translation id="9001604755921395912">Ava Chrome'i inkognito vahelehel</translation>
+<translation id="3794801028801786131">Ava Saulium'i inkognito vahelehel</translation>
 <translation id="9010094279589497751">Avage Gemini kiiresti just siis, kui seda vajate.</translation>
 <translation id="9012585441087414258">Kaitseb teadaolevalt ohtlike veebisaitide, allalaadimiste ja laienduste vastu. Kui leht teeb midagi kahtlast, saadetakse URL-id ja lehe sisu osad teenusele Google'i ohutu sirvimine.</translation>
 <translation id="9015111999662965458">Seadme ohutu kasutamise tagamiseks võib teie organisatsioonil olla vaja näha teavet seadme operatsioonisüsteemi, brauseri, seadete ning seadmesse installitud tarkvara kohta.</translation>
 <translation id="9019199799064251516">Kas jätkata ilma auto profiililukuta?</translation>
 <translation id="9022774213089566801">Sageli külastatud</translation>
-<translation id="9024318700713112071">Määrake Chrome vaikebrauseriks</translation>
+<translation id="7990395882231134838">Määrake Saulium vaikebrauseriks</translation>
 <translation id="9027728231343310283">Võta <ph name="SITE" /> tagasi</translation>
 <translation id="9035378196785279980">Teisalda kohta\u2026</translation>
 <translation id="9038316201889095704">Lehel otsimine on keelatud, kui on salvestamata muudatusi.</translation>
 <translation id="904146253922032365">Vahelehtede vertikaalselt kuvamiseks puudutage pikalt.</translation>
 <translation id="9042893549633094279">Privaatsus ja turvalisus</translation>
-<translation id="9047347135558855162">Kiirotsing Chrome'is</translation>
+<translation id="6743522563461811347">Kiirotsing Saulium'is</translation>
 <translation id="9050666287014529139">Parool</translation>
 <translation id="9057030985451135243">Teave jagatud vahelehegruppide kohta</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, valitud kinnitatud pilt-pildis vaheleht</translation>
 <translation id="9063400323119781058">Tellimus on tühistatud</translation>
 <translation id="9063523880881406963">Valiku Taotle arvutisaiti väljalülitamine</translation>
 <translation id="9065203028668620118">Muuda</translation>
-<translation id="9065383040763568503">Salvestatud andmed, mida Chrome peab ebaoluliseks (nt saidid, mida külastate harva või millel ei ole salvestatud seadeid)</translation>
+<translation id="2015965869110495422">Salvestatud andmed, mida Saulium peab ebaoluliseks (nt saidid, mida külastate harva või millel ei ole salvestatud seadeid)</translation>
 <translation id="9067341854474068781">Pääsuvõtmete puudumise leht on avatud täiskõrgusel</translation>
 <translation id="906781307897697745">kohas: <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, mitmikvalikuga kinnitatud kuuldav inkognito vaheleht</translation>
@@ -2137,8 +2137,8 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Külastatavaid saite inkognito režiimis ei salvestata</translation>
 <translation id="9086455579313502267">Ei saa võrgule juurdepääsu</translation>
-<translation id="9093915805850895575">Ava Chrome'i aknas</translation>
-<translation id="909756639352028172">Kõige isikupärastatuma kasutuskogemuse saamiseks kaasake veebi- ja rakendustegevuste ja lingitud Google’i teenuste jaotisesse Chrome.</translation>
+<translation id="1007388501703988306">Ava Saulium'i aknas</translation>
+<translation id="1438554983318736670">Kõige isikupärastatuma kasutuskogemuse saamiseks kaasake veebi- ja rakendustegevuste ja lingitud Google’i teenuste jaotisesse Saulium.</translation>
 <translation id="9099674669267916096">Lehtede arv</translation>
 <translation id="9100610230175265781">Parool on vajalik</translation>
 <translation id="9101137867221042551">Haldus</translation>
@@ -2159,14 +2159,14 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="916607977885256133">Pilt pildis</translation>
 <translation id="9168847423516963845">Teisalda aadressiriba alla</translation>
 <translation id="9169507124922466868">Navigeerimisajalugu on pooleldi avatud</translation>
-<translation id="9174218240999351230">Ülesannete täitmiseks lubage Geminil kasutada selles seadmes Chrome'i automaatse sirvimise funktsiooni</translation>
-<translation id="9183563643084679152">Skannisite Chrome'i sisselogimiseks QR-koodi. Saate selle konto paroolid, järjehoidjad ja muu.</translation>
+<translation id="1467006892270961946">Ülesannete täitmiseks lubage Geminil kasutada selles seadmes Saulium'i automaatse sirvimise funktsiooni</translation>
+<translation id="7218813329435351985">Skannisite Saulium'i sisselogimiseks QR-koodi. Saate selle konto paroolid, järjehoidjad ja muu.</translation>
 <translation id="9189607089796819144">Kas soovite faili „<ph name="FILE_NAME" />“ (<ph name="FILE_SIZE" />) ikkagi alla laadida?</translation>
 <translation id="9190276265094487094">Teie ajalugu on saadaval kõigis sünkroonitud seadmetes, et saaksite pooleli jäänud toiminguid jätkata</translation>
 <translation id="9190355771000652811">Kasutage aadressiribal seda klaviatuuri otseteed koos otsingumootorite ja saidiotsingu otseteedega.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, kinnitatud valitud inkognito vaheleht</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Kontrolliti 1 minut tagasi}other{Kontrolliti # minutit tagasi}}</translation>
-<translation id="9199610579638564405">Logige sisse sellele saidile ja Chrome'i, et saada oma salvestatud teave ja muu sisu seadmelt <ph name="DEVICE_TYPE" /></translation>
+<translation id="7859574231672700232">Logige sisse sellele saidile ja Saulium'i, et saada oma salvestatud teave ja muu sisu seadmelt <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Kas laadida alla sellelt saidilt?</translation>
 <translation id="9204836675896933765">Üks fail on jäänud</translation>
 <translation id="9205933215779845960">Seda lehte ei leitud. Kontrollige õigekirja või proovige otsida teenuses <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="9213433120051936369">Ilme kohandamine</translation>
 <translation id="9218430445555521422">Määra vaikeseadeks</translation>
 <translation id="9219103736887031265">Pildid</translation>
-<translation id="922152298093051471">Chrome'i kohandamine</translation>
-<translation id="924447568950697217">Määrake Chrome oma vaikebrauseriks</translation>
-<translation id="926205370408745186">Chrome'i tegevuste eemaldamine teenusest Digitaalne heaolu</translation>
-<translation id="927968626442779827">Kasutage Google Chrome'is lihtsustatud režiimi</translation>
+<translation id="4661254527180574792">Saulium'i kohandamine</translation>
+<translation id="6348606825499637409">Määrake Saulium oma vaikebrauseriks</translation>
+<translation id="53906863331482800">Saulium'i tegevuste eemaldamine teenusest Digitaalne heaolu</translation>
+<translation id="2804983616447141005">Kasutage Saulium'is lihtsustatud režiimi</translation>
 <translation id="930124987204876019">Ajaloo, küpsiste, saidiandmete, vahemälu kustutamine …</translation>
 <translation id="930834144334005936">Lähtesta praegune režiim (<ph name="MODE_NAME" />) otsingule</translation>
 <translation id="938850635132480979">Viga: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Selle seade muutmiseks <ph name="BEGIN_LINK" />kustutage oma kontol Chrome'i and
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, kinnitatud pilt-pildis inkognito vaheleht</translation>
 <translation id="945522503751344254">Tagasiside saatmine</translation>
 <translation id="948276827484905248">Loo QR-kood</translation>
-<translation id="95817756606698420">Chrome saab Hiinas otsimiseks kasutada teenust <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" />. Seda saate muuta menüüs <ph name="BEGIN_LINK" />Seaded<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Teie organisatsioon nõuab, et logiksite Chrome'i kasutamiseks sisse.</translation>
+<translation id="8890915267409924961">Saulium saab Hiinas otsimiseks kasutada teenust <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" />. Seda saate muuta menüüs <ph name="BEGIN_LINK" />Seaded<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">Teie organisatsioon nõuab, et logiksite Saulium'i kasutamiseks sisse.</translation>
 <translation id="961856697154696964">Sirvimisandmete kustutamine</translation>
 <translation id="963246339335003378">Ava tegumihaldur</translation>
 <translation id="966337994629449077">Olete sisse logitud kasutajana <ph name="FROM_EMAIL" />.\n\nArvutis jätkamiseks vahetage kontot <ph name="TO_EMAIL" />. Saate selle konto paroolid, järjehoidjad ja muu.</translation>

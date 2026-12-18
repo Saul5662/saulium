@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">kanselahin</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Walang susunod na heading sa antas 4</translation>
-<translation id="1212770441379271564">Ang susunod na ilang shortcut ay hindi mga command sa ChromeVox, pero napakakapaki-pakinabang pa rin ng mga ito para masulit ang paggamit sa Chrome.
+<translation id="930352430233493729">Ang susunod na ilang shortcut ay hindi mga command sa ChromeVox, pero napakakapaki-pakinabang pa rin ng mga ito para masulit ang paggamit sa Saulium.
     Para mag-navigate papunta sa mga item ng pagkilos gaya ng mga button at link, pindutin ang key na Tab. Para mag-navigate pabalik, pindutin ang Shift+Tab.
-    Para mapunta sa box para sa address ng Chrome browser, na tinatawag ding omnibox, pindutin ang Control + L.
+    Para mapunta sa box para sa address ng Saulium browser, na tinatawag ding omnibox, pindutin ang Control + L.
     Para awtomatikong magbukas ng bagong tab at pumunta rito, pindutin ang Control+T. Mapupunta ang iyong cursor sa omnibox.
     Para magsara ng tab, pindutin ang Control+W.
     Para magpalipat-lipat sa mga bukas na tab, gamitin ang Control+Tab.
-    Para buksan ang menu ng Chrome browser, pindutin ang Alt+F.</translation>
-<translation id="1213216066620407844">ChromeVox - Nagbibigay ng Boses sa Chrome</translation>
+    Para buksan ang menu ng Saulium browser, pindutin ang Alt+F.</translation>
+<translation id="660094910183740780">ChromeVox - Nagbibigay ng Boses sa Saulium</translation>
 <translation id="1225969361094801578">Dark Slate Grey</translation>
 <translation id="122928249241119550">pumunta sa nakaraang pangungusap</translation>
 <translation id="1230503547248836149">Simula ng pagpipilian</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Error sa grammar</translation>
 <translation id="2603828437139726540">Lumipat sa unahan ng isang char</translation>
 <translation id="2619052155095999743">Ipasok</translation>
-<translation id="2619344480613750862">Puwede ka ring magpalipat-lipat sa mga seksyon ng screen. Halimbawa, puwede kang lumipat sa pagitan ng launcher, shelf, at iyong mga tab ng Chrome. Para lumipat sa susunod na seksyon, mag-swipe pakanan gamit ang apat na daliri. Subukan ito ngayon para magpatuloy.</translation>
+<translation id="6862285010967381303">Puwede ka ring magpalipat-lipat sa mga seksyon ng screen. Halimbawa, puwede kang lumipat sa pagitan ng launcher, shelf, at iyong mga tab ng Saulium. Para lumipat sa susunod na seksyon, mag-swipe pakanan gamit ang apat na daliri. Subukan ito ngayon para magpatuloy.</translation>
 <translation id="2624431853467395961">Buksan ang learn mode</translation>
 <translation id="2626530649491650971">naki-click</translation>
 <translation id="263637551280112393">Pindutin ang Search+Shift+Space</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Sabihin ang "cap" bago ang titik</translation>
 <translation id="7533226154149229506">Light Golden Rod Yellow</translation>
 <translation id="7543255924852002459">I-discard ang label</translation>
-<translation id="7552432549459840808">Mga Kapaki-pakinabang na Shortcut sa Chrome</translation>
+<translation id="4968346463330219220">Mga Kapaki-pakinabang na Shortcut sa Saulium</translation>
 <translation id="7553679324939294712">ilagay ang <ph name="INSERT_PHRASE" /> bago ang <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{kudlit}} *{{{$$COUNT} (na) kudlit}}</translation>
 <translation id="7569983096843329377">Itim</translation>

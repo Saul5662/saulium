@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> અઠવાડિયા પહેલાં બનાવ્યું}one{<ph name="NUM_WEEKS_MANY" /> અઠવાડિયા પહેલાં બનાવ્યું}other{<ph name="NUM_WEEKS_MANY" /> અઠવાડિયા પહેલાં બનાવ્યું}}</translation>
 <translation id="1063300264396686489">અન્ય ડિવાઇસમાંથી ટૅબના ગ્રૂપ ઑટોમૅટિક રીતે ખોલો</translation>
 <translation id="1075622780330595106">હજુ સુધી તમારા ટૅબમાંથી <ph name="NUMBER_OF_TABS" /> ટૅબનો ઉપયોગ કરવામાં આવ્યો નથી. તેને બંધ કરીએ?</translation>
-<translation id="1089791933924803646">અન્ય ઍપમાં Chromeના સૂચનો મેળવો</translation>
+<translation id="3809566496325030709">અન્ય ઍપમાં Chromeના સૂચનો મેળવો</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> વર્ષ પહેલાં બનાવ્યું}one{<ph name="NUM_YEARS_MANY" /> વર્ષ પહેલાં બનાવ્યું}other{<ph name="NUM_YEARS_MANY" /> વર્ષ પહેલાં બનાવ્યું}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{નિષ્ક્રિય ટૅબ અને ગ્રૂપ 1 મહિના પછી બંધ કરવામાં આવશે}one{નિષ્ક્રિય ટૅબ અને ગ્રૂપ <ph name="MONTH_COUNT_MANY" /> મહિના પછી બંધ કરવામાં આવશે}other{નિષ્ક્રિય ટૅબ અને ગ્રૂપ <ph name="MONTH_COUNT_MANY" /> મહિના પછી બંધ કરવામાં આવશે}}</translation>
 <translation id="1173894706177603556">નામ બદલો</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">પૂર્ણસ્ક્રીન ગ્રિડને છુપાવો</translation>
 <translation id="5076161749301278626">શું સ્ટોરના રિવ્યૂ જોવા માગો છો?</translation>
 <translation id="5161254044473106830">શીર્ષક જરૂરી</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome <ph name="AUTO_DELETE_DELAY_ONE" /> મહિના પછી નિષ્ક્રિય ટૅબ અને ટૅબના ગ્રૂપને ઑટોમૅટિક રીતે બંધ કરે છે. તમે આને સેટિંગમાં બદલી શકો છો.}one{Chrome <ph name="AUTO_DELETE_DELAY_MANY" /> મહિના પછી નિષ્ક્રિય ટૅબ અને ટૅબના ગ્રૂપને ઑટોમૅટિક રીતે બંધ કરે છે. તમે આને સેટિંગમાં બદલી શકો છો.}other{Chrome <ph name="AUTO_DELETE_DELAY_MANY" /> મહિના પછી નિષ્ક્રિય ટૅબ અને ટૅબના ગ્રૂપને ઑટોમૅટિક રીતે બંધ કરે છે. તમે આને સેટિંગમાં બદલી શકો છો.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium <ph name="AUTO_DELETE_DELAY_ONE" /> મહિના પછી નિષ્ક્રિય ટૅબ અને ટૅબના ગ્રૂપને ઑટોમૅટિક રીતે બંધ કરે છે. તમે આને સેટિંગમાં બદલી શકો છો.}one{Saulium <ph name="AUTO_DELETE_DELAY_MANY" /> મહિના પછી નિષ્ક્રિય ટૅબ અને ટૅબના ગ્રૂપને ઑટોમૅટિક રીતે બંધ કરે છે. તમે આને સેટિંગમાં બદલી શકો છો.}other{Saulium <ph name="AUTO_DELETE_DELAY_MANY" /> મહિના પછી નિષ્ક્રિય ટૅબ અને ટૅબના ગ્રૂપને ઑટોમૅટિક રીતે બંધ કરે છે. તમે આને સેટિંગમાં બદલી શકો છો.}}</translation>
 <translation id="5254233580564156835">મેમરીનો વપરાશ: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">તમારું છેલ્લું ટૅબ</translation>
 <translation id="5380159289133845234">ડુપ્લિકેટ ટૅબ આર્કાઇવ કરો</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{<ph name="COLOR_NAME" /> રંગનું <ph name="TABS_COUNT_ONE" /> ટૅબ ધરાવતા ટૅબના ગ્રૂપને બંધ કરો.}one{<ph name="COLOR_NAME" /> રંગનું <ph name="TABS_COUNT_MANY" /> ટૅબ ધરાવતા ટૅબના ગ્રૂપને બંધ કરો.}other{<ph name="COLOR_NAME" /> રંગના <ph name="TABS_COUNT_MANY" /> ટૅબ ધરાવતા ટૅબના ગ્રૂપને બંધ કરો.}}</translation>
 <translation id="5556417849629758491">સ્ટોરની માહિતી જુઓ, વિકલ્પ સ્ક્રીનની ટોચની નજીક ઉપલબ્ધ છે</translation>
 <translation id="5627941783489838464">ટૅબ સંબંધી કોઈ અપડેટ નથી</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chromeમાંથી <ph name="TABS_COUNT_ONE" /> લિંક}one{Chromeમાંથી <ph name="TABS_COUNT_MANY" /> લિંક}other{Chromeમાંથી <ph name="TABS_COUNT_MANY" /> લિંક}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Chromeમાંથી <ph name="TABS_COUNT_ONE" /> લિંક}one{Chromeમાંથી <ph name="TABS_COUNT_MANY" /> લિંક}other{Chromeમાંથી <ph name="TABS_COUNT_MANY" /> લિંક}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{ટૅબને ડાબી બાજુ ખસેડો}one{ટૅબને ડાબી બાજુ ખસેડો}other{ટૅબને ડાબી બાજુ ખસેડો}}</translation>
 <translation id="5746204836956568669">વધુ ઝડપથી કામ કરવા માટે <ph name="NUMBER_OF_TABS" />ને ગ્રૂપ કરીએ?</translation>
 <translation id="5773295109010386583">ઑટોમૅટિક રીતે નિષ્ક્રિય આઇટમ બંધ કરો</translation>

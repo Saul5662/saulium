@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Opprettet for <ph name="NUM_WEEKS_ONE" /> uke siden}other{Opprettet for <ph name="NUM_WEEKS_MANY" /> uker siden}}</translation>
 <translation id="1063300264396686489">Åpne fanegrupper fra andre enheter automatisk</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> av fanene dine er ikke brukt i det siste. Vil du lukke dem?</translation>
-<translation id="1089791933924803646">Få Chrome-forslag i andre apper</translation>
+<translation id="3809566496325030709">Få Saulium-forslag i andre apper</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Opprettet for <ph name="NUM_YEARS_ONE" /> år siden}other{Opprettet for <ph name="NUM_YEARS_MANY" /> år siden}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Inaktive faner og grupper lukkes etter 1 måned}other{Inaktive faner og grupper lukkes etter <ph name="MONTH_COUNT_MANY" /> måneder}}</translation>
 <translation id="1173894706177603556">Gi nytt navn</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Skjul fullskjermrutenett</translation>
 <translation id="5076161749301278626">Vil du se butikkanmeldelser?</translation>
 <translation id="5161254044473106830">Du må oppgi en tittel</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome lukker automatisk inaktive faner og fanegrupper etter <ph name="AUTO_DELETE_DELAY_ONE" /> måned. Du kan endre dette i innstillingene.}other{Chrome lukker automatisk inaktive faner og fanegrupper etter <ph name="AUTO_DELETE_DELAY_MANY" /> måneder. Du kan endre dette i innstillingene.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium lukker automatisk inaktive faner og fanegrupper etter <ph name="AUTO_DELETE_DELAY_ONE" /> måned. Du kan endre dette i innstillingene.}other{Saulium lukker automatisk inaktive faner og fanegrupper etter <ph name="AUTO_DELETE_DELAY_MANY" /> måneder. Du kan endre dette i innstillingene.}}</translation>
 <translation id="5254233580564156835">Minnebruk: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Den siste fanen du brukte</translation>
 <translation id="5380159289133845234">Arkiver duplikatfaner</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Lukk fanegruppe med <ph name="TABS_COUNT_ONE" /> fane og fargen <ph name="COLOR_NAME" />.}other{Lukk fanegruppe med <ph name="TABS_COUNT_MANY" /> faner og fargen <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Vis butikkinformasjon – alternativet er tilgjengelig nær toppen av skjermen</translation>
 <translation id="5627941783489838464">Ingen faneoppdateringer</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link fra Chrome}other{<ph name="TABS_COUNT_MANY" /> linker fra Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link fra Saulium}other{<ph name="TABS_COUNT_MANY" /> linker fra Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Flytt fanen til venstre}other{Flytt fanene til venstre}}</translation>
 <translation id="5746204836956568669">Vil du gruppere <ph name="NUMBER_OF_TABS" /> faner for å jobbe raskere?</translation>
 <translation id="5773295109010386583">Lukk inaktive elementer automatisk</translation>

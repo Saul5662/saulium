@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="as">
 <translation id="10146536653536065">"<ph name="EXTENSION_NAME" />" ইনষ্টল কৰক</translation>
-<translation id="1070377999570795893">আপোনাৰ কম্পিউটাৰৰ অন্য প্ৰ’গামে যোগ কৰা এক্সটেনশ্বনে Chrome কার্যপ্ৰণালী সলনি কৰিব পাৰে।
+<translation id="4392167039500301185">আপোনাৰ কম্পিউটাৰৰ অন্য প্ৰ’গামে যোগ কৰা এক্সটেনশ্বনে Saulium কার্যপ্ৰণালী সলনি কৰিব পাৰে।
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">থীম সক্ষম কৰক</translation>
 <translation id="1135328998467923690">পেকেজটো অমান্য: '<ph name="ERROR_CODE" />'।</translation>
 <translation id="1140871961407805696">পশ্চাৎ কেমেৰা</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" />এ এটা এক্সটেনশ্বন যোগ দিছে, যিটোৱে Chromiumৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" />এ এটা এক্সটেনশ্বন যোগ দিছে, যিটোৱে Chromiumৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">ব্যক্তিগত চাবিটো ৰপ্তানি কৰিব পৰা নগ’ল৷</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">পঠিয়াওক</translation>
 <translation id="1485015260175968628">এইটোৱে এতিয়া কৰিব পাৰে:</translation>
 <translation id="1556537182262721003">এক্সটেনশ্বন ডাইৰেক্টৰী প্ৰ’ফাইললৈ আঁতৰাব পৰা নগ’ল।</translation>
-<translation id="1585717515139318619">আপোনাৰ কম্পিউটাৰৰ অন্য প্ৰ'গামে কোনো থীম যোগ কৰিছে যি Chromeৰ কার্যকলাপ সলনি কৰিব পাৰে।
+<translation id="2535075873413961710">আপোনাৰ কম্পিউটাৰৰ অন্য প্ৰ'গামে কোনো থীম যোগ কৰিছে যি Chromeৰ কার্যকলাপ সলনি কৰিব পাৰে।
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">স্ক্ৰিপ্টৰ বাবে css ’<ph name="RELATIVE_PATH" />’ ল’ড কৰিব নোৱাৰিলে।</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">crx ফাইল সলনি কৰিব পৰা নগ‘ল। ফাইলটো ব্যৱহাৰ হৈ আছে নেকি চাওক।</translation>
 <translation id="3163201441334626963"><ph name="VENDOR_ID" />ৰ অজ্ঞাত প্ৰডাক্ট <ph name="PRODUCT_ID" /></translation>
 <translation id="3174723475300476613">আপোনাৰ প্ৰতিষ্ঠানে এই এক্সটেনশ্বনটোৰ এক্সেছ অৱৰোধ কৰিছে।</translation>
-<translation id="3183357154200327217">আপোনাৰ কম্পিউটাৰৰ অন্য এটা প্ৰ’গ্ৰামে এটা থীম যোগ কৰিছে যিয়ে Chromiumৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">'kiosk_only' মেনিফেষ্টৰ বৈশিষ্ট্য থকা এপক ChromeOS কিঅ’স্ক ম’ডতেই ইনষ্টল কৰিব লাগে</translation>
 <translation id="3364986687961713424">আপোনাৰ প্ৰশাসকৰ পৰা: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (ক্ৰমিক নম্বৰ <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">অস্বীকাৰ কৰক</translation>
 <translation id="3984413272403535372">এক্সটেনশ্বন ছাইনিং কৰি থাকোঁতে আঁসোৱাহ হ’ল।</translation>
 <translation id="4014432863917027322">"<ph name="EXTENSION_NAME" />" মেৰামতি কৰিবনে?</translation>
-<translation id="4061696872429826774">আপোনাৰ কম্পিউটাৰৰ অন্য কোনো প্ৰ’গ্ৰামে এটা এক্সটেনশ্বন যোগ কৰিছে যিয়ে Chromium কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">আপোনাৰ প্ৰতিষ্ঠানে এই এক্সটেনশ্বনৰ শ্ৰেণীটোৰ এক্সেছ অৱৰোধ কৰিছে।</translation>
 <translation id="4233778200880751280">পৃষ্ঠাৰ বিষয়ে ‘<ph name="ABOUT_PAGE" />’ তথ্য ল’ড কৰিব পৰা নগ’ল।</translation>
 <translation id="424963718355121712">এপে্ প্ৰভাৱ পেলোৱা হ'ষ্টসমূহৰ পৰাই এপ্ পৰিবেশন কৰিব লাগিব</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">এক্সটেনশ্বনৰ বাবে অতিকমেও "<ph name="IMPORT_VERSION" />" সংস্কৰণৰ সৈতে "<ph name="IMPORT_NAME" />"ৰ প্ৰয়োজন কিন্তু কেৱল "<ph name="INSTALLED_VERSION" />" সংস্কৰণটো ইনষ্টল কৰা হৈছে</translation>
 <translation id="4660476621274971848">"<ph name="EXPECTED_VERSION" />" সংস্কৰণৰ অনুমান কৰা হৈছিল কিন্তু সংস্কৰণটো "<ph name="NEW_ID" />"</translation>
 <translation id="471800408830181311">ব্যক্তিগত কী আউটপুট কৰিব পৰা নগ'ল।</translation>
-<translation id="4811956658694082538">ইউটিলিটি প্ৰক্ৰিয়া ক্রেশ্ব হোৱাৰ বাবে পেকেজ ইনষ্টল কৰিব পৰা নগ’ল। Chrome ৰিষ্টার্ট কৰি পুনৰ চেষ্টা কৰক।</translation>
+<translation id="1713780338723593808">ইউটিলিটি প্ৰক্ৰিয়া ক্রেশ্ব হোৱাৰ বাবে পেকেজ ইনষ্টল কৰিব পৰা নগ’ল। Saulium ৰিষ্টার্ট কৰি পুনৰ চেষ্টা কৰক।</translation>
 <translation id="4988792151665380515">ৰাজহুৱা চাবিটো ৰপ্তানি কৰিব পৰা নগ‘ল।</translation>
 <translation id="501057610015570208">'kiosk_only' মেনিফেষ্টৰ বৈশিষ্ট্য থকা এপক ChromeOS Flex কিঅ’স্ক ম’ডতেই ইনষ্টল কৰিব লাগে</translation>
 <translation id="5026754133087629784">ৱেবভিউ: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">"<ph name="EXTENSION_NAME" />"ৰ নতুন সংস্কৰণটো অক্ষম কৰা হৈছে কাৰণ ইয়াক অধিক অনুমতিৰ প্ৰয়োজন।</translation>
 <translation id="5242724311594467048">"<ph name="EXTENSION_NAME" />" সক্ষম কৰিবনে?</translation>
 <translation id="5356315618422219272">Appview: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Chromiumৰ পৰা আঁতৰাওক</translation>
+<translation id="8935870030579407579">Chromiumৰ পৰা আঁতৰাওক</translation>
 <translation id="5456409301717116725">এই এক্সটেনশ্বনত ব্যক্তিগত চাবি অন্তর্ভুক্ত '<ph name="KEY_PATH" />' আছে। আপুনি হয়তো সেয়া কৰিবলৈ নোখোজে।</translation>
 <translation id="5485102783864353244">এপ্ যোগ কৰক</translation>
 <translation id="5486326529110362464">ব্যক্তিগত কীৰ বাবে ইনপুট মান থাকিবই লাগিব।</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">এই মেচিনটোৰ প্ৰশাসকৰ বাবে <ph name="EXTENSION_NAME" /> ইনষ্টল হৈ থকাটো আৱশ্যক। ইয়াক আনইনষ্টল কৰিব নোৱাৰি।</translation>
 <translation id="6027032947578871493"><ph name="VENDOR_NAME" />ৰ অজ্ঞাত প্ৰডাক্ট <ph name="PRODUCT_ID" /> (ক্ৰমিক নম্বৰ <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="VENDOR_ID" /> বিক্ৰেতাৰ <ph name="PRODUCT_NAME" /></translation>
-<translation id="6204922163963157461">আপোনাৰ কম্পিউটাৰৰ অন্য কোনো প্ৰ’গ্ৰামে এটা এপ্‌ যোগ কৰিছে যিয়ে Chromiumৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
+<translation id="781860506806892875">আপোনাৰ কম্পিউটাৰৰ অন্য কোনো প্ৰ’গ্ৰামে এটা এপ্‌ যোগ কৰিছে যিয়ে Chromiumৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">এক্সটেনশ্বন ল’ড কৰোতে আসোঁৱাহ হৈছে</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" />এ এটা এক্সটেনশ্বন যোগ দিছে, যিটোৱে Chromeৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">ব্যক্তিগত চাবিটো পঢ়িব পৰা নগ’ল।</translation>
-<translation id="6326175484149238433">Chromeৰ পৰা আঁতৰাওক</translation>
+
 <translation id="6391538222494443604">ইনপুট ডাইৰেক্টৰী থাকিবই লাগিব৷</translation>
 <translation id="641087317769093025">এক্সটেনশ্বন আনজিপ কৰিব পৰা নগ'ল</translation>
 <translation id="6542618148162044354">"<ph name="APP_NAME" />"এ আপোনাৰ ডিভাইচসমূহৰ মাজৰ এটা বা তাতকৈ বেছি ডিভাইচত এক্সেছৰ বাবে অনুৰোধ কৰি আছে:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">মেনিফেষ্ট ফাইলটো অমান্য</translation>
 <translation id="7217838517480956708">এই মেছিনৰ প্ৰশাসকৰ বাবে <ph name="EXTENSION_NAME" /> ইনষ্টল কৰি ৰখাটো আৱশ্যক। এইটো আঁতৰাব বা সংশোধন কৰিব নোৱাৰি।</translation>
 <translation id="7287143125007575591">এক্সেছ অস্বীকাৰ কৰা হৈছে।</translation>
-<translation id="760353356052806707">আপোনাৰ কম্পিউটাৰৰ অন্য কোনো প্ৰ’গ্ৰামে এটা এপ্‌ যোগ কৰিছে যিয়ে Chromeৰ কাৰ্যপ্ৰণালী সলনি কৰিব পাৰে।
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">ব্যক্তিগত কীৰ বাবে ইনপুট মান কোনো মান্য ফর্মেটৰ হ’বই লাগিব। (PKCS#8-যর্মেটৰ PEM-এনক’ড কৰা RSA কী)।</translation>
 <translation id="7658239707568436148">বাতিল কৰক</translation>
 <translation id="7766838926148951335">অনুমতিসমূহ গ্ৰহণ কৰক</translation>

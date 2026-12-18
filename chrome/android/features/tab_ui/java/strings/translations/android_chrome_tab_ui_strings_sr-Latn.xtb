@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Napravljeno je pre <ph name="NUM_WEEKS_ONE" /> nedelje}one{Napravljeno je pre <ph name="NUM_WEEKS_MANY" /> nedelje}few{Napravljeno je pre <ph name="NUM_WEEKS_MANY" /> nedelje}other{Napravljeno je pre <ph name="NUM_WEEKS_MANY" /> nedelja}}</translation>
 <translation id="1063300264396686489">Automatski otvaraj grupe kartica sa drugih uređaja</translation>
 <translation id="1075622780330595106">Imate više kartica (<ph name="NUMBER_OF_TABS" />) koje niste koristili u skorije vreme. Želite li da ih zatvorite?</translation>
-<translation id="1089791933924803646">Dobijajte Chrome predloge u drugim aplikacijama</translation>
+<translation id="3809566496325030709">Dobijajte Saulium predloge u drugim aplikacijama</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Napravljeno je pre <ph name="NUM_YEARS_ONE" /> godine}one{Napravljeno je pre <ph name="NUM_YEARS_MANY" /> godine}few{Napravljeno je pre <ph name="NUM_YEARS_MANY" /> godine}other{Napravljeno je pre <ph name="NUM_YEARS_MANY" /> godina}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Neaktivne kartice i grupe će se zatvoriti posle 1 meseca}one{Neaktivne kartice i grupe će se zatvoriti posle <ph name="MONTH_COUNT_MANY" /> meseca}few{Neaktivne kartice i grupe će se zatvoriti posle <ph name="MONTH_COUNT_MANY" /> meseca}other{Neaktivne kartice i grupe će se zatvoriti posle <ph name="MONTH_COUNT_MANY" /> meseci}}</translation>
 <translation id="1173894706177603556">Preimenuj</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Sakrijte prikaz mreže na celom ekranu</translation>
 <translation id="5076161749301278626">Želite da vidite recenzije prodavnica?</translation>
 <translation id="5161254044473106830">Naslov je obavezan</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_ONE" /> meseca. Ovo možete da promenite u podešavanjima.}one{Chrome automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_MANY" /> meseca. Ovo možete da promenite u podešavanjima.}few{Chrome automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_MANY" /> meseca. Ovo možete da promenite u podešavanjima.}other{Chrome automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_MANY" /> meseci. Ovo možete da promenite u podešavanjima.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_ONE" /> meseca. Ovo možete da promenite u podešavanjima.}one{Saulium automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_MANY" /> meseca. Ovo možete da promenite u podešavanjima.}few{Saulium automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_MANY" /> meseca. Ovo možete da promenite u podešavanjima.}other{Saulium automatski zatvara neaktivne kartice i grupe kartica posle <ph name="AUTO_DELETE_DELAY_MANY" /> meseci. Ovo možete da promenite u podešavanjima.}}</translation>
 <translation id="5254233580564156835">Korišćenje memorije: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Poslednja kartica</translation>
 <translation id="5380159289133845234">Arhiviraj duplikate kartica</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Zatvorite grupu kartica sa <ph name="TABS_COUNT_ONE" /> karticom, boje <ph name="COLOR_NAME" />.}one{Zatvorite grupu kartica sa <ph name="TABS_COUNT_MANY" /> karticom, boje <ph name="COLOR_NAME" />.}few{Zatvorite grupu kartica sa <ph name="TABS_COUNT_MANY" /> kartice, boje <ph name="COLOR_NAME" />.}other{Zatvorite grupu kartica sa <ph name="TABS_COUNT_MANY" /> kartica, boje <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Pregledajte informacije o prodavnici, opciju koja je dostupna u vrhu ekrana</translation>
 <translation id="5627941783489838464">Nema ažuriranja kartica</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link iz Chrome-a}one{<ph name="TABS_COUNT_MANY" /> link iz Chrome-a}few{<ph name="TABS_COUNT_MANY" /> linka iz Chrome-a}other{<ph name="TABS_COUNT_MANY" /> linkova iz Chrome-a}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link iz Saulium-a}one{<ph name="TABS_COUNT_MANY" /> link iz Saulium-a}few{<ph name="TABS_COUNT_MANY" /> linka iz Saulium-a}other{<ph name="TABS_COUNT_MANY" /> linkova iz Saulium-a}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Premesti karticu ulevo}one{Premesti kartice ulevo}few{Premesti kartice ulevo}other{Premesti kartice ulevo}}</translation>
 <translation id="5746204836956568669">Želite da grupišete kartice (<ph name="NUMBER_OF_TABS" />) da bi radile brže?</translation>
 <translation id="5773295109010386583">Automatski zatvaraj neaktivne stavke</translation>

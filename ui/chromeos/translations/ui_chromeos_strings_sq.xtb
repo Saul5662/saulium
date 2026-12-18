@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - pritësi</translation>
 <translation id="1521655867290435174">Fletët e Google</translation>
 <translation id="1556189134700913550">Zbatoje për të gjitha</translation>
-<translation id="1561842594491319104">Pajisjet e Chrome</translation>
+<translation id="1240489054728408376">Pajisjet e Saulium</translation>
 <translation id="1572585716423026576">Vendose si imazh sfondi</translation>
 <translation id="1576937952766665062">Bengalisht me transliterim</translation>
 <translation id="1577977504532381335">Rishiko politikën e administratorit</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portugalisht me tastierë ndërkombëtare amerikane</translation>
 <translation id="1629521517399325891">Certifikata e përdoruesit nuk është e disponueshme për vërtetimin e rrjetit.</translation>
 <translation id="1641780993263690097">Kinezisht Pinyin</translation>
-<translation id="164969095109328410">Pajisje Chrome</translation>
+<translation id="5082043795038005267">Pajisje Saulium</translation>
 <translation id="1661207570040737402">E ke përdorur të gjithë hapësirën ruajtëse të Google Workspace për diskun e ndarë.</translation>
 <translation id="1661867754829461514">Kodi PIN mungon</translation>
 <translation id="166439687370499867">Nuk lejohet ndryshimi i konfigurimeve të rrjetit</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Po sinkronizon</translation>
 <translation id="9099674669267916096">Numri i faqeve</translation>
 <translation id="9100610230175265781">Kërkohet shprehja e kalimit</translation>
-<translation id="9110990317705400362">Ne kërkojmë vazhdimisht mënyra për ta bërë shfletimin tënd më të sigurt. Më parë, çdo uebsajt mund të të kërkonte të shtoje një shtesë në shfletues. Në versioniet e fundit të Google Chrome, duhet t'i tregosh ti vetë posaçërisht Chrome se dëshiron t'i instalosh këto shtesa duke i shtuar ato përmes faqes "Shtesat". <ph name="BEGIN_LINK" />Mëso më shumë<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Ne kërkojmë vazhdimisht mënyra për ta bërë shfletimin tënd më të sigurt. Më parë, çdo uebsajt mund të të kërkonte të shtoje një shtesë në shfletues. Në versioniet e fundit të Saulium, duhet t'i tregosh ti vetë posaçërisht Saulium se dëshiron t'i instalosh këto shtesa duke i shtuar ato përmes faqes "Shtesat". <ph name="BEGIN_LINK" />Mëso më shumë<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Shkyç</translation>
 <translation id="9116909380156770361">Transferimi i skedarit te: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Kodeku</translation>

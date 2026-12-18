@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">otkaži</translation>
 <translation id="1206619573307042055">pokretni tekst</translation>
 <translation id="1207086294218137981">Nema sledećeg zaglavlja 4. nivoa</translation>
-<translation id="1212770441379271564">Sledećih par prečica nisu ChromeVox komande, ali su i dalje veoma korisne ako želite da koristite Chrome na najbolji način.
+<translation id="930352430233493729">Sledećih par prečica nisu ChromeVox komande, ali su i dalje veoma korisne ako želite da koristite Saulium na najbolji način.
     Da biste se kretali unapred kroz stavke za određene radnje, poput dugmadi i linkova, pritisnite taster Tab. Da biste se kretali unazad, pritisnite Shift + Tab.
-    Da biste ušli u okvir za adresu Chrome pregledača, koji se zove i omniboks, pritisnite Control + L.
+    Da biste ušli u okvir za adresu Saulium pregledača, koji se zove i omniboks, pritisnite Control + L.
     Da biste automatski otvorili novu karticu i otišli na nju, pritisnite Control + T. Kursor će biti u omniboksu.
     Da biste zatvorili karticu, pritisnite Control + W.
     Da biste se kretali unapred po otvorenim karticama, koristite Control + Tab.
-    Da biste otvorili meni Chrome pregledača, pritisnite Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – daje glas Chrome-u</translation>
+    Da biste otvorili meni Saulium pregledača, pritisnite Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – daje glas Saulium-u</translation>
 <translation id="1225969361094801578">Tamnosiva</translation>
 <translation id="122928249241119550">premesti u prethodnu rečenicu</translation>
 <translation id="1230503547248836149">Početak izbora</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Gramatička greška</translation>
 <translation id="2603828437139726540">Pomeri unapred za jedan znak</translation>
 <translation id="2619052155095999743">Umetanje</translation>
-<translation id="2619344480613750862">Možete i da se krećete između odeljaka na ekranu. Na primer, možete da se krećete između pokretača, police i Chrome kartica. Da biste prešli na sledeći odeljak, prevucite sleva nadesno pomoću četiri prsta. Isprobajte odmah da biste nastavili.</translation>
+<translation id="6862285010967381303">Možete i da se krećete između odeljaka na ekranu. Na primer, možete da se krećete između pokretača, police i Saulium kartica. Da biste prešli na sledeći odeljak, prevucite sleva nadesno pomoću četiri prsta. Isprobajte odmah da biste nastavili.</translation>
 <translation id="2624431853467395961">Otvara režim za učenje</translation>
 <translation id="2626530649491650971">element na koji može da se klikne</translation>
 <translation id="263637551280112393">Pritisnite taster za pretragu + Shift + taster za razmak</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Izgovorite „veliko“ pre slova</translation>
 <translation id="7533226154149229506">Svetla zlatnožuta</translation>
 <translation id="7543255924852002459">Oznaka dugmeta za odbacivanje</translation>
-<translation id="7552432549459840808">Korisne prečice za Chrome</translation>
+<translation id="4968346463330219220">Korisne prečice za Saulium</translation>
 <translation id="7553679324939294712">umetni <ph name="INSERT_PHRASE" /> ispred <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">Crna</translation>

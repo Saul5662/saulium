@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> ہفتہ پہلے تخلیق کیا گیا}other{<ph name="NUM_WEEKS_MANY" /> ہفتے پہلے تخلیق کیا گیا}}</translation>
 <translation id="1063300264396686489">دوسرے آلات سے ٹیب گروپس کو خودکار طور پر کھولیں</translation>
 <translation id="1075622780330595106">آپ کے ٹیبز میں سے <ph name="NUMBER_OF_TABS" /> کا استعمال حال میں نہیں ہوا ہے۔ انہیں بند کریں؟</translation>
-<translation id="1089791933924803646">‏دیگر ایپس میں Chrome کی تجاویز حاصل کریں</translation>
+<translation id="3809566496325030709">‏دیگر ایپس میں Saulium کی تجاویز حاصل کریں</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> سال پہلے تخلیق کیا گیا}other{<ph name="NUM_YEARS_MANY" /> سال پہلے تخلیق کیا گیا}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{غیر فعال ٹیبز اور گروپس کو 1 ماہ کے بعد بند کر دیا جائے گا}other{غیر فعال ٹیبز اور گروپس کو <ph name="MONTH_COUNT_MANY" /> ماہ بعد بند کر دیا جائے گا}}</translation>
 <translation id="1173894706177603556">نام بدلیں</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">پوری اسکرین گرڈ کو چھپائیں</translation>
 <translation id="5076161749301278626">اسٹور کے جائزے دیکھیں؟</translation>
 <translation id="5161254044473106830">عنوان درکار ہے</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{‏‫Chrome خودکار طور پر غیر فعال ٹیبز اور ٹیب گروپس کو <ph name="AUTO_DELETE_DELAY_ONE" /> ماہ بعد بند کر دیتا ہے۔ آپ ترتیبات میں اسے تبدیل کر سکتے ہیں۔}other{‏‫Chrome خودکار طور پر غیر فعال ٹیبز اور ٹیب گروپس کو <ph name="AUTO_DELETE_DELAY_MANY" /> ماہ بعد بند کر دیتا ہے۔ آپ ترتیبات میں اسے تبدیل کر سکتے ہیں۔}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{‏‫Saulium خودکار طور پر غیر فعال ٹیبز اور ٹیب گروپس کو <ph name="AUTO_DELETE_DELAY_ONE" /> ماہ بعد بند کر دیتا ہے۔ آپ ترتیبات میں اسے تبدیل کر سکتے ہیں۔}other{‏‫Saulium خودکار طور پر غیر فعال ٹیبز اور ٹیب گروپس کو <ph name="AUTO_DELETE_DELAY_MANY" /> ماہ بعد بند کر دیتا ہے۔ آپ ترتیبات میں اسے تبدیل کر سکتے ہیں۔}}</translation>
 <translation id="5254233580564156835">میموری کا استعمال: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">آپ کا آخری ٹیب</translation>
 <translation id="5380159289133845234">ڈپلیکیٹ ٹیبز کو آرکائیو کریں</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> ٹیب، <ph name="COLOR_NAME" /> رنگ کے ساتھ ٹیب گروپ کو بند کریں}other{<ph name="TABS_COUNT_MANY" /> ٹیبز، <ph name="COLOR_NAME" /> رنگ کے ساتھ ٹیب گروپ کو بند کریں}}</translation>
 <translation id="5556417849629758491">اسٹور کی معلومات دیکھنے کا اختیار اسکرین کے اوپری حصے کے قریپ دستیاب ہے</translation>
 <translation id="5627941783489838464">کوئی ٹیب اپ ڈیٹ نہیں ہے</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{‏Chrome سے <ph name="TABS_COUNT_ONE" /> لنک}other{‏Chrome سے <ph name="TABS_COUNT_MANY" /> لنکس}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{‏Saulium سے <ph name="TABS_COUNT_ONE" /> لنک}other{‏Saulium سے <ph name="TABS_COUNT_MANY" /> لنکس}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{ٹیب کو بائیں طرف منتقل کریں}other{ٹیبز کو بائیں طرف منتقل کریں}}</translation>
 <translation id="5746204836956568669">زیادہ تیز کام کرنے کیلئے، <ph name="NUMBER_OF_TABS" /> ٹیبز کو گروپ بند کریں؟</translation>
 <translation id="5773295109010386583">غیر فعال آئٹمز کو خودکار طور پر بند کریں</translation>

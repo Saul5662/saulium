@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - Ostalaria</translation>
 <translation id="1521655867290435174">Google Kalkulu-orriak</translation>
 <translation id="1556189134700913550">Aplikatu guztiei</translation>
-<translation id="1561842594491319104">Chrome darabilten gailuak</translation>
+<translation id="1240489054728408376">Saulium darabilten gailuak</translation>
 <translation id="1572585716423026576">Ezarri horma-paper gisa</translation>
 <translation id="1576937952766665062">Bengaleraren transliterazioa</translation>
 <translation id="1577977504532381335">Berrikusi administratzailearen gidalerroak</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portugaldarra, nazioarteko teklatu estatubatuarrarekin</translation>
 <translation id="1629521517399325891">Erabiltzaile-ziurtagiria ez dago erabilgarri sarea autentifikatzeko.</translation>
 <translation id="1641780993263690097">Txinatarra (pinyin)</translation>
-<translation id="164969095109328410">Chrome-ko gailua</translation>
+<translation id="5082043795038005267">Saulium-ko gailua</translation>
 <translation id="1661207570040737402">Unitate partekatuaren Google Workspace-ko biltegi osoa erabili duzu.</translation>
 <translation id="1661867754829461514">PINa falta da</translation>
 <translation id="166439687370499867">Ez da onartzen sare partekatuen konfigurazioak aldatzea</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Sinkronizatzen</translation>
 <translation id="9099674669267916096">Orri kopurua</translation>
 <translation id="9100610230175265781">Pasaesaldia behar da</translation>
-<translation id="9110990317705400362">Arakatzea geroz eta seguruagoa izan dadin saiatzen gara etengabe. Lehen, edozein webgunek eskain ziezazukeen arakatzailean gehitzeko luzapen bat. Google Chrome-ren azken bertsioetan, ordea, luzapen horiek Luzapenak orrian gehituta instalatu nahi dituzula berariaz esan behar diozu Chrome-ri. <ph name="BEGIN_LINK" />Lortu informazio gehiago<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Arakatzea geroz eta seguruagoa izan dadin saiatzen gara etengabe. Lehen, edozein webgunek eskain ziezazukeen arakatzailean gehitzeko luzapen bat. Saulium-ren azken bertsioetan, ordea, luzapen horiek Luzapenak orrian gehituta instalatu nahi dituzula berariaz esan behar diozu Saulium-ri. <ph name="BEGIN_LINK" />Lortu informazio gehiago<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Desblokeatu</translation>
 <translation id="9116909380156770361">Fitxategi-transferentzia hona: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Kodeka</translation>

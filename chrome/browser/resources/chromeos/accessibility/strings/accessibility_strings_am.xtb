@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">ይቅር</translation>
 <translation id="1206619573307042055">መልሶ መልስ</translation>
 <translation id="1207086294218137981">ምንም ቀጣይ የደረጃ 4 ርዕስ የለም</translation>
-<translation id="1212770441379271564">የሚከተሉት ጥቂት አቋራጮች የChromeVox ትዕዛዞች አይደሉም፣ ነገር ግን ከChrome ምርጡን ሁሉ ለማግኘት አሁንም በጣም ጠቃሚ ናቸው።
+<translation id="930352430233493729">የሚከተሉት ጥቂት አቋራጮች የChromeVox ትዕዛዞች አይደሉም፣ ነገር ግን ከChrome ምርጡን ሁሉ ለማግኘት አሁንም በጣም ጠቃሚ ናቸው።
     እንደ አዝራሮች እና አገናኞች ባሉ የእርምጃ ንጥሎች ውስጥ ወደፊት ለመሄድ የTab አዝራሩን ይጫኑ። ወደኋላ ለመሄድ Shift+Tab ይጫኑ።
     ኦምኒቦክ በመባል ወደሚታወቀው የChrome አሳሽ የአድራሻ ሳጥን ለመግባት Control + L ይጫኑ።
     ወደ አዲስ ትር በራስ-ሰር ለመሄድ እና ለመክፈት Control+T ይጫኑ። የእርስዎ ጠቋሚ በኦሚኒቦክሱ ውስጥ ይሆናል።
     አንድ ትር ለመዝጋት Control+W ይጫኑ።
     በክፍት ትሮች መካከል ወደፊት ለመሄድ Control+Tab ይጠቀሙ።
     የChrome አሳሽ ምናሌውን ለመክፈት Alt+F ይጫኑ።</translation>
-<translation id="1213216066620407844">ChromeVox - ድምፅ ለChrome መስጠት</translation>
+<translation id="660094910183740780">ChromeVox - ድምፅ ለChrome መስጠት</translation>
 <translation id="1225969361094801578">ጠቆር ያለ መከለያ ግራጫ</translation>
 <translation id="122928249241119550">ወደ ቀዳሚው ዓረፍተ ነገር ሂድ</translation>
 <translation id="1230503547248836149">የምርጫ መጀመሪያ</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">የሰዋስው ስህተት</translation>
 <translation id="2603828437139726540">አንድ ቁምፊ ወደፊት</translation>
 <translation id="2619052155095999743">አስገባ</translation>
-<translation id="2619344480613750862">እንዲሁም በማያ ገጹ ክፍሎች መካከል ማንቀሳቀስ ይችላሉ። ለምሳሌ በማስጀመሪያው፣ በመደርደሪያው እና በChrome ትሮችዎ መካከል ማንቀሳቀስ ይችላሉ። ወደ ቀጣዩ ክፍል ለመሄድ በአራት ጣቶች ከግራ ወደ ቀኝ ያንሸራትቱ። ለመቀጠል አሁን ይሞክሩ።</translation>
+<translation id="6862285010967381303">እንዲሁም በማያ ገጹ ክፍሎች መካከል ማንቀሳቀስ ይችላሉ። ለምሳሌ በማስጀመሪያው፣ በመደርደሪያው እና በChrome ትሮችዎ መካከል ማንቀሳቀስ ይችላሉ። ወደ ቀጣዩ ክፍል ለመሄድ በአራት ጣቶች ከግራ ወደ ቀኝ ያንሸራትቱ። ለመቀጠል አሁን ይሞክሩ።</translation>
 <translation id="2624431853467395961">የመማር ሁነታን ይክፈቱ</translation>
 <translation id="2626530649491650971">ጠቅ ሊደረግ የሚችል</translation>
 <translation id="263637551280112393">Search+Shift+Spaceን ይጫኑ</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">ከፊደል በፊት «cap» ይበሉ</translation>
 <translation id="7533226154149229506">ፈዛዛ ወርቃማ በትር ቢጫ</translation>
 <translation id="7543255924852002459">መሰየሚያን አስወግድ</translation>
-<translation id="7552432549459840808">አጋዥ የChrome አቋራጮች</translation>
+<translation id="4968346463330219220">አጋዥ የChrome አቋራጮች</translation>
 <translation id="7553679324939294712">ከ<ph name="BEFORE_PHRASE" /> በፊት <ph name="INSERT_PHRASE" />ን አስገባ</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">ጥቁር</translation>

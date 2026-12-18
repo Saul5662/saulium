@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="is">
 <translation id="10146536653536065">Setja upp „<ph name="EXTENSION_NAME" />“</translation>
-<translation id="1070377999570795893">Annað forrit í tölvunni þinni bætti við viðbót sem gæti breytt því hvernig Chrome virkar.
+<translation id="4392167039500301185">Annað forrit í tölvunni þinni bætti við viðbót sem gæti breytt því hvernig Saulium virkar.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Virkja þema</translation>
 <translation id="1135328998467923690">Pakkinn er ógildur: „<ph name="ERROR_CODE" />“.</translation>
 <translation id="1140871961407805696">Snýr að umhverfi</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" /> bætti við viðbót sem gæti breytt því hvernig Chromium virkar.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" /> bætti við viðbót sem gæti breytt því hvernig Saulium virkar.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Mistókst að flytja út einkalykil.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Senda</translation>
 <translation id="1485015260175968628">Nú getur þetta gert eftirfarandi:</translation>
 <translation id="1556537182262721003">Ekki var hægt að færa viðbótamöppuna inn í prófílinn.</translation>
-<translation id="1585717515139318619">Annað forrit í tölvunni þinni bætti við þema sem gæti breytt því hvernig Chrome virkar.
+<translation id="2535075873413961710">Annað forrit í tölvunni þinni bætti við þema sem gæti breytt því hvernig Saulium virkar.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Ekki tókst að hlaða CSS-stílsniðið" „<ph name="RELATIVE_PATH" />“ fyrir skriftu.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Mistókst að skipta út crx-skrá. Athugaðu hvort skráin er í notkun.</translation>
 <translation id="3163201441334626963">Óþekkt vara <ph name="PRODUCT_ID" /> frá framleiðandanum <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">Fyrirtækið þitt hefur lokað á aðgang að þessari viðbót.</translation>
-<translation id="3183357154200327217">Annað forrit í tölvunni þinni bætti þema við sem gæti breytt því hvernig Chromium virkar.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">Forrit með upplýsingaskráreigindina „kiosk_only“ verður að vera uppsett í sjálfsalastillingu ChromeOS</translation>
 <translation id="3364986687961713424">Frá kerfisstjóra: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (raðnúmer <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Hafna</translation>
 <translation id="3984413272403535372">Villa við að undirrita viðbót.</translation>
 <translation id="4014432863917027322">Gera við „<ph name="EXTENSION_NAME" />“?</translation>
-<translation id="4061696872429826774">Annað forrit í tölvunni þinni bætti viðbót við sem gæti breytt því hvernig Chromium virkar.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Fyrirtækið þitt hefur lokað fyrir aðgang að þessum viðbótarflokki.</translation>
 <translation id="4233778200880751280">Ekki var hægt að hlaða upplýsingasíðuna „<ph name="ABOUT_PAGE" />“.</translation>
 <translation id="424963718355121712">Hýsa verður forrit á hýslinum sem þau hafa áhrif á</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Viðbótin krefst „<ph name="IMPORT_NAME" />“ með „<ph name="IMPORT_VERSION" />“ eða nýrri útgáfu en aðeins útgáfa „<ph name="INSTALLED_VERSION" />“ er uppsett</translation>
 <translation id="4660476621274971848">Búist var við útgáfunni „<ph name="EXPECTED_VERSION" />“ en útgáfan er „<ph name="NEW_ID" />“</translation>
 <translation id="471800408830181311">Mistókst að skila einkalykli.</translation>
-<translation id="4811956658694082538">Ekki tókst að setja pakkann upp vegna þess að hjálparforritsferli hrundi. Prófaðu að endurræsa Chrome og reyna aftur.</translation>
+<translation id="1713780338723593808">Ekki tókst að setja pakkann upp vegna þess að hjálparforritsferli hrundi. Prófaðu að endurræsa Saulium og reyna aftur.</translation>
 <translation id="4988792151665380515">Mistókst að flytja út opinberan lykil.</translation>
 <translation id="501057610015570208">Forrit með upplýsingaskráreigindina „kiosk_only“ verður að vera uppsett í sjálfsalastillingu ChromeOS Flex</translation>
 <translation id="5026754133087629784">Vefgluggi: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">Nýjasta útgáfa <ph name="EXTENSION_NAME" /> hefur verið gerð óvirk því að hún krefst frekari heimilda.</translation>
 <translation id="5242724311594467048">Kveikja á „<ph name="EXTENSION_NAME" />“?</translation>
 <translation id="5356315618422219272">Forritsgluggi: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Fjarlægja úr Chromium</translation>
+<translation id="8935870030579407579">Fjarlægja úr Saulium</translation>
 <translation id="5456409301717116725">Þessi viðbót inniheldur lykilskrána „<ph name="KEY_PATH" />“. Þetta er líklega eitthvað sem þú vilt ekki.</translation>
 <translation id="5485102783864353244">Bæta forriti við</translation>
 <translation id="5486326529110362464">Inntaksgildi einkalykils verður að vera til staðar.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Stjórnandi þessarar vélar krefst þess að <ph name="EXTENSION_NAME" /> sé uppsett. Ekki er hægt að fjarlægja hana.</translation>
 <translation id="6027032947578871493">Óþekkt vara <ph name="PRODUCT_ID" /> frá <ph name="VENDOR_NAME" /> (raðnúmer <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> frá framleiðandanum <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">Annað forrit í tölvunni þinni bætti forriti við sem gæti breytt því hvernig Chromium virkar.
+<translation id="781860506806892875">Annað forrit í tölvunni þinni bætti forriti við sem gæti breytt því hvernig Saulium virkar.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Villa við að hlaða viðbót</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" /> bætti við viðbót sem gæti breytt því hvernig Chrome virkar.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Mistókst að lesa einkalykil.</translation>
-<translation id="6326175484149238433">Fjarlægja úr Chrome</translation>
+
 <translation id="6391538222494443604">Inntaksmappa verður að vera fyrir hendi.</translation>
 <translation id="641087317769093025">Ekki var hægt að afþjappa viðbót</translation>
 <translation id="6542618148162044354">„<ph name="APP_NAME" />“ biður um aðgang að einu eða fleiri tækjum:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Upplýsingaskráin er ógild</translation>
 <translation id="7217838517480956708">Stjórnandi þessarar vélar krefst þess að <ph name="EXTENSION_NAME" /> sé sett upp. Ekki er hægt að fjarlægja hana eða breyta.</translation>
 <translation id="7287143125007575591">Aðgangur ekki veittur.</translation>
-<translation id="760353356052806707">Annað forrit í tölvunni þinni bætti við forriti sem gæti breytt því hvernig Chrome virkar.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Inntaksgildi einkalykils verður að vera gilt snið (RSA-lykill á PKCS#8-sniði með PEM-kóðun).</translation>
 <translation id="7658239707568436148">Hætta við</translation>
 <translation id="7766838926148951335">Samþykkja heimildir</translation>

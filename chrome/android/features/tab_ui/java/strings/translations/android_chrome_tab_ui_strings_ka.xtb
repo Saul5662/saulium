@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{შეიქმნა <ph name="NUM_WEEKS_ONE" /> კვირის წინ}other{შეიქმნა <ph name="NUM_WEEKS_MANY" /> კვირის წინ}}</translation>
 <translation id="1063300264396686489">ჩანართების ჯგუფების სხვა მოწყობილობებიდან ავტომატურად გახსნა</translation>
 <translation id="1075622780330595106">თქვენი <ph name="NUMBER_OF_TABS" /> ჩანართი ბოლო დროს არ გამოგიყენებიათ. გსურთ მათი დახურვა?</translation>
-<translation id="1089791933924803646">Chrome-ის შემოთავაზებების მიღება სხვა აპებში</translation>
+<translation id="3809566496325030709">Saulium-ის შემოთავაზებების მიღება სხვა აპებში</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{შეიქმნა <ph name="NUM_YEARS_ONE" /> წლის წინ}other{შეიქმნა <ph name="NUM_YEARS_MANY" /> წლის წინ}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{არააქტიური ჩანართები და ჯგუფები დაიხურება 1 თვის შემდეგ}other{არააქტიური ჩანართები და ჯგუფები დაიხურება <ph name="MONTH_COUNT_MANY" /> თვის შემდეგ}}</translation>
 <translation id="1173894706177603556">სახელის შეცვლა</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">სრულეკრანიანი ბადის დამალვა</translation>
 <translation id="5076161749301278626">გსურთ, ნახოთ მიმოხილვები მაღაზიიდან?</translation>
 <translation id="5161254044473106830">საჭიროა სათაური</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome ავტომატურად ხურავს არააქტიურ ჩანართებსა და ჩანართების ჯგუფებს <ph name="AUTO_DELETE_DELAY_ONE" /> თვის შემდეგ. ამის შეცვლა პარამეტრებში შეგიძლიათ.}other{Chrome ავტომატურად ხურავს არააქტიურ ჩანართებს და ჩანართების ჯგუფებს <ph name="AUTO_DELETE_DELAY_MANY" /> თვის შემდეგ. ამის შეცვლა პარამეტრებში შეგიძლიათ.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium ავტომატურად ხურავს არააქტიურ ჩანართებსა და ჩანართების ჯგუფებს <ph name="AUTO_DELETE_DELAY_ONE" /> თვის შემდეგ. ამის შეცვლა პარამეტრებში შეგიძლიათ.}other{Saulium ავტომატურად ხურავს არააქტიურ ჩანართებს და ჩანართების ჯგუფებს <ph name="AUTO_DELETE_DELAY_MANY" /> თვის შემდეგ. ამის შეცვლა პარამეტრებში შეგიძლიათ.}}</translation>
 <translation id="5254233580564156835">მეხსიერების მოხმარება: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">თქვენი ბოლო ჩანართი</translation>
 <translation id="5380159289133845234">დუბლირებული ჩანართების დაარქივება</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{დახურეთ ჩანართების <ph name="TABS_COUNT_ONE" />-ჩანართიანი <ph name="COLOR_NAME" /> ფერის ჯგუფი.}other{დახურეთ ჩანართების <ph name="TABS_COUNT_MANY" />-ჩანართიანი <ph name="COLOR_NAME" /> ფერის ჯგუფი.}}</translation>
 <translation id="5556417849629758491">მაღაზიის ინფორმაციის ნახვა, ვარიანტი ხელმისაწვდომია ეკრანის ზედა ნაწილთან</translation>
 <translation id="5627941783489838464">ჩანართის შესახებ განახლებები არ არის</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> ბმული Chrome-იდან}other{<ph name="TABS_COUNT_MANY" /> ბმული Chrome-იდან}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> ბმული Saulium-იდან}other{<ph name="TABS_COUNT_MANY" /> ბმული Saulium-იდან}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{ჩანართის მარცხნივ გადატანა}other{ჩანართების მარცხნივ გადატანა}}</translation>
 <translation id="5746204836956568669">გსურთ, დააჯგუფოთ <ph name="NUMBER_OF_TABS" /> ჩანართი, რომ უფრო სწრაფად იმუშაოთ?</translation>
 <translation id="5773295109010386583">არააქტიური ერთეულების ავტომატურად დახურვა</translation>

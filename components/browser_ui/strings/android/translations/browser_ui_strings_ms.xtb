@@ -7,9 +7,9 @@
 <translation id="1046742265332833834">Tema biru</translation>
 <translation id="1070329623210597193">Fail yang boleh dilihat atau diedit oleh laman ini</translation>
 <translation id="1074758928858737435">Anda boleh meminta untuk melihat versi desktop laman</translation>
-<translation id="1089791933924803646">Dapatkan cadangan Chrome pada apl lain</translation>
+<translation id="3809566496325030709">Dapatkan cadangan Saulium pada apl lain</translation>
 <translation id="1109482864356262001">Ciri yang memerlukan penderia gerakan atau cahaya tidak akan berfungsi</translation>
-<translation id="1126523729897810826">Lengkapkan tindakan yang dicadangkan di bawah untuk memanfaatkan Chrome sepenuhnya</translation>
+<translation id="108139174226183149">Lengkapkan tindakan yang dicadangkan di bawah untuk memanfaatkan Saulium sepenuhnya</translation>
 <translation id="113098737392899175">Navigasi halaman dengan kursor teks apabila papan kekunci disambungkan</translation>
 <translation id="1148624853678088576">Anda telah bersedia!</translation>
 <translation id="1178015372320901893">Helaian bawah pintasan saya</translation>
@@ -18,7 +18,7 @@
 <translation id="1192844206376121885">Tindakan ini akan memadamkan semua data dan kuki yang disimpan oleh <ph name="ORIGIN" />.</translation>
 <translation id="1199963004393929848">Tema hijau</translation>
 <translation id="1201402288615127009">Seterusnya</translation>
-<translation id="1240190568154816272">Petua Chrome</translation>
+<translation id="5464702445293005370">Petua Saulium</translation>
 <translation id="1242008676835033345">Dibenamkan pada <ph name="WEBSITE_URL" /></translation>
 <translation id="1263609676484797429">Ketik Apl &gt; Apl lalai</translation>
 <translation id="1264694639515903274">Kini anda boleh menyesuaikan halaman utama anda</translation>
@@ -39,7 +39,7 @@
 <translation id="1409338233051621926">Ketik Apl kemudian ketik Apl lalai</translation>
 <translation id="1414315029670184034">Jangan benarkan laman menggunakan kamera anda</translation>
 <translation id="1415402041810619267">URL terpangkas</translation>
-<translation id="1415855080660575082">Benarkan Chrome berkongsi tab terbaharu anda dengan peranti anda untuk melihat tab tersebut dalam senarai apl dan hasil carian peranti anda. Anda boleh menghidupkan atau mematikan ciri ini dalam tetapan Chrome.</translation>
+<translation id="1366206358642717483">Benarkan Saulium berkongsi tab terbaharu anda dengan peranti anda untuk melihat tab tersebut dalam senarai apl dan hasil carian peranti anda. Anda boleh menghidupkan atau mematikan ciri ini dalam tetapan Saulium.</translation>
 <translation id="1420688843103859429">Navigasi ke belakang dan ke hadapan dengan meleret menggunakan dua jari pada pad sentuh</translation>
 <translation id="1442081309487427303">Hidupkan pautan Mod Membaca</translation>
 <translation id="1448064542941920355">Zum keluar</translation>
@@ -54,7 +54,7 @@
 <translation id="1538031354170655462">Laman biasanya menggunakan Komunikasi Medan Dekat (NFC) untuk berfungsi dengan tag atau peranti berdekatan, seperti mengimbas lencana atau membuat bayaran tanpa sentuhan</translation>
 <translation id="1547123415014299762">Kuki pihak ketiga dibenarkan</translation>
 <translation id="1565353932454306569"><ph name="ORIGIN" /> – Seret daripada bahagian sisi skrin untuk keluar daripada skrin penuh.</translation>
-<translation id="1569054338208717605">Mempercepat laman dengan enjin V8 Chrome tetapi Chrome menjadi kurang tahan sedikit terhadap serangan</translation>
+<translation id="2775464552375798337">Mempercepat laman dengan enjin V8 Saulium tetapi Saulium menjadi kurang tahan sedikit terhadap serangan</translation>
 <translation id="1593426485665524382">Tindakan baharu tersedia berdekatan bahagian atas skrin</translation>
 <translation id="1594521731409209842">Cubit skrin untuk mengubah saiz foto</translation>
 <translation id="1599268789440304082">Helaian persediaan dibuka</translation>
@@ -81,7 +81,7 @@
 <translation id="1781533683087883868">Matikan pautan Mod Membaca</translation>
 <translation id="1785415724048343560">Disyorkan untuk pengalaman terbaik</translation>
 <translation id="1796588414813960292">Ciri yang memerlukan bunyi tidak akan berfungsi</translation>
-<translation id="1816835383954230954">Apabila dihidupkan, Chrome berfungsi dengan lebih pantas dan ciri yang menggunakan JavaScript sepatutnya berfungsi seperti spesifikasinya. Apabila dimatikan, prestasi akan berkurang tetapi menjadikan V8 lebih tahan terhadap serangan.</translation>
+<translation id="6471581754407078335">Apabila dihidupkan, Saulium berfungsi dengan lebih pantas dan ciri yang menggunakan JavaScript sepatutnya berfungsi seperti spesifikasinya. Apabila dimatikan, prestasi akan berkurang tetapi menjadikan V8 lebih tahan terhadap serangan.</translation>
 <translation id="1818308510395330587">Untuk membolehkan <ph name="APP_NAME" /> menggunakan AR, hidupkan juga kamera dalam <ph name="BEGIN_LINK" />Tetapan Android<ph name="END_LINK" />.</translation>
 <translation id="1822318649925991542">Tukar kedudukan untuk menyesuaikan pengalaman penyemakan imbas anda</translation>
 <translation id="1848033246551405023">Fon Sans Serif</translation>
@@ -139,7 +139,7 @@
 <translation id="2347601491101454548">Helaian bawah pintasan saya dibuka pada ketinggian separuh</translation>
 <translation id="2359808026110333948">Teruskan</translation>
 <translation id="2364212713469273030"><ph name="ORIGIN" /> – Seret daripada bahagian atas dan leret dari sisi kiri atau kanan untuk keluar daripada skrin penuh.</translation>
-<translation id="2379925928934107488">Gunakan tema gelap pada laman apabila Chrome menggunakan tema gelap, jika boleh</translation>
+<translation id="2265723169633191887">Gunakan tema gelap pada laman apabila Saulium menggunakan tema gelap, jika boleh</translation>
 <translation id="2390272837142897736">Zum masuk</translation>
 <translation id="2397689164757137845">Dibenarkan • Tepat</translation>
 <translation id="2402980924095424747"><ph name="MEGABYTES" /> MB</translation>
@@ -151,7 +151,7 @@
 <translation id="2433507940547922241">Tampilan</translation>
 <translation id="2434158240863470628">Muat turun selesai: <ph name="SEPARATOR" /><ph name="BYTES_DOWNLOADED" /></translation>
 <translation id="2442870161001914531">Sentiasa minta laman desktop</translation>
-<translation id="2445311670906052406">Kini Chrome berkongsi tab terbaharu anda dengan peranti anda. Anda akan melihat tab tersebut dalam senarai apl dan hasil carian peranti anda. Anda boleh mematikan ciri ini dalam tetapan Chrome pada bila-bila masa.</translation>
+<translation id="3154192045561131895">Kini Saulium berkongsi tab terbaharu anda dengan peranti anda. Anda akan melihat tab tersebut dalam senarai apl dan hasil carian peranti anda. Anda boleh mematikan ciri ini dalam tetapan Saulium pada bila-bila masa.</translation>
 <translation id="245322989586167203">Laman biasanya menyambung kepada port bersiri untuk ciri pemindahan data, seperti menyediakan rangkaian anda</translation>
 <translation id="2469312991797799607">Tindakan ini akan memadamkan semua data dan kuki untuk <ph name="ORIGIN" /> dan semua laman di bawah domain ini</translation>
 <translation id="2482878487686419369">Pemberitahuan</translation>
@@ -162,7 +162,7 @@
 <translation id="2536779053640817375">Dibenarkan pada masa ini • Tepat</translation>
 <translation id="2544997614631598250">Tema warna gelap</translation>
 <translation id="2546283357679194313">Kuki dan data tapak</translation>
-<translation id="2553552004849639664">Dapatkan perlindungan Chrome yang paling kukuh terhadap ancaman dalam talian</translation>
+<translation id="3215420583048297727">Dapatkan perlindungan Saulium yang paling kukuh terhadap ancaman dalam talian</translation>
 <translation id="2570922361219980984">Akses lokasi turut dimatikan untuk peranti ini. Hidupkannya dalam <ph name="BEGIN_LINK" />Tetapan Android<ph name="END_LINK" />.</translation>
 <translation id="2586657967955657006">Papan Keratan</translation>
 <translation id="2588271083332682494">Berkemas dengan kumpulan tab</translation>
@@ -187,13 +187,13 @@
 <translation id="2795716239552913152">Tapak biasanya menggunakan lokasi anda untuk ciri atau maklumat yang berkaitan, seperti berita tempatan atau kedai berdekatan</translation>
 <translation id="2800760947029405028">Muat naik imej</translation>
 <translation id="2802908157808345702">Jangan benarkan laman menghantar kandungan timbul dan menggunakan ubah hala</translation>
-<translation id="2814830417943086299">Kini Chrome memaparkan tab terbaharu anda dalam senarai apl dan hasil carian peranti anda. Anda boleh mematikan ciri ini dalam tetapan Chrome pada bila-bila masa.</translation>
+<translation id="400546719001537677">Kini Saulium memaparkan tab terbaharu anda dalam senarai apl dan hasil carian peranti anda. Anda boleh mematikan ciri ini dalam tetapan Saulium pada bila-bila masa.</translation>
 <translation id="2822354292072154809">Adakah anda pasti mahu menetapkan semula semua kebenaran tapak untuk <ph name="CHOSEN_OBJECT_NAME" />?</translation>
-<translation id="2848335882304088250">Kini anda boleh memanfaatkan Chrome sepenuhnya pada peranti anda.</translation>
+<translation id="3666564940547480259">Kini anda boleh memanfaatkan Saulium sepenuhnya pada peranti anda.</translation>
 <translation id="2850913818900871965">Minta paparan mudah alih</translation>
 <translation id="2870560284913253234">Tapak</translation>
 <translation id="2874939134665556319">Lagu sebelumnya</translation>
-<translation id="2890412325133442491">Lalai Chrome</translation>
+<translation id="1020832829433670565">Lalai Saulium</translation>
 <translation id="2891975107962658722">Sekat laman daripada menyimpan data pada peranti anda</translation>
 <translation id="2903493209154104877">Alamat</translation>
 <translation id="2903764741244499151">Laman boleh memasukkan gambar dalam gambar secara automatik. Perkara ini membolehkan anda meneruskan tontonan video sambil mengekalkan skrin anda untuk tugasan lain.</translation>
@@ -269,7 +269,7 @@
 <translation id="3678318839615834650">Helaian bawah kad halaman tab baharu dibuka pada ketinggian penuh</translation>
 <translation id="3697164069658504920">Apabila dihidupkan, laman dapat meminta untuk menggunakan peranti USB. Apabila dimatikan, laman tidak dapat menggunakan peranti USB.</translation>
 <translation id="3703430731944883733">Urus suapan anda</translation>
-<translation id="3707034683772193706">Laman yang anda lawati boleh menyimpan sedikit maklumat dengan Chrome, terutamanya untuk mengesahkan bahawa anda bukan bot</translation>
+<translation id="4224812509695693392">Laman yang anda lawati boleh menyimpan sedikit maklumat dengan Saulium, terutamanya untuk mengesahkan bahawa anda bukan bot</translation>
 <translation id="3708684582558000260">Jangan benarkan laman yang telah ditutup menyelesaikan penghantaran atau penerimaan data</translation>
 <translation id="3709818294139939629">Akses laman kepada fail dialih keluar</translation>
 <translation id="3721953990244350188">Ketepikan dan tunjukkan tindakan seterusnya yang tersedia</translation>
@@ -285,10 +285,10 @@
 <translation id="3823453485268218808">Fon Mono</translation>
 <translation id="3826050100957962900">Log masuk pihak ketiga</translation>
 <translation id="3835233591525155343">Penggunaan peranti anda</translation>
-<translation id="3843916486309149084">Chrome akan menyekat kuki lagi hari ini</translation>
+<translation id="5685388068013006302">Saulium akan menyekat kuki lagi hari ini</translation>
 <translation id="385051799172605136">Kembali</translation>
 <translation id="3859306556332390985">Cari ke hadapan</translation>
-<translation id="3870711497942672548">Peribadikan Chrome mengikut cita rasa anda dengan warna dan imej tersuai untuk halaman utama anda</translation>
+<translation id="1082389871234326244">Peribadikan Saulium mengikut cita rasa anda dengan warna dan imej tersuai untuk halaman utama anda</translation>
 <translation id="389521680295183045">Laman boleh meminta untuk mengetahui waktu anda aktif menggunakan peranti</translation>
 <translation id="3895926599014793903">Zum didaya paksa</translation>
 <translation id="3922092564198021702">Pada telefon anda, buka Tetapan</translation>
@@ -310,7 +310,7 @@
 <translation id="4046123991198612571">Lagu seterusnya</translation>
 <translation id="4077310749977440510">Laman biasanya membaca papan keratan anda untuk ciri seperti mengekalkan format teks yang anda salin</translation>
 <translation id="4082080074595021446">Pengecualian untuk laman web tertentu tidak dibenarkan kerana peranti Android tidak memiliki RAM yang mencukupi.</translation>
-<translation id="4089304748532599471">Sesetengah tetapan Chrome diubah</translation>
+<translation id="3893509831742866744">Sesetengah tetapan Saulium diubah</translation>
 <translation id="4149890623864272035">Adakah anda pasti mahu memadamkan semua data setempat, termasuk kuki dan menetapkan semula semua kebenaran untuk laman web ini?</translation>
 <translation id="4149994727733219643">Paparan ringkas bagi halaman web</translation>
 <translation id="4151930093518524179">Zum lalai</translation>
@@ -332,18 +332,18 @@
 <translation id="42981349822642051">Kembangkan</translation>
 <translation id="4310738531374808763">Sesuaikan halaman utama anda</translation>
 <translation id="4336219115486912529">{COUNT,plural, =1{Tamat tempoh esok}other{Tamat tempoh dalam masa # hari}}</translation>
-<translation id="4336371609622603229">Peribadikan Chrome mengikut cita rasa anda dengan memilih tema tersuai</translation>
+<translation id="2773042113488729613">Peribadikan Saulium mengikut cita rasa anda dengan memilih tema tersuai</translation>
 <translation id="4338831206024587507">Semua laman di bawah <ph name="DOMAIN" /></translation>
 <translation id="4340799661701629185">Jangan benarkan laman menghantar pemberitahuan</translation>
 <translation id="4341577178275615435">Untuk menghidupkan atau mematikan semak imbas karet, gunakan pintasan F7</translation>
 <translation id="4402755511846832236">Sekat tapak daripada mengetahui waktu anda menggunakan peranti ini dengan aktif</translation>
-<translation id="4412683424767388419">Helaian bawah warna Chrome dibuka pada ketinggian separuh</translation>
+<translation id="36828804316311536">Helaian bawah warna Saulium dibuka pada ketinggian separuh</translation>
 <translation id="4412992751769744546">Benarkan kuki pihak ketiga</translation>
 <translation id="4425416282877905577">Fon Serif</translation>
 <translation id="443121186588148776">Port siri</translation>
 <translation id="4434045419905280838">Tetingkap timbul dan ubah hala</translation>
 <translation id="443552056913301231">Tindakan ini akan memadamkan semua data setempat, termasuk kuki, dan menetapkan semula semua kebenaran untuk <ph name="ORIGIN" /></translation>
-<translation id="4441527683895888777">Helaian bawah warna Chrome dibuka pada ketinggian penuh</translation>
+<translation id="7221525609658457565">Helaian bawah warna Saulium dibuka pada ketinggian penuh</translation>
 <translation id="4468959413250150279">Redam bunyi untuk tapak tertentu.</translation>
 <translation id="4475912480633855319">{COOKIES,plural, =1{# kuki}other{# kuki}}</translation>
 <translation id="4478158430052450698">Mudahkan cara menyesuaikan zum untuk laman yang berbeza</translation>
@@ -364,7 +364,7 @@
 <translation id="4652266463001779298">Tidak dibenarkan</translation>
 <translation id="4663373278480897665">Kamera dibenarkan</translation>
 <translation id="4670064810192446073">Realiti maya</translation>
-<translation id="4672315773691449562">Ketik apl Penyemak imbas kemudian ketik Chrome</translation>
+<translation id="7759679380493331061">Ketik apl Penyemak imbas kemudian ketik Saulium</translation>
 <translation id="4676059169848868271">Untuk membenarkan <ph name="APP_NAME" /> menggunakan penjejakan tangan, hidupkan penjejakan tangan dalam <ph name="BEGIN_LINK" />tetapan sistem<ph name="END_LINK" />.</translation>
 <translation id="4688045258817337666">Urus kad anda</translation>
 <translation id="4722332387043141878">Biasanya laman menggunakan penderia gerakan dan cahaya peranti anda untuk ciri seperti realiti maya atau penjejakan kecergasan</translation>
@@ -385,7 +385,7 @@
 <translation id="4945443401464700059"><ph name="SITE" /> disekat daripada menggunakan maklumat anda pada</translation>
 <translation id="4953688446973710931">Apabila dihidupkan, laman dapat meminta untuk memuat turun berbilang fail secara automatik. Apabila dimatikan, laman tidak dapat memuat turun berbilang fail secara automatik.</translation>
 <translation id="4972737347717125191">Tapak boleh meminta untuk menggunakan peranti dan data realiti maya</translation>
-<translation id="4973805849704516244">Helaian bawah Warna Chrome</translation>
+<translation id="1124785933693288226">Helaian bawah Warna Saulium</translation>
 <translation id="497421865427891073">Ke hadapan</translation>
 <translation id="4976702386844183910">Terakhir dilawati <ph name="DATE" /></translation>
 <translation id="4978178243417029856">Ketahui suapan Discover dengan lebih lanjut</translation>
@@ -402,7 +402,7 @@
 <translation id="509133520954049755">Minta paparan desktop</translation>
 <translation id="5091663350197390230">Apabila dihidupkan, laman dapat menggunakan JavaScript. Apabila dimatikan, laman tidak dapat menggunakan JavaScript.</translation>
 <translation id="5099358668261120049">Tindakan ini akan memadamkan semua data dan kuki yang disimpan oleh <ph name="ORIGIN" /> atau oleh apl pada Skrin utama anda.</translation>
-<translation id="5116239826668864748">Anda boleh menggunakan Chrome pada bila-bila masa anda mengetik pautan dalam mesej, dokumen dan apl lain</translation>
+<translation id="3179544851539351400">Anda boleh menggunakan Saulium pada bila-bila masa anda mengetik pautan dalam mesej, dokumen dan apl lain</translation>
 <translation id="5123685120097942451">Tab Inkognito</translation>
 <translation id="512938610812707830">Helaian bawah koleksi tema penampilan halaman tab baharu dibuka pada ketinggian penuh</translation>
 <translation id="5137460097045297858">Temukan helaian bawah suapan yang dibuka pada ketinggian separuh</translation>
@@ -435,7 +435,7 @@
 <translation id="5515432237048785579">Temukan helaian bawah suapan yang dibuka pada ketinggian penuh</translation>
 <translation id="5516455585884385570">Buka tetapan pemberitahuan</translation>
 <translation id="5527111080432883924">Tanya sebelum membenarkan tapak membaca teks dan imej daripada papan keratan (disyorkan)</translation>
-<translation id="5555115555607204100">Tidak mempercepat laman dengan enjin V8 Chrome tetapi Chrome menjadi lebih tahan sedikit terhadap serangan</translation>
+<translation id="6142063648189921493">Tidak mempercepat laman dengan enjin V8 Saulium tetapi Saulium menjadi lebih tahan sedikit terhadap serangan</translation>
 <translation id="5556459405103347317">Muat Semula</translation>
 <translation id="5591840828808741583"><ph name="SITE_NAME" /> disekat</translation>
 <translation id="5617702678271228680">Helaian bawah kad halaman tab baharu</translation>
@@ -445,7 +445,7 @@
 <translation id="5668404140385795438">Mengatasi permintaan laman web untuk menghalang zum masuk</translation>
 <translation id="5668843533782548925">Laman lebih perlahan tetapi lebih selamat</translation>
 <translation id="5677928146339483299">Disekat</translation>
-<translation id="5679089750838794164">Kini Chrome boleh menunjukkan cadangan kepada anda pada apl lain berdasarkan data semakan imbas anda, seperti sejarah penyemakan imbas terbaharu. Data ini diproses dengan selamat pada peranti anda. Anda boleh mematikan ciri ini dalam tetapan Chrome pada bila-bila masa.</translation>
+<translation id="8803986086804536798">Kini Saulium boleh menunjukkan cadangan kepada anda pada apl lain berdasarkan data semakan imbas anda, seperti sejarah penyemakan imbas terbaharu. Data ini diproses dengan selamat pada peranti anda. Anda boleh mematikan ciri ini dalam tetapan Saulium pada bila-bila masa.</translation>
 <translation id="5689516760719285838">Lokasi</translation>
 <translation id="5690795753582697420">Kamera dimatikan dalam tetapan Android</translation>
 <translation id="5700761515355162635">Kuki pihak ketiga dibenarkan</translation>
@@ -491,7 +491,7 @@
 <translation id="6012967556075291653">Pintasan yang disematkan</translation>
 <translation id="6013003831291591200">Tugasan selesai</translation>
 <translation id="6015775454662021376">Kawal akses tapak ini kepada peranti anda</translation>
-<translation id="6022659036123304283">Peribadikan Chrome anda</translation>
+<translation id="8623392974973589389">Peribadikan Saulium anda</translation>
 <translation id="6040143037577758943">Tutup</translation>
 <translation id="6042308850641462728">Lagi</translation>
 <translation id="6064125863973209585">Muat turun yang telah selesai</translation>
@@ -499,19 +499,19 @@
 <translation id="6085954183010297841">Padamkan kebenaran pengeditan fail? <ph name="FILE" /></translation>
 <translation id="6104860901391833523">Apabila dihidupkan, laman boleh memasukkan gambar dalam gambar secara automatik. Apabila dimatikan, laman tidak dapat memasukkan gambar dalam gambar secara automatik.</translation>
 <translation id="6120483543004435978">Apabila dihidupkan, laman dapat meminta untuk mengetahui waktu anda menggunakan peranti secara aktif. Apabila dimatikan, laman tidak dapat mengetahui waktu anda menggunakan peranti secara aktif.</translation>
-<translation id="612871598708395517">Sembunyikan Dapatkan cadangan Chrome dalam apl lain</translation>
+<translation id="7829958101344655262">Sembunyikan Dapatkan cadangan Saulium dalam apl lain</translation>
 <translation id="615886654739818377">Jangan benarkan laman mengurus tetingkap pada semua paparan anda</translation>
 <translation id="6165508094623778733">Ketahui lebih lanjut</translation>
 <translation id="6171020522141473435">Apabila dihidupkan, laman dapat meminta untuk menggunakan peranti Bluetooth. Apabila dimatikan, laman tidak dapat menggunakan peranti Bluetooth.</translation>
 <translation id="6177128806592000436">Sambungan anda ke tapak ini tidak selamat</translation>
 <translation id="6181444274883918285">Tambah pengecualian tapak</translation>
-<translation id="6194967801833346599">{DAYS,plural, =1{Chrome akan menyekat kuki lagi esok}other{# hari sehingga kuki disekat lagi}}</translation>
+<translation id="6475391947170729955">{DAYS,plural, =1{Saulium akan menyekat kuki lagi esok}other{# hari sehingga kuki disekat lagi}}</translation>
 <translation id="6196640612572343990">Sekat kuki pihak ketiga</translation>
 <translation id="6207207788774442484">Padamkan data &amp; tetapkan semula kebenaran</translation>
 <translation id="6211409961905616543">Laman boleh menggunakan penderia gerakan dan cahaya</translation>
 <translation id="6218508144653756827">Tema fuchsia</translation>
 <translation id="6231752747840485235">Nyahpasang '<ph name="APP_NAME" />'?</translation>
-<translation id="6234351944623978659">Ketik Apl penyemak imbas &gt; Chrome</translation>
+<translation id="1011042330225441997">Ketik Apl penyemak imbas &gt; Saulium</translation>
 <translation id="6260830281887654268">Helaian bawah koleksi tema penampilan halaman tab baharu dibuka pada ketinggian separuh</translation>
 <translation id="6262279340360821358"><ph name="PERMISSION_1" /> dan <ph name="PERMISSION_2" /> disekat</translation>
 <translation id="6270391203985052864">Tapak boleh membuat permintaan untuk menghantar pemberitahuan</translation>
@@ -559,7 +559,7 @@
 <translation id="6787751205395685251">Pilih pilihan untuk <ph name="SITE_NAME" /></translation>
 <translation id="6790428901817661496">Mainkan</translation>
 <translation id="6818926723028410516">Pilih item</translation>
-<translation id="6838525730752203626">Gunakan Chrome secara lalai</translation>
+<translation id="4519813888708709542">Gunakan Saulium secara lalai</translation>
 <translation id="6840760312327750441">Untuk menghimpunkan tab, sentuh &amp; tahan tab. Kemudian, seret tab itu ke tab lain.</translation>
 <translation id="6842868554183332230">Lazimnya, laman mengesan waktu anda aktif menggunakan peranti untuk menetapkan ketersediaan anda pada apl sembang</translation>
 <translation id="6864395892908308021">Peranti ini tidak dapat membaca NFC</translation>
@@ -601,9 +601,9 @@
 <translation id="7279851812866769760">Kongsi kenalan</translation>
 <translation id="7282197670900591579">Tema kuning sitron</translation>
 <translation id="728412880473384942">Laman lebih pantas tetapi kurang selamat</translation>
-<translation id="7352902948037373520">Urus dalam <ph name="BEGIN_LINK1" />tetapan Android<ph name="END_LINK1" />
+<translation id="4327263878186124564">Urus dalam <ph name="BEGIN_LINK1" />tetapan Android<ph name="END_LINK1" />
 
-Perlindungan Lanjutan mengawal tetapan Chrome ini:</translation>
+Perlindungan Lanjutan mengawal tetapan Saulium ini:</translation>
 <translation id="7366415735885268578">Tambahkan tapak</translation>
 <translation id="7368695150573390554">Mana-mana data luar talian akan dipadamkan</translation>
 <translation id="7369678931043226462">Sesuaikan helaian bawah halaman tab baharu anda dibuka pada ketinggian separuh</translation>
@@ -616,7 +616,7 @@ Perlindungan Lanjutan mengawal tetapan Chrome ini:</translation>
 <translation id="7423098979219808738">Tanya dahulu</translation>
 <translation id="7423538860840206698">Disekat daripada membaca papan keratan</translation>
 <translation id="7425915948813553151">Tema gelap untuk laman</translation>
-<translation id="7429767477925996803">Warna Chrome</translation>
+<translation id="4190258516997292270">Warna Saulium</translation>
 <translation id="746412105358554870">Pengoptimuman &amp; keselamatan JavaScript</translation>
 <translation id="7478658909253570368">Jangan benarkan laman menyambung kepada port bersiri</translation>
 <translation id="7488573225650545859">Sembunyikan Lihat tab dalam senarai apl anda</translation>
@@ -638,7 +638,7 @@ Perlindungan Lanjutan mengawal tetapan Chrome ini:</translation>
 <translation id="7658239707568436148">Batal</translation>
 <translation id="7667547420449112975">Ahli Sihir Oz yang Menakjubkan</translation>
 <translation id="7681597159868843240">Laman biasanya menggunakan penderia gerakan peranti anda untuk ciri seperti realiti maya atau penjejakan kecergasan</translation>
-<translation id="7688240020069572972">Sembunyikan kad petua Chrome</translation>
+<translation id="3860921543441216282">Sembunyikan kad petua Saulium</translation>
 <translation id="7719367874908701697">Zum halaman</translation>
 <translation id="775043444390799886">Batalkan kebenaran</translation>
 <translation id="7758789811447313947">Tema ungu lembayung</translation>
@@ -720,7 +720,7 @@ Perlindungan Lanjutan mengawal tetapan Chrome ini:</translation>
 <translation id="8525306231823319788">Skrin penuh</translation>
 <translation id="854876774113449365">Laman yang anda lawati boleh membenamkan kandungan daripada laman lain, contohnya imej, iklan dan teks. Laman lain boleh meminta kebenaran anda untuk menggunakan maklumat yang disimpan tentang anda ketika anda menyemak imbas laman tersebut. <ph name="BEGIN_LINK" />Ketahui kandungan terbenam dengan lebih lanjut<ph name="END_LINK" /></translation>
 <translation id="8549127125482561383">Cara memaparkan permintaan</translation>
-<translation id="8558480467877843976">Kini anda boleh menggunakan Chrome pada bila-bila masa anda menyemak imbas atau mengetik pautan dalam mesej, dokumen dan apl lain.</translation>
+<translation id="2377001457172325698">Kini anda boleh menggunakan Saulium pada bila-bila masa anda menyemak imbas atau mengetik pautan dalam mesej, dokumen dan apl lain.</translation>
 <translation id="857943718398505171">Dibenarkan (disyorkan)</translation>
 <translation id="8593422116412089302">Apabila dihidupkan, laman dapat meminta untuk menggunakan maklumat yang disimpan tentang anda. Apabila dimatikan, laman tidak dapat meminta untuk menggunakan maklumat yang disimpan tentang anda.</translation>
 <translation id="8609465669617005112">Alihkan ke atas</translation>
@@ -737,19 +737,19 @@ Perlindungan Lanjutan mengawal tetapan Chrome ini:</translation>
 <translation id="8719283222052720129">Hidupkan kebenaran untuk <ph name="APP_NAME" /> dalam <ph name="BEGIN_LINK" />Tetapan Android<ph name="END_LINK" />.</translation>
 <translation id="8721719390026067591">Apabila dihidupkan, laman dapat meminta untuk mencari peranti Bluetooth. Apabila dimatikan, laman tidak dapat mencari peranti Bluetooth.</translation>
 <translation id="8725066075913043281">Cuba lagi</translation>
-<translation id="8727043961453758442">Manfaatkan Chrome sepenuhnya</translation>
+<translation id="1023254228725788259">Manfaatkan Saulium sepenuhnya</translation>
 <translation id="8730621377337864115">Selesai</translation>
 <translation id="8737426583868847403">Laman yang anda simpan tahap zum tersuai akan dipaparkan di sini</translation>
 <translation id="8748714929822124637">Jangan benarkan laman mengakses peranti lain pada rangkaian setempat anda</translation>
 <translation id="8751914237388039244">Pilih imej</translation>
 <translation id="8800034312320686233">Tapak tidak berfungsi?</translation>
 <translation id="8801436777607969138">Sekat JavaScript untuk tapak tertentu.</translation>
-<translation id="8801657293260363985">V8 ialah JavaScript Chrome dan enjin WebAssembly yang digunakan untuk meningkatkan prestasi laman</translation>
+<translation id="8251113309188173737">V8 ialah JavaScript Saulium dan enjin WebAssembly yang digunakan untuk meningkatkan prestasi laman</translation>
 <translation id="8803526663383843427">Apabila dihidupkan</translation>
 <translation id="8805385115381080995">Penyemakan imbas akan menjadi lebih pantas kerana laman kurang berkemungkinan untuk meminta anda mengesahkan anda orang sebenar</translation>
 <translation id="881644524232657178">Apabila dihidupkan, laman boleh menggunakan penderia gerakan dan cahaya peranti anda. Apabila dimatikan, laman tidak dapat menggunakan penderia.</translation>
 <translation id="8847988622838149491">USB</translation>
-<translation id="8889294078294184559">Sementara anda terus menyemak imbas, laman boleh menyemak dengan Chrome dan membuat pengesahan dengan laman yang telah anda lawati sebelum ini bahawa anda berkemungkinan merupakan orang yang sebenar</translation>
+<translation id="4663577763120600988">Sementara anda terus menyemak imbas, laman boleh menyemak dengan Saulium dan membuat pengesahan dengan laman yang telah anda lawati sebelum ini bahawa anda berkemungkinan merupakan orang yang sebenar</translation>
 <translation id="8899807382908246773">Iklan mengganggu</translation>
 <translation id="8903921497873541725">Zum masuk</translation>
 <translation id="8921772741368021346"><ph name="POSITION" /> / <ph name="DURATION" /></translation>
@@ -773,7 +773,7 @@ Perlindungan Lanjutan mengawal tetapan Chrome ini:</translation>
 <translation id="913657688200966289">Hidupkan kebenaran untuk <ph name="APP_NAME" /> dalam <ph name="BEGIN_LINK" />Tetapan Android<ph name="END_LINK" />.</translation>
 <translation id="9138037198177304356">Pemberitahuan dibenarkan</translation>
 <translation id="9138217887606523162">Zum semasa ialah <ph name="ZOOM_LEVEL" /> %%</translation>
-<translation id="9156722768168878035">Benarkan Chrome memaparkan tab terbaharu anda dalam senarai apl dan hasil carian peranti anda. Anda boleh mematikan ciri ini dalam tetapan Chrome pada bila-bila masa.</translation>
+<translation id="1730194144010192159">Benarkan Saulium memaparkan tab terbaharu anda dalam senarai apl dan hasil carian peranti anda. Anda boleh mematikan ciri ini dalam tetapan Saulium pada bila-bila masa.</translation>
 <translation id="9162462602695099906">Halaman ini berbahaya</translation>
 <translation id="9172068157980844189">Anda boleh menghidupkan bar penanda halaman dalam Tetapan &gt; Penampilan</translation>
 <translation id="9182556968660520230">Jangan benarkan laman memainkan kandungan yang dilindungi</translation>

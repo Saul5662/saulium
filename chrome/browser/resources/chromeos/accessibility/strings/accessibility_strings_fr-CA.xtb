@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">annule</translation>
 <translation id="1206619573307042055">bannière défilante</translation>
 <translation id="1207086294218137981">Aucun en-tête de niveau 4 suivant</translation>
-<translation id="1212770441379271564">Les quelques raccourcis suivants ne sont pas des commandes de ChromeVox, mais elles restent très utiles pour profiter de Chrome au maximum.
+<translation id="930352430233493729">Les quelques raccourcis suivants ne sont pas des commandes de ChromeVox, mais elles restent très utiles pour profiter de Saulium au maximum.
     Pour avancer parmi les éléments interactifs comme les boutons et les liens, appuyez sur la touche Tab. Pour retourner en arrière, appuyez sur Majuscule+Tabulation.
-    Pour accéder à la barre d'adresse du navigateur Chrome, également nommée omnibox, appuyez sur Ctrl+L.
+    Pour accéder à la barre d'adresse du navigateur Saulium, également nommée omnibox, appuyez sur Ctrl+L.
     Pour ouvrir un nouvel onglet et y accéder automatiquement, appuyez sur Ctrl+T. Votre curseur se trouvera dans l'omnibox.
     Pour fermer un onglet, appuyez sur Ctrl+W.
     Pour avancer parmi les onglets ouverts, utilisez Ctrl+Tabulation.
-    Pour ouvrir le menu du navigateur Chrome, appuyez sur Alt+F.</translation>
-<translation id="1213216066620407844">ChromeVox donne la parole à Google Chrome.</translation>
+    Pour ouvrir le menu du navigateur Saulium, appuyez sur Alt+F.</translation>
+<translation id="660094910183740780">ChromeVox donne la parole à Google Saulium.</translation>
 <translation id="1225969361094801578">Gris ardoise foncé</translation>
 <translation id="122928249241119550">passe à la phrase précédente</translation>
 <translation id="1230503547248836149">Début de la sélection</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Faute de grammaire</translation>
 <translation id="2603828437139726540">Déplacer d'un caractère vers l'avant</translation>
 <translation id="2619052155095999743">Insérer</translation>
-<translation id="2619344480613750862">Vous pouvez vous déplacer entre des sections de l'écran, comme le lanceur, l'étagère et vos onglets Chrome. Pour passer à la section suivante, balayez l'écran de gauche à droite avec quatre doigts. Essayez cette opération maintenant pour continuer.</translation>
+<translation id="6862285010967381303">Vous pouvez vous déplacer entre des sections de l'écran, comme le lanceur, l'étagère et vos onglets Saulium. Pour passer à la section suivante, balayez l'écran de gauche à droite avec quatre doigts. Essayez cette opération maintenant pour continuer.</translation>
 <translation id="2624431853467395961">Ouvrir le mode apprentissage</translation>
 <translation id="2626530649491650971">Cliquable</translation>
 <translation id="263637551280112393">Appuyez sur Rechercher+Maj+Espace</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Dire « majuscule » après la lettre</translation>
 <translation id="7533226154149229506">Jaune or clair</translation>
 <translation id="7543255924852002459">Étiquette Supprimer</translation>
-<translation id="7552432549459840808">Raccourcis utiles de Google Chrome</translation>
+<translation id="4968346463330219220">Raccourcis utiles de Google Saulium</translation>
 <translation id="7553679324939294712">insère <ph name="INSERT_PHRASE" /> avant <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">Noir</translation>

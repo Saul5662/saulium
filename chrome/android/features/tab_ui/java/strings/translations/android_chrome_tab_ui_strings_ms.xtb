@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Dibuat <ph name="NUM_WEEKS_ONE" /> minggu yang lalu}other{Dibuat <ph name="NUM_WEEKS_MANY" /> minggu yang lalu}}</translation>
 <translation id="1063300264396686489">Buka kumpulan tab daripada peranti lain secara automatik</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> daripada tab anda sudah lama tidak digunakan. Tutup tab?</translation>
-<translation id="1089791933924803646">Dapatkan cadangan Chrome pada apl lain</translation>
+<translation id="3809566496325030709">Dapatkan cadangan Saulium pada apl lain</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Dibuat <ph name="NUM_YEARS_ONE" /> tahun yang lalu}other{Dibuat <ph name="NUM_YEARS_MANY" /> tahun yang lalu}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Tab dan kumpulan yang tidak aktif akan ditutup selepas 1 bulan}other{Tab dan kumpulan yang tidak aktif akan ditutup selepas <ph name="MONTH_COUNT_MANY" /> bulan}}</translation>
 <translation id="1173894706177603556">Namakan semula</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Sembunyikan grid skrin penuh</translation>
 <translation id="5076161749301278626">Lihat ulasan gedung?</translation>
 <translation id="5161254044473106830">Tajuk diperlukan</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome akan menutup tab dan kumpulan tab yang tidak aktif secara automatik selepas <ph name="AUTO_DELETE_DELAY_ONE" /> bulan. Pilihan ini boleh ditukar dalam tetapan.}other{Chrome akan menutup tab dan kumpulan tab yang tidak aktif secara automatik selepas <ph name="AUTO_DELETE_DELAY_MANY" /> bulan. Pilihan ini boleh ditukar dalam tetapan.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium akan menutup tab dan kumpulan tab yang tidak aktif secara automatik selepas <ph name="AUTO_DELETE_DELAY_ONE" /> bulan. Pilihan ini boleh ditukar dalam tetapan.}other{Saulium akan menutup tab dan kumpulan tab yang tidak aktif secara automatik selepas <ph name="AUTO_DELETE_DELAY_MANY" /> bulan. Pilihan ini boleh ditukar dalam tetapan.}}</translation>
 <translation id="5254233580564156835">Penggunaan memori: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Tab terakhir anda</translation>
 <translation id="5380159289133845234">Arkibkan tab pendua</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Tutup kumpulan tab dengan <ph name="TABS_COUNT_ONE" /> tab, warna <ph name="COLOR_NAME" />.}other{Tutup kumpulan tab dengan <ph name="TABS_COUNT_MANY" /> tab, warna <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Lihat maklumat kedai, pilihan tersedia berhampiran bahagian atas skrin</translation>
 <translation id="5627941783489838464">Tiada kemaskinian tab</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> pautan daripada Chrome}other{<ph name="TABS_COUNT_MANY" /> pautan daripada Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> pautan daripada Saulium}other{<ph name="TABS_COUNT_MANY" /> pautan daripada Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Alihkan tab ke kiri}other{Alihkan tab ke kiri}}</translation>
 <translation id="5746204836956568669">Himpunkan <ph name="NUMBER_OF_TABS" /> tab untuk melakukan tugas dengan lebih pantas?</translation>
 <translation id="5773295109010386583">Tutup item yang tidak aktif secara automatik</translation>

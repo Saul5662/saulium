@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Ստեղծվել է <ph name="NUM_WEEKS_ONE" /> շաբաթ առաջ}one{Ստեղծվել է <ph name="NUM_WEEKS_MANY" /> շաբաթ առաջ}other{Ստեղծվել է <ph name="NUM_WEEKS_MANY" /> շաբաթ առաջ}}</translation>
 <translation id="1063300264396686489">Ավտոմատ բացում է ներդիրների խմբերն այլ սարքերից</translation>
 <translation id="1075622780330595106">Ձեր ներդիրներից <ph name="NUMBER_OF_TABS" />-ը վերջերս չեն օգտագործվել։ Փակե՞լ դրանք։</translation>
-<translation id="1089791933924803646">Ստանալ Chrome-ի առաջարկություններ այլ հավելվածներում</translation>
+<translation id="3809566496325030709">Ստանալ Saulium-ի առաջարկություններ այլ հավելվածներում</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Ստեղծվել է <ph name="NUM_YEARS_ONE" /> տարի առաջ}one{Ստեղծվել է <ph name="NUM_YEARS_MANY" /> տարի առաջ}other{Ստեղծվել է <ph name="NUM_YEARS_MANY" /> տարի առաջ}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Ոչ ակտիվ ներդիրներն ու խմբերը 1 ամիս հետո կփակվեն}one{Ոչ ակտիվ ներդիրներն ու խմբերը <ph name="MONTH_COUNT_MANY" /> ամիս հետո կփակվեն}other{Ոչ ակտիվ ներդիրներն ու խմբերը <ph name="MONTH_COUNT_MANY" /> ամիս հետո կփակվեն}}</translation>
 <translation id="1173894706177603556">Վերանվանել</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Թաքցնել լիաէկրան ցանցը</translation>
 <translation id="5076161749301278626">Ցուցադրե՞լ խանութի մասին կարծիքները</translation>
 <translation id="5161254044473106830">Վերնագիրը պարտադիր է</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome-ը ավտոմատ կերպով փակում է ոչ ակտիվ ներդիրներն ու ներդիրների խմբերը, որոնք դուք չեք օգտագործել ավելի քան <ph name="AUTO_DELETE_DELAY_ONE" /> ամիս։ Այս պարամետրը կարող եք փոխել կարգավորումներում։}one{Chrome-ը ավտոմատ կերպով փակում է ոչ ակտիվ ներդիրներն ու ներդիրների խմբերը, որոնք դուք չեք օգտագործել ավելի քան <ph name="AUTO_DELETE_DELAY_MANY" /> ամիս։ Այս պարամետրը կարող եք փոխել կարգավորումներում։}other{Chrome-ը ավտոմատ կերպով փակում է ոչ ակտիվ ներդիրներն ու ներդիրների խմբերը, որոնք դուք չեք օգտագործել ավելի քան <ph name="AUTO_DELETE_DELAY_MANY" /> ամիս։ Այս պարամետրը կարող եք փոխել կարգավորումներում։}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium-ը ավտոմատ կերպով փակում է ոչ ակտիվ ներդիրներն ու ներդիրների խմբերը, որոնք դուք չեք օգտագործել ավելի քան <ph name="AUTO_DELETE_DELAY_ONE" /> ամիս։ Այս պարամետրը կարող եք փոխել կարգավորումներում։}one{Saulium-ը ավտոմատ կերպով փակում է ոչ ակտիվ ներդիրներն ու ներդիրների խմբերը, որոնք դուք չեք օգտագործել ավելի քան <ph name="AUTO_DELETE_DELAY_MANY" /> ամիս։ Այս պարամետրը կարող եք փոխել կարգավորումներում։}other{Saulium-ը ավտոմատ կերպով փակում է ոչ ակտիվ ներդիրներն ու ներդիրների խմբերը, որոնք դուք չեք օգտագործել ավելի քան <ph name="AUTO_DELETE_DELAY_MANY" /> ամիս։ Այս պարամետրը կարող եք փոխել կարգավորումներում։}}</translation>
 <translation id="5254233580564156835">Հիշողության օգտագործում՝ <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Ձեր վերջին ներդիրը</translation>
 <translation id="5380159289133845234">Արխիվացնել կրկնօրինակ ներդիրները</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Փակել ներդիրների խումբը, որին տրված է <ph name="COLOR_NAME" /> գույնը, այնտեղ կա <ph name="TABS_COUNT_ONE" /> ներդիր։}one{Փակել ներդիրների խումբը, որին տրված է <ph name="COLOR_NAME" /> գույնը, այնտեղ կա <ph name="TABS_COUNT_MANY" /> ներդիր։}other{Փակել ներդիրների խումբը, որին տրված է <ph name="COLOR_NAME" /> գույնը, այնտեղ կա <ph name="TABS_COUNT_MANY" /> ներդիր։}}</translation>
 <translation id="5556417849629758491">Դիտել խանութի մասին տեղեկությունները, գործողությունը հասանելի է էկրանի վերին մասում</translation>
 <translation id="5627941783489838464">Ներդիրների մասին թարմացումներ չկան</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> հղում Chrome-ից}one{<ph name="TABS_COUNT_MANY" /> հղում Chrome-ից}other{<ph name="TABS_COUNT_MANY" /> հղում Chrome-ից}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> հղում Saulium-ից}one{<ph name="TABS_COUNT_MANY" /> հղում Saulium-ից}other{<ph name="TABS_COUNT_MANY" /> հղում Saulium-ից}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Տեղափոխել ներդիրը ձախ}one{Տեղափոխել ներդիրը ձախ}other{Տեղափոխել ներդիրները ձախ}}</translation>
 <translation id="5746204836956568669">Խմբավորե՞լ <ph name="NUMBER_OF_TABS" /> ներդիրները՝ ավելի արագ աշխատանքի համար</translation>
 <translation id="5773295109010386583">Ավտոմատ փակել ոչ ակտիվ տարրերը</translation>

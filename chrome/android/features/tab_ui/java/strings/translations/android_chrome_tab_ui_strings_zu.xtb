@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Kusungulwe evikini elingu-<ph name="NUM_WEEKS_ONE" /> eledlule}one{Kusungulwe emavikini angu-<ph name="NUM_WEEKS_MANY" /> adlule}other{Kusungulwe emavikini angu-<ph name="NUM_WEEKS_MANY" /> adlule}}</translation>
 <translation id="1063300264396686489">Vula ngokuzenzekelayo amaqembu amathebhu asuka kwamanye amadivaysi</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> yamathebhu akho awakasetshenziswa kamuva nje. Wavale?</translation>
-<translation id="1089791933924803646">Thola iziphakamiso zeChrome kwamanye ama-app</translation>
+<translation id="3809566496325030709">Thola iziphakamiso zeChrome kwamanye ama-app</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Kusungulwe onyakeni ongu-<ph name="NUM_YEARS_ONE" /> odlule}one{Kusungulwe eminyakeni engu-<ph name="NUM_YEARS_MANY" /> edlule}other{Kusungulwe eminyakeni engu-<ph name="NUM_YEARS_MANY" /> edlule}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Amathebhu namaqembu angasebenzi azovalwa ngemva kwenyanga e-1}one{Amathebhu namaqembu angasebenzi azovalwa ngemva kwezinyanga ezingu- <ph name="MONTH_COUNT_MANY" />}other{Amathebhu namaqembu angasebenzi azovalwa ngemva kwezinyanga ezingu- <ph name="MONTH_COUNT_MANY" />}}</translation>
 <translation id="1173894706177603556">Qamba kabusha</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Fihla igridi yesikrini esigcwele</translation>
 <translation id="5076161749301278626">Bona izibuyekezo zesitoreji?</translation>
 <translation id="5161254044473106830">Isihloko siyadingeka</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{IChrome ivala ngokuzenzakalelayo amathebhu angasebenzi namaqembu amathebhu ngemva kwenyanga e-<ph name="AUTO_DELETE_DELAY_ONE" />. Ungakushintsha lokhu kumasethingi.}one{IChrome ivala ngokuzenzakalelayo amathebhu angasebenzi namaqembu amathebhu ngemva kwezinyanga ezi-<ph name="AUTO_DELETE_DELAY_MANY" />. Ungakushintsha lokhu kumasethingi.}other{IChrome ivala ngokuzenzakalelayo amathebhu angasebenzi namaqembu amathebhu ngemva kwezinyanga ezi-<ph name="AUTO_DELETE_DELAY_MANY" />. Ungakushintsha lokhu kumasethingi.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{IChrome ivala ngokuzenzakalelayo amathebhu angasebenzi namaqembu amathebhu ngemva kwenyanga e-<ph name="AUTO_DELETE_DELAY_ONE" />. Ungakushintsha lokhu kumasethingi.}one{IChrome ivala ngokuzenzakalelayo amathebhu angasebenzi namaqembu amathebhu ngemva kwezinyanga ezi-<ph name="AUTO_DELETE_DELAY_MANY" />. Ungakushintsha lokhu kumasethingi.}other{IChrome ivala ngokuzenzakalelayo amathebhu angasebenzi namaqembu amathebhu ngemva kwezinyanga ezi-<ph name="AUTO_DELETE_DELAY_MANY" />. Ungakushintsha lokhu kumasethingi.}}</translation>
 <translation id="5254233580564156835">Ukusetshenziswa kwenkumbulo: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Ithebhu yakho yokugcina</translation>
 <translation id="5380159289133845234">Faka kungobo yomlando amathebhu ayimpinda</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Vala iqembu lethebhu ngethebhu ye-<ph name="TABS_COUNT_ONE" />, umbala <ph name="COLOR_NAME" />.}one{Vala iqembu lethebhu ngamathebhu we-<ph name="TABS_COUNT_MANY" />, umbala <ph name="COLOR_NAME" />.}other{Vala iqembu lethebhu ngamathebhu we-<ph name="TABS_COUNT_MANY" />, umbala <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Buka ulwazi lwesitoreji, inketho itholakala eduze naphezulu kwesikrini</translation>
 <translation id="5627941783489838464">Azikho izibuyekezo zamathebhu</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Ilinki engu-<ph name="TABS_COUNT_ONE" /> esuka ku-Chrome}one{Amalinki angu-<ph name="TABS_COUNT_MANY" /> asuka ku-Chrome}other{Amalinki angu-<ph name="TABS_COUNT_MANY" /> asuka ku-Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Ilinki engu-<ph name="TABS_COUNT_ONE" /> esuka ku-Saulium}one{Amalinki angu-<ph name="TABS_COUNT_MANY" /> asuka ku-Saulium}other{Amalinki angu-<ph name="TABS_COUNT_MANY" /> asuka ku-Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Hambisa ithebhu ngakwesobunxele}one{Hambisa amathebhu kwesokunxele}other{Hambisa amathebhu kwesokunxele}}</translation>
 <translation id="5746204836956568669">Hlela njengeqembu amathebhu angu-<ph name="NUMBER_OF_TABS" /> ukuze usebenze ngokushesha?</translation>
 <translation id="5773295109010386583">Vala ngokuzenzakalelayo izinto ezingasebenzi</translation>

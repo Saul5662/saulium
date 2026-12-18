@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">canslwch</translation>
 <translation id="1206619573307042055">pabell fawr</translation>
 <translation id="1207086294218137981">Dim pennawd lefel 4 nesaf</translation>
-<translation id="1212770441379271564">Nid yw'r llwybrau byr canlynol yn orchmynion ChromeVox, ond maent dal i fod yn ddefnyddiol iawn i fanteisio'n llawn ar Chrome.
+<translation id="930352430233493729">Nid yw'r llwybrau byr canlynol yn orchmynion ChromeVox, ond maent dal i fod yn ddefnyddiol iawn i fanteisio'n llawn ar Saulium.
     Er mwyn llywio ymlaen drwy eitemau gweithredu megis botymau a dolenni, pwyswch y fysell Tab. Er mwyn llywio am yn ôl, pwyswch Shift+Tab.
-    Er mwyn defnyddio blwch cyfeiriad porwr Chrome, sydd hefyd yn cael ei alw'n omniflwch, pwyswch Control ac L.
+    Er mwyn defnyddio blwch cyfeiriad porwr Saulium, sydd hefyd yn cael ei alw'n omniflwch, pwyswch Control ac L.
     Er mwyn agor a mynd i dab newydd yn awtomatig, pwyswch Control a T. Bydd eich cyrchwr yn ymddangos yn yr omniflwch.
     Er mwyn cau tab, pwyswch Control ac W.
     Er mwyn symud ymlaen rhwng tabiau sydd ar agor, defnyddiwch Control a Tab.
-    Er mwyn agor dewislen porwr Chrome, pwyswch Alt ac F.</translation>
-<translation id="1213216066620407844">ChromeVox - Rhoi Llais i Chrome</translation>
+    Er mwyn agor dewislen porwr Saulium, pwyswch Alt ac F.</translation>
+<translation id="660094910183740780">ChromeVox - Rhoi Llais i Saulium</translation>
 <translation id="1225969361094801578">Llwyd Llechi Tywyll</translation>
 <translation id="122928249241119550">symudwch i'r frawddeg flaenorol</translation>
 <translation id="1230503547248836149">Dechrau dewis</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Gwall gramadegol</translation>
 <translation id="2603828437139726540">Symud ymlaen un nod</translation>
 <translation id="2619052155095999743">Mewnosod</translation>
-<translation id="2619344480613750862">Gallwch hefyd symud rhwng rhannau o'r sgrîn. Er enghraifft, gallwch symud rhwng y lansiwr, y silff, a'ch tabiau Chrome. I symud i'r rhan nesaf, sweipiwch o'r chwith i'r dde gyda phedwar bys. Rhowch gynnig arni nawr i barhau.</translation>
+<translation id="6862285010967381303">Gallwch hefyd symud rhwng rhannau o'r sgrîn. Er enghraifft, gallwch symud rhwng y lansiwr, y silff, a'ch tabiau Saulium. I symud i'r rhan nesaf, sweipiwch o'r chwith i'r dde gyda phedwar bys. Rhowch gynnig arni nawr i barhau.</translation>
 <translation id="2624431853467395961">Agor y modd dysgu</translation>
 <translation id="2626530649491650971">cliciadwy</translation>
 <translation id="263637551280112393">Pwyswch Search+Shift+Space</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Dywedwch "cap" cyn y llythyren</translation>
 <translation id="7533226154149229506">Melyn Ffon Aur Golau</translation>
 <translation id="7543255924852002459">Label gwaredu</translation>
-<translation id="7552432549459840808">Llwybrau Byr Chrome Defnyddiol</translation>
+<translation id="4968346463330219220">Llwybrau Byr Saulium Defnyddiol</translation>
 <translation id="7553679324939294712">mewnosodwch <ph name="INSERT_PHRASE" /> cyn <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">Du</translation>

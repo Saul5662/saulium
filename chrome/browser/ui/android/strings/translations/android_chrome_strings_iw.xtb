@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">ההודעה עם הטיפים נסגרה</translation>
 <translation id="1036348656032585052">כיבוי</translation>
 <translation id="1045899828449635435">למחוק נתונים גם מהאתרים האלה?</translation>
-<translation id="1049461303780085993">‏כדאי לנסות את Gemini ב-Chrome כדי לקבל תשובות, מסקנות ועוד.</translation>
+<translation id="8119206694965469671">‏כדאי לנסות את Gemini ב-Saulium כדי לקבל תשובות, מסקנות ועוד.</translation>
 <translation id="1049743911850919806">גלישה פרטית</translation>
 <translation id="1052842760770519282">חלק מהסיסמאות שלך לא זמינות</translation>
 <translation id="1057623954802068161">גלילה לראש הדף</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">הבדיקה הושלמה!</translation>
 <translation id="1094555143448724771">כדי לראות כרטיסיות מהמכשירים האחרים שלך, צריך לסנכרן את הכרטיסיות ואת ההיסטוריה</translation>
 <translation id="1100066534610197918">פתיחה בכרטיסייה חדשה בקבוצה</translation>
-<translation id="1103142993930332957">‏רוצה לעזור לנו לשפר את Chrome?</translation>
+<translation id="3428961195587153831">‏רוצה לעזור לנו לשפר את Saulium?</translation>
 <translation id="1105960400813249514">צילום מסך</translation>
 <translation id="1108214977745280468">הצגת התובנות לגבי הדף</translation>
 <translation id="1108938384783527433">סנכרון ההיסטוריה</translation>
-<translation id="1109663842695712985">‏חלק מהנתונים ב-Chrome עדיין לא נשמרו בחשבון Google. עליך לחכות כמה דקות לפני היציאה מהחשבון, אחרת הנתונים האלה יימחקו.</translation>
+<translation id="6701273731449413440">‏חלק מהנתונים ב-Saulium עדיין לא נשמרו בחשבון Google. עליך לחכות כמה דקות לפני היציאה מהחשבון, אחרת הנתונים האלה יימחקו.</translation>
 <translation id="1111673857033749125">סימניות שנשמרו במכשירים האחרים שלך יופיעו כאן.</translation>
 <translation id="1123537484474186311">‫<ph name="TAB_TITLE" />, כרטיסייה במצב "תמונה בתוך תמונה"</translation>
 <translation id="1126696498560056882">ניהול החשבונות במכשיר הזה</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">אין להציג את ההצעה לתרגם את האתרים האלה</translation>
 <translation id="1143193470214071120">אפשר לסגור חלון או לנהל חלונות</translation>
 <translation id="1143486892058798649">שמירת הקישור בשם…</translation>
-<translation id="1149644372535087155">‏שמירת סיסמאות ב-Chrome</translation>
+<translation id="936720583185190515">‏שמירת סיסמאות ב-Saulium</translation>
 <translation id="1149725087019908252">מתבצעת סריקה של <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504">‏האפליקציה <ph name="APP_NAME" /> תיפתח ב-Chrome. המשך הפעולה מבטא הסכמה <ph name="BEGIN_LINK1" />לתנאים ולהגבלות של Google<ph name="END_LINK1" /> ו<ph name="BEGIN_LINK2" />לתנאים ולהגבלות הנוספים של Google Chrome ו-ChromeOS<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735">‏האפליקציה <ph name="APP_NAME" /> תיפתח ב-Saulium. המשך הפעולה מבטא הסכמה <ph name="BEGIN_LINK1" />לתנאים ולהגבלות של Google<ph name="END_LINK1" /> ו<ph name="BEGIN_LINK2" />לתנאים ולהגבלות הנוספים של Saulium ו-ChromeOS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">‏אין לך סיסמאות שמורות במנהל הסיסמאות של Google.</translation>
 <translation id="115483310321669804">שימוש בסיסמה <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">‏‫Gemini ב-Chrome</translation>
+<translation id="3521477654515924782">‏‫Gemini ב-Saulium</translation>
 <translation id="1161065531352634524">סנכרון הכרטיסיות וההיסטוריה</translation>
 <translation id="1165109137568919258">כדי לחפש, אפשר לצלם תמונה או להוסיף תמונה מגלריית התמונות</translation>
 <translation id="1173894706177603556">שינוי שם</translation>
-<translation id="1174479719160874822">‏אם המסך צר, Chrome יבקש את האתר לנייד</translation>
-<translation id="1174759280027683968">‏אל Chrome</translation>
-<translation id="1175241315203286684">‏לאדמין יש אפשרות לבצע מרחוק שינויים בפרופיל ובדפדפן, לנתח מידע על הדפדפן באמצעות דוחות ולבצע משימות חשובות אחרות. אפשר לנהל את הפעילות במכשיר הזה גם מחוץ ל-Chrome.</translation>
+<translation id="917248996050131670">‏אם המסך צר, Saulium יבקש את האתר לנייד</translation>
+<translation id="40232736700656918">‏אל Saulium</translation>
+<translation id="9184218862345754074">‏לאדמין יש אפשרות לבצע מרחוק שינויים בפרופיל ובדפדפן, לנתח מידע על הדפדפן באמצעות דוחות ולבצע משימות חשובות אחרות. אפשר לנהל את הפעילות במכשיר הזה גם מחוץ ל-Saulium.</translation>
 <translation id="1177863135347784049">מותאם אישית</translation>
 <translation id="1181037720776840403">הסרה</translation>
 <translation id="1183189057400844278">‏כדי שתמיד תהיה לך אפשרות להשתמש בסיסמאות בחשבון Google שלך, עליך לאמת את הזהות שלך</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">קיבוץ כרטיסיות</translation>
 <translation id="1318262688555255786">שיתוף הקישור לדף האינטרנט <ph name="PAGE_TITLE" />. מקור: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">היסטוריית הניווט פתוחה</translation>
-<translation id="1331212799747679585">‏לא ניתן לעדכן את Chrome. אפשרויות נוספות</translation>
-<translation id="1332501820983677155">‏מקשי קיצור לתכונות של Google Chrome‏</translation>
+<translation id="6306517178789550515">‏לא ניתן לעדכן את Saulium. אפשרויות נוספות</translation>
+<translation id="3568855777792054177">‏מקשי קיצור לתכונות של Saulium‏</translation>
 <translation id="1333491156693005331">התבצעה בדיקה לאחרונה</translation>
 <translation id="1340839264183302272">יציאה מהקבוצה</translation>
 <translation id="1342886103232377846">‏כדי לבדוק אם יש סיסמאות שנחשפו, צריך לעבור למנהל הסיסמאות של Google</translation>
-<translation id="1343830902827845050">‏כניסה ל-Chrome</translation>
+<translation id="529208785204159023">‏כניסה ל-Saulium</translation>
 <translation id="1344653310988386453">עליך לכלול קישור לטקסט המודגש</translation>
 <translation id="1355088659320425659">היסטוריה וכרטיסיות</translation>
 <translation id="1363028406613469049">רצועה</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">כדי להגן עליך, הוסרו הרשאות מכמה אתרים</translation>
 <translation id="1383876407941801731">חיפוש</translation>
 <translation id="1384568202352682721">שמירה בשם…</translation>
-<translation id="1390418506739274310">‏יכול להיות שתוצג היסטוריה מאפליקציות אחרות שפותחות קישורים ב-Chrome. בחשבון שלך ב-Google עשויים להופיע סוגים אחרים של היסטוריית גלישה בכתובת <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">‏יכול להיות שתוצג היסטוריה מאפליקציות אחרות שפותחות קישורים ב-Saulium. בחשבון שלך ב-Google עשויים להופיע סוגים אחרים של היסטוריית גלישה בכתובת <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">הגיליון התחתון של מדדי המחירים נפתח בגובה מלא</translation>
 <translation id="1397811292916898096">חיפוש באמצעות <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">‏אפשר <ph name="BEGIN_LINK1" />לקבוע אילו נתונים מ-Chrome יישמרו<ph name="END_LINK1" /> בחשבון שלך ב-Google.
+<translation id="3900865506475238880">‏אפשר <ph name="BEGIN_LINK1" />לקבוע אילו נתונים מ-Saulium יישמרו<ph name="END_LINK1" /> בחשבון שלך ב-Google.
 
-כדי לראות אילו הגדרות נוספות מתבססות על נתונים לצורך שיפור חוויית השימוש ב-Chrome, ניתן לעבור אל <ph name="BEGIN_LINK2" />שירותי Google<ph name="END_LINK2" />.</translation>
+כדי לראות אילו הגדרות נוספות מתבססות על נתונים לצורך שיפור חוויית השימוש ב-Saulium, ניתן לעבור אל <ph name="BEGIN_LINK2" />שירותי Google<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">עיצוב כהה</translation>
 <translation id="1407135791313364759">פתיחת כל הכרטיסיות</translation>
 <translation id="1409879593029778104">הורדת <ph name="FILE_NAME" /> נמנעה מכיוון שהקובץ כבר קיים.</translation>
@@ -128,11 +128,11 @@
 <translation id="1455845192930279203">רוצה להוריד את <ph name="FILE_NAME" /> ‏(<ph name="FILE_SIZE" />) מ-<ph name="DOWNLOAD_DOMAIN" /> בכל זאת?</translation>
 <translation id="1460751212339734034">חוסכים זמן, מקלידים פחות</translation>
 <translation id="146522654774760805">סיסמאות ומילוי אוטומטי</translation>
-<translation id="1466383950273130737">‏בחירת השפה ב-Chrome</translation>
+<translation id="3834921421977260690">‏בחירת השפה ב-Saulium</translation>
 <translation id="1473344277210704336">‏‫Gemini וכל מה שחשוב לך בסרגל הכלים התחתון החדש</translation>
 <translation id="1477626028522505441">הורדת <ph name="FILE_NAME" /> נכשלה עקב בעיות בשרת.</translation>
 <translation id="147982357559798527">השתנתה</translation>
-<translation id="1480287803138246127">‏יכול להיות שחלק מההיסטוריה שלך לא תוצג כאן. צריך לפתוח את ההיסטוריה המלאה ב-Chrome כדי לראות את כולה.</translation>
+<translation id="5620855190243665221">‏יכול להיות שחלק מההיסטוריה שלך לא תוצג כאן. צריך לפתוח את ההיסטוריה המלאה ב-Saulium כדי לראות את כולה.</translation>
 <translation id="1483493594462132177">שליחה</translation>
 <translation id="1485343711570311792">פתיחה באפליקציה <ph name="NATIVE_APP_NAME" /> • מהמכשיר <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">חזרה לכרטיסייה</translation>
@@ -144,17 +144,17 @@
 <translation id="1515901671075971249">מקשי קיצור לניווט בכרטיסיות</translation>
 <translation id="1516966594427080024">פתיחת חלון חדש במצב אנונימי</translation>
 <translation id="152204906462707884">אפשר למחוק במהירות את היסטוריית הגלישה ולשלוט יותר בפרטיות</translation>
-<translation id="153446405401665083">‏יש גרסה חדשה של Chrome</translation>
+<translation id="3264930940333532086">‏יש גרסה חדשה של Saulium</translation>
 <translation id="1537160738459068682">פתיחת הרכיבים של הכלים למפתחים</translation>
 <translation id="1540012742443808215">סרגל הכתובות נמצא כרגע בחלק העליון</translation>
 <translation id="1543035591122163372">רוצה לקבל את הסיסמאות ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לחשבון</translation>
-<translation id="1544084554881119930">‏אמצעי תשלום וכתובות לא יוצפנו. היסטוריית הגלישה ב-Chrome לא תסונכרן.
-רק מי שיודע את ביטוי הסיסמה יכול לקרוא את הנתונים המוצפנים. ביטוי הסיסמה לא נשלח אל Google ולא מאוחסן ב-Google. אם שכחת את ביטוי הסיסמה או שברצונך לשנות את ההגדרה הזו, <ph name="BEGIN_LINK" />עליך לנקות את נתוני Chrome בחשבון<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">‏אמצעי תשלום וכתובות לא יוצפנו. היסטוריית הגלישה ב-Saulium לא תסונכרן.
+רק מי שיודע את ביטוי הסיסמה יכול לקרוא את הנתונים המוצפנים. ביטוי הסיסמה לא נשלח אל Google ולא מאוחסן ב-Google. אם שכחת את ביטוי הסיסמה או שברצונך לשנות את ההגדרה הזו, <ph name="BEGIN_LINK" />עליך לנקות את נתוני Saulium בחשבון<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">‏כדי לנהל את חשבון Google, יש ללחוץ על הכפתור "ניהול החשבון"</translation>
 <translation id="1549000191223877751">העברה לחלון האחר</translation>
-<translation id="1553358976309200471">‏כדאי לעדכן את Chrome</translation>
+<translation id="8367308539558782651">‏כדאי לעדכן את Saulium</translation>
 <translation id="1554352084785952638">‫<ph name="SEARCH_ENGINE" /> את המונח "<ph name="SEARCH_TERMS" />"</translation>
-<translation id="1554532453982918912">‏המדדים שישותפו יעזרו בשיפור Chrome בשביל אנשים שמשתמשים בו בצורה דומה לשלך</translation>
+<translation id="6136814146464881238">‏המדדים שישותפו יעזרו בשיפור Saulium בשביל אנשים שמשתמשים בו בצורה דומה לשלך</translation>
 <translation id="1557806604681757705">המחשב שלך</translation>
 <translation id="1568636008098739136">האזנה לדף הזה. ניתן לערוך את קיצור הדרך הזה בלחיצה ארוכה.</translation>
 <translation id="1571041387761170095">אין סיסמאות חלשות או סיסמאות בשימוש חוזר</translation>
@@ -167,7 +167,7 @@
 <translation id="1600756129506222718">‫<ph name="TAB_TITLE" />, כרטיסייה שהתוכן בה משותף</translation>
 <translation id="1601378265092360672">‏נתוני הגלישה כוללים את היסטוריית הגלישה, קובצי Cookie ונתונים אחרים מאתרים, וגם תמונות וקבצים שנשמרו במטמון וכרטיסיות פתוחות</translation>
 <translation id="160275202205869636">‏כשההגדרה מופעלת, נעשה שימוש בנתונים והם נשמרים בחשבון Google. כשההגדרה מושבתת, הנתונים נשמרים רק במכשיר הזה.</translation>
-<translation id="160403827062749147">‏אנחנו שמחים שבחרת ב-Google Chrome, הדפדפן הכי בטוח בעולם</translation>
+<translation id="4304143205065004662">‏אנחנו שמחים שבחרת ב-Saulium, הדפדפן הכי בטוח בעולם</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{הסרת פריט אחד שנבחר}one{הסרת # פריטים שנבחרו}two{הסרת # פריטים שנבחרו}other{הסרת # פריטים שנבחרו}}</translation>
 <translation id="1639239467298939599">בטעינה</translation>
 <translation id="1641113438599504367">גלישה בטוחה</translation>
@@ -184,16 +184,16 @@
 <translation id="1702907158640575240">דפדפן מנוהל</translation>
 <translation id="170478069042229393">‫<ph name="TAB_TITLE" />, הכרטיסייה הפרטית הוצמדה</translation>
 <translation id="1718835860248848330">מהשעה האחרונה</translation>
-<translation id="1726477445370128854">‏אפשר לגלוש ולחפש מהר יותר כשמערכת Chrome מבצעת הערכה לגבי דפים שהמשתמש יעבור אליהם וטוענת אותם מראש</translation>
+<translation id="1324979408765226679">‏אפשר לגלוש ולחפש מהר יותר כשמערכת Saulium מבצעת הערכה לגבי דפים שהמשתמש יעבור אליהם וטוענת אותם מראש</translation>
 <translation id="1728803206919861584">לשמור את מפתח הגישה מחוץ למצב הפרטי?</translation>
 <translation id="1732514748744806741">אם הסיסמאות שלך ייחשפו לאחרים, אנחנו נודיע לך</translation>
-<translation id="1737694586321018892">‏רוצה ליהנות מהאבטחה החזקה ביותר של Chrome?</translation>
+<translation id="6110345643148240019">‏רוצה ליהנות מהאבטחה החזקה ביותר של Saulium?</translation>
 <translation id="1749561566933687563">סנכרון הסימניות שלך</translation>
 <translation id="1750238553597293878">‏המשך השימוש בסיסמאות בחשבון Google שלך</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">שחזור חלון <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{דפים, דף אחד ברשימה}one{דפים, # דפים ברשימה}two{דפים, # דפים ברשימה}other{דפים, # דפים ברשימה}}</translation>
-<translation id="1771929606532798550">‏מידע על אופן השימוש שלך ב-Chrome נשלח אל Google, אבל הוא לא משויך אליך\n\nאם Chrome קורס, הפרטים בנוגע לקריסה עשויים להכיל גם פרטים אישיים\n\nאם ההיסטוריה מסונכרנת עם חשבון Google, יכול להיות שהמדדים יכללו גם מידע על כתובות ה-URL שביקרת בהן</translation>
+<translation id="2539559354489985902">‏מידע על אופן השימוש שלך ב-Saulium נשלח אל Google, אבל הוא לא משויך אליך\n\nאם Saulium קורס, הפרטים בנוגע לקריסה עשויים להכיל גם פרטים אישיים\n\nאם ההיסטוריה מסונכרנת עם חשבון Google, יכול להיות שהמדדים יכללו גם מידע על כתובות ה-URL שביקרת בהן</translation>
 <translation id="1778457539567749232">סימון ככרטיסייה שלא נקראה</translation>
 <translation id="1779766957982586368">סגירת חלון</translation>
 <translation id="1780023393214832643">הסיסמאות נשמרו בחשבון <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@
 <translation id="1791662854739702043">מותקן</translation>
 <translation id="1792959175193046959">אפשר תמיד לשנות את מיקום ההורדות</translation>
 <translation id="1796666869097395659">מזעור הכרטיסייה כדי לחזור אליה מאוחר יותר</translation>
-<translation id="1799920918471566157">‏טיפים ל-Chrome</translation>
+<translation id="8218175829896021979">‏טיפים ל-Saulium</translation>
 <translation id="1803799720926799756">גודל הקובץ</translation>
 <translation id="1807246157184219062">בהיר</translation>
 <translation id="1807709131360304325">פתיחת חלון חדש</translation>
@@ -213,12 +213,12 @@
 <translation id="1824902652744048041">לוחצים על מחיקת נתוני הגלישה</translation>
 <translation id="1829244130665387512">חיפוש בדף</translation>
 <translation id="1832459821645506983">כן, אני רוצה</translation>
-<translation id="1845958458910716240">‏כדי להגן על הנתונים שלך, כדאי לאפשר ל-Chrome להסיר הרשאות מאתרים שלא נכנסת אליהם לאחרונה</translation>
+<translation id="1923826226069171030">‏כדי להגן על הנתונים שלך, כדאי לאפשר ל-Saulium להסיר הרשאות מאתרים שלא נכנסת אליהם לאחרונה</translation>
 <translation id="1851551847729706116">מתבצע שיתוף של <ph name="TAB_NAME" /> לכרטיסייה הזו</translation>
 <translation id="1855268219431673036">דף <ph name="CURRENT_PAGE" /> מתוך <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">סיסמאות בטוחות יותר, כניסה מהירה יותר</translation>
-<translation id="1871098866036088250">‏פתיחה בדפדפן Chrome</translation>
-<translation id="1877026089748256423">‏Chrome אינו מעודכן</translation>
+<translation id="7796102400629703370">‏פתיחה בדפדפן Saulium</translation>
+<translation id="3823646747582353721">‏Saulium אינו מעודכן</translation>
 <translation id="1877073879466606884">הפרופיל שאליו נכנסת הוא פרופיל מנוהל. לאדמין יש אפשרות לשנות מרחוק את הגדרות הפרופיל, לנתח מידע על הדפדפן באמצעות דוחות ולבצע משימות חשובות אחרות.</translation>
 <translation id="1879904908408734349">הגיליון התחתון של הכניסה סגור</translation>
 <translation id="1883903952484604915">הקבצים שלי</translation>
@@ -231,7 +231,7 @@
 <translation id="1912367671208932516">פתיחת תפריט התוספים</translation>
 <translation id="191726024256261717">בדיקת ההרשאות</translation>
 <translation id="1917766536967060661">‏הגישה שלך לקבוצת הכרטיסיות '<ph name="GROUP_NAME" />', וגם האפשרות של <ph name="BLOCKED_MEMBER_FULL_NAME" /> ‏(<ph name="BLOCKED_MEMBER_EMAIL" />) ליצור איתך אינטראקציה בשירותי Google, יאבדו באופן מיידי.</translation>
-<translation id="1919130412786645364">‏התרת כניסה אל Chrome</translation>
+<translation id="3392524557677446766">‏התרת כניסה אל Saulium</translation>
 <translation id="1922362554271624559">שפות מוצעות</translation>
 <translation id="1924255092154549435">הכרטיסייה מורחבת</translation>
 <translation id="1925021887439448749">יש להזין כתובת אינטרנט מותאמת אישית</translation>
@@ -241,10 +241,10 @@
 <translation id="1943398124995840148">‏הכרטיסיות הפתוחות שלך זכו למראה מעודכן ב-XR</translation>
 <translation id="1944535645109964458">אין מפתחות גישה זמינים</translation>
 <translation id="1957557050935255529">‏קובץ ה-PDF בטעינה…</translation>
-<translation id="1960290143419248813">‏עדכוני Chrome לא נתמכים יותר בגרסה הזו של Android</translation>
+<translation id="534552750951051838">‏עדכוני Saulium לא נתמכים יותר בגרסה הזו של Android</translation>
 <translation id="1962061488333185936">‫<ph name="TAB_TITLE" />, סדרת כרטיסיות שנבחרו עם תוכן שאפשר לשמוע</translation>
 <translation id="1963976881984600709">הגנה רגילה</translation>
-<translation id="1969037871259811890">‏מחיקת נתוני הגלישה לא מובילה ליציאה מהחשבון שלך ב-Google. כדי לעשות את זה, <ph name="BEGIN_LINK1" />צריך לצאת מהחשבון ב-Chrome<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">‏מחיקת נתוני הגלישה לא מובילה ליציאה מהחשבון שלך ב-Google. כדי לעשות את זה, <ph name="BEGIN_LINK1" />צריך לצאת מהחשבון ב-Saulium<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">שמירה</translation>
 <translation id="1973912524893600642">שמירת הנתונים</translation>
 <translation id="1974060860693918893">מתקדם</translation>
@@ -259,11 +259,11 @@
 <translation id="200114059308480249">‏לכלול את הטקסט שמסביב בחיפושים ב-Google?</translation>
 <translation id="2004096469149679223">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית שהוצמדה והתוכן בה מושתק</translation>
 <translation id="2021896219286479412">פקדי אתר במסך מלא</translation>
-<translation id="2022369817198611683">‏רוצה ליהנות מכל מה שיש ל-Gemini להציע ישירות מסרגל הכלים של Chrome? כדי להתאים אותו אישית, אפשר ללחוץ לחיצה ארוכה.</translation>
+<translation id="1404012651854088266">‏רוצה ליהנות מכל מה שיש ל-Gemini להציע ישירות מסרגל הכלים של Saulium? כדי להתאים אותו אישית, אפשר ללחוץ לחיצה ארוכה.</translation>
 <translation id="2024195579772565064">מחיקת מנוע החיפוש</translation>
 <translation id="2029669011553795746">ההצעה להצטרפות לקבלת טיפים נפתחה בחצי הגובה</translation>
 <translation id="2038563949887743358">הפעלה של 'בקשת אתר עבור מחשב שולחני'</translation>
-<translation id="204321170514947529">‏ל-<ph name="APP_NAME" /> יש נתונים גם ב-Chrome</translation>
+<translation id="5776127760307217316">‏ל-<ph name="APP_NAME" /> יש נתונים גם ב-Saulium</translation>
 <translation id="2047378580182589770">כדי לצאת מהמצב הפרטי, לוחצים לחיצה ארוכה</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">‏יש להשתמש ב-HTTPS כשאפשר, ולקבל אזהרה לפני שטוענים אתרים שלא תומכים ב-HTTPS. לא ניתן לשנות את ההגדרה הזו כי ההגנה המתקדמת מופעלת.</translation>
@@ -286,11 +286,11 @@
 <translation id="2138283760993967204">סמל הניהול</translation>
 <translation id="2138632817776076519">‫<ph name="TAB_TITLE" />, כרטיסייה שנבחרה והתוכן בה מוקלט</translation>
 <translation id="2141396931810938595">על סמך השימוש שלך</translation>
-<translation id="2145315049852051678">‏‫Chrome מוודא בקביעות שלדפדפן שלך יש את ההגדרות הבטוחות ביותר. נודיע לך אם צריך לבדוק משהו.</translation>
+<translation id="3004172059860029595">‏‫Saulium מוודא בקביעות שלדפדפן שלך יש את ההגדרות הבטוחות ביותר. נודיע לך אם צריך לבדוק משהו.</translation>
 <translation id="2149968176347646218">החיבור אינו מאובטח</translation>
 <translation id="2149973817440762519">עריכת סימניות</translation>
 <translation id="2158475082070321257">העתקת קישור לטקסט המודגש</translation>
-<translation id="2163089732491971196">‏כדי להשתמש בנתוני Chrome ולשמור אותם בחשבון Google, עליך להזין את ביטוי הסיסמה שלך</translation>
+<translation id="8950787998820185833">‏כדי להשתמש בנתוני Saulium ולשמור אותם בחשבון Google, עליך להזין את ביטוי הסיסמה שלך</translation>
 <translation id="2164015935042801524">כדי להציג את הכרטיסיות לאורך, צריך ללחוץ לחיצה ימנית</translation>
 <translation id="2166228530126694506">גרסה <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">התכונה 'תיאורי תמונות' מושבתת</translation>
@@ -304,12 +304,12 @@
 <translation id="2190355936436201913">(ריק)</translation>
 <translation id="219283042927675668">כרטיסיות בקבוצה</translation>
 <translation id="2194856509914051091">מה כדאי לקחת בחשבון</translation>
-<translation id="2195339740518523951">‏רוצה ליהנות מהאבטחה החזקה ביותר של Chrome?</translation>
+<translation id="1897235140598212200">‏רוצה ליהנות מהאבטחה החזקה ביותר של Saulium?</translation>
 <translation id="2196695604589508993">פתיחת ההיסטוריה</translation>
 <translation id="2205701497928406883">‫<ph name="TAB_TITLE" />, כרטיסייה שהוצמדה והתוכן בה משותף</translation>
 <translation id="22091350895006575">הוספה של שם המשתמש</translation>
 <translation id="2211043920024403606">פרטי הפרופיל</translation>
-<translation id="221494669172414749">‏פתיחת Chrome בלי נעילת פרופיל תגרום להסרת הסיסמאות ואמצעי התשלום השמורים מהמכונית. שימוש בנעילת פרופיל עוזר לשמור על אבטחת הנתונים האלה.</translation>
+<translation id="1434275112160210775">‏פתיחת Saulium בלי נעילת פרופיל תגרום להסרת הסיסמאות ואמצעי התשלום השמורים מהמכונית. שימוש בנעילת פרופיל עוזר לשמור על אבטחת הנתונים האלה.</translation>
 <translation id="2220529011494928058">דיווח על בעיה</translation>
 <translation id="2226826835915474236">קיצורי דרך לא פעילים</translation>
 <translation id="2227179592712503583">הסרת ההצעה</translation>
@@ -344,10 +344,10 @@
 <translation id="2330243730505117832">הגיליון התחתון "בחירת מכשיר" נסגר.</translation>
 <translation id="2332515770639153015">הגרסה המשופרת של הגלישה הבטוחה מופעלת</translation>
 <translation id="233375395665273385">מחיקה ויציאה מהחשבון</translation>
-<translation id="2334275697832662087">‏אמצעי האבטחה של Chrome שמבוססים על AI מגינים עליך מפני איומים אונליין, ומעניקים לך יותר ביטחון בזמן הגלישה</translation>
+<translation id="5542586461621125664">‏אמצעי האבטחה של Saulium שמבוססים על AI מגינים עליך מפני איומים אונליין, ומעניקים לך יותר ביטחון בזמן הגלישה</translation>
 <translation id="2335758110242123814">פתיחת קבוצה</translation>
 <translation id="2341410551640223969">לא הצלחנו להתקין את <ph name="WEBAPK_NAME" />.</translation>
-<translation id="2349710944427398404">‏סך כל הנתונים שבהם משתמש Chrome, כולל חשבונות, סימניות והגדרות שמורות</translation>
+<translation id="536705026755000902">‏סך כל הנתונים שבהם משתמש Saulium, כולל חשבונות, סימניות והגדרות שמורות</translation>
 <translation id="2354001756790975382">סימניות אחרות</translation>
 <translation id="235789365079050412">‏מדיניות הפרטיות של Google</translation>
 <translation id="2359808026110333948">המשך</translation>
@@ -370,7 +370,7 @@
 <translation id="2415037988255164008">לשחזר את החלונות?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{סרטונים, סרטון אחד ברשימה}one{סרטונים, # סרטונים ברשימה}two{סרטונים, # סרטונים ברשימה}other{סרטונים, # סרטונים ברשימה}}</translation>
 <translation id="2433507940547922241">מראה</translation>
-<translation id="2449931042095204989">‏כשאתר או אפליקציה של Google מבקשים לטעון מראש קישורים שמופיעים בדף שלהם באופן פרטי, דפדפן Chrome מצפין וטוען מראש את הדפים באמצעות השרתים של Google ללא קובצי Cookie. כך מוסתרת הזהות שלך מהאתר שנטען מראש.</translation>
+<translation id="9088890809327633838">‏כשאתר או אפליקציה של Google מבקשים לטעון מראש קישורים שמופיעים בדף שלהם באופן פרטי, דפדפן Saulium מצפין וטוען מראש את הדפים באמצעות השרתים של Google ללא קובצי Cookie. כך מוסתרת הזהות שלך מהאתר שנטען מראש.</translation>
 <translation id="2450019289047528273">‏אמצעי תשלום ומידע אחר מ-Google Wallet</translation>
 <translation id="2450083983707403292">להתחיל שוב את ההורדה של <ph name="FILE_NAME" />?</translation>
 <translation id="2451607499823206582">במעקב</translation>
@@ -379,19 +379,19 @@
 <translation id="2466378451804467735">‫<ph name="TAB_TITLE" />, כרטיסייה מתוך סדרת כרטיסיות שנבחרו והתוכן בה מושתק</translation>
 <translation id="2468444275314013497">נראה שהכול בסדר בדפדפן שלך</translation>
 <translation id="2471632347767899461">אפשר לנסות לחפש במרכז העזרה</translation>
-<translation id="2472163211318554013">‏כדי להפיק את המרב מ-Chrome, עליך להיכנס לחשבון</translation>
+<translation id="4316384094331904010">‏כדי להפיק את המרב מ-Saulium, עליך להיכנס לחשבון</translation>
 <translation id="247737702124049222">התכונה 'תיאורי תמונות' מופעלת</translation>
 <translation id="2479148705183875116">למעבר אל ההגדרות</translation>
 <translation id="2482878487686419369">התראות</translation>
 <translation id="2496180316473517155">היסטוריית גלישה</translation>
-<translation id="250020030759455918">‏ב-Chrome יוצגו סטטוס הכניסה שלך ל-<ph name="SITE_NAME" />, נתוני הגלישה ונתוני האתר</translation>
+<translation id="9035329485042201547">‏ב-Saulium יוצגו סטטוס הכניסה שלך ל-<ph name="SITE_NAME" />, נתוני הגלישה ונתוני האתר</translation>
 <translation id="2501278716633472235">חזרה</translation>
 <translation id="2510106555128151389">מתבצעת התקנה של <ph name="WEBAPK_NAME" />...</translation>
 <translation id="2512234228327349533">חיפוש אפשרויות קנייה</translation>
 <translation id="2513403576141822879">‏אפשר למצוא הגדרות נוספות בנושא פרטיות, אבטחה ואיסוף נתונים בדף <ph name="BEGIN_LINK" />סנכרון ושירותי Google<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">גיליון בגודל מלא</translation>
 <translation id="2523184218357549926">‏שליחת כתובות אתרים של דפים שבהם ביקרת ל-Google</translation>
-<translation id="2523492931736391680">‏עבודה מאובטחת ב-Chrome</translation>
+<translation id="1954351283295960783">‏עבודה מאובטחת ב-Saulium</translation>
 <translation id="2524132927880411790">‏מעבר לחיפוש הקולי של אפליקציית Google</translation>
 <translation id="2527209463677295330">רוצה לראות תוצאות טובות יותר? כדאי לכלול כמה שיותר טקסט מהדף</translation>
 <translation id="2527779675047087889">הסתרת התוכן שבלוח</translation>
@@ -411,9 +411,9 @@
 <translation id="257088987046510401">ערכות נושא</translation>
 <translation id="2571711316400087311">‏הצעה לשלוח דפים בשפות אחרות ל-Google Translate</translation>
 <translation id="2571834852878229351">יצירת סיסמה משלי</translation>
-<translation id="2574249610672786438">‏כדי לראות את הכרטיסיות שלך מכל מקום שבו פתחת את Chrome יש להיכנס לחשבון בכל המכשירים</translation>
+<translation id="8548744870982686650">‏כדי לראות את הכרטיסיות שלך מכל מקום שבו פתחת את Saulium יש להיכנס לחשבון בכל המכשירים</translation>
 <translation id="2577981599306533385">‏הגישה של <ph name="MEMBER_FULL_NAME" /> ‏(<ph name="EMAIL" />) לקבוצת הכרטיסיות "<ph name="GROUP_NAME" />", וגם האפשרות ליצור איתך אינטראקציה בשירותי Google, יאבדו באופן מיידי.</translation>
-<translation id="2581165646603367611">‏פעולה זו תמחק את קובצי ה-Cookie, את המטמון ונתונים אחרים של אתרים ש-Chrome לא מחשיב כחשובים.</translation>
+<translation id="3867380593265735237">‏פעולה זו תמחק את קובצי ה-Cookie, את המטמון ונתונים אחרים של אתרים ש-Saulium לא מחשיב כחשובים.</translation>
 <translation id="2587052924345400782">יש גרסה חדשה יותר</translation>
 <translation id="2593272815202181319">רוחב אחיד</translation>
 <translation id="2604138917550693049">‏חיפוש תמונה באמצעות Google Lens</translation>
@@ -453,8 +453,8 @@
 <translation id="2779651927720337254">נכשל</translation>
 <translation id="2781151931089541271">נותרה שנייה אחת</translation>
 <translation id="2789486458103222910">אישור</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{‏‫Chrome זיהה סיסמה בשימוש חוזר שאפשר לשפר}one{‏‫Chrome זיהה # סיסמאות בשימוש חוזר שאפשר לשפר}two{‏‫Chrome זיהה # סיסמאות בשימוש חוזר שאפשר לשפר}other{‏‫Chrome זיהה # סיסמאות בשימוש חוזר שאפשר לשפר}}</translation>
-<translation id="2794551654724114396">‏כדאי להפעיל את ההתראות כדי לקבל טיפים שימושיים שיעזרו לך ליהנות מכל מה שיש ל-Chrome להציע</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{‏‫Saulium זיהה סיסמה בשימוש חוזר שאפשר לשפר}one{‏‫Saulium זיהה # סיסמאות בשימוש חוזר שאפשר לשפר}two{‏‫Saulium זיהה # סיסמאות בשימוש חוזר שאפשר לשפר}other{‏‫Saulium זיהה # סיסמאות בשימוש חוזר שאפשר לשפר}}</translation>
+<translation id="5750172115350771481">‏כדאי להפעיל את ההתראות כדי לקבל טיפים שימושיים שיעזרו לך ליהנות מכל מה שיש ל-Saulium להציע</translation>
 <translation id="2798977804328097977">המשך שימוש בצורה חלקה בכל מכשיר</translation>
 <translation id="2805210243313393104">איך מקבלים גישה לסימניות ולנתונים נוספים בכל המכשירים</translation>
 <translation id="2820047235535485532">‏אפשר לבחור אילו נתונים לשמור בחשבון Google‏, <ph name="ACCOUNT_EMAIL" />.\nאפשר גם לראות ולנהל את הפריטים האלה בסימניות, ברשימת הקריאה או במנהל הסיסמאות</translation>
@@ -475,11 +475,11 @@
 <translation id="2871733351037274014">טעינה מראש של דפים</translation>
 <translation id="2876136027428473467">נשלחה מ<ph name="CHILD_NAME" /> בקשה לאישור כדי לבקר באתר הבא:</translation>
 <translation id="2876556152483133018">חיפוש באתרים ספציפיים</translation>
-<translation id="2876628302275096482">‏<ph name="BEGIN_LINK" />מידע נוסף לגבי השמירה על פרטיות הנתונים ב-Chrome<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">‏<ph name="BEGIN_LINK" />מידע נוסף לגבי השמירה על פרטיות הנתונים ב-Saulium<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">‏יש לך שאלה לגבי הדף? Gemini ישמח לענות לך</translation>
 <translation id="2878607776582720720">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מתוך סדרת כרטיסיות פרטיות שנבחרו והתוכן בה משותף</translation>
 <translation id="2885355868600171871">מעבר לסרגל הכתובות</translation>
-<translation id="2888126860611144412">‏מידע כללי על Chrome</translation>
+<translation id="4514658115898214366">‏מידע כללי על Saulium</translation>
 <translation id="2891154217021530873">הפסקת טעינת הדף</translation>
 <translation id="2893168226686371498">דפדפן ברירת מחדל</translation>
 <translation id="2894821468041866720">ההגנה המשופרת לא מאטה במידה משמעותית את הדפדפן או המכשיר.</translation>
@@ -497,7 +497,7 @@
 <translation id="2932150158123903946">‏נפח אחסון של <ph name="APP_NAME" />‏ Google</translation>
 <translation id="2932222164150889403">לא יהיה שינוי במקלדת</translation>
 <translation id="2936830831577265247">מצב פרטי נעול</translation>
-<translation id="2936980480904111527">‏ההתראות של Chrome: קל יותר, פשוט יותר</translation>
+<translation id="8850755240212194165">‏ההתראות של Saulium: קל יותר, פשוט יותר</translation>
 <translation id="2939908794993783865">אתרים נוספים שאינם פעילים</translation>
 <translation id="2940075786175545812">אפשרות לאשר או לא לאשר אתר</translation>
 <translation id="2942036813789421260">כרטיסיית התצוגה המקדימה סגורה</translation>
@@ -514,7 +514,7 @@
 <translation id="2984978667043170458">‏הכללת הטקסט שמסביב בחיפושים ב-Google</translation>
 <translation id="2988638966064514052">חיזוק הסיסמאות</translation>
 <translation id="2989523299700148168">מנועי חיפוש שהשתמשת בהם לאחרונה</translation>
-<translation id="2991167882679440829">‏הסיסמאות ונתונים אחרים מ-Chrome ששמרת בחשבון שלך ב-Google יוסרו מהמכשיר הזה. כדי להשתמש בהם שוב ב-Chrome, צריך להיכנס בחזרה לחשבון.</translation>
+<translation id="1109885757124788320">‏הסיסמאות ונתונים אחרים מ-Saulium ששמרת בחשבון שלך ב-Google יוסרו מהמכשיר הזה. כדי להשתמש בהם שוב ב-Saulium, צריך להיכנס בחזרה לחשבון.</translation>
 <translation id="2992473221983447149">תיאורי תמונות</translation>
 <translation id="2996291259634659425">יצירת ביטוי סיסמה</translation>
 <translation id="2996682533106928201">כדי לסגור, אפשר ללחוץ כאן</translation>
@@ -529,16 +529,16 @@
 <translation id="3035527385626181784">‫<ph name="TAB_TITLE" />, כרטיסייה שנבחרה והתוכן בה משותף</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />קבלת עזרה<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">המחיר במעקב</translation>
-<translation id="3037517125981011456">‏יוצגו הודעות לצורך כניסה אל Chrome</translation>
+<translation id="8467267280129702209">‏יוצגו הודעות לצורך כניסה אל Saulium</translation>
 <translation id="3044436568790455247">הגיליון "בחירת מכשיר" נפתח בגובה מלא.</translation>
 <translation id="3057938290530993634">כדי להצמיד את האתרים הנצפים ביותר לקבלת גישה נוחה בפעם הבאה, צריך ללחוץ לחיצה ארוכה</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{סימנייה אחת (<ph name="BOOKMARKS_COUNT_ONE" />)}one{<ph name="BOOKMARKS_COUNT_MANY" /> סימניות}two{<ph name="BOOKMARKS_COUNT_MANY" /> סימניות}other{<ph name="BOOKMARKS_COUNT_MANY" /> סימניות}}</translation>
-<translation id="3062802207422175757">‏ב-Chrome מחכים לך מאמרים בנושאים שמעניינים אותך</translation>
+<translation id="7273443357539971501">‏ב-Saulium מחכים לך מאמרים בנושאים שמעניינים אותך</translation>
 <translation id="3066107845790462226">הורדת הפריים</translation>
 <translation id="3066573403916685335">רד למטה</translation>
 <translation id="3067505415088964188">המחיר נמוך</translation>
 <translation id="3070005020161560471">יש לתרגם אוטומטית</translation>
-<translation id="3072980200212375806">‏האפליקציה <ph name="APP_NAME" /> תיפתח ב-Chrome. המשך הפעולה מבטא הסכמה <ph name="BEGIN_LINK1" />לתנאים ולהגבלות של Google<ph name="END_LINK1" /> ו<ph name="BEGIN_LINK2" />לתנאים ולהגבלות הנוספים של Google Chrome ו-ChromeOS<ph name="END_LINK2" />. גם <ph name="BEGIN_LINK3" />מדיניות הפרטיות<ph name="END_LINK3" /> חלה.</translation>
+<translation id="474387317436187632">‏האפליקציה <ph name="APP_NAME" /> תיפתח ב-Saulium. המשך הפעולה מבטא הסכמה <ph name="BEGIN_LINK1" />לתנאים ולהגבלות של Google<ph name="END_LINK1" /> ו<ph name="BEGIN_LINK2" />לתנאים ולהגבלות הנוספים של Saulium ו-ChromeOS<ph name="END_LINK2" />. גם <ph name="BEGIN_LINK3" />מדיניות הפרטיות<ph name="END_LINK3" /> חלה.</translation>
 <translation id="3075397426753215787">צריך לבחור מכשיר.</translation>
 <translation id="3080375898390966733">‏חיפוש כרטיסייה עם Google Lens</translation>
 <translation id="3080525922482950719">ניתן לשמור דפים לקריאה במועד מאוחר יותר או במצב אופליין</translation>
@@ -553,7 +553,7 @@
 <translation id="3132267803114336523">כדי לסגור את כל החלונות הפרטיים, צריך ללחוץ על האינדיקטור של המצב הפרטי</translation>
 <translation id="3134385238404760368">אין לך כרטיסיות מהזמן האחרון</translation>
 <translation id="3135655388926735587">לוחצים על סמל הכרטיסיות האחרונות</translation>
-<translation id="314939179385989105">‏דף הבית של Chrome</translation>
+<translation id="6062199966429406995">‏דף הבית של Saulium</translation>
 <translation id="3158667104057012316">בתהליך מיון לפי סדר ידני</translation>
 <translation id="3159335509547415276">מידע על חשבונות חסומים</translation>
 <translation id="3161699713309727585">‫<ph name="BUTTON_TEXT" />, פתיחה בכרטיסייה חדשה</translation>
@@ -575,7 +575,7 @@
 <translation id="3237087289225714896">טעינה רגילה מראש:</translation>
 <translation id="3243650379537999343">ציור</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">‏אם בנוסף ישותפו דוחות שימוש ב-Chrome, הדוחות האלה יכללו את כתובות ה-URL שבהן ביקרת</translation>
+<translation id="314783311130061389">‏אם בנוסף ישותפו דוחות שימוש ב-Saulium, הדוחות האלה יכללו את כתובות ה-URL שבהן ביקרת</translation>
 <translation id="3250563604907490871">‏תיאורי תמונות יופיעו כשיהיה חיבור ל-Wi-Fi</translation>
 <translation id="3254409185687681395">הוספת הדף לסימניות</translation>
 <translation id="3265093782546847662">כל הדפים של <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@
 <translation id="3384347053049321195">שיתוף תמונה</translation>
 <translation id="3385749568468586663">‏‫Gemini לא זמין במצב פרטי</translation>
 <translation id="3387650086002190359">הורדת <ph name="FILE_NAME" /> נכשלה עקב שגיאות במערכת הקבצים.</translation>
-<translation id="3391311825344469964">‏אפשר לנהל את החלונות במנהל החלונות של Chrome</translation>
+<translation id="2487274515519639156">‏אפשר לנהל את החלונות במנהל החלונות של Saulium</translation>
 <translation id="3410151451624226773">‏ניהול במנהל הסיסמאות של Google</translation>
 <translation id="3417835166382867856">חיפוש כרטיסיות</translation>
 <translation id="3430670036890315772">השבתה של נעילת הפרופיל תגרום להסרת המידע השמור</translation>
@@ -616,18 +616,18 @@
 <translation id="3439276997620616816">הכרטיסיות האחרונות יופיעו כאן</translation>
 <translation id="3443221991560634068">טעינה מחדש של הדף הנוכחי</translation>
 <translation id="3444179773590444986">רוצה לשתף משוב לגבי עיצוב כהה של אתרים?</translation>
-<translation id="3452832259067974318">‏כדי להגן על הפרטיות שלך, לא מתבצע ב-Chrome מילוי אוטומטי של הסיסמה שלך בשדה הזה.</translation>
+<translation id="2041574068175645445">‏כדי להגן על הפרטיות שלך, לא מתבצע ב-Saulium מילוי אוטומטי של הסיסמה שלך בשדה הזה.</translation>
 <translation id="3474624961160222204">המשך כ-<ph name="NAME" /></translation>
 <translation id="3478363558367712427">אפשר לבחור את מנוע החיפוש</translation>
 <translation id="3479552764303398839">לא עכשיו</translation>
 <translation id="3482805106082349287">חיפוש בהקלדה, בקול, במצב פרטי או בעזרת המצלמה</translation>
-<translation id="3487903178221457900">‏יכול להיות שאנשים אחרים יוכלו לגשת לקובץ המיובא, כולל אפליקציות. לאחר הייצוא, הסיסמאות שלך יימחקו מ-Chrome.</translation>
+<translation id="4062962454725217387">‏יכול להיות שאנשים אחרים יוכלו לגשת לקובץ המיובא, כולל אפליקציות. לאחר הייצוא, הסיסמאות שלך יימחקו מ-Saulium.</translation>
 <translation id="3488199663160411179">שם</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />מידע נוסף<ph name="END_LINK" /> על הצעות לתוכן</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">מיון לפי הישן ביותר</translation>
 <translation id="3507132249039706973">מופעלת הגנה רגילה</translation>
-<translation id="3509330069915219067">‏אין חיבור לאינטרנט. מערכת Chrome לא יכולה לבדוק אם יש עדכונים.</translation>
+<translation id="29776898140742171">‏אין חיבור לאינטרנט. מערכת Saulium לא יכולה לבדוק אם יש עדכונים.</translation>
 <translation id="3513019849832307207">הצטרפות ופתיחה</translation>
 <translation id="3513704683820682405">מציאות רבודה</translation>
 <translation id="3516053221628030540">‏מעבר אל Google Play</translation>
@@ -662,13 +662,13 @@
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{ועוד אתר אחד}one{ועוד # אתרים}two{ועוד # אתרים}other{ועוד # אתרים}}</translation>
 <translation id="3625870480639975468">אפס מרחק מתצוגה</translation>
 <translation id="3631987586758005671">השיתוף עם <ph name="DEVICE_NAME" /> מתבצע</translation>
-<translation id="3635073343384702370">‏ל-Chrome יש אפשרות לבדוק את הסיסמאות שלך רק אם שמרת אותן</translation>
+<translation id="965704357790893607">‏ל-Saulium יש אפשרות לבדוק את הסיסמאות שלך רק אם שמרת אותן</translation>
 <translation id="3636940436873918441">השפות המועדפות</translation>
-<translation id="3637744895182738742">‏אם שכחת את ביטוי הסיסמה או שברצונך לשנות את ההגדרה הזו, <ph name="BEGIN_LINK" />עליך למחוק את נתוני Chrome בחשבון<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">‏אם שכחת את ביטוי הסיסמה או שברצונך לשנות את ההגדרה הזו, <ph name="BEGIN_LINK" />עליך למחוק את נתוני Saulium בחשבון<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> – <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">יציאה ממצב אימרסיבי</translation>
-<translation id="3662595332590803433">‏פתיחה קבועה של כרטיסיות מותאמות ב-Chrome</translation>
+<translation id="2747597515842648792">‏פתיחה קבועה של כרטיסיות מותאמות ב-Saulium</translation>
 <translation id="3674208116086565128">‏מעבר לדף הבית של אפליקציית Google</translation>
 <translation id="368329460027487650">החשבון לא מחובר. ייפתחו אפשרויות הכניסה.</translation>
 <translation id="3684540848053703310">הגיליון התחתון של מדדי המחירים סגור</translation>
@@ -684,7 +684,7 @@
 <translation id="3710501561113687889">כדי להמשיך, הפרטים '<ph name="FIELDS_STRING" />' ישותפו על ידי <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> עם האתר הזה.</translation>
 <translation id="3710560693796335511">שיתוף פעולה</translation>
 <translation id="3714430408451673233">הגיליון התחתון של הכרטיסייה בחצי הגובה.</translation>
-<translation id="3718765429352682176">‏יכול להיות שתוצג היסטוריה מאפליקציות אחרות שפותחות קישורים ב-Chrome.</translation>
+<translation id="3573560966752445320">‏יכול להיות שתוצג היסטוריה מאפליקציות אחרות שפותחות קישורים ב-Saulium.</translation>
 <translation id="3721119614952978349">‏ההגדרות שלך ב-Google</translation>
 <translation id="3727000368239390918">לאחר הכניסה לחשבון, הכרטיסיות ונתונים נוספים יופיעו בכל המכשירים שלך</translation>
 <translation id="3731865955999508196">סטריאוסקופי</translation>
@@ -739,14 +739,14 @@
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">מארבעת השבועות האחרונים</translation>
 <translation id="393697183122708255">חיפוש קולי מופעל לא זמין</translation>
-<translation id="3941718885865495207">‏הגיליון התחתון להצטרפות לממצאי Chrome</translation>
+<translation id="981417190596659925">‏הגיליון התחתון להצטרפות לממצאי Saulium</translation>
 <translation id="3943322906274039960">‫<ph name="TAB_TITLE" />, כרטיסייה מוצמדת במצב "תמונה בתוך תמונה"</translation>
 <translation id="3950820424414687140">כניסה</translation>
 <translation id="395377504920307820">שימוש ללא חשבון</translation>
 <translation id="3955353672249727801">הדפים נוספו לרשימת הקריאה</translation>
 <translation id="3958283758104508528">האפליקציה <ph name="APP_NAME" /> הוסרה</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{‏Chrome יטען את הדף כשיהיה מוכן}one{‏Chrome יטען את הדפים כשיהיו מוכנים}two{‏Chrome יטען את הדפים כשיהיו מוכנים}other{‏Chrome יטען את הדפים כשיהיו מוכנים}}</translation>
-<translation id="3969142555815019568">‏ל-Chrome אין אפשרות לבדוק את הסיסמאות שלך</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{‏Saulium יטען את הדף כשיהיה מוכן}one{‏Saulium יטען את הדפים כשיהיו מוכנים}two{‏Saulium יטען את הדפים כשיהיו מוכנים}other{‏Saulium יטען את הדפים כשיהיו מוכנים}}</translation>
+<translation id="5566320338211875716">‏ל-Saulium אין אפשרות לבדוק את הסיסמאות שלך</translation>
 <translation id="3969863827134279083">עלה למעלה</translation>
 <translation id="397105322502079400">מתבצע חישוב...</translation>
 <translation id="3976396876660209797">הסרה ויצירה מחדש של מקש הקיצור הזה</translation>
@@ -756,7 +756,7 @@
 <translation id="3994236846568425219">הפעלת העיצוב הכהה כשהוא מופעל במכשיר</translation>
 <translation id="399788104667917863">הצמדה לסרגל הכלים</translation>
 <translation id="4000212216660919741">דף הבית במצב אופליין</translation>
-<translation id="4000670338830950598">‏התאמה אישית של Google Chrome ושליטה בו באמצעות פריט מודגש</translation>
+<translation id="4729974017648501300">‏התאמה אישית של Saulium ושליטה בו באמצעות פריט מודגש</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{‏סיסמה אחת שנחשפה בחשבון שלך ב-Google}one{‏‫# סיסמאות שנחשפו בחשבון שלך ב-Google}two{‏‫# סיסמאות שנחשפו בחשבון שלך ב-Google}other{‏‫# סיסמאות שנחשפו בחשבון שלך ב-Google}}</translation>
 <translation id="4024768890073681126">הדפדפן מנוהל על ידי ההורה שלך</translation>
 <translation id="4027569221211770437">תיקיית <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@
 <translation id="4092709865241032354">‏כדי לעזור למנהל הסיסמאות של Google לשמור את פרטי הכניסה, עליך להוסיף את שם המשתמש שלך באתר הזה</translation>
 <translation id="4095146165863963773">למחוק נתוני יישומים?</translation>
 <translation id="4095483462103784441">יצירה של קבוצת כרטיסיות חדשה</translation>
-<translation id="4098552968111329864">‏כדי להגן על העבודה שלך ב-Chrome, הארגון יוכל לראות מידע מסוים או לנהל אותו אם התחברת לחשבון בדפדפן</translation>
+<translation id="6913500736815063403">‏כדי להגן על העבודה שלך ב-Saulium, הארגון יוכל לראות מידע מסוים או לנהל אותו אם התחברת לחשבון בדפדפן</translation>
 <translation id="4105527135143631701">‏העדכון של מנהל הסיסמאות של Google נפתח</translation>
 <translation id="4107207375883769436">יכול להיות שהאדמין בארגון יצטרך לראות ולנהל את נתוני הגלישה בפרופיל העבודה שלך, למשל היסטוריית הגלישה והסיסמאות</translation>
 <translation id="4112868928070921050">‏הסכמה לקשר את Google Workspace לשירותי החיפוש של Google</translation>
@@ -791,28 +791,28 @@
 <translation id="4137746084635924146">שפת המכשיר הנוכחית</translation>
 <translation id="414128724510021958">כברירת מחדל, מתבקשים אתרים שמותאמים למחשב</translation>
 <translation id="4150837143272125910">הורדת עדכון הושלמה והוא מוכן להתקנה</translation>
-<translation id="4150903149492129817">‏רוצה לראות את העיצוב החדש והנוח של Chrome?</translation>
+<translation id="4251497198079730810">‏רוצה לראות את העיצוב החדש והנוח של Saulium?</translation>
 <translation id="4162867837470729563">רשימת אפשרויות השיתוף נפתחה בגובה מלא.</translation>
 <translation id="4164642020717536140">גלישה מהירה ומאובטחת באינטרנט</translation>
 <translation id="4165077084524712774">כלים נוספים</translation>
 <translation id="4169156312706405526">‏צירוף קבצים מ-Drive</translation>
 <translation id="4170577491341606575">הנתונים שלך בדרך…</translation>
 <translation id="4172051516777682613">להציג תמיד</translation>
-<translation id="4176838562184310003">‏‫Chrome לא נסגר כמו שצריך. רוצה לנסות לשחזר את החלונות והכרטיסיות שאבדו? יכול להיות שחלק מהחלונות ימוזערו אחרי השחזור.</translation>
+<translation id="7449842454840909643">‏‫Saulium לא נסגר כמו שצריך. רוצה לנסות לשחזר את החלונות והכרטיסיות שאבדו? יכול להיות שחלק מהחלונות ימוזערו אחרי השחזור.</translation>
 <translation id="4177222230309051052">הוספת כל הסימניות</translation>
 <translation id="417865198503699526">כאן ניתן לחפש הגדרה</translation>
 <translation id="4180726336228139707">רק במכשיר הזה</translation>
 <translation id="4181841719683918333">שפות</translation>
 <translation id="4188221736490993796">מיון בסדר אלפביתי יורד</translation>
 <translation id="4188638484665452040">‏ההצמדה של Gemini בוטלה</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{‏‫Chrome הפסיק להציג ההתראות מהאתר הזה בגלל ספאם או תוכן מטעה}one{‏‫Chrome הפסיק להציג התראות מהאתרים האלה בגלל ספאם או תוכן מטעה}two{‏‫Chrome הפסיק להציג התראות מהאתרים האלה בגלל ספאם או תוכן מטעה}other{‏‫Chrome הפסיק להציג התראות מהאתרים האלה בגלל ספאם או תוכן מטעה}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{‏‫Saulium הפסיק להציג ההתראות מהאתר הזה בגלל ספאם או תוכן מטעה}one{‏‫Saulium הפסיק להציג התראות מהאתרים האלה בגלל ספאם או תוכן מטעה}two{‏‫Saulium הפסיק להציג התראות מהאתרים האלה בגלל ספאם או תוכן מטעה}other{‏‫Saulium הפסיק להציג התראות מהאתרים האלה בגלל ספאם או תוכן מטעה}}</translation>
 <translation id="4195643157523330669">פתיחה בכרטיסייה חדשה</translation>
 <translation id="4195814663415092787">אני רוצה להמשיך מהמקום שבו הפסקתי</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{כרטיסייה אחת במכשיר הזה}one{# כרטיסיות במכשיר הזה}two{# כרטיסיות במכשיר הזה}other{# כרטיסיות במכשיר הזה}}</translation>
 <translation id="4198268995694216131">אתרים נוספים</translation>
 <translation id="4198423547019359126">אין מיקומים זמינים להורדה</translation>
 <translation id="4209029522667123437">‫<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • החשבון שהשתמשת בו באתר הזה</translation>
-<translation id="4214315110991671325">‏אם מאפשרים שימוש בקובצי Cookie, יכול להיות שמערכת Chrome תשתמש בהם בטעינה מראש.</translation>
+<translation id="4907783446290245936">‏אם מאפשרים שימוש בקובצי Cookie, יכול להיות שמערכת Saulium תשתמש בהם בטעינה מראש.</translation>
 <translation id="421517251707893998">לוחצים על "הצמדת קיצור הדרך הזה"</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – ‏<ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">האזנה לדף הזה</translation>
@@ -820,7 +820,7 @@
 <translation id="421881184879612737">אפשר להתאים אישית את דף הבית ב<ph name="BEGIN_LINK" />הגדרות<ph name="END_LINK" />. אם לא הוגדר דף בית, ברירת המחדל היא דף הכרטיסייה החדשה.</translation>
 <translation id="4225895483398857530">קיצור דרך בסרגל הכלים</translation>
 <translation id="4242533952199664413">פתיחת ההגדרות</translation>
-<translation id="424864128008805179">‏האם לצאת מ-Chrome?</translation>
+<translation id="3890238469148065067">‏האם לצאת מ-Saulium?</translation>
 <translation id="425582637250725228">ייתכן שהשינויים שביצעת לא יישמרו.</translation>
 <translation id="4255841059940367080">‏הגנה מבוססת-AI בזמן אמת מפני אתרים, הורדות ותוספים מסוכנים, המבוססת על נתוני הגלישה שלך שנשלחים אל Google</translation>
 <translation id="4256782883801055595">רישיונות קוד פתוח</translation>
@@ -828,11 +828,11 @@
 <translation id="4269820728363426813">העתקת כתובת של קישור</translation>
 <translation id="4277529130885813215">שימוש במכשיר אחר</translation>
 <translation id="427987768447457592">קבוצת כרטיסיות חדשה</translation>
-<translation id="4282440837784183472">‏הארגון שלך, <ph name="MANAGED_DOMAIN" />, מנהל את החשבון שבחרת להיכנס אליו ואת אופן השימוש ב-Chrome. לאדמין יש אפשרות להגדיר תכונות מסוימות או להגביל אותן.</translation>
+<translation id="2352593856356348556">‏הארגון שלך, <ph name="MANAGED_DOMAIN" />, מנהל את החשבון שבחרת להיכנס אליו ואת אופן השימוש ב-Saulium. לאדמין יש אפשרות להגדיר תכונות מסוימות או להגביל אותן.</translation>
 <translation id="4283234489712362947">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית במצב "תמונה בתוך תמונה"</translation>
 <translation id="4285498937028063278">ביטול ההצמדה</translation>
 <translation id="4285846616383034558">‏קובצי cookie, מטמון ונתונים נוספים מאתרים</translation>
-<translation id="429016203314124112">‏מנוע החיפוש שבחרת ישמש כברירת מחדל ב-Chrome</translation>
+<translation id="4755454138011010995">‏מנוע החיפוש שבחרת ישמש כברירת מחדל ב-Saulium</translation>
 <translation id="4291407919474070700">‏<ph name="BEGIN_LINK" />להפעלת נעילת המסך בהגדרות Android<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">הטלפון שלך</translation>
 <translation id="4295640788982898778">‏התוספים שלך נשמרים בחשבון Google, אבל יכול להיות שיימחקו נתונים מהתוספים שנשמרו רק במכשיר הזה.</translation>
@@ -846,18 +846,18 @@
 <translation id="4307992518367153382">היסודות</translation>
 <translation id="4311652497846705514">‏לפתוח את קובץ ה-PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{ספאם אפשרי}one{ספאם אפשרי (#)}two{ספאם אפשרי (#)}other{ספאם אפשרי (#)}}</translation>
-<translation id="4315292299997584267">‏רוצה לקבל את הסיסמאות ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לאתר הזה ול-Chrome</translation>
+<translation id="1612375471326509333">‏רוצה לקבל את הסיסמאות ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לאתר הזה ול-Saulium</translation>
 <translation id="4320177379694898372">אין חיבור לאינטרנט</translation>
-<translation id="4326079409704643112">‏כדי להשתמש בנתוני Chrome ולשמור אותם בחשבון Google, עליך לאמת את הזהות שלך</translation>
+<translation id="209501953825840496">‏כדי להשתמש בנתוני Saulium ולשמור אותם בחשבון Google, עליך לאמת את הזהות שלך</translation>
 <translation id="4335835283689002019">הגלישה הבטוחה כבויה.</translation>
-<translation id="4343250402091037179">‏כדי לחפש באתר ספציפי או בחלק כלשהו של Chrome, מקלידים את קיצור הדרך שלהם בסרגל הכתובות ולאחר מכן מקישים על מקש הקיצור המועדף.</translation>
+<translation id="949296631450212083">‏כדי לחפש באתר ספציפי או בחלק כלשהו של Saulium, מקלידים את קיצור הדרך שלהם בסרגל הכתובות ולאחר מכן מקישים על מקש הקיצור המועדף.</translation>
 <translation id="4351244548802238354">סגירת תיבת הדו-שיח</translation>
 <translation id="4352287748243729941">להשתמש בסיסמה של <ph name="PROVIDER" />?</translation>
 <translation id="4355272626458588338">כדי שיהיה קל לחזור לדפים שחשובים לך, אפשר להוסיף אותם לסימניות</translation>
 <translation id="4356503491090073318">מספר הכרטיס*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">‏פתיחה של Google Lens</translation>
-<translation id="435863252455918214">‏אפשר לנהל את התוספים בתפריט הראשי של Chrome</translation>
+<translation id="2516742182159387117">‏אפשר לנהל את התוספים בתפריט הראשי של Saulium</translation>
 <translation id="4359809482106103048">סיכום אמצעי הבטיחות</translation>
 <translation id="4374192654218566997">‏\n\nיש לך אפשרות גם להסיר את הנתונים האלה מהמכשיר:</translation>
 <translation id="4378154925671717803">טלפון</translation>
@@ -891,13 +891,13 @@
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{סימנייה אחת}one{‫# סימניות}two{‫# סימניות}other{‫# סימניות}}</translation>
 <translation id="4464892890754749268">יש לך אפשרות למחוק את היסטוריית הגלישה בלחיצה אחת</translation>
 <translation id="4478161224666880173">אפשר להשתמש בחשבון <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> באתר הזה. כדי להמשיך עליך להיכנס אל <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">‏מתבצעת התקנה של <ph name="MODULE" /> ל-Chrome…</translation>
-<translation id="4487967297491345095">‏כל נתוני היישומים של Chrome יימחקו לצמיתות, כולל כל הקבצים, ההגדרות, החשבונות, מסדי הנתונים וכו'</translation>
+<translation id="2150157781291686719">‏מתבצעת התקנה של <ph name="MODULE" /> ל-Saulium…</translation>
+<translation id="4046160347500436573">‏כל נתוני היישומים של Saulium יימחקו לצמיתות, כולל כל הקבצים, ההגדרות, החשבונות, מסדי הנתונים וכו'</translation>
 <translation id="4494806687727322324">האפשרות לשמור סיסמאות הופעלה על ידי האדמין</translation>
 <translation id="4508528996305412043">תפריט כרטיס הפיד נפתח</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{לפני יום}one{לפני # ימים}two{לפני יומיים}other{לפני # ימים}}</translation>
 <translation id="451872707440238414">חיפוש בסימניות</translation>
-<translation id="4521489764227272523">‏הנתונים שבחרת הוסרו מ-Chrome ומהמכשירים המסונכרנים.
+<translation id="6093538438581445583">‏הנתונים שבחרת הוסרו מ-Saulium ומהמכשירים המסונכרנים.
 
 ייתכן שבכתובת <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> יש סוגים אחרים של היסטוריית גלישה בחשבון Google, כמו חיפושים ופעילות משירותי Google אחרים.</translation>
 <translation id="4521637321901000942">ניהול התוספים בסרגל הכלים</translation>
@@ -916,7 +916,7 @@
 <translation id="4585751637295612750">אפשר לפתוח כרטיסייה חדשה כדי להוסיף אותה לשאלה</translation>
 <translation id="4585793705637313973">עריכת הדף</translation>
 <translation id="4587589328781138893">אתרים</translation>
-<translation id="4587590257937792551">‏ל-Chrome יש סרגל כלים תחתון חדש ונוח יותר. תמיד אפשר לחזור לגרסה הקודמת דרך <ph name="BEGIN_LINK" />ההגדרות<ph name="END_LINK" />.</translation>
+<translation id="69071458695016548">‏ל-Saulium יש סרגל כלים תחתון חדש ונוח יותר. תמיד אפשר לחזור לגרסה הקודמת דרך <ph name="BEGIN_LINK" />ההגדרות<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">‏אפשר לשאול את Google על התמונה הזו</translation>
 <translation id="4594952190837476234">הדף האופליין הזה נוצר ב-<ph name="CREATION_TIME" /> ויכול להיות שהגרסה המקוונת שלו שונה.</translation>
 <translation id="4595237294768457124">פותחים את הדף "כרטיסייה חדשה"</translation>
@@ -924,17 +924,17 @@
 <translation id="4595805675102978678">‏שגיאה בחשבון Google</translation>
 <translation id="4599585406846903742">תצוגת עמוד יחיד</translation>
 <translation id="4601095002996233687">סריקות מעמיקות לאיתור הורדות חשודות.</translation>
-<translation id="4604434672720336227">‏יציאה מ-Chrome</translation>
-<translation id="4606559747793337066">‏כשאתר או אפליקציה מבקשים לטעון מראש קישורים בדף שלהם באופן פרטי, דפדפן Chrome מצפין וטוען מראש את הדפים באמצעות השרתים של Google ללא קובצי Cookie. כך מוסתרת הזהות שלך מהאתר שנטען מראש.</translation>
+<translation id="2890167969024365327">‏יציאה מ-Saulium</translation>
+<translation id="5650741794777883732">‏כשאתר או אפליקציה מבקשים לטעון מראש קישורים בדף שלהם באופן פרטי, דפדפן Saulium מצפין וטוען מראש את הדפים באמצעות השרתים של Google ללא קובצי Cookie. כך מוסתרת הזהות שלך מהאתר שנטען מראש.</translation>
 <translation id="4619615317237390068">כרטיסיות ממכשירים אחרים</translation>
-<translation id="4624065194742029982">‏מצב פרטי ב-Chrome</translation>
+<translation id="3211942040275754922">‏מצב פרטי ב-Saulium</translation>
 <translation id="4628972300801601502">סטריאוסקופי ב-360°</translation>
 <translation id="4634124774493850572">שימוש בסיסמה</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{‏סיסמה אחת ופריטים נוספים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}one{‏‫# סיסמאות ופריטים נוספים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}two{‏‫# סיסמאות ופריטים נוספים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}other{‏‫# סיסמאות ופריטים נוספים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{סיסמה אחת שנחשפה}one{# סיסמאות שנחשפו}two{# סיסמאות שנחשפו}other{# סיסמאות שנחשפו}}</translation>
 <translation id="4641919525231168205">מעבר לדף הבא</translation>
 <translation id="4642472735733036929">המעקב אחר מחירים הופסק</translation>
-<translation id="4643661539340338954">‏ההתראות של Chrome Finds מופעלות</translation>
+<translation id="3877376342004272504">‏ההתראות של Saulium Finds מופעלות</translation>
 <translation id="4649493483932335039">לכרטיסיות אחרונות</translation>
 <translation id="465657074423018424">גלישה בטוחה מגינה עליך מפני אתרי מרמה. אם משביתים את הגלישה הבטוחה, חשוב להיזהר מאוד כשגולשים באתרים לא מוכרים, במיוחד לפני שמזינים סיסמאות.</translation>
 <translation id="4662373422909645029">אין לכלול מספרים בכינוי</translation>
@@ -943,7 +943,7 @@
 <translation id="4668347365065281350">‏כל הנתונים שאוחסנו על ידי אתרים, כולל קובצי cookie ונתונים אחרים המאוחסנים באופן מקומי</translation>
 <translation id="4673702426794876519">חלון פרטי</translation>
 <translation id="4675298276894277358">האתר הזה לא יוצג שוב</translation>
-<translation id="4678082183394354975">‏עיצוב כהה פועל לאתרים ב-Chrome</translation>
+<translation id="275687751149194565">‏עיצוב כהה פועל לאתרים ב-Saulium</translation>
 <translation id="4685741273709472646">בחירה מתוך הרשימה הנפתחת</translation>
 <translation id="468924408576231679">העתקת הקישור לדף האינטרנט <ph name="PAGE_TITLE" />. מקור: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">מנועי חיפוש</translation>
@@ -961,7 +961,7 @@
 <translation id="4738836084190194332">סונכרן לאחרונה: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">סינון לפי אפליקציות</translation>
 <translation id="4741753828624614066">בסרגל הכתובות יוצגו הצעות משופרות</translation>
-<translation id="4742795653798179840">‏הנתונים של Chrome נמחקו</translation>
+<translation id="6426444390338591679">‏הנתונים של Saulium נמחקו</translation>
 <translation id="4742970037960872810">הסרת ההדגשה</translation>
 <translation id="4749960740855309258">פתיחת כרטיסייה חדשה</translation>
 <translation id="4753600213727157212">‏נכנסת לחשבון בתור <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. שגיאה בחשבון Google. ההגדרות ייפתחו.</translation>
@@ -979,23 +979,23 @@
 <translation id="4782929588435725897">מנוע החיפוש שמוגדר כברירת מחדל הוא <ph name="SEARCH_ENGINE" /></translation>
 <translation id="4784349455504343791">האתר <ph name="WEBSITE_ORIGIN" /> רוצה להשתמש בפרטים האישיים מהארנק הדיגיטלי שלך.</translation>
 <translation id="4787736314074622408">רוצה למחוק את <ph name="ITEM_TITLE" />?</translation>
-<translation id="4793679854893018356">‏איך מערכת Chromium שומרת על האבטחה שלך</translation>
+<translation id="4361997229083557274">‏איך מערכת Saulium שומרת על האבטחה שלך</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">שם על הכרטיס</translation>
-<translation id="4807700370495020449">‏רוצה שהמידע השמור ונתונים נוספים יופיעו בכל המכשירים שלך? עליך להיכנס לאתר הזה ול-Chrome</translation>
+<translation id="17376709319856721">‏רוצה שהמידע השמור ונתונים נוספים יופיעו בכל המכשירים שלך? עליך להיכנס לאתר הזה ול-Saulium</translation>
 <translation id="480990236307250886">פתיחת דף הבית</translation>
 <translation id="4812684235631257312">מארח</translation>
 <translation id="4816492930507672669">התאמה לדף</translation>
 <translation id="4819558594335204796">פתיחת דף הבית</translation>
 <translation id="4822710610088666676">קבוצת הכרטיסיות <ph name="TAB_GROUP_TITLE" /> נסגרה ונשמרה</translation>
-<translation id="4835385943915508971">‏ל-Chrome אין גישה למשאב המבוקש.</translation>
+<translation id="3243541125059256103">‏ל-Saulium אין גישה למשאב המבוקש.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{שחזור של קבוצת כרטיסיות שמכילה כרטיסייה אחת (<ph name="TAB_COUNT_ONE" />) בצבע <ph name="COLOR_NAME" /> כקבוצת כרטיסיות חדשה ברקע.}one{שחזור של קבוצת כרטיסיות שמכילה <ph name="TAB_COUNT_MANY" /> כרטיסיות, בצבע <ph name="COLOR_NAME" />, כקבוצת כרטיסיות חדשה ברקע.}two{שחזור של קבוצת כרטיסיות שמכילה <ph name="TAB_COUNT_MANY" /> כרטיסיות, בצבע <ph name="COLOR_NAME" />, כקבוצת כרטיסיות חדשה ברקע.}other{שחזור של קבוצת כרטיסיות שמכילה <ph name="TAB_COUNT_MANY" /> כרטיסיות, בצבע <ph name="COLOR_NAME" />, כקבוצת כרטיסיות חדשה ברקע.}}</translation>
 <translation id="48431900345921167">חלק מהשירותים לא זמינים בחשבון של <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">שימוש בחשבון <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="4850886885716139402">הצגה</translation>
 <translation id="4860895144060829044">תרימו טלפון</translation>
 <translation id="4864369630010738180">מתבצעת כניסה...</translation>
-<translation id="4866368707455379617">‏לא ניתן להתקין את <ph name="MODULE" /> ל-Chrome</translation>
+<translation id="349708750565215022">‏לא ניתן להתקין את <ph name="MODULE" /> ל-Saulium</translation>
 <translation id="4875775213178255010">תוכן מוצע</translation>
 <translation id="4876880121961092787">הסתרת סרגל הסימניות</translation>
 <translation id="4877678010818027629">מעבר למצב אנונימי</translation>
@@ -1004,7 +1004,7 @@
 <translation id="4880827082731008257">חיפוש בהיסטוריה</translation>
 <translation id="4881695831933465202">פתיחה</translation>
 <translation id="488187801263602086">שינוי שם של קובץ</translation>
-<translation id="4885273946141277891">‏מספר בלתי נתמך של מופעי Chrome.</translation>
+<translation id="2313511332211022876">‏מספר בלתי נתמך של מופעי Saulium.</translation>
 <translation id="4890973535105146893">‏אין סיסמאות שמורות בחשבון שלך ב-Google</translation>
 <translation id="490375751687810070">אנכי</translation>
 <translation id="4910889077668685004">אפליקציות תשלום</translation>
@@ -1020,10 +1020,10 @@
 <translation id="4957722034734105353">למידע נוסף...</translation>
 <translation id="4959115606310463263">הגיליון התחתון של הכניסה נפתח בחצי הגובה</translation>
 <translation id="4961107849584082341">אפשר לתרגם את הדף הזה לשפה כלשהי</translation>
-<translation id="4964614743143953889">‏ב-Chrome מוצגות אזהרות מפני הורדות ואתרים לא בטוחים</translation>
+<translation id="6253723753958371716">‏ב-Saulium מוצגות אזהרות מפני הורדות ואתרים לא בטוחים</translation>
 <translation id="496607651705915226">‏כדי לשמור סיסמאות חדשות ולהשתמש בהן בחשבון Google, צריך לעדכן את Google Play Services</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – ‏<ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">‏אפשר לנסות לחפש משהו אחר או לפתוח את ההיסטוריה המלאה ב-Chrome כדי לראות תוצאות נוספות.</translation>
+<translation id="4205643224908410676">‏אפשר לנסות לחפש משהו אחר או לפתוח את ההיסטוריה המלאה ב-Saulium כדי לראות תוצאות נוספות.</translation>
 <translation id="497421865427891073">ניווט קדימה</translation>
 <translation id="497983151715419057">כאן אפשר לראות את הכרטיסיות והקבוצות הלא פעילות</translation>
 <translation id="498624032394115435">כל מי שיש לו את הקישור יכול לערוך את כל הכרטיסיות.</translation>
@@ -1052,7 +1052,7 @@
 <translation id="5065494736868031814">בסרגל הכלים</translation>
 <translation id="5075939510584558547">שמירה ללא הצפנה</translation>
 <translation id="5078638979202084724">יצירת סימנייה לכל הכרטיסיות</translation>
-<translation id="5085038751173179818">‏צריך להיכנס לחשבון באתר הזה וב-Chrome כדי שהסימניות ונתונים נוספים יופיעו בכל המכשירים שלך</translation>
+<translation id="1982307680854019627">‏צריך להיכנס לחשבון באתר הזה וב-Saulium כדי שהסימניות ונתונים נוספים יופיעו בכל המכשירים שלך</translation>
 <translation id="509429900233858213">אירעה שגיאה.</translation>
 <translation id="5096775069898886423">מקבלים אזהרה לפני שמבקרים באתרים שלא תומכים בחיבורים מאובטחים</translation>
 <translation id="510275257476243843">נותרה שעה אחת</translation>
@@ -1060,7 +1060,7 @@
 <translation id="5111326646107464148">פתיחת הקבוצה בחלון חדש</translation>
 <translation id="5114895953710637392">גיליון הסינון לפי אפליקציות סגור.</translation>
 <translation id="5115811374190515607">אל <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">‏אפשר להשתמש ב-Chrome בכל פעם שלוחצים על קישורים בהודעות, במסמכים ובאפליקציות אחרות.</translation>
+<translation id="3179544851539351400">‏אפשר להשתמש ב-Saulium בכל פעם שלוחצים על קישורים בהודעות, במסמכים ובאפליקציות אחרות.</translation>
 <translation id="5118713593561876160">תחומי עניין</translation>
 <translation id="5122378528687922675">אם צריך עזרה, אפשר לבקש עזרה מהורה (<ph name="PARENT_NAME_1" /> או <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">כרטיסייה אנונימית</translation>
@@ -1084,11 +1084,11 @@
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{מתבצעת הורדה של קובץ…}one{מתבצעת הורדה של # קבצים…}two{מתבצעת הורדה של # קבצים…}other{מתבצעת הורדה של # קבצים…}}</translation>
 <translation id="5210286577605176222">חזרה לכרטיסייה הקודמת</translation>
 <translation id="5210365745912300556">סגירת הכרטיסייה</translation>
-<translation id="5212800876504289412">‏כדי לסיים את השינוי, צריך להפעיל מחדש את Chrome. הכרטיסיות נפתחות מחדש באופן אוטומטי כשמפעילים מחדש את המכשיר.</translation>
+<translation id="3807544684747294785">‏כדי לסיים את השינוי, צריך להפעיל מחדש את Saulium. הכרטיסיות נפתחות מחדש באופן אוטומטי כשמפעילים מחדש את המכשיר.</translation>
 <translation id="5213114823401215820">פתיחה מחדש של קבוצה שנסגרה</translation>
 <translation id="5215957675041756913">שליטה בנתונים ובחשבון</translation>
 <translation id="5218324087477576825">צריך להזין מספר כרטיס</translation>
-<translation id="5221437554987713282">‏‫<ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> ועוד <ph name="SEPARATOR" /> Chrome הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
+<translation id="3374122490646550405">‏‫<ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> ועוד <ph name="SEPARATOR" /> Saulium הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
 <translation id="5222676887888702881">יציאה</translation>
 <translation id="5226378907213531272">יהיה צורך לבטל את נעילת המסך בכל פעם שמשתמשים ברכב</translation>
 <translation id="5227554086496586518">יש ללחוץ כדי להציג את תוצאות החיפוש</translation>
@@ -1110,7 +1110,7 @@
 <translation id="5313967007315987356">הוספת אתר</translation>
 <translation id="5316947901395241499">האפשרות לשמור סיסמאות הושבתה על ידי האדמין</translation>
 <translation id="5317780077021120954">שמירה</translation>
-<translation id="5319359161174645648">‏Google ממליצה על Chrome</translation>
+<translation id="1436825286684566886">‏Google ממליצה על Saulium</translation>
 <translation id="5323501626199324454">‏לניהול בחשבון שלך ב-Google</translation>
 <translation id="5326246328175179736">אי אפשר להיכנס באמצעות החשבון הזה</translation>
 <translation id="5327248766486351172">שם</translation>
@@ -1123,7 +1123,7 @@
 <translation id="5375374982898812658">הגישה שלך לקבוצת הכרטיסיות '<ph name="GROUP_NAME" />' תאבד באופן מיידי, והיא תימחק מכל המכשירים שלך</translation>
 <translation id="537865165090710757">שמירה ושיתוף</translation>
 <translation id="5390367025924544771">האתר <ph name="WEBSITE_ORIGIN" /> רוצה להשתמש בפרטים האישיים מהארנק הדיגיטלי שלך. מומלץ להמשיך רק אם האתר מהימן. יש אתרים מסוכנים שעשויים להטעות אותך כדי לגרום לך לחשוף פרטים כמו השם החוקי או מספר תעודת הזהות שלך.</translation>
-<translation id="5395376160638294582">‏כדאי לוודא שתמיד תהיה לך אפשרות להשתמש בנתוני Chrome בחשבון Google שלך</translation>
+<translation id="6761378009942668422">‏כדאי לוודא שתמיד תהיה לך אפשרות להשתמש בנתוני Saulium בחשבון Google שלך</translation>
 <translation id="5397794290049113714">את/ה</translation>
 <translation id="539881862970320163">מוצגת הצעה לסיסמה חזקה. המקלדת מוסתרת.</translation>
 <translation id="5404274604891474619">‏אי אפשר לערוך את קובץ ה-PDF</translation>
@@ -1137,9 +1137,9 @@
 <translation id="543271133149552180">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מתוך סדרת כרטיסיות שנבחרו, במצב "תמונה בתוך תמונה"</translation>
 <translation id="5436928407363358055">כדי להמשיך בקלות מהנקודה שבה הפסקת, צריך לסנכרן את ההיסטוריה ואת הכרטיסיות</translation>
 <translation id="5438292632479953702">להורדה מחדש</translation>
-<translation id="5439191312780166229">‏מקבלים אזהרות לגבי אתרים מסוכנים, גם כאלה שלא היו ידועים ל-Google לפני כן, בעזרת ניתוח של יותר נתונים מאתרים בהשוואה להגנה הרגילה. אפשר לדלג על האזהרות מ-Chrome.</translation>
+<translation id="7355498588363390639">‏מקבלים אזהרות לגבי אתרים מסוכנים, גם כאלה שלא היו ידועים ל-Google לפני כן, בעזרת ניתוח של יותר נתונים מאתרים בהשוואה להגנה הרגילה. אפשר לדלג על האזהרות מ-Saulium.</translation>
 <translation id="5441466871879044658">תרגום לשפה הזו</translation>
-<translation id="544285856361623600">‏רוצה לקבל את הסימניות ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לאתר הזה ול-Chrome</translation>
+<translation id="6767072958664310335">‏רוצה לקבל את הסימניות ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לאתר הזה ול-Saulium</translation>
 <translation id="5444999712122199445">חזרה לאתר</translation>
 <translation id="544776284582297024">כדי לפתוח כרטיסיות ולהיכנס לדפים שונים בו-זמנית, יש ללחוץ על כפתור הכרטיסיות הפתוחות</translation>
 <translation id="5456381639095306749">הורדת דף זה</translation>
@@ -1148,7 +1148,7 @@
 <translation id="5471273988133666918">לא ניתן להעביר את הכרטיסייה <ph name="TAB_TITLE" /></translation>
 <translation id="5478718673237429220">‏נדרשת גישה למכשיר ממשק אנושי (HID)</translation>
 <translation id="548278423535722844">פתיחה באפליקציית מפות</translation>
-<translation id="5489222148748465285">‏רוצה ש-Chrome ימשיך לחפש?</translation>
+<translation id="5219629603272169162">‏רוצה ש-Saulium ימשיך לחפש?</translation>
 <translation id="5490848366863949315">‫<ph name="TAB_TITLE" />, כרטיסייה מתוך סדרת כרטיסיות שנבחרו, במצב "תמונה בתוך תמונה"</translation>
 <translation id="5494920125229734069">בחירת הכול</translation>
 <translation id="549660026907543296">הצטרפות בתור <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@
 <translation id="5532536403031755365">מוסיפים עוד שכבה של הגנה משופרת מפני איומים באינטרנט</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{פתיחת הסימנייה}one{פתיחת כל הסימניות (#)}two{פתיחת כל הסימניות (#)}other{פתיחת כל הסימניות (#)}}</translation>
 <translation id="5548606607480005320">בדיקת אבטחה</translation>
-<translation id="5554520618550346933">‏אם משתמשים בסיסמה והיא פורסמה באינטרנט, מוצגת אזהרה ב-Chrome. כשהבדיקה הזו מתבצעת, הסיסמאות ושמות המשתמשים מוצפנים, כך שאיש לא יכול לקרוא אותם, כולל Google.</translation>
+<translation id="1340977002088041519">‏אם משתמשים בסיסמה והיא פורסמה באינטרנט, מוצגת אזהרה ב-Saulium. כשהבדיקה הזו מתבצעת, הסיסמאות ושמות המשתמשים מוצפנים, כך שאיש לא יכול לקרוא אותם, כולל Google.</translation>
 <translation id="5555525474779371165">בחירת סוג ההגנה במסגרת 'גלישה בטוחה'</translation>
 <translation id="5556459405103347317">טעינה מחדש</translation>
 <translation id="555671485580955310">היסטוריית הסנכרון וכרטיסיות</translation>
@@ -1171,7 +1171,7 @@
 <translation id="558563010977877295">פתיחה של דף מסוים או קבוצת דפים</translation>
 <translation id="5596627076506792578">אפשרויות נוספות</translation>
 <translation id="5599455543593328020">מצב אנונימי</translation>
-<translation id="5601180634394228718">‏כדי לראות אילו הגדרות נוספות מתבססות על נתונים לצורך שיפור חוויית השימוש ב-Chrome, אפשר לעבור אל <ph name="BEGIN_LINK" />שירותי Google<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">‏כדי לראות אילו הגדרות נוספות מתבססות על נתונים לצורך שיפור חוויית השימוש ב-Saulium, אפשר לעבור אל <ph name="BEGIN_LINK" />שירותי Google<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">אפשר לקבל גישה לכרטיסיות ולפריטים נוספים בכל המכשירים</translation>
 <translation id="5611398002774823980">שמירה בחשבון</translation>
 <translation id="5614625640221885312">לאחר הכניסה לחשבון, הסימניות, הסיסמאות ונתונים נוספים יופיעו בכל המכשירים שלך</translation>
@@ -1189,11 +1189,11 @@
 <translation id="5657871969392618475">המידע שלך מאובטח באמצעות נעילת פרופיל</translation>
 <translation id="5659593005791499971">אימייל</translation>
 <translation id="5665379678064389456">יצירת אירוע ב-<ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">‏מערכת Chrome לא יכולה לבדוק אם יש עדכונים</translation>
+<translation id="7349259176397904050">‏מערכת Saulium לא יכולה לבדוק אם יש עדכונים</translation>
 <translation id="5683916195767086779">קבוצת כרטיסיות</translation>
 <translation id="5686790454216892815">שם הקובץ ארוך מדי</translation>
 <translation id="569536719314091526">דרך כפתור האפשרויות הנוספות אפשר לתרגם את הדף הזה לשפה כלשהי</translation>
-<translation id="5696597120588531049">‏Chrome יכול להגן עליך מפני פרצות באבטחת מידע, אתרים לא בטוחים וסכנות נוספות</translation>
+<translation id="176371591093887223">‏Saulium יכול להגן עליך מפני פרצות באבטחת מידע, אתרים לא בטוחים וסכנות נוספות</translation>
 <translation id="5698878456427040674">עליך לבדוק אם יש תמיכה בחשבון שנבחר.</translation>
 <translation id="5709213329446699338">האתר <ph name="SITE" /> מבקש להתחבר אל יציאה טורית</translation>
 <translation id="5715150588940290235">למחוק את קודי האבטחה שנשמרו?</translation>
@@ -1203,7 +1203,7 @@
 <translation id="5734658507307260911">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית שהוצמדה ומכילה תוכן שאפשר לשמוע</translation>
 <translation id="5744751019568455640">אלה הקולות שאפשר לבחור להקראה של דפי האינטרנט. אם הקול הזה מוצא חן בעיניך וברצונך שאמשיך להשתמש בו, פשוט צריך ללחוץ על שם הקול.</translation>
 <translation id="574845902699630049">שיתוף בתור <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">‏לצורך הורדת קבצים, Chrome זקוק לגישה לאחסון.</translation>
+<translation id="5516762972322060389">‏לצורך הורדת קבצים, Saulium זקוק לגישה לאחסון.</translation>
 <translation id="5749237766298580851">כבויה <ph name="SEPARATOR" /> לא מומלץ</translation>
 <translation id="5752232708629533680">‏שיתוף קובץ GIF בלבד</translation>
 <translation id="5753570386948603678">מחיקה מההיסטוריה</translation>
@@ -1220,14 +1220,14 @@
 <translation id="5811144606237321538">‫<ph name="TAB_TITLE" />, כרטיסייה מוצמדת מתוך סדרת כרטיסיות שנבחרו והתוכן בה מושתק</translation>
 <translation id="5814872768903482128">סטריאוסקופי ב-180°</translation>
 <translation id="5823093032261493462">רוצה להוריד את <ph name="FILE_NAME" /> מ-<ph name="DOWNLOAD_DOMAIN" /> בכל זאת?</translation>
-<translation id="5825135637446025843">‏אחרי ההפעלה מחדש של Chrome, הפרטים שנשמרו מהספק החדש ישמשו למילוי אוטומטי של סיסמאות, מפתחות גישה, כתובות, אמצעי תשלום ופרטים אחרים.</translation>
-<translation id="5828921839638612740">‏אפשר למחוק את הנתונים דרך ההגדרות של Chrome</translation>
+<translation id="2684861219082630720">‏אחרי ההפעלה מחדש של Saulium, הפרטים שנשמרו מהספק החדש ישמשו למילוי אוטומטי של סיסמאות, מפתחות גישה, כתובות, אמצעי תשלום ופרטים אחרים.</translation>
+<translation id="5974905441311757368">‏אפשר למחוק את הנתונים דרך ההגדרות של Saulium</translation>
 <translation id="5829586821381540080">בוצעה שמירה בתיקייה <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">לא ידוע</translation>
 <translation id="5833984609253377421">שיתוף קישור</translation>
-<translation id="5839058148541733625">Chrome Dino</translation>
+<translation id="2805507839079413779">Saulium Dino</translation>
 <translation id="5841444063256914865">רוצה להוריד את <ph name="FILE_NAME" /> בכל זאת?</translation>
-<translation id="5847265694842662173">‏‫Chrome הפסיק להציג התראות מאתרים פוגעניים ומאתרים שלא נמצאים בשימוש</translation>
+<translation id="109990952539708498">‏‫Saulium הפסיק להציג התראות מאתרים פוגעניים ומאתרים שלא נמצאים בשימוש</translation>
 <translation id="5848257610304005265">‏לפתוח את קובץ ה-PDF באמצעות <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">להפסיק את השיתוף?</translation>
 <translation id="5853623416121554550">ההורדה בהשהיה</translation>
@@ -1243,7 +1243,7 @@
 <translation id="5869522115854928033">סיסמאות שמורות</translation>
 <translation id="5870416898561279542">כרטיסיות וקבוצות של כרטיסיות כפולות או כאלה שלא השתמשת בהן במשך <ph name="DAYS_INACTIVE" /> ימים מועברות לכאן<ph name="AUTODELETE_SECTION" />. תמיד אפשר לשנות את זה ב<ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">כדי לקבל גישה לנתונים האישיים בכל המכשירים ולהתאים אישית את חוויית השימוש, צריך להיכנס לחשבון.</translation>
-<translation id="5885378508678660271">‏התראות <ph name="SEPARATOR" /> Chrome הסיר את ההרשאות האלה כי האתר הזה מסוכן</translation>
+<translation id="4860452818227679909">‏התראות <ph name="SEPARATOR" /> Saulium הסיר את ההרשאות האלה כי האתר הזה מסוכן</translation>
 <translation id="5895138241574237353">הפעלה מחדש</translation>
 <translation id="5896944002928653773">הגיליון התחתון של כתב הוויתור לגבי אותו ארגוניים נסגר</translation>
 <translation id="5899667542927581604">אין גיליון של מפתחות גישה שנסגר</translation>
@@ -1253,23 +1253,23 @@
 <translation id="5942872142862698679">‏שימוש ב-Google לחיפוש</translation>
 <translation id="5945035219773565305">המלצה נוכחית:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">מוצג דף פעיל</translation>
-<translation id="5956665950594638604">‏פתיחת מרכז העזרה של Chrome בכרטיסייה חדשה</translation>
+<translation id="6363329343073423079">‏פתיחת מרכז העזרה של Saulium בכרטיסייה חדשה</translation>
 <translation id="59577092665511740">בחירת חשבון.</translation>
 <translation id="5958275228015807058">הקבצים והדפים שלך נמצאים ב'הורדות'</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{‏‫Chrome הפסיק להציג לך התראות מאתר שלא ביקרת בו לאחרונה}one{‏‫Chrome הפסיק להציג לך התראות מאתרים שלא ביקרת בהם לאחרונה}two{‏‫Chrome הפסיק להציג לך התראות מאתרים שלא ביקרת בהם לאחרונה}other{‏‫Chrome הפסיק להציג לך התראות מאתרים שלא ביקרת בהם לאחרונה}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{‏‫Saulium הפסיק להציג לך התראות מאתר שלא ביקרת בו לאחרונה}one{‏‫Saulium הפסיק להציג לך התראות מאתרים שלא ביקרת בהם לאחרונה}two{‏‫Saulium הפסיק להציג לך התראות מאתרים שלא ביקרת בהם לאחרונה}other{‏‫Saulium הפסיק להציג לך התראות מאתרים שלא ביקרת בהם לאחרונה}}</translation>
 <translation id="5964869237734432770">הפסקה של תיאורי התמונות</translation>
 <translation id="5972844218283131174">ביטול הבחירה בכול הכרטיסיות</translation>
 <translation id="5975083100439434680">התרחקות</translation>
 <translation id="5977976211062815271">במכשיר הזה</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{דף אחד ברשימת הקריאה}one{‫# דפים ברשימת הקריאה}two{‫# דפים ברשימת הקריאה}other{‫# דפים ברשימת הקריאה}}</translation>
-<translation id="5992182727984874868">‏‫<ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
+<translation id="8807180238530429485">‏‫<ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
 <translation id="5995726099713306770">להוריד שוב את הדף?</translation>
 <translation id="6000066717592683814">‏להמשיך להשתמש ב-Google</translation>
 <translation id="6000860861660592745">הבחירה נשמרה</translation>
 <translation id="6002122790816966947">המכשירים שלך</translation>
 <translation id="6011308810877101166">שיפור של ההצעות לחיפוש</translation>
 <translation id="6013305291643746595">בתהליך מיון לפי הפריט הישן ביותר</translation>
-<translation id="6022659036123304283">‏אפשר להתאים אישית את Chrome בדרך שנוחה לך</translation>
+<translation id="8623392974973589389">‏אפשר להתאים אישית את Saulium בדרך שנוחה לך</translation>
 <translation id="6023820583797130428">כדי לחזור למסך הקודם צריך לפתוח את התפריט</translation>
 <translation id="6026538407078977628">הרחבה למסך מלא</translation>
 <translation id="6027619584715411062">כדאי להיכנס לחשבון כדי שהסימניות, הסיסמאות ונתונים נוספים יופיעו בכל המכשירים שלך.</translation>
@@ -1292,7 +1292,7 @@
 <translation id="6095578583683628124">‏אם Google הוא גם מנוע החיפוש המוגדר אצלך כברירת מחדל, יוצגו לך הצעות משופרות ורלוונטיות מבחינת הקשר.</translation>
 <translation id="6104768972315313991">‏קוד QR שנוצר</translation>
 <translation id="610630277578876674">פתיחת קישורים בהודעות במהירות ועוד</translation>
-<translation id="6110067234345111822">‏בהתאם לחוק באזור שלך, עליך לבחור את מנוע החיפוש שישמש אותך ב-Chrome</translation>
+<translation id="5120953065330740049">‏בהתאם לחוק באזור שלך, עליך לבחור את מנוע החיפוש שישמש אותך ב-Saulium</translation>
 <translation id="6112702117600201073">רענון הדף מתבצע</translation>
 <translation id="612221930823678863">כתובת אתר עם <ph name="QUERY" /> במקום שאילתה</translation>
 <translation id="6122831415929794347">להשבית את 'גלישה בטוחה'?</translation>
@@ -1301,7 +1301,7 @@
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />פרטים נוספים<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">פתיחה של קבוצת הכרטיסיות "<ph name="TITLE_OF_GROUP" />" בצבע <ph name="COLOR_NAME" /> עם האתרים <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">מזעור הכרטיסייה</translation>
-<translation id="6132075343662013154">‏‫Chrome יציע לשמור את הסיסמה</translation>
+<translation id="1626843333316568416">‏‫Saulium יציע לשמור את הסיסמה</translation>
 <translation id="6134168885321518274">פתיחת סרגל החיפוש</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{כרטיסייה אחת (<ph name="TAB_COUNT_ONE" />)}one{‫<ph name="TAB_COUNT_MANY" /> כרטיסיות}two{‫<ph name="TAB_COUNT_MANY" /> כרטיסיות}other{‫<ph name="TAB_COUNT_MANY" /> כרטיסיות}}</translation>
 <translation id="6137022273846704445">השפה ב-<ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@
 <translation id="6142183503755612900">תמיד אפשר לשנות את ברירת המחדל בהגדרות</translation>
 <translation id="6146563240635539929">סרטונים</translation>
 <translation id="6150320133806434356">הסימנייה נשמרה</translation>
-<translation id="6150706324143004339">‏כדי להשתמש בנתוני Chrome ולשמור אותם בחשבון Google, צריך לעדכן את Chrome</translation>
+<translation id="4855788823772468170">‏כדי להשתמש בנתוני Saulium ולשמור אותם בחשבון Google, צריך לעדכן את Saulium</translation>
 <translation id="6154478581116148741">יש להפעיל נעילת מסך ב'הגדרות' כדי לייצא את הסיסמאות מהמכשיר הזה</translation>
 <translation id="6156323911414505561">הצגת סרגל הסימניות</translation>
-<translation id="6162892189396105610">‏מערכת Chrome טוענת מראש דפים שסביר שהמשתמש יעבור אליהם.</translation>
+<translation id="2516156040517901929">‏מערכת Saulium טוענת מראש דפים שסביר שהמשתמש יעבור אליהם.</translation>
 <translation id="6165508094623778733">למידע נוסף</translation>
 <translation id="6184972259157699660">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית שהושתקה</translation>
 <translation id="6186394685773237175">לא נמצאו סיסמאות שנחשפו</translation>
@@ -1322,7 +1322,7 @@
 <translation id="6193448654517602979">בחירת כרטיסיות</translation>
 <translation id="6196315980958524839">‏סיסמאות נשמרות במנהל הסיסמאות של Google במכשיר הזה</translation>
 <translation id="6200780647297916498">מיקום הכרטיסייה</translation>
-<translation id="6204781143409202534">‏‫Chrome זיהה משהו שנראה כמו ספאם מהכתובת <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">‏‫Saulium זיהה משהו שנראה כמו ספאם מהכתובת <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">מוצגת תצוגה מקדימה של הדף</translation>
 <translation id="6212567362666004597">הוספת הכרטיסייה לקבוצה</translation>
 <translation id="6225572914528673855">סרגל הכתובות</translation>
@@ -1336,14 +1336,14 @@
 <translation id="6248988683584659830">חיפוש בהגדרות</translation>
 <translation id="6250046936554288508">‏קיצור דרך למצב AI</translation>
 <translation id="6250847299079540062">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מוצמדת מתוך סדרת כרטיסיות שנבחרה</translation>
-<translation id="6251449557817521191">‏לצפייה בהיסטוריה ב-Chrome</translation>
+<translation id="8561764020486381260">‏לצפייה בהיסטוריה ב-Saulium</translation>
 <translation id="6254139308321626268">‏מוצג לך קובץ PDF</translation>
-<translation id="6255809143828972562">‏בעזרת הכלים של Chrome אפשר לגלוש בבטחה ובשליטה</translation>
+<translation id="3537905220858273287">‏בעזרת הכלים של Saulium אפשר לגלוש בבטחה ובשליטה</translation>
 <translation id="6259107733340311168">הגיליון התחתון של כתב הוויתור לגבי אותות ארגוניים פתוח בגובה מלא</translation>
 <translation id="6260260490042862943">אמצעי בקרה באתר</translation>
 <translation id="6264376385120300461">להוריד בכל זאת</translation>
 <translation id="6264485186158353794">חזרה לחוף מבטחים</translation>
-<translation id="6267106249090587268">‏התראות <ph name="SEPARATOR" /> Chrome הסיר את ההרשאות האלה בגלל ספאם או תוכן מטעה</translation>
+<translation id="930818947792799180">‏התראות <ph name="SEPARATOR" /> Saulium הסיר את ההרשאות האלה בגלל ספאם או תוכן מטעה</translation>
 <translation id="6276708887952587684">הצגת מקור הדף</translation>
 <translation id="62768169905160414">העתקת הפריים</translation>
 <translation id="6277522088822131679">אירעה בעיה בעת הדפסת הדף. יש לנסות שוב.</translation>
@@ -1358,8 +1358,8 @@
 <translation id="6312687380483398334">אפליקציות אינטרנט (שקט)</translation>
 <translation id="6315386555979018699">מחיקה והמשך</translation>
 <translation id="6316139424528454185">‏אין תמיכה בגרסת Android</translation>
-<translation id="631839948975905034">‏נעילת החלונות הפרטיים כשיוצאים מ-Chrome</translation>
-<translation id="6321592572353357376">‏התוסף "<ph name="EXTENSION_NAME" />" מבקש ממך להיכנס ל-Chrome</translation>
+<translation id="973708912797555210">‏נעילת החלונות הפרטיים כשיוצאים מ-Saulium</translation>
+<translation id="1179270135493444370">‏התוסף "<ph name="EXTENSION_NAME" />" מבקש ממך להיכנס ל-Saulium</translation>
 <translation id="6324916366299863871">עריכת קיצור דרך</translation>
 <translation id="632496644859442877">בחירה בפורמט וידאו</translation>
 <translation id="6324977638108296054">אי אפשר ליצור קישור לטקסט המודגש</translation>
@@ -1378,14 +1378,14 @@
 <translation id="6350745006329795504">ניהול המכשירים</translation>
 <translation id="6356893102071098867">עליך לוודא שבחרת בחשבון הנכון</translation>
 <translation id="6364438453358674297">האם להסיר את ההצעה מההיסטוריה?</translation>
-<translation id="6380100320871303656">‏מערכת Chrome טוענת מראש בתדירות גבוהה יותר דפים שסביר שהמשתמש יעבור אליהם. ההגדרה הזו יכולה לגרום לשימוש מוגבר בנתונים.</translation>
+<translation id="7452374221124093694">‏מערכת Saulium טוענת מראש בתדירות גבוהה יותר דפים שסביר שהמשתמש יעבור אליהם. ההגדרה הזו יכולה לגרום לשימוש מוגבר בנתונים.</translation>
 <translation id="6382848304055775421">מתבצע ייצוא</translation>
 <translation id="6388152137132427505">חשוב לשים לב עם מי משתפים. תוקף הקישורים פג אחרי 48 שעות.</translation>
 <translation id="6389513857577090038">לאשר את התוסף "<ph name="EXTENSION_NAME" />"?</translation>
 <translation id="6394791151443660613">חיפוש: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">חזרה למצב אונליין</translation>
 <translation id="6399363707848566877">עכשיו אפשר להוסיף בקלות כרטיסיות לקבוצות כאן</translation>
-<translation id="6401458660421980302">‏כדי לשלוח את הכרטיסייה הזו למכשיר אחר, צריך להיכנס ל-Chrome במכשיר האחר</translation>
+<translation id="1539497514056598544">‏כדי לשלוח את הכרטיסייה הזו למכשיר אחר, צריך להיכנס ל-Saulium במכשיר האחר</translation>
 <translation id="6404511346730675251">עריכת סימנייה</translation>
 <translation id="6408370409308816490">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית שנבחרה והוצמדה, והתוכן בה משותף</translation>
 <translation id="6410883413783534063">ניתן לפתוח כרטיסיות כדי להיכנס אל דפים שונים בו-זמנית</translation>
@@ -1405,25 +1405,25 @@
 <translation id="6452534462676960500">פעילות חדשה</translation>
 <translation id="6459045781120991510">סקרים</translation>
 <translation id="6461962085415701688">לא ניתן לפתוח את הקובץ</translation>
-<translation id="6464977750820128603">‏אפשר לראות אתרים שמבקרים בהם ב-Chrome ולהגדיר טיימרים בשבילם.\n\n‏Google מקבלת מידע על האתרים שמוגדרים בשבילם טיימרים ומשך השהייה שלך באתרים האלה. המידע עוזר לשפר את 'שימוש חכם בדיגיטל'.</translation>
+<translation id="5729801417725557902">‏אפשר לראות אתרים שמבקרים בהם ב-Saulium ולהגדיר טיימרים בשבילם.\n\n‏Google מקבלת מידע על האתרים שמוגדרים בשבילם טיימרים ומשך השהייה שלך באתרים האלה. המידע עוזר לשפר את 'שימוש חכם בדיגיטל'.</translation>
 <translation id="6468703991511753953">סרגל הכתובות נמצא כרגע בחלק התחתון</translation>
 <translation id="6469702164109431067">סיסמאות ומפתחות גישה</translation>
-<translation id="6470181189905173055">‏הדפים שפתחת ב-Chrome בזמן השימוש ב-<ph name="APP_LABEL" /> יופיעו כאן.</translation>
+<translation id="6700629635567115783">‏הדפים שפתחת ב-Saulium בזמן השימוש ב-<ph name="APP_LABEL" /> יופיעו כאן.</translation>
 <translation id="6473086018775716761">רשימת אפשרויות השיתוף נפתחה בחצי הגובה.</translation>
 <translation id="6475951671322991020">הורדת סרטון</translation>
 <translation id="6477928892249167417">נראה שהאתרים האלה חשובים לך:</translation>
 <translation id="6479881432656947268">‏לחנות האינטרנט של Chrome</translation>
-<translation id="6481963882741794338">‏אפשר לקשר את Chrome לשירותי Google אחרים לצורך התאמה אישית ולמטרות אחרות</translation>
+<translation id="8287143477075060643">‏אפשר לקשר את Saulium לשירותי Google אחרים לצורך התאמה אישית ולמטרות אחרות</translation>
 <translation id="6482749332252372425">הורדת <ph name="FILE_NAME" /> נכשלה מאחר שחסר נפח אחסון.</translation>
 <translation id="6486420406192123355">‏קובץ ה-PDF הזה מגיע מאתר שמשתמש בחיבור לא מאובטח</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{קובץ אחד הורד}one{# הורדות הושלמו}two{# הורדות הושלמו}other{# הורדות הושלמו}}</translation>
-<translation id="6508722015517270189">‏הפעלה מחדש של Chrome</translation>
+<translation id="3065567946094514937">‏הפעלה מחדש של Saulium</translation>
 <translation id="6513924416597632811">העתקת הקישור לדף תוצאות החיפוש של: <ph name="SEARCH_QUERY" />. מקור: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">אימות</translation>
 <translation id="6521218807522232085">כדי להיכנס לחשבון בקלות, אפשר ליצור, לשמור ולנהל סיסמאות</translation>
 <translation id="6527303717912515753">שיתוף</translation>
-<translation id="652948702951888897">‏היסטוריה של Chrome</translation>
-<translation id="6532866250404780454">‏אתרים שנכנסים אליהם ב-Chrome לא יופיעו. כל הטיימרים של האתרים יימחקו.</translation>
+<translation id="3789228796548743042">‏היסטוריה של Saulium</translation>
+<translation id="7971690860429184092">‏אתרים שנכנסים אליהם ב-Saulium לא יופיעו. כל הטיימרים של האתרים יימחקו.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{התבצעה בדיקה לפני שעה אחת}one{התבצעה בדיקה לפני # שעות}two{התבצעה בדיקה לפני שעתיים}other{התבצעה בדיקה לפני # שעות}}</translation>
 <translation id="6545017243486555795">ניקוי כל הנתונים</translation>
 <translation id="6546511553472444032">הקובץ עלול להזיק</translation>
@@ -1437,7 +1437,7 @@
 <translation id="6565959834589222080">‏המכשיר יתחבר לרשת Wi-Fi כאשר תהיה זמינה</translation>
 <translation id="657177046675873214">כדי שהסימניות יופיעו בכל המכשירים, צריך להפעיל את האפשרות "סימניות" בהגדרות</translation>
 <translation id="6573096386450695060">אני רוצה לאפשר תמיד</translation>
-<translation id="657480975869429144">‏גרסה חדשה של Chrome זמינה להורדה</translation>
+<translation id="5051452938162587437">‏גרסה חדשה של Saulium זמינה להורדה</translation>
 <translation id="658099107946526506">כדי למנוע גישה לא רצויה, אפשר להגן על הגלישה הפרטית באמצעות קוד אימות</translation>
 <translation id="65829135876155327">תקופה</translation>
 <translation id="6583199322650523874">סימון הדף הנוכחי בסימנייה</translation>
@@ -1448,11 +1448,11 @@
 <translation id="6595046016124923392">‏התמונות נשלחות אל Google כדי לשפר את התיאורים לנוחיותך.</translation>
 <translation id="6602173570135186741">מילוי אוטומטי וסיסמאות</translation>
 <translation id="661266467055912436">רמת אבטחה משופרת עבורך ועבור כל מי שמתחבר לאינטרנט.</translation>
-<translation id="6621391692573306628">‏כדי לשלוח את הכרטיסייה הזו למכשיר אחר, צריך להיכנס ל-Chrome בשני המכשירים</translation>
+<translation id="2903869412494976420">‏כדי לשלוח את הכרטיסייה הזו למכשיר אחר, צריך להיכנס ל-Saulium בשני המכשירים</translation>
 <translation id="6627583120233659107">עריכת התיקייה</translation>
 <translation id="6633067410344541938">ביטול הנעילה של המצב הפרטי</translation>
 <translation id="6636623428211296678">אפשר לעיין למטה בהגדרות נוספות או לסיים עכשיו.</translation>
-<translation id="6637100877383020115">‏כדי לעזור בשיפור האפליקציה, Chrome ישלח נתוני שימוש וקריסות אל Google. <ph name="BEGIN_UMA_LINK" />ניהול<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">‏כדי לעזור בשיפור האפליקציה, Saulium ישלח נתוני שימוש וקריסות אל Google. <ph name="BEGIN_UMA_LINK" />ניהול<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">כל מה שחשוב לך, ישירות בסרגל הכלים התחתון. תמיד אפשר לחזור לגרסה הקודמת דרך <ph name="BEGIN_LINK" />ההגדרות<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">צירוף כרטיסיות</translation>
 <translation id="6647441008198474441">‏כתובות URL שבהן ביקרת יישלחו אל Google כדי לחזות את האתרים הבאים שאליהם תתבצע כניסה על ידך</translation>
@@ -1464,9 +1464,9 @@
 <translation id="6671495933530132209">העתקת התמונה</translation>
 <translation id="6672697278890207089">הזן את משפט הסיסמה</translation>
 <translation id="6675622031235530028">‏כדי לצאת, לוחצים לחיצה ארוכה על Ctrl+Q</translation>
-<translation id="6676927815633975364">‏כניסה לאתר הזה ול-Chrome</translation>
+<translation id="7908820377662223933">‏כניסה לאתר הזה ול-Saulium</translation>
 <translation id="6684262542644248484">נכנסים לחשבון באתר כלשהו</translation>
-<translation id="6684809838922667136">‏משפרים את Chrome</translation>
+<translation id="5335611154589089880">‏משפרים את Saulium</translation>
 <translation id="6689436252814043643">מצב הקריאה לא זמין</translation>
 <translation id="669971068476817798">לוחצים על "שמירה"</translation>
 <translation id="6700279777779583398">הבחירות נשמרו</translation>
@@ -1487,18 +1487,18 @@
 <translation id="6762511428368667596"><ph name="NAME" />,‏ <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">פעילות חדשה בקבוצת הכרטיסיות המשותפת "<ph name="GROUP_TITLE" />"</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{כרטיסיית מצב פרטי אחת (<ph name="INCOGNITO_TAB_COUNT" />) וכרטיסייה אחת (<ph name="TAB_COUNT_ONE" />) נוספת ייסגרו}one{כרטיסיית מצב פרטי אחת (<ph name="INCOGNITO_TAB_COUNT" />) ו-<ph name="TAB_COUNT_MANY" /> כרטיסיות נוספות ייסגרו}two{כרטיסיית מצב פרטי אחת (<ph name="INCOGNITO_TAB_COUNT" />) ו-<ph name="TAB_COUNT_MANY" /> כרטיסיות נוספות ייסגרו}other{כרטיסיית מצב פרטי אחת (<ph name="INCOGNITO_TAB_COUNT" />) ו-<ph name="TAB_COUNT_MANY" /> כרטיסיות נוספות ייסגרו}}</translation>
-<translation id="6785476624617658922">‏תנאים והגבלות נוספים של Chrome ושל ChromeOS</translation>
+<translation id="6207508155586751571">‏תנאים והגבלות נוספים של Saulium ושל ChromeOS</translation>
 <translation id="6786747875388722282">תוספים</translation>
 <translation id="6787600234697426339">הגעת למגבלת החלון של <ph name="MAX_INSTANCE_COUNT" /></translation>
 <translation id="6795633245022906657">פתיחת כרטיסייה חדשה במהירות. ניתן לערוך את קיצור הדרך ב'הגדרות'.</translation>
-<translation id="679588508577699489">‏הגדרת Chrome כדפדפן ברירת המחדל</translation>
+<translation id="5834601064362953941">‏הגדרת Saulium כדפדפן ברירת המחדל</translation>
 <translation id="679845623837196966">הצגת רשימת הקריאה</translation>
 <translation id="679956319013005046">‏כדי להגדיר את השירות המועדף למילוי אוטומטי, צריך קודם להוסיף את השירות ב<ph name="BEGIN_LINK" />הגדרות Android<ph name="END_LINK" />.</translation>
 <translation id="6802555630140434547">החלון הזה ייסגר</translation>
 <translation id="6809470175540814047">פתיחה בחלון אנונימי</translation>
 <translation id="6811034713472274749">הדף מוכן להצגה</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{תמונות, תמונה אחת ברשימה}one{תמונות, # תמונות ברשימה}two{תמונות, # תמונות ברשימה}other{תמונות, # תמונות ברשימה}}</translation>
-<translation id="6813446258015311409">‏כניסה ל-Chrome, פתוח.</translation>
+<translation id="8620561016368075116">‏כניסה ל-Saulium, פתוח.</translation>
 <translation id="6815692190508268848">העדפות העיצוב הוחלו</translation>
 <translation id="6817747507826986771">שיתוף הדף הזה במהירות. ניתן לערוך את קיצור הדרך הזה בלחיצה ארוכה.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@
 <translation id="6828070228333235514">הפסקת המעקב אחר מחירים</translation>
 <translation id="6830728435402077660">לא מאובטח</translation>
 <translation id="6831043979455480757">תרגום</translation>
-<translation id="6835182496791325827">‏יש לך אפשרות לקבל הודעה כש-Chrome מוצא את התוצאות שהכי מתאימות לחיפושים שלך, גם אם הוא לא בשימוש באותו הרגע.</translation>
+<translation id="5289452510537987381">‏יש לך אפשרות לקבל הודעה כש-Saulium מוצא את התוצאות שהכי מתאימות לחיפושים שלך, גם אם הוא לא בשימוש באותו הרגע.</translation>
 <translation id="6846298663435243399">הטעינה מתבצעת...</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> כרטיסיות נסגרו</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{נמצאה תוצאה אחת}one{נמצאו # תוצאות}two{נמצאו # תוצאות}other{נמצאו # תוצאות}}</translation>
@@ -1528,9 +1528,9 @@
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{‏פריט אחד שמור רק במכשיר הזה. כדי להשתמש בו במכשירים אחרים, צריך לשמור אותו בחשבון Google.}one{‏‫# פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}two{‏‫# פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}other{‏‫# פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Google.}}</translation>
 <translation id="688398477366397178">יש אפשרות להגדיר את השפות שדוברים כך שהן יהיו ידועות לאתרים. יוצג בהם תוכן בשפות האלה, כשהדבר יתאפשר.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{סיסמה אחת}one{‫# סיסמאות}two{‫# סיסמאות}other{‫# סיסמאות}}</translation>
-<translation id="6892009074348518725">‏כדי להשתמש בתוסף הזה, עליך להיכנס לחשבון ב-Chrome. בנוסף, תהיה לך אפשרות לשמור סיסמאות, להשתמש בהן בעתיד ולבצע פעולות נוספות בחשבון שלך ב-Google.</translation>
+<translation id="3693294161386575803">‏כדי להשתמש בתוסף הזה, עליך להיכנס לחשבון ב-Saulium. בנוסף, תהיה לך אפשרות לשמור סיסמאות, להשתמש בהן בעתיד ולבצע פעולות נוספות בחשבון שלך ב-Google.</translation>
 <translation id="6896758677409633944">העתקה</translation>
-<translation id="6898797562238201317">‏שימוש בביטוי סיסמה משלך כדי להצפין את כל נתוני Chrome בחשבון Google</translation>
+<translation id="8212614202521783686">‏שימוש בביטוי סיסמה משלך כדי להצפין את כל נתוני Saulium בחשבון Google</translation>
 <translation id="6900532703269623216">הגנה משופרת</translation>
 <translation id="6900654715912436255">בחרת למחוק את מנוע החיפוש הזה. להמשיך?</translation>
 <translation id="6906448540340261898">‏כדאי לוודא שתמיד תהיה לך אפשרות להשתמש בסיסמאות בחשבון Google שלך</translation>
@@ -1540,7 +1540,7 @@
 <translation id="6916590542764765824">ניהול תוספים</translation>
 <translation id="6918398787259831832">אם הבעיה נמשכת, <ph name="BEGIN_LINK" />ניתן לעיין במידע נוסף<ph name="END_LINK" /> ב-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">‏יצירת קוד QR לדף הזה</translation>
-<translation id="6922812712751566567">‏‫<ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
+<translation id="3423550798451584942">‏‫<ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
 <translation id="6923291640965724312">פורמט אימרסיבי</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{כרטיסייה אחת}one{‫<ph name="NUMBER_OF_TABS" /> כרטיסיות}two{‫<ph name="NUMBER_OF_TABS" /> כרטיסיות}other{‫<ph name="NUMBER_OF_TABS" /> כרטיסיות}}</translation>
 <translation id="6933180670536678127">‫<ph name="TAB_TITLE" />, כרטיסייה מוצמדת שנבחרה ומכילה תוכן שאפשר לשמוע</translation>
@@ -1570,27 +1570,27 @@
 <translation id="7017219178341817193">הוספת דף חדש</translation>
 <translation id="7022756207310403729">פתיחה בדפדפן</translation>
 <translation id="7029809446516969842">סיסמאות</translation>
-<translation id="7037994709569287156">‏הגדרת Chrome כברירת מחדל</translation>
+<translation id="3422288566843222052">‏הגדרת Saulium כברירת מחדל</translation>
 <translation id="7053256416619638731">חיזוק הסיסמאות במכשיר הזה</translation>
 <translation id="7053983685419859001">חסימה</translation>
 <translation id="7054588988317389591">רוצה לקבל תיאורי תמונות?</translation>
-<translation id="7057969023583258980">‏פתיחת ההיסטוריה המלאה ב-Chrome</translation>
+<translation id="3541420785289580864">‏פתיחת ההיסטוריה המלאה ב-Saulium</translation>
 <translation id="7063106218165698546">מתאימים אישית את קבוצת הכרטיסיות ולוחצים על "סיום"</translation>
 <translation id="7072949719501323344">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מוצמדת מתוך סדרת כרטיסיות שנבחרו, במצב "תמונה בתוך תמונה"</translation>
 <translation id="7076293881109082629">כניסה</translation>
 <translation id="7077143737582773186">‏כרטיס SD</translation>
 <translation id="7080145768121641840">‫<ph name="TAB_TITLE" />, כרטיסייה שנבחרה והוצמדה, והתוכן בה מושתק</translation>
 <translation id="7084115944294706056">בחירת מיקום סרגל הכתובות</translation>
-<translation id="7085332316435785646">‏בוחרים אם לכלול את ההיסטוריה ב-Chrome להתאמה אישית מדויקת יותר בשירותי Google</translation>
+<translation id="2178734961207484838">‏בוחרים אם לכלול את ההיסטוריה ב-Saulium להתאמה אישית מדויקת יותר בשירותי Google</translation>
 <translation id="7087066066828635014">ההתראות על טיפים הופעלו</translation>
-<translation id="7088681679121566888">‏Chrome מעודכן</translation>
+<translation id="6767493372692772416">‏Saulium מעודכן</translation>
 <translation id="7098100324909062850">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מתוך סדרת כרטיסיות פרטית שנבחרו והתוכן בה מושתק</translation>
 <translation id="7106762743910369165">הדפדפן מנוהל על ידי הארגון שלך</translation>
 <translation id="7111822978084196600">יש לתת שם לחלון</translation>
 <translation id="7115358764509798967">ברירת המחדל של המערכת</translation>
 <translation id="7117485132243600300">ניהול התוכן שבמעקב שלך והמלצות לנושאים ולחיפושים</translation>
 <translation id="7119984597597798764">סגירה של <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">‏כניסה ל-Chrome</translation>
+<translation id="6306557362087889717">‏כניסה ל-Saulium</translation>
 <translation id="7130633106249192408">מחיקת נתוני הגלישה מהמכשיר הזה</translation>
 <translation id="7134511521562699550">בסרגל הכתובות</translation>
 <translation id="7136694880210472378">הגדרה כברירת מחדל</translation>
@@ -1601,11 +1601,11 @@
 <translation id="7146622961999026732">נראה שהאתרים והאפליקציות האלה חשובים לך:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />ניתן לעיין במידע נוסף<ph name="END_LINK" /> מ-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">מהיום האחרון</translation>
-<translation id="71503698506017927">‏הצפנה של ביטוי סיסמה לא כוללת אמצעי תשלום וכתובות מ-Google Pay.
+<translation id="2999636481439581834">‏הצפנה של ביטוי סיסמה לא כוללת אמצעי תשלום וכתובות מ-Google Pay.
 
-כדי לשנות את ההגדרה הזו, עליך <ph name="BEGIN_LINK" />למחוק את נתוני Chrome בחשבון<ph name="END_LINK" />.</translation>
+כדי לשנות את ההגדרה הזו, עליך <ph name="BEGIN_LINK" />למחוק את נתוני Saulium בחשבון<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">שמירת התמונה בשם…</translation>
-<translation id="7165972437814027679">‏מידע נוסף על חסימה של קבצים מסוימים ב-Chrome</translation>
+<translation id="8845641033098544358">‏מידע נוסף על חסימה של קבצים מסוימים ב-Saulium</translation>
 <translation id="7168323970702333693">נכנסת לחשבון בתור <ph name="USER_NAME" />. ההגדרות ייפתחו.</translation>
 <translation id="7170930892977483182">‏כל קודי האבטחה ששמורים במכשיר וב-Google Wallet יימחקו</translation>
 <translation id="7173114856073700355">פתיחת ההגדרות</translation>
@@ -1628,7 +1628,7 @@
 <translation id="7198747540865146057">איזה מנוע חיפוש להגדיר כברירת מחדל?</translation>
 <translation id="7203150201908454328">מורחב</translation>
 <translation id="7207760545532569765">שחזור של <ph name="TAB_COUNT" /> כרטיסיות ככרטיסיות חדשות ברקע.</translation>
-<translation id="7217781228893594884">‏כרטיסיות פרטיות ננעלות כשסוגרים את Chrome</translation>
+<translation id="3945471310497469895">‏כרטיסיות פרטיות ננעלות כשסוגרים את Saulium</translation>
 <translation id="7221869452894271364">רענון הדף</translation>
 <translation id="722681077040152344">ביטלת את ההרשמה ל-<ph name="COUNT" /> אתרים</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{הורדה אחת בהמתנה}one{# הורדות בהמתנה}two{# הורדות בהמתנה}other{# הורדות בהמתנה}}</translation>
@@ -1644,7 +1644,7 @@
 <translation id="7274013316676448362">אתר חסום</translation>
 <translation id="7276868533747677875">‏אם ייצאת בעבר סיסמאות, צריך לחפש את קובץ ה-CSV עם הסיסמאות במכשיר שלך ולייבא אותו למנהל הסיסמאות הרלוונטי.</translation>
 <translation id="728377807486816582">לוחצים על סרגל הכתובות</translation>
-<translation id="7289049772085228972">‏במכשיר שלך פועלים אמצעי האבטחה הכי חזקים של Chrome</translation>
+<translation id="9190139060483591750">‏במכשיר שלך פועלים אמצעי האבטחה הכי חזקים של Saulium</translation>
 <translation id="7289303553784750393">אם יש חיבור לאינטרנט אבל הבעיה נמשכת, אפשר לנסות להמשיך בדרכים אחרות ב-<ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">לא ניתן היה לשנת את השם מפני שהפריט לא זמין</translation>
 <translation id="7291910923717764901">נוספו תיאורי תמונות בדף זה</translation>
@@ -1652,12 +1652,12 @@
 <translation id="7298319215489933099">‫<ph name="TAB_TITLE" />, כרטיסייה שנבחרה והוצמדה, והתוכן בה משותף</translation>
 <translation id="7311244614769792472">לא נמצאו תוצאות</translation>
 <translation id="7314734791127433392">לא ניתן לבדוק את הסיסמאות</translation>
-<translation id="7324177883197548771">‏ל-Chrome יש עיצוב חדש ונוח יותר. תמיד אפשר לחזור לגרסה הקודמת דרך <ph name="BEGIN_LINK" />ההגדרות<ph name="END_LINK" />.</translation>
+<translation id="4153380853901112887">‏ל-Saulium יש עיצוב חדש ונוח יותר. תמיד אפשר לחזור לגרסה הקודמת דרך <ph name="BEGIN_LINK" />ההגדרות<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">‏שליחה של בקשת Do Not Track</translation>
 <translation id="7333041109965360609">ביטלת את ההרשמה לקבלת התראות</translation>
 <translation id="7335766481146072567">לוחצים על המשך</translation>
 <translation id="7339898014177206373">חלון חדש</translation>
-<translation id="7349983576451251297">‏פתיחת דפי אינטרנט בדפדפן Chrome במקום בכרטיסיות מותאמות</translation>
+<translation id="6241040324235100249">‏פתיחת דפי אינטרנט בדפדפן Saulium במקום בכרטיסיות מותאמות</translation>
 <translation id="7352339641508007922">יש לגרור כדי ליצור צילום מסך ארוך</translation>
 <translation id="7352651011704765696">משהו השתבש</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{שיתוף פריט אחד שנבחר}one{שיתוף # פריטים שנבחרו}two{שיתוף # פריטים שנבחרו}other{שיתוף # פריטים שנבחרו}}</translation>
@@ -1674,12 +1674,12 @@
 <translation id="7387951778417998929">כדי להשתמש במנוע חיפוש שלא מוגדר כברירת מחדל, מקלידים את קיצור הדרך שלו בסרגל הכתובות ולאחר מכן מקישים על מקש הקיצור המועדף. בנוסף, אפשר לשנות כאן את מנוע החיפוש המוגדר כברירת מחדל.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{סוג אחר, קובץ אחד ברשימה}one{סוג אחר, # קבצים ברשימה}two{סוג אחר, # קבצים ברשימה}other{סוג אחר, # קבצים ברשימה}}</translation>
 <translation id="7400418766976504921">כתובת אתר</translation>
-<translation id="7403691278183511381">‏חוויית ההפעלה הראשונה של Chrome</translation>
+<translation id="7758557256323868294">‏חוויית ההפעלה הראשונה של Saulium</translation>
 <translation id="7411224099004328643">‏משתמש בחשבון Google</translation>
 <translation id="7419565702166471774">להשתמש תמיד בחיבורים מאובטחים</translation>
 <translation id="7421293530411019405">לצאת מקבוצת הכרטיסיות?</translation>
 <translation id="7435356471928173109">מנהל המערכת כיבה את התכונה הזו</translation>
-<translation id="7437998757836447326">‏יציאה מ-Chrome</translation>
+<translation id="8658936134946685323">‏יציאה מ-Saulium</translation>
 <translation id="7439467816829380878">העברת הכרטיסייה לקבוצה</translation>
 <translation id="7439749340204407129">פתיחת ניהול הסימניות</translation>
 <translation id="7453810262525006706">כיווץ לחלונית צדדית</translation>
@@ -1714,7 +1714,7 @@
 <translation id="7525248386620136756">‫<ph name="TAB_GROUPS_AND_TABS_PART" /> נסגרו ונשמרו</translation>
 <translation id="7545347190366646170">אנשים שיש להם גישה</translation>
 <translation id="7553482318994371148">פתיחת כרטיסיות שנסגרו</translation>
-<translation id="7554643625247105821">‏לא ניתן לבדוק את הגרסה של Chrome</translation>
+<translation id="8073926857792047460">‏לא ניתן לבדוק את הגרסה של Saulium</translation>
 <translation id="7557508262441527045">החשבון לא מחובר</translation>
 <translation id="7573665567024262965">בחירת האפליקציות שיוגדרו כברירות המחדל</translation>
 <translation id="757855969265046257">{FILES,plural, =1{הורדת קובץ אחד (<ph name="FILES_DOWNLOADED_ONE" />)}one{הורדת <ph name="FILES_DOWNLOADED_MANY" /> קבצים}two{הורדת <ph name="FILES_DOWNLOADED_MANY" /> קבצים}other{הורדת <ph name="FILES_DOWNLOADED_MANY" /> קבצים}}</translation>
@@ -1727,16 +1727,16 @@
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{כרטיסייה רגילה אחת (<ph name="TABS_COUNT_ONE" />)}one{‫<ph name="TABS_COUNT_MANY" /> כרטיסיות רגילות}two{‫<ph name="TABS_COUNT_MANY" /> כרטיסיות רגילות}other{‫<ph name="TABS_COUNT_MANY" /> כרטיסיות רגילות}}</translation>
 <translation id="7603168929588204083">התאריך לא תקין</translation>
 <translation id="7605594153474022051">הסנכרון לא עובד</translation>
-<translation id="7608245556672190037">‏הגיליון התחתון להצטרפות לממצאי Chrome פתוח בגובה מלא</translation>
+<translation id="5656674205842708768">‏הגיליון התחתון להצטרפות לממצאי Saulium פתוח בגובה מלא</translation>
 <translation id="7612619742409846846">‏התחברת ל-Google בשם</translation>
 <translation id="7612989789287281429">מתבצעת כניסה לחשבון…</translation>
-<translation id="7617512710641355143">‏‫Chrome מנוהל</translation>
+<translation id="1375179013997577377">‏‫Saulium מנוהל</translation>
 <translation id="7619072057915878432">הורדת <ph name="FILE_NAME" /> נכשלה עקב כשלים ברשת.</translation>
-<translation id="7626032353295482388">‏ברוך בואך אל Chrome</translation>
+<translation id="4091243535051950917">‏ברוך בואך אל Saulium</translation>
 <translation id="7628417132421583481">מעבר למנהל הסיסמאות</translation>
 <translation id="7630202231528827509">‏כתובת ה-URL של הספק</translation>
 <translation id="7638584964844754484">ביטוי סיסמה שגוי</translation>
-<translation id="764047009170754705">‏הגיליון התחתון להצטרפות לממצאי Chrome סגור</translation>
+<translation id="2765528647897195715">‏הגיליון התחתון להצטרפות לממצאי Saulium סגור</translation>
 <translation id="7645712301713737707">התאמה אישית של פריסת הכרטיסיות כך שיופיעו בחלק העליון או בצד של הדפדפן.</translation>
 <translation id="7646499124171960488">מקבלים אזהרה לגבי אתרים ציבוריים לא מאובטחים</translation>
 <translation id="7655240423373329753">7 הימים האחרונים</translation>
@@ -1746,11 +1746,11 @@
 <translation id="7663320421139257046">כדי להמשיך, פרטים מסוימים (<ph name="FIELDS_STRING" />) ישותפו על ידי <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> עם האתר הזה. <ph name="BEGIN_LINK1" />כאן מפורטת מדיניות הפרטיות<ph name="END_LINK1" /> של האתר הזה.</translation>
 <translation id="766587987807204883">כאן יוצגו מאמרים, ואפשר לקרוא אותם גם במצב אונליין</translation>
 <translation id="7666185984446444960">‫<ph name="TAB_GROUPS_AND_TABS_PART" /> נסגרו</translation>
-<translation id="767157537088426800">‏רוצה שסיסמאות ונתונים נוספים יופיעו בכל המכשירים שלך? עליך להיכנס לאתר הזה ול-Chrome</translation>
+<translation id="5334435971075568785">‏רוצה שסיסמאות ונתונים נוספים יופיעו בכל המכשירים שלך? עליך להיכנס לאתר הזה ול-Saulium</translation>
 <translation id="7682724950699840886">אפשר לנסות את הטיפים הבאים: צריך לוודא שיש מספיק מקום פנוי במכשיר ואז לנסות לייצא שוב.</translation>
-<translation id="7690596512217303514">‏לא ניתן לפתוח את Chrome במכשיר. כדי לפתור את הבעיה, עליך להוריד את העדכון האחרון של Chrome מחנות האפליקציות.</translation>
+<translation id="8343557775455825340">‏לא ניתן לפתוח את Saulium במכשיר. כדי לפתור את הבעיה, עליך להוריד את העדכון האחרון של Saulium מחנות האפליקציות.</translation>
 <translation id="7692761875510935111">פתיחה מהירה בדפדפן. כדי לערוך את קיצור הדרך הזה, לוחצים לחיצה ארוכה.</translation>
-<translation id="7695270712963178084">Chrome Finds</translation>
+<translation id="3341370423124941271">Saulium Finds</translation>
 <translation id="7695610746377249436">‏ההיענות לבקשה תלויה באתרים עצמם, כולל Google.</translation>
 <translation id="7697383401610880082">נקודת אחיזה לגרירה</translation>
 <translation id="7698359219371678927">יצירת הודעת אימייל ב-<ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@
 <translation id="7706590516064393665">‫<ph name="USER_NAME_OR_EMAIL" />. מינוי של <ph name="SUBSCRIPTION_NAME" />.</translation>
 <translation id="7707922173985738739">שימוש בחבילת הגלישה</translation>
 <translation id="7708994397325774423">קבלת כל הסיסמאות</translation>
-<translation id="7714077993070342304">‏פתיחת תפריט Chrome</translation>
+<translation id="6086740592478208930">‏פתיחת תפריט Saulium</translation>
 <translation id="7733878270780732638">אין מספיק נפח אחסון פנוי במכשיר.</translation>
 <translation id="7740287852186792672">תוצאות חיפוש</translation>
 <translation id="7740996059027112821">רגילה</translation>
@@ -1779,7 +1779,7 @@
 <translation id="7792388396321542707">הפסקת שיתוף</translation>
 <translation id="780287761701992588">אפשר לקבל גישה לסימניות, לסיסמאות ולנתונים נוספים בכל המכשירים שלך</translation>
 <translation id="780301667611848630">לא תודה</translation>
-<translation id="7804364787702057554">‏החשבון שלך ב-Chrome</translation>
+<translation id="4790701310153235986">‏החשבון שלך ב-Saulium</translation>
 <translation id="7810647596859435254">פתיחה באמצעות...</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{כל הקבצים, קובץ אחד ברשימה}one{כל הקבצים, # קבצים ברשימה}two{כל הקבצים, # קבצים ברשימה}other{כל הקבצים, # קבצים ברשימה}}</translation>
 <translation id="7815484226266492798">צילום מסך ארוך</translation>
@@ -1802,7 +1802,7 @@
 <translation id="7866213166286285359">תרגום הדפים שכאן</translation>
 <translation id="7875915731392087153">הודעת אימייל חדשה</translation>
 <translation id="7876243839304621966">הסרת הכול</translation>
-<translation id="7886917304091689118">‏פועל ב-Chrome</translation>
+<translation id="7287210608530560095">‏פועל ב-Saulium</translation>
 <translation id="7887174313503389866">סיור מודרך באמצעי הבקרה החשובים ביותר על פרטיות ואבטחה. לאפשרויות נוספות, יש לעבור להגדרות ספציפיות.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{הורדה אחת נחסמה על ידי הארגון שלך}one{‫# הורדות נחסמו על ידי הארגון שלך}two{‫# הורדות נחסמו על ידי הארגון שלך}other{‫# הורדות נחסמו על ידי הארגון שלך}}</translation>
 <translation id="7914399737746719723">האפליקציה הותקנה</translation>
@@ -1810,7 +1810,7 @@
 <translation id="7919123827536834358">תרגום אוטומטי של השפות האלה</translation>
 <translation id="7926975587469166629">כינוי הכרטיס</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">‏‫Chrome מסיר באופן אוטומטי הרשאות מאתרים שמשתמשים לרעה בהתראות או שלא ביקרת בהם לאחרונה</translation>
+<translation id="6012236759941862461">‏‫Saulium מסיר באופן אוטומטי הרשאות מאתרים שמשתמשים לרעה בהתראות או שלא ביקרת בהם לאחרונה</translation>
 <translation id="7934668619883965330">לא ניתן להוריד את הקובץ. פורמט הקובץ לא נתמך.</translation>
 <translation id="7951102827450076904">‏קובצי PDF תמיד ייפתחו אחרי ההורדה</translation>
 <translation id="7952148074468405586"><ph name="BEGIN_LINK" />מידע נוסף על הנתונים שהארגון יכול לראות או לנהל<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@
 <translation id="7968982339740310781">הצגת פרטים</translation>
 <translation id="7969391000881506217">תאריך התפוגה*</translation>
 <translation id="7977451675950311423">מקבלים אזהרה אם משתמשים בסיסמה שנחשפה בפרצה באבטחת מידע.</translation>
-<translation id="7987499071758862048">‏‫<ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
+<translation id="4320003543651125242">‏‫<ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium הסיר את ההרשאות האלה כי לא נכנסת לאחרונה</translation>
 <translation id="799576009106109668">מהירות הגלישה תגבר כי התוכן ייטען באופן יזום, על סמך הביקור הנוכחי שלך בדף האינטרנט</translation>
 <translation id="7997875520309653083">כדי לחזור למסך הקודם, מחליקים מהקצה הימני</translation>
 <translation id="7998918019931843664">פתיחה מחדש של כרטיסייה שנסגרה</translation>
@@ -1840,34 +1840,34 @@
 <translation id="8030852056903932865">אישור</translation>
 <translation id="8032569120109842252">במעקב</translation>
 <translation id="8035522026858423976">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית שנבחרה והתוכן בה מושתק</translation>
-<translation id="8036587585440959897">‏חלק מהתוספים יכולים להוסיף מנועי חיפוש ל-Chrome.</translation>
+<translation id="6089517456754973132">‏חלק מהתוספים יכולים להוסיף מנועי חיפוש ל-Saulium.</translation>
 <translation id="8037750541064988519">נותרו <ph name="DAYS" /> ימים</translation>
 <translation id="8037801708772278989">התבצעה בדיקה עכשיו</translation>
 <translation id="8038975372993801438">סינון לפי תקופה</translation>
 <translation id="804335162455518893">‏לא נמצא כרטיס SD</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{כרטיסייה אחת (<ph name="TAB_COUNT_ONE" />) של מצב אנונימי}one{<ph name="TAB_COUNT_NORMAL" /> כרטיסיות של מצב אנונימי}two{<ph name="TAB_COUNT_NORMAL" /> כרטיסיות של מצב אנונימי}other{<ph name="TAB_COUNT_NORMAL" /> כרטיסיות של מצב אנונימי}}</translation>
 <translation id="8051695050440594747">‏‎<ph name="MEGABYTES" />MB זמינים</translation>
-<translation id="8058746566562539958">‏פתיחה בכרטיסייה חדשה של Chrome</translation>
+<translation id="76119167099742362">‏פתיחה בכרטיסייה חדשה של Saulium</translation>
 <translation id="8062594758852531064">טעינה מורחבת מראש:</translation>
 <translation id="8063895661287329888">הוספת הסימנייה נכשלה.</translation>
 <translation id="8064081231614696741">בחירת תיקייה אחרת</translation>
 <translation id="8066816452984416180">הוספה מהירה של הדף הזה לסימניות. ניתן לערוך את קיצור הדרך הזה בלחיצה ארוכה.</translation>
 <translation id="8068041627541121907">‏‫Gemini מבקש הרשאה להשתמש במיקרופון</translation>
-<translation id="8072436850275034464">‏אפשר לפתוח מחדש כרטיסיות שנסגרו לאחרונה מכל מקום שבו משתמשים ב-Chrome</translation>
+<translation id="7318245651787001991">‏אפשר לפתוח מחדש כרטיסיות שנסגרו לאחרונה מכל מקום שבו משתמשים ב-Saulium</translation>
 <translation id="8073388330009372546">פתיחת התמונה בכרטיסייה חדשה</translation>
 <translation id="8076492880354921740">כרטיסיות</translation>
 <translation id="8078096376109663956">יש לשתף טקסט בלבד</translation>
 <translation id="8078348702936632821">הצמדת קיצור הדרך הזה</translation>
 <translation id="8079031581361219619">לטעון את האתר מחדש?</translation>
 <translation id="8084285576995584326">‏שליטה בנתונים שלך בחשבון Google</translation>
-<translation id="8084864785646838999">‏יכול להיות שחלק מההיסטוריה שלך לא תופיע כאן. צריך לפתוח את ההיסטוריה המלאה ב-Chrome כדי לראות את כולה. כמו כן, יכול להיות שאפשר יהיה לגשת לסוגים אחרים של היסטוריית גלישה בחשבון Google בכתובת <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">‏יכול להיות שחלק מההיסטוריה שלך לא תופיע כאן. צריך לפתוח את ההיסטוריה המלאה ב-Saulium כדי לראות את כולה. כמו כן, יכול להיות שאפשר יהיה לגשת לסוגים אחרים של היסטוריית גלישה בחשבון Google בכתובת <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">‏כדי לשתף עם אנשים בסביבה, הם צריכים לסרוק את קוד ה-QR הזה</translation>
 <translation id="8090732854597034573">אם צריך עזרה, אפשר לבקש עזרה מהורה</translation>
 <translation id="8101414242770404289">לא יסגרו כרטיסיות במסגרת <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">גיליון תחתון עם הודעה לגבי תכונת הטיפים ושלבי השימוש</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">‏עזרה בשיפור התכונות והביצועים של Chrome</translation>
-<translation id="8110087112193408731">‏להציג את הפעילות שלך ב-Chrome ב'שימוש חכם בדיגיטל'?</translation>
+<translation id="9126896142850903942">‏עזרה בשיפור התכונות והביצועים של Saulium</translation>
+<translation id="6873087727341951852">‏להציג את הפעילות שלך ב-Saulium ב'שימוש חכם בדיגיטל'?</translation>
 <translation id="8118117428362942925">אם צריך עזרה, אפשר לבקש עזרה מהורה (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">אין במכשיר הזה סיסמאות שנחשפו</translation>
 <translation id="8122623268651408616">בתהליך מיון לפי הפריט החדש ביותר</translation>
@@ -1913,7 +1913,7 @@
 <translation id="8259179246279078674">‏מפני שהדפים שנטענים מראש מוצפנים, Google לא תקבל מידע על תוכן הדף שנטען מראש. שרתי Google יגלו אילו אתרים נטענים מראש באופן פרטי. המידע הזה משמש רק לטעינה מראש של הדפים והוא לא מקושר למידע אחר מחשבון Google שלך.</translation>
 <translation id="8261506727792406068">מחיקה</translation>
 <translation id="82619448491672958">הצגת כרטיסיות אחרות</translation>
-<translation id="8265730590513812063">‏פתיחת תפריט Chrome</translation>
+<translation id="6526063653881878724">‏פתיחת תפריט Saulium</translation>
 <translation id="8266753737658117282">המשך עם <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">מיקום ההורדה</translation>
 <translation id="8271267069224406035">דיווח על ספאם</translation>
@@ -1943,14 +1943,14 @@
 <translation id="8393700583063109961">שליחת הודעה</translation>
 <translation id="8398389123831319859">כדי לעבור למצב פרטי, לוחצים לחיצה כפולה ולוחצים לחיצה ארוכה</translation>
 <translation id="8401904657382223224">סינון לפי מארח</translation>
-<translation id="8412037385861858490">‏כדי להגן על העבודה שלך ב-Chrome, הארגון יוכל לראות מידע מסוים או לנהל אותו אם התחברת לחשבון בדפדפן. <ph name="BEGIN_LINK" />מידע נוסף<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">‏כדי להגן על העבודה שלך ב-Saulium, הארגון יוכל לראות מידע מסוים או לנהל אותו אם התחברת לחשבון בדפדפן. <ph name="BEGIN_LINK" />מידע נוסף<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">להצגת ההיסטוריה המלאה</translation>
-<translation id="8413795581997394485">‏הגנה מפני אתרים, הורדות ותוספים שידועים כמסוכנים. כשמבקרים באתר מסוים, Chrome שולח ל-Google קטע קוד מעורפל מכתובת ה-URL דרך שרת פרטיות שמסתיר את כתובת ה-IP. אם האתר פועל באופן שמעורר חשד, נשלחות גם כתובות URL מלאות וקטעי תוכן מדפים.</translation>
+<translation id="218714521281882484">‏הגנה מפני אתרים, הורדות ותוספים שידועים כמסוכנים. כשמבקרים באתר מסוים, Saulium שולח ל-Google קטע קוד מעורפל מכתובת ה-URL דרך שרת פרטיות שמסתיר את כתובת ה-IP. אם האתר פועל באופן שמעורר חשד, נשלחות גם כתובות URL מלאות וקטעי תוכן מדפים.</translation>
 <translation id="8414396119627470038">כניסה אל <ph name="SITE_ETLD_PLUS_ONE" /> באמצעות <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">ההיסטוריה תימחק, כולל ההיסטוריה בתיבת החיפוש</translation>
 <translation id="8419244640277402268">הוספה</translation>
 <translation id="8422250855136581222">אין כרטיסיות במכשיר הזה</translation>
-<translation id="842386925677997438">‏הכלים לבטיחות של Chrome</translation>
+<translation id="1913852383802375130">‏הכלים לבטיחות של Saulium</translation>
 <translation id="8427875596167638501">כרטיסיית התצוגה המקדימה פתוחה בחצי גובה המסך</translation>
 <translation id="8428213095426709021">הגדרות</translation>
 <translation id="8430824733382774043">שיתוף צילום המסך בלבד</translation>
@@ -1958,7 +1958,7 @@
 <translation id="8438566539970814960">שיפור החיפושים והגלישה</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - השפה מוכנה, צריך להפעיל מחדש את <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">אין סיפורים זמינים</translation>
-<translation id="8443209985646068659">‏אי אפשר לעדכן את Chrome</translation>
+<translation id="7053364503669129654">‏אי אפשר לעדכן את Saulium</translation>
 <translation id="8443600937324357591">העברת הכרטיסייה לחלון אחר</translation>
 <translation id="8445448999790540984">אי אפשר לייצא סיסמאות</translation>
 <translation id="8446884382197647889">למידע נוסף</translation>
@@ -1968,7 +1968,7 @@
 <translation id="8455675988389029454">יש לך אפשרות לקבל גישה לסימניות, לסיסמאות ולנתונים נוספים בכל המכשירים שלך</translation>
 <translation id="8458341576712814616">קיצור דרך</translation>
 <translation id="8458413889418591446">אחרי סנכרון ההיסטוריה והכרטיסיות אפשר יהיה לחזור במהירות לאתרים שביקרת בהם</translation>
-<translation id="84594714173170813">‏המשך השימוש בנתוני Chrome בחשבון Google שלך</translation>
+<translation id="2678728550805422527">‏המשך השימוש בנתוני Saulium בחשבון Google שלך</translation>
 <translation id="8460008946585880786">גוררים כרטיסייה אחת מעל כרטיסייה אחרת ומשחררים אותה</translation>
 <translation id="8460448946170646641">בדיקה של אמצעי הבקרה החשובים ביותר על פרטיות ואבטחה</translation>
 <translation id="8460932807646981183">ניהול של מנועי החיפוש ושל החיפוש באתרים ספציפיים</translation>
@@ -1977,7 +1977,7 @@
 <translation id="8473863474539038330">כתובות ועוד</translation>
 <translation id="847433688444405067">גלישה בכמה מכשירים</translation>
 <translation id="8477178913400731244">מחיקת נתונים</translation>
-<translation id="8481771036036087705">‏הגיליון התחתון להצטרפות לממצאי Chrome פתוח בחצי גובה</translation>
+<translation id="5573573786579451158">‏הגיליון התחתון להצטרפות לממצאי Saulium פתוח בחצי גובה</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">אין חלונות לא פעילים</translation>
 <translation id="8493948351860045254">פינוי נפח אחסון</translation>
@@ -1993,7 +1993,7 @@
 <translation id="8538291624121505885">‫<ph name="TAB_TITLE" />, כרטיסייה מוצמדת מתוך סדרת כרטיסיות שנבחרו, במצב "תמונה בתוך תמונה"</translation>
 <translation id="8540136935098276800">‏יש להזין כתובת URL בפורמט חוקי</translation>
 <translation id="854522910157234410">פתיחת דף זה</translation>
-<translation id="8551513938758868521">‏נעילת הכרטיסיות הפרטיות כשיוצאים מ-Chrome</translation>
+<translation id="3758186583818760252">‏נעילת הכרטיסיות הפרטיות כשיוצאים מ-Saulium</translation>
 <translation id="8559990750235505898">הצעה לתרגם דפים בשפות אחרות</translation>
 <translation id="8560602726703398413">ניתן למצוא את רשימת הקריאה בקטע 'סימניות'</translation>
 <translation id="85618473456579127">לוחצים על הפרופיל בפינה השמאלית העליונה</translation>
@@ -2002,25 +2002,25 @@
 <translation id="8570677896027847510">לא ניתן להוריד את הקובץ באופן מאובטח</translation>
 <translation id="8571213806525832805">מארבעת השבועות האחרונים</translation>
 <translation id="8580435650274205305">צריך לציין את תאריך התפוגה</translation>
-<translation id="8584698523080138290">‏‫Chrome תמיד איתך</translation>
+<translation id="7024742705546808308">‏‫Saulium תמיד איתך</translation>
 <translation id="8585103689515290060">שירותי מילוי אוטומטי</translation>
-<translation id="8586116786993312006">‏כדי למחוק את נתוני הגלישה ב-Chrome, אפשר ללחוץ כאן</translation>
+<translation id="7107352404802007401">‏כדי למחוק את נתוני הגלישה ב-Saulium, אפשר ללחוץ כאן</translation>
 <translation id="859046281437143747">אפשר לעקוב אחר המחיר באמצעות כפתור האפשרויות הנוספות</translation>
 <translation id="859064343657890103">קבוצת הכרטיסיות <ph name="TAB_GROUP_TITLE" /> נמחקה</translation>
 <translation id="860043288473659153">שם בעל הכרטיס</translation>
-<translation id="8602358303461588329">‏כניסה ל-Chrome, סגור.</translation>
+<translation id="1436319371903381519">‏כניסה ל-Saulium, סגור.</translation>
 <translation id="860282621117673749">התראות על הנחות</translation>
 <translation id="8611922158252451755">צריך לשים לב עם מי משתפים את הכרטיסיות כי כל מי שיש לו את הקישור יכול לערוך את כל הכרטיסיות. תוקף הקישור יפוג בעוד 48 שעות.</translation>
 <translation id="8616006591992756292">‏ייתכן שלחשבון Google שלך יהיו צורות אחרות של היסטוריית גלישה בכתובת <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">‏מצב AI בחיפוש Google ואפליקציות מחוברות</translation>
 <translation id="8626572875733549102">תרגום ל<ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">‏פותחים את תפריט Chrome &gt; הגדרות</translation>
+<translation id="2724427073610762371">‏פותחים את תפריט Saulium &gt; הגדרות</translation>
 <translation id="8634050254805484913">הסרגל מוסתר במסכים צרים</translation>
 <translation id="8635399646025169806">לשמור את קבוצת הכרטיסיות?</translation>
 <translation id="8636825310635137004">כדי לקבל את הכרטיסיות מהמכשירים האחרים שלך, יש להפעיל את הסנכרון.</translation>
 <translation id="8639963783467694461">הגדרות מילוי אוטומטי</translation>
-<translation id="8642256427178803328">‏מפעילים את האפשרות "נעילת הכרטיסיות הפרטיות כשיוצאים מ-Chrome"</translation>
-<translation id="8644482734962137770">‏‫Gemini צריך הרשאה להשתמש ב-Chrome</translation>
+<translation id="7916787086044785464">‏מפעילים את האפשרות "נעילת הכרטיסיות הפרטיות כשיוצאים מ-Saulium"</translation>
+<translation id="9016994599341136803">‏‫Gemini צריך הרשאה להשתמש ב-Saulium</translation>
 <translation id="8653883575875371543">‏הצגת Gemini בסרגל הכלים</translation>
 <translation id="8662474268934425487">כניסה אל <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">שם הקובץ כבר קיים</translation>
@@ -2037,7 +2037,7 @@
 <translation id="8715300232952757586">‫<ph name="TAB_TITLE" /> ייסגר</translation>
 <translation id="8723453889042591629">תרגום מהיר של הדף הזה. ניתן לערוך את קיצור הדרך הזה בלחיצה ארוכה.</translation>
 <translation id="8725066075913043281">ניסיון חוזר</translation>
-<translation id="8727043961453758442">‏נהנים מהמיטב של Chrome</translation>
+<translation id="1023254228725788259">‏נהנים מהמיטב של Saulium</translation>
 <translation id="8728810647305130936">פתיחת כרטיסיות חדשות</translation>
 <translation id="8731268612289859741">קוד האבטחה</translation>
 <translation id="8738163682604285902">לעבור למצב הקריאה?</translation>
@@ -2046,8 +2046,8 @@
 <translation id="874918643257405732">הוספת הכרטיסייה לסימניות</translation>
 <translation id="8754448020583829686">העתקה בלי הקישור</translation>
 <translation id="8756969031206844760">לעדכן את הסיסמה?</translation>
-<translation id="8765470054473112089">‏כשמקלידים טקסט בסרגל הכתובות או בתיבת החיפוש, Chrome שולח את הטקסט הזה למנוע החיפוש שמוגדר כברירת מחדל כדי לקבל הצעות טובות יותר. האפשרות הזו מושבתת במצב הפרטי.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{‏‫Chrome זיהה סיסמה חלשה שאפשר לשפר}one{‏‫Chrome זיהה # סיסמאות חלשות שאפשר לשפר}two{‏‫Chrome זיהה # סיסמאות חלשות שאפשר לשפר}other{‏‫Chrome זיהה # סיסמאות חלשות שאפשר לשפר}}</translation>
+<translation id="3466212910935332964">‏כשמקלידים טקסט בסרגל הכתובות או בתיבת החיפוש, Saulium שולח את הטקסט הזה למנוע החיפוש שמוגדר כברירת מחדל כדי לקבל הצעות טובות יותר. האפשרות הזו מושבתת במצב הפרטי.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{‏‫Saulium זיהה סיסמה חלשה שאפשר לשפר}one{‏‫Saulium זיהה # סיסמאות חלשות שאפשר לשפר}two{‏‫Saulium זיהה # סיסמאות חלשות שאפשר לשפר}other{‏‫Saulium זיהה # סיסמאות חלשות שאפשר לשפר}}</translation>
 <translation id="8766529642647037772">רוצה ליצור קישור מודגש כמו זה שמופיע כאן?</translation>
 <translation id="8769783688897433958">אל פרטי האתר וההרשאות</translation>
 <translation id="8786293874273448556">ל-<ph name="WEBSITE" /> דרושה הרשאה כדי להפעיל <ph name="COUNT" /> תוספים</translation>
@@ -2057,7 +2057,7 @@
 <translation id="8803526663383843427">במצב מופעל</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{‏הפריט נשמר בחשבון Google עם הכתובת <ph name="ACCOUNT_EMAIL" />.}one{‏הפריטים נשמרו בחשבון Google עם הכתובת <ph name="ACCOUNT_EMAIL" />.}two{‏הפריטים נשמרו בחשבון Google עם הכתובת <ph name="ACCOUNT_EMAIL" />.}other{‏הפריטים נשמרו בחשבון Google עם הכתובת <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">שמירת הקבוצה</translation>
-<translation id="880967149107462122">‏כניסה להגדרות Chrome</translation>
+<translation id="8070222636726928889">‏כניסה להגדרות Saulium</translation>
 <translation id="8812260976093120287">באתרים מסוימים ניתן לשלם דרך המכשיר באמצעות אפליקציות התשלום הנתמכות שמופיעות למעלה.</translation>
 <translation id="8816556050903368450">הקישור המכיל: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">לא ניתן לצפות בתוכן של כרטיסיית 'התצוגה המקדימה'.</translation>
@@ -2072,7 +2072,7 @@
 <translation id="8856607253650333758">ליצירת תיאורים</translation>
 <translation id="8863714995118816041">הרשאות ניתנו מחדש לאתר <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">המערכת משתפת את <ph name="TAB_NAME" /> עם <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">‏נתוני Chrome בחשבון שלך</translation>
+<translation id="7463236835816626681">‏נתוני Saulium בחשבון שלך</translation>
 <translation id="886968456388055613">סינון לפי מי שגלש</translation>
 <translation id="8872506776304248286">פתח ביישום</translation>
 <translation id="8880275451109933094">תצוגת 2 עמודים</translation>
@@ -2087,7 +2087,7 @@
 <translation id="8922289737868596582">כדי להשתמש בדפים במצב אופליין, אפשר להוריד אותם דרך הכפתור 'אפשרויות נוספות'</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />מידע נוסף<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> מוכנה לשימוש</translation>
-<translation id="8937772741022875483">‏האם להסיר את הפעילות שלך ב-Chrome מ'שימוש חכם בדיגיטל'?</translation>
+<translation id="8234907766150593988">‏האם להסיר את הפעילות שלך ב-Saulium מ'שימוש חכם בדיגיטל'?</translation>
 <translation id="8942627711005830162">פתיחה בחלון האחר</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - לא ניתן היה להוריד את השפה הזו. יש לנסות שוב מאוחר יותר.</translation>
 <translation id="8945348199139712719">הדבקה ומעבר לטקסט שהועתק</translation>
@@ -2101,32 +2101,32 @@
 <translation id="8970887620466824814">משהו השתבש.</translation>
 <translation id="8972098258593396643">האם להוריד לתיקיית ברירת המחדל?</translation>
 <translation id="8987736167266086032">המשך מהנקודה שבה הפסקת</translation>
-<translation id="8992769679401294069">‏הנתונים שלך מוצפנים באמצעות ביטוי הסיסמה. כדי להשתמש בנתוני Chrome ולשמור אותם בחשבון Google, עליך להזין את ביטוי הסיסמה.</translation>
+<translation id="6509468700956741793">‏הנתונים שלך מוצפנים באמצעות ביטוי הסיסמה. כדי להשתמש בנתוני Saulium ולשמור אותם בחשבון Google, עליך להזין את ביטוי הסיסמה.</translation>
 <translation id="8993760627012879038">פתיחת חלון חדש במצב אנונימי</translation>
 <translation id="8995521496079646922">האפליקציות שבחרת ישמשו כברירת מחדל. אם האפליקציה לא מותקנת במכשיר הזה, המערכת תוריד אותה בקרוב.</translation>
 <translation id="8996847606757455498">בחירת ספק אחר</translation>
 <translation id="8998837250940831980">לא ניתן למזער את הכרטיסייה. אפשר לנסות שוב אחר כך.</translation>
 <translation id="9000089900434778519">מנוע החיפוש שלך הוא <ph name="DSE_NAME" />. ניתן לעיין בהוראות שלו לגבי מחיקת היסטוריית החיפושים, אם רלוונטי.</translation>
-<translation id="9001604755921395912">‏פתיחה בכרטיסייה פרטית ב-Chrome</translation>
+<translation id="3794801028801786131">‏פתיחה בכרטיסייה פרטית ב-Saulium</translation>
 <translation id="9010094279589497751">‏פתיחה מהירה של Gemini ברגע הנכון</translation>
 <translation id="9012585441087414258">‏הגנה מפני אתרים, הורדות ותוספים שידועים כמסוכנים. אם בדף כלשהו מתבצעת פעולה חשודה, כתובות URL וקטעים מהתוכן בדף נשלחים אל הגלישה הבטוחה של Google.</translation>
 <translation id="9015111999662965458">כדי לוודא שאפשר להשתמש במכשיר באופן בטוח, האדמין של הארגון צריך לקבל מידע על מערכת ההפעלה, הדפדפן וההגדרות של המכשיר, וגם על התוכנה שמותקנת בו.</translation>
 <translation id="9019199799064251516">להמשיך בלי נעילת פרופיל במכונית?</translation>
 <translation id="9022774213089566801">אתרים עם ביקורים תכופים</translation>
-<translation id="9024318700713112071">‏הגדרת Chrome כדפדפן ברירת המחדל</translation>
+<translation id="7990395882231134838">‏הגדרת Saulium כדפדפן ברירת המחדל</translation>
 <translation id="9027728231343310283">ביטול ההרשאה לאתר <ph name="SITE" /></translation>
 <translation id="9035378196785279980">‏העברה אל\u2026</translation>
 <translation id="9038316201889095704">האפשרות "חיפוש בדף" מושבתת כשיש שינויים שלא נשמרו.</translation>
 <translation id="904146253922032365">כדי להציג את הכרטיסיות לאורך צריך ללחוץ לחיצה ארוכה</translation>
 <translation id="9042893549633094279">פרטיות ואבטחה</translation>
-<translation id="9047347135558855162">‏חיפוש מהיר ב-Chrome</translation>
+<translation id="6743522563461811347">‏חיפוש מהיר ב-Saulium</translation>
 <translation id="9050666287014529139">ביטוי סיסמה</translation>
 <translation id="9057030985451135243">מידע על קבוצות משותפות של כרטיסיות</translation>
 <translation id="905722970894408436">‫<ph name="TAB_TITLE" />, כרטיסייה מוצמדת שנבחרה, במצב "תמונה בתוך תמונה"</translation>
 <translation id="9063400323119781058">ההרשמה בוטלה</translation>
 <translation id="9063523880881406963">כיבוי של 'בקשת אתר עבור מחשב שולחני'</translation>
 <translation id="9065203028668620118">עריכה</translation>
-<translation id="9065383040763568503">‏נתונים מאוחסנים שלא מוגדרים כחשובים ב-Chrome (למשל: אתרים ללא הגדרות שמורות או כאלה שתדירות הביקור בהם נמוכה)</translation>
+<translation id="2015965869110495422">‏נתונים מאוחסנים שלא מוגדרים כחשובים ב-Saulium (למשל: אתרים ללא הגדרות שמורות או כאלה שתדירות הביקור בהם נמוכה)</translation>
 <translation id="9067341854474068781">אין גיליון של מפתחות גישה שנפתח בגובה מלא</translation>
 <translation id="906781307897697745">מיקום הסימנייה: <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מתוך סדרת כרטיסיות פרטית שנבחרה והוצמדה, ומכילה תוכן שאפשר לשמוע</translation>
@@ -2137,8 +2137,8 @@
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">אתרים שנכנסים אליהם לא נשמרים במצב אנונימי</translation>
 <translation id="9086455579313502267">אין אפשרות לגשת לרשת</translation>
-<translation id="9093915805850895575">‏פתיחה בחלון של Chrome</translation>
-<translation id="909756639352028172">‏כדי ליהנות מחוויה מותאמת אישית ברמה גבוהה, כדאי לכלול את Chrome ב'פעילות באינטרנט ובאפליקציות' ובשירותי Google המקושרים.</translation>
+<translation id="1007388501703988306">‏פתיחה בחלון של Saulium</translation>
+<translation id="1438554983318736670">‏כדי ליהנות מחוויה מותאמת אישית ברמה גבוהה, כדאי לכלול את Saulium ב'פעילות באינטרנט ובאפליקציות' ובשירותי Google המקושרים.</translation>
 <translation id="9099674669267916096">מספר עמודים</translation>
 <translation id="9100610230175265781">יש להזין ביטוי סיסמה</translation>
 <translation id="9101137867221042551">ניהול</translation>
@@ -2159,14 +2159,14 @@
 <translation id="916607977885256133">תמונה בתוך תמונה</translation>
 <translation id="9168847423516963845">העברת סרגל הכתובות לתחתית</translation>
 <translation id="9169507124922466868">היסטוריית הניווט פתוחה למחצה</translation>
-<translation id="9174218240999351230">‏כדי לטפל במשימות שלך, עליך לתת ל-Gemini להשתמש בפעולות אוטומטיות בדפדפן Chrome במכשיר הזה</translation>
-<translation id="9183563643084679152">‏סרקת קוד QR כדי להיכנס לחשבון שלך ב-Chrome. נעביר לשם את הסיסמאות, הסימניות ונתונים נוספים מהחשבון הזה.</translation>
+<translation id="1467006892270961946">‏כדי לטפל במשימות שלך, עליך לתת ל-Gemini להשתמש בפעולות אוטומטיות בדפדפן Saulium במכשיר הזה</translation>
+<translation id="7218813329435351985">‏סרקת קוד QR כדי להיכנס לחשבון שלך ב-Saulium. נעביר לשם את הסיסמאות, הסימניות ונתונים נוספים מהחשבון הזה.</translation>
 <translation id="9189607089796819144">רוצה להוריד את <ph name="FILE_NAME" /> (<ph name="FILE_SIZE" />) בכל זאת?</translation>
 <translation id="9190276265094487094">ההיסטוריה תופיע בכל המכשירים המסונכרנים שלך, כך שתהיה לך אפשרות להמשיך מהמקום שבו הפסקת.</translation>
 <translation id="9190355771000652811">בסרגל הכתובות, אפשר להשתמש במקש הקיצור הזה בשילוב עם קיצורי דרך למנועי חיפוש ולחיפוש באתרים.</translation>
 <translation id="9197941237799589838">‫<ph name="TAB_TITLE" />, הכרטיסייה הפרטית שנבחרה הוצמדה</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{התבצעה בדיקה לפני דקה אחת}one{התבצעה בדיקה לפני # דקות}two{התבצעה בדיקה לפני # דקות}other{התבצעה בדיקה לפני # דקות}}</translation>
-<translation id="9199610579638564405">‏רוצה לראות את המידע השמור ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לאתר הזה ול-Chrome</translation>
+<translation id="7859574231672700232">‏רוצה לראות את המידע השמור ונתונים נוספים מ-<ph name="DEVICE_TYPE" />? עליך להיכנס לאתר הזה ול-Saulium</translation>
 <translation id="9202894533863490414">להוריד מהאתר הזה?</translation>
 <translation id="9204836675896933765">נותר קובץ אחד</translation>
 <translation id="9205933215779845960">לא ניתן למצוא את הדף הזה. צריך לוודא שהאיות נכון או לנסות לחפש ב-<ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@
 <translation id="9213433120051936369">התאמה אישית של המראה</translation>
 <translation id="9218430445555521422">הגדרה כברירת מחדל</translation>
 <translation id="9219103736887031265">תמונות</translation>
-<translation id="922152298093051471">‏התאמה אישית של Chrome</translation>
-<translation id="924447568950697217">‏הגדר את Chrome בתור דפדפן ברירת המחדל</translation>
-<translation id="926205370408745186">‏הסרת הפעילות שלך ב-Chrome מ'שימוש חכם בדיגיטל'.</translation>
-<translation id="927968626442779827">‏כדאי להשתמש במצב הטעינה המהירה ב-Google Chrome</translation>
+<translation id="4661254527180574792">‏התאמה אישית של Saulium</translation>
+<translation id="6348606825499637409">‏הגדר את Saulium בתור דפדפן ברירת המחדל</translation>
+<translation id="53906863331482800">‏הסרת הפעילות שלך ב-Saulium מ'שימוש חכם בדיגיטל'.</translation>
+<translation id="2804983616447141005">‏כדאי להשתמש במצב הטעינה המהירה ב-Saulium</translation>
 <translation id="930124987204876019">‏מחיקת ההיסטוריה, קובצי ה-Cookie, נתוני האתרים, המטמון…</translation>
 <translation id="930834144334005936">איפוס המצב הנוכחי <ph name="MODE_NAME" /> ל"חיפוש"</translation>
 <translation id="938850635132480979">שגיאה: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@
 <translation id="94161319503679839">‫<ph name="TAB_TITLE" />, כרטיסייה פרטית מוצמדת, במצב "תמונה בתוך תמונה"</translation>
 <translation id="945522503751344254"> שליחת משוב</translation>
 <translation id="948276827484905248">‏יצירת קוד QR</translation>
-<translation id="95817756606698420">‏דפדפן Chrome יכול להשתמש ב-<ph name="BEGIN_BOLD" />Sogou‏<ph name="END_BOLD" /> כדי לבצע חיפוש מסין. אפשר לשנות את ההעדפה הזאת ב<ph name="BEGIN_LINK" />הגדרות<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">‏לפי דרישת הארגון שלך, עליך להיכנס לחשבון כדי להשתמש ב-Chrome</translation>
+<translation id="8890915267409924961">‏דפדפן Saulium יכול להשתמש ב-<ph name="BEGIN_BOLD" />Sogou‏<ph name="END_BOLD" /> כדי לבצע חיפוש מסין. אפשר לשנות את ההעדפה הזאת ב<ph name="BEGIN_LINK" />הגדרות<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">‏לפי דרישת הארגון שלך, עליך להיכנס לחשבון כדי להשתמש ב-Saulium</translation>
 <translation id="961856697154696964">מחיקת נתוני הגלישה</translation>
 <translation id="963246339335003378">פתיחת מנהל המשימות</translation>
 <translation id="966337994629449077">‏נכנסת בתור <ph name="FROM_EMAIL" />.\n\nכדי להמשיך מהמחשב צריך לעבור אל <ph name="TO_EMAIL" />. הסיסמאות, הסימניות ועוד נתונים שלך מהחשבון הזה יופיעו שם.</translation>

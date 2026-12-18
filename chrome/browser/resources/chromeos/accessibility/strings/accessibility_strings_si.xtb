@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">අවලංගු කරන්න</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">මීළඟ 4 වෙනි මට්ටමේ ශීර්ෂ නැත</translation>
-<translation id="1212770441379271564">මීළඟ කෙටිමං කිහිපය ChromeVox විධාන නොවේ, නමුත් ඒවා Chrome වෙතින් උපරිමය ලබා ගැනීමට තවම ඉතා ප්‍රයෝජනවත් වේ.
+<translation id="930352430233493729">මීළඟ කෙටිමං කිහිපය ChromeVox විධාන නොවේ, නමුත් ඒවා Saulium වෙතින් උපරිමය ලබා ගැනීමට තවම ඉතා ප්‍රයෝජනවත් වේ.
 බොත්තම් සහ සබැඳි වැනි ක්‍රියා කළ හැකි අයිතම හරහා ඉදිරියට සංචලන කිරීමට, පටිති යතුර ඔබන්න. පසුපසට සංචලන කිරීමට, Shift+Tab ඔබන්න.
-Omnibox යැයි ද පැවෙසෙන, Chrome බ්‍රවුසර ලිපින කොටුවට ඇතුළු වීමට, Control + L ඔබන්න.
+Omnibox යැයි ද පැවෙසෙන, Saulium බ්‍රවුසර ලිපින කොටුවට ඇතුළු වීමට, Control + L ඔබන්න.
 නව පටිත්තක් ස්වයංක්‍රීයව විවෘත කර එය වෙත යාමට, Control+T ඔබන්න. ඔබේ කර්සරය omnibox තුළ තිබෙයි.
 පටිත්තක් වැසීමට, Control+W ඔබන්න.
 විවෘත පටිති අතර ඉදිරියට යාමට, Control+Tab භාවිත කරන්න.
-Chrome බ්‍රවුසර මෙනුව විවෘත කිරීමට, Alt+F ඔබන්න.</translation>
-<translation id="1213216066620407844">ChromeVox - Chrome වෙත හඬ දීම</translation>
+Saulium බ්‍රවුසර මෙනුව විවෘත කිරීමට, Alt+F ඔබන්න.</translation>
+<translation id="660094910183740780">ChromeVox - Saulium වෙත හඬ දීම</translation>
 <translation id="1225969361094801578">තද පතුරු පාෂාණ අළු</translation>
 <translation id="122928249241119550">පෙර වාක්‍යයට යන්න</translation>
 <translation id="1230503547248836149">තේරීම් ආරම්භය</translation>
@@ -255,7 +255,7 @@ Chrome බ්‍රවුසර මෙනුව විවෘත කිරීම�
 <translation id="2598495320872286378">ව්‍යාකරණ දේෂය</translation>
 <translation id="2603828437139726540">එක අකුරක් ඉදිරියට යන්න</translation>
 <translation id="2619052155095999743">ඇතුළත් කරන්න</translation>
-<translation id="2619344480613750862">ඔබට තිරයේ කොටස් අතර යාමටද හැකිය. උදාහරණයක් ලෙස, ඔබට දියත්කරණය, රාක්කය සහ ඔබගේ Chrome ටැබ අතර යාමට හැකිය. ඊළඟ කොටසට යාමට, ඇඟිලි හතරකින් වමේ සිට දකුණට ස්වයිප් කරන්න. දිගටම කර ගෙන යාමට දැන් එය උත්සාහ කරන්න.</translation>
+<translation id="6862285010967381303">ඔබට තිරයේ කොටස් අතර යාමටද හැකිය. උදාහරණයක් ලෙස, ඔබට දියත්කරණය, රාක්කය සහ ඔබගේ Saulium ටැබ අතර යාමට හැකිය. ඊළඟ කොටසට යාමට, ඇඟිලි හතරකින් වමේ සිට දකුණට ස්වයිප් කරන්න. දිගටම කර ගෙන යාමට දැන් එය උත්සාහ කරන්න.</translation>
 <translation id="2624431853467395961">ඉගෙනුම් ප්‍රකාරය විවෘත කරන්න</translation>
 <translation id="2626530649491650971">ක්ලික් කළ හැකි</translation>
 <translation id="263637551280112393">Search+Shift+Space ඔබන්න</translation>
@@ -999,7 +999,7 @@ Chrome බ්‍රවුසර මෙනුව විවෘත කිරීම�
 <translation id="7505149250476994901">අකුරට පෙර "මහකුරු" කථා කරන්න</translation>
 <translation id="7533226154149229506">ළා රන් දණ්ඩ කහ</translation>
 <translation id="7543255924852002459">ලේබලය ඉවත ලන්න</translation>
-<translation id="7552432549459840808">ප්‍රයෝජනවත් Chrome කෙටි මං</translation>
+<translation id="4968346463330219220">ප්‍රයෝජනවත් Saulium කෙටි මං</translation>
 <translation id="7553679324939294712"><ph name="BEFORE_PHRASE" /> හට පෙර <ph name="INSERT_PHRASE" /> ඇතුළු කරන්න</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{ලොප් ලකුණ}} *{{ලොප් ලකුණු {$$COUNT}}}</translation>
 <translation id="7569983096843329377">කළු</translation>

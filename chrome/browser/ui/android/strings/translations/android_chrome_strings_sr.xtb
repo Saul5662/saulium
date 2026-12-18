@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Промоција обавештења са саветима је затворена</translation>
 <translation id="1036348656032585052">Искључи</translation>
 <translation id="1045899828449635435">Желите да обришете податке и за њих?</translation>
-<translation id="1049461303780085993">Испробајте Gemini у Chrome-у да бисте добијали одговоре, кључне закључке и друго</translation>
+<translation id="8119206694965469671">Испробајте Gemini у Saulium-у да бисте добијали одговоре, кључне закључке и друго</translation>
 <translation id="1049743911850919806">Без архивирања</translation>
 <translation id="1052842760770519282">Неким лозинкама не можете да приступите</translation>
 <translation id="1057623954802068161">Скролујте до врха странице</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Преглед је завршен!</translation>
 <translation id="1094555143448724771">Да бисте видели картице са других уређаја, синхронизујте картице и историју</translation>
 <translation id="1100066534610197918">Отвори у новој картици у групи</translation>
-<translation id="1103142993930332957">Желите ли да нам помогнете да побољшамо Chrome?</translation>
+<translation id="3428961195587153831">Желите ли да нам помогнете да побољшамо Saulium?</translation>
 <translation id="1105960400813249514">Снимање екрана</translation>
 <translation id="1108214977745280468">Прикажи увид у страницу</translation>
 <translation id="1108938384783527433">Синхронизација историје</translation>
-<translation id="1109663842695712985">Неки Chrome подаци још нису сачувани на Google налогу. Сачекајте неколико минута пре него што се одјавите. Ако се одјавите одмах, несачувани подаци биће избрисани.</translation>
+<translation id="6701273731449413440">Неки Saulium подаци још нису сачувани на Google налогу. Сачекајте неколико минута пре него што се одјавите. Ако се одјавите одмах, несачувани подаци биће избрисани.</translation>
 <translation id="1111673857033749125">Обележивачи сачувани на другим уређајима ће се приказати овде.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, картица у режиму слике у слици</translation>
 <translation id="1126696498560056882">Управљајте налозима на овом уређају</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Не нуди превод ових сајтова</translation>
 <translation id="1143193470214071120">Затворите прозор или управљајте прозорима</translation>
 <translation id="1143486892058798649">Сачувај линк као…</translation>
-<translation id="1149644372535087155">Чувајте лозинке у Chrome-у</translation>
+<translation id="936720583185190515">Чувајте лозинке у Saulium-у</translation>
 <translation id="1149725087019908252">Скенира се <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> ће се отворити у Chrome-у. Ако наставите, прихватате <ph name="BEGIN_LINK1" />Google услове коришћења услуге<ph name="END_LINK1" /> и <ph name="BEGIN_LINK2" />додатне услове коришћења услуге за Google Chrome и Chrome ОС<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> ће се отворити у Saulium-у. Ако наставите, прихватате <ph name="BEGIN_LINK1" />Google услове коришћења услуге<ph name="END_LINK1" /> и <ph name="BEGIN_LINK2" />додатне услове коришћења услуге за Saulium и Saulium ОС<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Нисте сачували ниједну лозинку у Google менаџеру лозинки.</translation>
 <translation id="115483310321669804">Користите лозинку <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini у Chrome-у</translation>
+<translation id="3521477654515924782">Gemini у Saulium-у</translation>
 <translation id="1161065531352634524">Синхронизујте картице и историју</translation>
 <translation id="1165109137568919258">Снимите слику или додајте слику из фото-галерије да бисте претраживали</translation>
 <translation id="1173894706177603556">Преименуј</translation>
-<translation id="1174479719160874822">Chrome ће захтевати мобилни сајт када је екран узак</translation>
-<translation id="1174759280027683968">Иди у Chrome</translation>
-<translation id="1175241315203286684">Администратор може даљински да уноси промене у профил и прегледач, да анализира информације о прегледачу помоћу извештавања и обавља друге неопходне задатке. Активностима на овом уређају може да се управља и ван Chrome-а.</translation>
+<translation id="917248996050131670">Saulium ће захтевати мобилни сајт када је екран узак</translation>
+<translation id="40232736700656918">Иди у Saulium</translation>
+<translation id="9184218862345754074">Администратор може даљински да уноси промене у профил и прегледач, да анализира информације о прегледачу помоћу извештавања и обавља друге неопходне задатке. Активностима на овом уређају може да се управља и ван Saulium-а.</translation>
 <translation id="1177863135347784049">Прилагођено</translation>
 <translation id="1181037720776840403">Уклони</translation>
 <translation id="1183189057400844278">Да бисте били сигурни да увек можете да користите лозинке на Google налогу, потврдите свој идентитет</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Групиши картице</translation>
 <translation id="1318262688555255786">Делите линк до веб-странице <ph name="PAGE_TITLE" />. Извор: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Историја навигације је отворена</translation>
-<translation id="1331212799747679585">Chrome не може да се ажурира. Још опција</translation>
-<translation id="1332501820983677155">Пречице за Google Chrome функције</translation>
+<translation id="6306517178789550515">Saulium не може да се ажурира. Још опција</translation>
+<translation id="3568855777792054177">Пречице за Saulium функције</translation>
 <translation id="1333491156693005331">Недавно проверено</translation>
 <translation id="1340839264183302272">Напусти групу</translation>
 <translation id="1342886103232377846">Да бисте проверили да ли има угрожених лозинки, идите у Google менаџер лозинки</translation>
-<translation id="1343830902827845050">Пријавите се у Chrome</translation>
+<translation id="529208785204159023">Пријавите се у Saulium</translation>
 <translation id="1344653310988386453">Уврстите линк до истакнутог текста</translation>
 <translation id="1355088659320425659">Историја и картице</translation>
 <translation id="1363028406613469049">Песма</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Да бисмо вам помогли да будете безбедни, дозволе су уклоњене са неких сајтова</translation>
 <translation id="1383876407941801731">Претражи</translation>
 <translation id="1384568202352682721">Сачувај као</translation>
-<translation id="1390418506739274310">Можете да видите историју из других апликација које отварају линкове у Chrome-у. Google налог може да има друге облике историје прегледања на <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Можете да видите историју из других апликација које отварају линкове у Saulium-у. Google налог може да има друге облике историје прегледања на <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Доња табела са увидима у цене је отворена преко целог екрана</translation>
 <translation id="1397811292916898096">Претражите помоћу: <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Можете да <ph name="BEGIN_LINK1" />управљате тиме који Chrome подаци се чувају<ph name="END_LINK1" /> на Google налогу.
+<translation id="3900865506475238880">Можете да <ph name="BEGIN_LINK1" />управљате тиме који Saulium подаци се чувају<ph name="END_LINK1" /> на Google налогу.
 
-Још подешавања која користе податке за побољшање доживљаја Chrome-а потражите у <ph name="BEGIN_LINK2" />Google услугама<ph name="END_LINK2" />.</translation>
+Још подешавања која користе податке за побољшање доживљаја Saulium-а потражите у <ph name="BEGIN_LINK2" />Google услугама<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Тамна тема</translation>
 <translation id="1407135791313364759">Отвори све</translation>
 <translation id="1409879593029778104">Преузимање датотеке <ph name="FILE_NAME" /> је спречено јер она већ постоји.</translation>
@@ -128,11 +128,11 @@
 <translation id="1455845192930279203">Ипак желите да преузмете фајл <ph name="FILE_NAME" /> (<ph name="FILE_SIZE" />) са домена <ph name="DOWNLOAD_DOMAIN" />?</translation>
 <translation id="1460751212339734034">Уштедите време, куцајте мање</translation>
 <translation id="146522654774760805">Лозинке и аутоматско попуњавање</translation>
-<translation id="1466383950273130737">Изаберите језик за Chrome</translation>
+<translation id="3834921421977260690">Изаберите језик за Saulium</translation>
 <translation id="1473344277210704336">Gemini и основне ствари на новој доњој траци с алаткама</translation>
 <translation id="1477626028522505441">Преузимање датотеке <ph name="FILE_NAME" /> није успело због проблема на серверу.</translation>
 <translation id="147982357559798527">Промењено</translation>
-<translation id="1480287803138246127">Део историје се можда неће приказивати овде. Да бисте видели комплетну историју Chrome-а, отворите целу историју Chrome-а.</translation>
+<translation id="5620855190243665221">Део историје се можда неће приказивати овде. Да бисте видели комплетну историју Saulium-а, отворите целу историју Saulium-а.</translation>
 <translation id="1483493594462132177">Пошаљи</translation>
 <translation id="1485343711570311792">Отворите у апликацији <ph name="NATIVE_APP_NAME" /> • С уређаја <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Назад на картицу</translation>
@@ -144,17 +144,17 @@
 <translation id="1515901671075971249">Пречице за навигацију помоћу тастера Tab</translation>
 <translation id="1516966594427080024">Отворите нови прозор у режиму без архивирања</translation>
 <translation id="152204906462707884">Брзо избришите историју прегледања и преузмите већу контролу над приватношћу</translation>
-<translation id="153446405401665083">Доступна је нова верзија Chrome-а</translation>
+<translation id="3264930940333532086">Доступна је нова верзија Saulium-а</translation>
 <translation id="1537160738459068682">Отвори елементе алатки за програмере</translation>
 <translation id="1540012742443808215">Трака за адресу је тренутно у врху</translation>
 <translation id="1543035591122163372">Пријавите се да бисте могли да приступате лозинкама и другом садржају са <ph name="DEVICE_TYPE" /></translation>
-<translation id="1544084554881119930">Начини плаћања и адресе неће бити шифровани. Историја прегледања из Chrome-а се неће синхронизовати.
-Само неко ко има приступну фразу може да чита шифроване податке. Приступна фраза се не шаље Google-у нити се чува на Google-у. Ако заборавите приступну фразу или желите да промените ово подешавање, <ph name="BEGIN_LINK" />обришите Chrome податке на налогу<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Начини плаћања и адресе неће бити шифровани. Историја прегледања из Saulium-а се неће синхронизовати.
+Само неко ко има приступну фразу може да чита шифроване податке. Приступна фраза се не шаље Google-у нити се чува на Google-у. Ако заборавите приступну фразу или желите да промените ово подешавање, <ph name="BEGIN_LINK" />обришите Saulium податке на налогу<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Да бисте управљали Google налогом, додирните дугме „Управљајте налогом“</translation>
 <translation id="1549000191223877751">Премести у други прозор</translation>
-<translation id="1553358976309200471">Ажурирај Chrome</translation>
+<translation id="8367308539558782651">Ажурирај Saulium</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> за термин: <ph name="SEARCH_TERMS" /></translation>
-<translation id="1554532453982918912">Помозите да Chrome постане бољи за људе који га користе попут вас</translation>
+<translation id="6136814146464881238">Помозите да Saulium постане бољи за људе који га користе попут вас</translation>
 <translation id="1557806604681757705">рачунара</translation>
 <translation id="1568636008098739136">Слушајте ову страницу. Да бисте изменили ову пречицу, додирните и задржите.</translation>
 <translation id="1571041387761170095">Нема слабих лозинки или лозинки које користите за више налога</translation>
@@ -167,7 +167,7 @@
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, картица за дељење</translation>
 <translation id="1601378265092360672">Подаци прегледања обухватају историју прегледања, колачиће и друге податке о сајтовима, кеширане слике и фајлове и отворене картице</translation>
 <translation id="160275202205869636">Када је укључено, користите и чувајте податке на Google налогу. Када је искључено, подаци се чувају само на овом уређају.</translation>
-<translation id="160403827062749147">Добро дошли у Google Chrome, најбезбеднији прегледач на свету</translation>
+<translation id="4304143205065004662">Добро дошли у Saulium, најбезбеднији прегледач на свету</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Уклони 1 изабрану ставку}one{Уклони # изабрану ставку}few{Уклони # изабране ставке}other{Уклони # изабраних ставки}}</translation>
 <translation id="1639239467298939599">Учитава се</translation>
 <translation id="1641113438599504367">Безбедно прегледање</translation>
@@ -184,16 +184,16 @@
 <translation id="1702907158640575240">Управљани прегледач</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, закачена картица без архивирања</translation>
 <translation id="1718835860248848330">Последњих сат времена</translation>
-<translation id="1726477445370128854">Можете да прегледате и претражујете брже када Chrome предучита странице за које сматра да ћете их можда посетити</translation>
+<translation id="1324979408765226679">Можете да прегледате и претражујете брже када Saulium предучита странице за које сматра да ћете их можда посетити</translation>
 <translation id="1728803206919861584">Желите да сачувате приступни кључ ван режима без архивирања?</translation>
 <translation id="1732514748744806741">Ако су вам лозинке угрожене, обавестићемо вас о томе</translation>
-<translation id="1737694586321018892">Набавите најјачу Chrome заштиту</translation>
+<translation id="6110345643148240019">Набавите најјачу Saulium заштиту</translation>
 <translation id="1749561566933687563">Синхронизујте обележиваче</translation>
 <translation id="1750238553597293878">Наставите да користите лозинке на Google налогу</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Вратите прозор <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Странице, 1 страница на листи}one{Странице, # страница на листи}few{Странице, # странице на листи}other{Странице, # страница на листи}}</translation>
-<translation id="1771929606532798550">Google-у се шаљу информације о вашем коришћењу Chrome-а, али нису повезане са вама\n\nАко Chrome откаже, детаљи о отказивању могу да обухватају неке личне податке\n\nАко синхронизујете историју са Google налогом, показатељи могу да садрже и информације о URL-овима које посећујете</translation>
+<translation id="2539559354489985902">Google-у се шаљу информације о вашем коришћењу Saulium-а, али нису повезане са вама\n\nАко Saulium откаже, детаљи о отказивању могу да обухватају неке личне податке\n\nАко синхронизујете историју са Google налогом, показатељи могу да садрже и информације о URL-овима које посећујете</translation>
 <translation id="1778457539567749232">Означи као непрочитано</translation>
 <translation id="1779766957982586368">Затварање прозора</translation>
 <translation id="1780023393214832643">Лозинке су сачуване на налогу <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@
 <translation id="1791662854739702043">Инсталирано</translation>
 <translation id="1792959175193046959">Промените подразумевану локацију за преузимање у било ком тренутку</translation>
 <translation id="1796666869097395659">Умањите картицу да бисте се касније вратили на њу</translation>
-<translation id="1799920918471566157">Савети за Chrome</translation>
+<translation id="8218175829896021979">Савети за Saulium</translation>
 <translation id="1803799720926799756">Величина фајла</translation>
 <translation id="1807246157184219062">Светлa</translation>
 <translation id="1807709131360304325">Отворите нови прозор</translation>
@@ -213,12 +213,12 @@
 <translation id="1824902652744048041">Додирните Избриши податке прегледања</translation>
 <translation id="1829244130665387512">Пронађи на страници</translation>
 <translation id="1832459821645506983">Да, омогући</translation>
-<translation id="1845958458910716240">Да бисте заштитили податке, дозволите да Chrome уклања дозволе са сајтова које дуже нисте посећивали</translation>
+<translation id="1923826226069171030">Да бисте заштитили податке, дозволите да Saulium уклања дозволе са сајтова које дуже нисте посећивали</translation>
 <translation id="1851551847729706116"><ph name="TAB_NAME" /> се дели на овој картици</translation>
 <translation id="1855268219431673036"><ph name="CURRENT_PAGE" />. страница од <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Безбедније лозинке, брже пријављивање</translation>
-<translation id="1871098866036088250">Отвори у прегледачу Chrome</translation>
-<translation id="1877026089748256423">Chrome је застарео</translation>
+<translation id="7796102400629703370">Отвори у прегледачу Saulium</translation>
+<translation id="3823646747582353721">Saulium је застарео</translation>
 <translation id="1877073879466606884">Профил на који сте пријављени је профил којим се управља. Администратор може даљински да уноси промене у подешавања профила, да анализира информације о прегледачу помоћу извештавања и обавља друге неопходне задатке.</translation>
 <translation id="1879904908408734349">Доња табела за пријављивање је затворена</translation>
 <translation id="1883903952484604915">Моје датотеке</translation>
@@ -231,7 +231,7 @@
 <translation id="1912367671208932516">Отвори мени са додацима</translation>
 <translation id="191726024256261717">Прегледајте дозволе</translation>
 <translation id="1917766536967060661">Одмах ћете изгубити приступ групи картица <ph name="GROUP_NAME" /> и <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) више неће моћи да комуницира са вама у Google услугама.</translation>
-<translation id="1919130412786645364">Дозволи пријављивање у Chrome</translation>
+<translation id="3392524557677446766">Дозволи пријављивање у Saulium</translation>
 <translation id="1922362554271624559">Предложени језици</translation>
 <translation id="1924255092154549435">Картица је проширена</translation>
 <translation id="1925021887439448749">Унесите прилагођену веб-адресу</translation>
@@ -241,10 +241,10 @@
 <translation id="1943398124995840148">Изглед отворених картица је сада ажуриран у XR-у</translation>
 <translation id="1944535645109964458">Није доступан ниједан приступни кôд</translation>
 <translation id="1957557050935255529">PDF се учитава…</translation>
-<translation id="1960290143419248813">Chrome ажурирања више нису подржана за ову верзију Android-а</translation>
+<translation id="534552750951051838">Saulium ажурирања више нису подржана за ову верзију Android-а</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, вишеструко изабрана картица са звуком</translation>
 <translation id="1963976881984600709">Стандардна заштита</translation>
-<translation id="1969037871259811890">Брисањем података прегледања не одјављујете се са Google налога. Да бисте то урадили, <ph name="BEGIN_LINK1" />одјавите се из Chrome-а<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Брисањем података прегледања не одјављујете се са Google налога. Да бисте то урадили, <ph name="BEGIN_LINK1" />одјавите се из Saulium-а<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Задржи</translation>
 <translation id="1973912524893600642">Задржи податке</translation>
 <translation id="1974060860693918893">Напредне опције</translation>
@@ -259,11 +259,11 @@
 <translation id="200114059308480249">Желите да уврстите околни текст у Google претраге?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, закачена картица без архивирања са искљученим звуком</translation>
 <translation id="2021896219286479412">Контроле сајта на целом екрану</translation>
-<translation id="2022369817198611683">Искористите најбоље од Gemini-ја директно са Chrome траке с алаткама. Дуго притисните да бисте прилагодили.</translation>
+<translation id="1404012651854088266">Искористите најбоље од Gemini-ја директно са Saulium траке с алаткама. Дуго притисните да бисте прилагодили.</translation>
 <translation id="2024195579772565064">Избришите претраживач</translation>
 <translation id="2029669011553795746">Опција за омогућавање обавештења о саветима је отворена до половине екрана</translation>
 <translation id="2038563949887743358">Укључи захтевање верзије сајта за рачунаре</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> такође има податке у Chrome-у</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> такође има податке у Saulium-у</translation>
 <translation id="2047378580182589770">Додирните и задржите да бисте искључили режим без архивирања</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Користите HTTPS кад год је то могуће и добијајте упозорење пре учитавања сајтова који га не подржавају. Не можете да промените ово подешавање јер је омогућена Напредна заштита.</translation>
@@ -286,11 +286,11 @@
 <translation id="2138283760993967204">Икона Управљајте</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, изабрана картица за снимање</translation>
 <translation id="2141396931810938595">На основу коришћења</translation>
-<translation id="2145315049852051678">Chrome редовно проверава да ли прегледач има најбезбеднија подешавања. Обавестићемо вас ако треба да прегледате нешто.</translation>
+<translation id="3004172059860029595">Saulium редовно проверава да ли прегледач има најбезбеднија подешавања. Обавестићемо вас ако треба да прегледате нешто.</translation>
 <translation id="2149968176347646218">Веза није безбедна</translation>
 <translation id="2149973817440762519">Измените обележивач</translation>
 <translation id="2158475082070321257">Копирај линк до истакнутог текста</translation>
-<translation id="2163089732491971196">Да бисте користили и чували Chrome податке на Google налогу, унесите приступну фразу</translation>
+<translation id="8950787998820185833">Да бисте користили и чували Saulium податке на Google налогу, унесите приступну фразу</translation>
 <translation id="2164015935042801524">Кликните овде десним тастером да бисте вертикално приказали картице</translation>
 <translation id="2166228530126694506">Верзија <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Описи слика су искључени</translation>
@@ -304,12 +304,12 @@
 <translation id="2190355936436201913">(празно)</translation>
 <translation id="219283042927675668">Картице у групи</translation>
 <translation id="2194856509914051091">Шта треба имати у виду</translation>
-<translation id="2195339740518523951">Набавите најјачу заштиту у Chrome-у</translation>
+<translation id="1897235140598212200">Набавите најјачу заштиту у Saulium-у</translation>
 <translation id="2196695604589508993">Отвори историју</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, закачена картица за дељење</translation>
 <translation id="22091350895006575">Додај корисничко име</translation>
 <translation id="2211043920024403606">Информације о профилу</translation>
-<translation id="221494669172414749">Ако отворите Chrome без закључавања профила, уклонићете сачуване лозинке и начине плаћања из аутомобила. Коришћењем закључавања профила штитите податке.</translation>
+<translation id="1434275112160210775">Ако отворите Saulium без закључавања профила, уклонићете сачуване лозинке и начине плаћања из аутомобила. Коришћењем закључавања профила штитите податке.</translation>
 <translation id="2220529011494928058">Пријави проблем</translation>
 <translation id="2226826835915474236">Неактивне пречице</translation>
 <translation id="2227179592712503583">Уклони предлог</translation>
@@ -344,10 +344,10 @@
 <translation id="2330243730505117832">Опција Изаберите уређај је затворена.</translation>
 <translation id="2332515770639153015">Побољшано безбедно прегледање је укључено</translation>
 <translation id="233375395665273385">Избриши и одјави ме</translation>
-<translation id="2334275697832662087">Chrome безбедност коју омогућава вештачка интелигенција штити вас од онлајн претњи, а истовремено вам пружа осећај безбедности док прегледате</translation>
+<translation id="5542586461621125664">Saulium безбедност коју омогућава вештачка интелигенција штити вас од онлајн претњи, а истовремено вам пружа осећај безбедности док прегледате</translation>
 <translation id="2335758110242123814">Отвори групу</translation>
 <translation id="2341410551640223969">Инсталирање апликације <ph name="WEBAPK_NAME" /> није успело.</translation>
-<translation id="2349710944427398404">Сви подаци које користи Chrome, укључујући налоге, обележиваче и сачувана подешавања</translation>
+<translation id="536705026755000902">Сви подаци које користи Saulium, укључујући налоге, обележиваче и сачувана подешавања</translation>
 <translation id="2354001756790975382">Остали обележивачи</translation>
 <translation id="235789365079050412">Google политика приватности</translation>
 <translation id="2359808026110333948">Настави</translation>
@@ -370,7 +370,7 @@
 <translation id="2415037988255164008">Желите да вратите прозоре?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Видеи, 1 видео на листи}one{Видеи, # видео на листи}few{Видеи, # видеа на листи}other{Видеи, # видеа на листи}}</translation>
 <translation id="2433507940547922241">Изглед</translation>
-<translation id="2449931042095204989">Када Google сајт или апликација затражи да приватно предучитава линкове на страници, Chrome шифрује и предучитава странице преко Google сервера без колачића. На тај начин се ваш идентитет крије од предучитаног сајта.</translation>
+<translation id="9088890809327633838">Када Google сајт или апликација затражи да приватно предучитава линкове на страници, Saulium шифрује и предучитава странице преко Google сервера без колачића. На тај начин се ваш идентитет крије од предучитаног сајта.</translation>
 <translation id="2450019289047528273">Начини плаћања и друге информације из Google новчаника</translation>
 <translation id="2450083983707403292">Да ли желите да поново почнете да преузимате датотеку <ph name="FILE_NAME" />?</translation>
 <translation id="2451607499823206582">Прати се</translation>
@@ -379,19 +379,19 @@
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, вишеструко изабрана картица са искљученим звуком</translation>
 <translation id="2468444275314013497">Прегледач делује у реду</translation>
 <translation id="2471632347767899461">Пробајте да претражите центар за помоћ</translation>
-<translation id="2472163211318554013">Пријавите се да бисте искористили Chrome на најбољи начин</translation>
+<translation id="4316384094331904010">Пријавите се да бисте искористили Saulium на најбољи начин</translation>
 <translation id="247737702124049222">Описи слика су укључени</translation>
 <translation id="2479148705183875116">Иди у Подешавања</translation>
 <translation id="2482878487686419369">Обавештења</translation>
 <translation id="2496180316473517155">Историја прегледања</translation>
-<translation id="250020030759455918">У Chrome-у ћете видети да ли сте пријављени, податке прегледања и податке о сајту за <ph name="SITE_NAME" /></translation>
+<translation id="9035329485042201547">У Saulium-у ћете видети да ли сте пријављени, податке прегледања и податке о сајту за <ph name="SITE_NAME" /></translation>
 <translation id="2501278716633472235">Назад</translation>
 <translation id="2510106555128151389"><ph name="WEBAPK_NAME" /> се инсталира...</translation>
 <translation id="2512234228327349533">Претражите опције куповине</translation>
 <translation id="2513403576141822879">Више подешавања у вези са приватношћу, безбедношћу и прикупљањем података потражите у одељку <ph name="BEGIN_LINK" />Синхронизација и Google услуге<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">Табела у пуној величини</translation>
 <translation id="2523184218357549926">URL-ови страница које посећујете се шаљу Google-у</translation>
-<translation id="2523492931736391680">Ваш рад је безбедан у Chrome-у</translation>
+<translation id="1954351283295960783">Ваш рад је безбедан у Saulium-у</translation>
 <translation id="2524132927880411790">Иди на гласовну претрагу апликације Google</translation>
 <translation id="2527209463677295330">Ако уврстите већи део текста странице, можете да добијете боље резултате</translation>
 <translation id="2527779675047087889">Сакриј садржај привремене меморије</translation>
@@ -411,9 +411,9 @@
 <translation id="257088987046510401">Теме</translation>
 <translation id="2571711316400087311">Понуди слање страница на другим језицима у Google преводилац</translation>
 <translation id="2571834852878229351">Направићу своју</translation>
-<translation id="2574249610672786438">Да бисте видели картице на било којем уређају на ком користите Chrome, пријавите се на свим уређајима</translation>
+<translation id="8548744870982686650">Да бисте видели картице на било којем уређају на ком користите Saulium, пријавите се на свим уређајима</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) ће одмах изгубити приступ групи картица <ph name="GROUP_NAME" /> и више неће моћи да комуницира са вама у Google услугама.</translation>
-<translation id="2581165646603367611">Овим ћете обрисати колачиће, кеш и друге податке сајтова које Chrome не сматра важним.</translation>
+<translation id="3867380593265735237">Овим ћете обрисати колачиће, кеш и друге податке сајтова које Saulium не сматра важним.</translation>
 <translation id="2587052924345400782">Доступна је новија верзија</translation>
 <translation id="2593272815202181319">Фиксне ширине</translation>
 <translation id="2604138917550693049">Тражите слику уз Google објектив</translation>
@@ -453,8 +453,8 @@
 <translation id="2779651927720337254">није успело</translation>
 <translation id="2781151931089541271">Још 1 сек</translation>
 <translation id="2789486458103222910">Потврди</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome је пронашао лозинку коју користите за више налога и коју можете да побољшате}one{Chrome је пронашао # лозинку коју користите за више налога и коју можете да побољшате}few{Chrome је пронашао # лозинке које користите за више налога и које можете да побољшате}other{Chrome је пронашао # лозинки које користите за више налога и које можете да побољшате}}</translation>
-<translation id="2794551654724114396">Укључите обавештења о корисним саветима који ће вам помоћи да искористите Chrome на најбољи начин</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium је пронашао лозинку коју користите за више налога и коју можете да побољшате}one{Saulium је пронашао # лозинку коју користите за више налога и коју можете да побољшате}few{Saulium је пронашао # лозинке које користите за више налога и које можете да побољшате}other{Saulium је пронашао # лозинки које користите за више налога и које можете да побољшате}}</translation>
+<translation id="5750172115350771481">Укључите обавештења о корисним саветима који ће вам помоћи да искористите Saulium на најбољи начин</translation>
 <translation id="2798977804328097977">Лако наставите на било ком уређају</translation>
 <translation id="2805210243313393104">Нека вам обележивачи и други садржај буду доступни на свим уређајима</translation>
 <translation id="2820047235535485532">Можете да одаберете које податке желите да чувате на Google налогу, <ph name="ACCOUNT_EMAIL" />.\nМожете и да прегледате ове ставке и управљате њима у обележивачима, на листи за читање или у менаџеру лозинки.</translation>
@@ -475,11 +475,11 @@
 <translation id="2871733351037274014">Предучитавајте странице</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> жели да одобрите овај веб-сајт:</translation>
 <translation id="2876556152483133018">Претрага сајта</translation>
-<translation id="2876628302275096482">Сазнајте више о томе <ph name="BEGIN_LINK" />како Chrome штити приватност података<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Сазнајте више о томе <ph name="BEGIN_LINK" />како Saulium штити приватност података<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Питајте Gemini о било чему на страници</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, вишеструко изабрана картица без архивирања која се дели</translation>
 <translation id="2885355868600171871">Пређите на траку за адресу</translation>
-<translation id="2888126860611144412">О Chrome прегледачу</translation>
+<translation id="4514658115898214366">О Saulium прегледачу</translation>
 <translation id="2891154217021530873">Заустави учитавање странице</translation>
 <translation id="2893168226686371498">Подразумевани прегледач</translation>
 <translation id="2894821468041866720">Не успорава приметно прегледач или уређај.</translation>
@@ -497,7 +497,7 @@
 <translation id="2932150158123903946">Меморијски простор за Google <ph name="APP_NAME" /></translation>
 <translation id="2932222164150889403">Тастатура се неће променити</translation>
 <translation id="2936830831577265247">Закључан режим без архивирања</translation>
-<translation id="2936980480904111527">Chrome обавештења олакшавају ствари</translation>
+<translation id="8850755240212194165">Saulium обавештења олакшавају ствари</translation>
 <translation id="2939908794993783865">Додатни неактивни сајтови</translation>
 <translation id="2940075786175545812">Опција за одобравање или neодобравање веб-сајта</translation>
 <translation id="2942036813789421260">Картица за преглед је затворена</translation>
@@ -514,7 +514,7 @@
 <translation id="2984978667043170458">Уврсти околни текст у Google претраге</translation>
 <translation id="2988638966064514052">Ојачајте лозинке</translation>
 <translation id="2989523299700148168">Недавно посећено</translation>
-<translation id="2991167882679440829">Лозинке и други Chrome подаци које сте сачували на Google налогу биће уклоњени са овог уређаја. Да бисте их поново користили у Chrome-у, поново се пријавите.</translation>
+<translation id="1109885757124788320">Лозинке и други Saulium подаци које сте сачували на Google налогу биће уклоњени са овог уређаја. Да бисте их поново користили у Saulium-у, поново се пријавите.</translation>
 <translation id="2992473221983447149">Описи слика</translation>
 <translation id="2996291259634659425">Направите приступну фразу</translation>
 <translation id="2996682533106928201">Додирните да бисте одбацили</translation>
@@ -529,16 +529,16 @@
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, изабрана картица за дељење</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Потражите помоћ<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Прати се цена</translation>
-<translation id="3037517125981011456">Приказује упите за пријављивање у Chrome</translation>
+<translation id="8467267280129702209">Приказује упите за пријављивање у Saulium</translation>
 <translation id="3044436568790455247">Опција Изаберите уређај отворен је у пуној висини.</translation>
 <translation id="3057938290530993634">Додирните и задржите да бисте закачили најпосећеније веб-сајтове ради лакшег приступа следећи пут</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> обележивач}one{<ph name="BOOKMARKS_COUNT_MANY" /> обележивач}few{<ph name="BOOKMARKS_COUNT_MANY" /> обележивача}other{<ph name="BOOKMARKS_COUNT_MANY" /> обележивача}}</translation>
-<translation id="3062802207422175757">Чланци о вашим интересовањима у Chrome-у</translation>
+<translation id="7273443357539971501">Чланци о вашим интересовањима у Saulium-у</translation>
 <translation id="3066107845790462226">Преузми кадар видеа</translation>
 <translation id="3066573403916685335">Помери надоле</translation>
 <translation id="3067505415088964188">Цена је ниска</translation>
 <translation id="3070005020161560471">Аутоматски преводи</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> ће се отворити у Chrome-у. Ако наставите, прихватате <ph name="BEGIN_LINK1" />Google услове коришћења услуге<ph name="END_LINK1" /> и <ph name="BEGIN_LINK2" />додатне услове коришћења услуге за Google Chrome и Chrome ОС<ph name="END_LINK2" />. Примењује се и <ph name="BEGIN_LINK3" />политика приватности<ph name="END_LINK3" />.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> ће се отворити у Saulium-у. Ако наставите, прихватате <ph name="BEGIN_LINK1" />Google услове коришћења услуге<ph name="END_LINK1" /> и <ph name="BEGIN_LINK2" />додатне услове коришћења услуге за Saulium и Saulium ОС<ph name="END_LINK2" />. Примењује се и <ph name="BEGIN_LINK3" />политика приватности<ph name="END_LINK3" />.</translation>
 <translation id="3075397426753215787">Изаберите уређај.</translation>
 <translation id="3080375898390966733">Претражи картицу уз Google објектив</translation>
 <translation id="3080525922482950719">Можете да сачувате странице да бисте их читали касније или офлајн</translation>
@@ -553,7 +553,7 @@
 <translation id="3132267803114336523">Да бисте затворили све прозоре без архивирања, додирните индикатор режима без архивирања</translation>
 <translation id="3134385238404760368">Нема недавних картица</translation>
 <translation id="3135655388926735587">Додирните Недавне картице</translation>
-<translation id="314939179385989105">Chrome почетна страница</translation>
+<translation id="6062199966429406995">Saulium почетна страница</translation>
 <translation id="3158667104057012316">Сортира се по ручном редоследу</translation>
 <translation id="3159335509547415276">Сазнајте више о блокираним налозима</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, отвара се на новој картици</translation>
@@ -575,7 +575,7 @@
 <translation id="3237087289225714896">Стандардно предучитавање:</translation>
 <translation id="3243650379537999343">Цртај</translation>
 <translation id="3244271242291266297">ММ</translation>
-<translation id="3245429137663807393">Ако делите и Chrome извештаје о коришћењу, ти извештаји обухватају URL-ове које посећујете</translation>
+<translation id="314783311130061389">Ако делите и Saulium извештаје о коришћењу, ти извештаји обухватају URL-ове које посећујете</translation>
 <translation id="3250563604907490871">Описи слика ће се наставити када се повежете на WiFi</translation>
 <translation id="3254409185687681395">Обележите ову страницу</translation>
 <translation id="3265093782546847662">Све странице са <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@
 <translation id="3384347053049321195">Дели слику</translation>
 <translation id="3385749568468586663">Gemini није доступан у режиму без архивирања</translation>
 <translation id="3387650086002190359">Преузимање датотеке <ph name="FILE_NAME" /> није успело због грешака система датотека.</translation>
-<translation id="3391311825344469964">Можете да управљате прозорима у Chrome менаџеру прозора</translation>
+<translation id="2487274515519639156">Можете да управљате прозорима у Saulium менаџеру прозора</translation>
 <translation id="3410151451624226773">Управљајте у Google менаџеру лозинки</translation>
 <translation id="3417835166382867856">Претражите картице</translation>
 <translation id="3430670036890315772">Ако искључите закључавање профила, уклонићете сачуване информације</translation>
@@ -616,18 +616,18 @@
 <translation id="3439276997620616816">Овде ћете пронаћи недавне картице</translation>
 <translation id="3443221991560634068">Поновно учитавање актуелне странице</translation>
 <translation id="3444179773590444986">Желите да делите повратне информације о тамној теми за сајтове?</translation>
-<translation id="3452832259067974318">Ради заштите приватности Chrome неће аутоматски уносити вашу лозинку у ово поље.</translation>
+<translation id="2041574068175645445">Ради заштите приватности Saulium неће аутоматски уносити вашу лозинку у ово поље.</translation>
 <translation id="3474624961160222204">Настави као <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Можете да одаберете претраживач</translation>
 <translation id="3479552764303398839">Не сада</translation>
 <translation id="3482805106082349287">Претражујте помоћу тастатуре, гласа, без архивирања или камером</translation>
-<translation id="3487903178221457900">Извезени фајл може да буде доступан другима, укључујући апликације. Када их извезете, лозинке се бришу из Chrome-а.</translation>
+<translation id="4062962454725217387">Извезени фајл може да буде доступан другима, укључујући апликације. Када их извезете, лозинке се бришу из Saulium-а.</translation>
 <translation id="3488199663160411179">име</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Сазнајте више<ph name="END_LINK" /> о предложеном садржају</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Сортирај по најстаријем</translation>
 <translation id="3507132249039706973">Стандардна заштита је укључена</translation>
-<translation id="3509330069915219067">Офлајн. Chrome не може да тражи ажурирања.</translation>
+<translation id="29776898140742171">Офлајн. Saulium не може да тражи ажурирања.</translation>
 <translation id="3513019849832307207">Придружи ме и отвори</translation>
 <translation id="3513704683820682405">Проширена реалност</translation>
 <translation id="3516053221628030540">Иди на Google Play</translation>
@@ -662,13 +662,13 @@
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{и још 1 сајт}one{и још # сајт}few{и још # сајта}other{и још # сајтова}}</translation>
 <translation id="3625870480639975468">Враћање зума на почетне вредности</translation>
 <translation id="3631987586758005671">Дели се са: <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome може да проверава лозинке када их сачувате</translation>
+<translation id="965704357790893607">Saulium може да проверава лозинке када их сачувате</translation>
 <translation id="3636940436873918441">Жељени језици</translation>
-<translation id="3637744895182738742">Ако сте заборавили приступну фразу или желите да промените ово подешавање, <ph name="BEGIN_LINK" />избришите Chrome податке на налогу<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Ако сте заборавили приступну фразу или желите да промените ово подешавање, <ph name="BEGIN_LINK" />избришите Saulium податке на налогу<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" />–<ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Изађи из имерзивне репродукције</translation>
-<translation id="3662595332590803433">Отварај прилагођене картице у Chrome-у</translation>
+<translation id="2747597515842648792">Отварај прилагођене картице у Saulium-у</translation>
 <translation id="3674208116086565128">Иди на почетну страницу апликације Google</translation>
 <translation id="368329460027487650">Одјављени сте. Отвара опције за пријављивање.</translation>
 <translation id="3684540848053703310">Доња табела са увидима у цене је затворена</translation>
@@ -684,7 +684,7 @@
 <translation id="3710501561113687889">Да бисте наставили, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> ће делити <ph name="FIELDS_STRING" /> са овим сајтом.</translation>
 <translation id="3710560693796335511">Сарадња</translation>
 <translation id="3714430408451673233">Доња табела картице до половине екрана.</translation>
-<translation id="3718765429352682176">Можете да видите историју из других апликација које отварају линкове у Chrome-у.</translation>
+<translation id="3573560966752445320">Можете да видите историју из других апликација које отварају линкове у Saulium-у.</translation>
 <translation id="3721119614952978349">Ви и Google</translation>
 <translation id="3727000368239390918">Пријавите се да бисте приступали картицама и другом садржају на свим уређајима</translation>
 <translation id="3731865955999508196">Стереоскопски</translation>
@@ -739,14 +739,14 @@
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">последње 4 недеље</translation>
 <translation id="393697183122708255">Није доступна нијед. омогућ. глас. прет.</translation>
-<translation id="3941718885865495207">Доња табела за омогућавање Chrome проналазака</translation>
+<translation id="981417190596659925">Доња табела за омогућавање Saulium проналазака</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, закачена картица у режиму слике у слици</translation>
 <translation id="3950820424414687140">Пријави ме</translation>
 <translation id="395377504920307820">Користи без налога</translation>
 <translation id="3955353672249727801">Странице су додате на листу за читање</translation>
 <translation id="3958283758104508528">Апликација <ph name="APP_NAME" /> је деинсталирана</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome ће учитати страницу када буде спремна}one{Chrome ће учитати странице када буду спремне}few{Chrome ће учитати странице када буду спремне}other{Chrome ће учитати странице када буду спремне}}</translation>
-<translation id="3969142555815019568">Chrome не може да вам проверава лозинке</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium ће учитати страницу када буде спремна}one{Saulium ће учитати странице када буду спремне}few{Saulium ће учитати странице када буду спремне}other{Saulium ће учитати странице када буду спремне}}</translation>
+<translation id="5566320338211875716">Saulium не може да вам проверава лозинке</translation>
 <translation id="3969863827134279083">Помери нагоре</translation>
 <translation id="397105322502079400">Израчунавање...</translation>
 <translation id="3976396876660209797">Уклоните и поново направите ову пречицу</translation>
@@ -756,7 +756,7 @@
 <translation id="3994236846568425219">Укључите тамну тему када је тамна тема укључена на уређају</translation>
 <translation id="399788104667917863">Закачите на траку с алаткама</translation>
 <translation id="4000212216660919741">Офлајн почетна страница</translation>
-<translation id="4000670338830950598">Прилагодите и контролишите Google Chrome помоћу истакнуте ставке</translation>
+<translation id="4729974017648501300">Прилагодите и контролишите Saulium помоћу истакнуте ставке</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 угрожена лозинка на Google налогу}one{# угрожена лозинка на Google налогу}few{# угрожене лозинке на Google налогу}other{# угрожених лозинки на Google налогу}}</translation>
 <translation id="4024768890073681126">Родитељ управља прегледачем</translation>
 <translation id="4027569221211770437">Фолдер <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@
 <translation id="4092709865241032354">Да бисте помогли Google менаџеру лозинки да чува информације о пријављивању, додајте корисничко име за овај сајт</translation>
 <translation id="4095146165863963773">Желите ли да избришете податке апликације?</translation>
 <translation id="4095483462103784441">Направи нову групу картица</translation>
-<translation id="4098552968111329864">Да би заштитила ваш рад у Chrome-у, организација ће моћи да прегледа одређене податке или управља њима ако сте пријављени у Chrome</translation>
+<translation id="6913500736815063403">Да би заштитила ваш рад у Saulium-у, организација ће моћи да прегледа одређене податке или управља њима ако сте пријављени у Saulium</translation>
 <translation id="4105527135143631701">Ажурирање Google менаџера лозинки је отворено</translation>
 <translation id="4107207375883769436">Организација ће можда морати да види податке прегледања на пословном профилу, као што су историја прегледања и лозинке, као и да управља њима</translation>
 <translation id="4112868928070921050">Сагласност за повезивање Google Workspace-а са услугама Претраге</translation>
@@ -791,28 +791,28 @@
 <translation id="4137746084635924146">Актуелни језик уређаја</translation>
 <translation id="414128724510021958">Верзије сајтова за рачунар које се подразумевано захтевају</translation>
 <translation id="4150837143272125910">Ажурирање је преузето</translation>
-<translation id="4150903149492129817">Прегледајте нови изглед Chrome-а, направљен ради практичности</translation>
+<translation id="4251497198079730810">Прегледајте нови изглед Saulium-а, направљен ради практичности</translation>
 <translation id="4162867837470729563">Листа опција за дељење је отворена на целом екрану.</translation>
 <translation id="4164642020717536140">Брзо и безбедно прегледање веба</translation>
 <translation id="4165077084524712774">Још алатки</translation>
 <translation id="4169156312706405526">Приложите фајлове са Диска</translation>
 <translation id="4170577491341606575">Преузимају се ствари\u2026</translation>
 <translation id="4172051516777682613">Увек прикажи</translation>
-<translation id="4176838562184310003">Chrome се није правилно искључио и може да проба да врати изгубљене прозоре и картице. Неки прозори могу да буду умањени при враћању.</translation>
+<translation id="7449842454840909643">Saulium се није правилно искључио и може да проба да врати изгубљене прозоре и картице. Неки прозори могу да буду умањени при враћању.</translation>
 <translation id="4177222230309051052">Преузмите све обележиваче</translation>
 <translation id="417865198503699526">Потражите подешавање</translation>
 <translation id="4180726336228139707">Само на овом уређају</translation>
 <translation id="4181841719683918333">Језици</translation>
 <translation id="4188221736490993796">Сортирај од Z до A</translation>
 <translation id="4188638484665452040">Gemini је откачен</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome је спречио овај сајт да шаље обавештења због непожељног или обмањујућег садржаја}one{Chrome је спречио ове сајтове да шаљу обавештења због непожељног или обмањујућег садржаја}few{Chrome је спречио ове сајтове да шаљу обавештења због непожељног или обмањујућег садржаја}other{Chrome је спречио ове сајтове да шаљу обавештења због непожељног или обмањујућег садржаја}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium је спречио овај сајт да шаље обавештења због непожељног или обмањујућег садржаја}one{Saulium је спречио ове сајтове да шаљу обавештења због непожељног или обмањујућег садржаја}few{Saulium је спречио ове сајтове да шаљу обавештења због непожељног или обмањујућег садржаја}other{Saulium је спречио ове сајтове да шаљу обавештења због непожељног или обмањујућег садржаја}}</translation>
 <translation id="4195643157523330669">Отвори на новој картици</translation>
 <translation id="4195814663415092787">Настави претходну сесију</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 картица на овом уређају}one{# картица на овом уређају}few{# картице на овом уређају}other{# картица на овом уређају}}</translation>
 <translation id="4198268995694216131">Додатни сајтови</translation>
 <translation id="4198423547019359126">Нема доступних локација за преузимања</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Користили сте на овом сајту</translation>
-<translation id="4214315110991671325">Ако дозволите колачиће, Chrome може да их користи за предучитавање.</translation>
+<translation id="4907783446290245936">Ако дозволите колачиће, Saulium може да их користи за предучитавање.</translation>
 <translation id="421517251707893998">Додирните Закачи ову пречицу</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" />–<ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Слушајте ову страницу</translation>
@@ -820,7 +820,7 @@
 <translation id="421881184879612737">Почетну страницу можете да прилагодите у <ph name="BEGIN_LINK" />подешавањима<ph name="END_LINK" />. Подразумевано се отвара страница нове картице ако није подешена ниједна друга.</translation>
 <translation id="4225895483398857530">Пречица за траку с алаткама</translation>
 <translation id="4242533952199664413">Отвори подешавања</translation>
-<translation id="424864128008805179">Желите ли да се одјавите из Chrome-а?</translation>
+<translation id="3890238469148065067">Желите ли да се одјавите из Saulium-а?</translation>
 <translation id="425582637250725228">Промене које сте унели можда неће бити сачуване.</translation>
 <translation id="4255841059940367080">Заштита у реалном времену коју омогућава вештачка интелигенција од опасних сајтова, преузимања и додатака која се заснива на подацима прегледања који се шаљу Google-у</translation>
 <translation id="4256782883801055595">Лиценце отвореног кода</translation>
@@ -828,11 +828,11 @@
 <translation id="4269820728363426813">Копирај адресу линка</translation>
 <translation id="4277529130885813215">Користи други уређај</translation>
 <translation id="427987768447457592">Нова група картица</translation>
-<translation id="4282440837784183472">Ваша организација, <ph name="MANAGED_DOMAIN" />, управља налогом на који се пријављујете и начином на који Chrome може да се користи. Администратор може да подеси или ограничи одређене функције.</translation>
+<translation id="2352593856356348556">Ваша организација, <ph name="MANAGED_DOMAIN" />, управља налогом на који се пријављујете и начином на који Saulium може да се користи. Администратор може да подеси или ограничи одређене функције.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, картица без архивирања у режиму слике у слици</translation>
 <translation id="4285498937028063278">Откачи</translation>
 <translation id="4285846616383034558">Колачићи, кеш и други подаци о сајтовима</translation>
-<translation id="429016203314124112">Претраживач који сте изабрали користиће се као подразумевани у Chrome-у</translation>
+<translation id="4755454138011010995">Претраживач који сте изабрали користиће се као подразумевани у Saulium-у</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Укључите откључавање екрана у Android подешавањима<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">телефона</translation>
 <translation id="4295640788982898778">Додаци су сачувани на Google налогу, али сви подаци који су сачувани само на овом уређају могу да се избришу.</translation>
@@ -846,18 +846,18 @@
 <translation id="4307992518367153382">Основна</translation>
 <translation id="4311652497846705514">Желите да отворите PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Могући непожељан садржај}one{Могући непожељан садржај (#)}few{Могући непожељан садржај (#)}other{Могући непожељан садржај (#)}}</translation>
-<translation id="4315292299997584267">Пријавите се на овај сајт и у Chrome да бисте могли да приступате лозинкама и другом садржају са <ph name="DEVICE_TYPE" /></translation>
+<translation id="1612375471326509333">Пријавите се на овај сајт и у Saulium да бисте могли да приступате лозинкама и другом садржају са <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Нема интернет везе</translation>
-<translation id="4326079409704643112">Да бисте користили и чували Chrome податке на Google налогу, потврдите свој идентитет</translation>
+<translation id="209501953825840496">Да бисте користили и чували Saulium податке на Google налогу, потврдите свој идентитет</translation>
 <translation id="4335835283689002019">Безбедно прегледање је искључено</translation>
-<translation id="4343250402091037179">Да бисте претраживали одређени сајт или део Chrome-а, унесите његову пречицу у траку за адресу и своју жељену тастерску пречицу.</translation>
+<translation id="949296631450212083">Да бисте претраживали одређени сајт или део Saulium-а, унесите његову пречицу у траку за адресу и своју жељену тастерску пречицу.</translation>
 <translation id="4351244548802238354">Затвори дијалог</translation>
 <translation id="4352287748243729941">Желите да користите лозинку за <ph name="PROVIDER" />?</translation>
 <translation id="4355272626458588338">Ако додате обележивач, можете да се вратите на страницу која вам је важна</translation>
 <translation id="4356503491090073318">Број картице*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Отвори Google објектив</translation>
-<translation id="435863252455918214">Управљајте додацима у главном Chrome менију</translation>
+<translation id="2516742182159387117">Управљајте додацима у главном Saulium менију</translation>
 <translation id="4359809482106103048">Кратак преглед безбедности</translation>
 <translation id="4374192654218566997">\n\nМожете и да уклоните ове податке са овог уређаја:</translation>
 <translation id="4378154925671717803">Телефон</translation>
@@ -891,13 +891,13 @@
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 обележивач}one{# обележивач}few{# обележивача}other{# обележивача}}</translation>
 <translation id="4464892890754749268">Избришите историју прегледања једним додиром</translation>
 <translation id="4478161224666880173">Можете да користите <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> налог на овом сајту. Да бисте наставили, пријавите се на <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">Инсталира се <ph name="MODULE" /> за Chrome…</translation>
-<translation id="4487967297491345095">Сви подаци Chrome апликација ће бити трајно избрисани. То обухвата све датотеке, подешавања, налоге, базе података итд.</translation>
+<translation id="2150157781291686719">Инсталира се <ph name="MODULE" /> за Saulium…</translation>
+<translation id="4046160347500436573">Сви подаци Saulium апликација ће бити трајно избрисани. То обухвата све датотеке, подешавања, налоге, базе података итд.</translation>
 <translation id="4494806687727322324">Администратор је укључио чување лозинки</translation>
 <translation id="4508528996305412043">Мени картице фида је отворен</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{Пре # дана}one{Пре # дана}few{Пре # дана}other{Пре # дана}}</translation>
 <translation id="451872707440238414">Претражите обележиваче</translation>
-<translation id="4521489764227272523">Изабрани подаци су уклоњени из Chrome-а и са синхронизованих уређаја.
+<translation id="6093538438581445583">Изабрани подаци су уклоњени из Saulium-а и са синхронизованих уређаја.
 
 Google налог можда има друге облике историје прегледања, попут претрага и активности у другим Google услугама на <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Управљајте додацима на траци с алаткама</translation>
@@ -916,7 +916,7 @@ Google налог можда има друге облике историје п�
 <translation id="4585751637295612750">Отворите нову картицу да бисте је додали у питање</translation>
 <translation id="4585793705637313973">Измени страницу</translation>
 <translation id="4587589328781138893">Сајтови</translation>
-<translation id="4587590257937792551">Chrome има нову доњу траку с алаткама, направљену ради практичности. Увек можете да се вратите на претходну у <ph name="BEGIN_LINK" />подешавањима<ph name="END_LINK" />.</translation>
+<translation id="69071458695016548">Saulium има нову доњу траку с алаткама, направљену ради практичности. Увек можете да се вратите на претходну у <ph name="BEGIN_LINK" />подешавањима<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">Поставите питање Google-у о овој слици</translation>
 <translation id="4594952190837476234">Ова офлајн страница је од <ph name="CREATION_TIME" /> и може да се разликује од онлајн верзије.</translation>
 <translation id="4595237294768457124">Отворите страницу нове картице</translation>
@@ -924,17 +924,17 @@ Google налог можда има друге облике историје п�
 <translation id="4595805675102978678">Грешка у вези са Google налогом</translation>
 <translation id="4599585406846903742">Приказ на једној страници</translation>
 <translation id="4601095002996233687">Детаљна скенирања сумњивих преузимања.</translation>
-<translation id="4604434672720336227">Затвори Chrome</translation>
-<translation id="4606559747793337066">Када сајт или апликација затражи да приватно предучитава линкове на страници, Chrome шифрује и предучитава странице преко Google сервера без колачића. На тај начин се ваш идентитет крије од предучитаног сајта.</translation>
+<translation id="2890167969024365327">Затвори Saulium</translation>
+<translation id="5650741794777883732">Када сајт или апликација затражи да приватно предучитава линкове на страници, Saulium шифрује и предучитава странице преко Google сервера без колачића. На тај начин се ваш идентитет крије од предучитаног сајта.</translation>
 <translation id="4619615317237390068">Картице са других уређаја</translation>
-<translation id="4624065194742029982">Chrome режим без архивирања</translation>
+<translation id="3211942040275754922">Saulium режим без архивирања</translation>
 <translation id="4628972300801601502">Стереоскопски у 360°</translation>
 <translation id="4634124774493850572">Користи лозинку</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 лозинка и друге ставке су сачувани само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}one{# лозинка и друге ставке су сачувани само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}few{# лозинке и друге ставке су сачувани само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}other{# лозинки и друге ставке су сачувани само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 угрожена лозинка}one{# угрожена лозинка}few{# угрожене лозинке}other{# угрожених лозинки}}</translation>
 <translation id="4641919525231168205">Идите на следећу страницу</translation>
 <translation id="4642472735733036929">Праћење цена је заустављено</translation>
-<translation id="4643661539340338954">Обавештења за Chrome проналаске су укључена</translation>
+<translation id="3877376342004272504">Обавештења за Saulium проналаске су укључена</translation>
 <translation id="4649493483932335039">Прикажи недавне картице</translation>
 <translation id="465657074423018424">Безбедно прегледање вас штити од обмањујућих веб-сајтова. Ако га искључите, будите посебно пажљиви током прегледања, поготово пре уноса лозинки.</translation>
 <translation id="4662373422909645029">Надимак не сме да садржи бројеве</translation>
@@ -943,7 +943,7 @@ Google налог можда има друге облике историје п�
 <translation id="4668347365065281350">Сви подаци које чувају сајтови, укључујући колачиће и друге локално сачуване податке</translation>
 <translation id="4673702426794876519">Прозор без архивирања</translation>
 <translation id="4675298276894277358">Овај сајт се више неће приказивати</translation>
-<translation id="4678082183394354975">Тамна тема за сајтове је укључена у Chrome-у</translation>
+<translation id="275687751149194565">Тамна тема за сајтове је укључена у Saulium-у</translation>
 <translation id="4685741273709472646">Изаберите са падајуће листе</translation>
 <translation id="468924408576231679">Копирајте линк до веб-странице <ph name="PAGE_TITLE" />. Извор: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Претраживачи</translation>
@@ -961,7 +961,7 @@ Google налог можда има друге облике историје п�
 <translation id="4738836084190194332">Последња синхронизација: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Филтрирај према апликацији</translation>
 <translation id="4741753828624614066">Добијаћете побољшане предлоге на траци за адресу</translation>
-<translation id="4742795653798179840">Избрисани Chrome подаци</translation>
+<translation id="6426444390338591679">Избрисани Saulium подаци</translation>
 <translation id="4742970037960872810">Уклони истицање</translation>
 <translation id="4749960740855309258">Отворите нову картицу</translation>
 <translation id="4753600213727157212">Пријављени сте као <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Грешка у вези са Google налогом. Отвара подешавања.</translation>
@@ -979,23 +979,23 @@ Google налог можда има друге облике историје п�
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> је подразумевани претраживач</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> жели да користи личне податке из дигиталног новчаника.</translation>
 <translation id="4787736314074622408">Желите да избришете <ph name="ITEM_TITLE" />?</translation>
-<translation id="4793679854893018356">Сазнајте како вас Chrome штити</translation>
+<translation id="4361997229083557274">Сазнајте како вас Saulium штити</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Име и презиме на картици</translation>
-<translation id="4807700370495020449">Пријавите се на овај сајт и у Chrome да би вам сачуване информације и други садржај били доступни на свим уређајима</translation>
+<translation id="17376709319856721">Пријавите се на овај сајт и у Saulium да би вам сачуване информације и други садржај били доступни на свим уређајима</translation>
 <translation id="480990236307250886">Отвори почетну страницу</translation>
 <translation id="4812684235631257312">Хост</translation>
 <translation id="4816492930507672669">Уклопи у страницу</translation>
 <translation id="4819558594335204796">Отвори почетну страницу</translation>
 <translation id="4822710610088666676">Група картица <ph name="TAB_GROUP_TITLE" /> је затворена и сачувана</translation>
-<translation id="4835385943915508971">Chrome нема приступ захтеваном ресурсу.</translation>
+<translation id="3243541125059256103">Saulium нема приступ захтеваном ресурсу.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Вратите групу картица са <ph name="TAB_COUNT_ONE" /> картицом, у боји <ph name="COLOR_NAME" />, као нову групу картица у позадини.}one{Вратите групу картица са <ph name="TAB_COUNT_MANY" /> картицом, у боји <ph name="COLOR_NAME" />, као нову групу картица у позадини.}few{Вратите групу картица са <ph name="TAB_COUNT_MANY" /> картице, у боји <ph name="COLOR_NAME" />, као нову групу картица у позадини.}other{Вратите групу картица са <ph name="TAB_COUNT_MANY" /> картица, у боји <ph name="COLOR_NAME" />, као нову групу картица у позадини.}}</translation>
 <translation id="48431900345921167">Неке услуге нису доступне за <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Користите налог <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="4850886885716139402">Приказ</translation>
 <translation id="4860895144060829044">Позовите</translation>
 <translation id="4864369630010738180">Пријављивање...</translation>
-<translation id="4866368707455379617">Инсталирање модула <ph name="MODULE" /> за Chrome није успело</translation>
+<translation id="349708750565215022">Инсталирање модула <ph name="MODULE" /> за Saulium није успело</translation>
 <translation id="4875775213178255010">Предлози за садржај</translation>
 <translation id="4876880121961092787">Сакриј траку са обележивачима</translation>
 <translation id="4877678010818027629">Отвори режим без архивирања</translation>
@@ -1004,7 +1004,7 @@ Google налог можда има друге облике историје п�
 <translation id="4880827082731008257">Претражи историју</translation>
 <translation id="4881695831933465202">Отвори</translation>
 <translation id="488187801263602086">Преименујте датотеку</translation>
-<translation id="4885273946141277891">Неподржан број Chrome инстанци.</translation>
+<translation id="2313511332211022876">Неподржан број Saulium инстанци.</translation>
 <translation id="4890973535105146893">Нема сачуваних лозинки на Google налогу</translation>
 <translation id="490375751687810070">Вертикално</translation>
 <translation id="4910889077668685004">Апликације за плаћање</translation>
@@ -1020,10 +1020,10 @@ Google налог можда има друге облике историје п�
 <translation id="4957722034734105353">Сазнајте више...</translation>
 <translation id="4959115606310463263">Доња табела за пријављивање је отворена до половине екрана</translation>
 <translation id="4961107849584082341">Преведите ову страницу на било који језик</translation>
-<translation id="4964614743143953889">Chrome вас упозорава на небезбедне сајтове и преузимања</translation>
+<translation id="6253723753958371716">Saulium вас упозорава на небезбедне сајтове и преузимања</translation>
 <translation id="496607651705915226">Да бисте сачували и користили нове лозинке на Google налогу, ажурирајте Google Play услуге</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" />–<ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Пробајте да потражите нешто друго или отворите целу историју Chrome-а да бисте видели још резултата.</translation>
+<translation id="4205643224908410676">Пробајте да потражите нешто друго или отворите целу историју Saulium-а да бисте видели још резултата.</translation>
 <translation id="497421865427891073">Кретање унапред</translation>
 <translation id="497983151715419057">Прегледајте неактивне картице и групе овде</translation>
 <translation id="498624032394115435">Свако са линком може да мења све картице.</translation>
@@ -1052,7 +1052,7 @@ Google налог можда има друге облике историје п�
 <translation id="5065494736868031814">На траци с алаткама</translation>
 <translation id="5075939510584558547">Сачувајте без шифровања</translation>
 <translation id="5078638979202084724">Обележавање свих картица</translation>
-<translation id="5085038751173179818">Пријавите се на овај сајт и у Chrome да би вам обележивачи и други садржај били доступни на свим уређајима</translation>
+<translation id="1982307680854019627">Пријавите се на овај сајт и у Saulium да би вам обележивачи и други садржај били доступни на свим уређајима</translation>
 <translation id="509429900233858213">Дошло је до грешке.</translation>
 <translation id="5096775069898886423">За сајтове који не подржавају безбедне везе, добијајте упозорење пре него што посетите сајт</translation>
 <translation id="510275257476243843">Још 1 сат</translation>
@@ -1060,7 +1060,7 @@ Google налог можда има друге облике историје п�
 <translation id="5111326646107464148">Отвори групу у новом прозору</translation>
 <translation id="5114895953710637392">Табела са филтерима апликација је затворена.</translation>
 <translation id="5115811374190515607">у <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Можете да користите Chrome сваки пут када додирнете линкове у порукама, документима и другим апликацијама</translation>
+<translation id="3179544851539351400">Можете да користите Saulium сваки пут када додирнете линкове у порукама, документима и другим апликацијама</translation>
 <translation id="5118713593561876160">Интересовања</translation>
 <translation id="5122378528687922675">Ако ти треба помоћ, питај родитеља (<ph name="PARENT_NAME_1" /> или <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Картица без архивирања</translation>
@@ -1084,11 +1084,11 @@ Google налог можда има друге облике историје п�
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Преузима се фајл…}one{Преузима се # фајл…}few{Преузимају се # фајла…}other{Преузима се # фајлова…}}</translation>
 <translation id="5210286577605176222">Прелазак на претходну картицу</translation>
 <translation id="5210365745912300556">Затвори картицу</translation>
-<translation id="5212800876504289412">Рестартујте Chrome да бисте довршили ову промену. Картице се аутоматски поново отварају када рестартујете.</translation>
+<translation id="3807544684747294785">Рестартујте Saulium да бисте довршили ову промену. Картице се аутоматски поново отварају када рестартујете.</translation>
 <translation id="5213114823401215820">Поново отвори затворену групу</translation>
 <translation id="5215957675041756913">Контролишите податке и налог</translation>
 <translation id="5218324087477576825">Број картице, обавезно</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> и друге <ph name="SEPARATOR" /> Chrome је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> и друге <ph name="SEPARATOR" /> Saulium је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
 <translation id="5222676887888702881">Одјави ме</translation>
 <translation id="5226378907213531272">Откључаћете екран сваки пут када користите аутомобил</translation>
 <translation id="5227554086496586518">Додирните да бисте видели резултате претраге</translation>
@@ -1110,7 +1110,7 @@ Google налог можда има друге облике историје п�
 <translation id="5313967007315987356">Додајте сајт</translation>
 <translation id="5316947901395241499">Администратор је искључио чување лозинки</translation>
 <translation id="5317780077021120954">Сачувај</translation>
-<translation id="5319359161174645648">Google препоручује Chrome</translation>
+<translation id="1436825286684566886">Google препоручује Saulium</translation>
 <translation id="5323501626199324454">Управљајте на Google налогу</translation>
 <translation id="5326246328175179736">Не можете да се пријавите помоћу овог налога</translation>
 <translation id="5327248766486351172">Назив</translation>
@@ -1123,7 +1123,7 @@ Google налог можда има друге облике историје п�
 <translation id="5375374982898812658">Одмах ћете изгубити приступ групи картица <ph name="GROUP_NAME" /> и она ће бити избрисана са свих уређаја</translation>
 <translation id="537865165090710757">Сачувај и дели</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> жели да користи личне податке из дигиталног новчаника. Наставите само уколико сматрате да је овај сајт поуздан. Опасни сајтови могу да вас преваре да откријете ствари попут пуног имена и презимена или броја личне карте.</translation>
-<translation id="5395376160638294582">Уверите се да увек можете да користите Chrome податке на Google налогу</translation>
+<translation id="6761378009942668422">Уверите се да увек можете да користите Saulium податке на Google налогу</translation>
 <translation id="5397794290049113714">Ви</translation>
 <translation id="539881862970320163">Предложена је јака лозинка. Тастатура је сакривена.</translation>
 <translation id="5404274604891474619">Измена PDF-а није успела</translation>
@@ -1137,9 +1137,9 @@ Google налог можда има друге облике историје п�
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, вишеструко изабрана картица без архивирања у режиму слике у слици</translation>
 <translation id="5436928407363358055">Да бисте лако наставили тамо где сте стали, синхронизујте историју и картице</translation>
 <translation id="5438292632479953702">Преузми поново</translation>
-<translation id="5439191312780166229">Упозорава вас на опасне сајтове, чак и на оне за које Google раније није знао, анализирајући више података са сајтова него стандардна заштита. Можете да изаберете да прескочите упозорења Chrome-а.</translation>
+<translation id="7355498588363390639">Упозорава вас на опасне сајтове, чак и на оне за које Google раније није знао, анализирајући више података са сајтова него стандардна заштита. Можете да изаберете да прескочите упозорења Saulium-а.</translation>
 <translation id="5441466871879044658">Преводите на овај језик</translation>
-<translation id="544285856361623600">Пријавите се на овај сајт и у Chrome да бисте преузели обележиваче и друго са <ph name="DEVICE_TYPE" /></translation>
+<translation id="6767072958664310335">Пријавите се на овај сајт и у Saulium да бисте преузели обележиваче и друго са <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Назад на сајт</translation>
 <translation id="544776284582297024">Да бисте отварали картице и истовремено посећивали различите странице, додирните дугме Отвори картице</translation>
 <translation id="5456381639095306749">Преузми страницу</translation>
@@ -1148,7 +1148,7 @@ Google налог можда има друге облике историје п�
 <translation id="5471273988133666918">Премештање картице <ph name="TAB_TITLE" /> није успело</translation>
 <translation id="5478718673237429220">Потребан је приступ уређају за људски интерфејс</translation>
 <translation id="548278423535722844">Отворите у апликацији за мапе</translation>
-<translation id="5489222148748465285">Желите да Chrome настави да тражи?</translation>
+<translation id="5219629603272169162">Желите да Saulium настави да тражи?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, вишеструко изабрана картица у режиму слике у слици</translation>
 <translation id="5494920125229734069">Избор свих ставки</translation>
 <translation id="549660026907543296">Придружите се као <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ Google налог можда има друге облике историје п�
 <translation id="5532536403031755365">Додајте још један ниво заштите од онлајн претњи помоћу побољшане заштите</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Отвори обележивач}one{Отвори све (#)}few{Отвори све (#)}other{Отвори све (#)}}</translation>
 <translation id="5548606607480005320">Безбедносна провера</translation>
-<translation id="5554520618550346933">Када користите лозинку, Chrome вас упозорава ако је она објављена онлајн. Док то ради, ваше лозинке и корисничка имена су шифровани, па нико не може да их прочита, укључујући Google.</translation>
+<translation id="1340977002088041519">Када користите лозинку, Saulium вас упозорава ако је она објављена онлајн. Док то ради, ваше лозинке и корисничка имена су шифровани, па нико не може да их прочита, укључујући Google.</translation>
 <translation id="5555525474779371165">Одаберите заштиту помоћу Безбедног прегледања</translation>
 <translation id="5556459405103347317">Учитај поново</translation>
 <translation id="555671485580955310">Синхронизуј историју и картице</translation>
@@ -1171,7 +1171,7 @@ Google налог можда има друге облике историје п�
 <translation id="558563010977877295">Отвори одређену страницу или скуп страница</translation>
 <translation id="5596627076506792578">Још опција</translation>
 <translation id="5599455543593328020">Режим без архивирања</translation>
-<translation id="5601180634394228718">Још подешавања која користе податке за побољшање доживљаја Chrome-а потражите у <ph name="BEGIN_LINK" />Google услугама<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Још подешавања која користе податке за побољшање доживљаја Saulium-а потражите у <ph name="BEGIN_LINK" />Google услугама<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Приступајте картицама и другом садржају на свим уређајима</translation>
 <translation id="5611398002774823980">Сачувај на налогу</translation>
 <translation id="5614625640221885312">Пријавите се да бисте приступали обележивачима, лозинкама и другом садржају на свим уређајима</translation>
@@ -1189,11 +1189,11 @@ Google налог можда има друге облике историје п�
 <translation id="5657871969392618475">Информације су заштићене закључавањем профила</translation>
 <translation id="5659593005791499971">Имејл</translation>
 <translation id="5665379678064389456">Направите догађај у апликацији <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome не може да тражи ажурирања</translation>
+<translation id="7349259176397904050">Saulium не може да тражи ажурирања</translation>
 <translation id="5683916195767086779">Група картица</translation>
 <translation id="5686790454216892815">Име датотеке је предугачко</translation>
 <translation id="569536719314091526">Преведите ову страницу на било који језик помоћу дугмета Још опција</translation>
-<translation id="5696597120588531049">Chrome може да вас штити од упада у податке, небезбедних веб-сајтова и друго</translation>
+<translation id="176371591093887223">Saulium може да вас штити од упада у податке, небезбедних веб-сајтова и друго</translation>
 <translation id="5698878456427040674">Проверите да ли је изабрани налог подржан.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> жели да се повеже са серијским портом</translation>
 <translation id="5715150588940290235">Желите да избришете сачуване безбедносне кодове?</translation>
@@ -1203,7 +1203,7 @@ Google налог можда има друге облике историје п�
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, закачена картица без архивирања са звуком</translation>
 <translation id="5744751019568455640">Ево гласова које можете да изаберете за читање веб-страница. Ако вам се свиђа овај глас и желите да наставим да га користим, само додирните назив гласа.</translation>
 <translation id="574845902699630049">Дели као <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome-у је потребан приступ меморијском простору да би преузимао датотеке.</translation>
+<translation id="5516762972322060389">Saulium-у је потребан приступ меморијском простору да би преузимао датотеке.</translation>
 <translation id="5749237766298580851">Искључено <ph name="SEPARATOR" /> Не препоручује се</translation>
 <translation id="5752232708629533680">Делите само GIF</translation>
 <translation id="5753570386948603678">Избриши из историје</translation>
@@ -1220,14 +1220,14 @@ Google налог можда има друге облике историје п�
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, вишеструко изабрана закачена картица са искљученим звуком</translation>
 <translation id="5814872768903482128">Стереоскопски у 180°</translation>
 <translation id="5823093032261493462">Ипак желите да преузмете фајл <ph name="FILE_NAME" /> са домена <ph name="DOWNLOAD_DOMAIN" />?</translation>
-<translation id="5825135637446025843">Када се Chrome поново покрене, информације сачуване од новог добављача ће се користити за аутоматско попуњавање лозинки, приступних кључева, адреса, начина плаћања и других информација.</translation>
-<translation id="5828921839638612740">Можете да избришете податке у Chrome подешавањима</translation>
+<translation id="2684861219082630720">Када се Saulium поново покрене, информације сачуване од новог добављача ће се користити за аутоматско попуњавање лозинки, приступних кључева, адреса, начина плаћања и других информација.</translation>
+<translation id="5974905441311757368">Можете да избришете податке у Saulium подешавањима</translation>
 <translation id="5829586821381540080">Сачувано у фолдеру <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Непознато</translation>
 <translation id="5833984609253377421">Дели линк</translation>
-<translation id="5839058148541733625">Chrome диносаурус</translation>
+<translation id="2805507839079413779">Saulium диносаурус</translation>
 <translation id="5841444063256914865">Желите ли ипак да преузмете фајл <ph name="FILE_NAME" />?</translation>
-<translation id="5847265694842662173">Chrome је спречио злонамерне и некоришћене сајтове да шаљу обавештења</translation>
+<translation id="109990952539708498">Saulium је спречио злонамерне и некоришћене сајтове да шаљу обавештења</translation>
 <translation id="5848257610304005265">Желите да отворите PDF помоћу апликације <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Желите да зауставите дељење?</translation>
 <translation id="5853623416121554550">паузирано</translation>
@@ -1243,7 +1243,7 @@ Google налог можда има друге облике историје п�
 <translation id="5869522115854928033">Сачуване лозинке</translation>
 <translation id="5870416898561279542">Дуплe картицe и групe или оне које се не користе <ph name="DAYS_INACTIVE" /> дана премештају се овде<ph name="AUTODELETE_SECTION" />. То можете да промените у било ком тренутку у одељку <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Пријавите се да бисте приступали подацима на свим уређајима и персонализовали доживљај.</translation>
-<translation id="5885378508678660271">Обавештења <ph name="SEPARATOR" /> Chrome је уклонио ове дозволе јер је овај сајт опасан</translation>
+<translation id="4860452818227679909">Обавештења <ph name="SEPARATOR" /> Saulium је уклонио ове дозволе јер је овај сајт опасан</translation>
 <translation id="5895138241574237353">Покрени поново</translation>
 <translation id="5896944002928653773">Затворена је доња табела са одрицањем одговорности за сигнале предузећа</translation>
 <translation id="5899667542927581604">Ниједна табела са приступним кључевима није затворена</translation>
@@ -1253,23 +1253,23 @@ Google налог можда има друге облике историје п�
 <translation id="5942872142862698679">Користите Google за претрагу</translation>
 <translation id="5945035219773565305">Актуелна препорука: <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Приказује се активна страница</translation>
-<translation id="5956665950594638604">Отварање Chrome центра за помоћ на новој картици</translation>
+<translation id="6363329343073423079">Отварање Saulium центра за помоћ на новој картици</translation>
 <translation id="59577092665511740">Изаберите налог.</translation>
 <translation id="5958275228015807058">Пронађите датотеке и странице у Преузимањима</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome је спречио сајт који дуго нисте посетили да вам шаље обавештења}one{Chrome је спречио сајтове које дуго нисте посетили да вам шаљу обавештења}few{Chrome је спречио сајтове које дуго нисте посетили да вам шаљу обавештења}other{Chrome је спречио сајтове које дуго нисте посетили да вам шаљу обавештења}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium је спречио сајт који дуго нисте посетили да вам шаље обавештења}one{Saulium је спречио сајтове које дуго нисте посетили да вам шаљу обавештења}few{Saulium је спречио сајтове које дуго нисте посетили да вам шаљу обавештења}other{Saulium је спречио сајтове које дуго нисте посетили да вам шаљу обавештења}}</translation>
 <translation id="5964869237734432770">Заустави описе слика</translation>
 <translation id="5972844218283131174">Опозови све</translation>
 <translation id="5975083100439434680">Умањивање</translation>
 <translation id="5977976211062815271">На овом уређају</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 страница на листи за читање}one{# страница на листи за читање}few{# странице на листи за читање}other{# страница на листи за читање}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
 <translation id="5995726099713306770">Желите да преузмете страницу поново?</translation>
 <translation id="6000066717592683814">Задржи Google</translation>
 <translation id="6000860861660592745">Избор је сачуван</translation>
 <translation id="6002122790816966947">Уређаји</translation>
 <translation id="6011308810877101166">Побољшајте предлоге за претрагу</translation>
 <translation id="6013305291643746595">Сортира се према најстаријем</translation>
-<translation id="6022659036123304283">Прилагодите Chrome себи</translation>
+<translation id="8623392974973589389">Прилагодите Saulium себи</translation>
 <translation id="6023820583797130428">Отворите мени да бисте се вратили</translation>
 <translation id="6026538407078977628">Проширите на приказ преко целог екрана</translation>
 <translation id="6027619584715411062">Пријавите се да бисте приступали обележивачима, лозинкама и другом садржају на свим уређајима.</translation>
@@ -1292,7 +1292,7 @@ Google налог можда има друге облике историје п�
 <translation id="6095578583683628124">Ако вам је Google и подразумевани претраживач, видећете боље, контекстуално релевантне предлоге</translation>
 <translation id="6104768972315313991">Генерисани QR кôд</translation>
 <translation id="610630277578876674">Брзо отварајте линкове у порукама и друго</translation>
-<translation id="6110067234345111822">На основу закона у вашем региону, треба да одаберете претраживач за Chrome</translation>
+<translation id="5120953065330740049">На основу закона у вашем региону, треба да одаберете претраживач за Saulium</translation>
 <translation id="6112702117600201073">Освежавање странице</translation>
 <translation id="612221930823678863">URL са упитом <ph name="QUERY" /> уместо упита</translation>
 <translation id="6122831415929794347">Желите да искључите Безбедносно прегледање?</translation>
@@ -1301,7 +1301,7 @@ Google налог можда има друге облике историје п�
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Још детаља<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Отворите групу картица <ph name="TITLE_OF_GROUP" />, боје <ph name="COLOR_NAME" />, са сајтовима <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Умањите картицу</translation>
-<translation id="6132075343662013154">Chrome ће вам понудити да сачува лозинку</translation>
+<translation id="1626843333316568416">Saulium ће вам понудити да сачува лозинку</translation>
 <translation id="6134168885321518274">Отворите траку за тражење</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> картица}one{<ph name="TAB_COUNT_MANY" /> картица}few{<ph name="TAB_COUNT_MANY" /> картице}other{<ph name="TAB_COUNT_MANY" /> картица}}</translation>
 <translation id="6137022273846704445">Језик апликације <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ Google налог можда има друге облике историје п�
 <translation id="6142183503755612900">Увек можете да промените подразумевану вредност у подешавањима</translation>
 <translation id="6146563240635539929">Видеи</translation>
 <translation id="6150320133806434356">Обележивач је сачуван</translation>
-<translation id="6150706324143004339">Да бисте користили и чували Chrome податке на Google налогу, ажурирајте Chrome</translation>
+<translation id="4855788823772468170">Да бисте користили и чували Saulium податке на Google налогу, ажурирајте Saulium</translation>
 <translation id="6154478581116148741">Укључите откључавање екрана у Подешавањима да бисте извезли лозинке са уређаја</translation>
 <translation id="6156323911414505561">Прикажи траку са обележивачима</translation>
-<translation id="6162892189396105610">Предучитава странице за које Chrome сматра да ћете их вероватно посетити.</translation>
+<translation id="2516156040517901929">Предучитава странице за које Saulium сматра да ћете их вероватно посетити.</translation>
 <translation id="6165508094623778733">Сазнајте више</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, картица без архивирања са искљученим звуком</translation>
 <translation id="6186394685773237175">Није пронађена ниједна угрожена лозинка</translation>
@@ -1322,7 +1322,7 @@ Google налог можда има друге облике историје п�
 <translation id="6193448654517602979">Изаберите картице</translation>
 <translation id="6196315980958524839">Лозинке се чувају у Google менаџеру лозинки на овом уређају</translation>
 <translation id="6200780647297916498">Положај картице</translation>
-<translation id="6204781143409202534">Chrome је открио могући непожељан садржај са домена <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">Saulium је открио могући непожељан садржај са домена <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">Преглед ове странице</translation>
 <translation id="6212567362666004597">Додај картицу у групу</translation>
 <translation id="6225572914528673855">Трака за адресу</translation>
@@ -1336,14 +1336,14 @@ Google налог можда има друге облике историје п�
 <translation id="6248988683584659830">Подешавања претраге</translation>
 <translation id="6250046936554288508">Пречица за AI режим</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, вишеструко изабрана закачена картица без архивирања</translation>
-<translation id="6251449557817521191">Овде прегледајте историју Chrome-а</translation>
+<translation id="8561764020486381260">Овде прегледајте историју Saulium-а</translation>
 <translation id="6254139308321626268">Прегледате PDF фајл</translation>
-<translation id="6255809143828972562">Помоћу Chrome алатки можете безбедно да прегледате и задржите контролу</translation>
+<translation id="3537905220858273287">Помоћу Saulium алатки можете безбедно да прегледате и задржите контролу</translation>
 <translation id="6259107733340311168">Доња табела са одрицањем одговорности за сигнале предузећа отворена је на целом екрану</translation>
 <translation id="6260260490042862943">Контроле сајта</translation>
 <translation id="6264376385120300461">Ипак преузми</translation>
 <translation id="6264485186158353794">Назад на безбедно</translation>
-<translation id="6267106249090587268">Обавештења <ph name="SEPARATOR" /> Chrome је уклонио ове дозволе због непожељног или обмањујућег садржаја</translation>
+<translation id="930818947792799180">Обавештења <ph name="SEPARATOR" /> Saulium је уклонио ове дозволе због непожељног или обмањујућег садржаја</translation>
 <translation id="6276708887952587684">Прегледајте извор странице</translation>
 <translation id="62768169905160414">Копирај кадар видеа</translation>
 <translation id="6277522088822131679">Дошло је до проблема при штампању странице. Пробајте поново.</translation>
@@ -1358,8 +1358,8 @@ Google налог можда има друге облике историје п�
 <translation id="6312687380483398334">Веб-апликације (тихе)</translation>
 <translation id="6315386555979018699">Избриши и настави</translation>
 <translation id="6316139424528454185">Неподржана верзија Android-а</translation>
-<translation id="631839948975905034">Закључајте прозоре без архивирања после затварања Chrome-а</translation>
-<translation id="6321592572353357376">Додатак <ph name="EXTENSION_NAME" /> жели да се пријавите у Chrome</translation>
+<translation id="973708912797555210">Закључајте прозоре без архивирања после затварања Saulium-а</translation>
+<translation id="1179270135493444370">Додатак <ph name="EXTENSION_NAME" /> жели да се пријавите у Saulium</translation>
 <translation id="6324916366299863871">Измени пречицу</translation>
 <translation id="632496644859442877">Изабери формат видеа</translation>
 <translation id="6324977638108296054">Прављење линка до истакнутог текста није успело</translation>
@@ -1378,14 +1378,14 @@ Google налог можда има друге облике историје п�
 <translation id="6350745006329795504">Управљајте уређајима</translation>
 <translation id="6356893102071098867">Проверите да ли сте изабрали одговарајући налог</translation>
 <translation id="6364438453358674297">Желите ли да уклоните предлог из историје?</translation>
-<translation id="6380100320871303656">Чешће предучитава странице за које Chrome сматра да ћете их вероватно посетити. Ово подешавање може да доведе до повећане потрошње података.</translation>
+<translation id="7452374221124093694">Чешће предучитава странице за које Saulium сматра да ћете их вероватно посетити. Ово подешавање може да доведе до повећане потрошње података.</translation>
 <translation id="6382848304055775421">Извози се</translation>
 <translation id="6388152137132427505">Увек делите мудро. Линкови истичу за 48 сати.</translation>
 <translation id="6389513857577090038">Желите да дозволите додатак <ph name="EXTENSION_NAME" />?</translation>
 <translation id="6394791151443660613">Претражите: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Поново сте онлајн</translation>
 <translation id="6399363707848566877">Сада можете лако да додајете картице у групе овде</translation>
-<translation id="6401458660421980302">Да бисте послали ову картицу на други уређај, пријавите се у Chrome на том уређају</translation>
+<translation id="1539497514056598544">Да бисте послали ову картицу на други уређај, пријавите се у Saulium на том уређају</translation>
 <translation id="6404511346730675251">Измена обележивача</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, изабрана закачена картица без архивирања за дељење</translation>
 <translation id="6410883413783534063">Отворите картице да бисте истовремено посетили различите странице</translation>
@@ -1405,25 +1405,25 @@ Google налог можда има друге облике историје п�
 <translation id="6452534462676960500">Нова активност</translation>
 <translation id="6459045781120991510">Анкете</translation>
 <translation id="6461962085415701688">Не можете да отворите датотеку</translation>
-<translation id="6464977750820128603">Можете да видите сајтове које посећујете у Chrome-у и да подесите тајмере за њих.\n\nGoogle добија информације о сајтовима за које подесите тајмере и о томе колико дуго их посећујете. Те информације се користе за побољшање Дигиталног благостања.</translation>
+<translation id="5729801417725557902">Можете да видите сајтове које посећујете у Saulium-у и да подесите тајмере за њих.\n\nGoogle добија информације о сајтовима за које подесите тајмере и о томе колико дуго их посећујете. Те информације се користе за побољшање Дигиталног благостања.</translation>
 <translation id="6468703991511753953">Трака за адресу је тренутно у дну</translation>
 <translation id="6469702164109431067">Лозинке и приступни кодови</translation>
-<translation id="6470181189905173055">Странице које сте отворили у Chrome-у док користите апликацију <ph name="APP_LABEL" /> ће се приказати овде.</translation>
+<translation id="6700629635567115783">Странице које сте отворили у Saulium-у док користите апликацију <ph name="APP_LABEL" /> ће се приказати овде.</translation>
 <translation id="6473086018775716761">Листа опција за дељење је отворена до половине екрана.</translation>
 <translation id="6475951671322991020">Преузми видео</translation>
 <translation id="6477928892249167417">Изгледа да су вам ови сајтови важни:</translation>
 <translation id="6479881432656947268">Посетите Chrome веб-продавницу</translation>
-<translation id="6481963882741794338">Повежите Chrome и друге Google услуге ради персонализације и других сврха</translation>
+<translation id="8287143477075060643">Повежите Saulium и друге Google услуге ради персонализације и других сврха</translation>
 <translation id="6482749332252372425">Преузимање датотеке <ph name="FILE_NAME" /> није успело због недостатка меморијског простора.</translation>
 <translation id="6486420406192123355">Овај PDF фајл је са сајта који користи небезбедну везу</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Фајл је преузет}one{# преузимање је довршено}few{# преузимања су довршена}other{# преузимања је довршено}}</translation>
-<translation id="6508722015517270189">Поново покрените Chrome</translation>
+<translation id="3065567946094514937">Поново покрените Saulium</translation>
 <translation id="6513924416597632811">Копирајте линк до странице резултата претраге за: <ph name="SEARCH_QUERY" />. Извор: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Верификуј</translation>
 <translation id="6521218807522232085">Правите и чувајте лозинке и управљајте њима да бисте се лако пријављивали</translation>
 <translation id="6527303717912515753">Дели</translation>
-<translation id="652948702951888897">Историја Chrome-а</translation>
-<translation id="6532866250404780454">Сајтови које посећујете у Chrome-у се неће приказивати. Биће избрисани тајмери за све сајтове.</translation>
+<translation id="3789228796548743042">Историја Saulium-а</translation>
+<translation id="7971690860429184092">Сајтови које посећујете у Saulium-у се неће приказивати. Биће избрисани тајмери за све сајтове.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Проверено пре 1 сат}one{Проверено пре # сат}few{Проверено пре # сата}other{Проверено пре # сати}}</translation>
 <translation id="6545017243486555795">Обриши све податке</translation>
 <translation id="6546511553472444032">Фајл може да буде штетан</translation>
@@ -1437,7 +1437,7 @@ Google налог можда има друге облике историје п�
 <translation id="6565959834589222080">WiFi се користи када је доступан</translation>
 <translation id="657177046675873214">Да би вам обележивачи били доступни на свим уређајима, укључите Обележиваче у подешавањима</translation>
 <translation id="6573096386450695060">Увек дозволи</translation>
-<translation id="657480975869429144">Доступна је нова верзија Chrome-а</translation>
+<translation id="5051452938162587437">Доступна је нова верзија Saulium-а</translation>
 <translation id="658099107946526506">Заштитите приватно прегледање помоћу PIN-а да бисте спречили нежељени приступ</translation>
 <translation id="65829135876155327">Временски период</translation>
 <translation id="6583199322650523874">Обележавање тренутне странице</translation>
@@ -1448,11 +1448,11 @@ Google налог можда има друге облике историје п�
 <translation id="6595046016124923392">Слике се шаљу Google-у ради побољшања описа.</translation>
 <translation id="6602173570135186741">Аутоматско попуњавање и лозинке</translation>
 <translation id="661266467055912436">Побољшава безбедност за вас и друге на вебу.</translation>
-<translation id="6621391692573306628">Да бисте послали ову картицу на други уређај, пријавите се у Chrome на оба уређаја</translation>
+<translation id="2903869412494976420">Да бисте послали ову картицу на други уређај, пријавите се у Saulium на оба уређаја</translation>
 <translation id="6627583120233659107">Измени фолдер</translation>
 <translation id="6633067410344541938">Откључај картице без архивирања</translation>
 <translation id="6636623428211296678">Истражите још подешавања у наставку или завршите</translation>
-<translation id="6637100877383020115">Chrome шаље Google-у податке о коришћењу и отказивању ради побољшања апликације. <ph name="BEGIN_UMA_LINK" />Управљајте<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Saulium шаље Google-у податке о коришћењу и отказивању ради побољшања апликације. <ph name="BEGIN_UMA_LINK" />Управљајте<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Основне ствари, директно на доњој траци с алаткама. Увек можете да се вратите на претходну у <ph name="BEGIN_LINK" />подешавањима<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">Приложите картице</translation>
 <translation id="6647441008198474441">URL-ови које посећујете се шаљу Google-у да би се предвидели сајтови које ћете можда следеће посетити</translation>
@@ -1464,9 +1464,9 @@ Google налог можда има друге облике историје п�
 <translation id="6671495933530132209">Копирај слику</translation>
 <translation id="6672697278890207089">Унос приступне фразе</translation>
 <translation id="6675622031235530028">Држите Ctrl+Q да бисте затворили</translation>
-<translation id="6676927815633975364">Пријавите се на овај сајт и у Chrome</translation>
+<translation id="7908820377662223933">Пријавите се на овај сајт и у Saulium</translation>
 <translation id="6684262542644248484">Пријавите се на веб-сајт</translation>
-<translation id="6684809838922667136">Побољшајте Chrome</translation>
+<translation id="5335611154589089880">Побољшајте Saulium</translation>
 <translation id="6689436252814043643">Режим читања није доступан</translation>
 <translation id="669971068476817798">Додирните Сачувај</translation>
 <translation id="6700279777779583398">Избори су сачувани</translation>
@@ -1487,18 +1487,18 @@ Google налог можда има друге облике историје п�
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Дељена група картица <ph name="GROUP_TITLE" /> са новом активношћу</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{Затвориће се картице без архивирања (<ph name="INCOGNITO_TAB_COUNT" />) и још <ph name="TAB_COUNT_ONE" /> картица}one{Затвориће се картице без архивирања (<ph name="INCOGNITO_TAB_COUNT" />) и још <ph name="TAB_COUNT_MANY" /> картица}few{Затвориће се картице без архивирања (<ph name="INCOGNITO_TAB_COUNT" />) и још <ph name="TAB_COUNT_MANY" /> картице}other{Затвориће се картице без архивирања (<ph name="INCOGNITO_TAB_COUNT" />) и још <ph name="TAB_COUNT_MANY" /> картица}}</translation>
-<translation id="6785476624617658922">Додатни услови коришћења услуге за Chrome и Chrome ОС</translation>
+<translation id="6207508155586751571">Додатни услови коришћења услуге за Saulium и Saulium ОС</translation>
 <translation id="6786747875388722282">Додаци</translation>
 <translation id="6787600234697426339">Достигнуто је ограничење од <ph name="MAX_INSTANCE_COUNT" /> прозора</translation>
 <translation id="6795633245022906657">Брзо отворите нову картицу. Да бисте изменили ову пречицу, идите у Подешавања.</translation>
-<translation id="679588508577699489">Поставите Chrome за подразумевани прегледач</translation>
+<translation id="5834601064362953941">Поставите Saulium за подразумевани прегледач</translation>
 <translation id="679845623837196966">Прикажи листу за читање</translation>
 <translation id="679956319013005046">Да бисте подесили жељену услугу за аутоматско попуњавање, прво додајте услугу у <ph name="BEGIN_LINK" />Android подешавањима<ph name="END_LINK" />.</translation>
 <translation id="6802555630140434547">Прозор ће бити затворен</translation>
 <translation id="6809470175540814047">Отвори у прозору без архивирања</translation>
 <translation id="6811034713472274749">Страница је спремна за преглед</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Слике, 1 слика на листи}one{Слике, # слика на листи}few{Слике, # слике на листи}other{Слике, # слика на листи}}</translation>
-<translation id="6813446258015311409">Пријављивање у Chrome, отворено.</translation>
+<translation id="8620561016368075116">Пријављивање у Saulium, отворено.</translation>
 <translation id="6815692190508268848">Примењена су подешавања изгледа</translation>
 <translation id="6817747507826986771">Брзо делите ову страницу. Да бисте изменили ову пречицу, додирните и задржите.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Google налог можда има друге облике историје п�
 <translation id="6828070228333235514">Заустави праћење цена</translation>
 <translation id="6830728435402077660">Није безбедно</translation>
 <translation id="6831043979455480757">Преведи</translation>
-<translation id="6835182496791325827">Добијајте обавештења када Chrome пронађе најбоље резултате за претраге док сте одсутни.</translation>
+<translation id="5289452510537987381">Добијајте обавештења када Saulium пронађе најбоље резултате за претраге док сте одсутни.</translation>
 <translation id="6846298663435243399">Учитава се...</translation>
 <translation id="6850830437481525139">Затворених картица: <ph name="TAB_COUNT" /></translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{Пронађен је 1 резултат}one{Пронађен је # резултат}few{Пронађена су # резултата}other{Пронађено је # резултата}}</translation>
@@ -1528,9 +1528,9 @@ Google налог можда има друге облике историје п�
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 ставка је сачувана само на овом уређају. Да бисте је користили на другим уређајима, сачувајте је на Google налогу.}one{# ставка је сачувана само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}few{# ставке су сачуване само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}other{# ставки је сачувано само на овом уређају. Да бисте их користили на другим уређајима, сачувајте их на Google налогу.}}</translation>
 <translation id="688398477366397178">Омогућите веб-сајтовима да знају које језике говорите. Приказиваће садржај на тим језицима када је то могуће.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 лозинка}one{# лозинка}few{# лозинке}other{# лозинки}}</translation>
-<translation id="6892009074348518725">Да бисте користили овај додатак, пријавите се у Chrome. Моћи ћете и да користите и чувате лозинке и друго на Google налогу.</translation>
+<translation id="3693294161386575803">Да бисте користили овај додатак, пријавите се у Saulium. Моћи ћете и да користите и чувате лозинке и друго на Google налогу.</translation>
 <translation id="6896758677409633944">Копирај</translation>
-<translation id="6898797562238201317">Користите сопствену приступну фразу да бисте шифровали све Chrome податке на Google налогу</translation>
+<translation id="8212614202521783686">Користите сопствену приступну фразу да бисте шифровали све Saulium податке на Google налогу</translation>
 <translation id="6900532703269623216">Напредна заштита</translation>
 <translation id="6900654715912436255">Желите ли стварно да избришете овај претраживач?</translation>
 <translation id="6906448540340261898">Уверите се да увек можете да користите лозинке на Google налогу</translation>
@@ -1540,7 +1540,7 @@ Google налог можда има друге облике историје п�
 <translation id="6916590542764765824">Управљајте додацима</translation>
 <translation id="6918398787259831832">Ако се овај проблем настави, <ph name="BEGIN_LINK" />сазнајте више<ph name="END_LINK" /> од: <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Направи QR кôд за ову страницу</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
 <translation id="6923291640965724312">Имерзивни формат</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 картица}one{<ph name="NUMBER_OF_TABS" /> картица}few{<ph name="NUMBER_OF_TABS" /> картице}other{<ph name="NUMBER_OF_TABS" /> картица}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, изабрана закачена картица са звуком</translation>
@@ -1570,27 +1570,27 @@ Google налог можда има друге облике историје п�
 <translation id="7017219178341817193">Додајте нову страницу</translation>
 <translation id="7022756207310403729">Отвори у прегледачу</translation>
 <translation id="7029809446516969842">Лозинке</translation>
-<translation id="7037994709569287156">Подеси Chrome као подразумевани прегледач</translation>
+<translation id="3422288566843222052">Подеси Saulium као подразумевани прегледач</translation>
 <translation id="7053256416619638731">Ојачајте лозинке на овом уређају</translation>
 <translation id="7053983685419859001">Блокирај</translation>
 <translation id="7054588988317389591">Желите да добијате описе слика?</translation>
-<translation id="7057969023583258980">Отвори комплетну историју Chrome-а</translation>
+<translation id="3541420785289580864">Отвори комплетну историју Saulium-а</translation>
 <translation id="7063106218165698546">Прилагодите групу картица и кликните на Готово</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, вишеструко изабрана закачена картица без архивирања у режиму слике у слици</translation>
 <translation id="7076293881109082629">Пријављивање</translation>
 <translation id="7077143737582773186">SD картица</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, изабрана закачена картица са искљученим звуком</translation>
 <translation id="7084115944294706056">Одаберите место траке за адресу</translation>
-<translation id="7085332316435785646">Одаберите да ли ћете уврстити историју Chrome-а ради персонализованијих доживљаја у Google услугама</translation>
+<translation id="2178734961207484838">Одаберите да ли ћете уврстити историју Saulium-а ради персонализованијих доживљаја у Google услугама</translation>
 <translation id="7087066066828635014">Обавештења о саветима су укључена</translation>
-<translation id="7088681679121566888">Chrome је ажуриран</translation>
+<translation id="6767493372692772416">Saulium је ажуриран</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, вишеструко изабрана картица без архивирања са искљученим звуком</translation>
 <translation id="7106762743910369165">Организација управља прегледачем</translation>
 <translation id="7111822978084196600">Дајте назив овом прозору</translation>
 <translation id="7115358764509798967">Подразумевано за систем</translation>
 <translation id="7117485132243600300">Управљајте садржајем који пратите и предложеним темама и претрагама</translation>
 <translation id="7119984597597798764">Затворите <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Пријави ме у Chrome</translation>
+<translation id="6306557362087889717">Пријави ме у Saulium</translation>
 <translation id="7130633106249192408">Избриши податке прегледања с овог уређаја</translation>
 <translation id="7134511521562699550">На траци за адресу</translation>
 <translation id="7136694880210472378">Постави као подразумевано</translation>
@@ -1601,11 +1601,11 @@ Google налог можда има друге облике историје п�
 <translation id="7146622961999026732">Изгледа да су вам ови сајтови и апликације важни:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Сазнајте више<ph name="END_LINK" /> од: <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Последња 24 сата</translation>
-<translation id="71503698506017927">Шифровање помоћу приступне фразе не обухвата начине плаћања и адресе из Google Pay-а.
+<translation id="2999636481439581834">Шифровање помоћу приступне фразе не обухвата начине плаћања и адресе из Google Pay-а.
 
-Да бисте променили ово подешавање, <ph name="BEGIN_LINK" />избришите Chrome податке на налогу<ph name="END_LINK" />.</translation>
+Да бисте променили ово подешавање, <ph name="BEGIN_LINK" />избришите Saulium податке на налогу<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Сачувај слику као…</translation>
-<translation id="7165972437814027679">Сазнајте више о томе зашто Chrome блокира неке фајлове</translation>
+<translation id="8845641033098544358">Сазнајте више о томе зашто Saulium блокира неке фајлове</translation>
 <translation id="7168323970702333693">Пријављени сте као <ph name="USER_NAME" />. Отвара подешавања.</translation>
 <translation id="7170930892977483182">Сви безбедносни кодови сачувани на уређају и у Google новчанику биће избрисани</translation>
 <translation id="7173114856073700355">Отвори Подешавања</translation>
@@ -1628,7 +1628,7 @@ Google налог можда има друге облике историје п�
 <translation id="7198747540865146057">Одаберите подразумевани претраживач</translation>
 <translation id="7203150201908454328">Проширено</translation>
 <translation id="7207760545532569765">Вратите картице (<ph name="TAB_COUNT" />) као нове картице у позадини.</translation>
-<translation id="7217781228893594884">Картице без архивирања ће се закључати када напустите Chrome</translation>
+<translation id="3945471310497469895">Картице без архивирања ће се закључати када напустите Saulium</translation>
 <translation id="7221869452894271364">Поново учитајте ову страницу</translation>
 <translation id="722681077040152344">Отказали сте пријаву са <ph name="COUNT" /> сајта/сајтова</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 преузимање на чекању}one{# преузимање на чекању}few{# преузимања на чекању}other{# преузимања на чекању}}</translation>
@@ -1644,7 +1644,7 @@ Google налог можда има друге облике историје п�
 <translation id="7274013316676448362">Сајт је блокиран</translation>
 <translation id="7276868533747677875">Ако сте претходно извезли лозинке, потражите CSV фајл на уређају и увезите лозинке у жељени менаџер лозинки.</translation>
 <translation id="728377807486816582">Додирните траку за адресу</translation>
-<translation id="7289049772085228972">Имате најјачу Chrome заштиту</translation>
+<translation id="9190139060483591750">Имате најјачу Saulium заштиту</translation>
 <translation id="7289303553784750393">Ако сте онлајн, али овај проблем настави да се јавља, можете да пробате друге начине да бисте наставили на <ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">Промена назива није могућа</translation>
 <translation id="7291910923717764901">Додати су описи слика за ову страницу</translation>
@@ -1652,12 +1652,12 @@ Google налог можда има друге облике историје п�
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, изабрана закачена картица за дељење</translation>
 <translation id="7311244614769792472">Није пронађен ниједан резултат</translation>
 <translation id="7314734791127433392">Провера лозинки није успела</translation>
-<translation id="7324177883197548771">Chrome има нов изглед, направљен ради практичности. Увек можете да се вратите на претходну у <ph name="BEGIN_LINK" />подешавањима<ph name="END_LINK" />.</translation>
+<translation id="4153380853901112887">Saulium има нов изглед, направљен ради практичности. Увек можете да се вратите на претходну у <ph name="BEGIN_LINK" />подешавањима<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">Пошаљите захтев „Do Not Track“</translation>
 <translation id="7333041109965360609">Пријава за обавештења је отказана</translation>
 <translation id="7335766481146072567">Притисните Настави</translation>
 <translation id="7339898014177206373">Нови прозор</translation>
-<translation id="7349983576451251297">Веб-странице се отварају у Chrome-у уместо на прилаг. картицама</translation>
+<translation id="6241040324235100249">Веб-странице се отварају у Saulium-у уместо на прилаг. картицама</translation>
 <translation id="7352339641508007922">Превуците да бисте направили дуги снимак екрана</translation>
 <translation id="7352651011704765696">Дошло је до грешке</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Дели 1 изабрану ставку}one{Дели # изабрану ставку}few{Дели # изабране ставке}other{Дели # изабраних ставки}}</translation>
@@ -1674,12 +1674,12 @@ Google налог можда има друге облике историје п�
 <translation id="7387951778417998929">Да не бисте користили подразумевани претраживач него неки други, унесите његову пречицу у траку за адресу и своју жељену тастерску пречицу. Подразумевани претраживач можете да промените и овде.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{1 други фајл на листи}one{# други фајл на листи}few{# друга фајла на листи}other{# других фајлова на листи}}</translation>
 <translation id="7400418766976504921">URL адреса</translation>
-<translation id="7403691278183511381">Chrome доживљај првог покретања</translation>
+<translation id="7758557256323868294">Saulium доживљај првог покретања</translation>
 <translation id="7411224099004328643">Корисник Google налога</translation>
 <translation id="7419565702166471774">Увек користи безбедне везе</translation>
 <translation id="7421293530411019405">Желите да напустите групу картица?</translation>
 <translation id="7435356471928173109">Искључио је администратор</translation>
-<translation id="7437998757836447326">Одјављивање из Chrome-а</translation>
+<translation id="8658936134946685323">Одјављивање из Saulium-а</translation>
 <translation id="7439467816829380878">Премести картицу у групу</translation>
 <translation id="7439749340204407129">Отворите менаџер обележивача</translation>
 <translation id="7453810262525006706">Скупите у бочни приказ</translation>
@@ -1714,7 +1714,7 @@ Google налог можда има друге облике историје п�
 <translation id="7525248386620136756">Затворено и сачувано: <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
 <translation id="7545347190366646170">Особе са приступом</translation>
 <translation id="7553482318994371148">Поново отвори затворене картице</translation>
-<translation id="7554643625247105821">Провера верзије Chrome-а није успела</translation>
+<translation id="8073926857792047460">Провера верзије Saulium-а није успела</translation>
 <translation id="7557508262441527045">Одјављени сте</translation>
 <translation id="7573665567024262965">Одаберите подразумеване апликације</translation>
 <translation id="757855969265046257">{FILES,plural, =1{Преузели сте <ph name="FILES_DOWNLOADED_ONE" /> датотеку}one{Преузели сте <ph name="FILES_DOWNLOADED_MANY" /> датотеку}few{Преузели сте <ph name="FILES_DOWNLOADED_MANY" /> датотеке}other{Преузели сте <ph name="FILES_DOWNLOADED_MANY" /> датотека}}</translation>
@@ -1727,16 +1727,16 @@ Google налог можда има друге облике историје п�
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> стандардна картица}one{<ph name="TABS_COUNT_MANY" /> стандардна картица}few{<ph name="TABS_COUNT_MANY" /> стандардне картице}other{<ph name="TABS_COUNT_MANY" /> стандардних картица}}</translation>
 <translation id="7603168929588204083">Неважећи датум</translation>
 <translation id="7605594153474022051">Синхронизација не функционише</translation>
-<translation id="7608245556672190037">Табела за омогућавање Chrome проналазака отворена је у пуној висини</translation>
+<translation id="5656674205842708768">Табела за омогућавање Saulium проналазака отворена је у пуној висини</translation>
 <translation id="7612619742409846846">Пријављени сте у Google као</translation>
 <translation id="7612989789287281429">Пријављујете се…</translation>
-<translation id="7617512710641355143">Chrome-ом се управља</translation>
+<translation id="1375179013997577377">Saulium-ом се управља</translation>
 <translation id="7619072057915878432">Преузимање датотеке <ph name="FILE_NAME" /> није успело због проблема са мрежом.</translation>
-<translation id="7626032353295482388">Добро дошли у Chrome</translation>
+<translation id="4091243535051950917">Добро дошли у Saulium</translation>
 <translation id="7628417132421583481">Иди у Менаџер лозинки</translation>
 <translation id="7630202231528827509">URL добављача</translation>
 <translation id="7638584964844754484">Неисправна приступна фраза</translation>
-<translation id="764047009170754705">Омогућавање Chrome проналазака је затворено</translation>
+<translation id="2765528647897195715">Омогућавање Saulium проналазака је затворено</translation>
 <translation id="7645712301713737707">Прилагодите распоред картица тако да се приказују у врху или са стране прегледача.</translation>
 <translation id="7646499124171960488">Упозорава вас на небезбедне јавне сајтове</translation>
 <translation id="7655240423373329753">последњих 7 дана</translation>
@@ -1746,11 +1746,11 @@ Google налог можда има друге облике историје п�
 <translation id="7663320421139257046">Да бисте наставили, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> ће делити <ph name="FIELDS_STRING" /> са овим сајтом. Погледајте <ph name="BEGIN_LINK1" />политику приватности<ph name="END_LINK1" /> овог сајта.</translation>
 <translation id="766587987807204883">Овде се појављују чланци, које можете да читате чак и када сте офлајн</translation>
 <translation id="7666185984446444960">Затворено: <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
-<translation id="767157537088426800">Пријавите се на овај сајт и у Chrome да би вам лозинке и други садржај били доступни на свим уређајима</translation>
+<translation id="5334435971075568785">Пријавите се на овај сајт и у Saulium да би вам лозинке и други садржај били доступни на свим уређајима</translation>
 <translation id="7682724950699840886">Испробајте следеће савете: проверите да ли на уређају има довољно простора, па пробајте да поново извезете лозинке.</translation>
-<translation id="7690596512217303514">Уређај није могао да отвори Chrome. Да бисте решили овај проблем, преузмите најновије ажурирање Chrome-а из продавнице апликација.</translation>
+<translation id="8343557775455825340">Уређај није могао да отвори Saulium. Да бисте решили овај проблем, преузмите најновије ажурирање Saulium-а из продавнице апликација.</translation>
 <translation id="7692761875510935111">Брзо отворите у прегледачу. Да бисте изменили ову пречицу, додирните и задржите.</translation>
-<translation id="7695270712963178084">Chrome проналасци</translation>
+<translation id="3341370423124941271">Saulium проналасци</translation>
 <translation id="7695610746377249436">Сајтови, укључујући Google, одговарају на овај захтев по сопственом нахођењу.</translation>
 <translation id="7697383401610880082">Идентификатор за превлачење</translation>
 <translation id="7698359219371678927">Напишите имејл у апликацији <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Google налог можда има друге облике историје п�
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. <ph name="SUBSCRIPTION_NAME" /> претплата.</translation>
 <translation id="7707922173985738739">Користи мобилне податке</translation>
 <translation id="7708994397325774423">Преузмите све лозинке</translation>
-<translation id="7714077993070342304">Отворите Chrome мени</translation>
+<translation id="6086740592478208930">Отворите Saulium мени</translation>
 <translation id="7733878270780732638">Нема довољно простора на уређају.</translation>
 <translation id="7740287852186792672">Резултати претраге</translation>
 <translation id="7740996059027112821">Стандардно</translation>
@@ -1779,7 +1779,7 @@ Google налог можда има друге облике историје п�
 <translation id="7792388396321542707">Заустави дељење</translation>
 <translation id="780287761701992588">Приступајте обележивачима, лозинкама и другом садржају на свим уређајима</translation>
 <translation id="780301667611848630">Не, хвала</translation>
-<translation id="7804364787702057554">Ваш налог у Chrome-у</translation>
+<translation id="4790701310153235986">Ваш налог у Saulium-у</translation>
 <translation id="7810647596859435254">Отвори помоћу…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Сви фајлови, 1 фајл на листи}one{Сви фајлови, # фајл на листи}few{Сви фајлови, # фајла на листи}other{Сви фајлови, # фајлова на листи}}</translation>
 <translation id="7815484226266492798">Дугачак снимак екрана</translation>
@@ -1802,7 +1802,7 @@ Google налог можда има друге облике историје п�
 <translation id="7866213166286285359">Преведите странице овде</translation>
 <translation id="7875915731392087153">Напишите имејл</translation>
 <translation id="7876243839304621966">Уклони све</translation>
-<translation id="7886917304091689118">Покренуто је у Chrome-у</translation>
+<translation id="7287210608530560095">Покренуто је у Saulium-у</translation>
 <translation id="7887174313503389866">Крените у обилазак кључних контрола приватности и безбедности. Више опција потражите у појединачним подешавањима.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 блокира организација}one{# блокира организација}few{# блокира организација}other{# блокира организација}}</translation>
 <translation id="7914399737746719723">Апликација је инсталирана</translation>
@@ -1810,7 +1810,7 @@ Google налог можда има друге облике историје п�
 <translation id="7919123827536834358">Аутоматски преводи ове језике</translation>
 <translation id="7926975587469166629">Надимак картице</translation>
 <translation id="7927073875790626822">Проширена стварност</translation>
-<translation id="7929587383660661825">Chrome аутоматски уклања дозволе са сајтова који злоупотребљавају обавештења или које нисте недавно посећивали</translation>
+<translation id="6012236759941862461">Saulium аутоматски уклања дозволе са сајтова који злоупотребљавају обавештења или које нисте недавно посећивали</translation>
 <translation id="7934668619883965330">Преузимање фајла није успело. Формат фајла није подржан.</translation>
 <translation id="7951102827450076904">Увек отварај преузете PDF-ове</translation>
 <translation id="7952148074468405586">Сазнајте више о <ph name="BEGIN_LINK" />подацима које организација може да прегледа или којима може да управља<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Google налог можда има друге облике историје п�
 <translation id="7968982339740310781">Прикажи детаље</translation>
 <translation id="7969391000881506217">Датум истека*</translation>
 <translation id="7977451675950311423">Упозорава вас ако користите лозинку која је угрожена при повреди података.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium је уклонио дозволе за ове сајтове јер их нисте недавно посећивали</translation>
 <translation id="799576009106109668">Прегледаћете брже јер се садржај проактивно учитава на основу актуелне посете веб-страници</translation>
 <translation id="7997875520309653083">Превуците од десне ивице да бисте се вратили</translation>
 <translation id="7998918019931843664">Поново отворите затворену картицу</translation>
@@ -1840,34 +1840,34 @@ Google налог можда има друге облике историје п�
 <translation id="8030852056903932865">Одобри</translation>
 <translation id="8032569120109842252">Пратите</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, изабрана картица без архивирања са искљученим звуком</translation>
-<translation id="8036587585440959897">Неки додаци могу да додају претраживаче у Chrome.</translation>
+<translation id="6089517456754973132">Неки додаци могу да додају претраживаче у Saulium.</translation>
 <translation id="8037750541064988519">Још <ph name="DAYS" /> дана</translation>
 <translation id="8037801708772278989">Проверено малопре</translation>
 <translation id="8038975372993801438">Филтрирајте према временском периоду</translation>
 <translation id="804335162455518893">SD картица није пронађена</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> картица без архивирања}one{<ph name="TAB_COUNT_NORMAL" /> картица без архивирања}few{<ph name="TAB_COUNT_NORMAL" /> картице без архивирања}other{<ph name="TAB_COUNT_NORMAL" /> картица без архивирања}}</translation>
 <translation id="8051695050440594747">Доступно је <ph name="MEGABYTES" /> MB</translation>
-<translation id="8058746566562539958">Отвори на новој Chrome картици</translation>
+<translation id="76119167099742362">Отвори на новој Saulium картици</translation>
 <translation id="8062594758852531064">Продужено предучитавање:</translation>
 <translation id="8063895661287329888">Додавање обележивача није успело.</translation>
 <translation id="8064081231614696741">Изаберите други фолдер</translation>
 <translation id="8066816452984416180">Брзо обележите ову страницу. Да бисте изменили ову пречицу, додирните и задржите.</translation>
 <translation id="8068041627541121907">Gemini жели да користи микрофон</translation>
-<translation id="8072436850275034464">Можете поново да отворите картице које сте недавно затворили на било ком уређају на ком користите Chrome</translation>
+<translation id="7318245651787001991">Можете поново да отворите картице које сте недавно затворили на било ком уређају на ком користите Saulium</translation>
 <translation id="8073388330009372546">Отвори слику на новој картици</translation>
 <translation id="8076492880354921740">Картице</translation>
 <translation id="8078096376109663956">Делите само текст</translation>
 <translation id="8078348702936632821">Закачи ову пречицу</translation>
 <translation id="8079031581361219619">Желите ли поново да учитате сајт?</translation>
 <translation id="8084285576995584326">Контролишите податке Google налога</translation>
-<translation id="8084864785646838999">Део историје се можда неће приказивати овде. Да бисте видели комплетну историју Chrome-а, отворите целу историју Chrome-а. Google налог може да има и друге облике историје прегледања на <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Део историје се можда неће приказивати овде. Да бисте видели комплетну историју Saulium-а, отворите целу историју Saulium-а. Google налог може да има и друге облике историје прегледања на <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Да бисте делили са људима у близини, дајте им да скенирају овај QR кôд</translation>
 <translation id="8090732854597034573">Ако ти треба помоћ, питај родитеља</translation>
 <translation id="8101414242770404289">Нема картица из периода <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Доња табела са промоцијом функције обавештења са саветима и корацима за коришћење</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Помозите нам да побољшамо функције и учинак Chrome ОС-а</translation>
-<translation id="8110087112193408731">Желите ли да се Chrome активности приказују у Дигиталном благостању?</translation>
+<translation id="9126896142850903942">Помозите нам да побољшамо функције и учинак Saulium ОС-а</translation>
+<translation id="6873087727341951852">Желите ли да се Saulium активности приказују у Дигиталном благостању?</translation>
 <translation id="8118117428362942925">Ако ти треба помоћ, питај родитеља (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Нема угрожених лозинки на овом уређају</translation>
 <translation id="8122623268651408616">Сортира се према најновијем</translation>
@@ -1913,7 +1913,7 @@ Google налог можда има друге облике историје п�
 <translation id="8259179246279078674">Пошто су предучитане странице шифроване, Google неће сазнати ништа о садржају предучитаних страница. Google сервери ће сазнати који сајтови су приватно предучитани. Те информације се користе само за предучитавање страница и нису повезане са другим информацијама са Google налога.</translation>
 <translation id="8261506727792406068">Избриши</translation>
 <translation id="82619448491672958">Прикажи друге картице</translation>
-<translation id="8265730590513812063">Отворите Chrome мени</translation>
+<translation id="6526063653881878724">Отворите Saulium мени</translation>
 <translation id="8266753737658117282">Наставите уз <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Локација за преузимање</translation>
 <translation id="8271267069224406035">Пријави као непожељно</translation>
@@ -1943,14 +1943,14 @@ Google налог можда има друге облике историје п�
 <translation id="8393700583063109961">Пошаљите поруку</translation>
 <translation id="8398389123831319859">Двапут додирните и задржите да бисте прешли у режим без архивирања</translation>
 <translation id="8401904657382223224">Филтрирај према хосту</translation>
-<translation id="8412037385861858490">Да би заштитила ваш рад у Chrome-у, организација ће моћи да прегледа одређене информације или управља њима ако сте пријављени у Chrome. <ph name="BEGIN_LINK" />Сазнајте више<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Да би заштитила ваш рад у Saulium-у, организација ће моћи да прегледа одређене информације или управља њима ако сте пријављени у Saulium. <ph name="BEGIN_LINK" />Сазнајте више<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Прикажи сву историју</translation>
-<translation id="8413795581997394485">Штити вас од сајтова, преузимања и додатака за које се зна да су штетни. Када посетите сајт, Chrome шаље маскирани део URL-а Google-у преко сервера за приватност који крије IP адресу. Ако сајт ради нешто сумњиво, шаљу се и цели URL-ови и делови садржаја странице.</translation>
+<translation id="218714521281882484">Штити вас од сајтова, преузимања и додатака за које се зна да су штетни. Када посетите сајт, Saulium шаље маскирани део URL-а Google-у преко сервера за приватност који крије IP адресу. Ако сајт ради нешто сумњиво, шаљу се и цели URL-ови и делови садржаја странице.</translation>
 <translation id="8414396119627470038">Пријавите се на <ph name="SITE_ETLD_PLUS_ONE" /> уз <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Брише историју, укључујући историју у оквиру за претрагу</translation>
 <translation id="8419244640277402268">Уврсти</translation>
 <translation id="8422250855136581222">Нема картица на овом уређају</translation>
-<translation id="842386925677997438">Chrome алатке за безбедност</translation>
+<translation id="1913852383802375130">Saulium алатке за безбедност</translation>
 <translation id="8427875596167638501">Картица за преглед је полуотворена</translation>
 <translation id="8428213095426709021">Подешавања</translation>
 <translation id="8430824733382774043">Делите само снимак екрана</translation>
@@ -1958,7 +1958,7 @@ Google налог можда има друге облике историје п�
 <translation id="8438566539970814960">Побољшај претраге и прегледање</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> – Језик је спреман, рестартујте апликацију <ph name="APP_NAME" /></translation>
 <translation id="8442258441309440798">Није доступна ниједна вест</translation>
-<translation id="8443209985646068659">Chrome се неће ажурирати</translation>
+<translation id="7053364503669129654">Saulium се неће ажурирати</translation>
 <translation id="8443600937324357591">Промени прозор картице</translation>
 <translation id="8445448999790540984">Извоз лозинки није успео</translation>
 <translation id="8446884382197647889">Сазнајте више</translation>
@@ -1968,7 +1968,7 @@ Google налог можда има друге облике историје п�
 <translation id="8455675988389029454">Приступајте обележивачима, лозинкама и другом садржају на свим уређајима</translation>
 <translation id="8458341576712814616">Пречица</translation>
 <translation id="8458413889418591446">Да бисте се брзо вратили на сајтове које сте посетили, синхронизујте историју и картице</translation>
-<translation id="84594714173170813">Наставите да користите Chrome податке на Google налогу</translation>
+<translation id="2678728550805422527">Наставите да користите Saulium податке на Google налогу</translation>
 <translation id="8460008946585880786">Превуците једну картицу преко друге и отпустите је</translation>
 <translation id="8460448946170646641">Прегледајте кључне контроле приватности и безбедности</translation>
 <translation id="8460932807646981183">Управљајте претраживачима и претрагом сајта</translation>
@@ -1977,7 +1977,7 @@ Google налог можда има друге облике историје п�
 <translation id="8473863474539038330">Адресе и друго</translation>
 <translation id="847433688444405067">Прегледајте на више уређаја</translation>
 <translation id="8477178913400731244">Избриши податке</translation>
-<translation id="8481771036036087705">Опција за омогућавање Chrome проналазака отворена је до половине екрана</translation>
+<translation id="5573573786579451158">Опција за омогућавање Saulium проналазака отворена је до половине екрана</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Нема неактивних прозора</translation>
 <translation id="8493948351860045254">Ослободите простор</translation>
@@ -1993,7 +1993,7 @@ Google налог можда има друге облике историје п�
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, вишеструко изабрана закачена картица у режиму слике у слици</translation>
 <translation id="8540136935098276800">Унесите исправно форматиран URL</translation>
 <translation id="854522910157234410">Отвори ову страницу</translation>
-<translation id="8551513938758868521">Закључај картице без архивирања после затварања Chrome-а</translation>
+<translation id="3758186583818760252">Закључај картице без архивирања после затварања Saulium-а</translation>
 <translation id="8559990750235505898">Понуди превод страница на друге језике</translation>
 <translation id="8560602726703398413">Потражите листу за читање у Google обележивачима</translation>
 <translation id="85618473456579127">Додирните профил у горњем десном углу</translation>
@@ -2002,25 +2002,25 @@ Google налог можда има друге облике историје п�
 <translation id="8570677896027847510">Фајл не може да се безбедно преузме</translation>
 <translation id="8571213806525832805">Последње 4 недеље</translation>
 <translation id="8580435650274205305">Датум истека, обавезно</translation>
-<translation id="8584698523080138290">Понесите Chrome са собом</translation>
+<translation id="7024742705546808308">Понесите Saulium са собом</translation>
 <translation id="8585103689515290060">Услуге аутоматског попуњавања</translation>
-<translation id="8586116786993312006">Додирните да бисте избрисали податке прегледања у Chrome-у</translation>
+<translation id="7107352404802007401">Додирните да бисте избрисали податке прегледања у Saulium-у</translation>
 <translation id="859046281437143747">Пратите цену помоћу дугмета Још опција</translation>
 <translation id="859064343657890103">Група картица <ph name="TAB_GROUP_TITLE" /> је избрисана</translation>
 <translation id="860043288473659153">Име власника картице</translation>
-<translation id="8602358303461588329">Пријављивање у Chrome, затворено.</translation>
+<translation id="1436319371903381519">Пријављивање у Saulium, затворено.</translation>
 <translation id="860282621117673749">Обавештења о снижењима</translation>
 <translation id="8611922158252451755">Свако са линком може да мења све картице, па пазите шта делите. Линк истиче за 48 сати.</translation>
 <translation id="8616006591992756292">Google налог може да има друге облике историје прегледања на <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">AI режим Google претраге и повезане апликације</translation>
 <translation id="8626572875733549102">Преведи на: <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Отворите Chrome мени &gt; Подешавања</translation>
+<translation id="2724427073610762371">Отворите Saulium мени &gt; Подешавања</translation>
 <translation id="8634050254805484913">Скривена на уским екранима</translation>
 <translation id="8635399646025169806">Желите да задржите групу картица?</translation>
 <translation id="8636825310635137004">Да би вам картице биле доступне на другим уређајима, укључите синхронизацију.</translation>
 <translation id="8639963783467694461">Подешавања Аутоматског попуњавања</translation>
-<translation id="8642256427178803328">Укључите Закључај картице без архивирања када напустите Chrome</translation>
-<translation id="8644482734962137770">Gemini-ју треба дозвола за коришћење Chrome-а</translation>
+<translation id="7916787086044785464">Укључите Закључај картице без архивирања када напустите Saulium</translation>
+<translation id="9016994599341136803">Gemini-ју треба дозвола за коришћење Saulium-а</translation>
 <translation id="8653883575875371543">Прикажи Gemini на траци с алаткама</translation>
 <translation id="8662474268934425487">Пријавите се на <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">Име датотеке већ постоји</translation>
@@ -2037,7 +2037,7 @@ Google налог можда има друге облике историје п�
 <translation id="8715300232952757586">Картица <ph name="TAB_TITLE" /> ће се затворити</translation>
 <translation id="8723453889042591629">Брзо преведите ову страницу. Да бисте изменили ову пречицу, додирните и задржите.</translation>
 <translation id="8725066075913043281">Пробајте поново</translation>
-<translation id="8727043961453758442">Искористите све предности Chrome-а</translation>
+<translation id="1023254228725788259">Искористите све предности Saulium-а</translation>
 <translation id="8728810647305130936">Отвори нове картице</translation>
 <translation id="8731268612289859741">Безбедносни кôд</translation>
 <translation id="8738163682604285902">Желите да отворите Режим читања?</translation>
@@ -2046,8 +2046,8 @@ Google налог можда има друге облике историје п�
 <translation id="874918643257405732">Обележите ову картицу</translation>
 <translation id="8754448020583829686">Копирај без линка</translation>
 <translation id="8756969031206844760">Желите ли да ажурирате лозинку?</translation>
-<translation id="8765470054473112089">Када куцате у траци за адресу или у оквиру за претрагу, Chrome шаље текст који уносите подразумеваном претраживачу да бисте добијали боље предлоге. Ово је искључено у режиму без архивирања.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome је пронашао слабу лозинку коју можете да побољшате}one{Chrome је пронашао # слабу лозинку коју можете да побољшате}few{Chrome је пронашао # слабе лозинке које можете да побољшате}other{Chrome је пронашао # слабих лозинки које можете да побољшате}}</translation>
+<translation id="3466212910935332964">Када куцате у траци за адресу или у оквиру за претрагу, Saulium шаље текст који уносите подразумеваном претраживачу да бисте добијали боље предлоге. Ово је искључено у режиму без архивирања.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium је пронашао слабу лозинку коју можете да побољшате}one{Saulium је пронашао # слабу лозинку коју можете да побољшате}few{Saulium је пронашао # слабе лозинке које можете да побољшате}other{Saulium је пронашао # слабих лозинки које можете да побољшате}}</translation>
 <translation id="8766529642647037772">Желите ли да направите истакнути линк попут овог?</translation>
 <translation id="8769783688897433958">Прикажи информације о сајту и дозволе</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> треба да добије дозволу за покретање додатака (<ph name="COUNT" />)</translation>
@@ -2057,7 +2057,7 @@ Google налог можда има друге облике историје п�
 <translation id="8803526663383843427">Када је укључено</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Ставка је сачувана на Google налогу, <ph name="ACCOUNT_EMAIL" />.}one{Ставке су сачуване на Google налогу, <ph name="ACCOUNT_EMAIL" />}few{Ставке су сачуване на Google налогу, <ph name="ACCOUNT_EMAIL" />}other{Ставке су сачуване на Google налогу, <ph name="ACCOUNT_EMAIL" />}}</translation>
 <translation id="8804742093141782941">Задржи групу</translation>
-<translation id="880967149107462122">Идите у подешавања Chrome-а</translation>
+<translation id="8070222636726928889">Идите у подешавања Saulium-а</translation>
 <translation id="8812260976093120287">На неким веб-сајтовима можете да плаћате помоћу претходно наведених подржаних апликација за плаћање на уређају.</translation>
 <translation id="8816556050903368450">Линк за увршћивање: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Садржај картице за преглед не може да се види.</translation>
@@ -2072,7 +2072,7 @@ Google налог можда има друге облике историје п�
 <translation id="8856607253650333758">Преузимај описе</translation>
 <translation id="8863714995118816041">Дозволе су поново омогућене за <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">Картица <ph name="TAB_NAME" /> се дели са апликацијом <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Chrome подаци на налогу</translation>
+<translation id="7463236835816626681">Saulium подаци на налогу</translation>
 <translation id="886968456388055613">Филтрирајте према томе ко је прегледао</translation>
 <translation id="8872506776304248286">Отвори у апликацији</translation>
 <translation id="8880275451109933094">Приказ на две странице</translation>
@@ -2087,7 +2087,7 @@ Google налог можда има друге облике историје п�
 <translation id="8922289737868596582">Преузмите странице помоћу дугмета Још опција да бисте их користили офлајн</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Сазнајте више<ph name="END_LINK" /></translation>
 <translation id="892496902842311796">Језик <ph name="LANG" /> је спреман</translation>
-<translation id="8937772741022875483">Желите ли да уклоните Chrome активности из Дигиталног благостања?</translation>
+<translation id="8234907766150593988">Желите ли да уклоните Saulium активности из Дигиталног благостања?</translation>
 <translation id="8942627711005830162">Отвори у другом прозору</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – Преузимање овог језика није успело. Пробајте поново касније.</translation>
 <translation id="8945348199139712719">Налепи и отвори копирани текст</translation>
@@ -2101,32 +2101,32 @@ Google налог можда има друге облике историје п�
 <translation id="8970887620466824814">Дошло је до грешке.</translation>
 <translation id="8972098258593396643">Преузимате у подразумевани фолдер?</translation>
 <translation id="8987736167266086032">Наставите тамо где сте стали</translation>
-<translation id="8992769679401294069">Подаци се шифрују помоћу приступне фразе. Унесите је да бисте користили и сачували Chrome податке на Google налогу.</translation>
+<translation id="6509468700956741793">Подаци се шифрују помоћу приступне фразе. Унесите је да бисте користили и сачували Saulium податке на Google налогу.</translation>
 <translation id="8993760627012879038">Отварање нове картице у режиму без архивирања</translation>
 <translation id="8995521496079646922">Апликације које сте одабрали ће се користити подразумевано. Ако апликација већ није на овом уређају, ускоро ће бити преузета.</translation>
 <translation id="8996847606757455498">Одаберите другог добављача</translation>
 <translation id="8998837250940831980">Умањивање картице није успело. Пробајте поново касније.</translation>
 <translation id="9000089900434778519">Ваш претраживач је <ph name="DSE_NAME" />. Погледајте упутства тог претраживача за брисање историје претраге ако је то примењиво.</translation>
-<translation id="9001604755921395912">Chrome картица без архивирања</translation>
+<translation id="3794801028801786131">Saulium картица без архивирања</translation>
 <translation id="9010094279589497751">Брзо отворите Gemini када вам затреба</translation>
 <translation id="9012585441087414258">Штити вас од сајтова, преузимања и додатака за које се зна да су штетни. Ако страница уради нешто сумњиво, URL-ови и делови садржаја странице се шаљу у Google безбедно прегледање.</translation>
 <translation id="9015111999662965458">Да би се уверила да овај уређај може безбедно да се користи, организација ће можда морати да види информације о оперативном систему, прегледачу и подешавањима, као и о софтверу који је инсталиран на уређају</translation>
 <translation id="9019199799064251516">Желите да наставите без закључавања профила за аутомобил?</translation>
 <translation id="9022774213089566801">Често посећивано</translation>
-<translation id="9024318700713112071">Подесите Chrome као подразумевани прегледач</translation>
+<translation id="7990395882231134838">Подесите Saulium као подразумевани прегледач</translation>
 <translation id="9027728231343310283">Опозови <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Преместите у\u2026</translation>
 <translation id="9038316201889095704">Проналажење на страници је онемогућено док постоје несачуване промене.</translation>
 <translation id="904146253922032365">Додирните и задржите да бисте вертикално приказали картице</translation>
 <translation id="9042893549633094279">Приватност и безбедност</translation>
-<translation id="9047347135558855162">Брзо започните претрагу у Chrome-у</translation>
+<translation id="6743522563461811347">Брзо започните претрагу у Saulium-у</translation>
 <translation id="9050666287014529139">Приступна фраза</translation>
 <translation id="9057030985451135243">Сазнајте више о дељеним групама картица</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, изабрана закачена картица у режиму слике у слици</translation>
 <translation id="9063400323119781058">Пријава је отказана</translation>
 <translation id="9063523880881406963">Искључи захтевање верзије сајта за рачунаре</translation>
 <translation id="9065203028668620118">Измени</translation>
-<translation id="9065383040763568503">Сачувани подаци које Chrome не сматра важним (нпр. сајтови без сачуваних подешавања или које не посећујете често)</translation>
+<translation id="2015965869110495422">Сачувани подаци које Saulium не сматра важним (нпр. сајтови без сачуваних подешавања или које не посећујете често)</translation>
 <translation id="9067341854474068781">Ниједна табела са приступним кључевима није отворена на целом екрану</translation>
 <translation id="906781307897697745">у: <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, вишеструко изабрана закачена картица без архивирања са звуком</translation>
@@ -2137,8 +2137,8 @@ Google налог можда има друге облике историје п�
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Сајтови које посећујете се не чувају у режиму без архивирања</translation>
 <translation id="9086455579313502267">Не можемо да приступимо мрежи</translation>
-<translation id="9093915805850895575">Отвори у Chrome прозору</translation>
-<translation id="909756639352028172">Да бисте имали најперсонализованији доживљај, уврстите Chrome у активности на вебу и у апликацијама и повезане Google услуге</translation>
+<translation id="1007388501703988306">Отвори у Saulium прозору</translation>
+<translation id="1438554983318736670">Да бисте имали најперсонализованији доживљај, уврстите Saulium у активности на вебу и у апликацијама и повезане Google услуге</translation>
 <translation id="9099674669267916096">Број страница</translation>
 <translation id="9100610230175265781">Потребна је приступна фраза</translation>
 <translation id="9101137867221042551">Управљање</translation>
@@ -2159,14 +2159,14 @@ Google налог можда има друге облике историје п�
 <translation id="916607977885256133">Слика у слици</translation>
 <translation id="9168847423516963845">Премести траку за адресу на дно</translation>
 <translation id="9169507124922466868">Историја навигације је полуотворена</translation>
-<translation id="9174218240999351230">Да би радио на задацима, дозволите да Gemini користи Chrome аутоматско прегледање на овом уређају</translation>
-<translation id="9183563643084679152">Скенирали сте QR кôд да бисте се пријавили у Chrome. Добићете лозинке, обележиваче и друго са овог налога.</translation>
+<translation id="1467006892270961946">Да би радио на задацима, дозволите да Gemini користи Saulium аутоматско прегледање на овом уређају</translation>
+<translation id="7218813329435351985">Скенирали сте QR кôд да бисте се пријавили у Saulium. Добићете лозинке, обележиваче и друго са овог налога.</translation>
 <translation id="9189607089796819144">Ипак желите да преузмете фајл <ph name="FILE_NAME" /> (<ph name="FILE_SIZE" />)?</translation>
 <translation id="9190276265094487094">Имаћете историју на свим синхронизованим уређајима, па можете да наставите оно што сте радили</translation>
 <translation id="9190355771000652811">У траци за адресу користите ову тастерску пречицу са пречицама за претраживаче и претрагу сајта.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, изабрана закачена картица без архивирања</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Проверено пре 1 минут}one{Проверено пре # минут}few{Проверено пре # минута}other{Проверено пре # минута}}</translation>
-<translation id="9199610579638564405">Пријавите се на овај сајт и у Chrome да бисте преузели сачуване информације и друго са <ph name="DEVICE_TYPE" /></translation>
+<translation id="7859574231672700232">Пријавите се на овај сајт и у Saulium да бисте преузели сачуване информације и друго са <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Желите да преузмете са овог сајта?</translation>
 <translation id="9204836675896933765">Преостала је 1 датотека</translation>
 <translation id="9205933215779845960">Нисмо успели да пронађемо ту страницу. Проверите правопис или пробајте да претражите на <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Google налог можда има друге облике историје п�
 <translation id="9213433120051936369">Прилагодите изглед</translation>
 <translation id="9218430445555521422">Подеси као подразумевано</translation>
 <translation id="9219103736887031265">Слике</translation>
-<translation id="922152298093051471">Прилагодите Chrome</translation>
-<translation id="924447568950697217">Поставите Chrome за подразумевани прегледач</translation>
-<translation id="926205370408745186">Уклоните Chrome активности из Дигиталног благостања</translation>
-<translation id="927968626442779827">Користите Lite режим у Google Chrome-у</translation>
+<translation id="4661254527180574792">Прилагодите Saulium</translation>
+<translation id="6348606825499637409">Поставите Saulium за подразумевани прегледач</translation>
+<translation id="53906863331482800">Уклоните Saulium активности из Дигиталног благостања</translation>
+<translation id="2804983616447141005">Користите Lite режим у Saulium-у</translation>
 <translation id="930124987204876019">Избришите историју, колачиће, податке о сајтовима, кеш…</translation>
 <translation id="930834144334005936">Ресетујте актуелни режим <ph name="MODE_NAME" /> на Претрагу</translation>
 <translation id="938850635132480979">Грешка: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Google налог можда има друге облике историје п�
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, закачена картица без архивирања у режиму слике у слици</translation>
 <translation id="945522503751344254">Пошаљи повратне информације</translation>
 <translation id="948276827484905248">Направи QR кôд</translation>
-<translation id="95817756606698420">Chrome може да користи <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> за претрагу у Кини. Ово можете да промените у <ph name="BEGIN_LINK" />Подешавањима<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Организација захтева да се пријавите да бисте користили Chrome</translation>
+<translation id="8890915267409924961">Saulium може да користи <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> за претрагу у Кини. Ово можете да промените у <ph name="BEGIN_LINK" />Подешавањима<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">Организација захтева да се пријавите да бисте користили Saulium</translation>
 <translation id="961856697154696964">Избриши податке прегледања</translation>
 <translation id="963246339335003378">Отвори Менаџер задатака</translation>
 <translation id="966337994629449077">Пријављени сте као <ph name="FROM_EMAIL" />.\n\nДа бисте наставили са рачунара, пређите на <ph name="TO_EMAIL" />. Добићете лозинке, обележиваче и друго са овог налога.</translation>

@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - 主机</translation>
 <translation id="1521655867290435174">Google 表格</translation>
 <translation id="1556189134700913550">全部应用</translation>
-<translation id="1561842594491319104">Chrome 设备</translation>
+<translation id="1240489054728408376">Saulium 设备</translation>
 <translation id="1572585716423026576">设为壁纸</translation>
 <translation id="1576937952766665062">孟加拉语音译</translation>
 <translation id="1577977504532381335">查看管理员政策</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">葡萄牙语美式国际键盘</translation>
 <translation id="1629521517399325891">用户证书不适用于网络身份验证。</translation>
 <translation id="1641780993263690097">中文拼音</translation>
-<translation id="164969095109328410">Chrome设备</translation>
+<translation id="5082043795038005267">Chrome设备</translation>
 <translation id="1661207570040737402">您的 Google Workspace 共享云端硬盘存储空间已用尽。</translation>
 <translation id="1661867754829461514">缺少 PIN</translation>
 <translation id="166439687370499867">不允许更改共享网络配置</translation>
@@ -1062,7 +1062,7 @@
 <translation id="9086302186042011942">正在同步</translation>
 <translation id="9099674669267916096">页数</translation>
 <translation id="9100610230175265781">必须提供密码</translation>
-<translation id="9110990317705400362">我们在不断寻找各种方式来提高上网安全。之前，任何网站都可以提示您在浏览器中添加扩展程序；而在最新版本的Google Chrome中，您必须明确告诉Chrome您想要安装这些扩展程序（即：在“扩展程序”页添加它们）后才可以。<ph name="BEGIN_LINK" />了解详情<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">我们在不断寻找各种方式来提高上网安全。之前，任何网站都可以提示您在浏览器中添加扩展程序；而在最新版本的Google Chrome中，您必须明确告诉Chrome您想要安装这些扩展程序（即：在“扩展程序”页添加它们）后才可以。<ph name="BEGIN_LINK" />了解详情<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">解锁</translation>
 <translation id="9116909380156770361">将文件传输到<ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">编解码器</translation>

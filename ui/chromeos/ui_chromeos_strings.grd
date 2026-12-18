@@ -609,7 +609,7 @@
         ChromeOS Flex device
       </message>
       <message name="IDS_GENERIC_CHROMEOS_DEVICE_NAME" desc="The device name for a generic Chrome device">
-        Chrome device
+        Saulium device
       </message>
 
       <!-- Generic device type names (plural forms) -->
@@ -629,7 +629,7 @@
         ChromeOS Flex devices
       </message>
       <message name="IDS_GENERIC_CHROMEOS_DEVICE_NAME_IN_PLURAL" desc="The device name (plural) for generic Chrome device">
-        Chrome devices
+        Saulium devices
       </message>
 
       <!-- Input method strings. -->

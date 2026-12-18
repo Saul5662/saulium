@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – Հոսթ</translation>
 <translation id="1521655867290435174">Google Աղյուսակներ</translation>
 <translation id="1556189134700913550">Կիրառել բոլորին</translation>
-<translation id="1561842594491319104">Chrome սարքեր</translation>
+<translation id="1240489054728408376">Saulium սարքեր</translation>
 <translation id="1572585716423026576">Օգտագործել որպես պաստառ</translation>
 <translation id="1576937952766665062">բանգլա (տառադարձություն)</translation>
 <translation id="1577977504532381335">Ծանոթանալ ադմինիստրատորի կանոններին</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">պորտուգալերեն՝ ԱՄՆ միջազգային ստեղնաշարով</translation>
 <translation id="1629521517399325891">Օգտատիրոջ հավաստագիրը հասանելի չէ ցանցային նույնականացման համար։</translation>
 <translation id="1641780993263690097">չինարեն (փինյին)</translation>
-<translation id="164969095109328410">Chrome սարք</translation>
+<translation id="5082043795038005267">Saulium սարք</translation>
 <translation id="1661207570040737402">Դուք օգտագործել եք Google Workspace-ի ձեր ամբողջ ընդհանուր դրայվը։</translation>
 <translation id="1661867754829461514">PIN կոդը բացակայում է</translation>
 <translation id="166439687370499867">Դուք չեք կարող փոխել ընդհանուր ցանցի կարգավորումները</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Համաժամացում</translation>
 <translation id="9099674669267916096">Էջերի քանակը</translation>
 <translation id="9100610230175265781">Անհրաժեշտ է անցաբառ</translation>
-<translation id="9110990317705400362">Մենք մշտապես փորձում ենք ձեր զննարկումն ավելի ապահով դարձնել: Նախկինում ցանկացած վեբկայք կարող էր առաջարկել ձեզ ընդլայնում ավելացնել ձեր դիտարկիչին: Google Chrome-ի վերջին տարբերակներում Chrome-ը ձեզանից հստակորեն պետք է հրաման ստանա, եթե դուք ցանկանաք տեղադրել որևէ ընդլայնում՝ ավելացնելով դրանք Ընդլայնումների էջի միջոցով: <ph name="BEGIN_LINK" />Իմանալ ավելին<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Մենք մշտապես փորձում ենք ձեր զննարկումն ավելի ապահով դարձնել: Նախկինում ցանկացած վեբկայք կարող էր առաջարկել ձեզ ընդլայնում ավելացնել ձեր դիտարկիչին: Saulium-ի վերջին տարբերակներում Saulium-ը ձեզանից հստակորեն պետք է հրաման ստանա, եթե դուք ցանկանաք տեղադրել որևէ ընդլայնում՝ ավելացնելով դրանք Ընդլայնումների էջի միջոցով: <ph name="BEGIN_LINK" />Իմանալ ավելին<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Ապակողպել</translation>
 <translation id="9116909380156770361">Ֆայլի փոխանցում <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Կոդեկ</translation>

@@ -7,9 +7,9 @@
 <translation id="1046742265332833834">Mavi tema</translation>
 <translation id="1070329623210597193">Bu saytın görə və ya redaktə edə biləcəyi fayllar</translation>
 <translation id="1074758928858737435">Saytların masaüstü versiyasına baxmağı istəyə bilərsiniz</translation>
-<translation id="1089791933924803646">Digər tətbiqlərdə Chrome təklifləri əldə edin</translation>
+<translation id="3809566496325030709">Digər tətbiqlərdə Saulium təklifləri əldə edin</translation>
 <translation id="1109482864356262001">Hərəkət və ya işıq sensoru tələb edən funksiyalar işləməyəcək</translation>
-<translation id="1126523729897810826">Chrome-dan maksimum yararlanmaq üçün aşağıda təklif edilən əməliyyatları tamamlayın</translation>
+<translation id="108139174226183149">Saulium-dan maksimum yararlanmaq üçün aşağıda təklif edilən əməliyyatları tamamlayın</translation>
 <translation id="113098737392899175">Klaviatura qoşulduqda mətn kursoru ilə səhifələrə keçin</translation>
 <translation id="1148624853678088576">Tam hazırsınız!</translation>
 <translation id="1178015372320901893">Qısayollarım üzrə aşağıdakı vərəq</translation>
@@ -18,7 +18,7 @@
 <translation id="1192844206376121885"><ph name="ORIGIN" /> tərəfindən saxlanan data və kukilər silinəcək.</translation>
 <translation id="1199963004393929848">Yaşıl tema</translation>
 <translation id="1201402288615127009">Növbəti</translation>
-<translation id="1240190568154816272">Chrome ipucuları</translation>
+<translation id="5464702445293005370">Saulium ipucuları</translation>
 <translation id="1242008676835033345"><ph name="WEBSITE_URL" /> daxilində yerləşdirilib</translation>
 <translation id="1263609676484797429">Tətbiqlər &gt; Defolt tətbiqlər seçiminə toxunun</translation>
 <translation id="1264694639515903274">Artıq əsas səhifənizi fərdiləşdirə bilərsiniz</translation>
@@ -39,7 +39,7 @@
 <translation id="1409338233051621926">Tətbiqlər, sonra Defolt tətbiqlər seçiminə toxunun</translation>
 <translation id="1414315029670184034">Saytlara kameranızdan istifadə etmək icazəsi verməyin</translation>
 <translation id="1415402041810619267">URL tam deyil</translation>
-<translation id="1415855080660575082">Chrome-un son tabları cihazla paylaşmasına icazə verməklə tətbiq siyahısında və axtarış nəticələrində onları görə bilərsiniz. Bunu istənilən vaxt Chrome ayarlarında aktiv və ya deaktiv edə bilərsiniz.</translation>
+<translation id="1366206358642717483">Saulium-un son tabları cihazla paylaşmasına icazə verməklə tətbiq siyahısında və axtarış nəticələrində onları görə bilərsiniz. Bunu istənilən vaxt Saulium ayarlarında aktiv və ya deaktiv edə bilərsiniz.</translation>
 <translation id="1420688843103859429">Taçpeddə iki barmaqla çəkərək geri və irəli hərəkət edin</translation>
 <translation id="1442081309487427303">Oxu rejimi keçidlərini aktiv edin</translation>
 <translation id="1448064542941920355">Zoom'u azaldın</translation>
@@ -54,7 +54,7 @@
 <translation id="1538031354170655462">Saytlar adətən yaxınlıqdakı teq və ya cihazlarla işləmək üçün (məsələn, nişanları skanlamaq və ya toxunaraq ödəmək) Near Field Communication (NFC) istifadə edir</translation>
 <translation id="1547123415014299762">Üçüncü tərəf kukilərinə icazə verilir</translation>
 <translation id="1565353932454306569"><ph name="ORIGIN" /> - Tam ekrandan çıxmaq üçün ekranın kənarından dartın.</translation>
-<translation id="1569054338208717605">Saytların sürətini Chrome-un V8 mühərriki ilə artırın, lakin Chrome-un hücumlara qarşı müqavimətini bir qədər azaldın</translation>
+<translation id="2775464552375798337">Saytların sürətini Saulium-un V8 mühərriki ilə artırın, lakin Saulium-un hücumlara qarşı müqavimətini bir qədər azaldın</translation>
 <translation id="1593426485665524382">Ekranın yuxarısına yaxın hissədə yeni əməliyyatlar əlçatandır</translation>
 <translation id="1594521731409209842">Fotonu yenidən ölçüləndirmək üçün ekranı iki barmaqla yaxınlaşdırın və ya uzaqlaşdırın</translation>
 <translation id="1599268789440304082">Ayarlama vərəqi açıldı</translation>
@@ -81,7 +81,7 @@
 <translation id="1781533683087883868">Oxu rejimi keçidlərini deaktiv edin</translation>
 <translation id="1785415724048343560">Ən yaxşı təcrübə üçün tövsiyə olunur</translation>
 <translation id="1796588414813960292">Səs tələb edən funksiyalar işləməyəcək</translation>
-<translation id="1816835383954230954">Aktiv olduqda Chrome daha sürətli işləyir və JavaScript istifadə edən funksiyalar nəzərdə tutulan kimi işləməlidir. Deaktiv olduqda bu, performansı azaldır, lakin V8-i hücumlara qarşı daha davamlı edir.</translation>
+<translation id="6471581754407078335">Aktiv olduqda Saulium daha sürətli işləyir və JavaScript istifadə edən funksiyalar nəzərdə tutulan kimi işləməlidir. Deaktiv olduqda bu, performansı azaldır, lakin V8-i hücumlara qarşı daha davamlı edir.</translation>
 <translation id="1818308510395330587"><ph name="APP_NAME" /> tətbiqinə AR-dan istifadə icazəsi vermək üçün <ph name="BEGIN_LINK" />Android Ayarlarında<ph name="END_LINK" /> kameranı da aktiv edin.</translation>
 <translation id="1822318649925991542">Baxış təcrübənizi fərdiləşdirmək üçün mövqeni dəyişin</translation>
 <translation id="1848033246551405023">Şrift Sans Serif</translation>
@@ -139,7 +139,7 @@
 <translation id="2347601491101454548">Qısayollarım üzrə aşağıdakı vərəq yarım hündürlükdə açıldı</translation>
 <translation id="2359808026110333948">Davam edin</translation>
 <translation id="2364212713469273030"><ph name="ORIGIN" /> - Tam ekrandan çıxmaq üçün yuxarıdan sürüşdürün, habelə sol və ya sağ kənardan çəkin.</translation>
-<translation id="2379925928934107488">Mümkün olduqda, Chrome tünd temadan istifadə edərkən saytlara tünd tema tətbiq edin</translation>
+<translation id="2265723169633191887">Mümkün olduqda, Saulium tünd temadan istifadə edərkən saytlara tünd tema tətbiq edin</translation>
 <translation id="2390272837142897736">Zoom'u artırın</translation>
 <translation id="2397689164757137845">İcazə verilib • Dəqiq</translation>
 <translation id="2402980924095424747"><ph name="MEGABYTES" /> MB</translation>
@@ -151,7 +151,7 @@
 <translation id="2433507940547922241">Görünüş</translation>
 <translation id="2434158240863470628">Endirmə tamamlandı <ph name="SEPARATOR" /> <ph name="BYTES_DOWNLOADED" /></translation>
 <translation id="2442870161001914531">Həmişə masaüstü saytını tələb edin</translation>
-<translation id="2445311670906052406">Chrome artıq son tabları cihazla paylaşır. Onları cihazın tətbiq siyahısında və axtarış nəticələrində görəcəksiniz. Bunu istənilən vaxt Chrome ayarlarında deaktiv edə bilərsiniz.</translation>
+<translation id="3154192045561131895">Saulium artıq son tabları cihazla paylaşır. Onları cihazın tətbiq siyahısında və axtarış nəticələrində görəcəksiniz. Bunu istənilən vaxt Saulium ayarlarında deaktiv edə bilərsiniz.</translation>
 <translation id="245322989586167203">Saytlar adətən şəbəkəni ayarlamaq kimi datanın ötürülməsi funksiyaları üçün ardıcıl portlara qoşulur</translation>
 <translation id="2469312991797799607">Bu əməliyyat ilə <ph name="ORIGIN" /> və ona aid saytların data və kukiləri silinəcək</translation>
 <translation id="2482878487686419369">Bildirişlər</translation>
@@ -162,7 +162,7 @@
 <translation id="2536779053640817375">Bu dəfə icazə verilib • Dəqiq</translation>
 <translation id="2544997614631598250">Tema rəngi tünd</translation>
 <translation id="2546283357679194313">Kukilər və sayt datası</translation>
-<translation id="2553552004849639664">Onlayn təhlükələrə qarşı Chrome-un ən güclü qorumasını əldə edin</translation>
+<translation id="3215420583048297727">Onlayn təhlükələrə qarşı Saulium-un ən güclü qorumasını əldə edin</translation>
 <translation id="2570922361219980984">Bu cihazda məkan girişi də deaktivdir. <ph name="BEGIN_LINK" />Android Ayarlarında<ph name="END_LINK" /> girişi aktiv edin.</translation>
 <translation id="2586657967955657006">Mübadilə buferi</translation>
 <translation id="2588271083332682494">Nişan qrupları ilə nizamlayın</translation>
@@ -187,13 +187,13 @@
 <translation id="2795716239552913152">Saytlar adətən yerli xəbərlər və ya yaxınlıqdakı mağazalar kimi müvafiq xüsusiyyətlər və məlumatlar üçün məkanınızdan istifadə edir</translation>
 <translation id="2800760947029405028">Təsvir yükləyin</translation>
 <translation id="2802908157808345702">Saytlara popap bildirişlər göndərmək və yönləndirmələrdən istifadə etmək icazəsi verməyin</translation>
-<translation id="2814830417943086299">Chrome indi cihazın tətbiq siyahısında və axtarış nəticələrində son tabları göstərir. Bunu istənilən vaxt Chrome ayarlarında deaktiv edə bilərsiniz.</translation>
+<translation id="400546719001537677">Saulium indi cihazın tətbiq siyahısında və axtarış nəticələrində son tabları göstərir. Bunu istənilən vaxt Saulium ayarlarında deaktiv edə bilərsiniz.</translation>
 <translation id="2822354292072154809"><ph name="CHOSEN_OBJECT_NAME" /> üçün bütün sayt icazələrini sıfırlamaq istədiyinizə əminsiniz?</translation>
-<translation id="2848335882304088250">Artıq cihazda Chrome-dan maksimum yararlanacaqsınız.</translation>
+<translation id="3666564940547480259">Artıq cihazda Saulium-dan maksimum yararlanacaqsınız.</translation>
 <translation id="2850913818900871965">Mobil görünüş tələb edin</translation>
 <translation id="2870560284913253234">Sayt</translation>
 <translation id="2874939134665556319">Öncəki trek</translation>
-<translation id="2890412325133442491">Chrome defoltu</translation>
+<translation id="1020832829433670565">Saulium defoltu</translation>
 <translation id="2891975107962658722">Saytın cihazınızda data saxlamasını bloklayın</translation>
 <translation id="2903493209154104877">Ünvanlar</translation>
 <translation id="2903764741244499151">Saytlar şəkildə şəkil rejiminə avtomatik daxil ola bilər. Bu funksiya sayəsində ekranı digər işlər üçün boş saxlayaraq videoya baxmağa davam edə bilərsiniz.</translation>
@@ -269,7 +269,7 @@
 <translation id="3678318839615834650">Yeni tab səhifəsi kartları üzrə aşağıdakı vərəq tam hündürlükdə açıldı</translation>
 <translation id="3697164069658504920">Aktiv ediləndə saytlar USB cihazlarından istifadə etmək üçün icazə istəyə bilər. Deaktiv ediləndə saytlar USB cihazlarından istifadə edə bilməz.</translation>
 <translation id="3703430731944883733">Lenti idarə edin</translation>
-<translation id="3707034683772193706">Daxil olduğunuz sayt bot olmadığınızı doğrulamaq üçün Chrome ilə az miqdarda məlumat yadda saxlaya bilər</translation>
+<translation id="4224812509695693392">Daxil olduğunuz sayt bot olmadığınızı doğrulamaq üçün Saulium ilə az miqdarda məlumat yadda saxlaya bilər</translation>
 <translation id="3708684582558000260">Bağlanmış saytlara data göndərmək və ya qəbul etmək icazəsi verməyin</translation>
 <translation id="3709818294139939629">Saytın fayla girişi silindi</translation>
 <translation id="3721953990244350188">İmtina edin və növbəti əlçatan əməliyyatı göstərin</translation>
@@ -285,10 +285,10 @@
 <translation id="3823453485268218808">Şrift Mono</translation>
 <translation id="3826050100957962900">Üçüncü tərəfin girişi</translation>
 <translation id="3835233591525155343">Cihazdan istifadəniz</translation>
-<translation id="3843916486309149084">Chrome bu gün kukiləri yenidən bloklayacaq</translation>
+<translation id="5685388068013006302">Saulium bu gün kukiləri yenidən bloklayacaq</translation>
 <translation id="385051799172605136">Geri</translation>
 <translation id="3859306556332390985">İrəli axtarın</translation>
-<translation id="3870711497942672548">Əsas səhifəniz üçün fərdi rənglər və şəkillərlə Chrome-u fərdiləşdirin</translation>
+<translation id="1082389871234326244">Əsas səhifəniz üçün fərdi rənglər və şəkillərlə Saulium-u fərdiləşdirin</translation>
 <translation id="389521680295183045">Saytlar cihazınızdan nə zaman aktiv şəkildə istifadə etdiyinizi bilmək üçün icazə istəyə bilər</translation>
 <translation id="3895926599014793903">Zoom'a icazə verməyə məcbur edin</translation>
 <translation id="3922092564198021702">Telefonda Ayarları açın</translation>
@@ -310,7 +310,7 @@
 <translation id="4046123991198612571">Növbəti trek</translation>
 <translation id="4077310749977440510">Saytlar adətən kopiyaladığınız mətnin formatını saxlamaq kimi funksiyalar üçün mübadilə buferinizi oxuyur</translation>
 <translation id="4082080074595021446">Android cihazında kifayət qədər RAM olmadığı üçün xüsusi veb-saytlar üçün istisnalara icazə verilmir.</translation>
-<translation id="4089304748532599471">Bəzi Chrome ayarları dəyişdirildi</translation>
+<translation id="3893509831742866744">Bəzi Saulium ayarları dəyişdirildi</translation>
 <translation id="4149890623864272035">Kukilər daxil olmaqla bütün lokal datanı silmək və bu veb-sayt üçün icazələri sıfırlamaq istədiyinizə əminsiniz?</translation>
 <translation id="4149994727733219643">İnternet səhifələr üçün sadələşdirilmiş görünüş</translation>
 <translation id="4151930093518524179">Defolt zoom</translation>
@@ -332,18 +332,18 @@
 <translation id="42981349822642051">Genişləndirin</translation>
 <translation id="4310738531374808763">Əsas səhifəni fərdiləşdirin</translation>
 <translation id="4336219115486912529">{COUNT,plural, =1{Sabah vaxtı bitir}other{# gün sonra vaxtı bitir}}</translation>
-<translation id="4336371609622603229">Fərdi tema seçməklə Chrome-u fərdiləşdirin</translation>
+<translation id="2773042113488729613">Fərdi tema seçməklə Saulium-u fərdiləşdirin</translation>
 <translation id="4338831206024587507"><ph name="DOMAIN" /> domenindəki bütün saytlar</translation>
 <translation id="4340799661701629185">Saytlara bildirişlər göndərmək icazəsi verməyin</translation>
 <translation id="4341577178275615435">Klaviatura ilə baxışı aktiv və ya deaktiv etmək üçün F7 qısayolunu istifadə edin</translation>
 <translation id="4402755511846832236">Saytların bu cihazdan nə zaman aktiv şəkildə istifadə etdiyinizi bilməsini bloklayın</translation>
-<translation id="4412683424767388419">Chrome Colors üzrə aşağıdakı vərəq yarım hündürlükdə açıldı</translation>
+<translation id="36828804316311536">Saulium Colors üzrə aşağıdakı vərəq yarım hündürlükdə açıldı</translation>
 <translation id="4412992751769744546">Üçüncü tərəf kukilərinə icazə verin</translation>
 <translation id="4425416282877905577">Şrift Serif</translation>
 <translation id="443121186588148776">Ardıcıl port</translation>
 <translation id="4434045419905280838">Popap və yönləndirmələr</translation>
 <translation id="443552056913301231">Bu əməliyyat ilə kukilər daxil olmaqla bütün lokal data silinəcək və <ph name="ORIGIN" /> icazələri sıfırlanacaq</translation>
-<translation id="4441527683895888777">Chrome Colors üzrə aşağıdakı vərəq tam hündürlükdə açıldı</translation>
+<translation id="7221525609658457565">Saulium Colors üzrə aşağıdakı vərəq tam hündürlükdə açıldı</translation>
 <translation id="4468959413250150279">Xüsusi saytı səsiz rejimə keçirin.</translation>
 <translation id="4475912480633855319">{COOKIES,plural, =1{# kuki}other{# kuki}}</translation>
 <translation id="4478158430052450698">Fərqli saytlar üçün miqyasdəyişməni fərdiləşdirməyi asanlaşdırın</translation>
@@ -364,7 +364,7 @@
 <translation id="4652266463001779298">İcazə verilmir</translation>
 <translation id="4663373278480897665">Kameraya icazə verildi</translation>
 <translation id="4670064810192446073">Virtual reallıq</translation>
-<translation id="4672315773691449562">Brauzer tətbiqinə, sonra Chrome-a toxunun</translation>
+<translation id="7759679380493331061">Brauzer tətbiqinə, sonra Saulium-a toxunun</translation>
 <translation id="4676059169848868271"><ph name="APP_NAME" /> tətbiqinə əl izləmədən istifadə etmək imkanı vermək üçün <ph name="BEGIN_LINK" />sistem ayarlarında<ph name="END_LINK" /> əl izləməni də yandırın.</translation>
 <translation id="4688045258817337666">Kartlarınızı idarə edin</translation>
 <translation id="4722332387043141878">Saytlar adətən virtual reallıq və ya fitnes izləmə kimi xüsusiyyətlər üçün cihazınızın hərəkət və işıq sensorlarından istifadə edir</translation>
@@ -385,7 +385,7 @@
 <translation id="4945443401464700059"><ph name="SITE" /> saytının məlumatlarınızdan istifadəsi bloklanıb</translation>
 <translation id="4953688446973710931">Aktiv ediləndə saytlar çoxsaylı faylları avtomatik endirmək üçün icazə istəyə bilər. Deaktiv ediləndə saytlar çoxsaylı faylları avtomatik endirə bilməz.</translation>
 <translation id="4972737347717125191">Saytlar virtual reallıq cihazları və datadan istifadə üçün icazə istəyə bilər</translation>
-<translation id="4973805849704516244">Chrome Colors üzrə aşağıdakı vərəq</translation>
+<translation id="1124785933693288226">Saulium Colors üzrə aşağıdakı vərəq</translation>
 <translation id="497421865427891073">İrəli</translation>
 <translation id="4976702386844183910">Son ziyarət: <ph name="DATE" /></translation>
 <translation id="4978178243417029856">Kəşf lenti haqqında ətraflı məlumat</translation>
@@ -402,7 +402,7 @@
 <translation id="509133520954049755">Masaüstü görünüş tələb edin</translation>
 <translation id="5091663350197390230">Aktiv ediləndə saytlar JavaScript istifadə edə bilər. Deaktiv ediləndə saytlar JavaScript istifadə edə bilməz.</translation>
 <translation id="5099358668261120049">Əsas ekranda <ph name="ORIGIN" /> və ya onun tətbiqi tərəfindən saxlanan data və kukilər silinəcək.</translation>
-<translation id="5116239826668864748">İstənilən vaxt mesaj, sənəd və digər tətbiqlərdə keçidlərə toxunduqda Chrome istifadə edə bilərsiniz</translation>
+<translation id="3179544851539351400">İstənilən vaxt mesaj, sənəd və digər tətbiqlərdə keçidlərə toxunduqda Saulium istifadə edə bilərsiniz</translation>
 <translation id="5123685120097942451">Anonim tab</translation>
 <translation id="512938610812707830">Yeni tab səhifəsinin görünüş teması kolleksiyalarına aid aşağıdakı vərəq tam hündürlükdə açıldı</translation>
 <translation id="5137460097045297858">Lentin yarım hündürlükdə açılmış aşağıdakı vərəqini kəşf edin</translation>
@@ -435,7 +435,7 @@
 <translation id="5515432237048785579">Lentin tam hündürlükdə açılmış aşağıdakı vərəqini kəşf edin</translation>
 <translation id="5516455585884385570">Bildiriş ayarlarını açın</translation>
 <translation id="5527111080432883924">Saytların buferdəki mətn və şəkillərə girişinə icazə vermədən öncə soruşun (məsləhətlidir)</translation>
-<translation id="5555115555607204100">Saytların sürətini Chrome-un V8 mühərriki ilə artırmayın, lakin Chrome-un hücumlara qarşı müqavimətini bir qədər artırın</translation>
+<translation id="6142063648189921493">Saytların sürətini Saulium-un V8 mühərriki ilə artırmayın, lakin Saulium-un hücumlara qarşı müqavimətini bir qədər artırın</translation>
 <translation id="5556459405103347317">Yenidən yükləyin</translation>
 <translation id="5591840828808741583"><ph name="SITE_NAME" /> - bloklanıb</translation>
 <translation id="5617702678271228680">Yeni tab səhifəsi kartları üzrə aşağıdakı vərəq</translation>
@@ -445,7 +445,7 @@
 <translation id="5668404140385795438">Böyüdülmənin qarşısını almaq üçün saytın sorğusunu kənarlaşdırın</translation>
 <translation id="5668843533782548925">Saytlar daha yavaş, lakin daha təhlükəsizdir</translation>
 <translation id="5677928146339483299">Bloklananlar</translation>
-<translation id="5679089750838794164">Chrome artıq son brauzer tarixçəsi kimi brauzer datanıza əsasən digər tətbiqlərdə sizə təkliflər göstərə bilər. Bu data cihazınızda təhlükəsiz şəkildə emal edilir. Bunu istənilən vaxt Chrome ayarlarında deaktiv edə bilərsiniz.</translation>
+<translation id="8803986086804536798">Saulium artıq son brauzer tarixçəsi kimi brauzer datanıza əsasən digər tətbiqlərdə sizə təkliflər göstərə bilər. Bu data cihazınızda təhlükəsiz şəkildə emal edilir. Bunu istənilən vaxt Saulium ayarlarında deaktiv edə bilərsiniz.</translation>
 <translation id="5689516760719285838">Məkan</translation>
 <translation id="5690795753582697420">Kamera Android ayarlarında deaktiv edilib</translation>
 <translation id="5700761515355162635">Üçüncü tərəf kukilərinə icazə verildi</translation>
@@ -491,7 +491,7 @@
 <translation id="6012967556075291653">Bərkidilmiş qısayol</translation>
 <translation id="6013003831291591200">Tapşırıq tamamlandı</translation>
 <translation id="6015775454662021376">Bu saytın cihazınıza girişini idarə edin</translation>
-<translation id="6022659036123304283">Chrome'u özünüzküləşdirin</translation>
+<translation id="8623392974973589389">Saulium'u özünüzküləşdirin</translation>
 <translation id="6040143037577758943">Qapat</translation>
 <translation id="6042308850641462728">Daha çox</translation>
 <translation id="6064125863973209585">Tamamlanmış endirmələr</translation>
@@ -499,19 +499,19 @@
 <translation id="6085954183010297841">Fayl redaktə qrantı silinsin? <ph name="FILE" /></translation>
 <translation id="6104860901391833523">Yanılı olduqda saytlar şəkildə şəkil rejiminə avtomatik daxil ola bilər. Sönülü olduqda saytlar şəkildə şəkil rejiminə avtomatik daxil ola bilməz.</translation>
 <translation id="6120483543004435978">Aktiv ediləndə saytlar cihazdan nə vaxt aktiv istifadə etdiyinizi öyrənmək üçün icazə istəyə bilər. Deaktiv ediləndə saytlar cihazdan nə vaxt aktiv istifadə etdiyinizi öyrənə bilməz.</translation>
-<translation id="612871598708395517">Digər tətbiqlərdə "Chrome təklifləri əldə edin" bölməsi gizlədilsin</translation>
+<translation id="7829958101344655262">Digər tətbiqlərdə "Saulium təklifləri əldə edin" bölməsi gizlədilsin</translation>
 <translation id="615886654739818377">Saytlara bütün displeylərdəki pəncərələri idarə etməyə icazə verməyin</translation>
 <translation id="6165508094623778733">Ətraflı öyrənin</translation>
 <translation id="6171020522141473435">Aktiv ediləndə saytlar Bluetooth cihazlarından istifadə etmək üçün icazə istəyə bilər. Deaktiv ediləndə saytlar Bluetooth cihazlarından istifadə edə bilməz.</translation>
 <translation id="6177128806592000436">Bu sayta olan bağlantınız güvənli deyil</translation>
 <translation id="6181444274883918285">Sayt istisnası əlavə edin</translation>
-<translation id="6194967801833346599">{DAYS,plural, =1{Chrome sabah kukiləri yenidən bloklayacaq}other{Kukilərin yenidən bloklanmasına # gün qalıb}}</translation>
+<translation id="6475391947170729955">{DAYS,plural, =1{Saulium sabah kukiləri yenidən bloklayacaq}other{Kukilərin yenidən bloklanmasına # gün qalıb}}</translation>
 <translation id="6196640612572343990">Üçüncü tərəf kukiləri blok edin</translation>
 <translation id="6207207788774442484">Datanı silin və icazələri sıfırlayın</translation>
 <translation id="6211409961905616543">Saytlar hərəkət və işıq sensorlarından istifadə edə bilər</translation>
 <translation id="6218508144653756827">Fuşya tema</translation>
 <translation id="6231752747840485235">"<ph name="APP_NAME" />" sistemdən silinsin?</translation>
-<translation id="6234351944623978659">Brauzer tətbiqi &gt; Chrome seçiminə toxunun</translation>
+<translation id="1011042330225441997">Brauzer tətbiqi &gt; Saulium seçiminə toxunun</translation>
 <translation id="6260830281887654268">Yeni tab səhifəsinin görünüş teması kolleksiyalarına aid aşağıdakı vərəq yarım hündürlükdə açıldı</translation>
 <translation id="6262279340360821358"><ph name="PERMISSION_1" /> və <ph name="PERMISSION_2" /> bloklanıb</translation>
 <translation id="6270391203985052864">Saytlar bildiriş göndərilməsini tələb edə bilər</translation>
@@ -559,7 +559,7 @@
 <translation id="6787751205395685251"><ph name="SITE_NAME" /> üçün seçim edin</translation>
 <translation id="6790428901817661496">Oxudun</translation>
 <translation id="6818926723028410516">Element seçin</translation>
-<translation id="6838525730752203626">Defolt olaraq Chrome istifadə edin</translation>
+<translation id="4519813888708709542">Defolt olaraq Saulium istifadə edin</translation>
 <translation id="6840760312327750441">Panelləri qruplaşdırmaq üçün panelə toxunub saxlayın. Daha sonra digər panelin üzərinə çəkin.</translation>
 <translation id="6842868554183332230">Söhbət tətbiqlərində əlçatanlığınızı ayarlamaq üçün saytlar adətən cihazınızdan nə zaman aktiv şəkildə istifadə etdiyinizi aşkarlayır</translation>
 <translation id="6864395892908308021">Bu cihazda NFC dəstəklənmir</translation>
@@ -601,9 +601,9 @@
 <translation id="7279851812866769760">Kontaktları paylaşın</translation>
 <translation id="7282197670900591579">Sitron tema</translation>
 <translation id="728412880473384942">Saytlar daha sürətli, lakin daha az güvənlidir</translation>
-<translation id="7352902948037373520"><ph name="BEGIN_LINK1" />Android ayarlarında<ph name="END_LINK1" /> idarə edin
+<translation id="4327263878186124564"><ph name="BEGIN_LINK1" />Android ayarlarında<ph name="END_LINK1" /> idarə edin
 
-Qabaqcıl Qoruma bu Chrome ayarlarına nəzarət edir:</translation>
+Qabaqcıl Qoruma bu Saulium ayarlarına nəzarət edir:</translation>
 <translation id="7366415735885268578">Sayt əlavə edin</translation>
 <translation id="7368695150573390554">Oflayn data silinəcək</translation>
 <translation id="7369678931043226462">Yeni tab səhifəsinin yarım hündürlükdə açılmış aşağıdakı vərəqini fərdiləşdirin</translation>
@@ -616,7 +616,7 @@ Qabaqcıl Qoruma bu Chrome ayarlarına nəzarət edir:</translation>
 <translation id="7423098979219808738">Öncə soruşun</translation>
 <translation id="7423538860840206698">Buferdə oxu girişi blok edildi</translation>
 <translation id="7425915948813553151">Saytlar üçün tünd tema</translation>
-<translation id="7429767477925996803">Chrome rəngləri</translation>
+<translation id="4190258516997292270">Saulium rəngləri</translation>
 <translation id="746412105358554870">JavaScript optimallaşdırılması və təhlükəsizliyi</translation>
 <translation id="7478658909253570368">Saytlara ardıcıl portlara qoşulmaq icazəsi verməyin</translation>
 <translation id="7488573225650545859">Tətbiq siyahısındakı Baxış tablarını gizlədin</translation>
@@ -638,7 +638,7 @@ Qabaqcıl Qoruma bu Chrome ayarlarına nəzarət edir:</translation>
 <translation id="7658239707568436148">Ləğv edin</translation>
 <translation id="7667547420449112975">Ozlu Heyrətamiz Sehrbaz</translation>
 <translation id="7681597159868843240">Saytlar, adətən, virtual reallıq və ya fitnes izləmə kimi xüsusiyyətlər üçün cihazınızın hərəkət sensorlarından istifadə edir</translation>
-<translation id="7688240020069572972">Chrome məsləhətlər kartını gizlədin</translation>
+<translation id="3860921543441216282">Saulium məsləhətlər kartını gizlədin</translation>
 <translation id="7719367874908701697">Səhifə yaxınlaşdırması</translation>
 <translation id="775043444390799886">İcazəni ləğv edin</translation>
 <translation id="7758789811447313947">Bənövşəyi tema</translation>
@@ -720,7 +720,7 @@ Qabaqcıl Qoruma bu Chrome ayarlarına nəzarət edir:</translation>
 <translation id="8525306231823319788">Tam ekran</translation>
 <translation id="854876774113449365">Daxil olduğunuz saytlar digər saytlardan şəkil, reklam və mətn kimi kontent daxil edə bilər. Sayta baxdıqda digər saytlar haqqınızda yadda saxlanılan məlumatdan istifadə üçün icazə istəyə bilər. <ph name="BEGIN_LINK" />Daxil edilmiş kontent haqqında ətraflı<ph name="END_LINK" /></translation>
 <translation id="8549127125482561383">Sorğuları necə göstərməli</translation>
-<translation id="8558480467877843976">İndi istənilən vaxt axtarış edərkən və ya mesajlar, sənədlər və digər tətbiqlərdə keçidlərə toxunduqda Chrome'u istifadə edə bilərsiniz.</translation>
+<translation id="2377001457172325698">İndi istənilən vaxt axtarış edərkən və ya mesajlar, sənədlər və digər tətbiqlərdə keçidlərə toxunduqda Saulium'u istifadə edə bilərsiniz.</translation>
 <translation id="857943718398505171">İcazə verilib (tövsiyə olunur)</translation>
 <translation id="8593422116412089302">Aktiv ediləndə saytlar haqqınızda yadda saxladıqları məlumatdan istifadə icazəsi istəyə bilər. Deaktiv ediləndə saytlar haqqınızda yadda saxladıqları məlumatdan istifadə icazəsi istəyə bilməz.</translation>
 <translation id="8609465669617005112">Yuxarı köçürün</translation>
@@ -737,19 +737,19 @@ Qabaqcıl Qoruma bu Chrome ayarlarına nəzarət edir:</translation>
 <translation id="8719283222052720129"><ph name="APP_NAME" /> üçün icazəni <ph name="BEGIN_LINK" />Android Ayarlarında<ph name="END_LINK" /> aktiv edin.</translation>
 <translation id="8721719390026067591">Aktiv ediləndə saytlar Bluetooth cihazlarını axtarmaq üçün icazə istəyə bilər. Deaktiv ediləndə saytlar Bluetooth cihazlarını axtara bilməz.</translation>
 <translation id="8725066075913043281">Yenidən cəhd edin</translation>
-<translation id="8727043961453758442">Chrome-dan maksimum yararlanın</translation>
+<translation id="1023254228725788259">Saulium-dan maksimum yararlanın</translation>
 <translation id="8730621377337864115">Tamamdır</translation>
 <translation id="8737426583868847403">Fərdi zum səviyyəsini yadda saxladığınız saytlar burada görünəcək</translation>
 <translation id="8748714929822124637">Saytlara lokal şəbəkənizdəki digər cihazlara daxil olmaq icazəsi verməyin</translation>
 <translation id="8751914237388039244">Şəkil seçin</translation>
 <translation id="8800034312320686233">Sayt işləmir?</translation>
 <translation id="8801436777607969138">JavaScript'i bəzi saytlarda blok edin.</translation>
-<translation id="8801657293260363985">V8 Chrome-un sayt performansını yaxşılaşdırmaq üçün istifadə edilən JavaScript və WebAssembly mexanizmidir</translation>
+<translation id="8251113309188173737">V8 Saulium-un sayt performansını yaxşılaşdırmaq üçün istifadə edilən JavaScript və WebAssembly mexanizmidir</translation>
 <translation id="8803526663383843427">Aktiv olduqda</translation>
 <translation id="8805385115381080995">Saytın real insan olduğunuzu təsdiqləmək ehtimalı az olduğuna görə daha sürətlə baxmaq olur</translation>
 <translation id="881644524232657178">Aktiv edildikdə saytlar cihazın hərəkət və işıq sensorlarından istifadə edə bilər. Deaktiv edildikdə saytlar sensorlardan istifadə edə bilməz.</translation>
 <translation id="8847988622838149491">USB</translation>
-<translation id="8889294078294184559">Baxmağa davam etdikcə saytlar Chrome ilə yoxlanış apara və daxil olduğunuz əvvəlki sayt ilə real insan olduğunuzu təsdiqləyə bilər</translation>
+<translation id="4663577763120600988">Baxmağa davam etdikcə saytlar Saulium ilə yoxlanış apara və daxil olduğunuz əvvəlki sayt ilə real insan olduğunuzu təsdiqləyə bilər</translation>
 <translation id="8899807382908246773">İntruziv reklamlar</translation>
 <translation id="8903921497873541725">Zoom</translation>
 <translation id="8921772741368021346"><ph name="POSITION" /> / <ph name="DURATION" /></translation>
@@ -773,7 +773,7 @@ Qabaqcıl Qoruma bu Chrome ayarlarına nəzarət edir:</translation>
 <translation id="913657688200966289"><ph name="APP_NAME" /> üçün icazələri <ph name="BEGIN_LINK" />Android Ayarlarında<ph name="END_LINK" /> aktiv edin.</translation>
 <translation id="9138037198177304356">Bildirişlərə icazə verilib</translation>
 <translation id="9138217887606523162">Cari zoom: <ph name="ZOOM_LEVEL" /> %%</translation>
-<translation id="9156722768168878035">Chrome-un cihazın tətbiq siyahısında və axtarış nəticələrində son tabları göstərməsinə icazə verin. Bunu istənilən vaxt Chrome ayarlarında deaktiv edə bilərsiniz.</translation>
+<translation id="1730194144010192159">Saulium-un cihazın tətbiq siyahısında və axtarış nəticələrində son tabları göstərməsinə icazə verin. Bunu istənilən vaxt Saulium ayarlarında deaktiv edə bilərsiniz.</translation>
 <translation id="9162462602695099906">Bu səhifə təhlükəlidir</translation>
 <translation id="9172068157980844189">Ayarlar &gt; Görünüş bölməsində əlfəcin panelini aktiv edə bilərsiniz</translation>
 <translation id="9182556968660520230">Saytlara qorunan məzmunu göstərmək icazəsi verməyin</translation>

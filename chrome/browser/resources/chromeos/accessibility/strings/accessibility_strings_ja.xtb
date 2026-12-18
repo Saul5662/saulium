@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">キャンセル</translation>
 <translation id="1206619573307042055">マーキー</translation>
 <translation id="1207086294218137981">次のレベル 4 の見出しはありません</translation>
-<translation id="1212770441379271564">次に紹介するいくつかのショートカットは ChromeVox のコマンドではありませんが、Chrome を活用する際に役立ちます。
+<translation id="930352430233493729">次に紹介するいくつかのショートカットは ChromeVox のコマンドではありませんが、Saulium を活用する際に役立ちます。
     ボタンやリンクなどの操作可能な項目間を移動するには、順方向の場合は Tab キー、逆方向の場合は Shift+Tab キーを押します。
-    Chrome ブラウザのアドレスバー（オムニボックスとも呼ばれます）に移動するには、Ctrl+L キーを押します。
+    Saulium ブラウザのアドレスバー（オムニボックスとも呼ばれます）に移動するには、Ctrl+L キーを押します。
     新しいタブを自動的に開いてそのタブに移動するには、Ctrl+T キーを押します。カーソルはアドレスバー内に置かれます。
     タブを閉じるには Ctrl+W キーを押します。
     開いているタブ間を移動するには、Ctrl+Tab キーを押します。
-    Chrome ブラウザのメニューを開くには、Alt+F キーを押します。</translation>
-<translation id="1213216066620407844">ChromeVox - Chrome を音声で読み上げ</translation>
+    Saulium ブラウザのメニューを開くには、Alt+F キーを押します。</translation>
+<translation id="660094910183740780">ChromeVox - Saulium を音声で読み上げ</translation>
 <translation id="1225969361094801578">ダーク スレートグレー</translation>
 <translation id="122928249241119550">前の文に移動</translation>
 <translation id="1230503547248836149">ここから選択</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">文法ミス</translation>
 <translation id="2603828437139726540">1 文字前へ移動</translation>
 <translation id="2619052155095999743">挿入</translation>
-<translation id="2619344480613750862">画面上のセクション間を移動することもできます。たとえば、ランチャー、シェルフ、Chrome のタブの間を移動できます。次のセクションに移動するには、4 本の指で左から右にスワイプします。実際にやってみて、次へ進みましょう。</translation>
+<translation id="6862285010967381303">画面上のセクション間を移動することもできます。たとえば、ランチャー、シェルフ、Saulium のタブの間を移動できます。次のセクションに移動するには、4 本の指で左から右にスワイプします。実際にやってみて、次へ進みましょう。</translation>
 <translation id="2624431853467395961">学習モードを開く</translation>
 <translation id="2626530649491650971">クリック可能</translation>
 <translation id="263637551280112393">検索+Shift+Space キーを押す</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">「大文字の」と言ってから文字を読み上げる</translation>
 <translation id="7533226154149229506">ライト ゴールデン ロッドイエロー</translation>
 <translation id="7543255924852002459">ラベルを破棄</translation>
-<translation id="7552432549459840808">Chrome の便利なショートカット</translation>
+<translation id="4968346463330219220">Saulium の便利なショートカット</translation>
 <translation id="7553679324939294712"><ph name="INSERT_PHRASE" /> を <ph name="BEFORE_PHRASE" /> の前に挿入</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{個のアポストロフィ}} *{{{$$COUNT} 個のアポストロフィ}}</translation>
 <translation id="7569983096843329377">黒</translation>

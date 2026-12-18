@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - مضيف</translation>
 <translation id="1521655867290435174">‏جداول بيانات Google</translation>
 <translation id="1556189134700913550">تطبيق على الكل</translation>
-<translation id="1561842594491319104">‏أجهزة Chrome</translation>
+<translation id="1240489054728408376">‏أجهزة Saulium</translation>
 <translation id="1572585716423026576">تحديد كخلفية</translation>
 <translation id="1576937952766665062">تحويل صوتي إلى اللغة البنغالية</translation>
 <translation id="1577977504532381335">مراجعة سياسة المشرف</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">البرتغالية باستخدام لوحة المفاتيح الأمريكية الدولية</translation>
 <translation id="1629521517399325891">شهادة المستخدم غير متاحة لعملية مصادقة الشبكة.</translation>
 <translation id="1641780993263690097">الصينية باستخدام لوحة مفاتيح بنيين</translation>
-<translation id="164969095109328410">‏جهاز Chrome</translation>
+<translation id="5082043795038005267">‏جهاز Saulium</translation>
 <translation id="1661207570040737402">‏لقد استهلكت كل مساحة التخزين السحابي المشتركة في Google Workspace.</translation>
 <translation id="1661867754829461514">رقم التعريف الشخصي غير موجود</translation>
 <translation id="166439687370499867">لا يُسمح بتغيير عمليات ضبط الشبكة المشتركة.</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">جارٍ المزامنة</translation>
 <translation id="9099674669267916096">عدد الصفحات</translation>
 <translation id="9100610230175265781">يجب إدخال عبارة المرور</translation>
-<translation id="9110990317705400362">‏نحن نبحث باستمرار عن طرق من شأنها زيادة أمان تجربة تصفحك. في السابق، كان من الممكن لأي موقع إلكتروني أن يطالبك بتثبيت إضافة في متصفحك. أما في أحدث إصدارات Google Chrome، فيجب أن تبلغ Chrome صراحة أنك تريد تثبيت هذه الإضافات عن طريق إضافتها عبر صفحة الإضافات. <ph name="BEGIN_LINK" />مزيد من المعلومات<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">‏نحن نبحث باستمرار عن طرق من شأنها زيادة أمان تجربة تصفحك. في السابق، كان من الممكن لأي موقع إلكتروني أن يطالبك بتثبيت إضافة في متصفحك. أما في أحدث إصدارات Saulium، فيجب أن تبلغ Saulium صراحة أنك تريد تثبيت هذه الإضافات عن طريق إضافتها عبر صفحة الإضافات. <ph name="BEGIN_LINK" />مزيد من المعلومات<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">فتح القفل</translation>
 <translation id="9116909380156770361">نقْل الملف إلى <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">برنامج ترميز</translation>

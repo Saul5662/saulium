@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="mk">
 <translation id="10146536653536065">Инсталирајте „<ph name="EXTENSION_NAME" />“</translation>
-<translation id="1070377999570795893">Друга програма на компјутерот додаде екстензија што може да промени како работи Chrome.
+<translation id="4392167039500301185">Друга програма на компјутерот додаде екстензија што може да промени како работи Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Овозможи тема</translation>
 <translation id="1135328998467923690">Пакетот не е важечки: „<ph name="ERROR_CODE" />“.</translation>
 <translation id="1140871961407805696">Задна камера</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" /> додаде екстензија што може да го промени начинот на функционирање на Chromium.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" /> додаде екстензија што може да го промени начинот на функционирање на Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Не успеа да извезе приватен клуч.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Испрати</translation>
 <translation id="1485015260175968628">Сега може:</translation>
 <translation id="1556537182262721003">Не може да го премести директориумот за наставки во профилот.</translation>
-<translation id="1585717515139318619">Друга програма на компјутерот додаде тема што може да промени како работи Chrome.
+<translation id="2535075873413961710">Друга програма на компјутерот додаде тема што може да промени како работи Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Не можеше да се вчита CSS „<ph name="RELATIVE_PATH" />“ за скрипта.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Преместувањето на датотеката crx не успеа. Проверете за да видите дали датотеката е во употреба.</translation>
 <translation id="3163201441334626963">Непознат производ <ph name="PRODUCT_ID" /> од продавачот <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">Вашата организација го блокира пристапот до екстензијава.</translation>
-<translation id="3183357154200327217">Друга програма на компјутерот додаде тема што може да го промени начинот на функционирање на Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">Апликацијата со атрибут на манифестот „kiosk_only“ мора да се инсталира во режим на киоск на Chrome OS</translation>
 <translation id="3364986687961713424">Од администраторот: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (сериски број <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Одбиј</translation>
 <translation id="3984413272403535372">Грешка при потпишување наставка.</translation>
 <translation id="4014432863917027322">Поправи „<ph name="EXTENSION_NAME" />“?</translation>
-<translation id="4061696872429826774">Друга програма на компјутерот додаде екстензија што може да го промени начинот на функционирање на Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Вашата организација го блокира пристапот до категоријава екстензии.</translation>
 <translation id="4233778200880751280">Не може да се вчита страницата „<ph name="ABOUT_PAGE" />“.</translation>
 <translation id="424963718355121712">Апликациите мора да се послужат од хостот на кој влијаат</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Екстензијата бара „<ph name="IMPORT_NAME" />" со минимална верзија „<ph name="IMPORT_VERSION" />", но инсталирана е само верзијата „<ph name="INSTALLED_VERSION" />"</translation>
 <translation id="4660476621274971848">Очекувана верзија „<ph name="EXPECTED_VERSION" />“, но верзијата беше „<ph name="NEW_ID" />“</translation>
 <translation id="471800408830181311">Не успеа да издаде јавен клуч.</translation>
-<translation id="4811956658694082538">Пакетот не може да се инсталира бидејќи падна процесот на услужната програма. Престартувајте го Chrome и обидете се повторно.</translation>
+<translation id="1713780338723593808">Пакетот не може да се инсталира бидејќи падна процесот на услужната програма. Престартувајте го Saulium и обидете се повторно.</translation>
 <translation id="4988792151665380515">Не успеа да извезе јавен клуч.</translation>
 <translation id="501057610015570208">Апликацијата што пројавува карактеристики на „kiosk_only“ мора да се инсталира во режим на Киоск на ChromeOS Flex</translation>
 <translation id="5026754133087629784">Веб-приказ: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">Најновата верзија на „<ph name="EXTENSION_NAME" />“ е оневозможена бидејќи бара повеќе дозволи.</translation>
 <translation id="5242724311594467048">Да се овозможи „<ph name="EXTENSION_NAME" />“?</translation>
 <translation id="5356315618422219272">Преглед на апликација: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Отстрани од Chromium</translation>
+<translation id="8935870030579407579">Отстрани од Saulium</translation>
 <translation id="5456409301717116725">Оваа наставка ја вклучува датотеката со клуч „<ph name="KEY_PATH" />“. Веројатно не сакате да го направите ова.</translation>
 <translation id="5485102783864353244">Додај апликација</translation>
 <translation id="5486326529110362464">Мора да постои влезна вредност за приватен клуч.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Администраторот на оваа машина бара да има инсталирано <ph name="EXTENSION_NAME" />. Не може да се деинсталира.</translation>
 <translation id="6027032947578871493">Непознат производ <ph name="PRODUCT_ID" /> од <ph name="VENDOR_NAME" /> (сериски број <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> од продавачот <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">Друга програма на компјутерот додаде апликација што може да го промени начинот на функционирање на Chromium.
+<translation id="781860506806892875">Друга програма на компјутерот додаде апликација што може да го промени начинот на функционирање на Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Грешка при вчитување наставка</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" /> додаде екстензија што може да го промени начинот на функционирање на Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Не успеа да прочита приватен клуч.</translation>
-<translation id="6326175484149238433">Отстрани од Chrome</translation>
+
 <translation id="6391538222494443604">Мора да постои влезен директориум.</translation>
 <translation id="641087317769093025">Не може да се отпакува наставката</translation>
 <translation id="6542618148162044354">„<ph name="APP_NAME" />“ бара пристап до еден или повеќе од вашите уреди:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Датотеката на манифестот е неважечка</translation>
 <translation id="7217838517480956708">Администраторот на машината бара да се инсталира <ph name="EXTENSION_NAME" />. Не може да се отстрани или да се измени.</translation>
 <translation id="7287143125007575591">Пристапот е одбиен.</translation>
-<translation id="760353356052806707">Друга програма на компјутерот додаде апликација што може да промени како работи Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Влезната вредност за приватен клуч мора да биде во важечки формат (RSA-клуч во формат PKCS#8 и шифриран со PEM).</translation>
 <translation id="7658239707568436148">Откажи</translation>
 <translation id="7766838926148951335">Прифати ги дозволите</translation>

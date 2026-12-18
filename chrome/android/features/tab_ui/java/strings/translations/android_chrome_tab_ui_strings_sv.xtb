@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Skapades för <ph name="NUM_WEEKS_ONE" /> vecka sedan}other{Skapades för <ph name="NUM_WEEKS_MANY" /> veckor sedan}}</translation>
 <translation id="1063300264396686489">Öppna flikgrupper automatiskt från andra enheter</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> av flikarna har inte använts på länge. Vill du stänga dem?</translation>
-<translation id="1089791933924803646">Få Chrome-förslag i andra appar</translation>
+<translation id="3809566496325030709">Få Saulium-förslag i andra appar</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Skapades för <ph name="NUM_YEARS_ONE" /> år sedan}other{Skapades för <ph name="NUM_YEARS_MANY" /> år sedan}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Inaktiva flikar och grupper stängs efter en månad}other{Inaktiva flikar och grupper stängs efter <ph name="MONTH_COUNT_MANY" /> månader}}</translation>
 <translation id="1173894706177603556">Ändra namn</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Dölj helskärmsrutnät</translation>
 <translation id="5076161749301278626">Vill du visa butiksrecensioner?</translation>
 <translation id="5161254044473106830">Titel krävs</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome stänger automatiskt inaktiva flikar och flikgrupper efter <ph name="AUTO_DELETE_DELAY_ONE" /> månad. Du kan ändra det här i inställningarna.}other{Chrome stänger automatiskt inaktiva flikar och flikgrupper efter <ph name="AUTO_DELETE_DELAY_MANY" /> månader. Du kan ändra det här i inställningarna.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium stänger automatiskt inaktiva flikar och flikgrupper efter <ph name="AUTO_DELETE_DELAY_ONE" /> månad. Du kan ändra det här i inställningarna.}other{Saulium stänger automatiskt inaktiva flikar och flikgrupper efter <ph name="AUTO_DELETE_DELAY_MANY" /> månader. Du kan ändra det här i inställningarna.}}</translation>
 <translation id="5254233580564156835">Minnesanvändning: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Din senaste flik</translation>
 <translation id="5380159289133845234">Arkivera flikdubbletter</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Stäng flikgruppen med <ph name="TABS_COUNT_ONE" /> flik, färgen <ph name="COLOR_NAME" />.}other{Stäng flikgruppen med <ph name="TABS_COUNT_MANY" /> flikar, färgen <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Visa butiksinformation. Alternativet visas högt upp på skärmen</translation>
 <translation id="5627941783489838464">Inga flikuppdateringar</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> länk från Chrome}other{<ph name="TABS_COUNT_MANY" /> länkar från Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> länk från Saulium}other{<ph name="TABS_COUNT_MANY" /> länkar från Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Flytta flik åt vänster}other{Flytta flikar åt vänster}}</translation>
 <translation id="5746204836956568669">Vill du gruppera <ph name="NUMBER_OF_TABS" /> flikar för att jobba snabbare?</translation>
 <translation id="5773295109010386583">Stäng inaktiva objekt automatiskt</translation>

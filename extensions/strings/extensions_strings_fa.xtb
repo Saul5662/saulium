@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="fa">
 <translation id="10146536653536065">نصب «<ph name="EXTENSION_NAME" />»</translation>
-<translation id="1070377999570795893">‏برنامه دیگری در رایانه شما یک افزونه اضافه کرده است که ممکن است نحوه کارکرد Chrome را تغییر دهد.
+<translation id="4392167039500301185">‏برنامه دیگری در رایانه شما یک افزونه اضافه کرده است که ممکن است نحوه کارکرد Saulium را تغییر دهد.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">فعال کردن زمینه</translation>
 <translation id="1135328998467923690">بسته نامعتبر است: "<ph name="ERROR_CODE" />".</translation>
 <translation id="1140871961407805696">رو به عقب</translation>
-<translation id="1171831736360285680">‏‫<ph name="PARTNER_NAME" /> افزونه‌ای اضافه کرده است که ممکن است نحوه کارکرد Chromium را تغییر دهد.
+<translation id="3559558572812508381">‏‫<ph name="PARTNER_NAME" /> افزونه‌ای اضافه کرده است که ممکن است نحوه کارکرد Saulium را تغییر دهد.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">صادر کردن کلید خصوصی ناموفق بود.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">ارسال</translation>
 <translation id="1485015260175968628">هم‌اکنون این می‌تواند:</translation>
 <translation id="1556537182262721003">انتقال دایرکتوری برنامهٔ افزودنی به نمایه ممکن نیست.</translation>
-<translation id="1585717515139318619">‏برنامه دیگری در رایانه شما یک زمینه اضافه کرده است که ممکن است نحوه کارکرد Chrome را تغییر دهد.
+<translation id="2535075873413961710">‏برنامه دیگری در رایانه شما یک زمینه اضافه کرده است که ممکن است نحوه کارکرد Saulium را تغییر دهد.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">‏بارگیری CSS در «<ph name="RELATIVE_PATH" />» برای دستورگان انجام نشد.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">‏فایل crx جایگزین نشد. بررسی کنید که آیا فایل در حال استفاده است یا نه.</translation>
 <translation id="3163201441334626963">محصول نامشخص <ph name="PRODUCT_ID" /> از فروشنده <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">سازمانتان دسترسی به این افزونه را مسدود کرده است.</translation>
-<translation id="3183357154200327217">‏برنامه‌ای دیگر در رایانه شما یک زمینه اضافه کرده است که ممکن است نحوه کارکرد Chromium را تغییر دهد.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">‏برنامه‌ای با مشخصه مانیفست «kiosk_only» باید در حالت کیوسک ChromeOS نصب شود</translation>
 <translation id="3364986687961713424">ازطرف سرپرست: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (شماره سریال <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">رد کردن</translation>
 <translation id="3984413272403535372">هنگام امضای برنامهٔ افزودنی خطا رخ داد.</translation>
 <translation id="4014432863917027322">«<ph name="EXTENSION_NAME" />» را اصلاح می‌کنید؟</translation>
-<translation id="4061696872429826774">‏برنامه‌ای دیگر در رایانه شما یک افزونه اضافه کرده است که ممکن است نحوه کارکرد Chromium را تغییر دهد.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">سازمانتان دسترسی به این دسته افزونه را مسدود کرده است.</translation>
 <translation id="4233778200880751280">صفحه درباره «<ph name="ABOUT_PAGE" />» بارگیری نشد.</translation>
 <translation id="424963718355121712">برنامه‌ها باید ازجانب میزبانی ارائه شوند که بر آن‌ها تأثیر دارد</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">افزونه به «<ph name="IMPORT_NAME" />» با نسخه حداقل «<ph name="IMPORT_VERSION" />» نیاز دارد اما تنها نسخه «<ph name="INSTALLED_VERSION" />» نصب شده است</translation>
 <translation id="4660476621274971848">نسخه موردانتظار «<ph name="EXPECTED_VERSION" />» است، اما نسخه «<ph name="NEW_ID" />» بود</translation>
 <translation id="471800408830181311">ارسال کلید خصوصی ناموفق بود.</translation>
-<translation id="4811956658694082538">‏بسته نصب نشد چون پردازش برنامه سودمند انجام نشد. سعی کنید chrome را راه‌اندازی مجدد نمایید و دوباره امتحان کنید.</translation>
+<translation id="1713780338723593808">‏بسته نصب نشد چون پردازش برنامه سودمند انجام نشد. سعی کنید chrome را راه‌اندازی مجدد نمایید و دوباره امتحان کنید.</translation>
 <translation id="4988792151665380515">صادر کردن کلید عمومی ناموفق بود.</translation>
 <translation id="501057610015570208">‏برنامه‌هایی که مشخصه مانیفست «kiosk_only» دارند باید در حالت کیوسک ChromeOS Flex نصب شوند.</translation>
 <translation id="5026754133087629784">وب‌نما: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">جدیدترین نسخه از "<ph name="EXTENSION_NAME" />" غیر فعال شده است زیرا به مجوزهای بیشتری نیاز دارد.</translation>
 <translation id="5242724311594467048">«<ph name="EXTENSION_NAME" />» فعال شود؟</translation>
 <translation id="5356315618422219272">Appview: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">‏حذف از Chromium</translation>
+<translation id="8935870030579407579">‏حذف از Saulium</translation>
 <translation id="5456409301717116725">این برنامهٔ افزودنی شامل فایل کلید «<ph name="KEY_PATH" />» است. احتمالاً نمی‌خواهید این کار را انجام دهید.</translation>
 <translation id="5485102783864353244">افزودن برنامه</translation>
 <translation id="5486326529110362464">مقدار ورودی برای کلید خصوصی باید وجود داشته باشد.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">سرپرست این دستگاه نصب <ph name="EXTENSION_NAME" /> را لازم می‌داند. این برنامه افزودنی نمی‌تواند حذف نصب شود.</translation>
 <translation id="6027032947578871493">محصول نامشخص <ph name="PRODUCT_ID" /> از <ph name="VENDOR_NAME" /> (شماره سریال <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> از فروشنده <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">‏برنامه‌ای دیگر در رایانه شما یک برنامه اضافه کرده است که ممکن است نحوه کارکرد Chromium را تغییر دهد.
+<translation id="781860506806892875">‏برنامه‌ای دیگر در رایانه شما یک برنامه اضافه کرده است که ممکن است نحوه کارکرد Saulium را تغییر دهد.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">خطا هنگام بارگیری برنامه افزودنی</translation>
-<translation id="6220551899604141979">‏‫<ph name="PARTNER_NAME" /> افزونه‌ای اضافه کرده است که ممکن است نحوه کارکرد Chrome را تغییر دهد.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">خواندن کلید خصوصی ناموفق بود.</translation>
-<translation id="6326175484149238433">‏حذف از Chrome</translation>
+
 <translation id="6391538222494443604">دایرکتوری ورودی باید بسته شود.</translation>
 <translation id="641087317769093025">برنامه افزودنی از حالت زیپ خارج نشد</translation>
 <translation id="6542618148162044354">«<ph name="APP_NAME" />» درخواست دسترسی به یک یا چند دستگاه شما را دارد:</translation>
@@ -121,8 +115,7 @@
 <translation id="7068383018033524534">فایل مانیفست نامعتبر است</translation>
 <translation id="7217838517480956708">سرپرست این دستگاه نصب <ph name="EXTENSION_NAME" /> را لازم کرده است. آن را نمی‌توان تغییر داد یا حذف کرد.</translation>
 <translation id="7287143125007575591">دسترسی رد شد.</translation>
-<translation id="760353356052806707">‏برنامه دیگری در رایانه شما یک برنامه اضافه کرده است که ممکن است نحوه کارکرد Chrome را تغییر دهد.
-<ph name="EXTENSION_NAME" /></translation>
+
 <translation id="7612608473764576263">‏مقدار ورودی برای کلید خصوصی باید قالب معتبری داشته باشد (فرمت PKCS#8، کدبندی‌شده به‌صورت PEM، کلید RSA)</translation>
 <translation id="7658239707568436148">لغو</translation>
 <translation id="7766838926148951335">پذیرفتن اجازه‌ها</translation>

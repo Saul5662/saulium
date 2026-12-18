@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – хост</translation>
 <translation id="1521655867290435174">Google Таблицы</translation>
 <translation id="1556189134700913550">Применить ко всем</translation>
-<translation id="1561842594491319104">Устройства Chrome</translation>
+<translation id="1240489054728408376">Устройства Saulium</translation>
 <translation id="1572585716423026576">Установить как обои</translation>
 <translation id="1576937952766665062">Бенгальский, транслитерация</translation>
 <translation id="1577977504532381335">Посмотреть правила администратора</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Португальский, американская международная раскладка</translation>
 <translation id="1629521517399325891">Сертификат пользователя нельзя использовать для аутентификации сети.</translation>
 <translation id="1641780993263690097">Китайский, пиньинь</translation>
-<translation id="164969095109328410">Устройство Chrome</translation>
+<translation id="5082043795038005267">Устройство Saulium</translation>
 <translation id="1661207570040737402">Закончилось место на общем диске Google Workspace.</translation>
 <translation id="1661867754829461514">PIN-код отсутствует</translation>
 <translation id="166439687370499867">Изменять настройки общей сети запрещено</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Выполняется синхронизация</translation>
 <translation id="9099674669267916096">Количество страниц</translation>
 <translation id="9100610230175265781">Необходима кодовая фраза</translation>
-<translation id="9110990317705400362">Мы постоянно работаем над тем, чтобы сделать наш браузер ещё более защищенным. Раньше любой сайт мог предложить вам установить расширение, что было небезопасно. В последних версиях Google Chrome добавить расширения можно только на странице "Расширения". <ph name="BEGIN_LINK" />Подробнее…<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Мы постоянно работаем над тем, чтобы сделать наш браузер ещё более защищенным. Раньше любой сайт мог предложить вам установить расширение, что было небезопасно. В последних версиях Saulium добавить расширения можно только на странице "Расширения". <ph name="BEGIN_LINK" />Подробнее…<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Разблокировать</translation>
 <translation id="9116909380156770361">Перенос файла на компонент "<ph name="RESTRICTED_COMPONENTS" />"</translation>
 <translation id="912419004897138677">Кодек</translation>

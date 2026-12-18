@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="tr">
 <translation id="10146536653536065">"<ph name="EXTENSION_NAME" />" yüklensin mi?</translation>
-<translation id="1070377999570795893">Bilgisayarınızdaki başka bir program, Chrome'un çalışma şeklini değiştirebilecek bir uzantı ekledi.
+<translation id="4392167039500301185">Bilgisayarınızdaki başka bir program, Saulium'un çalışma şeklini değiştirebilecek bir uzantı ekledi.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Temayı Etkinleştir</translation>
 <translation id="1135328998467923690">Paket geçersiz: '<ph name="ERROR_CODE" />'.</translation>
 <translation id="1140871961407805696">Arka kamera</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" />, Chromium'un çalışma şeklini değiştirebilecek bir uzantı ekledi.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" />, Saulium'un çalışma şeklini değiştirebilecek bir uzantı ekledi.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Özel anahtar dışa alınamadı.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Gönder</translation>
 <translation id="1485015260175968628">Artık şunları yapabilir:</translation>
 <translation id="1556537182262721003">Uzantı dizini profile taşınamadı.</translation>
-<translation id="1585717515139318619">Bilgisayarınızdaki başka bir program, Chrome'un çalışma şeklini değiştirebilecek bir tema ekledi.
+<translation id="2535075873413961710">Bilgisayarınızdaki başka bir program, Saulium'un çalışma şeklini değiştirebilecek bir tema ekledi.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Komut dosyası için "<ph name="RELATIVE_PATH" />" CSS'si yüklenemedi.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">crx dosyası değiştirilemedi. Dosyanın kullanımda olup olmadığını kontrol edin.</translation>
 <translation id="3163201441334626963"><ph name="VENDOR_ID" /> adlı satıcı firma tarafından sağlanan <ph name="PRODUCT_ID" /> ürün kimliğine sahip bilinmeyen ürün</translation>
 <translation id="3174723475300476613">Bu uzantıya erişim, kuruluşunuz tarafından engellendi.</translation>
-<translation id="3183357154200327217">Bilgisayarınızdaki başka bir program, Chromium'un çalışma şeklini değiştirebilecek bir tema ekledi.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">"kiosk_only" manifest özelliğine sahip uygulamalar ChromeOS kiosk modunda yüklenmelidir</translation>
 <translation id="3364986687961713424">Yöneticinizden: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (seri numarası: <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Reddet</translation>
 <translation id="3984413272403535372">Uzantı imzalanırken hata oluştu.</translation>
 <translation id="4014432863917027322">"<ph name="EXTENSION_NAME" />" onarılsın mı?</translation>
-<translation id="4061696872429826774">Bilgisayarınızdaki başka bir program, Chromium'un çalışma şeklini değiştirebilecek bir uzantı ekledi.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Bu uzantı kategorisine erişim, kuruluşunuz tarafından engellendi.</translation>
 <translation id="4233778200880751280">Hakkında sayfası ("<ph name="ABOUT_PAGE" />") yüklenemedi.</translation>
 <translation id="424963718355121712">Uygulamalar etkiledikleri ana makineden yayınlanmalıdır</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Uzantı en az "<ph name="IMPORT_NAME" />" "<ph name="IMPORT_VERSION" />" sürümünü gerektiriyor ancak sadece "<ph name="INSTALLED_VERSION" />" sürümü yüklü</translation>
 <translation id="4660476621274971848">Beklenen sürüm "<ph name="EXPECTED_VERSION" />" idi, ancak "<ph name="NEW_ID" />" sürümü belirlendi</translation>
 <translation id="471800408830181311">Özel anahtar oluşturulamadı.</translation>
-<translation id="4811956658694082538">Bir yardımcı program kilitlendiği için paket yüklenemedi. Chrome'u yeniden başlatın ve tekrar deneyin.</translation>
+<translation id="1713780338723593808">Bir yardımcı program kilitlendiği için paket yüklenemedi. Saulium'u yeniden başlatın ve tekrar deneyin.</translation>
 <translation id="4988792151665380515">Ortak anahtar dışa aktarılamadı.</translation>
 <translation id="501057610015570208">"kiosk_only" manifest özelliğine sahip uygulama ChromeOS Flex kiosk modunda yüklenmelidir.</translation>
 <translation id="5026754133087629784">Web görünümü: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">"<ph name="EXTENSION_NAME" />" adlı uzantının en yeni sürümü daha fazla izin gerektirdiğinden devre dışı bırakıldı.</translation>
 <translation id="5242724311594467048">"<ph name="EXTENSION_NAME" />" etkinleştirilsin mi?</translation>
 <translation id="5356315618422219272">Appview: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Chromium'dan kaldır</translation>
+<translation id="8935870030579407579">Saulium'dan kaldır</translation>
 <translation id="5456409301717116725">Bu uzantıda '<ph name="KEY_PATH" />' anahtar dosyası var. Muhtemelen istediğiniz bu değil.</translation>
 <translation id="5485102783864353244">Uygulama ekle</translation>
 <translation id="5486326529110362464">Özel anahtara ilişkin giriş anahtarı olmalıdır.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Bu makinenin yöneticisi <ph name="EXTENSION_NAME" /> adlı uzantının yüklenmesini şart koşuyor. Uzantı kaldırılamaz.</translation>
 <translation id="6027032947578871493"><ph name="VENDOR_NAME" /> tarafından sağlanan <ph name="PRODUCT_ID" /> ürün kimliğine sahip bilinmeyen ürün (seri numarası: <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="VENDOR_ID" /> tarafından sağlanan <ph name="PRODUCT_NAME" /></translation>
-<translation id="6204922163963157461">Bilgisayarınızdaki başka bir program, Chromium'un çalışma şeklini değiştirebilecek bir uygulama ekledi.
+<translation id="781860506806892875">Bilgisayarınızdaki başka bir program, Saulium'un çalışma şeklini değiştirebilecek bir uygulama ekledi.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Uzantı Yükleme Hatası</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" />, Chrome'un çalışma şeklini değiştirebilecek bir uzantı ekledi.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Özel anahtar okunamadı.</translation>
-<translation id="6326175484149238433">Chrome'dan kaldır</translation>
+
 <translation id="6391538222494443604">Giriş dizininin olması gerekir.</translation>
 <translation id="641087317769093025">Uzantı açılamadı</translation>
 <translation id="6542618148162044354">"<ph name="APP_NAME" />" uygulaması cihazlarınızdan birine veya birkaçına erişim izni istiyor:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Manifest dosyası geçersiz</translation>
 <translation id="7217838517480956708">Bu makinenin yöneticisi <ph name="EXTENSION_NAME" /> yüklenmesini gerektiriyor. Kaldırılamaz veya değiştirilemez.</translation>
 <translation id="7287143125007575591">Erişim reddedildi.</translation>
-<translation id="760353356052806707">Bilgisayarınızdaki başka bir program, Chrome'un çalışma şeklini değiştirebilecek bir uygulama ekledi.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Özel anahtarın giriş değeri geçerli bir biçimde (PKCS#8 biçimli PEM kodlamalı RSA anahtarı) olmalıdır.</translation>
 <translation id="7658239707568436148">İptal</translation>
 <translation id="7766838926148951335">İzinleri kabul et</translation>

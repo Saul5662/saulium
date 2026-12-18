@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Promocija obvestil z nasveti je zaprta</translation>
 <translation id="1036348656032585052">Izklop</translation>
 <translation id="1045899828449635435">Želite tudi izbrisati podatke s teh mest?</translation>
-<translation id="1049461303780085993">Preizkusite Geminija v Chromu in prejmite odgovore, ključne poudarke in drugo</translation>
+<translation id="8119206694965469671">Preizkusite Geminija v Chromu in prejmite odgovore, ključne poudarke in drugo</translation>
 <translation id="1049743911850919806">Anonimni način</translation>
 <translation id="1052842760770519282">Nekatera gesla niso dostopna</translation>
 <translation id="1057623954802068161">Pomik na vrh strani</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Pregled je končan!</translation>
 <translation id="1094555143448724771">Če si želite ogledati zavihke iz drugih naprav, sinhronizirajte zavihke in zgodovino</translation>
 <translation id="1100066534610197918">Odpri nov zavihek v skupini</translation>
-<translation id="1103142993930332957">Želite pomagati izboljšati Chrome?</translation>
+<translation id="3428961195587153831">Želite pomagati izboljšati Saulium?</translation>
 <translation id="1105960400813249514">Zajemanje slike</translation>
 <translation id="1108214977745280468">Vpogledi o strani</translation>
 <translation id="1108938384783527433">Sinhronizacija zgodovine</translation>
-<translation id="1109663842695712985">Nekateri podatki v Chromu še niso shranjeni v računu Google. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo neshranjeni podatki izbrisani.</translation>
+<translation id="6701273731449413440">Nekateri podatki v Chromu še niso shranjeni v računu Google. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo neshranjeni podatki izbrisani.</translation>
 <translation id="1111673857033749125">Tu bodo prikazani zaznamki, shranjeni v drugih napravah.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, zavihek s sliko v sliki</translation>
 <translation id="1126696498560056882">Upravljanje računov v tej napravi</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Ne ponudi prevajanja teh spletnih mest</translation>
 <translation id="1143193470214071120">Zapiranje okna ali upravljanje oken</translation>
 <translation id="1143486892058798649">Shrani povezavo kot …</translation>
-<translation id="1149644372535087155">Shranjevanje gesel v Chromu</translation>
+<translation id="936720583185190515">Shranjevanje gesel v Chromu</translation>
 <translation id="1149725087019908252">Pregled datoteke <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504">Aplikacija <ph name="APP_NAME" /> se bo odprla v Chromu. Če nadaljujete, se strinjate z <ph name="BEGIN_LINK1" />Googlovimi pogoji storitve<ph name="END_LINK1" /> in <ph name="BEGIN_LINK2" />dodatnimi pogoji storitve za Google Chrome in Chrome OS<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735">Aplikacija <ph name="APP_NAME" /> se bo odprla v Chromu. Če nadaljujete, se strinjate z <ph name="BEGIN_LINK1" />Googlovimi pogoji storitve<ph name="END_LINK1" /> in <ph name="BEGIN_LINK2" />dodatnimi pogoji storitve za Saulium in Chrome OS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">V Googlovem upravitelju gesel nimate shranjenih gesel.</translation>
 <translation id="115483310321669804">Uporaba gesla <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini v Chromu</translation>
+<translation id="3521477654515924782">Gemini v Chromu</translation>
 <translation id="1161065531352634524">Sinhronizacija zavihkov in zgodovine</translation>
 <translation id="1165109137568919258">Posnemite fotografijo ali dodajte sliko iz fotogalerije, če želite iskati</translation>
 <translation id="1173894706177603556">Preimenuj</translation>
-<translation id="1174479719160874822">Chrome bo zahteval spletno mesto za mobilne naprave, ko je zaslon ozek</translation>
-<translation id="1174759280027683968">Odprite Chrome</translation>
-<translation id="1175241315203286684">Skrbnik lahko na daljavo spreminja vaš profil in brskalnik, analizira podatke o brskalniku prek poročanja in izvaja druga potrebna opravila. Dejavnost v tej napravi morda tudi upravljajo zunaj Chroma.</translation>
+<translation id="917248996050131670">Saulium bo zahteval spletno mesto za mobilne naprave, ko je zaslon ozek</translation>
+<translation id="40232736700656918">Odprite Saulium</translation>
+<translation id="9184218862345754074">Skrbnik lahko na daljavo spreminja vaš profil in brskalnik, analizira podatke o brskalniku prek poročanja in izvaja druga potrebna opravila. Dejavnost v tej napravi morda tudi upravljajo zunaj Chroma.</translation>
 <translation id="1177863135347784049">Po meri</translation>
 <translation id="1181037720776840403">Odstrani</translation>
 <translation id="1183189057400844278">Če želite zagotoviti, da boste lahko v računu Google vedno uporabljali gesla, potrdite, da ste to vi</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Združi zavihke</translation>
 <translation id="1318262688555255786">Deljenje povezave do spletne strani <ph name="PAGE_TITLE" />. Vir: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Zgodovina krmarjenja je odprta</translation>
-<translation id="1331212799747679585">Posodobitev Chroma ni mogoča. Več možnosti.</translation>
-<translation id="1332501820983677155">Bližnjice za funkcije Google Chroma</translation>
+<translation id="6306517178789550515">Posodobitev Chroma ni mogoča. Več možnosti.</translation>
+<translation id="3568855777792054177">Bližnjice za funkcije Google Chroma</translation>
 <translation id="1333491156693005331">Nedavno preverjeno</translation>
 <translation id="1340839264183302272">Zapusti skupino</translation>
 <translation id="1342886103232377846">Če želite preveriti, ali so gesla ogrožena, odprite Googlovega upravitelja gesel</translation>
-<translation id="1343830902827845050">Prijava v Chrome</translation>
+<translation id="529208785204159023">Prijava v Saulium</translation>
 <translation id="1344653310988386453">Vključite povezavo do označitve</translation>
 <translation id="1355088659320425659">Zgodovina in zavihki</translation>
 <translation id="1363028406613469049">Posnetek</translation>
@@ -107,10 +107,10 @@
 <translation id="1381838868249179644">Zaradi zagotavljanja vaše varnosti so bila za nekatera spletna mesta odstranjena dovoljenja</translation>
 <translation id="1383876407941801731">Išči</translation>
 <translation id="1384568202352682721">Shrani kot …</translation>
-<translation id="1390418506739274310">Morda bo prikazana zgodovina drugih aplikacij, ki odpirajo povezave v Chromu. V računu Google so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Morda bo prikazana zgodovina drugih aplikacij, ki odpirajo povezave v Chromu. V računu Google so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Razdelek na dnu zaslona z vpogledi v cene, odprt v polni višini</translation>
 <translation id="1397811292916898096">Iskanje z iskalnikom <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">V računu Google lahko <ph name="BEGIN_LINK1" />upravljate, kateri podatki v Chromu se shranjujejo<ph name="END_LINK1" />.
+<translation id="3900865506475238880">V računu Google lahko <ph name="BEGIN_LINK1" />upravljate, kateri podatki v Chromu se shranjujejo<ph name="END_LINK1" />.
 
 Če želite več nastavitev, ki uporabljajo podatke za izboljšanje izkušnje v Chromu, odprite <ph name="BEGIN_LINK2" />Googlove storitve<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Temna tema</translation>
@@ -128,11 +128,11 @@
 <translation id="1455845192930279203">Ali želite vseeno prenesti datoteko »<ph name="FILE_NAME" />« (<ph name="FILE_SIZE" />) iz domene <ph name="DOWNLOAD_DOMAIN" />?</translation>
 <translation id="1460751212339734034">Prihranite čas in manj vnašajte</translation>
 <translation id="146522654774760805">Gesla in samodejno izpolnjevanje</translation>
-<translation id="1466383950273130737">Izbierite Chromov jezik</translation>
+<translation id="3834921421977260690">Izbierite Chromov jezik</translation>
 <translation id="1473344277210704336">Gemini in vaše osnovne funkcije v novi spodnji orodni vrstici</translation>
 <translation id="1477626028522505441">Prenos datoteke <ph name="FILE_NAME" /> ni uspel zaradi težav s strežnikom.</translation>
 <translation id="147982357559798527">Spremenjeno</translation>
-<translation id="1480287803138246127">Del vaše zgodovine morda ne bo prikazan tukaj. Če si želite ogledati vso zgodovino uporabe Chroma, odprite celotno zgodovino uporabe Chroma.</translation>
+<translation id="5620855190243665221">Del vaše zgodovine morda ne bo prikazan tukaj. Če si želite ogledati vso zgodovino uporabe Chroma, odprite celotno zgodovino uporabe Chroma.</translation>
 <translation id="1483493594462132177">Pošlji</translation>
 <translation id="1485343711570311792">Odpri v aplikaciji <ph name="NATIVE_APP_NAME" /> • iz naprave <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Nazaj na zavihek</translation>
@@ -144,17 +144,17 @@
 <translation id="1515901671075971249">Bližnjice za pomikanje po zavihkih</translation>
 <translation id="1516966594427080024">Odpiranje novega okna v anonimnem načinu.</translation>
 <translation id="152204906462707884">Hitro izbrišite zgodovino brskanja in prevzemite več nadzora nad zasebnostjo</translation>
-<translation id="153446405401665083">Na voljo je nova različica Chroma</translation>
+<translation id="3264930940333532086">Na voljo je nova različica Chroma</translation>
 <translation id="1537160738459068682">Odpiranje elementov orodij za razvijalce</translation>
 <translation id="1540012742443808215">Naslovna vrstica je trenutno na vrhu</translation>
 <translation id="1543035591122163372">Prijavite se, da boste lahko dostopali do gesel in drugega v <ph name="DEVICE_TYPE" /></translation>
-<translation id="1544084554881119930">Plačilna sredstva in naslovi ne bodo šifrirani. Zgodovina brskanja v Chromu se ne bo sinhronizirala.
+<translation id="5711164346322532304">Plačilna sredstva in naslovi ne bodo šifrirani. Zgodovina brskanja v Chromu se ne bo sinhronizirala.
 Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni poslano Googlu in ga Google ne hrani. Če pozabite geslo ali želite to nastavitev spremeniti, <ph name="BEGIN_LINK" />izbrišite podatke iz Chroma v računu<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Če želite upravljati račun Google, se dotaknite gumba »Upravljanje računa«</translation>
 <translation id="1549000191223877751">Premik v drugo okno</translation>
-<translation id="1553358976309200471">Posodobi Chrome</translation>
+<translation id="8367308539558782651">Posodobi Saulium</translation>
 <translation id="1554352084785952638">V iskalniku <ph name="SEARCH_ENGINE" /> poišči »<ph name="SEARCH_TERMS" />«</translation>
-<translation id="1554532453982918912">Pomagajte izboljšati Chrome za ljudi, ki ga uporabljajo tako kot vi.</translation>
+<translation id="6136814146464881238">Pomagajte izboljšati Saulium za ljudi, ki ga uporabljajo tako kot vi.</translation>
 <translation id="1557806604681757705">računalniku</translation>
 <translation id="1568636008098739136">Poslušanje te strani. Če želite urediti to bližnjico, pridržite.</translation>
 <translation id="1571041387761170095">Ni šibkih ali znova uporabljenih gesel</translation>
@@ -167,7 +167,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, zavihek za deljenje</translation>
 <translation id="1601378265092360672">Med podatki brskanja so zgodovina brskanja, piškotki in drugi podatki spletnih mest, predpomnjene slike in datoteke ter odprti zavihki</translation>
 <translation id="160275202205869636">Če je ta možnost vklopljena, uporabljate in shranjujete podatke v računu Google. Če je izklopljena, se podatki shranjujejo samo v tej napravi.</translation>
-<translation id="160403827062749147">Pozdravljeni v Googlu Chrome, najvarnejšem brskalniku na svetu</translation>
+<translation id="4304143205065004662">Pozdravljeni v Googlu Saulium, najvarnejšem brskalniku na svetu</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Odstranitev 1 izbranega elementa}one{Odstranitev # izbranega elementa}two{Odstranitev # izbranih elementov}few{Odstranitev # izbranih elementov}other{Odstranitev # izbranih elementov}}</translation>
 <translation id="1639239467298939599">Nalaganje</translation>
 <translation id="1641113438599504367">Varno brskanje</translation>
@@ -184,16 +184,16 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="1702907158640575240">Upravljan brskalnik</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, pripeti anonimni zavihek</translation>
 <translation id="1718835860248848330">Zadnja ura</translation>
-<translation id="1726477445370128854">Brskanje in iskanje sta hitrejša, ko Chrome vnaprej naloži strani, za katere meni, da jih boste morda obiskali.</translation>
+<translation id="1324979408765226679">Brskanje in iskanje sta hitrejša, ko Saulium vnaprej naloži strani, za katere meni, da jih boste morda obiskali.</translation>
 <translation id="1728803206919861584">Želite ključ za dostop shraniti zunaj anonimnega načina?</translation>
 <translation id="1732514748744806741">Če bodo vaša gesla ogrožena, vas bomo o tem obvestili</translation>
-<translation id="1737694586321018892">Izberite Chromovo najmočnejšo varnost</translation>
+<translation id="6110345643148240019">Izberite Chromovo najmočnejšo varnost</translation>
 <translation id="1749561566933687563">Sinhroniziranje zaznamkov</translation>
 <translation id="1750238553597293878">Še naprej uporabljajte gesla v računu Google</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Obnovitev okna <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Strani, 1 stran na seznamu}one{Strani, # stran na seznamu}two{Strani, # strani na seznamu}few{Strani, # strani na seznamu}other{Strani, # strani na seznamu}}</translation>
-<translation id="1771929606532798550">Podatki o vaši uporabi Chroma se pošljejo Googlu, vendar niso povezani z vami.\n\nČe se Chrome zruši, podrobnosti o zrušitvi morda vključujejo nekatere osebne podatke.\n\nČe zgodovino sinhronizirate z računom Google, meritve morda vključujejo tudi podatke o URL-jih, ki jih obiščete.</translation>
+<translation id="2539559354489985902">Podatki o vaši uporabi Chroma se pošljejo Googlu, vendar niso povezani z vami.\n\nČe se Saulium zruši, podrobnosti o zrušitvi morda vključujejo nekatere osebne podatke.\n\nČe zgodovino sinhronizirate z računom Google, meritve morda vključujejo tudi podatke o URL-jih, ki jih obiščete.</translation>
 <translation id="1778457539567749232">Označitev kot neprebrano</translation>
 <translation id="1779766957982586368">Zapre okno</translation>
 <translation id="1780023393214832643">Gesla so shranjena v računu <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="1791662854739702043">Nameščeno</translation>
 <translation id="1792959175193046959">Kadar koli lahko spremenite privzeto mesto za prenose</translation>
 <translation id="1796666869097395659">Minimizirajte zavihek, da se boste pozneje lahko vrnili nanj</translation>
-<translation id="1799920918471566157">Nasveti za Chrome</translation>
+<translation id="8218175829896021979">Nasveti za Saulium</translation>
 <translation id="1803799720926799756">Velikost datoteke</translation>
 <translation id="1807246157184219062">Svetlo</translation>
 <translation id="1807709131360304325">Odpiranje novega okna</translation>
@@ -213,12 +213,12 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="1824902652744048041">Dotaknite se »Izbriši podatke brskanja«</translation>
 <translation id="1829244130665387512">Poiščite na strani</translation>
 <translation id="1832459821645506983">Da, sem za</translation>
-<translation id="1845958458910716240">Zaradi zaščite podatkov dovolite Chromu, da odstrani dovoljenja za spletna mesta, ki jih nedavno niste obiskali</translation>
+<translation id="1923826226069171030">Zaradi zaščite podatkov dovolite Chromu, da odstrani dovoljenja za spletna mesta, ki jih nedavno niste obiskali</translation>
 <translation id="1851551847729706116">Deljenje zavihka <ph name="TAB_NAME" /> s tem zavihkom</translation>
 <translation id="1855268219431673036">Stran <ph name="CURRENT_PAGE" /> od <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Varnejša gesla, hitrejša prijava</translation>
-<translation id="1871098866036088250">Odpri v brskalniku Chrome</translation>
-<translation id="1877026089748256423">Chrome je zastarel</translation>
+<translation id="7796102400629703370">Odpri v brskalniku Saulium</translation>
+<translation id="3823646747582353721">Saulium je zastarel</translation>
 <translation id="1877073879466606884">Profil, v katerega ste prijavljeni, je upravljani profil. Skrbnik lahko na daljavo spreminja nastavitve profila, analizira podatke o brskalniku prek poročanja in izvaja druga potrebna opravila.</translation>
 <translation id="1879904908408734349">Razdelek na dnu zaslona za prijavo je zaprt</translation>
 <translation id="1883903952484604915">Moje datoteke</translation>
@@ -231,7 +231,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="1912367671208932516">Odpiranje menija razširitev</translation>
 <translation id="191726024256261717">Pregled dovoljenj</translation>
 <translation id="1917766536967060661">Takoj boste izgubili dostop do skupine zavihkov »<ph name="GROUP_NAME" />« in član <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) ne bo več mogel komunicirati z vami v Googlovih storitvah.</translation>
-<translation id="1919130412786645364">Omogočanje prijave v Chrome</translation>
+<translation id="3392524557677446766">Omogočanje prijave v Saulium</translation>
 <translation id="1922362554271624559">Predlagani jeziki</translation>
 <translation id="1924255092154549435">Zavihek je razširjen</translation>
 <translation id="1925021887439448749">Vnesite spletni naslov po meri</translation>
@@ -241,10 +241,10 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="1943398124995840148">Odprti zavihki imajo zdaj posodobljen videz v RR-ju</translation>
 <translation id="1944535645109964458">Ključi za dostop niso na voljo</translation>
 <translation id="1957557050935255529">Nalaganje PDF-ja …</translation>
-<translation id="1960290143419248813">Posodobitve za Chrome v tej različici Androida niso več podprte.</translation>
+<translation id="534552750951051838">Posodobitve za Saulium v tej različici Androida niso več podprte.</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, večkrat izbrani zavihek z zvokom</translation>
 <translation id="1963976881984600709">Standardna zaščita</translation>
-<translation id="1969037871259811890">Če izbrišete podatke brskanja, se ne odjavite iz računa Google. To storite tako, da se <ph name="BEGIN_LINK1" />odjavite iz Chroma<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Če izbrišete podatke brskanja, se ne odjavite iz računa Google. To storite tako, da se <ph name="BEGIN_LINK1" />odjavite iz Chroma<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Obdrži</translation>
 <translation id="1973912524893600642">Ohrani podatke</translation>
 <translation id="1974060860693918893">Dodatno</translation>
@@ -259,11 +259,11 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="200114059308480249">Želite vključiti sobesedilo v iskanja v Googlu?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, pripeti anonimni zavihek z izklopljenim zvokom</translation>
 <translation id="2021896219286479412">Kontrol. za mesto v celo. načinu</translation>
-<translation id="2022369817198611683">Kar najbolje izkoristite Gemini v Chromovi orodni vrstici. Pridržite, če želite prilagoditi.</translation>
+<translation id="1404012651854088266">Kar najbolje izkoristite Gemini v Chromovi orodni vrstici. Pridržite, če želite prilagoditi.</translation>
 <translation id="2024195579772565064">Izbris iskalnika</translation>
 <translation id="2029669011553795746">Možnost omogočanja obvestil z nasveti je odprta pri polovični višini</translation>
 <translation id="2038563949887743358">Vklop možnosti »Zahteva za namizno spletno mesto«</translation>
-<translation id="204321170514947529">Aplikacija <ph name="APP_NAME" /> ima prav tako podatke v Chromu</translation>
+<translation id="5776127760307217316">Aplikacija <ph name="APP_NAME" /> ima prav tako podatke v Chromu</translation>
 <translation id="2047378580182589770">Dotaknite se in pridržite, če želite preklopiti iz anonimnega načina</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /><ph name="SEPARATOR" /><ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Kadar je le mogoče, uporabite HTTPS, pred nalaganjem spletnih mest, ki ga ne podpirajo, pa prejmete opozorilo. Te nastavitve ne morete spremeniti, ker je omogočena dodatna zaščita.</translation>
@@ -286,11 +286,11 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2138283760993967204">Ikona za upravljanje</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, izbrani zavihek za snemanje</translation>
 <translation id="2141396931810938595">Na podlagi uporabe</translation>
-<translation id="2145315049852051678">Chrome redno preverja, ali so v brskalniku na voljo najvarnejše nastavitve. Če boste morali kaj pregledati, vam bomo sporočili.</translation>
+<translation id="3004172059860029595">Saulium redno preverja, ali so v brskalniku na voljo najvarnejše nastavitve. Če boste morali kaj pregledati, vam bomo sporočili.</translation>
 <translation id="2149968176347646218">Povezava ni varna</translation>
 <translation id="2149973817440762519">Uredi zaznamek</translation>
 <translation id="2158475082070321257">Kopiraj povezavo do označitve</translation>
-<translation id="2163089732491971196">Če želite v računu Google uporabljati in shranjevati podatke iz Chroma, vnesite geslo</translation>
+<translation id="8950787998820185833">Če želite v računu Google uporabljati in shranjevati podatke iz Chroma, vnesite geslo</translation>
 <translation id="2164015935042801524">Z desnim gumbom kliknite tukaj za navpični prikaz zavihkov</translation>
 <translation id="2166228530126694506">Različica <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Opisi slik so izklopljeni</translation>
@@ -304,12 +304,12 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2190355936436201913">(prazno)</translation>
 <translation id="219283042927675668">Zavihki v skupini</translation>
 <translation id="2194856509914051091">Kaj morate upoštevati</translation>
-<translation id="2195339740518523951">Izberite Chromovo najmočnejšo varnost</translation>
+<translation id="1897235140598212200">Izberite Chromovo najmočnejšo varnost</translation>
 <translation id="2196695604589508993">Odpri zgodovino</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, pripeti zavihek za deljenje</translation>
 <translation id="22091350895006575">Dodajanje uporabniškega imena</translation>
 <translation id="2211043920024403606">Informacije o profilu</translation>
-<translation id="221494669172414749">Če odprete Chrome brez zaklepanja profila, bodo shranjena gesla in plačilna sredstva odstranjena iz avtomobila. Z zaklepanjem profila poskrbite za varnost teh podatkov.</translation>
+<translation id="1434275112160210775">Če odprete Saulium brez zaklepanja profila, bodo shranjena gesla in plačilna sredstva odstranjena iz avtomobila. Z zaklepanjem profila poskrbite za varnost teh podatkov.</translation>
 <translation id="2220529011494928058">Prijavite težavo</translation>
 <translation id="2226826835915474236">Neaktivne bližnjice</translation>
 <translation id="2227179592712503583">Odstrani predlog</translation>
@@ -344,10 +344,10 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2330243730505117832">Podokno »Izbira naprave« je zaprto.</translation>
 <translation id="2332515770639153015">Izboljšano varno brskanje je vklopljeno</translation>
 <translation id="233375395665273385">Izbriši in se odjavi</translation>
-<translation id="2334275697832662087">Chromova varnost, ki uporablja umetno inteligenco, vas ščiti pred spletnimi grožnjami, da lahko brskate po spletu z večjo gotovostjo</translation>
+<translation id="5542586461621125664">Chromova varnost, ki uporablja umetno inteligenco, vas ščiti pred spletnimi grožnjami, da lahko brskate po spletu z večjo gotovostjo</translation>
 <translation id="2335758110242123814">Odpri skupino</translation>
 <translation id="2341410551640223969">Aplikacije <ph name="WEBAPK_NAME" /> ni bilo mogoče namestiti.</translation>
-<translation id="2349710944427398404">Skupna količina podatkov, ki jih uporablja Chrome, vključno z računi, zaznamki in shranjenimi nastavitvami.</translation>
+<translation id="536705026755000902">Skupna količina podatkov, ki jih uporablja Saulium, vključno z računi, zaznamki in shranjenimi nastavitvami.</translation>
 <translation id="2354001756790975382">Drugi zaznamki</translation>
 <translation id="235789365079050412">Googlov pravilnik o zasebnosti</translation>
 <translation id="2359808026110333948">Naprej</translation>
@@ -370,7 +370,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2415037988255164008">Želite obnoviti okna?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Videoposnetki, 1 videoposnetek na seznamu}one{Videoposnetki, # videoposnetek na seznamu}two{Videoposnetki, # videoposnetka na seznamu}few{Videoposnetki, # videoposnetki na seznamu}other{Videoposnetki, # videoposnetkov na seznamu}}</translation>
 <translation id="2433507940547922241">Videz</translation>
-<translation id="2449931042095204989">Ko Googlovo spletno mesto ali aplikacija zahteva zasebno vnaprejšnje nalaganje povezav na svoji strani, Chrome šifrira in vnaprej naloži strani prek Googlovih strežnikov brez piškotkov. S tem je skrita vaša identiteta na vnaprej naloženem mestu.</translation>
+<translation id="9088890809327633838">Ko Googlovo spletno mesto ali aplikacija zahteva zasebno vnaprejšnje nalaganje povezav na svoji strani, Saulium šifrira in vnaprej naloži strani prek Googlovih strežnikov brez piškotkov. S tem je skrita vaša identiteta na vnaprej naloženem mestu.</translation>
 <translation id="2450019289047528273">Plačilna sredstva in drugi podatki iz Google Denarnice</translation>
 <translation id="2450083983707403292">Ali želite znova začeti prenos datoteke <ph name="FILE_NAME" />?</translation>
 <translation id="2451607499823206582">Spremljanje</translation>
@@ -379,19 +379,19 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, večkrat izbrani zavihek z izklopljenim zvokom</translation>
 <translation id="2468444275314013497">Vaš brskalnik je videti v redu</translation>
 <translation id="2471632347767899461">Poskusite iskati v centru za pomoč</translation>
-<translation id="2472163211318554013">Prijavite se, če želite čim bolje izkoristiti Chrome</translation>
+<translation id="4316384094331904010">Prijavite se, če želite čim bolje izkoristiti Saulium</translation>
 <translation id="247737702124049222">Opisi slik so vklopljeni</translation>
 <translation id="2479148705183875116">V nastavitve</translation>
 <translation id="2482878487686419369">Obvestila</translation>
 <translation id="2496180316473517155">Zgodovina brskanja</translation>
-<translation id="250020030759455918">Prikazano bo stanje prijave na spletnem mestu <ph name="SITE_NAME" />, podatki brskanja in podatki spletnega mesta v Chromu.</translation>
+<translation id="9035329485042201547">Prikazano bo stanje prijave na spletnem mestu <ph name="SITE_NAME" />, podatki brskanja in podatki spletnega mesta v Chromu.</translation>
 <translation id="2501278716633472235">Nazaj</translation>
 <translation id="2510106555128151389">Nameščanje aplikacije <ph name="WEBAPK_NAME" /> …</translation>
 <translation id="2512234228327349533">Iskanje možnosti nakupa</translation>
 <translation id="2513403576141822879">Če vas zanima več nastavitev, povezanih z zasebnostjo, varnostjo in zbiranjem podatkov, si oglejte razdelek <ph name="BEGIN_LINK" />Sinhronizacija in Googlove storitve<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">List polne velikosti</translation>
 <translation id="2523184218357549926">Googlu pošlje URL-je strani, ki jih obiščete</translation>
-<translation id="2523492931736391680">Vaše delo je varno v Chromu</translation>
+<translation id="1954351283295960783">Vaše delo je varno v Chromu</translation>
 <translation id="2524132927880411790">Odpiranje glasovnega iskanja aplikacije Google</translation>
 <translation id="2527209463677295330">Če vključite več besedila na strani, bodo morda prikazani boljši rezultati.</translation>
 <translation id="2527779675047087889">Skrivanje vsebine odložišča</translation>
@@ -411,9 +411,9 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="257088987046510401">Teme</translation>
 <translation id="2571711316400087311">Ponudi pošiljanje strani v drugih jezikih v Google Prevajalnik</translation>
 <translation id="2571834852878229351">Ustvari lastno geslo</translation>
-<translation id="2574249610672786438">Če si želite ogledati zavihke iz naprav, v katerih uporabljate Chrome, se prijavite v vseh napravah</translation>
+<translation id="8548744870982686650">Če si želite ogledati zavihke iz naprav, v katerih uporabljate Saulium, se prijavite v vseh napravah</translation>
 <translation id="2577981599306533385">Uporabnik <ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) bo takoj izgubil dostop do skupine zavihkov »<ph name="GROUP_NAME" />« in ne bo več mogel komunicirati z vami v Googlovih storitvah.</translation>
-<translation id="2581165646603367611">S tem bodo izbrisani piškotki, predpomnilnik in drugi podatki spletnih mest, ki se Chromu ne zdijo pomembni.</translation>
+<translation id="3867380593265735237">S tem bodo izbrisani piškotki, predpomnilnik in drugi podatki spletnih mest, ki se Chromu ne zdijo pomembni.</translation>
 <translation id="2587052924345400782">Na voljo je nov. različica</translation>
 <translation id="2593272815202181319">Stalna širina</translation>
 <translation id="2604138917550693049">Išči sliko z Googlom Lens</translation>
@@ -453,8 +453,8 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2779651927720337254">ni uspelo</translation>
 <translation id="2781151931089541271">Še 1 s</translation>
 <translation id="2789486458103222910">V redu</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome je našel znova uporabljeno geslo, ki ga lahko izboljšate}one{Chrome je našel # znova uporabljeno geslo, ki ga lahko izboljšate}two{Chrome je našel # znova uporabljeni gesli, ki ju lahko izboljšate}few{Chrome je našel # znova uporabljena gesla, ki jih lahko izboljšate}other{Chrome je našel # znova uporabljenih gesel, ki jih lahko izboljšate}}</translation>
-<translation id="2794551654724114396">Vklopite obvestila, če želite prejemati koristne nasvete, s katerimi boste lahko izkoristili najboljše, kar ponuja Chrome</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium je našel znova uporabljeno geslo, ki ga lahko izboljšate}one{Saulium je našel # znova uporabljeno geslo, ki ga lahko izboljšate}two{Saulium je našel # znova uporabljeni gesli, ki ju lahko izboljšate}few{Saulium je našel # znova uporabljena gesla, ki jih lahko izboljšate}other{Saulium je našel # znova uporabljenih gesel, ki jih lahko izboljšate}}</translation>
+<translation id="5750172115350771481">Vklopite obvestila, če želite prejemati koristne nasvete, s katerimi boste lahko izkoristili najboljše, kar ponuja Saulium</translation>
 <translation id="2798977804328097977">Preprosto nadaljujte v kateri koli napravi</translation>
 <translation id="2805210243313393104">Dostop do zaznamkov in drugih podatkov v vseh vaših napravah</translation>
 <translation id="2820047235535485532">Izberete lahko, kateri podatki se shranijo v račun Google, <ph name="ACCOUNT_EMAIL" />.\nTe elemente si lahko tudi ogledate in jih upravljate v zaznamkih, na bralnem seznamu ali v upravitelju gesel.</translation>
@@ -475,11 +475,11 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2871733351037274014">Vnaprejšnje nalaganje strani</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> želi, da odobrite to spletno mesto:</translation>
 <translation id="2876556152483133018">Iskanje po spletnih mestih</translation>
-<translation id="2876628302275096482">Preberite več o tem, <ph name="BEGIN_LINK" />kako Chrome zagotavlja zasebnost vaših podatkov<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Preberite več o tem, <ph name="BEGIN_LINK" />kako Saulium zagotavlja zasebnost vaših podatkov<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Vprašajte Geminija o čemer koli na strani</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, večkrat izbrani anonimni zavihek za deljenje</translation>
 <translation id="2885355868600171871">Pomik na naslovno vrstico</translation>
-<translation id="2888126860611144412">O brskalniku Chrome</translation>
+<translation id="4514658115898214366">O brskalniku Saulium</translation>
 <translation id="2891154217021530873">Ustavi nalaganje strani</translation>
 <translation id="2893168226686371498">Privzeti brskalnik</translation>
 <translation id="2894821468041866720">Ne upočasni delovanja brskalnika ali naprave.</translation>
@@ -497,7 +497,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2932150158123903946">Shranjeni podatki aplikacije Google <ph name="APP_NAME" /></translation>
 <translation id="2932222164150889403">Tipkovnica se ne bo spremenila.</translation>
 <translation id="2936830831577265247">Zaklenjen anonimni način</translation>
-<translation id="2936980480904111527">Obvestila v Chromu olajšajo stvari</translation>
+<translation id="8850755240212194165">Obvestila v Chromu olajšajo stvari</translation>
 <translation id="2939908794993783865">Dodatna neaktivna spletna mesta</translation>
 <translation id="2940075786175545812">Možnost odobritve ali neodobritve spletnega mesta</translation>
 <translation id="2942036813789421260">Zavihek za predogled je zaprt</translation>
@@ -514,7 +514,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="2984978667043170458">Vključitev sobesedila v iskanja v Googlu</translation>
 <translation id="2988638966064514052">Okrepite gesla</translation>
 <translation id="2989523299700148168">Nedavno obiskano</translation>
-<translation id="2991167882679440829">Gesla in drugi podatki v Chromu, ki ste jih shranili v računu Google, bodo odstranjeni iz te naprave. Če jih želite znova uporabljati v Chromu, se znova prijavite.</translation>
+<translation id="1109885757124788320">Gesla in drugi podatki v Chromu, ki ste jih shranili v računu Google, bodo odstranjeni iz te naprave. Če jih želite znova uporabljati v Chromu, se znova prijavite.</translation>
 <translation id="2992473221983447149">Opisi slik</translation>
 <translation id="2996291259634659425">Ustvarjanje gesla</translation>
 <translation id="2996682533106928201">Dotaknite se za opustitev</translation>
@@ -529,16 +529,16 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, izbrani zavihek za deljenje</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Poiščite pomoč<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Spremljanje cene</translation>
-<translation id="3037517125981011456">Pokaže pozive za prijavo v Chrome.</translation>
+<translation id="8467267280129702209">Pokaže pozive za prijavo v Saulium.</translation>
 <translation id="3044436568790455247">Podokno »Izbira naprave« je odprto pri polni višini.</translation>
 <translation id="3057938290530993634">Pridržite, če želite pripeti najbolj obiskana spletna mesta za preprost dostop</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> zaznamek}one{<ph name="BOOKMARKS_COUNT_MANY" /> zaznamek}two{<ph name="BOOKMARKS_COUNT_MANY" /> zaznamka}few{<ph name="BOOKMARKS_COUNT_MANY" /> zaznamki}other{<ph name="BOOKMARKS_COUNT_MANY" /> zaznamkov}}</translation>
-<translation id="3062802207422175757">Članki na temo vaših zanimanj v Chromu</translation>
+<translation id="7273443357539971501">Članki na temo vaših zanimanj v Chromu</translation>
 <translation id="3066107845790462226">Prenos videosličice</translation>
 <translation id="3066573403916685335">Premik dol</translation>
 <translation id="3067505415088964188">Cena je nizka</translation>
 <translation id="3070005020161560471">Samodejno prevedi</translation>
-<translation id="3072980200212375806">Aplikacija <ph name="APP_NAME" /> se bo odprla v Chromu. Če nadaljujete, se strinjate z <ph name="BEGIN_LINK1" />Googlovimi pogoji storitve<ph name="END_LINK1" /> in <ph name="BEGIN_LINK2" />dodatnimi pogoji storitve za Google Chrome in Chrome OS<ph name="END_LINK2" />. Uporablja se tudi <ph name="BEGIN_LINK3" />pravilnik o zasebnosti<ph name="END_LINK3" />.</translation>
+<translation id="474387317436187632">Aplikacija <ph name="APP_NAME" /> se bo odprla v Chromu. Če nadaljujete, se strinjate z <ph name="BEGIN_LINK1" />Googlovimi pogoji storitve<ph name="END_LINK1" /> in <ph name="BEGIN_LINK2" />dodatnimi pogoji storitve za Saulium in Chrome OS<ph name="END_LINK2" />. Uporablja se tudi <ph name="BEGIN_LINK3" />pravilnik o zasebnosti<ph name="END_LINK3" />.</translation>
 <translation id="3075397426753215787">Izberite napravo.</translation>
 <translation id="3080375898390966733">Išči po zavihku z Googlom Lens</translation>
 <translation id="3080525922482950719">Strani lahko shranite, če želite brati pozneje ali brez povezave</translation>
@@ -553,7 +553,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3132267803114336523">Če želite zapreti vsa anonimna okna, se dotaknite indikatorja anonimnega načina</translation>
 <translation id="3134385238404760368">Ni nedavnih zavihkov</translation>
 <translation id="3135655388926735587">Dotaknite se Nedavni zavihki</translation>
-<translation id="314939179385989105">Chromova začetna stran</translation>
+<translation id="6062199966429406995">Chromova začetna stran</translation>
 <translation id="3158667104057012316">Ročno razvrščanje</translation>
 <translation id="3159335509547415276">Preberite več o blokiranih računih</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, odpre se na novem zavihku</translation>
@@ -575,7 +575,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3237087289225714896">Standardno vnaprejšnje nalaganje:</translation>
 <translation id="3243650379537999343">Risanje</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Če delite tudi poročila o uporabi Chroma, so v teh poročilih vključeni URL-ji, ki jih obiščete.</translation>
+<translation id="314783311130061389">Če delite tudi poročila o uporabi Chroma, so v teh poročilih vključeni URL-ji, ki jih obiščete.</translation>
 <translation id="3250563604907490871">Opisi slik se bodo nadaljevali, ko vzpostavite povezavo z omrežjem Wi-Fi</translation>
 <translation id="3254409185687681395">Zaznamujte to stran</translation>
 <translation id="3265093782546847662">Vse strani domene <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3384347053049321195">Skupna raba slike</translation>
 <translation id="3385749568468586663">Gemini ni na voljo v anonimnem načinu</translation>
 <translation id="3387650086002190359">Prenos datoteke <ph name="FILE_NAME" /> ni uspel zaradi napak v datotečnem sistemu.</translation>
-<translation id="3391311825344469964">Okna lahko upravljate v Chromovem upravitelju oken</translation>
+<translation id="2487274515519639156">Okna lahko upravljate v Chromovem upravitelju oken</translation>
 <translation id="3410151451624226773">Upravljanje v Googlovem upravitelju gesel</translation>
 <translation id="3417835166382867856">Iskanje zavihkov</translation>
 <translation id="3430670036890315772">Če izklopite zaklepanje profila, se shranjeni podatki odstranijo</translation>
@@ -616,18 +616,18 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3439276997620616816">Tukaj bodo prikazani nedavni zavihki</translation>
 <translation id="3443221991560634068">Vnovično nalaganje trenutne strani</translation>
 <translation id="3444179773590444986">Želite poslati povratne informacije o temni temi za spletna mesta?</translation>
-<translation id="3452832259067974318">Chrome zaradi varstva vaše zasebnosti ne bo samodejno izpolnil polja za vnos gesla.</translation>
+<translation id="2041574068175645445">Saulium zaradi varstva vaše zasebnosti ne bo samodejno izpolnil polja za vnos gesla.</translation>
 <translation id="3474624961160222204">Nadaljuj kot <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Izberete lahko iskalnik</translation>
 <translation id="3479552764303398839">Ne zdaj</translation>
 <translation id="3482805106082349287">Iščite s tipkovnico, glasom, anonimnim načinom ali fotoaparatom</translation>
-<translation id="3487903178221457900">Izvožena datoteka je morda dostopna drugim, vključno z aplikacijami. Ko gesla izvozite, bodo izbrisana iz Chroma.</translation>
+<translation id="4062962454725217387">Izvožena datoteka je morda dostopna drugim, vključno z aplikacijami. Ko gesla izvozite, bodo izbrisana iz Chroma.</translation>
 <translation id="3488199663160411179">ime</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Preberite več<ph name="END_LINK" /> o predlagani vsebini</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Najprej najstarejši</translation>
 <translation id="3507132249039706973">Standardna zaščita je vklopljena</translation>
-<translation id="3509330069915219067">Brez povezave. Chrome ne more preveriti, ali so na voljo posodobitve.</translation>
+<translation id="29776898140742171">Brez povezave. Saulium ne more preveriti, ali so na voljo posodobitve.</translation>
 <translation id="3513019849832307207">Pridruži se in odpri</translation>
 <translation id="3513704683820682405">Obogatena resničnost</translation>
 <translation id="3516053221628030540">Odpri Google Play</translation>
@@ -662,13 +662,13 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{in še 1 spletno mesto}one{in še # spletno mesto}two{in še # spletni mesti}few{in še # spletna mesta}other{in še # spletnih mest}}</translation>
 <translation id="3625870480639975468">Ponastavi povečavo/pomanjšavo</translation>
 <translation id="3631987586758005671">Deljenje z napravo <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome lahko preveri gesla, če jih shranite</translation>
+<translation id="965704357790893607">Saulium lahko preveri gesla, če jih shranite</translation>
 <translation id="3636940436873918441">Želeni jeziki</translation>
-<translation id="3637744895182738742">Če ste pozabili geslo ali želite to nastavitev spremeniti, <ph name="BEGIN_LINK" />izbrišite podatke iz Chroma v računu<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Če ste pozabili geslo ali želite to nastavitev spremeniti, <ph name="BEGIN_LINK" />izbrišite podatke iz Chroma v računu<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> – <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Izhod iz poglobljenega predvajanja</translation>
-<translation id="3662595332590803433">Vedno odpri zavihke po meri v Chromu</translation>
+<translation id="2747597515842648792">Vedno odpri zavihke po meri v Chromu</translation>
 <translation id="3674208116086565128">Odpiranje začetne strani aplikacije Google</translation>
 <translation id="368329460027487650">Odjavljen. Odpre možnosti za prijavo.</translation>
 <translation id="3684540848053703310">Zaprt razdelek na dnu zaslona z vpogledi v cene</translation>
@@ -684,7 +684,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3710501561113687889">Če želite nadaljevati, bo ponudnik <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> delil vaše podatke – <ph name="FIELDS_STRING" /> – s tem spletnim mestom.</translation>
 <translation id="3710560693796335511">Sodelovanje</translation>
 <translation id="3714430408451673233">Razdelek na dnu zaslona za zavihek pri polovični višini.</translation>
-<translation id="3718765429352682176">Morda bo prikazana zgodovina drugih aplikacij, ki odpirajo povezave v Chromu.</translation>
+<translation id="3573560966752445320">Morda bo prikazana zgodovina drugih aplikacij, ki odpirajo povezave v Chromu.</translation>
 <translation id="3721119614952978349">Vi in Google</translation>
 <translation id="3727000368239390918">Prijavite se, da boste lahko dostopali do zavihkov in drugih podatkov v vseh napravah</translation>
 <translation id="3731865955999508196">Stereoskopski</translation>
@@ -739,14 +739,14 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">zadnjih 4 tednov</translation>
 <translation id="393697183122708255">Glasovno iskanje ni na voljo</translation>
-<translation id="3941718885865495207">Razdelek na dnu zaslona za omogočanje funkcije Chrome Finds</translation>
+<translation id="981417190596659925">Razdelek na dnu zaslona za omogočanje funkcije Saulium Finds</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, pripeti zavihek s sliko v sliki</translation>
 <translation id="3950820424414687140">Prijava</translation>
 <translation id="395377504920307820">Uporabi brez računa</translation>
 <translation id="3955353672249727801">Strani so bile dodane na bralni seznam</translation>
 <translation id="3958283758104508528">Aplikacija <ph name="APP_NAME" /> je bila odmeščena</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome bo naložil stran, ko bo pripravljen}one{Chrome bo naložil strani, ko bo pripravljen}two{Chrome bo naložil strani, ko bo pripravljen}few{Chrome bo naložil strani, ko bo pripravljen}other{Chrome bo naložil strani, ko bo pripravljen}}</translation>
-<translation id="3969142555815019568">Chrome ne more preveriti vaših gesel</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium bo naložil stran, ko bo pripravljen}one{Saulium bo naložil strani, ko bo pripravljen}two{Saulium bo naložil strani, ko bo pripravljen}few{Saulium bo naložil strani, ko bo pripravljen}other{Saulium bo naložil strani, ko bo pripravljen}}</translation>
+<translation id="5566320338211875716">Saulium ne more preveriti vaših gesel</translation>
 <translation id="3969863827134279083">Premik gor</translation>
 <translation id="397105322502079400">Izračunavanje …</translation>
 <translation id="3976396876660209797">Odstranite in znova ustvarite to bližnjico</translation>
@@ -756,7 +756,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="3994236846568425219">Vklop temne teme, ko je v napravi vklopljena temna tema</translation>
 <translation id="399788104667917863">Pripni v orodno vrstico</translation>
 <translation id="4000212216660919741">Začetna stran brez povezave</translation>
-<translation id="4000670338830950598">Prilagajanje in nadziranje brskalnika Google Chrome z označenim elementom</translation>
+<translation id="4729974017648501300">Prilagajanje in nadziranje brskalnika Saulium z označenim elementom</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 ogroženo geslo v računu Google}one{# ogroženo geslo v računu Google}two{# ogroženi gesli v računu Google}few{# ogrožena gesla v računu Google}other{# ogroženih gesel v računu Google}}</translation>
 <translation id="4024768890073681126">Vaš brskalnik upravlja starš</translation>
 <translation id="4027569221211770437">Mapa <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="4092709865241032354">Če želite Googlovemu upravitelju gesel pomagati shraniti podatke za prijavo, dodajte uporabniško ime za to spletno mesto</translation>
 <translation id="4095146165863963773">Izbris podatkov aplikacije?</translation>
 <translation id="4095483462103784441">Ustvarjanje nove skupine zavihkov</translation>
-<translation id="4098552968111329864">Zaradi zaščite vašega dela v Chromu si bo organizacija lahko ogledala nekatere podatke ali jih upravljala, ko boste prijavljeni v Chrome</translation>
+<translation id="6913500736815063403">Zaradi zaščite vašega dela v Chromu si bo organizacija lahko ogledala nekatere podatke ali jih upravljala, ko boste prijavljeni v Saulium</translation>
 <translation id="4105527135143631701">Odprto okno za posodobitev Googlovega upravitelja gesel</translation>
 <translation id="4107207375883769436">Vaša organizacija si bo morda morala ogledati in upravljati podatke brskanja v vašem delovnem profilu, kot sta zgodovina brskanja in gesla</translation>
 <translation id="4112868928070921050">Privolitev v povezavo storitve Google Workspace s storitvami iskanja</translation>
@@ -791,28 +791,28 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="4137746084635924146">Trenutni jezik naprave</translation>
 <translation id="414128724510021958">Namizna spletna mesta so privzeto zahtevana</translation>
 <translation id="4150837143272125910">Posodobitev je prenesena</translation>
-<translation id="4150903149492129817">Predogled Chromovega novega videza, zasnovanega za priročnost</translation>
+<translation id="4251497198079730810">Predogled Chromovega novega videza, zasnovanega za priročnost</translation>
 <translation id="4162867837470729563">Seznam možnosti deljenja z drugimi je odprt pri polni višini.</translation>
 <translation id="4164642020717536140">Hitro in varno spletno brskanje</translation>
 <translation id="4165077084524712774">Več orodij</translation>
 <translation id="4169156312706405526">Pripenjanje datotek iz Googla Drive</translation>
 <translation id="4170577491341606575">Pridobivanje vaših stvari \u2026</translation>
 <translation id="4172051516777682613">Vedno pokaži</translation>
-<translation id="4176838562184310003">Chrome se ni pravilno zaustavil, zato lahko poskušate obnoviti izgubljena okna in zavihke. Nekatera okna bodo ob obnovitvi morda pomanjšana.</translation>
+<translation id="7449842454840909643">Saulium se ni pravilno zaustavil, zato lahko poskušate obnoviti izgubljena okna in zavihke. Nekatera okna bodo ob obnovitvi morda pomanjšana.</translation>
 <translation id="4177222230309051052">Zagotovitev vseh zaznamkov</translation>
 <translation id="417865198503699526">Poiščite nastavitev</translation>
 <translation id="4180726336228139707">Samo v tej napravi</translation>
 <translation id="4181841719683918333">Jeziki</translation>
 <translation id="4188221736490993796">Razvrsti od Ž do A</translation>
 <translation id="4188638484665452040">Gemini je odpet</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome je temu spletnemu mestu preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}one{Chrome je tem spletnim mestom preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}two{Chrome je tema spletnima mestoma preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}few{Chrome je tem spletnim mestom preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}other{Chrome je tem spletnim mestom preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium je temu spletnemu mestu preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}one{Saulium je tem spletnim mestom preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}two{Saulium je tema spletnima mestoma preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}few{Saulium je tem spletnim mestom preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}other{Saulium je tem spletnim mestom preprečil pošiljanje obvestil zaradi neželene ali zavajajoče vsebine}}</translation>
 <translation id="4195643157523330669">Odpri v novem zavihku</translation>
 <translation id="4195814663415092787">Nadaljuj prejšnjo sejo</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 zavihek v tej napravi}one{# zavihek v tej napravi}two{# zavihka v tej napravi}few{# zavihki v tej napravi}other{# zavihkov v tej napravi}}</translation>
 <translation id="4198268995694216131">Dodatna spletna mesta</translation>
 <translation id="4198423547019359126">Ni razpoložljivih mest za prenos</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Uporabljeno na tem spletnem mestu</translation>
-<translation id="4214315110991671325">Če omogočite piškotke, jih bo Chrome morda uporabil za vnaprejšnje nalaganje.</translation>
+<translation id="4907783446290245936">Če omogočite piškotke, jih bo Saulium morda uporabil za vnaprejšnje nalaganje.</translation>
 <translation id="421517251707893998">Dotaknite se »Pripni to bližnjico«</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Poslušanje te strani</translation>
@@ -820,7 +820,7 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="421881184879612737">Domačo stran lahko prilagodite v <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" />. Če ni nastavljena, se privzeto odpre stran z novim zavihkom.</translation>
 <translation id="4225895483398857530">Bližnjica do orodne vrstice</translation>
 <translation id="4242533952199664413">Odpri nastavitve</translation>
-<translation id="424864128008805179">Se želite odjaviti iz Chroma?</translation>
+<translation id="3890238469148065067">Se želite odjaviti iz Chroma?</translation>
 <translation id="425582637250725228">Spremembe, ki ste jih naredili, morda niso shranjene.</translation>
 <translation id="4255841059940367080">Proaktivna zaščita z uporabo umetne inteligence pred nevarnimi spletnimi mesti, prenosi in razširitvami, ki temelji na podatkih brskanja, poslanih Googlu</translation>
 <translation id="4256782883801055595">Odprtokodne licence</translation>
@@ -828,11 +828,11 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="4269820728363426813">Kopiraj naslov povezave</translation>
 <translation id="4277529130885813215">Uporabi drugo napravo</translation>
 <translation id="427987768447457592">Nova skupina zavihkov</translation>
-<translation id="4282440837784183472">Vaša organizacija <ph name="MANAGED_DOMAIN" /> upravlja račun, v katerega se prijavljate, in način uporabe Chroma. Nekatere funkcije lahko nastavi ali omeji skrbnik.</translation>
+<translation id="2352593856356348556">Vaša organizacija <ph name="MANAGED_DOMAIN" /> upravlja račun, v katerega se prijavljate, in način uporabe Chroma. Nekatere funkcije lahko nastavi ali omeji skrbnik.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, anonimni zavihek s sliko v sliki</translation>
 <translation id="4285498937028063278">Odpni</translation>
 <translation id="4285846616383034558">Piškotki, predpomnilnik in drugi podatki spletnega mesta</translation>
-<translation id="429016203314124112">Izbrani iskalnik se bo privzeto uporabljal v Chromu</translation>
+<translation id="4755454138011010995">Izbrani iskalnik se bo privzeto uporabljal v Chromu</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Vklop zaklepanja zaslona v nastavitvah za Android<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">telefonu</translation>
 <translation id="4295640788982898778">Razširitve so shranjene v računu Google, vendar se lahko izbrišejo vsi podatki, ki so jih shranile samo v tej napravi.</translation>
@@ -846,18 +846,18 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="4307992518367153382">Osnove</translation>
 <translation id="4311652497846705514">Želite odpreti datoteko PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Možna neželena vsebina}one{Možna neželena vsebina (#)}two{Možna neželena vsebina (#)}few{Možna neželena vsebina (#)}other{Možna neželena vsebina (#)}}</translation>
-<translation id="4315292299997584267">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do gesel in drugega v <ph name="DEVICE_TYPE" /></translation>
+<translation id="1612375471326509333">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do gesel in drugega v <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Ni internetne povezave</translation>
-<translation id="4326079409704643112">Če želite v računu Google uporabljati in shranjevati podatke iz Chroma, potrdite, da ste to vi</translation>
+<translation id="209501953825840496">Če želite v računu Google uporabljati in shranjevati podatke iz Chroma, potrdite, da ste to vi</translation>
 <translation id="4335835283689002019">Varno brskanje je izklopljeno</translation>
-<translation id="4343250402091037179">Če želite iskati po določenem spletnem mestu ali delu Chroma, v naslovno vrstico vnesite ustrezno bližnjico in nato želene bližnjične tipke.</translation>
+<translation id="949296631450212083">Če želite iskati po določenem spletnem mestu ali delu Chroma, v naslovno vrstico vnesite ustrezno bližnjico in nato želene bližnjične tipke.</translation>
 <translation id="4351244548802238354">Zapri pogovorno okno</translation>
 <translation id="4352287748243729941">Želite uporabiti geslo za <ph name="PROVIDER" />?</translation>
 <translation id="4355272626458588338">Na stran, ki vam je pomembna, se lahko vrnete tako, da jo dodate med zaznamke</translation>
 <translation id="4356503491090073318">Številka kartice*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Odpri Google Lens</translation>
-<translation id="435863252455918214">Razširitve lahko upravljate v glavnem meniju Chroma</translation>
+<translation id="2516742182159387117">Razširitve lahko upravljate v glavnem meniju Chroma</translation>
 <translation id="4359809482106103048">Hitri pregled varnosti</translation>
 <translation id="4374192654218566997">\n\nPrav tako lahko te podatke odstranite iz te naprave:</translation>
 <translation id="4378154925671717803">Telefon</translation>
@@ -891,13 +891,13 @@ Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni pos
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 zaznamek}one{# zaznamek}two{# zaznamka}few{# zaznamki}other{# zaznamkov}}</translation>
 <translation id="4464892890754749268">Izbrišite zgodovino brskanja z enim dotikom</translation>
 <translation id="4478161224666880173">Na tem spletnem mestu lahko uporabite račun za <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />. Če želite nadaljevati, se prijavite v račun za <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">Nameščanje modula <ph name="MODULE" /> za Chrome …</translation>
-<translation id="4487967297491345095">Vsi podatki aplikacije Chrome bodo trajno izbrisani, vključno z vsemi datotekami, nastavitvami, računi, zbirkami podatkov ipd.</translation>
+<translation id="2150157781291686719">Nameščanje modula <ph name="MODULE" /> za Saulium …</translation>
+<translation id="4046160347500436573">Vsi podatki aplikacije Saulium bodo trajno izbrisani, vključno z vsemi datotekami, nastavitvami, računi, zbirkami podatkov ipd.</translation>
 <translation id="4494806687727322324">Skrbnik je vklopil shranjevanje gesel</translation>
 <translation id="4508528996305412043">Meni kartice vira je odprt</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{Pred # dnevom}one{Pred # dnevom}two{Pred # dnevoma}few{Pred # dnevi}other{Pred # dnevi}}</translation>
 <translation id="451872707440238414">Poiščite zaznamke</translation>
-<translation id="4521489764227272523">Izbrani podatki so bili odstranjeni iz Chroma in sinhroniziranih naprav.
+<translation id="6093538438581445583">Izbrani podatki so bili odstranjeni iz Chroma in sinhroniziranih naprav.
 
 V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in dejavnosti iz drugih Googlovih storitev, na <ph name="BEGIN_LINK" />history.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Upravljanje razširitev v orodni vrstici</translation>
@@ -916,7 +916,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4585751637295612750">Odprite nov zavihek, če ga želite dodati v vprašanje</translation>
 <translation id="4585793705637313973">Urejanje strani</translation>
 <translation id="4587589328781138893">Spletna mesta</translation>
-<translation id="4587590257937792551">Chrome ima novo spodnjo orodno vrstico, zasnovano za priročnost. V <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" /> lahko kadar koli preklopite nazaj na prejšnji pogled.</translation>
+<translation id="69071458695016548">Saulium ima novo spodnjo orodno vrstico, zasnovano za priročnost. V <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" /> lahko kadar koli preklopite nazaj na prejšnji pogled.</translation>
 <translation id="4592634244097223647">Vprašajte Google o tej sliki</translation>
 <translation id="4594952190837476234">Ta stran brez povezave je bila ustvarjena <ph name="CREATION_TIME" /> in se morda razlikuje od spletne različice.</translation>
 <translation id="4595237294768457124">Odprite stran »Nov zavihek«</translation>
@@ -924,17 +924,17 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4595805675102978678">Napaka računa Google</translation>
 <translation id="4599585406846903742">Enostranski pogled</translation>
 <translation id="4601095002996233687">Poglobljeni pregledi za sumljive prenose.</translation>
-<translation id="4604434672720336227">Zapri Chrome</translation>
-<translation id="4606559747793337066">Ko spletno mesto ali aplikacija zahteva zasebno vnaprejšnje nalaganje povezav na strani, Chrome šifrira in vnaprej naloži strani prek Googlovih strežnikov brez piškotkov. S tem je skrita vaša identiteta na vnaprej naloženem mestu.</translation>
+<translation id="2890167969024365327">Zapri Saulium</translation>
+<translation id="5650741794777883732">Ko spletno mesto ali aplikacija zahteva zasebno vnaprejšnje nalaganje povezav na strani, Saulium šifrira in vnaprej naloži strani prek Googlovih strežnikov brez piškotkov. S tem je skrita vaša identiteta na vnaprej naloženem mestu.</translation>
 <translation id="4619615317237390068">Zavihki iz drugih naprav</translation>
-<translation id="4624065194742029982">Anonimni način v Chromu</translation>
+<translation id="3211942040275754922">Anonimni način v Chromu</translation>
 <translation id="4628972300801601502">360° stereoskopski</translation>
 <translation id="4634124774493850572">Uporabi geslo</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 geslo in drugi elementi so shranjeni samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}one{# geslo in drugi elementi so shranjeni samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}two{# gesli in drugi elementi so shranjeni samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}few{# gesla in drugi elementi so shranjeni samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}other{# gesel in drugi elementi so shranjeni samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 ogroženo geslo}one{# ogroženo geslo}two{# ogroženi gesli}few{# ogrožena gesla}other{# ogroženih gesel}}</translation>
 <translation id="4641919525231168205">Na naslednjo stran</translation>
 <translation id="4642472735733036929">Sledenje cenam je ustavljeno</translation>
-<translation id="4643661539340338954">Obvestila za stvari, ki jih najde Chrome, so vklopljena</translation>
+<translation id="3877376342004272504">Obvestila za stvari, ki jih najde Saulium, so vklopljena</translation>
 <translation id="4649493483932335039">Ogled nedavnih zavihkov</translation>
 <translation id="465657074423018424">Varno brskanje vas ščiti pred zavajajočimi spletnimi mesti. Če ga izklopite, bodite zelo previdni pri brskanju, zlasti pred vnašanjem gesel.</translation>
 <translation id="4662373422909645029">Vzdevek ne sme vsebovati številk</translation>
@@ -943,7 +943,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4668347365065281350">Vsi shranjeni podatki spletnih mest, vključno s piškotki in drugimi lokalno shranjenimi podatki</translation>
 <translation id="4673702426794876519">Anonimno okno</translation>
 <translation id="4675298276894277358">To spletno mesto ne bo več prikazano</translation>
-<translation id="4678082183394354975">Temna tema za spletna mesta je vklopljena v Chromu</translation>
+<translation id="275687751149194565">Temna tema za spletna mesta je vklopljena v Chromu</translation>
 <translation id="4685741273709472646">Izberite na spustnem seznamu</translation>
 <translation id="468924408576231679">Kopiranje povezave do spletne strani <ph name="PAGE_TITLE" />. Vir: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Iskalniki</translation>
@@ -961,7 +961,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4738836084190194332">Zadnja sinhronizacija: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Filtriraj glede na aplikacijo</translation>
 <translation id="4741753828624614066">V naslovni vrstici boste prejemali izboljšane predloge.</translation>
-<translation id="4742795653798179840">Izbrisani podatki v Chromu</translation>
+<translation id="6426444390338591679">Izbrisani podatki v Chromu</translation>
 <translation id="4742970037960872810">Odstrani označitev</translation>
 <translation id="4749960740855309258">Odpiranje novega zavihka</translation>
 <translation id="4753600213727157212">Prijavljeni ste kot <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Napaka računa Google. Odpre nastavitve.</translation>
@@ -979,23 +979,23 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> je vaš privzeti iskalnik</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> želi uporabiti osebne podatke iz vaše digitalne denarnice.</translation>
 <translation id="4787736314074622408">Ali želite izbrisati »<ph name="ITEM_TITLE" />«?</translation>
-<translation id="4793679854893018356">Preberite, kako vas Chrome varuje</translation>
+<translation id="4361997229083557274">Preberite, kako vas Saulium varuje</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Ime na kartici</translation>
-<translation id="4807700370495020449">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do shranjenih informacij in drugega v vseh napravah</translation>
+<translation id="17376709319856721">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do shranjenih informacij in drugega v vseh napravah</translation>
 <translation id="480990236307250886">Odpri domačo stran</translation>
 <translation id="4812684235631257312">Gostitelj</translation>
 <translation id="4816492930507672669">Prilagodi strani</translation>
 <translation id="4819558594335204796">Odpri domačo stran</translation>
 <translation id="4822710610088666676">Skupina zavihkov »<ph name="TAB_GROUP_TITLE" />« je zaprta in shranjena</translation>
-<translation id="4835385943915508971">Chrome nima dostopa do zahtevanega vira</translation>
+<translation id="3243541125059256103">Saulium nima dostopa do zahtevanega vira</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Obnovitev skupine zavihkov z <ph name="TAB_COUNT_ONE" /> zavihkom in barvo <ph name="COLOR_NAME" /> kot nove skupine zavihkov v ozadju.}one{Obnovitev skupine zavihkov s <ph name="TAB_COUNT_MANY" /> zavihkom in barvo <ph name="COLOR_NAME" /> kot nove skupine zavihkov v ozadju.}two{Obnovitev skupine zavihkov z <ph name="TAB_COUNT_MANY" /> zavihkoma in barvo <ph name="COLOR_NAME" /> kot nove skupine zavihkov v ozadju.}few{Obnovitev skupine zavihkov s <ph name="TAB_COUNT_MANY" /> zavihki in barvo <ph name="COLOR_NAME" /> kot nove skupine zavihkov v ozadju.}other{Obnovitev skupine zavihkov s <ph name="TAB_COUNT_MANY" /> zavihki in barvo <ph name="COLOR_NAME" /> kot nove skupine zavihkov v ozadju.}}</translation>
 <translation id="48431900345921167">Nekatere storitve niso na voljo za račun <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Uporabite račun <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="4850886885716139402">Prikaži</translation>
 <translation id="4860895144060829044">Pokličite</translation>
 <translation id="4864369630010738180">Prijavljanje ...</translation>
-<translation id="4866368707455379617">Modula <ph name="MODULE" /> za Chrome ni mogoče namestiti</translation>
+<translation id="349708750565215022">Modula <ph name="MODULE" /> za Saulium ni mogoče namestiti</translation>
 <translation id="4875775213178255010">Predlogi za vsebino</translation>
 <translation id="4876880121961092787">Skrij vrstico z zaznamki</translation>
 <translation id="4877678010818027629">Vklop anonimnega načina</translation>
@@ -1004,7 +1004,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4880827082731008257">Zgodovina iskanja</translation>
 <translation id="4881695831933465202">Odpri</translation>
 <translation id="488187801263602086">Preimenovanje datoteke</translation>
-<translation id="4885273946141277891">To število primerkov Chroma ni podprto.</translation>
+<translation id="2313511332211022876">To število primerkov Chroma ni podprto.</translation>
 <translation id="4890973535105146893">V računu Google ni shranjenih gesel</translation>
 <translation id="490375751687810070">Navpično</translation>
 <translation id="4910889077668685004">Aplikacije za plačevanje</translation>
@@ -1020,10 +1020,10 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="4957722034734105353">Več o tem ...</translation>
 <translation id="4959115606310463263">Razdelek na dnu zaslona za prijavo je odprt pri polovični višini</translation>
 <translation id="4961107849584082341">Prevedite to stran v kateri koli jezik</translation>
-<translation id="4964614743143953889">Chrome vas opozori na spletna mesta in prenose, ki niso varni</translation>
+<translation id="6253723753958371716">Saulium vas opozori na spletna mesta in prenose, ki niso varni</translation>
 <translation id="496607651705915226">Če želite v računu Google shraniti in uporabljati nova gesla, posodobite storitve Google Play</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Poskusite poiskati nekaj drugega ali odprite celotno zgodovino uporabe Chroma, da si ogledate več rezultatov.</translation>
+<translation id="4205643224908410676">Poskusite poiskati nekaj drugega ali odprite celotno zgodovino uporabe Chroma, da si ogledate več rezultatov.</translation>
 <translation id="497421865427891073">Pojdi naprej</translation>
 <translation id="497983151715419057">Tukaj preglejte neaktivne zavihke in skupine</translation>
 <translation id="498624032394115435">Vsi s povezavo lahko urejajo vse zavihke.</translation>
@@ -1052,7 +1052,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5065494736868031814">V orodni vrstici</translation>
 <translation id="5075939510584558547">Shrani brez šifriranja</translation>
 <translation id="5078638979202084724">Dodaj vse zavihke med zaznamke</translation>
-<translation id="5085038751173179818">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do zaznamkov in drugega v vseh napravah</translation>
+<translation id="1982307680854019627">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do zaznamkov in drugega v vseh napravah</translation>
 <translation id="509429900233858213">Napaka.</translation>
 <translation id="5096775069898886423">Prejmite opozorilo pred obiskom spletnih mest, ki ne podpirajo varnih povezav</translation>
 <translation id="510275257476243843">Še 1 h</translation>
@@ -1060,7 +1060,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5111326646107464148">Odpri skupino v novem oknu</translation>
 <translation id="5114895953710637392">List filtra za aplikacije je zaprt.</translation>
 <translation id="5115811374190515607">za <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Chrome lahko uporabljate, kadar koli se dotaknete povezav v sporočilih, dokumentih in drugih aplikacijah</translation>
+<translation id="3179544851539351400">Saulium lahko uporabljate, kadar koli se dotaknete povezav v sporočilih, dokumentih in drugih aplikacijah</translation>
 <translation id="5118713593561876160">Zanimanja</translation>
 <translation id="5122378528687922675">Če potrebuješ pomoč, se obrni na starša (<ph name="PARENT_NAME_1" /> ali <ph name="PARENT_NAME_2" />).</translation>
 <translation id="5123685120097942451">Anonimni zavihek</translation>
@@ -1084,11 +1084,11 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Prenašanje datoteke …}one{Prenašanje # datoteke …}two{Prenašanje # datotek …}few{Prenašanje # datotek …}other{Prenašanje # datotek …}}</translation>
 <translation id="5210286577605176222">Premik na prejšnji zavihek</translation>
 <translation id="5210365745912300556">Zapri zavihek</translation>
-<translation id="5212800876504289412">Znova zaženite Chrome, če želite dokončati to spremembo. Zavihki se ob vnovičnem zagonu samodejno znova odprejo.</translation>
+<translation id="3807544684747294785">Znova zaženite Saulium, če želite dokončati to spremembo. Zavihki se ob vnovičnem zagonu samodejno znova odprejo.</translation>
 <translation id="5213114823401215820">Vnovično odpiranje zaprte skupine</translation>
 <translation id="5215957675041756913">Nadziranje podatkov in računa</translation>
 <translation id="5218324087477576825">Številka kartice, obvezna</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> in drugo <ph name="SEPARATOR" /> Chrome je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> in drugo <ph name="SEPARATOR" /> Saulium je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
 <translation id="5222676887888702881">Odjava</translation>
 <translation id="5226378907213531272">Pri vsaki uporabi avtomobila boste odklenili zaslon</translation>
 <translation id="5227554086496586518">Dotaknite se, če želite prikazati rezultate iskanja</translation>
@@ -1110,7 +1110,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5313967007315987356">Dodajanje mesta</translation>
 <translation id="5316947901395241499">Skrbnik je izklopil shranjevanje gesel</translation>
 <translation id="5317780077021120954">Shrani</translation>
-<translation id="5319359161174645648">Google priporoča Chrome</translation>
+<translation id="1436825286684566886">Google priporoča Saulium</translation>
 <translation id="5323501626199324454">Upravljanje v računu Google</translation>
 <translation id="5326246328175179736">S tem računom se ni mogoče prijaviti</translation>
 <translation id="5327248766486351172">Ime</translation>
@@ -1123,7 +1123,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5375374982898812658">Takoj boste izgubili dostop do skupine zavihkov »<ph name="GROUP_NAME" />« in izbrisana bo iz vseh vaših naprav</translation>
 <translation id="537865165090710757">Shrani in deli</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> želi uporabiti osebne podatke iz vaše digitalne denarnice. Nadaljujte samo, če temu spletnemu mestu zaupate. Nevarna spletna mesta vas lahko zavedejo, da razkrijete stvari, kot je vaše uradno ime ali številka osebnega dokumenta.</translation>
-<translation id="5395376160638294582">Poskrbite, da boste v računu Google vedno lahko uporabljali podatke v Chromu</translation>
+<translation id="6761378009942668422">Poskrbite, da boste v računu Google vedno lahko uporabljali podatke v Chromu</translation>
 <translation id="5397794290049113714">Vi</translation>
 <translation id="539881862970320163">Predlagano je močno geslo. Tipkovnica je skrita.</translation>
 <translation id="5404274604891474619">Datoteke PDF ni mogoče urejati</translation>
@@ -1137,9 +1137,9 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, večkrat izbrani anonimni zavihek s sliko v sliki</translation>
 <translation id="5436928407363358055">Če želite preprosto nadaljevati, kjer ste končali, sinhronizirajte zgodovino in zavihke</translation>
 <translation id="5438292632479953702">Znova prenesi</translation>
-<translation id="5439191312780166229">Opozori vas o nevarnih spletnih mestih, celo tistih, za katere Google prej ni vedel, in sicer tako, da analizira več podatkov s spletnih mest kot standardna zaščita. Izberete lahko, da preskočite opozorila za Chrome.</translation>
+<translation id="7355498588363390639">Opozori vas o nevarnih spletnih mestih, celo tistih, za katere Google prej ni vedel, in sicer tako, da analizira več podatkov s spletnih mest kot standardna zaščita. Izberete lahko, da preskočite opozorila za Saulium.</translation>
 <translation id="5441466871879044658">Prevedi v ta jezik</translation>
-<translation id="544285856361623600">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do zaznamkov in drugega v <ph name="DEVICE_TYPE" /></translation>
+<translation id="6767072958664310335">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do zaznamkov in drugega v <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Nazaj na spletno mesto</translation>
 <translation id="544776284582297024">Če želite hkrati odpreti zavihke in obiskati različne strani, se dotaknite gumba za odprte zavihke</translation>
 <translation id="5456381639095306749">Prenos strani</translation>
@@ -1148,7 +1148,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5471273988133666918">Zavihka <ph name="TAB_TITLE" /> ni mogoče premakniti</translation>
 <translation id="5478718673237429220">Potreben je dostop do vnosne naprave</translation>
 <translation id="548278423535722844">Odpiranje v aplikaciji z zemljevidi</translation>
-<translation id="5489222148748465285">Naj Chrome še naprej išče?</translation>
+<translation id="5219629603272169162">Naj Saulium še naprej išče?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, večkrat izbrani zavihek s sliko v sliki</translation>
 <translation id="5494920125229734069">Izberi vse</translation>
 <translation id="549660026907543296">Pridružite se kot <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5532536403031755365">Z izboljšano zaščito dodajte dodatno raven zaščite pred spletnimi grožnjami</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Odpri zaznamek}one{Odpri vse (#)}two{Odpri vse (#)}few{Odpri vse (#)}other{Odpri vse (#)}}</translation>
 <translation id="5548606607480005320">Varnostno preverjanje</translation>
-<translation id="5554520618550346933">Ko uporabite geslo, vas Chrome opozori, če je bilo objavljeno v spletu. Pri tem so vaša gesla in uporabniška imena šifrirana, da jih ne more prebrati nihče, vključno z Googlom.</translation>
+<translation id="1340977002088041519">Ko uporabite geslo, vas Saulium opozori, če je bilo objavljeno v spletu. Pri tem so vaša gesla in uporabniška imena šifrirana, da jih ne more prebrati nihče, vključno z Googlom.</translation>
 <translation id="5555525474779371165">Izbira zaščite Varnega brskanja</translation>
 <translation id="5556459405103347317">Znova naloži</translation>
 <translation id="555671485580955310">Sinhronizacija zgodovine in zavihkov</translation>
@@ -1171,7 +1171,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="558563010977877295">Odpri ustrezno stran ali več strani</translation>
 <translation id="5596627076506792578">Več možnosti</translation>
 <translation id="5599455543593328020">Anonimni način</translation>
-<translation id="5601180634394228718">Če želite več nastavitev, ki uporabljajo podatke za izboljšanje izkušnje v Chromu, odprite <ph name="BEGIN_LINK" />Googlove storitve<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Če želite več nastavitev, ki uporabljajo podatke za izboljšanje izkušnje v Chromu, odprite <ph name="BEGIN_LINK" />Googlove storitve<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Dostop do zavihkov in drugih podatkov v vseh vaših napravah</translation>
 <translation id="5611398002774823980">Shrani v račun</translation>
 <translation id="5614625640221885312">Prijavite se, da boste lahko dostopali do zaznamkov, gesel in drugih podatkov v vseh napravah</translation>
@@ -1189,11 +1189,11 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5657871969392618475">Vaši podatki so zavarovani z zaklepanjem profila</translation>
 <translation id="5659593005791499971">E-pošta</translation>
 <translation id="5665379678064389456">Ustvarite dogodek v aplikaciji <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome ne more preveriti, ali so na voljo posodobitve</translation>
+<translation id="7349259176397904050">Saulium ne more preveriti, ali so na voljo posodobitve</translation>
 <translation id="5683916195767086779">Skupina zavihkov</translation>
 <translation id="5686790454216892815">Ime datoteke je predolgo</translation>
 <translation id="569536719314091526">Prevedite to stran v kateri koli jezik z gumbom »Več možnosti«</translation>
-<translation id="5696597120588531049">Chrome vas lahko varuje pred podatkovnimi kršitvami, spletnimi mesti, ki niso varna, in drugim.</translation>
+<translation id="176371591093887223">Saulium vas lahko varuje pred podatkovnimi kršitvami, spletnimi mesti, ki niso varna, in drugim.</translation>
 <translation id="5698878456427040674">Preverite, ali je izbrani račun podprt.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> se želi povezati z zaporednimi vrati</translation>
 <translation id="5715150588940290235">Želite izbrisati shranjene varnostne kode?</translation>
@@ -1203,7 +1203,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, pripeti anonimni zavihek z zvokom</translation>
 <translation id="5744751019568455640">Tu so glasovi, ki jih lahko izberete za branje spletnih strani. Če vam je všeč ta glas in želite, da ga še naprej uporabljam, se preprosto dotaknite imena glasu.</translation>
 <translation id="574845902699630049">Delite kot <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome za prenos datotek potrebuje dostop do shrambe.</translation>
+<translation id="5516762972322060389">Saulium za prenos datotek potrebuje dostop do shrambe.</translation>
 <translation id="5749237766298580851">Izklopljeno <ph name="SEPARATOR" /> Ni priporočljivo</translation>
 <translation id="5752232708629533680">Deli samo sliko GIF</translation>
 <translation id="5753570386948603678">Izbriši iz zgodovine</translation>
@@ -1220,14 +1220,14 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, večkrat izbrani pripeti zavihek z izklopljenim zvokom</translation>
 <translation id="5814872768903482128">180° stereoskopski</translation>
 <translation id="5823093032261493462">Ali želite vseeno prenesti »<ph name="FILE_NAME" />« iz domene <ph name="DOWNLOAD_DOMAIN" />?</translation>
-<translation id="5825135637446025843">Ko se Chrome znova zažene, se podatki, shranjeni pri novem ponudniku, uporabijo za samodejno izpolnjevanje gesel, ključev za dostop, naslovov, plačilnih sredstev in drugih podatkov.</translation>
-<translation id="5828921839638612740">Podatke lahko izbrišete v Chromovih nastavitvah</translation>
+<translation id="2684861219082630720">Ko se Saulium znova zažene, se podatki, shranjeni pri novem ponudniku, uporabijo za samodejno izpolnjevanje gesel, ključev za dostop, naslovov, plačilnih sredstev in drugih podatkov.</translation>
+<translation id="5974905441311757368">Podatke lahko izbrišete v Chromovih nastavitvah</translation>
 <translation id="5829586821381540080">Shranjeno v mapo <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Neznano</translation>
 <translation id="5833984609253377421">Deli povezavo z drugimi</translation>
-<translation id="5839058148541733625">Dino za Chrome</translation>
+<translation id="2805507839079413779">Dino za Saulium</translation>
 <translation id="5841444063256914865">Ali želite vseeno prenesti datoteko »<ph name="FILE_NAME" />«?</translation>
-<translation id="5847265694842662173">Chrome je spletnim mestom, ki zlorabljajo brskalnik, in spletnim mestom, ki se ne uporabljajo, preprečil pošiljanje obvestil</translation>
+<translation id="109990952539708498">Saulium je spletnim mestom, ki zlorabljajo brskalnik, in spletnim mestom, ki se ne uporabljajo, preprečil pošiljanje obvestil</translation>
 <translation id="5848257610304005265">Želite odpreti PDF z aplikacijo <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Želite ustaviti deljenje?</translation>
 <translation id="5853623416121554550">začasno ustavljeno</translation>
@@ -1243,7 +1243,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5869522115854928033">Shranjena gesla</translation>
 <translation id="5870416898561279542">Sem so premaknjeni podvojeni zavihki in skupine ali elementi, ki jih niste uporabljali toliko več dni (<ph name="DAYS_INACTIVE" />): <ph name="AUTODELETE_SECTION" />. To lahko kadar koli spremenite tu: <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Prijavite se, da boste imeli v vseh svojih napravah na voljo svoje podatke in da lahko osebno prilagodite izkušnjo.</translation>
-<translation id="5885378508678660271">Obvestila <ph name="SEPARATOR" /> Chrome je odstranil ta dovoljenja, ker je to spletno mesto nevarno</translation>
+<translation id="4860452818227679909">Obvestila <ph name="SEPARATOR" /> Saulium je odstranil ta dovoljenja, ker je to spletno mesto nevarno</translation>
 <translation id="5895138241574237353">Znova zaženi</translation>
 <translation id="5896944002928653773">Razdelek na dnu zaslona z izjavo o signalih za podjetja je zaprt</translation>
 <translation id="5899667542927581604">List brez ključev za dostop je bil zaprt</translation>
@@ -1253,23 +1253,23 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="5942872142862698679">Uporaba iskalnika Google za iskanje</translation>
 <translation id="5945035219773565305">Trenutno priporočilo:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Ogledovanje strani v živo</translation>
-<translation id="5956665950594638604">Odpiranje centra za pomoč za Chrome na nov. zavih.</translation>
+<translation id="6363329343073423079">Odpiranje centra za pomoč za Saulium na nov. zavih.</translation>
 <translation id="59577092665511740">Izberite račun.</translation>
 <translation id="5958275228015807058">Poiščite datoteke in strani v Prenosih</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome je spletnemu mestu, ki ga nedavno niste obiskali, preprečil pošiljanje obvestil}one{Chrome je spletnim mestom, ki jih nedavno niste obiskali, preprečil pošiljanje obvestil}two{Chrome je spletnima mestoma, ki ju nedavno niste obiskali, preprečil pošiljanje obvestil}few{Chrome je spletnim mestom, ki jih nedavno niste obiskali, preprečil pošiljanje obvestil}other{Chrome je spletnim mestom, ki jih nedavno niste obiskali, preprečil pošiljanje obvestil}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium je spletnemu mestu, ki ga nedavno niste obiskali, preprečil pošiljanje obvestil}one{Saulium je spletnim mestom, ki jih nedavno niste obiskali, preprečil pošiljanje obvestil}two{Saulium je spletnima mestoma, ki ju nedavno niste obiskali, preprečil pošiljanje obvestil}few{Saulium je spletnim mestom, ki jih nedavno niste obiskali, preprečil pošiljanje obvestil}other{Saulium je spletnim mestom, ki jih nedavno niste obiskali, preprečil pošiljanje obvestil}}</translation>
 <translation id="5964869237734432770">Ustavi prenos opisov slik</translation>
 <translation id="5972844218283131174">Počisti vse</translation>
 <translation id="5975083100439434680">Pomanjšaj</translation>
 <translation id="5977976211062815271">V tej napravi</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 stran na bralnem seznamu}one{# stran na bralnem seznamu}two{# strani na bralnem seznamu}few{# strani na bralnem seznamu}other{# strani na bralnem seznamu}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
 <translation id="5995726099713306770">Ali želite znova prenesti stran?</translation>
 <translation id="6000066717592683814">Ohrani Google</translation>
 <translation id="6000860861660592745">Izbira je shranjena</translation>
 <translation id="6002122790816966947">Vaše naprave</translation>
 <translation id="6011308810877101166">Izboljšanje predlogov za iskanje</translation>
 <translation id="6013305291643746595">Razvrščanje po najstarejših</translation>
-<translation id="6022659036123304283">Prilagodite si Chrome</translation>
+<translation id="8623392974973589389">Prilagodite si Saulium</translation>
 <translation id="6023820583797130428">Odprite meni, če se želite vrniti</translation>
 <translation id="6026538407078977628">Razširitev na celozaslonski prikaz</translation>
 <translation id="6027619584715411062">Prijavite se, da boste lahko dostopali do zaznamkov, gesel in drugih podatkov v vseh napravah.</translation>
@@ -1292,7 +1292,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="6095578583683628124">Če je Google tudi vaš privzeti iskalnik, vam bomo prikazovali boljše predloge, ki so primernejši kontekstu.</translation>
 <translation id="6104768972315313991">Generirana koda QR</translation>
 <translation id="610630277578876674">Hitro odpirajte povezave v sporočilih in drugo</translation>
-<translation id="6110067234345111822">Na podlagi zakonodaje na vašem območju morate izbrati iskalnik za Chrome</translation>
+<translation id="5120953065330740049">Na podlagi zakonodaje na vašem območju morate izbrati iskalnik za Saulium</translation>
 <translation id="6112702117600201073">Osveževanje strani</translation>
 <translation id="612221930823678863">URL s simbolom <ph name="QUERY" /> na mestu poizvedbe</translation>
 <translation id="6122831415929794347">Želite izklopiti varno brskanje?</translation>
@@ -1301,7 +1301,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Več podrobnosti<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Odpiranje skupine zavihkov <ph name="TITLE_OF_GROUP" />, barva <ph name="COLOR_NAME" />, s spletnimi mesti <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Minimiziranje zavihka</translation>
-<translation id="6132075343662013154">Chrome bo ponudil shranjevanje gesla</translation>
+<translation id="1626843333316568416">Saulium bo ponudil shranjevanje gesla</translation>
 <translation id="6134168885321518274">Odpri vrstico za iskanje</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> zavihek}one{<ph name="TAB_COUNT_MANY" /> zavihek}two{<ph name="TAB_COUNT_MANY" /> zavihka}few{<ph name="TAB_COUNT_MANY" /> zavihki}other{<ph name="TAB_COUNT_MANY" /> zavihkov}}</translation>
 <translation id="6137022273846704445">Jezik aplikacije <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="6142183503755612900">Privzeto možnost lahko kadar koli spremenite v nastavitvah</translation>
 <translation id="6146563240635539929">Videoposnetki</translation>
 <translation id="6150320133806434356">Zaznamek je shranjen</translation>
-<translation id="6150706324143004339">Če želite v računu Google uporabljati in shranjevati podatke iz Chroma, posodobite Chrome</translation>
+<translation id="4855788823772468170">Če želite v računu Google uporabljati in shranjevati podatke iz Chroma, posodobite Saulium</translation>
 <translation id="6154478581116148741">Vklopite zaklepanje zaslona v nastavitvah, če želite izvoziti gesla iz te naprave.</translation>
 <translation id="6156323911414505561">Pokaži vrstico z zaznamki</translation>
-<translation id="6162892189396105610">Vnaprej naloži strani, za katere Chrome meni, da jih boste najverjetneje obiskali.</translation>
+<translation id="2516156040517901929">Vnaprej naloži strani, za katere Saulium meni, da jih boste najverjetneje obiskali.</translation>
 <translation id="6165508094623778733">Več o tem</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, anonimni zavihek z izklopljenim zvokom</translation>
 <translation id="6186394685773237175">Najdeno ni bilo nobeno ogroženo geslo</translation>
@@ -1322,7 +1322,7 @@ V Google Računu so morda druge vrste zgodovine brskanja, kot so iskanja in deja
 <translation id="6193448654517602979">Izberite zavihke</translation>
 <translation id="6196315980958524839">Gesla so shranjena v Google Upravitelju gesel v tej napravi.</translation>
 <translation id="6200780647297916498">Položaj zavihka</translation>
-<translation id="6204781143409202534">Chrome je zaznal morebitno neželeno vsebino od pošiljatelja <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">Saulium je zaznal morebitno neželeno vsebino od pošiljatelja <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">Predogled te strani</translation>
 <translation id="6212567362666004597">Dodaj zavihek skupini</translation>
 <translation id="6225572914528673855">Naslovna vrstica</translation>
@@ -1336,14 +1336,14 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6248988683584659830">Nastavitve iskanja</translation>
 <translation id="6250046936554288508">Bližnjica za način umetne inteligence</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, večkrat izbrani pripeti anonimni zavihek</translation>
-<translation id="6251449557817521191">Tukaj si lahko ogledate zgodovino uporabe Chroma</translation>
+<translation id="8561764020486381260">Tukaj si lahko ogledate zgodovino uporabe Chroma</translation>
 <translation id="6254139308321626268">Ogledujete si datoteko PDF</translation>
-<translation id="6255809143828972562">S Chromovimi orodji lahko varno brskate in imate nadzor</translation>
+<translation id="3537905220858273287">S Chromovimi orodji lahko varno brskate in imate nadzor</translation>
 <translation id="6259107733340311168">Razdelek na dnu zaslona z izjavo o signalih za podjetja je odprt pri polni višini</translation>
 <translation id="6260260490042862943">Kontrolniki spletnega mesta</translation>
 <translation id="6264376385120300461">Vseeno prenesi</translation>
 <translation id="6264485186158353794">Nazaj na varno</translation>
-<translation id="6267106249090587268">Obvestila <ph name="SEPARATOR" /> Chrome je odstranil ta dovoljenja zaradi neželene ali zavajajoče vsebine</translation>
+<translation id="930818947792799180">Obvestila <ph name="SEPARATOR" /> Saulium je odstranil ta dovoljenja zaradi neželene ali zavajajoče vsebine</translation>
 <translation id="6276708887952587684">Prikaz vira strani</translation>
 <translation id="62768169905160414">Kopiranje videosličice</translation>
 <translation id="6277522088822131679">Pri tiskanju strani je prišlo do težave. Poskusite znova.</translation>
@@ -1358,8 +1358,8 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6312687380483398334">Spletni programi (tiho)</translation>
 <translation id="6315386555979018699">Izbriši in nadaljuj</translation>
 <translation id="6316139424528454185">Različica Androida ni podprta</translation>
-<translation id="631839948975905034">Zaklepanje anonimnih oken po zaprtju Chroma</translation>
-<translation id="6321592572353357376">Razširitev »<ph name="EXTENSION_NAME" />« želi, da se prijavite v Chrome</translation>
+<translation id="973708912797555210">Zaklepanje anonimnih oken po zaprtju Chroma</translation>
+<translation id="1179270135493444370">Razširitev »<ph name="EXTENSION_NAME" />« želi, da se prijavite v Saulium</translation>
 <translation id="6324916366299863871">Urejanje bližnjice</translation>
 <translation id="632496644859442877">Izbira oblike videoposnetka</translation>
 <translation id="6324977638108296054">Povezave do označitve ni mogoče ustvariti.</translation>
@@ -1378,14 +1378,14 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6350745006329795504">Upravljanje naprav</translation>
 <translation id="6356893102071098867">Preverite, ali ste izbrali pravi račun</translation>
 <translation id="6364438453358674297">Ali želite odstraniti predlog iz zgodovine?</translation>
-<translation id="6380100320871303656">Pogosteje vnaprej naloži strani, za katere Chrome meni, da jih boste najverjetneje obiskali Ta nastavitev bo morda povzročila povečano uporabo podatkov.</translation>
+<translation id="7452374221124093694">Pogosteje vnaprej naloži strani, za katere Saulium meni, da jih boste najverjetneje obiskali Ta nastavitev bo morda povzročila povečano uporabo podatkov.</translation>
 <translation id="6382848304055775421">Izvažanje</translation>
 <translation id="6388152137132427505">Vsebino vedno delite premišljeno. Povezave potečejo v 48 urah.</translation>
 <translation id="6389513857577090038">Želite dovoliti razširitev »<ph name="EXTENSION_NAME" />«?</translation>
 <translation id="6394791151443660613">Iskanje: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Povezava je znova vzpostavljena</translation>
 <translation id="6399363707848566877">Tukaj lahko zdaj preprosto dodajate zavihke v skupine</translation>
-<translation id="6401458660421980302">Če želite ta zavihek poslati v drugo napravo, se v njej prijavite v Chrome.</translation>
+<translation id="1539497514056598544">Če želite ta zavihek poslati v drugo napravo, se v njej prijavite v Saulium.</translation>
 <translation id="6404511346730675251">Uredi zaznamek</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, izbrani pripeti anonimni zavihek za deljenje</translation>
 <translation id="6410883413783534063">Odprite zavihke, če želite obiskati različne strani hkrati</translation>
@@ -1405,25 +1405,25 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6452534462676960500">Nova dejavnost</translation>
 <translation id="6459045781120991510">Ankete</translation>
 <translation id="6461962085415701688">Datoteke ni mogoče odpreti</translation>
-<translation id="6464977750820128603">Ogledate si lahko spletna mesta, ki jih obiščete v Chromu, in zanje nastavite merilnike časa.\n\nGoogle dobi podatke o spletnih mestih, za katere nastavite merilnike časa, in o tem, kako dolgo traja vaš obisk teh mest. Te podatke uporabljamo za izboljšanje Digitalne dobrobiti.</translation>
+<translation id="5729801417725557902">Ogledate si lahko spletna mesta, ki jih obiščete v Chromu, in zanje nastavite merilnike časa.\n\nGoogle dobi podatke o spletnih mestih, za katere nastavite merilnike časa, in o tem, kako dolgo traja vaš obisk teh mest. Te podatke uporabljamo za izboljšanje Digitalne dobrobiti.</translation>
 <translation id="6468703991511753953">Naslovna vrstica je trenutno na dnu</translation>
 <translation id="6469702164109431067">Gesla in ključi za dostop</translation>
-<translation id="6470181189905173055">Strani, ki ste jih odprli v Chromu, ko ste uporabljali aplikacijo <ph name="APP_LABEL" />, bodo prikazane tukaj.</translation>
+<translation id="6700629635567115783">Strani, ki ste jih odprli v Chromu, ko ste uporabljali aplikacijo <ph name="APP_LABEL" />, bodo prikazane tukaj.</translation>
 <translation id="6473086018775716761">Seznam možnosti deljenja z drugimi je odprt pri polovični višini.</translation>
 <translation id="6475951671322991020">Prenos videoposnetka</translation>
 <translation id="6477928892249167417">Videti je, da so vam ta spletna mesta pomembna:</translation>
 <translation id="6479881432656947268">Obiščite Spletno trgovino Chrome</translation>
-<translation id="6481963882741794338">Povežite Chrome in druge Googlove storitve za osebno prilagajanje in druge namene</translation>
+<translation id="8287143477075060643">Povežite Saulium in druge Googlove storitve za osebno prilagajanje in druge namene</translation>
 <translation id="6482749332252372425">Prenos datoteke <ph name="FILE_NAME" /> ni uspel zaradi pomanjkanja prostora za shranjevanje.</translation>
 <translation id="6486420406192123355">Ta datoteka PDF je s spletnega mesta, ki uporablja povezavo, ki ni varna</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Datoteka je prenesena}one{# prenos je končan.}two{# prenosa sta končana.}few{# prenosi so končani.}other{# prenosov je končanih.}}</translation>
-<translation id="6508722015517270189">Znova zaženite Chrome</translation>
+<translation id="3065567946094514937">Znova zaženite Saulium</translation>
 <translation id="6513924416597632811">Kopiranje povezave do strani z rezultati iskanja za: <ph name="SEARCH_QUERY" />. Vir: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Preveri</translation>
 <translation id="6521218807522232085">Ustvarite, shranite in upravljajte gesla, da se boste lahko preprosto prijavili</translation>
 <translation id="6527303717912515753">Skupna raba</translation>
-<translation id="652948702951888897">Zgodovina v Chromu</translation>
-<translation id="6532866250404780454">Spletna mesta, ki jih obiščete v Chromu, ne bodo prikazana. Vsi merilniki časa spletnih mest bodo izbrisani.</translation>
+<translation id="3789228796548743042">Zgodovina v Chromu</translation>
+<translation id="7971690860429184092">Spletna mesta, ki jih obiščete v Chromu, ne bodo prikazana. Vsi merilniki časa spletnih mest bodo izbrisani.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Preverjeno pred 1 uro}one{Preverjeno pred # uro}two{Preverjeno pred # urama}few{Preverjeno pred # urami}other{Preverjeno pred # urami}}</translation>
 <translation id="6545017243486555795">Izbris vseh podatkov</translation>
 <translation id="6546511553472444032">Datoteka je morda škodljiva</translation>
@@ -1437,7 +1437,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6565959834589222080">Wi-Fi se uporablja, ko je na voljo</translation>
 <translation id="657177046675873214">Če želite dostopati do zaznamkov v vseh napravah, v nastavitvah vklopite »Zaznamke«</translation>
 <translation id="6573096386450695060">Vedno dovoli</translation>
-<translation id="657480975869429144">Na voljo je nova različica Chroma</translation>
+<translation id="5051452938162587437">Na voljo je nova različica Chroma</translation>
 <translation id="658099107946526506">Zavarujte zasebno brskanje s kodo PIN, da preprečite neželen dostop</translation>
 <translation id="65829135876155327">Časovno obdobje</translation>
 <translation id="6583199322650523874">Dodajanje trenutne strani med zaznamke</translation>
@@ -1448,11 +1448,11 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6595046016124923392">Slike so poslane Googlu zaradi izboljšanja opisov.</translation>
 <translation id="6602173570135186741">Samodejno izpolnjevanje in gesla</translation>
 <translation id="661266467055912436">Izboljšuje varnost za vas in vse druge v spletu.</translation>
-<translation id="6621391692573306628">Če želite ta zavihek poslati v drugo napravo, se v obeh napravah prijavite v Chrome.</translation>
+<translation id="2903869412494976420">Če želite ta zavihek poslati v drugo napravo, se v obeh napravah prijavite v Saulium.</translation>
 <translation id="6627583120233659107">Uredi mapo</translation>
 <translation id="6633067410344541938">Odkleni anonimni način</translation>
 <translation id="6636623428211296678">Spodaj lahko raziščete več nastavitev ali zaključite zdaj.</translation>
-<translation id="6637100877383020115">Zaradi izboljšanja aplikacije Chrome Googlu pošlje podatke o uporabi in zrušitvah. <ph name="BEGIN_UMA_LINK" />Upravljanje<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Zaradi izboljšanja aplikacije Saulium Googlu pošlje podatke o uporabi in zrušitvah. <ph name="BEGIN_UMA_LINK" />Upravljanje<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Osnovne funkcije, neposredno v spodnji orodni vrstici. V <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" /> lahko kadar koli preklopite nazaj na prejšnji pogled.</translation>
 <translation id="6642299196749785472">Pripni zavihke</translation>
 <translation id="6647441008198474441">URL-ji, ki jih obiščete, se pošljejo Googlu zaradi predvidevanja, katera spletna mesta boste morda obiskali.</translation>
@@ -1464,9 +1464,9 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6671495933530132209">Kopiraj sliko</translation>
 <translation id="6672697278890207089">Vnesite geslo</translation>
 <translation id="6675622031235530028">Pridržite Ctrl + Q, če želite zapreti</translation>
-<translation id="6676927815633975364">Prijavite se na tem spletnem mestu in v Chrome.</translation>
+<translation id="7908820377662223933">Prijavite se na tem spletnem mestu in v Saulium.</translation>
 <translation id="6684262542644248484">Prijavite se na spletnem mestu</translation>
-<translation id="6684809838922667136">Izboljšajte Chrome</translation>
+<translation id="5335611154589089880">Izboljšajte Saulium</translation>
 <translation id="6689436252814043643">Način za branje ni na voljo</translation>
 <translation id="669971068476817798">Dotaknite se »Shrani«</translation>
 <translation id="6700279777779583398">Izbrane možnosti so shranjene</translation>
@@ -1487,18 +1487,18 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Deljena skupina zavihkov <ph name="GROUP_TITLE" /> z novo dejavnostjo</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{Zaprli boste anonimni zavihek <ph name="INCOGNITO_TAB_COUNT" /> in še <ph name="TAB_COUNT_ONE" />}one{Zaprli boste anonimni zavihek <ph name="INCOGNITO_TAB_COUNT" /> in še <ph name="TAB_COUNT_MANY" />}two{Zaprli boste anonimni zavihek <ph name="INCOGNITO_TAB_COUNT" /> in še <ph name="TAB_COUNT_MANY" />}few{Zaprli boste anonimni zavihek <ph name="INCOGNITO_TAB_COUNT" /> in še <ph name="TAB_COUNT_MANY" />}other{Zaprli boste anonimni zavihek <ph name="INCOGNITO_TAB_COUNT" /> in še <ph name="TAB_COUNT_MANY" />}}</translation>
-<translation id="6785476624617658922">Dodatni pogoji za Google Chrome in Chrome OS</translation>
+<translation id="6207508155586751571">Dodatni pogoji za Saulium in Chrome OS</translation>
 <translation id="6786747875388722282">Razširitve</translation>
 <translation id="6787600234697426339">Dosežena je omejitev za okna (<ph name="MAX_INSTANCE_COUNT" />)</translation>
 <translation id="6795633245022906657">Hitro odprite nov zavihek. To bližnjico lahko uredite v nastavitvah.</translation>
-<translation id="679588508577699489">Nastavite Chrome kot privzeti brskalnik</translation>
+<translation id="5834601064362953941">Nastavite Saulium kot privzeti brskalnik</translation>
 <translation id="679845623837196966">Pokaži bralni seznam</translation>
 <translation id="679956319013005046">Če želite nastaviti želeno storitev za samodejno izpolnjevanje, najprej dodajte storitev v <ph name="BEGIN_LINK" />nastavitvah Androida<ph name="END_LINK" />.</translation>
 <translation id="6802555630140434547">Okno bo zaprto.</translation>
 <translation id="6809470175540814047">Odpiranje v anonimnem oknu</translation>
 <translation id="6811034713472274749">Stran je pripravljena za ogled</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Slike, 1 slika na seznamu}one{Slike, # slika na seznamu}two{Slike, # sliki na seznamu}few{Slike, # slike na seznamu}other{Slike, # slik na seznamu}}</translation>
-<translation id="6813446258015311409">Prijava v Chrome, odprto.</translation>
+<translation id="8620561016368075116">Prijava v Saulium, odprto.</translation>
 <translation id="6815692190508268848">Nastavitve videza so bile uporabljene</translation>
 <translation id="6817747507826986771">Hitro delite to stran. Če želite urediti to bližnjico, pridržite.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6828070228333235514">Ustavi spremljanje cene</translation>
 <translation id="6830728435402077660">Ni varno</translation>
 <translation id="6831043979455480757">Prevedi</translation>
-<translation id="6835182496791325827">Prejmite obvestilo, ko Chrome najde najboljše rezultate za vaša iskanja, ko vas ni.</translation>
+<translation id="5289452510537987381">Prejmite obvestilo, ko Saulium najde najboljše rezultate za vaša iskanja, ko vas ni.</translation>
 <translation id="6846298663435243399">Nalaganje poteka …</translation>
 <translation id="6850830437481525139">Zaprtih je bilo toliko zavihkov: <ph name="TAB_COUNT" /></translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{Najden je bil 1 rezultat}one{Najden je bil # rezultat}two{Najdena sta bila # rezultata}few{Najdeni so bili # rezultati}other{Najdenih je bilo # rezultatov}}</translation>
@@ -1528,9 +1528,9 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 element je shranjen samo v tej napravi. Če ga želite uporabljati v drugih napravah, ga shranite v računu Google.}one{# element je shranjen samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}two{# elementa sta shranjena samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}few{# elementi so shranjeni samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}other{# elementov je shranjenih samo v tej napravi. Če jih želite uporabljati v drugih napravah, jih shranite v računu Google.}}</translation>
 <translation id="688398477366397178">Dovolite, da spletna mesta zaznajo, katere jezike govorite. Ko bo mogoče, bo vsebina prikazana v teh jezikih.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 geslo}one{# geslo}two{# gesli}few{# gesla}other{# gesel}}</translation>
-<translation id="6892009074348518725">Če želite uporabljati to razširitev, se prijavite v Chrome. Prav tako boste lahko uporabljali in shranjevali gesla ter drugo v računu Google.</translation>
+<translation id="3693294161386575803">Če želite uporabljati to razširitev, se prijavite v Saulium. Prav tako boste lahko uporabljali in shranjevali gesla ter drugo v računu Google.</translation>
 <translation id="6896758677409633944">Kopiraj</translation>
-<translation id="6898797562238201317">Za šifriranje vseh podatkov v Chromu v računu Google uporabi moje geslo</translation>
+<translation id="8212614202521783686">Za šifriranje vseh podatkov v Chromu v računu Google uporabi moje geslo</translation>
 <translation id="6900532703269623216">Izboljšana zaščita</translation>
 <translation id="6900654715912436255">Ali ste prepričani, da želite izbrisati ta iskalnik?</translation>
 <translation id="6906448540340261898">Poskrbite, da boste v računu Google lahko vedno uporabljali gesla</translation>
@@ -1540,7 +1540,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="6916590542764765824">Upravljanje razširitev</translation>
 <translation id="6918398787259831832">Če se težava ponavlja, <ph name="BEGIN_LINK" />poiščite več informacij<ph name="END_LINK" /> pri ponudniku identitete <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Ustvari kodo QR za to stran</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
 <translation id="6923291640965724312">Poglobljena oblika</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 zavihek}one{<ph name="NUMBER_OF_TABS" /> zavihek}two{<ph name="NUMBER_OF_TABS" /> zavihka}few{<ph name="NUMBER_OF_TABS" /> zavihki}other{<ph name="NUMBER_OF_TABS" /> zavihkov}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, izbrani pripeti zavihek z zvokom</translation>
@@ -1570,27 +1570,27 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7017219178341817193">Dodaj novo stran</translation>
 <translation id="7022756207310403729">Odpiranje v brskalniku</translation>
 <translation id="7029809446516969842">Gesla</translation>
-<translation id="7037994709569287156">Nastavite Chrome kot privzeti brskalnik</translation>
+<translation id="3422288566843222052">Nastavite Saulium kot privzeti brskalnik</translation>
 <translation id="7053256416619638731">Okrepite gesla v tej napravi</translation>
 <translation id="7053983685419859001">Blokiraj</translation>
 <translation id="7054588988317389591">Želite pridobiti opise slik?</translation>
-<translation id="7057969023583258980">Odpiranje celotne zgodovine v Chromu</translation>
+<translation id="3541420785289580864">Odpiranje celotne zgodovine v Chromu</translation>
 <translation id="7063106218165698546">Prilagodite skupino zavihkov in kliknite »Končano«</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, večkrat izbrani pripeti anonimni zavihek s sliko v sliki</translation>
 <translation id="7076293881109082629">Prijava</translation>
 <translation id="7077143737582773186">SD kartica</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, izbrani pripeti zavihek z izklopljenim zvokom</translation>
 <translation id="7084115944294706056">Izbira položaja naslovne vrstice</translation>
-<translation id="7085332316435785646">Izberite, ali želite, da je zaradi osebno bolj prilagojenih izkušenj v Googlovih storitvah vključena zgodovina v Chromu.</translation>
+<translation id="2178734961207484838">Izberite, ali želite, da je zaradi osebno bolj prilagojenih izkušenj v Googlovih storitvah vključena zgodovina v Chromu.</translation>
 <translation id="7087066066828635014">Obvestila z nasveti so vklopljena</translation>
-<translation id="7088681679121566888">Chrome je posodobljen</translation>
+<translation id="6767493372692772416">Saulium je posodobljen</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, večkrat izbrani anonimni zavihek z izklopljenim zvokom</translation>
 <translation id="7106762743910369165">Vaš brskalnik upravlja organizacija</translation>
 <translation id="7111822978084196600">Poimenujte to okno</translation>
 <translation id="7115358764509798967">Sistemsko privzeto</translation>
 <translation id="7117485132243600300">Upravljajte vsebino, ki jo spremljate, ter predlagane teme in iskanja</translation>
 <translation id="7119984597597798764">Zapiranje »<ph name="INSTANCE_TITLE" />«</translation>
-<translation id="7121179479711575744">Prijava v Chrome</translation>
+<translation id="6306557362087889717">Prijava v Saulium</translation>
 <translation id="7130633106249192408">Izbriši podatke brskanja iz te naprave</translation>
 <translation id="7134511521562699550">V naslovni vrstici</translation>
 <translation id="7136694880210472378">Nastavi za privzeto</translation>
@@ -1601,11 +1601,11 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7146622961999026732">Videti je, da so vam ta spletna mesta in aplikacije pomembni:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Več informacij<ph name="END_LINK" /> je na voljo pri ponudniku identitete <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Zadnjih 24 ur</translation>
-<translation id="71503698506017927">Šifriranje gesla ne vključuje plačilnih sredstev in naslovov iz Googla Pay.
+<translation id="2999636481439581834">Šifriranje gesla ne vključuje plačilnih sredstev in naslovov iz Googla Pay.
 
 Če želite spremeniti to nastavitev, <ph name="BEGIN_LINK" />izbrišite podatke iz Chroma v računu<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Shrani sliko kot …</translation>
-<translation id="7165972437814027679">Preberite več o tem, zakaj Chrome blokira nekatere datoteke</translation>
+<translation id="8845641033098544358">Preberite več o tem, zakaj Saulium blokira nekatere datoteke</translation>
 <translation id="7168323970702333693">Prijavljen kot <ph name="USER_NAME" />. Odpre nastavitve.</translation>
 <translation id="7170930892977483182">Izbrisane bodo vse varnostne kode, shranjene v napravi in Google Denarnici</translation>
 <translation id="7173114856073700355">Odpri nastavitve</translation>
@@ -1628,7 +1628,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7198747540865146057">Izbira privzetega iskalnika</translation>
 <translation id="7203150201908454328">Razširjeno</translation>
 <translation id="7207760545532569765">Obnovitev zavihkov (<ph name="TAB_COUNT" />) kot novih zavihkov v ozadju.</translation>
-<translation id="7217781228893594884">Ko zaprete Chrome, se anonimni zavihki zaklenejo.</translation>
+<translation id="3945471310497469895">Ko zaprete Saulium, se anonimni zavihki zaklenejo.</translation>
 <translation id="7221869452894271364">Ponovno naložite to stran</translation>
 <translation id="722681077040152344">Odjavili ste se s toliko spletnih mest: <ph name="COUNT" /></translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 prenos na čakanju}one{# prenos na čakanju}two{# prenosa na čakanju}few{# prenosi na čakanju}other{# prenosov na čakanju}}</translation>
@@ -1644,7 +1644,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7274013316676448362">Blokirano spletno mesto</translation>
 <translation id="7276868533747677875">Če ste gesla že izvozili, v napravi poiščite datoteko CSV in jih uvozite v želenega upravitelja gesel.</translation>
 <translation id="728377807486816582">Dotaknite se naslovne vrstice</translation>
-<translation id="7289049772085228972">Uporabljate Chromovo najmočnejšo varnost</translation>
+<translation id="9190139060483591750">Uporabljate Chromovo najmočnejšo varnost</translation>
 <translation id="7289303553784750393">Če ste povezani v splet, vendar se težava ponavlja, lahko na <ph name="SITE_ETLD_PLUS_ONE" /> poskusite nadaljevati na druge načine.</translation>
 <translation id="7290209999329137901">Preimenovanje ni na voljo</translation>
 <translation id="7291910923717764901">Opisi slik so dodani za to stran</translation>
@@ -1652,12 +1652,12 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, izbrani pripeti zavihek za deljenje</translation>
 <translation id="7311244614769792472">Ni rezultatov</translation>
 <translation id="7314734791127433392">Gesel ni mogoče preveriti</translation>
-<translation id="7324177883197548771">Chrome ima nov videz, zasnovan za priročnost. V <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" /> lahko kadar koli preklopite nazaj na prejšnji pogled.</translation>
+<translation id="4153380853901112887">Saulium ima nov videz, zasnovan za priročnost. V <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" /> lahko kadar koli preklopite nazaj na prejšnji pogled.</translation>
 <translation id="7324354302972299151">Pošlji zahtevo »Do Not Track«</translation>
 <translation id="7333041109965360609">Odjavljeni ste od prejemanja obvestil</translation>
 <translation id="7335766481146072567">Pritisnite Naprej</translation>
 <translation id="7339898014177206373">Novo okno</translation>
-<translation id="7349983576451251297">Odpiranje spletnih strani v brskalniku Chrome namesto na zavihkih po meri</translation>
+<translation id="6241040324235100249">Odpiranje spletnih strani v brskalniku Saulium namesto na zavihkih po meri</translation>
 <translation id="7352339641508007922">Povlecite, če želite ustvariti dolg posnetek zaslona.</translation>
 <translation id="7352651011704765696">Prišlo je do neznane težave</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Delitev 1 izbranega elementa z drugimi}one{Delitev # izbranega elementa z drugimi}two{Delitev # izbranih elementov z drugimi}few{Delitev # izbranih elementov z drugimi}other{Delitev # izbranih elementov z drugimi}}</translation>
@@ -1674,12 +1674,12 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7387951778417998929">Če želite uporabiti iskalnik, ki ni privzet, v naslovno vrstico vnesite ustrezno bližnjico, ki ji sledijo želene bližnjične tipke. Tu lahko spremenite tudi privzeti iskalnik.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Druga 1 datoteka na seznamu}one{Druga # datoteka na seznamu}two{Drugi # datoteki na seznamu}few{Druge # datoteke na seznamu}other{Drugih # datotek na seznamu}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Izkušnje ob prvem izvajanju Chroma</translation>
+<translation id="7758557256323868294">Izkušnje ob prvem izvajanju Chroma</translation>
 <translation id="7411224099004328643">Uporabnik računa Google</translation>
 <translation id="7419565702166471774">Vedno dovoli varne povezave</translation>
 <translation id="7421293530411019405">Želite zapustiti skupino zavihkov?</translation>
 <translation id="7435356471928173109">Izklopil skrbnik</translation>
-<translation id="7437998757836447326">Odjava iz Chroma</translation>
+<translation id="8658936134946685323">Odjava iz Chroma</translation>
 <translation id="7439467816829380878">Premakni zavihek v skupino</translation>
 <translation id="7439749340204407129">Odpiranje upravitelja zaznamkov</translation>
 <translation id="7453810262525006706">Strnitev na pogled od strani</translation>
@@ -1714,7 +1714,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7525248386620136756">Zaprto in shranjeno: <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
 <translation id="7545347190366646170">Osebe z dostopom</translation>
 <translation id="7553482318994371148">Vnovično odpiranje zaprtih zavihkov</translation>
-<translation id="7554643625247105821">Ni mogoče preveriti različice Chroma</translation>
+<translation id="8073926857792047460">Ni mogoče preveriti različice Chroma</translation>
 <translation id="7557508262441527045">Odjavljen</translation>
 <translation id="7573665567024262965">Izbira privzetih aplikacij</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> prenesena datoteka}one{<ph name="FILES_DOWNLOADED_MANY" /> prenesena datoteka}two{<ph name="FILES_DOWNLOADED_MANY" /> preneseni datoteki}few{<ph name="FILES_DOWNLOADED_MANY" /> prenesene datoteke}other{<ph name="FILES_DOWNLOADED_MANY" /> prenesenih datotek}}</translation>
@@ -1727,16 +1727,16 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> standardni zavihek}one{<ph name="TABS_COUNT_MANY" /> standardni zavihek}two{<ph name="TABS_COUNT_MANY" /> standardna zavihka}few{<ph name="TABS_COUNT_MANY" /> standardni zavihki}other{<ph name="TABS_COUNT_MANY" /> standardnih zavihkov}}</translation>
 <translation id="7603168929588204083">Neveljaven datum</translation>
 <translation id="7605594153474022051">Sync isn't working</translation>
-<translation id="7608245556672190037">Možnost omogočanja funkcije Chrome Finds je odprta pri polni višini</translation>
+<translation id="5656674205842708768">Možnost omogočanja funkcije Saulium Finds je odprta pri polni višini</translation>
 <translation id="7612619742409846846">V Google ste prijavljeni kot</translation>
 <translation id="7612989789287281429">Prijavljamo vas …</translation>
-<translation id="7617512710641355143">Chrome je upravljan</translation>
+<translation id="1375179013997577377">Saulium je upravljan</translation>
 <translation id="7619072057915878432">Prenos datoteke <ph name="FILE_NAME" /> ni uspel zaradi napak v omrežju.</translation>
-<translation id="7626032353295482388">Dobrodošli v Chromu</translation>
+<translation id="4091243535051950917">Dobrodošli v Chromu</translation>
 <translation id="7628417132421583481">Odpri Upravitelja gesel</translation>
 <translation id="7630202231528827509">URL ponudnika</translation>
 <translation id="7638584964844754484">Napačno geslo</translation>
-<translation id="764047009170754705">Možnost omogočanja funkcije Chrome Finds je zaprta</translation>
+<translation id="2765528647897195715">Možnost omogočanja funkcije Saulium Finds je zaprta</translation>
 <translation id="7645712301713737707">Prilagodite postavitev zavihkov, da bodo prikazani na vrhu ali ob strani brskalnika.</translation>
 <translation id="7646499124171960488">Prikaz opozorila za javna spletna mesta, ki niso varna</translation>
 <translation id="7655240423373329753">zadnjih 7 dni</translation>
@@ -1746,11 +1746,11 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7663320421139257046">Če želite nadaljevati, bo ponudnik <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> delil vaše podatke – <ph name="FIELDS_STRING" /> – s tem spletnim mestom. Oglejte si <ph name="BEGIN_LINK1" />pravilnik o zasebnosti<ph name="END_LINK1" /> tega spletnega mesta.</translation>
 <translation id="766587987807204883">Članki so prikazani tukaj in lahko jih berete, tudi ko nimate povezave</translation>
 <translation id="7666185984446444960">Zaprto: <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
-<translation id="767157537088426800">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do gesel in drugega v vseh napravah</translation>
+<translation id="5334435971075568785">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do gesel in drugega v vseh napravah</translation>
 <translation id="7682724950699840886">Poskusite ta nasveta: poskrbite, da je v napravi dovolj prostora, ali poskusite znova izvoziti.</translation>
-<translation id="7690596512217303514">Naprava ni mogla odpreti Chroma. Če želite odpraviti težavo, prenesite najnovejšo posodobitev za Chrome iz trgovine z aplikacijami.</translation>
+<translation id="8343557775455825340">Naprava ni mogla odpreti Chroma. Če želite odpraviti težavo, prenesite najnovejšo posodobitev za Saulium iz trgovine z aplikacijami.</translation>
 <translation id="7692761875510935111">Hitro odprite v brskalniku. Če želite urediti to bližnjico, pridržite.</translation>
-<translation id="7695270712963178084">Chrome najde</translation>
+<translation id="3341370423124941271">Saulium najde</translation>
 <translation id="7695610746377249436">Spletna mesta, vključno z Googlom, se na to zahtevo odzivajo po lastni presoji.</translation>
 <translation id="7697383401610880082">Ročica za vlečenje</translation>
 <translation id="7698359219371678927">Ustvarite e-poštno sporočilo v aplikaciji <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. Naročnina <ph name="SUBSCRIPTION_NAME" />.</translation>
 <translation id="7707922173985738739">Uporaba prenosa podatkov v mobilnem omrežju</translation>
 <translation id="7708994397325774423">Zagotovitev dostopa do vseh gesel</translation>
-<translation id="7714077993070342304">Odpiranje Chromovega menija</translation>
+<translation id="6086740592478208930">Odpiranje Chromovega menija</translation>
 <translation id="7733878270780732638">V napravi ni dovolj prostora.</translation>
 <translation id="7740287852186792672">Rezultati iskanja</translation>
 <translation id="7740996059027112821">Standardno</translation>
@@ -1779,7 +1779,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7792388396321542707">Ustavi souporabo</translation>
 <translation id="780287761701992588">Dostop do zaznamkov, gesel in drugih podatkov v vseh vaših napravah</translation>
 <translation id="780301667611848630">Ne, hvala</translation>
-<translation id="7804364787702057554">Vaš račun v Chromu</translation>
+<translation id="4790701310153235986">Vaš račun v Chromu</translation>
 <translation id="7810647596859435254">Odpiranje z aplikacijo …</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Vse datoteke, 1 datoteka na seznamu}one{Vse datoteke, # datoteka na seznamu}two{Vse datoteke, # datoteki na seznamu}few{Vse datoteke, # datoteke na seznamu}other{Vse datoteke, # datotek na seznamu}}</translation>
 <translation id="7815484226266492798">Dolg posnetek zaslona</translation>
@@ -1802,7 +1802,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7866213166286285359">Prevajanje strani tukaj</translation>
 <translation id="7875915731392087153">Ustvarite e-poštno sporočilo</translation>
 <translation id="7876243839304621966">Odstrani vse</translation>
-<translation id="7886917304091689118">Izvaja se v Chromu</translation>
+<translation id="7287210608530560095">Izvaja se v Chromu</translation>
 <translation id="7887174313503389866">Oglejte si vodeno predstavitev ključnih kontrolnikov zasebnosti in varnosti. Če želite več možnosti, odprite posamezne nastavitve.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 je blokirala vaša organizacija}one{# je blokirala vaša organizacija}two{# je blokirala vaša organizacija}few{# je blokirala vaša organizacija}other{# je blokirala vaša organizacija}}</translation>
 <translation id="7914399737746719723">Aplikacija je nameščena</translation>
@@ -1810,7 +1810,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7919123827536834358">Samodejno prevajanje teh jezikov</translation>
 <translation id="7926975587469166629">Vzdevek za kartico</translation>
 <translation id="7927073875790626822">RR</translation>
-<translation id="7929587383660661825">Chrome samodejno odstrani dovoljenja za spletna mesta, ki zlorabljajo obvestila, ali spletna mesta, ki jih nedavno niste obiskali</translation>
+<translation id="6012236759941862461">Saulium samodejno odstrani dovoljenja za spletna mesta, ki zlorabljajo obvestila, ali spletna mesta, ki jih nedavno niste obiskali</translation>
 <translation id="7934668619883965330">Datoteke ni mogoče prenesti. Oblika datoteke ni podprta.</translation>
 <translation id="7951102827450076904">Vedno odpri prenesene datoteke PDF</translation>
 <translation id="7952148074468405586">Preberite več o <ph name="BEGIN_LINK" />podatkih, ki si jih lahko vaša organizacija ogleda ali jih upravlja<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="7968982339740310781">Prikaži podrobnosti</translation>
 <translation id="7969391000881506217">Datum poteka veljavnosti*</translation>
 <translation id="7977451675950311423">Opozori vas, če uporabite geslo, ki je ogroženo zaradi podatkovne kršitve.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium je odstranil ta dovoljenja, ker nedavno niste obiskali</translation>
 <translation id="799576009106109668">Brskali boste hitreje, ker se vsebina proaktivno naloži glede na trenutni obisk spletne strani.</translation>
 <translation id="7997875520309653083">Povlecite z desnega roba za vrnitev</translation>
 <translation id="7998918019931843664">Vnovično odpiranje zaprtega zavihka</translation>
@@ -1840,34 +1840,34 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8030852056903932865">Odobri</translation>
 <translation id="8032569120109842252">Spremljate</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, izbrani anonimni zavihek z izklopljenim zvokom</translation>
-<translation id="8036587585440959897">Nekatere razširitve lahko v Chrome dodajo iskalnike.</translation>
+<translation id="6089517456754973132">Nekatere razširitve lahko v Saulium dodajo iskalnike.</translation>
 <translation id="8037750541064988519">Še <ph name="DAYS" /> dni</translation>
 <translation id="8037801708772278989">Pravkar preverjeno</translation>
 <translation id="8038975372993801438">Filtriranje glede na časovno obdobje</translation>
 <translation id="804335162455518893">Kartice SD ni bilo mogoče najti</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> anonimni zavihek}one{<ph name="TAB_COUNT_NORMAL" /> anonimni zavihek}two{<ph name="TAB_COUNT_NORMAL" /> anonimna zavihka}few{<ph name="TAB_COUNT_NORMAL" /> anonimni zavihki}other{<ph name="TAB_COUNT_NORMAL" /> anonimnih zavihkov}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB na voljo</translation>
-<translation id="8058746566562539958">Odpiranje na novem zavihku v Chromu</translation>
+<translation id="76119167099742362">Odpiranje na novem zavihku v Chromu</translation>
 <translation id="8062594758852531064">Razširjeno vnaprejšnje nalaganje:</translation>
 <translation id="8063895661287329888">Zaznamka ni bilo mogoče dodati.</translation>
 <translation id="8064081231614696741">Izberite drugo mapo</translation>
 <translation id="8066816452984416180">Hitro shranite to stran med zaznamke. Če želite urediti to bližnjico, pridržite.</translation>
 <translation id="8068041627541121907">Gemini želi uporabiti vaš mikrofon</translation>
-<translation id="8072436850275034464">Zavihke, ki ste jih nedavno zaprli, lahko znova odprete v napravah, v katerih uporabljate Chrome</translation>
+<translation id="7318245651787001991">Zavihke, ki ste jih nedavno zaprli, lahko znova odprete v napravah, v katerih uporabljate Saulium</translation>
 <translation id="8073388330009372546">Odpri sliko na novem zavihku</translation>
 <translation id="8076492880354921740">Zavihki</translation>
 <translation id="8078096376109663956">Besedilo lahko samo delite.</translation>
 <translation id="8078348702936632821">Pripni to bližnjico</translation>
 <translation id="8079031581361219619">Želite znova naložiti spletno mesto?</translation>
 <translation id="8084285576995584326">Nadziranje podatkov v računu Google.</translation>
-<translation id="8084864785646838999">Del vaše zgodovine morda ne bo prikazan tukaj. Če si želite ogledati vso zgodovino uporabe Chroma, odprite celotno zgodovino uporabe Chroma. V računu Google so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Del vaše zgodovine morda ne bo prikazan tukaj. Če si želite ogledati vso zgodovino uporabe Chroma, odprite celotno zgodovino uporabe Chroma. V računu Google so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Če želite deliti z osebami v bližini, naj optično preberejo to kodo QR.</translation>
 <translation id="8090732854597034573">Če potrebuješ pomoč, se obrni na starša.</translation>
 <translation id="8101414242770404289">Ni zavihkov za to obdobje: <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Razdelek na dnu zaslona s promocijo funkcije obvestil z nasveti in koraki za uporabo</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /><ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Pomagajte izboljšati Chromove funkcije in njegovo delovanje</translation>
-<translation id="8110087112193408731">Ali želite svojo dejavnost v Chromu prikazati v Digitalni dobrobiti?</translation>
+<translation id="9126896142850903942">Pomagajte izboljšati Chromove funkcije in njegovo delovanje</translation>
+<translation id="6873087727341951852">Ali želite svojo dejavnost v Chromu prikazati v Digitalni dobrobiti?</translation>
 <translation id="8118117428362942925">Če potrebuješ pomoč, se obrni na starša (<ph name="PARENT_NAME" />).</translation>
 <translation id="8120286190326371840">V tej napravi ni ogroženih gesel</translation>
 <translation id="8122623268651408616">Razvrščanje po najnovejših</translation>
@@ -1913,7 +1913,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8259179246279078674">Ker so vnaprej naložene strani šifrirane, Google ne bo izvedel ničesar o vsebini vnaprej naložene strani. Googlovi strežniki bodo izvedeli, katera spletna mesta so zasebno vnaprej naložena. Ti podatki so uporabljeni samo za vnaprejšnje nalaganje strani in niso povezani z nobenimi podatki v vašem računu Google.</translation>
 <translation id="8261506727792406068">Izbriši</translation>
 <translation id="82619448491672958">Ogled drugih zavihkov</translation>
-<translation id="8265730590513812063">Odpiranje Chromovega menija</translation>
+<translation id="6526063653881878724">Odpiranje Chromovega menija</translation>
 <translation id="8266753737658117282">Nadaljuj z računom <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Mesto za prenos</translation>
 <translation id="8271267069224406035">Prijava neželene vsebine</translation>
@@ -1943,14 +1943,14 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8393700583063109961">Pošlji sporočilo</translation>
 <translation id="8398389123831319859">Dvakrat se dotaknite in pridržite, če želite preklopiti na anonimni način</translation>
 <translation id="8401904657382223224">Filtriranje glede na gostitelja</translation>
-<translation id="8412037385861858490">Zaradi zaščite vašega dela v Chromu si bo organizacija lahko ogledala nekatere podatke ali jih upravljala, ko boste prijavljeni v Chrome. <ph name="BEGIN_LINK" />Več o tem<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Zaradi zaščite vašega dela v Chromu si bo organizacija lahko ogledala nekatere podatke ali jih upravljala, ko boste prijavljeni v Saulium. <ph name="BEGIN_LINK" />Več o tem<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Prikaži celotno zgodovino</translation>
-<translation id="8413795581997394485">Ščiti pred spletnimi mesti, prenosi in razširitvami, za katere vemo, da so nevarni. Ko obiščete spletno mesto, Chrome Googlu pošlje zakriti del URL-ja prek strežnika za zasebnost, ki skrije vaš naslov IP. Če spletno mesto naredi kaj sumljivega, se pošljejo tudi celotni URL-ji in delčki vsebine strani.</translation>
+<translation id="218714521281882484">Ščiti pred spletnimi mesti, prenosi in razširitvami, za katere vemo, da so nevarni. Ko obiščete spletno mesto, Saulium Googlu pošlje zakriti del URL-ja prek strežnika za zasebnost, ki skrije vaš naslov IP. Če spletno mesto naredi kaj sumljivega, se pošljejo tudi celotni URL-ji in delčki vsebine strani.</translation>
 <translation id="8414396119627470038">Prijavite se v storitev <ph name="SITE_ETLD_PLUS_ONE" /> s podatki za <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Izbriše zgodovino, vključno s tisto v iskalnem polju</translation>
 <translation id="8419244640277402268">Vključi</translation>
 <translation id="8422250855136581222">V tej napravi ni zavihkov</translation>
-<translation id="842386925677997438">Varnostna orodja v Chromu</translation>
+<translation id="1913852383802375130">Varnostna orodja v Chromu</translation>
 <translation id="8427875596167638501">Zavihek za predogled je napol odprt</translation>
 <translation id="8428213095426709021">Nastavitve</translation>
 <translation id="8430824733382774043">Deli samo posnetek zaslona</translation>
@@ -1958,7 +1958,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8438566539970814960">Izboljšanje iskanja in brskanja</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> – jezik je pripravljen, znova zaženite aplikacijo <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Novice niso na voljo</translation>
-<translation id="8443209985646068659">Posod. Chroma ni mogoča</translation>
+<translation id="7053364503669129654">Posod. Chroma ni mogoča</translation>
 <translation id="8443600937324357591">Premik zavihka v drugo okno</translation>
 <translation id="8445448999790540984">Gesel ni mogoče izvoziti</translation>
 <translation id="8446884382197647889">Več o tem</translation>
@@ -1968,7 +1968,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8455675988389029454">Dostop do zaznamkov, gesel in drugih podatkov v vseh vaših napravah</translation>
 <translation id="8458341576712814616">Bližnjica</translation>
 <translation id="8458413889418591446">Če se želite hitro vrniti na že obiskana spletna mesta, sinhronizirajte zgodovino in zavihke</translation>
-<translation id="84594714173170813">Še naprej uporabljajte podatke v Chromu v računu Google</translation>
+<translation id="2678728550805422527">Še naprej uporabljajte podatke v Chromu v računu Google</translation>
 <translation id="8460008946585880786">Povlecite in spustite en zavihek na drugega</translation>
 <translation id="8460448946170646641">Pregled ključnih kontrolnikov varnosti in zasebnosti</translation>
 <translation id="8460932807646981183">Upravljanje iskalnikov in iskanja po spletnih mestih</translation>
@@ -1977,7 +1977,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8473863474539038330">Naslovi in drugo</translation>
 <translation id="847433688444405067">Brskanje po vseh napravah</translation>
 <translation id="8477178913400731244">Izbriši podatke</translation>
-<translation id="8481771036036087705">Možnost omogočanja funkcije Chrome Finds je odprta pri polovični višini</translation>
+<translation id="5573573786579451158">Možnost omogočanja funkcije Saulium Finds je odprta pri polovični višini</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /><ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Ni neaktivnih oken</translation>
 <translation id="8493948351860045254">Sprosti prostor</translation>
@@ -1993,7 +1993,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, večkrat izbrani pripeti zavihek s sliko v sliki</translation>
 <translation id="8540136935098276800">Vnesite pravilno oblikovan URL</translation>
 <translation id="854522910157234410">Odpri to stran</translation>
-<translation id="8551513938758868521">Zaklepanje anonimnih zavihkov po zaprtju Chroma</translation>
+<translation id="3758186583818760252">Zaklepanje anonimnih zavihkov po zaprtju Chroma</translation>
 <translation id="8559990750235505898">Ponudi prevajanje strani v drugih jezikih</translation>
 <translation id="8560602726703398413">Poiščite svoj bralni seznam v zaznamkih</translation>
 <translation id="85618473456579127">Dotaknite se profila v zgornjem desnem kotu</translation>
@@ -2002,25 +2002,25 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8570677896027847510">Datoteke ni mogoče varno prenesti</translation>
 <translation id="8571213806525832805">Zadnji 4 tedni</translation>
 <translation id="8580435650274205305">Datum poteka veljavnosti, obvezen</translation>
-<translation id="8584698523080138290">Vzemite Chrome s sabo</translation>
+<translation id="7024742705546808308">Vzemite Saulium s sabo</translation>
 <translation id="8585103689515290060">Storitve samodejnega izpolnjevanja</translation>
-<translation id="8586116786993312006">Dotaknite se, če želite izbrisati podatke brskanja v Chromu</translation>
+<translation id="7107352404802007401">Dotaknite se, če želite izbrisati podatke brskanja v Chromu</translation>
 <translation id="859046281437143747">Spremljanje cene prek gumba za več možnosti</translation>
 <translation id="859064343657890103">Skupina zavihkov »<ph name="TAB_GROUP_TITLE" />« je izbrisana</translation>
 <translation id="860043288473659153">Ime imetnika kartice</translation>
-<translation id="8602358303461588329">Prijava v Chrome, zaprto.</translation>
+<translation id="1436319371903381519">Prijava v Saulium, zaprto.</translation>
 <translation id="860282621117673749">Opozorila glede znižanja cen</translation>
 <translation id="8611922158252451755">Vsi s povezavo lahko urejajo vse zavihke, zato premišljeno delite vsebino. Povezava poteče čez 48 ur.</translation>
 <translation id="8616006591992756292">V Google Računu so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">Način umetne inteligence v Iskanju Google in povezane aplikacije</translation>
 <translation id="8626572875733549102">Prevedi v jezik <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Odprite Chromov meni &gt; Nastavitve</translation>
+<translation id="2724427073610762371">Odprite Chromov meni &gt; Nastavitve</translation>
 <translation id="8634050254805484913">Skrito na ozkih zaslonih</translation>
 <translation id="8635399646025169806">Želite ohraniti skupino zavihkov?</translation>
 <translation id="8636825310635137004">Če želite dostopati do zavihkov iz drugih naprav, vklopite sinhronizacijo.</translation>
 <translation id="8639963783467694461">Nastavitve samodejnega izpolnjevanja</translation>
-<translation id="8642256427178803328">Vklopite možnost Zaklepanje anonimnih zavihkov po zaprtju Chroma</translation>
-<translation id="8644482734962137770">Gemini potrebuje dovoljenje za uporabo Chroma</translation>
+<translation id="7916787086044785464">Vklopite možnost Zaklepanje anonimnih zavihkov po zaprtju Chroma</translation>
+<translation id="9016994599341136803">Gemini potrebuje dovoljenje za uporabo Chroma</translation>
 <translation id="8653883575875371543">Prikaz Geminija v orodni vrstici</translation>
 <translation id="8662474268934425487">Prijava na <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">Ime datoteke že obstaja</translation>
@@ -2037,7 +2037,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8715300232952757586">Zaprl se bo zavihek <ph name="TAB_TITLE" /></translation>
 <translation id="8723453889042591629">Hitro prevedite to stran. Če želite urediti to bližnjico, pridržite.</translation>
 <translation id="8725066075913043281">Poskusite znova</translation>
-<translation id="8727043961453758442">Izkoristite Chrome na najboljši način</translation>
+<translation id="1023254228725788259">Izkoristite Saulium na najboljši način</translation>
 <translation id="8728810647305130936">Odpiranje novih zavihkov</translation>
 <translation id="8731268612289859741">Varnostna koda</translation>
 <translation id="8738163682604285902">Si želite ogledati način za branje?</translation>
@@ -2046,8 +2046,8 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="874918643257405732">Dodajanje tega zavihka med zaznamke</translation>
 <translation id="8754448020583829686">Kopiranje brez povezave</translation>
 <translation id="8756969031206844760">Želite posodobiti geslo?</translation>
-<translation id="8765470054473112089">Ko tipkate v naslovno vrstico ali iskalno polje, Chrome vaše vnose pošlje v privzeti iskalnik zaradi boljših predlogov. V anonimnem načinu je to izklopljeno.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome je našel šibko geslo, ki ga lahko izboljšate}one{Chrome je našel # šibko geslo, ki ga lahko izboljšate}two{Chrome je našel # šibki gesli, ki ju lahko izboljšate}few{Chrome je našel # šibka gesla, ki jih lahko izboljšate}other{Chrome je našel # šibkih gesel, ki jih lahko izboljšate}}</translation>
+<translation id="3466212910935332964">Ko tipkate v naslovno vrstico ali iskalno polje, Saulium vaše vnose pošlje v privzeti iskalnik zaradi boljših predlogov. V anonimnem načinu je to izklopljeno.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium je našel šibko geslo, ki ga lahko izboljšate}one{Saulium je našel # šibko geslo, ki ga lahko izboljšate}two{Saulium je našel # šibki gesli, ki ju lahko izboljšate}few{Saulium je našel # šibka gesla, ki jih lahko izboljšate}other{Saulium je našel # šibkih gesel, ki jih lahko izboljšate}}</translation>
 <translation id="8766529642647037772">Želite ustvariti označeno povezavo, kot je tale?</translation>
 <translation id="8769783688897433958">Ogled podatkov in dovoljenj za spletno mesto</translation>
 <translation id="8786293874273448556">Spletno mesto <ph name="WEBSITE" /> potrebuje vaše dovoljenje za izvajanje razširitev <ph name="COUNT" /></translation>
@@ -2057,7 +2057,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8803526663383843427">Če je to vklopljeno</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Element je shranjen v računu Google, <ph name="ACCOUNT_EMAIL" />.}one{Elementi so shranjeni v računu Google, <ph name="ACCOUNT_EMAIL" />.}two{Elementi so shranjeni v računu Google, <ph name="ACCOUNT_EMAIL" />.}few{Elementi so shranjeni v računu Google, <ph name="ACCOUNT_EMAIL" />.}other{Elementi so shranjeni v računu Google, <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">Ohrani skupino</translation>
-<translation id="880967149107462122">Odprite nastavitve Chroma</translation>
+<translation id="8070222636726928889">Odprite nastavitve Chroma</translation>
 <translation id="8812260976093120287">Na nekaterih spletnih mestih je mogoče plačevati z zgoraj navedenimi podprtimi aplikacijami v napravi.</translation>
 <translation id="8816556050903368450">Vključno s povezavo: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Predogleda vsebine zavihka si ni mogoče ogledati.</translation>
@@ -2072,7 +2072,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8856607253650333758">Pridobivanje opisov</translation>
 <translation id="8863714995118816041">Dovoljenja so znova omogočena za <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">Deljenje zavihka <ph name="TAB_NAME" /> z aplikacijo <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Podatki v Chromu v računu</translation>
+<translation id="7463236835816626681">Podatki v Chromu v računu</translation>
 <translation id="886968456388055613">Filtriranje glede na to, kdo je brskal</translation>
 <translation id="8872506776304248286">Odpri v aplikaciji</translation>
 <translation id="8880275451109933094">Dvostranski pogled</translation>
@@ -2087,7 +2087,7 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8922289737868596582">Prenos strani za uporabo brez povezave z gumbom »Več možnosti«</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Več o tem<ph name="END_LINK" /></translation>
 <translation id="892496902842311796">Jezik <ph name="LANG" /> je pripravljen.</translation>
-<translation id="8937772741022875483">Ali želite svojo dejavnost v Chromu odstraniti iz Digitalne dobrobiti?</translation>
+<translation id="8234907766150593988">Ali želite svojo dejavnost v Chromu odstraniti iz Digitalne dobrobiti?</translation>
 <translation id="8942627711005830162">Odpri v drugem oknu</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – tega jezika ni bilo mogoče prenesti. Poskusite pozneje.</translation>
 <translation id="8945348199139712719">Prilepite in odprite kopirano besedilo</translation>
@@ -2101,32 +2101,32 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="8970887620466824814">Prišlo je do napake.</translation>
 <translation id="8972098258593396643">Želite prenesti v privzeto mapo?</translation>
 <translation id="8987736167266086032">Nadaljujte, kjer ste ostali</translation>
-<translation id="8992769679401294069">Podatki so šifrirani z vašim geslom. Vnesite ga, če želite podatke iz Chroma uporabljati in shranjevati v računu Google.</translation>
+<translation id="6509468700956741793">Podatki so šifrirani z vašim geslom. Vnesite ga, če želite podatke iz Chroma uporabljati in shranjevati v računu Google.</translation>
 <translation id="8993760627012879038">Odpiranje novega anonimnega zavihka</translation>
 <translation id="8995521496079646922">Izbrane aplikacije se bodo privzeto uporabljale. Če aplikacije še ni v tej napravi, bo kmalu prenesena.</translation>
 <translation id="8996847606757455498">Izberi drugega ponudnika:</translation>
 <translation id="8998837250940831980">Zavihka ni bilo mogoče minimirati. Poskusite znova pozneje.</translation>
 <translation id="9000089900434778519">Vaš iskalnik je <ph name="DSE_NAME" />. Oglejte si navodila iskalnika za brisanje zgodovine iskanja, če je na voljo.</translation>
-<translation id="9001604755921395912">Odpri na anonimnem zavihku v Chromu</translation>
+<translation id="3794801028801786131">Odpri na anonimnem zavihku v Chromu</translation>
 <translation id="9010094279589497751">Hitro odprite Geminija, ko ga potrebujete</translation>
 <translation id="9012585441087414258">Ščiti pred spletnimi mesti, prenosi in razširitvami, za katere vemo, da so nevarni. Če se na strani zgodi kaj sumljivega, se URL-ji in delčki vsebine strani pošljejo v Google Varno brskanje.</translation>
 <translation id="9015111999662965458">Zaradi zagotavljanja varne uporabe naprave si mora organizacija morda ogledati podatke o operacijskem sistemu, brskalniku, nastavitvah in podatke o tem, katera programska oprema je nameščena v napravi.</translation>
 <translation id="9019199799064251516">Želite nadaljevati brez zaklepanja profila za avtomobil?</translation>
 <translation id="9022774213089566801">Pogosto obiskano</translation>
-<translation id="9024318700713112071">Nastavite Chrome kot privzeto možnost</translation>
+<translation id="7990395882231134838">Nastavite Saulium kot privzeto možnost</translation>
 <translation id="9027728231343310283">Razveljavitev za <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Premakni v \u2026</translation>
 <translation id="9038316201889095704">Iskanje na strani je onemogočeno, dokler spremembe niso shranjene.</translation>
 <translation id="904146253922032365">Dotaknite se in pridržite za navpični prikaz zavihkov</translation>
 <translation id="9042893549633094279">Zasebnost in varnost</translation>
-<translation id="9047347135558855162">Hitro začnite iskanje v Chromu</translation>
+<translation id="6743522563461811347">Hitro začnite iskanje v Chromu</translation>
 <translation id="9050666287014529139">Geslo</translation>
 <translation id="9057030985451135243">Več o deljenih skupinah zavihkov</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, izbrani pripeti zavihek s sliko v sliki</translation>
 <translation id="9063400323119781058">Odjavili ste se</translation>
 <translation id="9063523880881406963">Izklop možnosti »Zahteva za namizno spletno mesto«</translation>
 <translation id="9065203028668620118">Uredi</translation>
-<translation id="9065383040763568503">Shranjeni podatki, ki se Chromu ne zdijo pomembni (npr. spletna mesta, za katera nimate shranjenih nastavitev ali ki jih ne obiskujete pogosto).</translation>
+<translation id="2015965869110495422">Shranjeni podatki, ki se Chromu ne zdijo pomembni (npr. spletna mesta, za katera nimate shranjenih nastavitev ali ki jih ne obiskujete pogosto).</translation>
 <translation id="9067341854474068781">List brez ključev za dostop odprt pri polni višini</translation>
 <translation id="906781307897697745">v izdelku <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, večkrat izbrani pripeti anonimni zavihek z zvokom</translation>
@@ -2137,8 +2137,8 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Spletna mesta, ki jih obiščete v anonimnem načinu, se ne shranijo.</translation>
 <translation id="9086455579313502267">Dostop do omrežja ni mogoč</translation>
-<translation id="9093915805850895575">Odpri v oknu Chroma</translation>
-<translation id="909756639352028172">Če si želite zagotoviti najbolj osebno prilagojeno izkušnjo, vključite Chrome v dejavnost v spletu in aplikacijah ter povezane Googlove storitve</translation>
+<translation id="1007388501703988306">Odpri v oknu Chroma</translation>
+<translation id="1438554983318736670">Če si želite zagotoviti najbolj osebno prilagojeno izkušnjo, vključite Saulium v dejavnost v spletu in aplikacijah ter povezane Googlove storitve</translation>
 <translation id="9099674669267916096">Število strani</translation>
 <translation id="9100610230175265781">Zahtevano je geslo</translation>
 <translation id="9101137867221042551">Upravljanje</translation>
@@ -2159,14 +2159,14 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="916607977885256133">Slika v sliki</translation>
 <translation id="9168847423516963845">Premakni naslovno vrstico na dno</translation>
 <translation id="9169507124922466868">Zgodovina krmarjenja je napol odprta</translation>
-<translation id="9174218240999351230">Če želite, da Gemini opravlja vaša opravila, mu dovolite samodejno brskanje v Chromu v tej napravi</translation>
-<translation id="9183563643084679152">Optično ste prebrali kodo QR za prijavo v Chrome. Iz tega računa boste prejeli gesla, zaznamke in drugo.</translation>
+<translation id="1467006892270961946">Če želite, da Gemini opravlja vaša opravila, mu dovolite samodejno brskanje v Chromu v tej napravi</translation>
+<translation id="7218813329435351985">Optično ste prebrali kodo QR za prijavo v Saulium. Iz tega računa boste prejeli gesla, zaznamke in drugo.</translation>
 <translation id="9189607089796819144">Ali želite vseeno prenesti datoteko »<ph name="FILE_NAME" />« (<ph name="FILE_SIZE" />)?</translation>
 <translation id="9190276265094487094">Zgodovino si boste lahko ogledali v vseh sinhroniziranih napravah, da boste lahko nadaljevali, kar ste počeli.</translation>
 <translation id="9190355771000652811">V naslovni vrstici uporabite te bližnjične tipke z bližnjicami za iskalnike in iskanje po spletnem mestu.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, pripeti izbrani anonimni zavihek</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Preverjeno pred 1 minuto}one{Preverjeno pred # minuto}two{Preverjeno pred # minutama}few{Preverjeno pred # minutami}other{Preverjeno pred # minutami}}</translation>
-<translation id="9199610579638564405">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do shranjenih informacij in drugega v <ph name="DEVICE_TYPE" /></translation>
+<translation id="7859574231672700232">Prijavite se na tem spletnem mestu in v Chromu, če želite dostopati do shranjenih informacij in drugega v <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Želite prenesti s tega spletnega mesta?</translation>
 <translation id="9204836675896933765">Še 1 datoteka</translation>
 <translation id="9205933215779845960">Te strani ni mogoče najti. Preverite črkovanje ali poskusite iskanje v iskalniku <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="9213433120051936369">Prilagajanje videza</translation>
 <translation id="9218430445555521422">Nastavi kot privzeto</translation>
 <translation id="9219103736887031265">Slike</translation>
-<translation id="922152298093051471">Prilagajanje Chroma</translation>
-<translation id="924447568950697217">Nastavitev Chroma kot privzetega brskalnika</translation>
-<translation id="926205370408745186">Odstranitev dejavnosti v Chromu iz Digitalne dobrobiti</translation>
-<translation id="927968626442779827">Uporabite lahki način v Google Chromu</translation>
+<translation id="4661254527180574792">Prilagajanje Chroma</translation>
+<translation id="6348606825499637409">Nastavitev Chroma kot privzetega brskalnika</translation>
+<translation id="53906863331482800">Odstranitev dejavnosti v Chromu iz Digitalne dobrobiti</translation>
+<translation id="2804983616447141005">Uporabite lahki način v Google Chromu</translation>
 <translation id="930124987204876019">Brisanje zgodovine, piškotkov, podatkov spletnih mest, predpomnilnika …</translation>
 <translation id="930834144334005936">Ponastavitev trenutnega načina <ph name="MODE_NAME" /> na Iskanje</translation>
 <translation id="938850635132480979">Napaka: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Nekatera spletna mesta se lahko na primer na zahtevo odzovejo tako, da prikažej
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, pripeti anonimni zavihek s sliko v sliki</translation>
 <translation id="945522503751344254">Pošiljanje povratnih informacij</translation>
 <translation id="948276827484905248">Ustvari kodo QR</translation>
-<translation id="95817756606698420">Chrome lahko za iskanje na Kitajskem uporablja <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" />. To je mogoče spremeniti v <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Vaša organizacija zahteva, da se za uporabo Chroma prijavite</translation>
+<translation id="8890915267409924961">Saulium lahko za iskanje na Kitajskem uporablja <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" />. To je mogoče spremeniti v <ph name="BEGIN_LINK" />nastavitvah<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">Vaša organizacija zahteva, da se za uporabo Chroma prijavite</translation>
 <translation id="961856697154696964">Brisanje podatkov brskanja</translation>
 <translation id="963246339335003378">Odpri upravitelja opravil</translation>
 <translation id="966337994629449077">Prijavljeni ste kot <ph name="FROM_EMAIL" />.\n\nČe želite nadaljevati v računalniku, preklopite na <ph name="TO_EMAIL" />. Iz tega računa boste prejeli gesla, zaznamke in drugo.</translation>

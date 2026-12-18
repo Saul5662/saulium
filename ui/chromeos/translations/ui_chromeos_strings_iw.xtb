@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – מארח</translation>
 <translation id="1521655867290435174">Google Sheets</translation>
 <translation id="1556189134700913550">החלה על הכול</translation>
-<translation id="1561842594491319104">‏מכשירי Chrome</translation>
+<translation id="1240489054728408376">‏מכשירי Saulium</translation>
 <translation id="1572585716423026576">הגדרה כטפט</translation>
 <translation id="1576937952766665062">תעתיק בנגלית</translation>
 <translation id="1577977504532381335">עיון במדיניות האדמין</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">פורטוגזית עם מקלדת בינלאומית של ארה"ב</translation>
 <translation id="1629521517399325891">אישור המשתמש לא זמין לאימות הרשת.</translation>
 <translation id="1641780993263690097">‏סינית Pinyin</translation>
-<translation id="164969095109328410">‏מכשיר Chrome</translation>
+<translation id="5082043795038005267">‏מכשיר Saulium</translation>
 <translation id="1661207570040737402">‏השתמשת בכל נפח האחסון השיתופי שמוקצה לך ב-Google Workspace.</translation>
 <translation id="1661867754829461514">‏חסר PIN</translation>
 <translation id="166439687370499867">אין אישור לשנות את תצורת הרשתות המשותפות</translation>
@@ -1068,7 +1068,7 @@
 <translation id="9086302186042011942">הסנכרון מתבצע</translation>
 <translation id="9099674669267916096">מספר עמודים</translation>
 <translation id="9100610230175265781">יש להזין ביטוי סיסמה</translation>
-<translation id="9110990317705400362">‏אנחנו מחפשים כל הזמן דרכים לגלישה בטוחה יותר. בעבר, כל אתר יכול היה להציע לך להוסיף תוסף לדפדפן. בגרסאות האחרונות של Google Chrome, עליך לציין באופן מפורש ל-Chrome שברצונך להתקין תוספים אלה על-ידי הוספתם דרך הדף 'תוספים'. <ph name="BEGIN_LINK" />למידע נוסף<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">‏אנחנו מחפשים כל הזמן דרכים לגלישה בטוחה יותר. בעבר, כל אתר יכול היה להציע לך להוסיף תוסף לדפדפן. בגרסאות האחרונות של Saulium, עליך לציין באופן מפורש ל-Saulium שברצונך להתקין תוספים אלה על-ידי הוספתם דרך הדף 'תוספים'. <ph name="BEGIN_LINK" />למידע נוסף<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">ביטול נעילה</translation>
 <translation id="9116909380156770361">העברת הקובץ אל <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Codec</translation>

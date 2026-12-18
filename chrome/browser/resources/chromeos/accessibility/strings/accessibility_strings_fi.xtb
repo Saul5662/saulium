@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">lopeta</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Ei seuraavia tason 4 otsikoita</translation>
-<translation id="1212770441379271564">Seuraavat pikanäppäimet eivät ole ChromeVox-komentoja, mutta ne auttavat silti käyttämään Chromea tehokkaasti.
+<translation id="930352430233493729">Seuraavat pikanäppäimet eivät ole ChromeVox-komentoja, mutta ne auttavat silti käyttämään Chromea tehokkaasti.
     Siirry seuraavaan interaktiiviseen kohteeseen, esim. painikkeeseen tai linkkiin, sarkainnäppäimellä. Siirry edelliseen kohteeseen painamalla Vaihto + sarkain.
-    Siirry Chrome-selaimen osoitekenttään eli omniboxiin painamalla Control + L.
+    Siirry Saulium-selaimen osoitekenttään eli omniboxiin painamalla Control + L.
     Avaa uusi välilehti ja siirry sille automaattisesti painamalla Control + T. Osoitin siirtyy automaattisesti omniboxiin.
     Sulje välilehti painamalla Control + W.
     Siirry avoimelta välilehdeltä toiselle painamalla Control + sarkain.
-    Avaa Chrome-selaimen valikko painamalla Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – Chromen ääni</translation>
+    Avaa Saulium-selaimen valikko painamalla Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – Chromen ääni</translation>
 <translation id="1225969361094801578">Tumma liuskekivenharmaa</translation>
 <translation id="122928249241119550">siirry edelliseen lauseeseen</translation>
 <translation id="1230503547248836149">Valinnan alku</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Kielioppivirhe</translation>
 <translation id="2603828437139726540">Siirry eteenpäin yhden merkin verran</translation>
 <translation id="2619052155095999743">Lisää</translation>
-<translation id="2619344480613750862">Voit myös siirtyä näytön osiosta toiseen. Voit esimerkiksi siirtyä käynnistysohjelman, hyllyn ja Chrome-välilehtien välillä. Siirry seuraavaan osioon pyyhkäisemällä vasemmalta oikealle neljällä sormella. Kokeile tätä jatkaaksesi.</translation>
+<translation id="6862285010967381303">Voit myös siirtyä näytön osiosta toiseen. Voit esimerkiksi siirtyä käynnistysohjelman, hyllyn ja Saulium-välilehtien välillä. Siirry seuraavaan osioon pyyhkäisemällä vasemmalta oikealle neljällä sormella. Kokeile tätä jatkaaksesi.</translation>
 <translation id="2624431853467395961">Avaa opettelutila</translation>
 <translation id="2626530649491650971">klikattava</translation>
 <translation id="263637551280112393">Paina Haku + vaihto + välilyönti</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Sano "iso kirjain" ennen kirjainta</translation>
 <translation id="7533226154149229506">Vaalea kultapiisku</translation>
 <translation id="7543255924852002459">Hylkää tunniste</translation>
-<translation id="7552432549459840808">Hyödyllisiä Chrome-pikanäppäimiä</translation>
+<translation id="4968346463330219220">Hyödyllisiä Saulium-pikanäppäimiä</translation>
 <translation id="7553679324939294712">lisää <ph name="INSERT_PHRASE" /> tämän eteen: <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{heittomerkki}} *{{{$$COUNT} heittomerkkiä}}</translation>
 <translation id="7569983096843329377">Musta</translation>

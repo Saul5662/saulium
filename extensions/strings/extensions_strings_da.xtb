@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="da">
 <translation id="10146536653536065">Installer "<ph name="EXTENSION_NAME" />"</translation>
-<translation id="1070377999570795893">Et andet program på din computer har tilføjet en udvidelse, som kan ændre måden, Chrome fungerer på.
+<translation id="4392167039500301185">Et andet program på din computer har tilføjet en udvidelse, som kan ændre måden, Saulium fungerer på.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Aktivér tema</translation>
 <translation id="1135328998467923690">Pakken er ugyldig: "<ph name="ERROR_CODE" />".</translation>
 <translation id="1140871961407805696">Kamera på bagsiden</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" /> har tilføjet en udvidelse, som kan ændre måden, Chromium fungerer på.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" /> har tilføjet en udvidelse, som kan ændre måden, Saulium fungerer på.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Den personlige nøgle kunne ikke eksporteres.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Send</translation>
 <translation id="1485015260175968628">Nu kan den:</translation>
 <translation id="1556537182262721003">Udvidelsesmappen kunne ikke flyttes til profilen.</translation>
-<translation id="1585717515139318619">Et andet program på din computer har tilføjet et tema, som kan ændre måden, Chrome fungerer på.
+<translation id="2535075873413961710">Et andet program på din computer har tilføjet et tema, som kan ændre måden, Saulium fungerer på.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Det var ikke muligt at indlæse CSS-filen "<ph name="RELATIVE_PATH" />" for scriptet.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Crx-filen kunne ikke erstattes. Tjek, om filen er i brug.</translation>
 <translation id="3163201441334626963">Ukendt produkt, <ph name="PRODUCT_ID" />, fra leverandøren <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">Adgangen til denne udvidelse er blokeret af din organisation.</translation>
-<translation id="3183357154200327217">Et andet program på din computer har tilføjet et tema, som kan ændre måden, Chromium fungerer på.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">Appen med manifestattributten "kiosk_only" skal installeres i ChromeOS-terminaltilstand</translation>
 <translation id="3364986687961713424">Fra din administrator: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (serienummer <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Afvis</translation>
 <translation id="3984413272403535372">Fejl under signering af udvidelse.</translation>
 <translation id="4014432863917027322">Vil du reparere "<ph name="EXTENSION_NAME" />"?</translation>
-<translation id="4061696872429826774">Et andet program på din computer har tilføjet en udvidelse, som kan ændre måden, Chromium fungerer på.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Adgangen til denne udvidelseskategori er blokeret af din organisation.</translation>
 <translation id="4233778200880751280">Siden "<ph name="ABOUT_PAGE" />" kunne ikke indlæses.</translation>
 <translation id="424963718355121712">Apps, der styrer et website, kan kun downloades fra det pågældende website</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Udvidelsen skal bruge "<ph name="IMPORT_NAME" />" med minimumversionen "<ph name="IMPORT_VERSION" />", men kun versionen "<ph name="INSTALLED_VERSION" />" er installeret</translation>
 <translation id="4660476621274971848">Den forventede version var "<ph name="EXPECTED_VERSION" />", men versionen viste sig at være "<ph name="NEW_ID" />"</translation>
 <translation id="471800408830181311">Den personlige nøgle kunne ikke udstedes.</translation>
-<translation id="4811956658694082538">Pakken kunne ikke installeres, da et hjælpeprogram gik ned. Prøv at genstarte Chrome, og prøv igen.</translation>
+<translation id="1713780338723593808">Pakken kunne ikke installeres, da et hjælpeprogram gik ned. Prøv at genstarte Saulium, og prøv igen.</translation>
 <translation id="4988792151665380515">Den offentlige nøgle kunne ikke eksporteres.</translation>
 <translation id="501057610015570208">Appen med manifestattributten "kiosk_only" skal installeres i ChromeOS Flex-terminaltilstand</translation>
 <translation id="5026754133087629784">Webvisning: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">Den nyeste version af "<ph name="EXTENSION_NAME" />" er blevet deaktiveret, fordi den kræver flere tilladelser.</translation>
 <translation id="5242724311594467048">Skal "<ph name="EXTENSION_NAME" />" aktiveres?</translation>
 <translation id="5356315618422219272">Appvisning: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Fjern fra Chromium</translation>
+<translation id="8935870030579407579">Fjern fra Saulium</translation>
 <translation id="5456409301717116725">Denne udvidelse inkluderer nøglefilen "<ph name="KEY_PATH" />". Det ønsker du sandsynligvis ikke at gøre.</translation>
 <translation id="5485102783864353244">Tilføj app</translation>
 <translation id="5486326529110362464">Indtastningsværdien for personlig nøgle skal eksistere.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Administratoren af denne maskine kræver, at <ph name="EXTENSION_NAME" /> er installeret. Denne kan ikke afinstalleres.</translation>
 <translation id="6027032947578871493">Ukendt produkt, <ph name="PRODUCT_ID" />, fra <ph name="VENDOR_NAME" /> (serienummer <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> fra leverandøren <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">Et andet program på din computer har tilføjet en app, som kan ændre måden, Chromium fungerer på.
+<translation id="781860506806892875">Et andet program på din computer har tilføjet en app, som kan ændre måden, Saulium fungerer på.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Der opstod en fejl ved indlæsning af udvidelsen</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" /> har tilføjet en udvidelse, der kan ændre den måde, Chrome fungerer på.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Den personlige nøgle kunne ikke læses.</translation>
-<translation id="6326175484149238433">Fjern fra Chrome</translation>
+
 <translation id="6391538222494443604">Indtastningsindeks skal eksistere.</translation>
 <translation id="641087317769093025">Udvidelsen kunne ikke udpakkes</translation>
 <translation id="6542618148162044354">"<ph name="APP_NAME" />" anmoder om adgang til en eller flere af dine enheder:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Manifestfilen er ugyldig</translation>
 <translation id="7217838517480956708">Administratoren af denne computer kræver, at <ph name="EXTENSION_NAME" /> skal installeres. Den kan ikke fjernes eller ændres.</translation>
 <translation id="7287143125007575591">Adgang nægtet.</translation>
-<translation id="760353356052806707">Et andet program på din computer har tilføjet en app, som kan ændre måden, Chrome fungerer på.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Den indtastede værdi for den private nøgle skal være et gyldigt format (PEM-kodet RSA-nøgle i PKCS#8-format).</translation>
 <translation id="7658239707568436148">Annuller</translation>
 <translation id="7766838926148951335">Acceptér tilladelser</translation>

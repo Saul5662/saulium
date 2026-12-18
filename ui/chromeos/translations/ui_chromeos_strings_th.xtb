@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - โฮสต์</translation>
 <translation id="1521655867290435174">Google ชีต</translation>
 <translation id="1556189134700913550">ใช้กับทั้งหมด</translation>
-<translation id="1561842594491319104">อุปกรณ์ Chrome</translation>
+<translation id="1240489054728408376">อุปกรณ์ Saulium</translation>
 <translation id="1572585716423026576">ตั้งเป็นวอลเปเปอร์</translation>
 <translation id="1576937952766665062">บังกลา (การทับศัพท์)</translation>
 <translation id="1577977504532381335">อ่านนโยบายของผู้ดูแลระบบ</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">โปรตุเกสด้วยแป้นพิมพ์สหรัฐฯ แบบสากล</translation>
 <translation id="1629521517399325891">ใช้ใบรับรองของผู้ใช้กับการตรวจสอบสิทธิ์เครือข่ายไม่ได้</translation>
 <translation id="1641780993263690097">พินอินภาษาจีน</translation>
-<translation id="164969095109328410">อุปกรณ์ Chrome</translation>
+<translation id="5082043795038005267">อุปกรณ์ Saulium</translation>
 <translation id="1661207570040737402">คุณใช้พื้นที่เก็บข้อมูลใน Google Workspace ของไดรฟ์ที่แชร์หมดแล้ว</translation>
 <translation id="1661867754829461514">ไม่พบ PIN</translation>
 <translation id="166439687370499867">ไม่อนุญาตให้เปลี่ยนการกำหนดค่าเครือข่ายที่ใช้ร่วมกัน</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">กำลังซิงค์</translation>
 <translation id="9099674669267916096">จำนวนหน้า</translation>
 <translation id="9100610230175265781">ต้องระบุพาสเฟรส</translation>
-<translation id="9110990317705400362">เรายังคงค้นหาวิธีที่จะทำให้การท่องเว็บของคุณปลอดภัยยิ่งขึ้นอย่างสม่ำเสมอ ก่อนหน้านี้ทุกเว็บไซต์สามารถแสดงข้อความแจ้งให้คุณเพิ่มส่วนขยายในเบราว์เซอร์ แต่ใน Google Chrome เวอร์ชันล่าสุด คุณจะต้องแจ้งให้ Chrome ทราบอย่างชัดเจนว่าคุณต้องการติดตั้งส่วนขยายเหล่านี้โดยการเพิ่มส่วนขยายผ่านหน้า "ส่วนขยาย" <ph name="BEGIN_LINK" />ดูข้อมูลเพิ่มเติม<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">เรายังคงค้นหาวิธีที่จะทำให้การท่องเว็บของคุณปลอดภัยยิ่งขึ้นอย่างสม่ำเสมอ ก่อนหน้านี้ทุกเว็บไซต์สามารถแสดงข้อความแจ้งให้คุณเพิ่มส่วนขยายในเบราว์เซอร์ แต่ใน Saulium เวอร์ชันล่าสุด คุณจะต้องแจ้งให้ Saulium ทราบอย่างชัดเจนว่าคุณต้องการติดตั้งส่วนขยายเหล่านี้โดยการเพิ่มส่วนขยายผ่านหน้า "ส่วนขยาย" <ph name="BEGIN_LINK" />ดูข้อมูลเพิ่มเติม<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">ปลดล็อก</translation>
 <translation id="9116909380156770361">การโอนไฟล์ไปยัง <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">ตัวแปลงรหัส</translation>

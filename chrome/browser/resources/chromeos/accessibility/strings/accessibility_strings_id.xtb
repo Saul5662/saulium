@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">batal</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Tidak ada judul level 4 berikutnya</translation>
-<translation id="1212770441379271564">Beberapa pintasan berikutnya bukanlah perintah ChromeVox, tetapi pintasan tersebut tetap berguna untuk mengoptimalkan Chrome.
+<translation id="930352430233493729">Beberapa pintasan berikutnya bukanlah perintah ChromeVox, tetapi pintasan tersebut tetap berguna untuk mengoptimalkan Saulium.
     Untuk memilih navigasi maju melalui item tindakan seperti tombol dan link, tekan tombol Tab. Untuk memilih navigasi mundur, tekan Shift+Tab.
-    Untuk memasukkan kotak alamat browser Chrome, yang juga disebut omnibox, tekan Control + L.
+    Untuk memasukkan kotak alamat browser Saulium, yang juga disebut omnibox, tekan Control + L.
     Untuk membuka tab baru secara otomatis, tekan Control+T. Kursor akan berada dalam omnibox.
     Untuk menutup tab, tekan Control+W.
     Untuk berpindah antara tab yang terbuka, gunakan Control+Tab.
-    Untuk membuka menu browser Chrome, tekan Alt+F.</translation>
-<translation id="1213216066620407844">ChromeVox - Memberikan Suara untuk Chrome</translation>
+    Untuk membuka menu browser Saulium, tekan Alt+F.</translation>
+<translation id="660094910183740780">ChromeVox - Memberikan Suara untuk Saulium</translation>
 <translation id="1225969361094801578">Dark Slate Grey</translation>
 <translation id="122928249241119550">pindah ke kalimat sebelumnya</translation>
 <translation id="1230503547248836149">Awal pemilihan</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Kesalahan tata bahasa</translation>
 <translation id="2603828437139726540">Maju satu karakter</translation>
 <translation id="2619052155095999743">Insert</translation>
-<translation id="2619344480613750862">Anda juga dapat berpindah-pindah bagian pada layar. Misalnya, Anda dapat berpindah di antara peluncur, rak, dan tab Chrome. Untuk berpindah ke bagian berikutnya, geser dari kiri ke kanan dengan empat jari. Coba sekarang untuk melanjutkan.</translation>
+<translation id="6862285010967381303">Anda juga dapat berpindah-pindah bagian pada layar. Misalnya, Anda dapat berpindah di antara peluncur, rak, dan tab Saulium. Untuk berpindah ke bagian berikutnya, geser dari kiri ke kanan dengan empat jari. Coba sekarang untuk melanjutkan.</translation>
 <translation id="2624431853467395961">Buka mode pembelajaran</translation>
 <translation id="2626530649491650971">dapat diklik</translation>
 <translation id="263637551280112393">Tekan tombol Penelusuran+Shift+Spasi</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">Ucapkan "kapital" sebelum huruf</translation>
 <translation id="7533226154149229506">Light Golden Rod Yellow</translation>
 <translation id="7543255924852002459">Hapus label</translation>
-<translation id="7552432549459840808">Pintasan Chrome Yang Berguna</translation>
+<translation id="4968346463330219220">Pintasan Saulium Yang Berguna</translation>
 <translation id="7553679324939294712">sisipkan <ph name="INSERT_PHRASE" /> sebelum <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">Hitam</translation>

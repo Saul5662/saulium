@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Кеңештер камтылган жарнамалык билдирме жабылды</translation>
 <translation id="1036348656032585052">Өчүрүү</translation>
 <translation id="1045899828449635435">Маалымат бул сайттардан да өчүрүлсүнбү?</translation>
-<translation id="1049461303780085993">Жоопторду, негизги сунуштарды жана башкаларды алуу үчүн Chrome'догу Gemini'ды колдонуп көрүңүз</translation>
+<translation id="8119206694965469671">Жоопторду, негизги сунуштарды жана башкаларды алуу үчүн Saulium'догу Gemini'ды колдонуп көрүңүз</translation>
 <translation id="1049743911850919806">Жашыруун</translation>
 <translation id="1052842760770519282">Айрым сырсөздөрүңүз жеткиликсиз</translation>
 <translation id="1057623954802068161">Беттин жогору жагына сыдыруу</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Карап чыгуу аяктады!</translation>
 <translation id="1094555143448724771">Башка түзмөктөрүңүздөгү өтмөктөрдү көрүү үчүн өтмөктөрүңүздү жана таржымалды шайкештириңиз</translation>
 <translation id="1100066534610197918">Топтогу жаңы өтмөктө ачуу</translation>
-<translation id="1103142993930332957">Chrome'ду жакшыртууга жардам бере аласызбы?</translation>
+<translation id="3428961195587153831">Saulium'ду жакшыртууга жардам бере аласызбы?</translation>
 <translation id="1105960400813249514">Экранды тартып алуу</translation>
 <translation id="1108214977745280468">Барак статистикасын көрүү</translation>
 <translation id="1108938384783527433">Таржымалды шайкештирүү</translation>
-<translation id="1109663842695712985">Chrome'догу айрым маалымат Google аккаунтуңузга сактала элек. Аккаунттан чыгуудан мурда бир нече мүнөт күтө туруңуз. Эгер азыр чыгып кетсеңиз, сакталбаган маалымат өчүрүлөт.</translation>
+<translation id="6701273731449413440">Saulium'догу айрым маалымат Google аккаунтуңузга сактала элек. Аккаунттан чыгуудан мурда бир нече мүнөт күтө туруңуз. Эгер азыр чыгып кетсеңиз, сакталбаган маалымат өчүрүлөт.</translation>
 <translation id="1111673857033749125">Башка түзмөктөрүңүздө сакталган кыстармалар ушул жерден көрүнөт.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, Сүрөттөгү сүрөт өтмөгү</translation>
 <translation id="1126696498560056882">Ушул түзмөктөгү аккаунттарды тескөө</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Төмөнкү сайттарды которуу сунушталбасын</translation>
 <translation id="1143193470214071120">Терезени жаап же терезелерди тескеңиз</translation>
 <translation id="1143486892058798649">Шилтемени төмөнкүдөй сактоо…</translation>
-<translation id="1149644372535087155">Сырсөздөрдү Chrome'до сактоо</translation>
+<translation id="936720583185190515">Сырсөздөрдү Saulium'до сактоо</translation>
 <translation id="1149725087019908252"><ph name="FILE_NAME" /> скандалууда</translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> Chrome'до ачылат. Улантуу менен, <ph name="BEGIN_LINK1" />Google'дун Тейлөө шарттарына<ph name="END_LINK1" /> жана <ph name="BEGIN_LINK2" />Google Chrome менен ChromeOS'тун Кошумча Тейлөө шарттарына<ph name="END_LINK2" /> макул болосуз.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> Saulium'до ачылат. Улантуу менен, <ph name="BEGIN_LINK1" />Google'дун Тейлөө шарттарына<ph name="END_LINK1" /> жана <ph name="BEGIN_LINK2" />Saulium менен ChromeOS'тун Кошумча Тейлөө шарттарына<ph name="END_LINK2" /> макул болосуз.</translation>
 <translation id="1154555449933432029">Сырсөздөрдү башкаргычта сакталган сырсөздөр жок.</translation>
 <translation id="115483310321669804"><ph name="PASSWORD" /> сырсөзүн колдонуу</translation>
-<translation id="1158134713295836892">Chrome'догу Gemini</translation>
+<translation id="3521477654515924782">Saulium'догу Gemini</translation>
 <translation id="1161065531352634524">Өтмөктөрдү жана таржымалды шайкештирүү</translation>
 <translation id="1165109137568919258">Издөө үчүн сүрөткө тартыңыз же сүрөт галереяңыздан сүрөт кошуңуз</translation>
 <translation id="1173894706177603556">Атын өзгөртүү</translation>
-<translation id="1174479719160874822">Экран тар болгондо Chrome мобилдик түзмөктөгү сайтты колдонууну сурайт</translation>
-<translation id="1174759280027683968">Chrome'го өтүү</translation>
-<translation id="1175241315203286684">Администратор профилиңизге жана серепчиге алыстан өзгөртүүлөрдү киргизип, отчёттор аркылуу серепчи тууралуу маалыматты талдап жана башка тапшырмаларды аткара алат. Бул түзмөктө аткарылган аракеттер Chrome'дон тышкары да башкарылышы мүмкүн.</translation>
+<translation id="917248996050131670">Экран тар болгондо Saulium мобилдик түзмөктөгү сайтты колдонууну сурайт</translation>
+<translation id="40232736700656918">Saulium'го өтүү</translation>
+<translation id="9184218862345754074">Администратор профилиңизге жана серепчиге алыстан өзгөртүүлөрдү киргизип, отчёттор аркылуу серепчи тууралуу маалыматты талдап жана башка тапшырмаларды аткара алат. Бул түзмөктө аткарылган аракеттер Saulium'дон тышкары да башкарылышы мүмкүн.</translation>
 <translation id="1177863135347784049">Өзгөчөлөштүрүлгөн</translation>
 <translation id="1181037720776840403">Алып салуу</translation>
 <translation id="1183189057400844278">Google аккаунтуңуздагы сырсөздөрдү каалаган убакта колдонуу үчүн бул өзүңүз экениңизди ырастаңыз</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Өтмөктөрдү топтоо</translation>
 <translation id="1318262688555255786"><ph name="PAGE_TITLE" /> веб-баракчасынын шилтемесин бөлүшүңүз. Булагы: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Чабыттоо таржымалы ачылды</translation>
-<translation id="1331212799747679585">Chrome жаңырбай жатат. Кошумча параметрлер</translation>
-<translation id="1332501820983677155">Google Chrome функциясынын кыска жолдору</translation>
+<translation id="6306517178789550515">Saulium жаңырбай жатат. Кошумча параметрлер</translation>
+<translation id="3568855777792054177">Saulium функциясынын кыска жолдору</translation>
 <translation id="1333491156693005331">Жакында текшерилди</translation>
 <translation id="1340839264183302272">Топтон чыгуу</translation>
 <translation id="1342886103232377846">Уурдалган сырсөздөрдү көрүү үчүн Сырсөздөрдү башкаргычка өтүңүз</translation>
-<translation id="1343830902827845050">Chrome'го кириңиз</translation>
+<translation id="529208785204159023">Saulium'го кириңиз</translation>
 <translation id="1344653310988386453">Бөлүнүп көрсөтүлгөн нерсеге шилтемени камтуу</translation>
 <translation id="1355088659320425659">Таржымал жана өтмөктөр</translation>
 <translation id="1363028406613469049">Трек</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Коопсуздугуңузду камсыздоо үчүн айрым сайттардан уруксаттар өчүрүлдү</translation>
 <translation id="1383876407941801731">Издөө</translation>
 <translation id="1384568202352682721">Төмөнкүдөй сактоо…</translation>
-<translation id="1390418506739274310">Chrome'до шилтемелерди ачкан башка колдонмолордун таржымалын көрө аласыз. Google аккаунтуңузда көрүлгөн вебсайттардын башка түрлөрү <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дарегинде болушу мүмкүн.</translation>
+<translation id="8338601823661569879">Saulium'до шилтемелерди ачкан башка колдонмолордун таржымалын көрө аласыз. Google аккаунтуңузда көрүлгөн вебсайттардын башка түрлөрү <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дарегинде болушу мүмкүн.</translation>
 <translation id="139752016751285248">Баанын статистикасынын ылдыйкы экраны толук экранда ачылды</translation>
 <translation id="1397811292916898096"><ph name="PRODUCT_NAME" /> аркылуу издөө</translation>
-<translation id="1398057416966591719"><ph name="BEGIN_LINK1" />Chrome'догу кайсы маалымат<ph name="END_LINK1" /> Google аккаунтуңузга сактала турганын тескей аласыз.
+<translation id="3900865506475238880"><ph name="BEGIN_LINK1" />Saulium'догу кайсы маалымат<ph name="END_LINK1" /> Google аккаунтуңузга сактала турганын тескей аласыз.
 
-Chrome'дун ишин жакшыртуу үчүн маалыматтарды колдоно турган кошумча параметрлерди <ph name="BEGIN_LINK2" />Google кызматтары<ph name="END_LINK2" /> бөлүмүнөн көрө аласыз.</translation>
+Saulium'дун ишин жакшыртуу үчүн маалыматтарды колдоно турган кошумча параметрлерди <ph name="BEGIN_LINK2" />Google кызматтары<ph name="END_LINK2" /> бөлүмүнөн көрө аласыз.</translation>
 <translation id="1407069428457324124">Караңгы тема</translation>
 <translation id="1407135791313364759">Баарын ачуу</translation>
 <translation id="1409879593029778104">Мындай файл бар болгондуктан, <ph name="FILE_NAME" /> жүктөлүп алынган жок.</translation>
@@ -128,11 +128,11 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1455845192930279203"><ph name="DOWNLOAD_DOMAIN" /> сайтындагы "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) файлын баары бир жүктөп аласызбы?</translation>
 <translation id="1460751212339734034">Азыраак терип, убакыт үнөмдөңүз</translation>
 <translation id="146522654774760805">Сырсөздөр жана автокиргизүү</translation>
-<translation id="1466383950273130737">Chrome’дун тилин тандаңыз</translation>
+<translation id="3834921421977260690">Saulium’дун тилин тандаңыз</translation>
 <translation id="1473344277210704336">Gemini жана негизги куралдар жаңы ылдыйкы куралдар тилкесинде</translation>
 <translation id="1477626028522505441">Сервердеги маселелерден улам <ph name="FILE_NAME" /> жүктөлүп алынган жок.</translation>
 <translation id="147982357559798527">Өзгөрдү</translation>
-<translation id="1480287803138246127">Айрым изделген нерселер бул жерде көрсөтүлбөшү мүмкүн. Chrome'до көрүлгөн бардык вебсайттарды көрүү үчүн Chrome'до көрүлгөн вебсайттардын толук тизмесин ачыңыз.</translation>
+<translation id="5620855190243665221">Айрым изделген нерселер бул жерде көрсөтүлбөшү мүмкүн. Saulium'до көрүлгөн бардык вебсайттарды көрүү үчүн Saulium'до көрүлгөн вебсайттардын толук тизмесин ачыңыз.</translation>
 <translation id="1483493594462132177">Жөнтүү</translation>
 <translation id="1485343711570311792"><ph name="NATIVE_APP_NAME" /> колдонмосунда ачуу • <ph name="DEVICE_NAME" /> түзмөгүнөн</translation>
 <translation id="1495677929897281669">Өтмөккө кайтуу</translation>
@@ -144,17 +144,17 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1515901671075971249">Өтмөктөргө өтүү боюнча ыкчам баскычтар</translation>
 <translation id="1516966594427080024">Жаңы терезени жашыруун режимде ачуу</translation>
 <translation id="152204906462707884">Көрүлгөн вебсайттарды тез өчүрүп, купуялыгыңызды жакшыраак көзөмөлдөңүз</translation>
-<translation id="153446405401665083">Chrome'дун жаңы версиясы жеткиликтүү</translation>
+<translation id="3264930940333532086">Saulium'дун жаңы версиясы жеткиликтүү</translation>
 <translation id="1537160738459068682">Иштеп чыгуучунун куралдарынын элементтерин ачуу</translation>
 <translation id="1540012742443808215">Дарек тилкеси учурда өйдө жакта</translation>
 <translation id="1543035591122163372"><ph name="DEVICE_TYPE" /> сырсөздөрдү жана башкаларды алуу үчүн кириңиз</translation>
-<translation id="1544084554881119930">Даректер жана төлөм ыкмалары шифрленбейт. Chrome'до көрүлгөн вебсайттар шайкештирилбейт.
-Сыр сүйлөмүңүздү билген адам гана шифрленген маалыматыңызды окуй алат. Сыр сүйлөм Google'га жөнөтүлбөйт же анда сакталбайт. Эгер сыр сүйлөмүңүздү унутуп калсаңыз же бул параметрди өзгөрткүңүз келсе, <ph name="BEGIN_LINK" />аккаунтуңуздагы Chrome маалыматын өчүрүңүз<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Даректер жана төлөм ыкмалары шифрленбейт. Saulium'до көрүлгөн вебсайттар шайкештирилбейт.
+Сыр сүйлөмүңүздү билген адам гана шифрленген маалыматыңызды окуй алат. Сыр сүйлөм Google'га жөнөтүлбөйт же анда сакталбайт. Эгер сыр сүйлөмүңүздү унутуп калсаңыз же бул параметрди өзгөрткүңүз келсе, <ph name="BEGIN_LINK" />аккаунтуңуздагы Saulium маалыматын өчүрүңүз<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Google аккаунтуңузду башкаруу үчүн "Аккаунтту башкаруу" баскычын таптап коюңуз</translation>
 <translation id="1549000191223877751">Башка терезеге жылдыруу</translation>
-<translation id="1553358976309200471">Chrome'ду жаңыртуу</translation>
+<translation id="8367308539558782651">Saulium'ду жаңыртуу</translation>
 <translation id="1554352084785952638">"<ph name="SEARCH_TERMS" />" сурамы боюнча <ph name="SEARCH_ENGINE" /></translation>
-<translation id="1554532453982918912">Chrome'ду пайдаланган адамдар үчүн аны жакшыртууга жардам бериңиз</translation>
+<translation id="6136814146464881238">Saulium'ду пайдаланган адамдар үчүн аны жакшыртууга жардам бериңиз</translation>
 <translation id="1557806604681757705">компьютериңизден</translation>
 <translation id="1568636008098739136">Бул баракты угуңуз. Бул ыкчам баскычты түзөтүү үчүн коё бербей басып туруңуз.</translation>
 <translation id="1571041387761170095">Начар же кайра колдонулган сырсөздөр жок</translation>
@@ -167,7 +167,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1600756129506222718"><ph name="TAB_TITLE" /> өтмөгүндө контент бөлүшүлүүдө</translation>
 <translation id="1601378265092360672">Серептөө маалыматына көрүлгөн вебсайттар, cookie файлдары жана сайттагы башка маалымат, кештелген сүрөттөр жана файлдар жана ачык өтмөктөр кирет</translation>
 <translation id="160275202205869636">Параметр күйүп турганда, маалыматты колдонуп, Google аккаунтуңузга сактоого болот. Параметр өчүп турганда, маалымат ушул түзмөккө гана сакталат.</translation>
-<translation id="160403827062749147">Дүйнөдөгү эң коопсуз серепчи Google Chrome'го кош келиңиз!</translation>
+<translation id="4304143205065004662">Дүйнөдөгү эң коопсуз серепчи Saulium'го кош келиңиз!</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Тандалган 1 нерсени алып салуу}other{Тандалган # нерсени алып салуу}}</translation>
 <translation id="1639239467298939599">Жүктөлүүдө</translation>
 <translation id="1641113438599504367">Коопсуз серептөө</translation>
@@ -184,16 +184,16 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1702907158640575240">Башкарылган серепчи</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, Кадалган жашыруун өтмөк</translation>
 <translation id="1718835860248848330">Акыркы бир саат</translation>
-<translation id="1726477445370128854">Chrome алдын ала жүктөгөн барактарды (баш багышыңыз мүмкүн деп болжолдогон) карап чыгып, тезирээк таба аласыз</translation>
+<translation id="1324979408765226679">Saulium алдын ала жүктөгөн барактарды (баш багышыңыз мүмкүн деп болжолдогон) карап чыгып, тезирээк таба аласыз</translation>
 <translation id="1728803206919861584">Киргизүүчү ачкыч Жашыруун режимден сырткары сакталсынбы?</translation>
 <translation id="1732514748744806741">Эгер сырсөздөрүңүз уурдалса, биз сизге кабарлап коёбуз</translation>
-<translation id="1737694586321018892">Chrome\u2019дун эң күчтүү коопсуздук тутумун орнотуп алыңыз</translation>
+<translation id="6110345643148240019">Saulium\u2019дун эң күчтүү коопсуздук тутумун орнотуп алыңыз</translation>
 <translation id="1749561566933687563">Кыстармаларыңызды шайкештириңиз</translation>
 <translation id="1750238553597293878">Google аккаунтуңуздагы сырсөздөрдү колдоно бериңиз</translation>
 <translation id="1753744496844366747">Аа</translation>
 <translation id="1760139219747062315"><ph name="TITLE_OF_WINDOW" /> терезесин калыбына келтирүү.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Беттер, тизмеде 1 бет}other{Беттер, тизмеде # бет}}</translation>
-<translation id="1771929606532798550">Chrome'дун колдонулушу жөнүндө маалымат Google'га жөнөтүлөт, бирок ал сиз менен байланыштырылбайт\n\nЭгер Chrome бузулса, ал бузулуунун чоо-жайында жеке маалымат камтылышы мүмкүн\n\nЭгер шайкештирүү күйгүзүлсө, көрсөткүчтөрдө сиз баш баккан URL даректери да камтылышы ыктымал</translation>
+<translation id="2539559354489985902">Saulium'дун колдонулушу жөнүндө маалымат Google'га жөнөтүлөт, бирок ал сиз менен байланыштырылбайт\n\nЭгер Saulium бузулса, ал бузулуунун чоо-жайында жеке маалымат камтылышы мүмкүн\n\nЭгер шайкештирүү күйгүзүлсө, көрсөткүчтөрдө сиз баш баккан URL даректери да камтылышы ыктымал</translation>
 <translation id="1778457539567749232">Окула элек деп белгилөө</translation>
 <translation id="1779766957982586368">Терезени жабуу</translation>
 <translation id="1780023393214832643"><ph name="USERNAME" /> аккаунтуна сакталган сырсөздөр</translation>
@@ -201,7 +201,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1791662854739702043">Орнотулду</translation>
 <translation id="1792959175193046959">Жүктөлүп алынгандар үчүн демейки папканы каалаган убакта өзгөртүңүз</translation>
 <translation id="1796666869097395659">Ага кийинчерээк кайтуу үчүн өтмөктү кичирейтиңиз</translation>
-<translation id="1799920918471566157">Chrome'ду колдонуу кеңештери</translation>
+<translation id="8218175829896021979">Saulium'ду колдонуу кеңештери</translation>
 <translation id="1803799720926799756">Файлдын өлчөмү</translation>
 <translation id="1807246157184219062">Ачык</translation>
 <translation id="1807709131360304325">Жаңы терезе ачуу</translation>
@@ -213,12 +213,12 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1824902652744048041">Серептөө дайындарын өчүрүү баскычын басыңыз</translation>
 <translation id="1829244130665387512">Ушул беттен табыңыз</translation>
 <translation id="1832459821645506983">Макул</translation>
-<translation id="1845958458910716240">Маалыматыңызды коргоо үчүн Chrome'га сиз жакында кирбеген сайттардан уруксаттарды алып салууга макулдугуңузду бериңиз</translation>
+<translation id="1923826226069171030">Маалыматыңызды коргоо үчүн Saulium'га сиз жакында кирбеген сайттардан уруксаттарды алып салууга макулдугуңузду бериңиз</translation>
 <translation id="1851551847729706116"><ph name="TAB_NAME" /> түзмөгүн бул түзмөк менен бөлүшүү</translation>
 <translation id="1855268219431673036"><ph name="TOTAL_PAGE_COUNT" /> беттин <ph name="CURRENT_PAGE" />-бети</translation>
 <translation id="1869691326892615940">Коопсуз сырсөздөр жана тез кирүү</translation>
-<translation id="1871098866036088250">Chrome серепчисинде ачуу</translation>
-<translation id="1877026089748256423">Chrome эскирип калган.</translation>
+<translation id="7796102400629703370">Saulium серепчисинде ачуу</translation>
+<translation id="3823646747582353721">Saulium эскирип калган.</translation>
 <translation id="1877073879466606884">Башкарылган профилге кирип турасыз. Администратор профилиңиздин параметрлерин алыстан өзгөртүп, отчёттор аркылуу серепчи тууралуу маалыматты талдап жана башка тапшырмаларды аткара алат.</translation>
 <translation id="1879904908408734349">Кирүү процессинин ылдыйкы экраны жабык</translation>
 <translation id="1883903952484604915">Менин файлдарым</translation>
@@ -231,7 +231,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1912367671208932516">Кеңейтүүлөр менюсун ачуу</translation>
 <translation id="191726024256261717">Уруксаттарды карап чыгуу</translation>
 <translation id="1917766536967060661">Сиз дароо "<ph name="GROUP_NAME" />" өтмөктөр тобуна кире албай каласыз жана <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) мындан ары Google кызматтарында сиз менен баарлаша албай калат.</translation>
-<translation id="1919130412786645364">Chrome'го кирүүгө уруксат берүү</translation>
+<translation id="3392524557677446766">Saulium'го кирүүгө уруксат берүү</translation>
 <translation id="1922362554271624559">Сунушталган тилдер</translation>
 <translation id="1924255092154549435">Өтмөк жайылып көрсөтүлдү</translation>
 <translation id="1925021887439448749">Жеке веб дарегин киргизиңиз</translation>
@@ -241,10 +241,10 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="1943398124995840148">Кеңейтилген чындыкта ачык өтмөктөрүңүздүн көрүнүшү жаңырды</translation>
 <translation id="1944535645109964458">Киргизүүчү ачкычтар жок</translation>
 <translation id="1957557050935255529">PDF жүктөлүүдө…</translation>
-<translation id="1960290143419248813">Chrome жаңыртуулары Android'дин бул версиясында колдоого алынбай калган</translation>
+<translation id="534552750951051838">Saulium жаңыртуулары Android'дин бул версиясында колдоого алынбай калган</translation>
 <translation id="1962061488333185936">Көп тандалган <ph name="TAB_TITLE" /> өтмөгүндө үн иштетилген</translation>
 <translation id="1963976881984600709">Стандарттуу коргоо</translation>
-<translation id="1969037871259811890">Серептөө дайындарыңыз өчүрүлсө, Google аккаунтуңуздан чыгарылбайсыз. Аккаунтуңуздан чыгуу үчүн <ph name="BEGIN_LINK1" />Chrome'дон чыгыңыз<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Серептөө дайындарыңыз өчүрүлсө, Google аккаунтуңуздан чыгарылбайсыз. Аккаунтуңуздан чыгуу үчүн <ph name="BEGIN_LINK1" />Saulium'дон чыгыңыз<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Сактоо</translation>
 <translation id="1973912524893600642">Дайындарды сактоо</translation>
 <translation id="1974060860693918893">Өркүндөтүлгөн</translation>
@@ -259,11 +259,11 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="200114059308480249">Google'да издегенде көбүрөөк текст камтылсынбы?</translation>
 <translation id="2004096469149679223">Кадалган <ph name="TAB_TITLE" /> өтмөгүндө үн басылган жана ал жашыруун өтмөк</translation>
 <translation id="2021896219286479412">Сайтты толук экран режиминде көзөмөлдөө</translation>
-<translation id="2022369817198611683">Chrome куралдар тилкесинен Gemini'дын бардык мүмкүнчүлүктөрүн пайдаланыңыз. Кое бербей басып туруп, өзүңүзгө ылайыктап алыңыз.</translation>
+<translation id="1404012651854088266">Saulium куралдар тилкесинен Gemini'дын бардык мүмкүнчүлүктөрүн пайдаланыңыз. Кое бербей басып туруп, өзүңүзгө ылайыктап алыңыз.</translation>
 <translation id="2024195579772565064">Издөө каражатын өчүрүү</translation>
 <translation id="2029669011553795746">Билдирмелерди күйгүзүүнү сунуштаган ылдыйкы экран жарым-жартылай ачык</translation>
 <translation id="2038563949887743358">Иш тактасынын сайтындагы суроо-талапты күйгүзүү</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> колдонмосунун дайындары Chrome'до дагы бар</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> колдонмосунун дайындары Saulium'до дагы бар</translation>
 <translation id="2047378580182589770">Жашыруун режимден чыгуу үчүн коё бербей басып туруңуз</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">HTTPS кеңейтүүсүн мүмкүн болгон учурларда колдонуп, аны колдоого албаган сайттарды жүктөөдөн мурда эскертүү алыңыз. Күчөтүлгөн коргоо иштетилгендиктен, бул параметрди өзгөртө албайсыз.</translation>
@@ -286,11 +286,11 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2138283760993967204">Тескөө сүрөтчөсү</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, тандалган өтмөктө медиа жаздырылууда</translation>
 <translation id="2141396931810938595">Колдонулушуна жараша</translation>
-<translation id="2145315049852051678">Chrome серепчинин параметрлеринин коопсуздугун такай текшерип турат. Бир нерсе каралышы керек болсо, кабарлап коёбуз.</translation>
+<translation id="3004172059860029595">Saulium серепчинин параметрлеринин коопсуздугун такай текшерип турат. Бир нерсе каралышы керек болсо, кабарлап коёбуз.</translation>
 <translation id="2149968176347646218">Туташуу кооптуу</translation>
 <translation id="2149973817440762519">Кыстарманы түзөтүү</translation>
 <translation id="2158475082070321257">Бөлүнүп көрсөтүлгөн нерсеге шилтемени көчүрүү</translation>
-<translation id="2163089732491971196">Chrome'догу маалыматты колдонуп жана Google аккаунтуңузга сактоо үчүн сыр сүйлөмүңүздү киргизиңиз</translation>
+<translation id="8950787998820185833">Saulium'догу маалыматты колдонуп жана Google аккаунтуңузга сактоо үчүн сыр сүйлөмүңүздү киргизиңиз</translation>
 <translation id="2164015935042801524">Өтмөктөрдү тигинен көрсөтүү үчүн бул жерди чычкандын оң баскычы менен чыкылдатыңыз</translation>
 <translation id="2166228530126694506"><ph name="VERSION_NUMBER" /> версиясы</translation>
 <translation id="2172688499998841696">Сүрөттөмөлөр өчүк</translation>
@@ -304,12 +304,12 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2190355936436201913">(бош)</translation>
 <translation id="219283042927675668">Топтогу өтмөктөр</translation>
 <translation id="2194856509914051091">Эске ала турган нерселер</translation>
-<translation id="2195339740518523951">Chrome'дун эң күчтүү коопсуздук системасын колдонуңуз</translation>
+<translation id="1897235140598212200">Saulium'дун эң күчтүү коопсуздук системасын колдонуңуз</translation>
 <translation id="2196695604589508993">Таржымалды ачуу</translation>
 <translation id="2205701497928406883">Кадалган <ph name="TAB_TITLE" /> өтмөгүндө контент бөлүшүлүүдө</translation>
 <translation id="22091350895006575">Колдонуучунун атын кошуу</translation>
 <translation id="2211043920024403606">Профиль маалыматы</translation>
-<translation id="221494669172414749">Chrome профиль кулпусу жок ачылса, сакталган сырсөздөрүңүз жана төлөм ыкмаларыңыз унаадан өчүрүлөт. Профиль кулпусун колдонуу менен бул маалымат коопсуз сакталат.</translation>
+<translation id="1434275112160210775">Saulium профиль кулпусу жок ачылса, сакталган сырсөздөрүңүз жана төлөм ыкмаларыңыз унаадан өчүрүлөт. Профиль кулпусун колдонуу менен бул маалымат коопсуз сакталат.</translation>
 <translation id="2220529011494928058">Маселе жөнүндө кабар берүү</translation>
 <translation id="2226826835915474236">Жигерсиз ыкчам баскычтар</translation>
 <translation id="2227179592712503583">Сунушту өчүрүү</translation>
@@ -344,10 +344,10 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2330243730505117832">"Түзмөк тандоо" жабылды.</translation>
 <translation id="2332515770639153015">Өркүндөтүлгөн коопсуз серептөө күйүк</translation>
 <translation id="233375395665273385">Өчүрүү жана аккаунттан чыгуу</translation>
-<translation id="2334275697832662087">Chrome'дун ЖИ менен иштеген коопсуздук тутуму Интернеттеги коркунучтардан коргоп, серептөө учурунда коопсуздукту камсыздайт</translation>
+<translation id="5542586461621125664">Saulium'дун ЖИ менен иштеген коопсуздук тутуму Интернеттеги коркунучтардан коргоп, серептөө учурунда коопсуздукту камсыздайт</translation>
 <translation id="2335758110242123814">Топту ачуу</translation>
 <translation id="2341410551640223969"><ph name="WEBAPK_NAME" /> орнотулган жок.</translation>
-<translation id="2349710944427398404">Chrome пайдаланган жалпы дайындардын, анын ичинде каттоо эсептери, кыстармалар жана сакталган параметрлердин жалпы өлчөмү</translation>
+<translation id="536705026755000902">Saulium пайдаланган жалпы дайындардын, анын ичинде каттоо эсептери, кыстармалар жана сакталган параметрлердин жалпы өлчөмү</translation>
 <translation id="2354001756790975382">Башка кыстармалар</translation>
 <translation id="235789365079050412">Google Купуялык эрежелери</translation>
 <translation id="2359808026110333948">Улантуу</translation>
@@ -370,7 +370,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2415037988255164008">Терезелер калыбына келтирилсинби?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Видеолор, тизмеде 1 видео}other{Видеолор, тизмеде # видео}}</translation>
 <translation id="2433507940547922241">Көрүнүш</translation>
-<translation id="2449931042095204989">Google сайты же колдонмосу барактагы шилтемелерди алдын ала жүктөөнү суранса, Chrome барактарды шифрлеп, Google'дун серверлери аркылуу алдын ала жүктөйт (cookie файлдарысыз). Ушуну менен өздүгүңүз тууралуу маалымат алдын ала жүктөлгөн сайттан жашырылат.</translation>
+<translation id="9088890809327633838">Google сайты же колдонмосу барактагы шилтемелерди алдын ала жүктөөнү суранса, Saulium барактарды шифрлеп, Google'дун серверлери аркылуу алдын ала жүктөйт (cookie файлдарысыз). Ушуну менен өздүгүңүз тууралуу маалымат алдын ала жүктөлгөн сайттан жашырылат.</translation>
 <translation id="2450019289047528273">Төлөм ыкмалары жана Google Капчыктагы башка маалымат</translation>
 <translation id="2450083983707403292"><ph name="FILE_NAME" /> файлын кайрадан жүктөп аласызбы?</translation>
 <translation id="2451607499823206582">Көз салуу</translation>
@@ -379,19 +379,19 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, көп жолу тандалган өтмөктө үн басылган</translation>
 <translation id="2468444275314013497">Серепчиңиз жайында</translation>
 <translation id="2471632347767899461">Жардам борборунан издеп көрүңүз</translation>
-<translation id="2472163211318554013">Chrome'дун бардык мүмкүнчүлүктөрүн пайдалуу үчүн аккаунтуңузга кириңиз</translation>
+<translation id="4316384094331904010">Saulium'дун бардык мүмкүнчүлүктөрүн пайдалуу үчүн аккаунтуңузга кириңиз</translation>
 <translation id="247737702124049222">Сүрөттөмөлөр күйүк</translation>
 <translation id="2479148705183875116">Параметрлерге өтүү</translation>
 <translation id="2482878487686419369">Билдирмелер</translation>
 <translation id="2496180316473517155">Серептөө таржымалы</translation>
-<translation id="250020030759455918">Chrome'до <ph name="SITE_NAME" /> сайтына кирүү статусуңузду, серептөө дайындарын жана сайттын маалыматын көрөсүз</translation>
+<translation id="9035329485042201547">Saulium'до <ph name="SITE_NAME" /> сайтына кирүү статусуңузду, серептөө дайындарын жана сайттын маалыматын көрөсүз</translation>
 <translation id="2501278716633472235">Артка кайтуу</translation>
 <translation id="2510106555128151389"><ph name="WEBAPK_NAME" /> орнотулууда…</translation>
 <translation id="2512234228327349533">Товарды сатып алуу параметрлерин көрүү</translation>
 <translation id="2513403576141822879">Купуялыкка, коопсуздукка жана дайындарды чогултууга байланыштуу дагы башка параметрлерди көрүү үчүн <ph name="BEGIN_LINK" />Шайкештирүү жана Google кызматтары<ph name="END_LINK" /> бөлүмүнө өтүңүз</translation>
 <translation id="2517113738956581680">Толук экран</translation>
 <translation id="2523184218357549926">Баш баккан барактарыңыздын URL'дерин Google'га жөнөтөт</translation>
-<translation id="2523492931736391680">Chrome'догу ишиңиз коопсуз</translation>
+<translation id="1954351283295960783">Saulium'догу ишиңиз коопсуз</translation>
 <translation id="2524132927880411790">Google колдонмосунда Айтып издөө функциясына өтүү</translation>
 <translation id="2527209463677295330">Барактагы көбүрөөк текст камтылса, жакшыраак натыйжалар көрсөтүлүшү мүмкүн</translation>
 <translation id="2527779675047087889">Алмашуу буфериндеги мазмундарды жашыруу</translation>
@@ -411,9 +411,9 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="257088987046510401">Темалар</translation>
 <translation id="2571711316400087311">Башка тилдердеги барактарды Google Котормочуга жөнөтүү сунушталсын</translation>
 <translation id="2571834852878229351">Өзүмдүкүн түзүү</translation>
-<translation id="2574249610672786438">Chrome колдонулган түзмөктөрдүн баарындагы өтмөктөрүңүздү көрүү үчүн бардык түзмөктөрдөн аккаунтуңузга кириңиз</translation>
+<translation id="8548744870982686650">Saulium колдонулган түзмөктөрдүн баарындагы өтмөктөрүңүздү көрүү үчүн бардык түзмөктөрдөн аккаунтуңузга кириңиз</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) дароо “<ph name="GROUP_NAME" />” өтмөктөр тобуна кире албай жана мындан ары Google кызматтарында сиз менен баарлаша албай калат.</translation>
-<translation id="2581165646603367611">Ушуну менен Chrome үчүн анча маанилүү болбогон кукилер, кэш жана сайттын башка нерселери тазаланат.</translation>
+<translation id="3867380593265735237">Ушуну менен Saulium үчүн анча маанилүү болбогон кукилер, кэш жана сайттын башка нерселери тазаланат.</translation>
 <translation id="2587052924345400782">Жаңыраак версиясы бар</translation>
 <translation id="2593272815202181319">Monospace</translation>
 <translation id="2604138917550693049">Google Lens аркылуу издөө</translation>
@@ -453,8 +453,8 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2779651927720337254">ката</translation>
 <translation id="2781151931089541271">1 сек. калды</translation>
 <translation id="2789486458103222910">Жарайт</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome өзгөртүү керектелген кайра колдонулган сырсөздү тапты}other{Chrome өзгөртүү керектелген # кайра колдонулган сырсөздү тапты}}</translation>
-<translation id="2794551654724114396">Chrome'дун бардык мүмкүнчүлүктөрүн колдонуу боюнча пайдалуу кеңештерди алып турасыз.</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium өзгөртүү керектелген кайра колдонулган сырсөздү тапты}other{Saulium өзгөртүү керектелген # кайра колдонулган сырсөздү тапты}}</translation>
+<translation id="5750172115350771481">Saulium'дун бардык мүмкүнчүлүктөрүн колдонуу боюнча пайдалуу кеңештерди алып турасыз.</translation>
 <translation id="2798977804328097977">Ишиңизди каалаган түзмөктө улантыңыз</translation>
 <translation id="2805210243313393104">Бардык түзмөктөрүңүздө кыстармаларды жана башка нерселерди алыңыз</translation>
 <translation id="2820047235535485532">Google аккаунтуңузда (<ph name="ACCOUNT_EMAIL" />) кайсы маалымат сакталарын тандай аласыз.\nБул маалыматты кыстармалардан, окуу тизмесинен же сырсөздөрдү башкаргычтан көрүп, тескесеңиз болот.</translation>
@@ -475,11 +475,11 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2871733351037274014">Барактарды алдын ала жүктөө</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> төмөндөгү вебсайтты ырастоону суранып жатат:</translation>
 <translation id="2876556152483133018">Сайттан издөө</translation>
-<translation id="2876628302275096482"><ph name="BEGIN_LINK" />Chrome маалыматыңызды кантип купуя сактаары тууралуу<ph name="END_LINK" /> көбүрөөк билип алыңыз</translation>
+<translation id="1060696648579134891"><ph name="BEGIN_LINK" />Saulium маалыматыңызды кантип купуя сактаары тууралуу<ph name="END_LINK" /> көбүрөөк билип алыңыз</translation>
 <translation id="2877922074420892347">Gemini'дан барактагы каалаган нерсе тууралуу сураңыз</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, көп жолу тандалган жашыруун өтмөктө контент бөлүшүлүүдө</translation>
 <translation id="2885355868600171871">Дарек тилкесине өтүү</translation>
-<translation id="2888126860611144412">Chrome тууралуу</translation>
+<translation id="4514658115898214366">Saulium тууралуу</translation>
 <translation id="2891154217021530873">Беттин жүктөлүшүн токтотуу</translation>
 <translation id="2893168226686371498">Демейки серепчи</translation>
 <translation id="2894821468041866720">Серепчиңиздин же түзмөгүңүздүн ишин байкалаарлык деңгээлде жайлатпайт.</translation>
@@ -497,7 +497,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2932150158123903946">Google <ph name="APP_NAME" /> сактагычы</translation>
 <translation id="2932222164150889403">Баскычтоп өзгөрбөйт</translation>
 <translation id="2936830831577265247">Кулпуланган жашыруун режим</translation>
-<translation id="2936980480904111527">Chrome билдирмелери ишти жеңилдетет</translation>
+<translation id="8850755240212194165">Saulium билдирмелери ишти жеңилдетет</translation>
 <translation id="2939908794993783865">Кошумча жигерсиз сайттар</translation>
 <translation id="2940075786175545812">Вебсайтты ырастоо же ырастабоо параметри</translation>
 <translation id="2942036813789421260">Алдын ала көрүү өтмөгү жабылды</translation>
@@ -514,7 +514,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="2984978667043170458">Google'да издегенде көбүрөөк текст камтыңыз</translation>
 <translation id="2988638966064514052">Татаал жана кайталанбаган сырсөздөрдү колдонуңуз</translation>
 <translation id="2989523299700148168">Жакында колдонулгандар</translation>
-<translation id="2991167882679440829">Сырсөздөрүңүз жана Chrome'догу башка маалымат Google аккаунтуңузга сакталып, бул түзмөктөн өчүрүлөт. Аларды Chrome'до кайра колдонуу үчүн кайра кириңиз.</translation>
+<translation id="1109885757124788320">Сырсөздөрүңүз жана Saulium'догу башка маалымат Google аккаунтуңузга сакталып, бул түзмөктөн өчүрүлөт. Аларды Saulium'до кайра колдонуу үчүн кайра кириңиз.</translation>
 <translation id="2992473221983447149">Сүрөттөрдүн сүрөттөмөлөрү</translation>
 <translation id="2996291259634659425">Купуя сөз айкашын түзүү</translation>
 <translation id="2996682533106928201">Жабуу үчүн таптаңыз</translation>
@@ -529,16 +529,16 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3035527385626181784">Тандалган <ph name="TAB_TITLE" /> өтмөгүндө контент бөлүшүлүүдө</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Жардам алыңыз<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Баасына көз салуу</translation>
-<translation id="3037517125981011456">Chrome'го кирүү үчүн билдирмелерди көрсөтөт</translation>
+<translation id="8467267280129702209">Saulium'го кирүү үчүн билдирмелерди көрсөтөт</translation>
 <translation id="3044436568790455247">"Түзмөктү тандоо" толук экранда ачылды.</translation>
 <translation id="3057938290530993634">Көп кирген вебсайттарды кадап коюу үчүн коё бербей басып туруп, кийинки жолу оңой ачыңыз</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> кыстарма}other{<ph name="BOOKMARKS_COUNT_MANY" /> кыстарма}}</translation>
-<translation id="3062802207422175757">Chrome'догу сизди кызыктырган макалалар</translation>
+<translation id="7273443357539971501">Saulium'догу сизди кызыктырган макалалар</translation>
 <translation id="3066107845790462226">Видео алкакты жүктөп алуу</translation>
 <translation id="3066573403916685335">Төмөн жылдыруу</translation>
 <translation id="3067505415088964188">Баасы төмөн</translation>
 <translation id="3070005020161560471">Автоматтык түрдө которуу</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> Chrome'до ачылат. Улантуу менен, <ph name="BEGIN_LINK1" />Google'дун Тейлөө шарттарына<ph name="END_LINK1" /> жана <ph name="BEGIN_LINK2" />Google Chrome менен ChromeOS'тун Кошумча Тейлөө шарттарына<ph name="END_LINK2" /> макул болосуз. <ph name="BEGIN_LINK3" />Купуялык эрежелери<ph name="END_LINK3" /> да колдонулат.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> Saulium'до ачылат. Улантуу менен, <ph name="BEGIN_LINK1" />Google'дун Тейлөө шарттарына<ph name="END_LINK1" /> жана <ph name="BEGIN_LINK2" />Saulium менен ChromeOS'тун Кошумча Тейлөө шарттарына<ph name="END_LINK2" /> макул болосуз. <ph name="BEGIN_LINK3" />Купуялык эрежелери<ph name="END_LINK3" /> да колдонулат.</translation>
 <translation id="3075397426753215787">Түзмөк тандаңыз.</translation>
 <translation id="3080375898390966733">Өтмөктү Google Lens аркылуу издөө</translation>
 <translation id="3080525922482950719">Барактарды сактап коюп, кийинчерээк оффлайн режиминде окуй аласыз</translation>
@@ -553,7 +553,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3132267803114336523">Бардык Жашыруун терезелерди жабуу үчүн Жашыруун режимдин индикаторун таптаңыз</translation>
 <translation id="3134385238404760368">Жакында ачылган өтмөктөр жок</translation>
 <translation id="3135655388926735587">Акыркы өтмөктөрдү таптаңыз</translation>
-<translation id="314939179385989105">Chrome’дун башкы бети</translation>
+<translation id="6062199966429406995">Saulium’дун башкы бети</translation>
 <translation id="3158667104057012316">Кол менен иреттелүүдө</translation>
 <translation id="3159335509547415276">Бөгөттөлгөн аккаунттар жөнүндө кеңири маалымат</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, жаңы өтмөктө ачылат</translation>
@@ -575,7 +575,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3237087289225714896">Стандарттуу алдын ала жүктөө:</translation>
 <translation id="3243650379537999343">Тартуу</translation>
 <translation id="3244271242291266297">АА</translation>
-<translation id="3245429137663807393">Chrome'дун колдонулушу тууралуу кабарларды да бөлүшсөңүз, ал кабарларда сиз баш баккан URL даректери камтылат</translation>
+<translation id="314783311130061389">Saulium'дун колдонулушу тууралуу кабарларды да бөлүшсөңүз, ал кабарларда сиз баш баккан URL даректери камтылат</translation>
 <translation id="3250563604907490871">Сүрөттөмөлөр Wi-Fi тармагына туташканыңызда көрүнөт</translation>
 <translation id="3254409185687681395">Бул баракты кыстарып коюңуз</translation>
 <translation id="3265093782546847662"><ph name="DOMAIN" /> сайтынын бардык барактары</translation>
@@ -606,7 +606,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3384347053049321195">Сүрөт менен бөлүшүү</translation>
 <translation id="3385749568468586663">Gemini Жашыруун режимде иштебейт</translation>
 <translation id="3387650086002190359">Тутумдагы каталарга байланыштуу <ph name="FILE_NAME" /> жүктөлбөй калды.</translation>
-<translation id="3391311825344469964">Терезелерди Chrome'дун Терезе башкаргыч бөлүмүнөн башкара аласыз</translation>
+<translation id="2487274515519639156">Терезелерди Saulium'дун Терезе башкаргыч бөлүмүнөн башкара аласыз</translation>
 <translation id="3410151451624226773">Сырсөздөрдү башкаргычта тескөө</translation>
 <translation id="3417835166382867856">Өтмөктөрдү издөө</translation>
 <translation id="3430670036890315772">Профилиңиздин кулпусун өчүрүп салсаңыз, сакталган маалыматыңыз өчүрүлөт</translation>
@@ -616,18 +616,18 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3439276997620616816">Акыркы өтмөктөрүңүздү ушул жерден табасыз</translation>
 <translation id="3443221991560634068">Учурдагы баракты кайра жүктөө</translation>
 <translation id="3444179773590444986">Сайттарга колдонулган караңгы тема тууралуу пикир билдиресизби?</translation>
-<translation id="3452832259067974318">Купуялыгыңызды коргоо максатында, Chrome бул талаага сырсөзүңүздү автоматтык түрдө киргизбейт.</translation>
+<translation id="2041574068175645445">Купуялыгыңызды коргоо максатында, Saulium бул талаага сырсөзүңүздү автоматтык түрдө киргизбейт.</translation>
 <translation id="3474624961160222204"><ph name="NAME" /> катары улантуу</translation>
 <translation id="3478363558367712427">Өзүңүз каалаган издөө куралын тандай аласыз</translation>
 <translation id="3479552764303398839">Азыр эмес</translation>
 <translation id="3482805106082349287">Баскычтоп, Жашыруун, камера аркылуу же оозеки издеңиз</translation>
-<translation id="3487903178221457900">Экспорттолгон файлды башкалар, анын ичинде колдонмолор пайдалана алышы мүмкүн. Экспорттолгондон кийин сырсөздөрүңүз Chrome'дон өчүрүлөт.</translation>
+<translation id="4062962454725217387">Экспорттолгон файлды башкалар, анын ичинде колдонмолор пайдалана алышы мүмкүн. Экспорттолгондон кийин сырсөздөрүңүз Saulium'дон өчүрүлөт.</translation>
 <translation id="3488199663160411179">аты-жөнүңүздү</translation>
 <translation id="3493531032208478708">Сунушталган мазмун жөнүндө <ph name="BEGIN_LINK" />көбүрөөк билүү<ph name="END_LINK" /></translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Эң эскилери боюнча иргөө</translation>
 <translation id="3507132249039706973">Стандарттуу коргоо күйүк</translation>
-<translation id="3509330069915219067">Оффлайн. Chrome жаңыртууларды текшере алган жок</translation>
+<translation id="29776898140742171">Оффлайн. Saulium жаңыртууларды текшере алган жок</translation>
 <translation id="3513019849832307207">Катталуу жана ачуу</translation>
 <translation id="3513704683820682405">Кошумчаланган чындык</translation>
 <translation id="3516053221628030540">Google Play'ге өтүү</translation>
@@ -662,13 +662,13 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 сайт}other{+ # сайт}}</translation>
 <translation id="3625870480639975468">Ченөлчөмдү баштапкы абалга келтирүү</translation>
 <translation id="3631987586758005671"><ph name="DEVICE_NAME" /> менен бөлүшүлүүдө</translation>
-<translation id="3635073343384702370">Сырсөздөрүңүздү сактаганда Chrome аларды текшере алат</translation>
+<translation id="965704357790893607">Сырсөздөрүңүздү сактаганда Saulium аларды текшере алат</translation>
 <translation id="3636940436873918441">Тандалган тилдер</translation>
-<translation id="3637744895182738742">Эгер сыр сүйлөмүңүздү унутуп калсаңыз же бул параметрди өзгөрткүңүз келсе, <ph name="BEGIN_LINK" />аккаунтуңуздагы Chrome маалыматын өчүрүңүз<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Эгер сыр сүйлөмүңүздү унутуп калсаңыз же бул параметрди өзгөрткүңүз келсе, <ph name="BEGIN_LINK" />аккаунтуңуздагы Saulium маалыматын өчүрүңүз<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" />, <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Сүңгүтүүчү ойнотуудан чыгуу</translation>
-<translation id="3662595332590803433">Жеке өтмөктөр ар дайым Chrome'до ачылсын</translation>
+<translation id="2747597515842648792">Жеке өтмөктөр ар дайым Saulium'до ачылсын</translation>
 <translation id="3674208116086565128">Google колдонмосунун башкы бетине өтүү</translation>
 <translation id="368329460027487650">Аккаунтуңуздан чыктыңыз. Кирүү параметрлерин ачат.</translation>
 <translation id="3684540848053703310">Баанын статистикасынын ылдыйкы экраны жабылды</translation>
@@ -684,7 +684,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3710501561113687889">Улантуу үчүн <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> <ph name="FIELDS_STRING" /> ушул сайт менен бөлүшөт.</translation>
 <translation id="3710560693796335511">Кызматташуу</translation>
 <translation id="3714430408451673233">Өтмөктүн ылдыйкы экраны жарым экранда ачылды.</translation>
-<translation id="3718765429352682176">Chrome'до шилтемелерди ачкан башка колдонмолордун таржымалын көрө аласыз.</translation>
+<translation id="3573560966752445320">Saulium'до шилтемелерди ачкан башка колдонмолордун таржымалын көрө аласыз.</translation>
 <translation id="3721119614952978349">Сиз жана Google</translation>
 <translation id="3727000368239390918">Бардык түзмөктөрүңүздө өтмөктөрдү жана башка нерселерди алуу үчүн аккаунтуңузга кириңиз</translation>
 <translation id="3731865955999508196">Стереоскопиялык</translation>
@@ -739,14 +739,14 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">акыркы 4 аптадагы</translation>
 <translation id="393697183122708255">Иштетилген айтып издөө мүмкүнчлгү жок</translation>
-<translation id="3941718885865495207">Chrome Finds'ка кошулуунун ылдыйкы экраны</translation>
+<translation id="981417190596659925">Saulium Finds'ка кошулуунун ылдыйкы экраны</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, Кадалган сүрөттөгү сүрөт өтмөгү</translation>
 <translation id="3950820424414687140">Кирүү</translation>
 <translation id="395377504920307820">Аккаунтсуз пайдалануу</translation>
 <translation id="3955353672249727801">Беттер окуу тизмесине кошулду</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> чыгарылып салынды</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Барагыңыз тармакка туташуу аткарылганда жүктөлөт}other{Барактарыңыз тармакка туташуу аткарылганда жүктөлөт}}</translation>
-<translation id="3969142555815019568">Chrome сырсөздөрүңүздү текшере албай жатат</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Барагыңыз тармакка туташуу аткарылганда жүктөлөт}other{Барактарыңыз тармакка туташуу аткарылганда жүктөлөт}}</translation>
+<translation id="5566320338211875716">Saulium сырсөздөрүңүздү текшере албай жатат</translation>
 <translation id="3969863827134279083">Өйдө жылуу</translation>
 <translation id="397105322502079400">Эсептелүүдө…</translation>
 <translation id="3976396876660209797">Бул кыска жолду алып салып, кайра түзүү</translation>
@@ -756,7 +756,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="3994236846568425219">Түзмөгүңүздүн караңгы темасы күйүк болгондо караңгы тема күйгүзүлөт</translation>
 <translation id="399788104667917863">Куралдар тилкесине кадап коюу</translation>
 <translation id="4000212216660919741">Үйдө оффлайн режиминде</translation>
-<translation id="4000670338830950598">Элементтерди бөлүп көрсөтүп, Google Chrome'ду ыңгайлаштырып алып, көзөмөлдөңүз</translation>
+<translation id="4729974017648501300">Элементтерди бөлүп көрсөтүп, Saulium'ду ыңгайлаштырып алып, көзөмөлдөңүз</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{Google аккаунтуңузда 1 сырсөз уурдалган}other{Google аккаунтуңузда # сырсөз уурдалган}}</translation>
 <translation id="4024768890073681126">Серепчиңди ата-энең башкарат</translation>
 <translation id="4027569221211770437"><ph name="FOLDER_TITLE" /> папкасы</translation>
@@ -778,7 +778,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="4092709865241032354">Google Сырсөздөрдү башкаргычка аккаунтка кирүү маалыматыңызды сактоого жардам берүү үчүн бул сайтка колдонуучу атыңызды кошуңуз</translation>
 <translation id="4095146165863963773">Колдонмонун дайындары жок кылынсынбы?</translation>
 <translation id="4095483462103784441">Жаңы өтмөктөр тобун түзүү</translation>
-<translation id="4098552968111329864">Chrome'догу жумушуңузду коргоо үчүн уюмуңуз Chrome'го кирип турганыңызда белгилүү бир маалыматты көрүп же тескей алат</translation>
+<translation id="6913500736815063403">Saulium'догу жумушуңузду коргоо үчүн уюмуңуз Saulium'го кирип турганыңызда белгилүү бир маалыматты көрүп же тескей алат</translation>
 <translation id="4105527135143631701">Сырсөздөрдү башкаргычты жаңыртуу ачылды</translation>
 <translation id="4107207375883769436">Уюмуңуз жумуш профилиңиздеги серептөө маалыматын (мисалы, көрүлгөн вебсайттарды жана сырсөздөрдү) көрүп, тескей алат</translation>
 <translation id="4112868928070921050">Google Workspace'ти Издөө кызматтарына байланыштырууга макулдук берүү</translation>
@@ -791,28 +791,28 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="4137746084635924146">Түзмөктүн учурдагы тили</translation>
 <translation id="414128724510021958">Демейки шартта суралган компьютердик версиялар</translation>
 <translation id="4150837143272125910">Жаңыртуу жүктөлүп алынды</translation>
-<translation id="4150903149492129817">Chrome'дун ыңгайлуулук үчүн иштелип чыккан жаңы көрүнүшүн алдын ала көрүңүз</translation>
+<translation id="4251497198079730810">Saulium'дун ыңгайлуулук үчүн иштелип чыккан жаңы көрүнүшүн алдын ала көрүңүз</translation>
 <translation id="4162867837470729563">Бөлүшүү параметрлеринин тизмеси толук экранда ачылды.</translation>
 <translation id="4164642020717536140">Тез жана коопсуз серепчини колдонуңуз</translation>
 <translation id="4165077084524712774">Көбүрөөк куралдар</translation>
 <translation id="4169156312706405526">Drive'дан файлдарды тиркөө</translation>
 <translation id="4170577491341606575">Нерселериңиз алынууда\u2026</translation>
 <translation id="4172051516777682613">Ар дайым көрүнсүн</translation>
-<translation id="4176838562184310003">Chrome туура эмес жабылып калган жана жоголгон терезелерди жана өтмөктөрдү калыбына келтирүүгө аракет кылышы мүмкүн. Калыбына келтирилгенде айрым терезелер кичирейтилиши мүмкүн.</translation>
+<translation id="7449842454840909643">Saulium туура эмес жабылып калган жана жоголгон терезелерди жана өтмөктөрдү калыбына келтирүүгө аракет кылышы мүмкүн. Калыбына келтирилгенде айрым терезелер кичирейтилиши мүмкүн.</translation>
 <translation id="4177222230309051052">Бардык кыстамаларды алыңыз</translation>
 <translation id="417865198503699526">Параметр издеңиз</translation>
 <translation id="4180726336228139707">Ушул түзмөктө гана</translation>
 <translation id="4181841719683918333">Тилдер</translation>
 <translation id="4188221736490993796">Я-А тартибинде иргөө</translation>
 <translation id="4188638484665452040">Gemini бошотулду</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Спам же жалган материалдан улам Chrome бул сайттын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}other{Спам же жалган материалдан улам Chrome бул сайттардын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Спам же жалган материалдан улам Saulium бул сайттын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}other{Спам же жалган материалдан улам Saulium бул сайттардын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}}</translation>
 <translation id="4195643157523330669">Жаңы өтмөктө ачуу</translation>
 <translation id="4195814663415092787">Чыгып кеткен жерден улантыңыз</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{Ушул түзмөктөгү 1 өтмөк}other{Ушул түзмөктөгү # өтмөк}}</translation>
 <translation id="4198268995694216131">Кошумча сайттар</translation>
 <translation id="4198423547019359126">Жүктөп алуу үчүн жеткиликтүү орун жок</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Бул сайтта колдондуңуз</translation>
-<translation id="4214315110991671325">Cookie файлдарына уруксат берсеңиз, Chrome аларды алдын ала жүктөө үчүн колдонушу мүмкүн.</translation>
+<translation id="4907783446290245936">Cookie файлдарына уруксат берсеңиз, Saulium аларды алдын ала жүктөө үчүн колдонушу мүмкүн.</translation>
 <translation id="421517251707893998">"Бул ыкчам баскычты кадап коюу" баскычын таптаңыз</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" />, <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Бул баракты угуу</translation>
@@ -820,7 +820,7 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="421881184879612737">Башкы бетти <ph name="BEGIN_LINK" />параметрлерден<ph name="END_LINK" /> ыңгайлаштыра аласыз. Эгер эч нерсе коюлбаса, демейки шартта Жаңы өтмөк бети ачылат.</translation>
 <translation id="4225895483398857530">Куралдар тилкесинин ыкчам баскычы</translation>
 <translation id="4242533952199664413">Параметрлерди ачуу</translation>
-<translation id="424864128008805179">Chrome каттоо эсебинен чыгасызбы?</translation>
+<translation id="3890238469148065067">Saulium каттоо эсебинен чыгасызбы?</translation>
 <translation id="425582637250725228">Киргизген өзгөртүүлөрүңүз сакталбай калышы мүмкүн.</translation>
 <translation id="4255841059940367080">Google'га жөнөтүлгөн серептөө маалыматынын негизинде кооптуу вебсайттардан, жүктөлүп алынган файлдардан жана кеңейтүүлөрдөн ЖИ технологияларынын негизинде коргойт</translation>
 <translation id="4256782883801055595">Ачык программа уруксаттамалары</translation>
@@ -828,11 +828,11 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="4269820728363426813">Шилтеме дарегин көчүрүү</translation>
 <translation id="4277529130885813215">Башка түзмөктү колдонуу</translation>
 <translation id="427987768447457592">Жаңы өтмөктөр тобу</translation>
-<translation id="4282440837784183472">Кирип жаткан аккаунтуңузду жана Chrome'дун колдонулушун уюмуңуз (<ph name="MANAGED_DOMAIN" />) тескейт. Администратор айрым функцияларды тууралап же чектеп коюшу мүмкүн.</translation>
+<translation id="2352593856356348556">Кирип жаткан аккаунтуңузду жана Saulium'дун колдонулушун уюмуңуз (<ph name="MANAGED_DOMAIN" />) тескейт. Администратор айрым функцияларды тууралап же чектеп коюшу мүмкүн.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, Жашыруун өтмөктө сүрөттөгү сүрөт</translation>
 <translation id="4285498937028063278">Бошотуу</translation>
 <translation id="4285846616383034558">Cookie файлдары, кештер жана сайттагы маалымат</translation>
-<translation id="429016203314124112">Сиз тандаган издөө куралы Chrome'до демейки катары колдонулат</translation>
+<translation id="4755454138011010995">Сиз тандаган издөө куралы Saulium'до демейки катары колдонулат</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Android'дин параметрлеринен экранды кулпулоону күйгүзүңүз<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">телефонуңуз</translation>
 <translation id="4295640788982898778">Кеңейтүүлөрүңүз Google аккаунтуңузда сакталат, бирок бул түзмөктө гана сакталган бардык дайындар жок кылынышы мүмкүн</translation>
@@ -846,18 +846,18 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="4307992518367153382">Негизги параметрлер</translation>
 <translation id="4311652497846705514">PDF файл ачылсынбы?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Спам болушу мүмкүн}other{Спам болушу мүмкүн (#)}}</translation>
-<translation id="4315292299997584267">Сырсөздөрдү жана башка маалыматтарды <ph name="DEVICE_TYPE" /> алуу үчүн ушул сайтка жана Chrome'го кириңиз</translation>
+<translation id="1612375471326509333">Сырсөздөрдү жана башка маалыматтарды <ph name="DEVICE_TYPE" /> алуу үчүн ушул сайтка жана Saulium'го кириңиз</translation>
 <translation id="4320177379694898372">Интернет жок</translation>
-<translation id="4326079409704643112">Chrome маалыматын Google аккаунтуңузга сактоо жана колдонуу үчүн өзүңүздү ырастаңыз</translation>
+<translation id="209501953825840496">Saulium маалыматын Google аккаунтуңузга сактоо жана колдонуу үчүн өзүңүздү ырастаңыз</translation>
 <translation id="4335835283689002019">Коопсуз серептөө өчүк.</translation>
-<translation id="4343250402091037179">Белгилүү бир сайтты же Chrome'дун бөлүгүн издөө үчүн дарек тилкесине анын ыкчам баскычын, андан соң керектүү ыкчам баскычты териңиз.</translation>
+<translation id="949296631450212083">Белгилүү бир сайтты же Saulium'дун бөлүгүн издөө үчүн дарек тилкесине анын ыкчам баскычын, андан соң керектүү ыкчам баскычты териңиз.</translation>
 <translation id="4351244548802238354">Диалогду жабуу</translation>
 <translation id="4352287748243729941"><ph name="PROVIDER" /> cырсөзүн колдоносузбу?</translation>
 <translation id="4355272626458588338">Маанилүү барактарды кайра ачуу үчүн кыстармаларды кошуп коюңуз</translation>
 <translation id="4356503491090073318">Картанын номери*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Google Lens'ти ачуу</translation>
-<translation id="435863252455918214">Кеңейтүүлөрүңүздү Chrome'дун негизги менюсунан тескеңиз</translation>
+<translation id="2516742182159387117">Кеңейтүүлөрүңүздү Saulium'дун негизги менюсунан тескеңиз</translation>
 <translation id="4359809482106103048">Коопсуздук тууралуу жалпы маалымат</translation>
 <translation id="4374192654218566997">\n\nОшондой эле бул маалыматты ушул түзмөктөн өчүрө аласыз:</translation>
 <translation id="4378154925671717803">Телефон</translation>
@@ -891,13 +891,13 @@ Chrome'дун ишин жакшыртуу үчүн маалыматтарды к
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 кыстарма}other{# кыстарма}}</translation>
 <translation id="4464892890754749268">Көрүлгөн вебсайттарды бир басып өчүрөсүз</translation>
 <translation id="4478161224666880173"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> аккаунтуңузду бул сайтта колдоно аласыз. Улантуу үчүн <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> аккаунтуна кириңиз.</translation>
-<translation id="4479972344484327217">Chrome үчүн <ph name="MODULE" /> орнотулууда…</translation>
-<translation id="4487967297491345095">Chrome'дун колдонмо дайындарынын бардыгы биротоло өчүрүлөт. Ага бардык файлдар, жөндөөлөр, каттоо эсептери, маалыматтар базасы ж.б. кирет.</translation>
+<translation id="2150157781291686719">Saulium үчүн <ph name="MODULE" /> орнотулууда…</translation>
+<translation id="4046160347500436573">Saulium'дун колдонмо дайындарынын бардыгы биротоло өчүрүлөт. Ага бардык файлдар, жөндөөлөр, каттоо эсептери, маалыматтар базасы ж.б. кирет.</translation>
 <translation id="4494806687727322324">Администраторуңуз сырсөздөрдү сактоону күйгүздү</translation>
 <translation id="4508528996305412043">Түрмөктөгү меню ачылды</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# күн мурун}other{# күн мурун}}</translation>
 <translation id="451872707440238414">Кыстармаларды издөө</translation>
-<translation id="4521489764227272523">Тандалган дайындар Chrome'дон жана шайкештирилген түзмөктөрүңүздөн өчүрүлдү.
+<translation id="6093538438581445583">Тандалган дайындар Saulium'дон жана шайкештирилген түзмөктөрүңүздөн өчүрүлдү.
 
 Google аккаунтуңуздун башка Google кызматтарынан алынган серептөө таржымалы <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дарегинде болушу мүмкүн.</translation>
 <translation id="4521637321901000942">Кеңейтүүлөрүңүздү куралдар тилкесинен тескеңиз</translation>
@@ -916,7 +916,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4585751637295612750">Cурооңузга кошуу үчүн жаңы өтмөк ачыңыз</translation>
 <translation id="4585793705637313973">Баракты түзөтүү</translation>
 <translation id="4587589328781138893">Сайттар</translation>
-<translation id="4587590257937792551">Chrome'до ыңгайлуулук үчүн жасалган жаңы төмөнкү куралдар тилкеси бар. Каалаган убакта <ph name="BEGIN_LINK" />параметрлерден<ph name="END_LINK" /> кайра которула аласыз.</translation>
+<translation id="69071458695016548">Saulium'до ыңгайлуулук үчүн жасалган жаңы төмөнкү куралдар тилкеси бар. Каалаган убакта <ph name="BEGIN_LINK" />параметрлерден<ph name="END_LINK" /> кайра которула аласыз.</translation>
 <translation id="4592634244097223647">Google'дан бул сүрөт жөнүндө суроо</translation>
 <translation id="4594952190837476234">Бул оффлайн режиминдеги баракча <ph name="CREATION_TIME" /> сакталган жана онлайн версиясынан айырмаланышы мүмкүн.</translation>
 <translation id="4595237294768457124">Жаңы өтмөк бетин ачуу</translation>
@@ -924,17 +924,17 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4595805675102978678">Google аккаунтундагы ката</translation>
 <translation id="4599585406846903742">Бир бет көрүнүшү</translation>
 <translation id="4601095002996233687">Жүктөлүп алынган шектүү файлдарды тереңирээк текшерүү</translation>
-<translation id="4604434672720336227">Chrome'дон чыгуу</translation>
-<translation id="4606559747793337066">Cайт же колдонмо барактагы шилтемелерди алдын ала жүктөөнү суранса, Chrome барактарды шифрлеп, Google'дун серверлери аркылуу алдын ала жүктөйт (cookie файлдарысыз). Ушуну менен өздүгүңүз тууралуу маалымат алдын ала жүктөлгөн сайттан жашырылат.</translation>
+<translation id="2890167969024365327">Saulium'дон чыгуу</translation>
+<translation id="5650741794777883732">Cайт же колдонмо барактагы шилтемелерди алдын ала жүктөөнү суранса, Saulium барактарды шифрлеп, Google'дун серверлери аркылуу алдын ала жүктөйт (cookie файлдарысыз). Ушуну менен өздүгүңүз тууралуу маалымат алдын ала жүктөлгөн сайттан жашырылат.</translation>
 <translation id="4619615317237390068">Башка түзмөктөрдөгү өтмөктөр</translation>
-<translation id="4624065194742029982">Chrome'дун Жашыруун режими</translation>
+<translation id="3211942040275754922">Saulium'дун Жашыруун режими</translation>
 <translation id="4628972300801601502">360° Стереоскопиялык</translation>
 <translation id="4634124774493850572">Сырсөздү колдонуу</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 сырсөз жана башка нерселер ушул түзмөккө гана сакталды. Аларды башка түзмөктөрдө колдонуу үчүн Google аккаунтуңузда сактаңыз.}other{# сырсөз жана башка нерселер ушул түзмөккө гана сакталды. Аларды башка түзмөктөрдө колдонуу үчүн Google аккаунтуңузда сактаңыз.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 уурдалган сырсөз бар}other{# уурдалган сырсөз бар}}</translation>
 <translation id="4641919525231168205">Кийинки бетке өтүү</translation>
 <translation id="4642472735733036929">Бааларга көз салуу токтотулду</translation>
-<translation id="4643661539340338954">Chrome Finds билдирмелери күйгүзүлдү</translation>
+<translation id="3877376342004272504">Saulium Finds билдирмелери күйгүзүлдү</translation>
 <translation id="4649493483932335039">Акыркы өтмөктөрдү көрүү</translation>
 <translation id="465657074423018424">Коопсуз серептөө сизди кооптуу вебсайттардан коргойт. Эгер аны өчүрсөңүз, серептегенде, өзгөчө сырсөздөрдү киргизгенде этият болуңуз.</translation>
 <translation id="4662373422909645029">Ылакап атта сан болбошу керек</translation>
@@ -943,7 +943,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4668347365065281350">Бардык сайттардын дайын-даректери, анын ичинде cookie файлдары жана башка жергиликтүү сакталган маалымат</translation>
 <translation id="4673702426794876519">Жашыруун терезе</translation>
 <translation id="4675298276894277358">Бул сайт экинчи көрсөтүлбөйт</translation>
-<translation id="4678082183394354975">Chrome'до сайттар үчүн караңгы тема күйгүзүлгөн</translation>
+<translation id="275687751149194565">Saulium'до сайттар үчүн караңгы тема күйгүзүлгөн</translation>
 <translation id="4685741273709472646">Түрүлмө тизмеден тандоо</translation>
 <translation id="468924408576231679"><ph name="PAGE_TITLE" /> веб-баракчасынын шилтемесин көчүрүңүз. Булагы: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Издөө каражаттары</translation>
@@ -961,7 +961,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4738836084190194332">Акыркы жолу качан шайкештирилген: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Колдонмо боюнча чыпкалоо</translation>
 <translation id="4741753828624614066">Дарек тилкесинде жакшыртылган сунуштарды аласыз</translation>
-<translation id="4742795653798179840">Chrome'догу маалымат өчүрүлдү</translation>
+<translation id="6426444390338591679">Saulium'догу маалымат өчүрүлдү</translation>
 <translation id="4742970037960872810">Бөлүп көрсөтүүнү өчүрүү</translation>
 <translation id="4749960740855309258">Жаңы өтмөк ачуу</translation>
 <translation id="4753600213727157212"><ph name="USER_NAME" /> катары кирдиңиз. <ph name="USER_EMAIL" />. Google аккаунтундагы ката. Параметрлерди ачат.</translation>
@@ -979,23 +979,23 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> – демейки издөө куралыңыз</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> электрондук капчыгыңыздагы жеке маалыматтарыңызды колдонгону жатат.</translation>
 <translation id="4787736314074622408"><ph name="ITEM_TITLE" /> өчүрөсүзбү?</translation>
-<translation id="4793679854893018356">Chrome коопсуздугуңузду кантип камсыздаганын билип алыңыз</translation>
+<translation id="4361997229083557274">Saulium коопсуздугуңузду кантип камсыздаганын билип алыңыз</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Картадагы ысым</translation>
-<translation id="4807700370495020449">Сакталган маалыматты жана башкаларды бардык түзмөктөрүңүздө колдонуу үчүн ушул сайтка жана Chrome'го кириңиз</translation>
+<translation id="17376709319856721">Сакталган маалыматты жана башкаларды бардык түзмөктөрүңүздө колдонуу үчүн ушул сайтка жана Saulium'го кириңиз</translation>
 <translation id="480990236307250886">Башкы бетти ачуу</translation>
 <translation id="4812684235631257312">Хост</translation>
 <translation id="4816492930507672669">Баракка чактоо</translation>
 <translation id="4819558594335204796">Башкы бетти ачуу</translation>
 <translation id="4822710610088666676"><ph name="TAB_GROUP_TITLE" /> өтмөктөр тобу жабылды жана сакталды</translation>
-<translation id="4835385943915508971">Суралган булакка Chrome’дун кирүү мүмкүнчүлүгү жок.</translation>
+<translation id="3243541125059256103">Суралган булакка Saulium’дун кирүү мүмкүнчүлүгү жок.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> өтмөктөн турган өтмөктөр тобун, <ph name="COLOR_NAME" /> түсүн фондогу жаңы өтмөктөр тобу катары калыбына келтирүү.}other{<ph name="TAB_COUNT_MANY" /> өтмөктөн турган өтмөктөр тобун, <ph name="COLOR_NAME" /> түсүн фондогу жаңы өтмөктөр тобу катары калыбына келтирүү.}}</translation>
 <translation id="48431900345921167"><ph name="ACCOUNT_EMAIL" /> аккаунтунда айрым кызматтар иштебейт</translation>
 <translation id="4849731766219625109"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> аккаунтуңузду колдонуу</translation>
 <translation id="4850886885716139402">Көрүнүш</translation>
 <translation id="4860895144060829044">Чалуу</translation>
 <translation id="4864369630010738180">Кирүүдө…</translation>
-<translation id="4866368707455379617">Chrome үчүн <ph name="MODULE" /> орнотулган жок</translation>
+<translation id="349708750565215022">Saulium үчүн <ph name="MODULE" /> орнотулган жок</translation>
 <translation id="4875775213178255010">Мазмун сунуштары</translation>
 <translation id="4876880121961092787">Кыстармалар тилкесин жашыруу</translation>
 <translation id="4877678010818027629">Жашыруун режимге кирүү</translation>
@@ -1004,7 +1004,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4880827082731008257">Издөө таржымалы</translation>
 <translation id="4881695831933465202">Ачуу</translation>
 <translation id="488187801263602086">Файлдын аталышын өзгөртүү</translation>
-<translation id="4885273946141277891">Мындай сандагы Chrome нускалары колдоого алынбайт.</translation>
+<translation id="2313511332211022876">Мындай сандагы Saulium нускалары колдоого алынбайт.</translation>
 <translation id="4890973535105146893">Google аккаунтуңузда сырсөздөр сакталган эмес</translation>
 <translation id="490375751687810070">Тигинен</translation>
 <translation id="4910889077668685004">Төлөм колдонмолору</translation>
@@ -1020,10 +1020,10 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="4957722034734105353">Көбүрөөк билүү…</translation>
 <translation id="4959115606310463263">Жарымына чейин ачылган кирүү процессинин ылдыйкы экраны жарымына чейин ачылды</translation>
 <translation id="4961107849584082341">Бул баракты каалаган тилге котортуп алыңыз</translation>
-<translation id="4964614743143953889">Chrome кооптуу сайттар жана жүктөп алуулар жөнүндө эскертет</translation>
+<translation id="6253723753958371716">Saulium кооптуу сайттар жана жүктөп алуулар жөнүндө эскертет</translation>
 <translation id="496607651705915226">Жаңы сырсөздөрдү Google аккаунтуңузга сактоо жана колдонуу үчүн Google Play кызматтарын жаңыртыңыз</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" />, <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Башка нерсени издеп көрүңүз же көбүрөөк натыйжаларды көрүү үчүн толук Chrome таржымалын ачыңыз.</translation>
+<translation id="4205643224908410676">Башка нерсени издеп көрүңүз же көбүрөөк натыйжаларды көрүү үчүн толук Saulium таржымалын ачыңыз.</translation>
 <translation id="497421865427891073">Алга</translation>
 <translation id="497983151715419057">Жигерсиз өтмөк жана өтмөк топторду бул жерден карап чыгыңыз</translation>
 <translation id="498624032394115435">Шилтемеси бар колдонуучулардын баары бардык өтмөктөрдү түзөтө алышат.</translation>
@@ -1052,7 +1052,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5065494736868031814">Куралдар тилкесинде</translation>
 <translation id="5075939510584558547">Шифрлебей сактоо</translation>
 <translation id="5078638979202084724">Бардык өтмөктөрдү кыстарып коюу</translation>
-<translation id="5085038751173179818">Кыстармаларды жана башкаларды бардык түзмөктөрүңүздө колдонуу үчүн ушул сайтка жана Chrome'го кириңиз</translation>
+<translation id="1982307680854019627">Кыстармаларды жана башкаларды бардык түзмөктөрүңүздө колдонуу үчүн ушул сайтка жана Saulium'го кириңиз</translation>
 <translation id="509429900233858213">Ката кетти.</translation>
 <translation id="5096775069898886423">Коопсуз байланышты колдонбогон сайттарга өтүүдөн мурда эскертүү алыңыз</translation>
 <translation id="510275257476243843">1 саат калды</translation>
@@ -1060,7 +1060,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5111326646107464148">Топту жаңы терезеде ачуу</translation>
 <translation id="5114895953710637392">Колдонмолорду чыпкалоо барагы жабылды.</translation>
 <translation id="5115811374190515607"><ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Билдирүүлөрдөгү шилтемелерди, документтерди жана башка колдонмолорду Chrome'до ача аласыз.</translation>
+<translation id="3179544851539351400">Билдирүүлөрдөгү шилтемелерди, документтерди жана башка колдонмолорду Saulium'до ача аласыз.</translation>
 <translation id="5118713593561876160">Кызыккан нерселер</translation>
 <translation id="5122378528687922675">Жардам керек болсо, ата-энеңе кайрыл (<ph name="PARENT_NAME_1" /> же <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Жашыруун өтмөк</translation>
@@ -1084,11 +1084,11 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Файл жүктөлүп алынууда…}other{# файл жүктөлүп алынууда…}}</translation>
 <translation id="5210286577605176222">Мурунку өтмөккө секирүү</translation>
 <translation id="5210365745912300556">Өтмөктү жабуу</translation>
-<translation id="5212800876504289412">Өзгөртүүнү бүтүрүү үчүн Chrome'ду өчүрүп күйгүзүңүз Өчүрүп күйгүзгөнүңүздө өтмөктөр автоматтык түрдө кайра ачылат</translation>
+<translation id="3807544684747294785">Өзгөртүүнү бүтүрүү үчүн Saulium'ду өчүрүп күйгүзүңүз Өчүрүп күйгүзгөнүңүздө өтмөктөр автоматтык түрдө кайра ачылат</translation>
 <translation id="5213114823401215820">Жабылган топту кайра ачуу</translation>
 <translation id="5215957675041756913">Маалыматыңыз менен аккаунтуңузду башкарыңыз</translation>
 <translation id="5218324087477576825">Картанын номери, талап кылынат</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> жана башка <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Chrome бул уруксаттарды өчүрдү</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> жана башка <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Saulium бул уруксаттарды өчүрдү</translation>
 <translation id="5222676887888702881">Чыгуу</translation>
 <translation id="5226378907213531272">Унааны колдонгон сайын экраныңыздын кулпусун ачасыз</translation>
 <translation id="5227554086496586518">Издөө натыйжаларын көрүү үчүн таптап коюңуз</translation>
@@ -1110,7 +1110,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5313967007315987356">Сайт кошуу</translation>
 <translation id="5316947901395241499">Администраторуңуз сырсөздөрдү сактоону өчүрүп койду</translation>
 <translation id="5317780077021120954">Сактоо</translation>
-<translation id="5319359161174645648">Google Chrome'ду сунуштайт</translation>
+<translation id="1436825286684566886">Saulium'ду сунуштайт</translation>
 <translation id="5323501626199324454">Google аккантуңуздан өзгөртсөңүз болот</translation>
 <translation id="5326246328175179736">Бул аккаунт менен кире албайсыз</translation>
 <translation id="5327248766486351172">Аты:</translation>
@@ -1123,7 +1123,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5375374982898812658">Сиз дароо "<ph name="GROUP_NAME" />" өтмөктөр тобуна кирүү мүмкүнчүлүгүн жоготуп, ал бардык түзмөктөрүңүздөн жок кылынат</translation>
 <translation id="537865165090710757">Сактап, бөлүшүү</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> электрондук капчыгыңыздагы жеке маалыматтарыңызды колдонгону жатат. Бул сайтка ишенсеңиз гана улантыңыз. Кооптуу сайттар толук аты-жөнүңүздү же паспорттун номерин алууга аракет кылышат.</translation>
-<translation id="5395376160638294582">Google аккаунтуңуздагы Chrome маалыматын каалаган убакта колдоно аларыңызды текшериңиз</translation>
+<translation id="6761378009942668422">Google аккаунтуңуздагы Saulium маалыматын каалаган убакта колдоно аларыңызды текшериңиз</translation>
 <translation id="5397794290049113714">Сиз</translation>
 <translation id="539881862970320163">Татаал сырсөз сунушталды. Баскычтоп жашырылган.</translation>
 <translation id="5404274604891474619">PDF түзөтүлбөй жатат</translation>
@@ -1137,9 +1137,9 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, Көп жолу тандалган жашыруун өтмөктө сүрөттөгү сүрөт</translation>
 <translation id="5436928407363358055">Токтогон жерден оңой улантуу үчүн таржымалыңызды жана өтмөктөрдү шайкештириңиз</translation>
 <translation id="5438292632479953702">Кайра жүктөп алуу</translation>
-<translation id="5439191312780166229">Стандарттык коргоого караганда сайттардагы көбүрөөк маалыматтарды талдоо менен Google мурда билбеген кооптуу сайттар боюнча эскертет. Chrome эскертүүлөрүн өткөрүп жиберүүнү тандай аласыз.</translation>
+<translation id="7355498588363390639">Стандарттык коргоого караганда сайттардагы көбүрөөк маалыматтарды талдоо менен Google мурда билбеген кооптуу сайттар боюнча эскертет. Saulium эскертүүлөрүн өткөрүп жиберүүнү тандай аласыз.</translation>
 <translation id="5441466871879044658">Кайсы тилге</translation>
-<translation id="544285856361623600">Кыстармаларды жана башка маалыматтарды <ph name="DEVICE_TYPE" /> алуу үчүн ушул сайтка жана Chrome'го кириңиз</translation>
+<translation id="6767072958664310335">Кыстармаларды жана башка маалыматтарды <ph name="DEVICE_TYPE" /> алуу үчүн ушул сайтка жана Saulium'го кириңиз</translation>
 <translation id="5444999712122199445">Сайтка кайтуу</translation>
 <translation id="544776284582297024">Бир учурда бир нече өтмөктү ачып, бир нече баракка өтүү үчүн өтмөктөрдү ачуу баскычын басыңыз</translation>
 <translation id="5456381639095306749">Баракты жүктөп алуу</translation>
@@ -1148,7 +1148,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5471273988133666918"><ph name="TAB_TITLE" /> өтмөгүн жылдырууга болбойт</translation>
 <translation id="5478718673237429220">Интерфейс түзмөктөрүнө кирүү мүмкүнчүлүгү талап кылынат</translation>
 <translation id="548278423535722844">Карталар колдонмосунан ачыңыз</translation>
-<translation id="5489222148748465285">Chrome издей берсинби?</translation>
+<translation id="5219629603272169162">Saulium издей берсинби?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, Көп жолу тандалган сүрөттөгү сүрөт өтмөгү</translation>
 <translation id="5494920125229734069">Баарын тандоо</translation>
 <translation id="549660026907543296"><ph name="MEMBER_FULL_NAME" /> катары кошулуу</translation>
@@ -1157,7 +1157,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5532536403031755365">Интернеттеги коркунучтарга каршы кошумча коопсуздук катмарын кошуңуз</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Кыстарманы ачуу}other{Баарын ачуу (#)}}</translation>
 <translation id="5548606607480005320">Коопсуздукту текшерүү</translation>
-<translation id="5554520618550346933">Колдонулган сырсөз Интернетте жарыяланса, Chrome ал тууралуу эскертет. Мындай учурда сырсөздөрүңүз менен колдонуучу аттарыңыз шифрленет. Аларды эч ким, анын ичинде Google да окуй албайт.</translation>
+<translation id="1340977002088041519">Колдонулган сырсөз Интернетте жарыяланса, Saulium ал тууралуу эскертет. Мындай учурда сырсөздөрүңүз менен колдонуучу аттарыңыз шифрленет. Аларды эч ким, анын ичинде Google да окуй албайт.</translation>
 <translation id="5555525474779371165">Коопсуз серептөөнүн иштөө режимин тандаңыз</translation>
 <translation id="5556459405103347317">Кайра жүктөө</translation>
 <translation id="555671485580955310">Таржымалды жана өтмөктөрдү шайкештирүү</translation>
@@ -1171,7 +1171,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="558563010977877295">Белгилүү бир баракты же барактар топтомун ачуу</translation>
 <translation id="5596627076506792578">Дагы параметрлер</translation>
 <translation id="5599455543593328020">Жашыруун режим</translation>
-<translation id="5601180634394228718">Chrome'дун ишин жакшыртуу үчүн маалыматтарды колдоно турган кошумча параметрлерди <ph name="BEGIN_LINK" />Google кызматтары<ph name="END_LINK" /> бөлүмүнөн көрө аласыз.</translation>
+<translation id="8004163385613927412">Saulium'дун ишин жакшыртуу үчүн маалыматтарды колдоно турган кошумча параметрлерди <ph name="BEGIN_LINK" />Google кызматтары<ph name="END_LINK" /> бөлүмүнөн көрө аласыз.</translation>
 <translation id="5601924940067278327">Бардык түзмөктөрүңүздө өтмөктөрдү жана башка нерселерди алыңыз</translation>
 <translation id="5611398002774823980">Аккаунтта сактоо</translation>
 <translation id="5614625640221885312">Бардык түзмөктөрүңүздө кыстармаларды, сырсөздөрдү жана башка нерселерди алуу үчүн аккаунтуңузга кириңиз</translation>
@@ -1189,11 +1189,11 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5657871969392618475">Маалыматыңыз профилди кулпулоо функциясы менен корголгон</translation>
 <translation id="5659593005791499971">Электрондук почта</translation>
 <translation id="5665379678064389456"><ph name="APP_NAME" /> колдонмосунан иш-чара түзүңүз</translation>
-<translation id="5683547024293500885">Chrome жаңыртууларды текшере алган жок</translation>
+<translation id="7349259176397904050">Saulium жаңыртууларды текшере алган жок</translation>
 <translation id="5683916195767086779">Өтмөктөр тобу</translation>
 <translation id="5686790454216892815">Файлдын аталышы өтө узун</translation>
 <translation id="569536719314091526">"Дагы параметрлер" баскычын басып, бул баракты каалаган тилге котортуп алыңыз</translation>
-<translation id="5696597120588531049">Chrome сырсөздөрүңүздү коопсуз сактоого, кооптуу вебсайттардан жана башкалардан коргоого жардам берет</translation>
+<translation id="176371591093887223">Saulium сырсөздөрүңүздү коопсуз сактоого, кооптуу вебсайттардан жана башкалардан коргоого жардам берет</translation>
 <translation id="5698878456427040674">Тандалган акккаунт колдоого алынганын текшериңиз.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> сериялык портко туташканы жатат</translation>
 <translation id="5715150588940290235">Сакталган коопсуздук коддору өчүрүлсүнбү?</translation>
@@ -1203,7 +1203,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, кадалган жашыруун өтмөктө үн иштетилген</translation>
 <translation id="5744751019568455640">Веб беттерди төмөнкү тилдердин биринде окуп берүүнү тандай аласыз. Эгер бул үн жагып, ал колдонула берсин десеңиз, үндүн аталышын таптап коюңуз.</translation>
 <translation id="574845902699630049"><ph name="OWNER_FULL_NAME" /> катары бөлүшүү</translation>
-<translation id="5749068826913805084">Файлдарды жүктөп алуу үчүн Chrome сактагычка мүмкүнчүлүк алышы керек.</translation>
+<translation id="5516762972322060389">Файлдарды жүктөп алуу үчүн Saulium сактагычка мүмкүнчүлүк алышы керек.</translation>
 <translation id="5749237766298580851">Өчүк <ph name="SEPARATOR" /> Сунушталбайт</translation>
 <translation id="5752232708629533680">GIF сүрөтүн гана бөлүшүү</translation>
 <translation id="5753570386948603678">Таржымалдан өчүрүү</translation>
@@ -1220,14 +1220,14 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, көп жолу тандалган жана кадалган өтмөктө үн басылган</translation>
 <translation id="5814872768903482128">180° Стереоскопиялык</translation>
 <translation id="5823093032261493462"><ph name="DOWNLOAD_DOMAIN" /> сайтындагы "<ph name="FILE_NAME" />" файлын баары бир жүктөп аласызбы?</translation>
-<translation id="5825135637446025843">Chrome кайра ишке киргизилгенден кийин, жаңы камсыздоочуда сакталган маалыматтарды колдонуп, сырсөздөрдү, киргизүүчү ачкычтарды, даректерди, төлөм ыкмаларын жана башка маалыматтарды автоматтык түрдө толтурат.</translation>
-<translation id="5828921839638612740">Бул маалыматты Chrome'дун параметрлеринен өчүрө аласыз</translation>
+<translation id="2684861219082630720">Saulium кайра ишке киргизилгенден кийин, жаңы камсыздоочуда сакталган маалыматтарды колдонуп, сырсөздөрдү, киргизүүчү ачкычтарды, даректерди, төлөм ыкмаларын жана башка маалыматтарды автоматтык түрдө толтурат.</translation>
+<translation id="5974905441311757368">Бул маалыматты Saulium'дун параметрлеринен өчүрө аласыз</translation>
 <translation id="5829586821381540080"><ph name="FOLDER_NAME" /> тизмесине сакталды</translation>
 <translation id="583281660410589416">Белгисиз</translation>
 <translation id="5833984609253377421">Шилтемени бөлүшүү</translation>
-<translation id="5839058148541733625">Chrome Dino</translation>
+<translation id="2805507839079413779">Saulium Dino</translation>
 <translation id="5841444063256914865">"<ph name="FILE_NAME" />" файлын баары бир жүктөп аласызбы?</translation>
-<translation id="5847265694842662173">Chrome орунсуз жана пайдаланылбаган сайттардын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү</translation>
+<translation id="109990952539708498">Saulium орунсуз жана пайдаланылбаган сайттардын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү</translation>
 <translation id="5848257610304005265">PDF файлы <ph name="APP_NAME" /> колдонмосу менен ачылсынбы?</translation>
 <translation id="5849288995120328556">Бөлүшүүнү токтотосузбу?</translation>
 <translation id="5853623416121554550">тындырылды</translation>
@@ -1243,7 +1243,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5869522115854928033">Сакталган сырсөздөр</translation>
 <translation id="5870416898561279542">Окшош өтмөктөр жана топтор же <ph name="DAYS_INACTIVE" /> күндөн бери колдонулбагандар бул жерге жылдырылат<ph name="AUTODELETE_SECTION" />. Бул параметрди өзгөрткүңүз келсе, бул жерге өтүңүз:<ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Маалыматыңызды бардык түзмөктөрүңүздө көрүү жана кызматты жекелештирүү үчүн аккаунтуңузга кириңиз.</translation>
-<translation id="5885378508678660271">Билдирмелер <ph name="SEPARATOR" /> Бул сайт кооптуу болгондуктан, Chrome бул уруксаттарды өчүрдү</translation>
+<translation id="4860452818227679909">Билдирмелер <ph name="SEPARATOR" /> Бул сайт кооптуу болгондуктан, Saulium бул уруксаттарды өчүрдү</translation>
 <translation id="5895138241574237353">Өчүрүп күйгүзүү</translation>
 <translation id="5896944002928653773">Ишкана сигналдарынын эскертүүсү камтылган ылдыйкы экран жабылды</translation>
 <translation id="5899667542927581604">Бир да киргизүүчү ачкычтардын бети жабылган жок</translation>
@@ -1253,23 +1253,23 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="5942872142862698679">Издөө үчүн Google колдонулууда</translation>
 <translation id="5945035219773565305">Учурдагы сунуш:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Жарыяланган баракты көрүп турасыз</translation>
-<translation id="5956665950594638604">Chrome Жардам борборун жаңы өтмөктө ачуу</translation>
+<translation id="6363329343073423079">Saulium Жардам борборун жаңы өтмөктө ачуу</translation>
 <translation id="59577092665511740">Аккаунт тандаңыз.</translation>
 <translation id="5958275228015807058">Файлдар менен барактарды "Жүктөлүп алынгандар" папкасынан таап алыңыз</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome сиз көптөн бери кирбеген сайттын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}other{Chrome сиз көптөн бери кирбеген сайттардын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium сиз көптөн бери кирбеген сайттын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}other{Saulium сиз көптөн бери кирбеген сайттардын билдирмелерди жөнөтүү мүмкүнчүлүгүн бөгөттөдү}}</translation>
 <translation id="5964869237734432770">Сүрөттөмөлөрдү албоо</translation>
 <translation id="5972844218283131174">Баарын тандоодон чыгаруу</translation>
 <translation id="5975083100439434680">Кичирейтүү</translation>
 <translation id="5977976211062815271">Ушул түзмөктө</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{Окуу тизмеңиздеги 1 бет}other{Окуу тизмеңиздеги # бет}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Chrome бул уруксаттарды өчүрдү</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Saulium бул уруксаттарды өчүрдү</translation>
 <translation id="5995726099713306770">Барак кайрадан жүктөлүп алынсынбы?</translation>
 <translation id="6000066717592683814">Google калсын</translation>
 <translation id="6000860861660592745">Тандоо сакталды</translation>
 <translation id="6002122790816966947">Түзмөктөрүңүз</translation>
 <translation id="6011308810877101166">Издөө сунуштарын жакшыртуу</translation>
 <translation id="6013305291643746595">Эскилери боюнча иреттелүүдө</translation>
-<translation id="6022659036123304283">Chrome'ду каалагандай ыңгайлаштырып алыңыз</translation>
+<translation id="8623392974973589389">Saulium'ду каалагандай ыңгайлаштырып алыңыз</translation>
 <translation id="6023820583797130428">Артка кайтуу үчүн менюну ачыңыз</translation>
 <translation id="6026538407078977628">Толук экранга жайып көрсөтүү</translation>
 <translation id="6027619584715411062">Бардык түзмөктөрүңүздө кыстармаларды, сырсөздөрдү жана башка нерселерди алуу үчүн аккаунтуңузга кириңиз.</translation>
@@ -1292,7 +1292,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6095578583683628124">Эгер Google демейки издөө куралыңыз да болсо, сизге жакшыраак жана ылайыктуу сунуштар көрсөтүлөт</translation>
 <translation id="6104768972315313991">Түзүлгөн QR коду</translation>
 <translation id="610630277578876674">Билдирүүлөрдөгү шилтемелерди жана башкаларды ыкчам ачыңыз</translation>
-<translation id="6110067234345111822">Сиз жашаган аймактын мыйзамдарына ылайык Chrome'до издөө куралын тандап алышыңыз керек</translation>
+<translation id="5120953065330740049">Сиз жашаган аймактын мыйзамдарына ылайык Saulium'до издөө куралын тандап алышыңыз керек</translation>
 <translation id="6112702117600201073">Баракты жаңыртуу</translation>
 <translation id="612221930823678863">Сурамдын ордуна <ph name="QUERY" /> белгиси бар URL көрсөтүлүшү керек</translation>
 <translation id="6122831415929794347">Коопсуз серептөө өчүрүлсүнбү?</translation>
@@ -1301,7 +1301,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Толук маалымат<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547"><ph name="TITLE_OF_GROUP" /> өтмөктөр тобун ачуу, түсү <ph name="COLOR_NAME" />, <ph name="URL_LIST" /> сайттары менен.</translation>
 <translation id="6130303040046284160">Өтмөктү кичирейтүү</translation>
-<translation id="6132075343662013154">Chrome сырсөздү сактоону сунуштайт</translation>
+<translation id="1626843333316568416">Saulium сырсөздү сактоону сунуштайт</translation>
 <translation id="6134168885321518274">Издөө тилкесин ачуу</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> өтмөк}other{<ph name="TAB_COUNT_MANY" /> өтмөк}}</translation>
 <translation id="6137022273846704445"><ph name="APP_NAME" /> колдонмосунун тили</translation>
@@ -1311,10 +1311,10 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6142183503755612900">Демейки издөө каражатын параметрлерден каалаган убакта өзгөртө аласыз</translation>
 <translation id="6146563240635539929">Видеолор</translation>
 <translation id="6150320133806434356">Кыстарма сакталды</translation>
-<translation id="6150706324143004339">Google аккаунтуңузга Chrome маалыматын сактоо жана колдонуу үчүн Chrome'ду жаңыртыңыз</translation>
+<translation id="4855788823772468170">Google аккаунтуңузга Saulium маалыматын сактоо жана колдонуу үчүн Saulium'ду жаңыртыңыз</translation>
 <translation id="6154478581116148741">Параметрлерге өтүп, экрандын кулпусун коюңуз да, ушул түзмөктөгү сырсөздөрүңүздү экспорттоңуз</translation>
 <translation id="6156323911414505561">Кыстармалар тилкеси көрүнсүн</translation>
-<translation id="6162892189396105610">Chrome сизди баш багат деп болжолдогон барактарды алдын ала жүктөйт.</translation>
+<translation id="2516156040517901929">Saulium сизди баш багат деп болжолдогон барактарды алдын ала жүктөйт.</translation>
 <translation id="6165508094623778733">Кошумча маалымат</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, үнү басылган жашыруун өтмөк</translation>
 <translation id="6186394685773237175">Билинип калган сырсөздөр аныкталган жок</translation>
@@ -1322,7 +1322,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6193448654517602979">Өтмөктөрдү тандоо</translation>
 <translation id="6196315980958524839">Сырсөздөр ушул түзмөктө Google Сырсөздөрдү башкаргычка сакталат</translation>
 <translation id="6200780647297916498">Өтмөктүн абалы</translation>
-<translation id="6204781143409202534">Chrome <ph name="DOMAIN" /> доменинен шектүү билдирмени аныктады.</translation>
+<translation id="5972772525836896890">Saulium <ph name="DOMAIN" /> доменинен шектүү билдирмени аныктады.</translation>
 <translation id="6211386937064921208">Барак алдын ала көрсөтүлүүдө</translation>
 <translation id="6212567362666004597">Өтмөктү топко кошуу</translation>
 <translation id="6225572914528673855">Дарек тилкеси</translation>
@@ -1336,14 +1336,14 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6248988683584659830">Издөө жөндөөлөрү</translation>
 <translation id="6250046936554288508">ЖИ режиминин ыкчам баскычы</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, Көп жолу тандалган кадалган жашыруун өтмөк</translation>
-<translation id="6251449557817521191">Chrome'до көрүлгөн вебсайттарды бул жерден көрүңүз</translation>
+<translation id="8561764020486381260">Saulium'до көрүлгөн вебсайттарды бул жерден көрүңүз</translation>
 <translation id="6254139308321626268">PDF файлын көрүп жатасыз</translation>
-<translation id="6255809143828972562">Chrome'дун куралдары менен коопсуз серептеп, баарын көзөмөлдөй аласыз</translation>
+<translation id="3537905220858273287">Saulium'дун куралдары менен коопсуз серептеп, баарын көзөмөлдөй аласыз</translation>
 <translation id="6259107733340311168">Ишкана сигналдарынын эскертүүсү камтылган ылдыйкы экран толук экранда ачылды</translation>
 <translation id="6260260490042862943">Сайтты башкаруу элементтери</translation>
 <translation id="6264376385120300461">Баары бир жүктөп алуу</translation>
 <translation id="6264485186158353794">Коопсуздукка кайтуу</translation>
-<translation id="6267106249090587268">Билдирмелер <ph name="SEPARATOR" /> Спам же жалган материалдан улам Chrome бул уруксаттарды өчүрдү</translation>
+<translation id="930818947792799180">Билдирмелер <ph name="SEPARATOR" /> Спам же жалган материалдан улам Saulium бул уруксаттарды өчүрдү</translation>
 <translation id="6276708887952587684">Барактын булагын көрсөтүү</translation>
 <translation id="62768169905160414">Видео алкакты көчүрүү</translation>
 <translation id="6277522088822131679">Баракты басып чыгарууда көйгөй келип чыкты. Дагы аракет кылып көрүңүз.</translation>
@@ -1358,8 +1358,8 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6312687380483398334">Веб колдонмолор (добушсуз)</translation>
 <translation id="6315386555979018699">Өчүрүү жана улантуу</translation>
 <translation id="6316139424528454185">Android колдоого алынбайт</translation>
-<translation id="631839948975905034">Chrome жабылганда, жашыруун терезелерди кулпулоо</translation>
-<translation id="6321592572353357376">"<ph name="EXTENSION_NAME" />" кеңейтүүсүн колдонуу үчүн Chrome'го киришиңиз керек</translation>
+<translation id="973708912797555210">Saulium жабылганда, жашыруун терезелерди кулпулоо</translation>
+<translation id="1179270135493444370">"<ph name="EXTENSION_NAME" />" кеңейтүүсүн колдонуу үчүн Saulium'го киришиңиз керек</translation>
 <translation id="6324916366299863871">Кыска жолду түзөтүү</translation>
 <translation id="632496644859442877">Видео форматты тандоо</translation>
 <translation id="6324977638108296054">Бөлүнүп көрсөтүлгөн нерсеге шилтеме түзүлгөн жок</translation>
@@ -1378,14 +1378,14 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6350745006329795504">Түзмөктөрүңүздү тескеңиз</translation>
 <translation id="6356893102071098867">Туура аккаунтту тандаганыңызды текшериңиз</translation>
 <translation id="6364438453358674297">Сунушту таржымалдан өчүрөсүзбү?</translation>
-<translation id="6380100320871303656">Көбүнчө Chrome сизди баш багат деп болжолдогон барактарды алдын ала жүктөйт. Бул параметр менен көбүрөөк маалымат колдонулушу мүмкүн.</translation>
+<translation id="7452374221124093694">Көбүнчө Saulium сизди баш багат деп болжолдогон барактарды алдын ала жүктөйт. Бул параметр менен көбүрөөк маалымат колдонулушу мүмкүн.</translation>
 <translation id="6382848304055775421">Экспорттолууда</translation>
 <translation id="6388152137132427505">Ар дайым акылмандык менен бөлүшүңүз. Шилтемелердин мөөнөтү 48 сааттан кийин аяктайт.</translation>
 <translation id="6389513857577090038">"<ph name="EXTENSION_NAME" />" кеңейтүүсүнө уруксат берилсинби?</translation>
 <translation id="6394791151443660613">Издөө: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Кайрадан онлайн</translation>
 <translation id="6399363707848566877">Эми бул жерден топторго өтмөктөрдү оңой кошо аласыз</translation>
-<translation id="6401458660421980302">Бул өтмөктү башка түзмөккө жөнөтүү үчүн ошол түзмөктөн Chrome'го кириңиз</translation>
+<translation id="1539497514056598544">Бул өтмөктү башка түзмөккө жөнөтүү үчүн ошол түзмөктөн Saulium'го кириңиз</translation>
 <translation id="6404511346730675251">Кыстарманы түзөтүү</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, кадалган жана тандалган жашыруун өтмөктө контент бөлүшүлүүдө</translation>
 <translation id="6410883413783534063">Бир учурда бир нече барактарга баш багуу үчүн өтмөктөрдү ачыңыз</translation>
@@ -1405,25 +1405,25 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6452534462676960500">Жаңы аракет</translation>
 <translation id="6459045781120991510">Сурамжылоолор</translation>
 <translation id="6461962085415701688">Файл ачылбай жатат</translation>
-<translation id="6464977750820128603">Chrome'до кирген сайттарды көрүп, аларга таймерлерди кошо аласыз.\n\nGoogle таймерлер коюлган сайттар жана ал сайттарда канча убакыт өткөргөнүңүз тууралуу маалыматты алып турат. Бул маалымат Санариптик бакубаттык кызматын жакшыртуу үчүн колдонулат.</translation>
+<translation id="5729801417725557902">Saulium'до кирген сайттарды көрүп, аларга таймерлерди кошо аласыз.\n\nGoogle таймерлер коюлган сайттар жана ал сайттарда канча убакыт өткөргөнүңүз тууралуу маалыматты алып турат. Бул маалымат Санариптик бакубаттык кызматын жакшыртуу үчүн колдонулат.</translation>
 <translation id="6468703991511753953">Дарек тилкеси учурда ылдый жакта</translation>
 <translation id="6469702164109431067">Сырсөздөр жана киргизүүчү ачкычтар</translation>
-<translation id="6470181189905173055"><ph name="APP_LABEL" /> колдонмосун пайдаланып жатканда Chrome'до ачкан барактарыңыз бул жерде көрүнөт.</translation>
+<translation id="6700629635567115783"><ph name="APP_LABEL" /> колдонмосун пайдаланып жатканда Saulium'до ачкан барактарыңыз бул жерде көрүнөт.</translation>
 <translation id="6473086018775716761">Бөлүшүү параметрлеринин тизмеси экрандын жарымына чейин ачылды.</translation>
 <translation id="6475951671322991020">Видеону жүктөп алуу</translation>
 <translation id="6477928892249167417">Бул сайттар сиз үчүн маанилүү окшойт:</translation>
 <translation id="6479881432656947268">Chrome Web Store'го баш багуу</translation>
-<translation id="6481963882741794338">Chrome жана башка Google кызматтарын жекелештирүү жана башка максаттар үчүн байланыштырыңыз</translation>
+<translation id="8287143477075060643">Saulium жана башка Google кызматтарын жекелештирүү жана башка максаттар үчүн байланыштырыңыз</translation>
 <translation id="6482749332252372425"><ph name="FILE_NAME" /> кампада орун жоктугуна байланыштуу жүктөлбөй калды.</translation>
 <translation id="6486420406192123355">Бул PDF файлы корголбогон байланышты колдонгон сайттан алынды</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Файл жүктөлүп алынды}other{# файл жүктөлүп алынды}}</translation>
-<translation id="6508722015517270189">Chrome’ду өчүрүп-күйгүзүңүз</translation>
+<translation id="3065567946094514937">Saulium’ду өчүрүп-күйгүзүңүз</translation>
 <translation id="6513924416597632811"><ph name="SEARCH_QUERY" /> боюнча табылган нерселердин бетине шилтемени көчүрүңүз. Булагы: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Текшерүү</translation>
 <translation id="6521218807522232085">Оңой кирүү үчүн сырсөздөрдү түзүп, сактап жана тескеңиз</translation>
 <translation id="6527303717912515753">Бөлүшүү</translation>
-<translation id="652948702951888897">Chrome таржымалы</translation>
-<translation id="6532866250404780454">Chrome'до кирген сайттарыңыз көрүнбөйт. Бардык сайттардагы таймерлер өчүрүлөт.</translation>
+<translation id="3789228796548743042">Saulium таржымалы</translation>
+<translation id="7971690860429184092">Saulium'до кирген сайттарыңыз көрүнбөйт. Бардык сайттардагы таймерлер өчүрүлөт.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{1 саат мурда текшерилди}other{# саат мурда текшерилди}}</translation>
 <translation id="6545017243486555795">Бардык нерселерди өчүрүү</translation>
 <translation id="6546511553472444032">Файл кооптуу болушу мүмкүн</translation>
@@ -1437,7 +1437,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6565959834589222080">Wi-Fi жеткиликтүү болгондо колдонулат</translation>
 <translation id="657177046675873214">Бардык түзмөктөрүңүздө кыстармаларыңызды алуу үчүн параметрлерден "Кыстармаларды" күйгүзүңүз</translation>
 <translation id="6573096386450695060">Дайым уруксат берүү</translation>
-<translation id="657480975869429144">Chrome'дун жаңы версиясы жеткиликтүү</translation>
+<translation id="5051452938162587437">Saulium'дун жаңы версиясы жеткиликтүү</translation>
 <translation id="658099107946526506">Жекече серептөөнү PIN код менен коргоп, башкалардын киришине жол бербеңиз</translation>
 <translation id="65829135876155327">Убакыт аралыгы</translation>
 <translation id="6583199322650523874">Учурдагы баракчаны кыстарып коюу</translation>
@@ -1448,11 +1448,11 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6595046016124923392">Сүрөттөмөлөрдү жакшыртуу үчүн сүрөттөр Google'га жөнөтүлөт.</translation>
 <translation id="6602173570135186741">Автотолтуруу жана сырсөздөр</translation>
 <translation id="661266467055912436">Сиз жана башкалар үчүн Интернеттеги коопсуздукту арттырат.</translation>
-<translation id="6621391692573306628">Бул өтмөктү башка түзмөккө жөнөтүү үчүн эки түзмөктөн тең Chrome'го кириңиз</translation>
+<translation id="2903869412494976420">Бул өтмөктү башка түзмөккө жөнөтүү үчүн эки түзмөктөн тең Saulium'го кириңиз</translation>
 <translation id="6627583120233659107">Куржунду түзөтүү</translation>
 <translation id="6633067410344541938">Жашыруун режимдин кулпусун ачуу</translation>
 <translation id="6636623428211296678">Төмөндө көбүрөөк параметрлерди изилдеңиз же азыр бүтүрүңүз</translation>
-<translation id="6637100877383020115">Колдонмону жакшыртууга жардам берүү үчүн Chrome колдонулушу жана ката тууралуу маалыматты Google'га жөнөтөт. <ph name="BEGIN_UMA_LINK" />Башкаруу<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Колдонмону жакшыртууга жардам берүү үчүн Saulium колдонулушу жана ката тууралуу маалыматты Google'га жөнөтөт. <ph name="BEGIN_UMA_LINK" />Башкаруу<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Керектүү нерселериңиз төмөнкү куралдар тилкесинде. Каалаган убакта <ph name="BEGIN_LINK" />параметрлерден<ph name="END_LINK" /> кайра которула аласыз.</translation>
 <translation id="6642299196749785472">Өтмөктөрдү тиркөө</translation>
 <translation id="6647441008198474441">Кийин кайсы сайттарга кирериңизди болжолдоо үчүн сиз баш баккан URL даректери Google'га жөнөтүлүп турат</translation>
@@ -1464,9 +1464,9 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6671495933530132209">Сүрөттү көчүрүү</translation>
 <translation id="6672697278890207089">Сыр сүйлөмүңүздү жазыңыз</translation>
 <translation id="6675622031235530028">Чыгуу үчүн Ctrl+Q баскычтарын басып туруңуз</translation>
-<translation id="6676927815633975364">Бул сайтка жана Chrome'го кириңиз</translation>
+<translation id="7908820377662223933">Бул сайтка жана Saulium'го кириңиз</translation>
 <translation id="6684262542644248484">Вебсайтка өтүңүз</translation>
-<translation id="6684809838922667136">Chrome'ду жакшыртууга жардам бериңиз</translation>
+<translation id="5335611154589089880">Saulium'ду жакшыртууга жардам бериңиз</translation>
 <translation id="6689436252814043643">Окуу режими жеткиликсиз</translation>
 <translation id="669971068476817798">"Сактоо" баскычын таптап коюңуз.</translation>
 <translation id="6700279777779583398">Тандоолор сакталды</translation>
@@ -1487,18 +1487,18 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Жаңы аракеттер менен жалпы <ph name="GROUP_TITLE" /> өтмөктөр тобу</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> жашыруун жана дагы <ph name="TAB_COUNT_ONE" /> өтмөк жабылат}other{<ph name="INCOGNITO_TAB_COUNT" /> жашыруун жана дагы <ph name="TAB_COUNT_MANY" /> өтмөк жабылат}}</translation>
-<translation id="6785476624617658922">Chrome менен ChromeOS'тун Кошумча Тейлөө шарттары</translation>
+<translation id="6207508155586751571">Saulium менен ChromeOS'тун Кошумча Тейлөө шарттары</translation>
 <translation id="6786747875388722282">Кеңейтүүлөр</translation>
 <translation id="6787600234697426339">Терезелердин <ph name="MAX_INSTANCE_COUNT" /> деп коюлган чегине жеттиңиз</translation>
 <translation id="6795633245022906657">Жаңы өтмөктү ыкчам ачыңыз. Бул ыкчам баскычты түзөтүү үчүн параметрлерге өтүңүз.</translation>
-<translation id="679588508577699489">Chrome'ду демейки серепчи кылыңыз</translation>
+<translation id="5834601064362953941">Saulium'ду демейки серепчи кылыңыз</translation>
 <translation id="679845623837196966">Окуу тизмесин көрсөтүү</translation>
 <translation id="679956319013005046">Тандаган кызматыңызды автотолтурууга коюу үчүн адегенде аны <ph name="BEGIN_LINK" />Android Параметрлеринде<ph name="END_LINK" /> кошуңуз.</translation>
 <translation id="6802555630140434547">Терезе жабылат</translation>
 <translation id="6809470175540814047">Жашыруун терезеде ачуу</translation>
 <translation id="6811034713472274749">Барак карап чыгууга даяр</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Сүрөттөр, тизмеде 1 сүрөт}other{Сүрөттөр, тизмеде # сүрөт}}</translation>
-<translation id="6813446258015311409">Chrome'го кириңиз. Ачылды.</translation>
+<translation id="8620561016368075116">Saulium'го кириңиз. Ачылды.</translation>
 <translation id="6815692190508268848">Сырткы көрүнүш параметрлери колдонулду</translation>
 <translation id="6817747507826986771">Бул баракты ыкчам бөлүшүү. Бул ыкчам баскычты түзөтүү үчүн коё бербей басып туруңуз.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6828070228333235514">Баасына көз салууну токтотуу</translation>
 <translation id="6830728435402077660">Коопсуз эмес</translation>
 <translation id="6831043979455480757">Которуу</translation>
-<translation id="6835182496791325827">Сиз жокто Chrome мыкты нерселерди тапканда билдирме алыңыз.</translation>
+<translation id="5289452510537987381">Сиз жокто Saulium мыкты нерселерди тапканда билдирме алыңыз.</translation>
 <translation id="6846298663435243399">Жүктөлүүдө…</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> өтмөк жабылды</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 нерсе табылды}other{# нерсе табылды}}</translation>
@@ -1528,9 +1528,9 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 нерсе ушул түзмөккө гана сакталды. Аны башка түзмөктөрдө колдонуу үчүн Google аккаунтуңузда сактаңыз.}other{# нерсе ушул түзмөккө гана сакталды. Аларды башка түзмөктөрдө колдонуу үчүн Google аккаунтуңузда сактаңыз.}}</translation>
 <translation id="688398477366397178">Вебсайттар сиз тандаган тилдерди көрө алса, ошол тилдердеги мазмунду көрсөтөт.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 сырсөз}other{# сырсөз}}</translation>
-<translation id="6892009074348518725">Бул кеңейтүүнү колдонуу үчүн Chrome'го кириңиз. Ошондой эле Google аккаунтуңуздагы сырсөздөрүңүздү жана башкаларды колдонуп, сактай аласыз.</translation>
+<translation id="3693294161386575803">Бул кеңейтүүнү колдонуу үчүн Saulium'го кириңиз. Ошондой эле Google аккаунтуңуздагы сырсөздөрүңүздү жана башкаларды колдонуп, сактай аласыз.</translation>
 <translation id="6896758677409633944">Көчүрүү</translation>
-<translation id="6898797562238201317">Google аккаунтуңуздагы бардык Chrome маалыматын шифрлөө үчүн өзүңүздүн сыр сүйлөмүңүздү колдонуңуз</translation>
+<translation id="8212614202521783686">Google аккаунтуңуздагы бардык Saulium маалыматын шифрлөө үчүн өзүңүздүн сыр сүйлөмүңүздү колдонуңуз</translation>
 <translation id="6900532703269623216">Жакшыртылган коргоо</translation>
 <translation id="6900654715912436255">Ушул издөө куралын чын эле өчүрөсүзбү?</translation>
 <translation id="6906448540340261898">Google аккаунтуңуздагы сырсөздөрдү каалаган убакта колдоно аларыңызды текшериңиз</translation>
@@ -1540,7 +1540,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="6916590542764765824">Кеңейтүүлөрдү башкаруу</translation>
 <translation id="6918398787259831832">Эгер бул маселе кайталана берсе, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> камсыздоочусунан <ph name="BEGIN_LINK" />көбүрөөк маалымат алыңыз<ph name="END_LINK" />.</translation>
 <translation id="6920262510368602827">Бул барактын QR кодду түзүү</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Chrome бул уруксаттарды өчүрдү</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Saulium бул уруксаттарды өчүрдү</translation>
 <translation id="6923291640965724312">Сүңгүтүүчү формат</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 өтмөк}other{<ph name="NUMBER_OF_TABS" /> өтмөк}}</translation>
 <translation id="6933180670536678127">Кадалган <ph name="TAB_TITLE" /> өтмөгү тандалып, анда үн иштетилген</translation>
@@ -1570,27 +1570,27 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7017219178341817193">Жаңы бет кошуу</translation>
 <translation id="7022756207310403729">Серепчиден ачуу</translation>
 <translation id="7029809446516969842">Сырсөздөр</translation>
-<translation id="7037994709569287156">Chrome'ду демейки серепчи кылуу</translation>
+<translation id="3422288566843222052">Saulium'ду демейки серепчи кылуу</translation>
 <translation id="7053256416619638731">Бул түзмөктөгү сырсөздөрдү бекемдеңиз</translation>
 <translation id="7053983685419859001">Бөгөттөө</translation>
 <translation id="7054588988317389591">Сүрөттүн сүрөттөмөлөрүн аласызбы?</translation>
-<translation id="7057969023583258980">Chrome´до көрүлгөн вебсайттардын толук тизмесин ачуу</translation>
+<translation id="3541420785289580864">Saulium´до көрүлгөн вебсайттардын толук тизмесин ачуу</translation>
 <translation id="7063106218165698546">Өтмөктөр тобун тууралап, "Бүттү" баскычын басыңыз</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, Көп жолу тандалган кадалган жашыруун өтмөктө сүрөттөгү сүрөт режими иштетилди</translation>
 <translation id="7076293881109082629">Кирүү</translation>
 <translation id="7077143737582773186">SD-карта</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, тандалган жана кадалган өтмөктө үн басылган</translation>
 <translation id="7084115944294706056">Дарек тилкесинин ордун тандаңыз</translation>
-<translation id="7085332316435785646">Chrome таржымалын Google кызматтарын жекелештирүү үчүн колдонуп же колдонбоону тандаңыз</translation>
+<translation id="2178734961207484838">Saulium таржымалын Google кызматтарын жекелештирүү үчүн колдонуп же колдонбоону тандаңыз</translation>
 <translation id="7087066066828635014">Кеңештер боюнча билдирмелер күйгүзүлдү</translation>
-<translation id="7088681679121566888">Chrome жаңырды</translation>
+<translation id="6767493372692772416">Saulium жаңырды</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, көп жолу тандалган жашыруун өтмөктө үн басылган</translation>
 <translation id="7106762743910369165">Серепчиңиз уюмуңуз тарабынан башкарылат</translation>
 <translation id="7111822978084196600">Терезенин аталышын коюңуз</translation>
 <translation id="7115358764509798967">Тутумдун демейки параметрлери</translation>
 <translation id="7117485132243600300">Катталган контентти жана сунушталган темалар менен издөөнү тескөө</translation>
 <translation id="7119984597597798764">Жабуу: <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Chrome'го кирүү</translation>
+<translation id="6306557362087889717">Saulium'го кирүү</translation>
 <translation id="7130633106249192408">Бул түзмөктөн серептөө дайындарын өчүрүү</translation>
 <translation id="7134511521562699550">Дарек тилкесинде</translation>
 <translation id="7136694880210472378">Демейки кылуу</translation>
@@ -1601,11 +1601,11 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7146622961999026732">Бул сайттар менен колдонмолор сиз үчүн маанилүү окшойт:</translation>
 <translation id="7148400116894863598"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> камсыздоочусунан <ph name="BEGIN_LINK" />көбүрөөк маалымат алыңыз<ph name="END_LINK" />.</translation>
 <translation id="7149893636342594995">Акыркы 24 саат</translation>
-<translation id="71503698506017927">Сыр сүйлөм менен шифрлөө Google Pay'деги төлөм ыкмалары менен даректерге карата колдонулбайт.
+<translation id="2999636481439581834">Сыр сүйлөм менен шифрлөө Google Pay'деги төлөм ыкмалары менен даректерге карата колдонулбайт.
 
-Бул параметрди өзгөртүү үчүн <ph name="BEGIN_LINK" />аккаунтуңуздагы Chrome маалыматын өчүрүңүз<ph name="END_LINK" />.</translation>
+Бул параметрди өзгөртүү үчүн <ph name="BEGIN_LINK" />аккаунтуңуздагы Saulium маалыматын өчүрүңүз<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Сүрөттү төмөнкүдөй сактоо…</translation>
-<translation id="7165972437814027679">Chrome эмне үчүн айрым файлдарды бөгөттөгөнүн билип алыңыз</translation>
+<translation id="8845641033098544358">Saulium эмне үчүн айрым файлдарды бөгөттөгөнүн билип алыңыз</translation>
 <translation id="7168323970702333693"><ph name="USER_NAME" /> катары кирдиңиз. Параметрлерди ачат.</translation>
 <translation id="7170930892977483182">Түзмөгүңүздө жана Google Капчыкта сакталган бардык коргоочу коддор өчүрүлөт</translation>
 <translation id="7173114856073700355">Параметрлерди ачуу</translation>
@@ -1628,7 +1628,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7198747540865146057">Демейки издөө куралын тандаңыз</translation>
 <translation id="7203150201908454328">Жайылып көрсөтүлгөн</translation>
 <translation id="7207760545532569765"><ph name="TAB_COUNT" /> өтмөктү фондогу жаңы өтмөктөр катары калыбына келтирүү.</translation>
-<translation id="7217781228893594884">Chrome'дон чыкканыңызда жашыруун өтмөктөр кулпуланат</translation>
+<translation id="3945471310497469895">Saulium'дон чыкканыңызда жашыруун өтмөктөр кулпуланат</translation>
 <translation id="7221869452894271364">Бул бетти кайра жүктөө</translation>
 <translation id="722681077040152344"><ph name="COUNT" /> сайтка катталуу токтотулду</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 жүктөп алуу күтүлүүдө}other{# жүктөп алуу күтүлүүдө}}</translation>
@@ -1644,7 +1644,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7274013316676448362">Бөгөттөлгөн сайт</translation>
 <translation id="7276868533747677875">Эгер мурда сырсөздөрдү экспорттогон болсоңуз, түзмөгүңүздөн CSV файлын таап, аны керектүү сырсөздөрдү башкаргычка өткөрүп алыңыз.</translation>
 <translation id="728377807486816582">Дарек тилкесин басыңыз</translation>
-<translation id="7289049772085228972">Chrome'дун эң күчтүү коопсуздук тутумуна ээсиз</translation>
+<translation id="9190139060483591750">Saulium'дун эң күчтүү коопсуздук тутумуна ээсиз</translation>
 <translation id="7289303553784750393">Эгер онлайн режиминде болсоңуз, бирок бул маселе кайталана берсе, <ph name="SITE_ETLD_PLUS_ONE" /> аркылуу башка жолдор менен улантып көрүңүз.</translation>
 <translation id="7290209999329137901">Аталышын өзгөртүү мүмкүн эмес</translation>
 <translation id="7291910923717764901">Сүрөттүн бул баракка кошулган сүрөттөмөлөрү</translation>
@@ -1652,12 +1652,12 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, тандалган жана кадалган өтмөктө контент бөлүшүлүүдө</translation>
 <translation id="7311244614769792472">Эч нерсе табылган жок</translation>
 <translation id="7314734791127433392">Сырсөздөрдү текшерүү мүмкүн болбой жатат</translation>
-<translation id="7324177883197548771">Chrome'дун көрүнүшү жаңыртылып, ыңгайлуу болуп калды. Каалаган убакта <ph name="BEGIN_LINK" />параметрлерден<ph name="END_LINK" /> кайра которула аласыз.</translation>
+<translation id="4153380853901112887">Saulium'дун көрүнүшү жаңыртылып, ыңгайлуу болуп калды. Каалаган убакта <ph name="BEGIN_LINK" />параметрлерден<ph name="END_LINK" /> кайра которула аласыз.</translation>
 <translation id="7324354302972299151">"Do Not Track" сурамын жөнөтүңүз</translation>
 <translation id="7333041109965360609">Билдирмелерге жазылуу токтотулду</translation>
 <translation id="7335766481146072567">"Улантуу" баскычын басыңыз</translation>
 <translation id="7339898014177206373">Жаңы терезе</translation>
-<translation id="7349983576451251297">Жеке өтмөктөрдүн ордуна веб беттер Chrome'до ачылсын</translation>
+<translation id="6241040324235100249">Жеке өтмөктөрдүн ордуна веб беттер Saulium'до ачылсын</translation>
 <translation id="7352339641508007922">Узун скриншот тартып алуу үчүн сүйрөңүз</translation>
 <translation id="7352651011704765696">Бир жерден ката кетти</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Тандалган 1 нерсени бөлүшүү}other{Тандалган # нерсени бөлүшүү}}</translation>
@@ -1674,12 +1674,12 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7387951778417998929">Демейкиден башка издөө куралын колдонуу үчүн дарек тилкесине анын ыкчам баскычын, андан соң артыкчылыктуу ыкчам баскычты териңиз. Мындан тышкары, бул жерден демейки издөө куралын өзгөртө аласыз.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Башка, тизмеде 1 файл}other{Башка, тизмеде # файл}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Chrome'ду алгачкы иштетүү тажрыйбасы</translation>
+<translation id="7758557256323868294">Saulium'ду алгачкы иштетүү тажрыйбасы</translation>
 <translation id="7411224099004328643">Google аккаунтун колдонуучу</translation>
 <translation id="7419565702166471774">Ар дайым коопсуз туташуулар колдонулсун</translation>
 <translation id="7421293530411019405">Өтмөктөр тобунан чыгасызбы?</translation>
 <translation id="7435356471928173109">Администраторуңуз өчүрүп койду</translation>
-<translation id="7437998757836447326">Chrome'дон чыгуу</translation>
+<translation id="8658936134946685323">Saulium'дон чыгуу</translation>
 <translation id="7439467816829380878">Өтмөктү топко жылдыруу</translation>
 <translation id="7439749340204407129">Кыстарма башкаргычын ачуу</translation>
 <translation id="7453810262525006706">Капталдагы тилкеге жыйыштыруу</translation>
@@ -1714,7 +1714,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> жабылды жана сакталды</translation>
 <translation id="7545347190366646170">Кирүү мүмкүнчүлүгү бар адамдар</translation>
 <translation id="7553482318994371148">Жабылган өтмөктөрдү кайра ачуу</translation>
-<translation id="7554643625247105821">Chrome версиясын текшерүү мүмкүн болбой жатат</translation>
+<translation id="8073926857792047460">Saulium версиясын текшерүү мүмкүн болбой жатат</translation>
 <translation id="7557508262441527045">Аккаунтуңуздан чыктыңыз</translation>
 <translation id="7573665567024262965">Демейки колдонмолоруңузду тандаңыз</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> файл жүктөлүп алынды}other{<ph name="FILES_DOWNLOADED_MANY" /> файл жүктөлүп алынды}}</translation>
@@ -1727,16 +1727,16 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> стандарттуу өтмөк}other{<ph name="TABS_COUNT_MANY" /> стандарттуу өтмөк}}</translation>
 <translation id="7603168929588204083">Күн туура эмес көрсөтүлдү</translation>
 <translation id="7605594153474022051">Шайкештирүү иштебей жатат</translation>
-<translation id="7608245556672190037">Chrome'догу Издөө функциясын күйгүзүүчү ылдыйкы экран толугу менен ачылды</translation>
+<translation id="5656674205842708768">Saulium'догу Издөө функциясын күйгүзүүчү ылдыйкы экран толугу менен ачылды</translation>
 <translation id="7612619742409846846">Google'га төмөнкү аркылуу кирип турасыз</translation>
 <translation id="7612989789287281429">Кирип жатасыз…</translation>
-<translation id="7617512710641355143">Chrome башкарылат</translation>
+<translation id="1375179013997577377">Saulium башкарылат</translation>
 <translation id="7619072057915878432"><ph name="FILE_NAME" /> тармак жөндөмсүздүгүнө байланыштуу жүктөлбөй калды.</translation>
-<translation id="7626032353295482388">Chrome'го кош келиңиз</translation>
+<translation id="4091243535051950917">Saulium'го кош келиңиз</translation>
 <translation id="7628417132421583481">Сырсөздөрдү башкаргычка өтүү</translation>
 <translation id="7630202231528827509">Провайдердин URL дареги</translation>
 <translation id="7638584964844754484">Туура эмес купуя сөз айкашы</translation>
-<translation id="764047009170754705">Chrome Finds'ка кошулуу экраны жабылды</translation>
+<translation id="2765528647897195715">Saulium Finds'ка кошулуу экраны жабылды</translation>
 <translation id="7645712301713737707">Өтмөктөрдүн жайгашуусун серепчинин жогору жагында же капталында көрсөтүлө тургандай кылып ыңгайлаштырыңыз.</translation>
 <translation id="7646499124171960488">Корголбогон жалпыга ачык сайттар жөнүндө эскертет</translation>
 <translation id="7655240423373329753">акыркы 7 күндө</translation>
@@ -1746,11 +1746,11 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7663320421139257046">Улантуу үчүн <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> <ph name="FIELDS_STRING" /> ушул сайт менен бөлүшөт. Бул сайттын <ph name="BEGIN_LINK1" />купуялык эрежелерин<ph name="END_LINK1" /> караңыз.</translation>
 <translation id="766587987807204883">Оффлайн режиминде да окула турган макалалар ушул жерде көрүнөт</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> жабылды</translation>
-<translation id="767157537088426800">Сырсөздөрдү жана башкаларды бардык түзмөктөрүңүздө колдонуу үчүн ушул сайтка жана Chrome'го кириңиз</translation>
+<translation id="5334435971075568785">Сырсөздөрдү жана башкаларды бардык түзмөктөрүңүздө колдонуу үчүн ушул сайтка жана Saulium'го кириңиз</translation>
 <translation id="7682724950699840886">Төмөнкү кеңештерди аткарып көрүңүз: түзмөгүңүздө бош орун бар экенин текшерип, кайра экспорттоп көрүңүз.</translation>
-<translation id="7690596512217303514">Түзмөгүңүздө Chrome ачылбай койду. Көйгөйдү оңдоо үчүн колдонмолор дүкөнүңүздөн Chrome'дун акыркы версиясын жүктөп алыңыз.</translation>
+<translation id="8343557775455825340">Түзмөгүңүздө Saulium ачылбай койду. Көйгөйдү оңдоо үчүн колдонмолор дүкөнүңүздөн Saulium'дун акыркы версиясын жүктөп алыңыз.</translation>
 <translation id="7692761875510935111">Серепчиде тез ачыңыз. Бул ыкчам баскычты түзөтүү үчүн коё бербей басып туруңуз.</translation>
-<translation id="7695270712963178084">Chrome Finds</translation>
+<translation id="3341370423124941271">Saulium Finds</translation>
 <translation id="7695610746377249436">Сайттар, анын ичинде Google бул сурамга каалагандай жооп беришет</translation>
 <translation id="7697383401610880082">Сүйрөө маркери</translation>
 <translation id="7698359219371678927"><ph name="APP_NAME" /> колдонмосунан электрондук почта түзүңүз</translation>
@@ -1758,7 +1758,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. <ph name="SUBSCRIPTION_NAME" /> жазылуусу.</translation>
 <translation id="7707922173985738739">Мобилдик Интернетти колдонуу</translation>
 <translation id="7708994397325774423">Бардык сырсөздөрдү алыңыз</translation>
-<translation id="7714077993070342304">Google Chrome менюсун ачуу</translation>
+<translation id="6086740592478208930">Saulium менюсун ачуу</translation>
 <translation id="7733878270780732638">Түзмөктө орун жетишсиз.</translation>
 <translation id="7740287852186792672">Издөө натыйжалары</translation>
 <translation id="7740996059027112821">Стандарт</translation>
@@ -1779,7 +1779,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7792388396321542707">Бөлүшүүнү токтотуу</translation>
 <translation id="780287761701992588">Бардык түзмөктөрүңүздө кыстармаларды, сырсөздөрдү жана башка нерселерди алыңыз</translation>
 <translation id="780301667611848630">Жок, рахмат</translation>
-<translation id="7804364787702057554">Chrome'догу аккаунтуңуз</translation>
+<translation id="4790701310153235986">Saulium'догу аккаунтуңуз</translation>
 <translation id="7810647596859435254">Төмөнкү менен ачуу…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Бардык файлдар, тизмеде 1 файл}other{Бардык файлдар, тизмеде # файл}}</translation>
 <translation id="7815484226266492798">Узун скриншот</translation>
@@ -1802,7 +1802,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7866213166286285359">Барактарды бул жерде которуңуз</translation>
 <translation id="7875915731392087153">Электрондук почта түзүңүз</translation>
 <translation id="7876243839304621966">Баарын алып салуу</translation>
-<translation id="7886917304091689118">Chrome'до иштеп жатат</translation>
+<translation id="7287210608530560095">Saulium'до иштеп жатат</translation>
 <translation id="7887174313503389866">Негизги купуялык жана коопсуздукту көзөмөлдөө каражаттары тууралуу коштомо. Кошумча параметрлерди көрүү үчүн жеке параметрлерге өтүңүз.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 жүктөп алуу уюмуңуз тарабынан бөгөттөлдү}other{# жүктөп алуу уюмуңуз тарабынан бөгөттөлдү}}</translation>
 <translation id="7914399737746719723">Колдонмо орнотулду</translation>
@@ -1810,7 +1810,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7919123827536834358">Төмөнкү тилдер автоматтык түрдө которулсун</translation>
 <translation id="7926975587469166629">Картанын ылакап аты</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome билдирмелерди өтө көп жөнөткөн жана сиз көп убакыттан бери карабаган сайттардан уруксаттарды автоматтык түрдө өчүрүп салат</translation>
+<translation id="6012236759941862461">Saulium билдирмелерди өтө көп жөнөткөн жана сиз көп убакыттан бери карабаган сайттардан уруксаттарды автоматтык түрдө өчүрүп салат</translation>
 <translation id="7934668619883965330">Файлды жүктөп алуу мүмкүн эмес. Файлдын форматы колдоого алынбайт.</translation>
 <translation id="7951102827450076904">Жүктөлүп алынган PDF файлдарын ар дайым ачуу</translation>
 <translation id="7952148074468405586"><ph name="BEGIN_LINK" />Уюмуңуз көрүп же тескей турган маалымат<ph name="END_LINK" /> тууралуу кененирээк билип алыңыз</translation>
@@ -1825,7 +1825,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="7968982339740310781">Чоо-жайын карап көрүү</translation>
 <translation id="7969391000881506217">Мөөнөтү аяктай турган күн*</translation>
 <translation id="7977451675950311423">Колдонулган сызсөздү кимдир бирөө билип алган болсо, ал тууралуу эскертет.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Chrome бул уруксаттарды өчүрдү</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Акыркы убакта сайтка кирбегениңизден улам, Saulium бул уруксаттарды өчүрдү</translation>
 <translation id="799576009106109668">Мазмун учурда ачылып турган веб-баракчанын негизинде жүктөлгөндүктөн, барактарды тезирээк карап чыгасыз</translation>
 <translation id="7997875520309653083">Артка кайтуу үчүн экранды оңдон солго карай сүрүңүз</translation>
 <translation id="7998918019931843664">Жабылган кыстырманы кайра ачуу</translation>
@@ -1840,34 +1840,34 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8030852056903932865">Уруксат берүү</translation>
 <translation id="8032569120109842252">Жазылгансыз</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, тандалган жашыруун өтмөктө үн басылган</translation>
-<translation id="8036587585440959897">Айрым кеңейтүүлөр Chrome'го издөө куралдарын кошо алат.</translation>
+<translation id="6089517456754973132">Айрым кеңейтүүлөр Saulium'го издөө куралдарын кошо алат.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> күн калды</translation>
 <translation id="8037801708772278989">Жаңы эле текшерилди</translation>
 <translation id="8038975372993801438">Убакыт аралыгы боюнча чыпкалоо</translation>
 <translation id="804335162455518893">SD-карта табылган жок</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> жашыруун өтмөк}other{<ph name="TAB_COUNT_NORMAL" /> жашыруун өтмөк}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" />Мб жеткиликтүү</translation>
-<translation id="8058746566562539958">Жаңы Chrome өтмөгүнөн ачуу</translation>
+<translation id="76119167099742362">Жаңы Saulium өтмөгүнөн ачуу</translation>
 <translation id="8062594758852531064">Кеңейтилген алдын ала жүктөө:</translation>
 <translation id="8063895661287329888">Кыстарма кошулбай калды.</translation>
 <translation id="8064081231614696741">Башка папка тандаңыз</translation>
 <translation id="8066816452984416180">Бул бетти кыстармаларга кошуу. Бул ыкчам баскычты түзөтүү үчүн коё бербей басып туруңуз.</translation>
 <translation id="8068041627541121907">Gemini микрофонуңузду колдонгусу келет</translation>
-<translation id="8072436850275034464">Chrome колдонулган түзмөктөрдүн баарында жакында жабылган өтмөктөрдү кайра ача аласыз</translation>
+<translation id="7318245651787001991">Saulium колдонулган түзмөктөрдүн баарында жакында жабылган өтмөктөрдү кайра ача аласыз</translation>
 <translation id="8073388330009372546">Сүрөттү жаңы өтмөктө ачуу</translation>
 <translation id="8076492880354921740">Өтмөктөр</translation>
 <translation id="8078096376109663956">Текстти гана бөлүшүү</translation>
 <translation id="8078348702936632821">Бул ыкчам баскычты кадап коюу</translation>
 <translation id="8079031581361219619">Сайт кайрадан жүктөлсүнбү?</translation>
 <translation id="8084285576995584326">Google аккаунтуңуздагы маалыматты көзөмөлдөңүз</translation>
-<translation id="8084864785646838999">Айрым изделген нерселер бул жерде көрсөтүлбөшү мүмкүн. Chrome'до көрүлгөн бардык вебсайттарды көрүү үчүн Chrome'до көрүлгөн вебсайттардын толук тизмесин ачыңыз. Көрүлгөн вебсайттардын тизмеси Google аккаунтуңузда (<ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />) да сакталышы мүмкүн.</translation>
+<translation id="5514568139208178579">Айрым изделген нерселер бул жерде көрсөтүлбөшү мүмкүн. Saulium'до көрүлгөн бардык вебсайттарды көрүү үчүн Saulium'до көрүлгөн вебсайттардын толук тизмесин ачыңыз. Көрүлгөн вебсайттардын тизмеси Google аккаунтуңузда (<ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />) да сакталышы мүмкүн.</translation>
 <translation id="8088176524274673045">Жакын жердеги адамдар менен бөлүшүү үчүн алар бул QR кодду скандашы керек</translation>
 <translation id="8090732854597034573">Жардам керек болсо, ата-энеңе кайрыл</translation>
 <translation id="8101414242770404289"><ph name="TIME_PERIOD" /> берки өтмөктөр жабылбайт</translation>
 <translation id="810433609302852">Функция боюнча жарнамалык билдирме жана колдонуу кадамдары көрсөтүлгөн ылдыйкы экран</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Chrome функцияларын жана майнаптуулугун өркүндөтүүгө жардам бериңиз</translation>
-<translation id="8110087112193408731">Chrome'ду колдонуу дайын-даректериңиз Санариптик бакубаттык кызматында көрсөтүлсүнбү?</translation>
+<translation id="9126896142850903942">Saulium функцияларын жана майнаптуулугун өркүндөтүүгө жардам бериңиз</translation>
+<translation id="6873087727341951852">Saulium'ду колдонуу дайын-даректериңиз Санариптик бакубаттык кызматында көрсөтүлсүнбү?</translation>
 <translation id="8118117428362942925">Жардам керек болсо, ата-энеңе кайрыл (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Бул түзмөктө уурдалган сырсөздөр жок</translation>
 <translation id="8122623268651408616">Жаңылары боюнча иреттелүүдө</translation>
@@ -1913,7 +1913,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8259179246279078674">Алдын ала жүктөлгөн барактар шифрленгендиктен, Google алардын мазмунун окуй албайт. Google'дун серверлери кайсы сайттар алдын ала жүктөлгөнүн аныктайт. Бул маалымат барактарды алдын ала жүктөө үчүн гана колдонулат, ошондой эле Google аккаунтуңуздагы башка маалыматка байланыштырылбайт.</translation>
 <translation id="8261506727792406068">Жок кылуу</translation>
 <translation id="82619448491672958">Башка өтмөктөрдү көрүү</translation>
-<translation id="8265730590513812063">Chrome менюсун ачуу</translation>
+<translation id="6526063653881878724">Saulium менюсун ачуу</translation>
 <translation id="8266753737658117282"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> менен улантуу</translation>
 <translation id="8266862848225348053">Жүктөлүп алынгандар үчүн папка тандоо</translation>
 <translation id="8271267069224406035">Спам деп кабарлоо</translation>
@@ -1943,14 +1943,14 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8393700583063109961">Билдирүү жөнөтүү</translation>
 <translation id="8398389123831319859">Жашыруун режимге өтүү үчүн эки жолу басып, коё бербей кармап туруңуз</translation>
 <translation id="8401904657382223224">Хост боюнча чыпкалоо</translation>
-<translation id="8412037385861858490">Chrome'догу жумушуңузду коргоо үчүн уюмуңуз Chrome'го кирип турганыңызда айрым маалыматты көрүп же тескей алат. <ph name="BEGIN_LINK" />Кеңири маалымат<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Saulium'догу жумушуңузду коргоо үчүн уюмуңуз Saulium'го кирип турганыңызда айрым маалыматты көрүп же тескей алат. <ph name="BEGIN_LINK" />Кеңири маалымат<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Таржымалды толугу менен көрсөтүү</translation>
-<translation id="8413795581997394485">Кооптуу деп таанылган сайттардан, жүктөлүп алынган файлдардан жана кеңейтүүлөрдөн коргойт. Сайтка киргениңизде, Chrome Google'га IP дарегиңизди жашырган купуялык сервери аркылуу URL'дин обфускацияланган бөлүгүн жөнөтөт. Эгер сайтта шектүү аракет болсо, анын толук URL даректери жана барак мазмунунун үлгүлөрү да жөнөтүлөт.</translation>
+<translation id="218714521281882484">Кооптуу деп таанылган сайттардан, жүктөлүп алынган файлдардан жана кеңейтүүлөрдөн коргойт. Сайтка киргениңизде, Saulium Google'га IP дарегиңизди жашырган купуялык сервери аркылуу URL'дин обфускацияланган бөлүгүн жөнөтөт. Эгер сайтта шектүү аракет болсо, анын толук URL даректери жана барак мазмунунун үлгүлөрү да жөнөтүлөт.</translation>
 <translation id="8414396119627470038"><ph name="SITE_ETLD_PLUS_ONE" /> сайтына <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> менен кириңиз</translation>
 <translation id="8419144699778179708">Издөө таржымалы, анын ичинде издөө кутучасындагы таржымал өчүрүлөт</translation>
 <translation id="8419244640277402268">Камтылсын</translation>
 <translation id="8422250855136581222">Бул түзмөктө өтмөктөр жабылбайт</translation>
-<translation id="842386925677997438">Chrome’дун коопсуздук куралдары</translation>
+<translation id="1913852383802375130">Saulium’дун коопсуздук куралдары</translation>
 <translation id="8427875596167638501">Алдын ала көрүү өтмөгүнүн жарымы жабык</translation>
 <translation id="8428213095426709021">Параметрлер</translation>
 <translation id="8430824733382774043">Скриншотту гана бөлүшүү</translation>
@@ -1958,7 +1958,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8438566539970814960">Издөө жана серептөө аракеттериңизди жакшыртыңыз</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - Тил жүктөлүп алынды. <ph name="APP_NAME" /> колдонмосун өчүрүп күйгүзүңүз.</translation>
 <translation id="8442258441309440798">Окуялар жеткиликсиз</translation>
-<translation id="8443209985646068659">Chrome жаңырбай жатат</translation>
+<translation id="7053364503669129654">Saulium жаңырбай жатат</translation>
 <translation id="8443600937324357591">Өтмөктү башка терезеге жылдыруу</translation>
 <translation id="8445448999790540984">Сырсөздөр экспорттолбой жатат</translation>
 <translation id="8446884382197647889">Көбүрөөк билүү</translation>
@@ -1968,7 +1968,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8455675988389029454">Бардык түзмөктөрүңүздө кыстармаларды, сырсөздөрдү жана башка нерселерди алыңыз</translation>
 <translation id="8458341576712814616">Ыкчам баскыч</translation>
 <translation id="8458413889418591446">Баш баккан сайттарга тез кайтуу үчүн таржымал менен өтмөктөрдү шайкештириңиз</translation>
-<translation id="84594714173170813">Google аккаунтуңуздагы Chrome маалыматын колдоно бериңиз</translation>
+<translation id="2678728550805422527">Google аккаунтуңуздагы Saulium маалыматын колдоно бериңиз</translation>
 <translation id="8460008946585880786">Бир өтмөктү экинчисинин үстүнө сүйрөп барыңыз</translation>
 <translation id="8460448946170646641">Негизги купуялык жана коопсуздукту көзөмөлдөө каражаттарын карап көрүңүз</translation>
 <translation id="8460932807646981183">Издөө каражаттарын жана сайттан издөөнү башкаруу</translation>
@@ -1977,7 +1977,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8473863474539038330">Даректер жана башкалар</translation>
 <translation id="847433688444405067">Түзмөктөрдү карап чыгуу</translation>
 <translation id="8477178913400731244">Колдонмодогу нерселер өчүрүлөт</translation>
-<translation id="8481771036036087705">Chrome Finds'ка кошулуу экраны жарым-жартылай ачылды</translation>
+<translation id="5573573786579451158">Saulium Finds'ка кошулуу экраны жарым-жартылай ачылды</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Жигерсиз терезелер жок</translation>
 <translation id="8493948351860045254">Орун бошотуу</translation>
@@ -1993,7 +1993,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, Көп жолу тандалган кадалган сүрөттөгү сүрөт өтмөгү</translation>
 <translation id="8540136935098276800">Туура форматталган URL дарегин киргизиңиз</translation>
 <translation id="854522910157234410">Бул бетти ачыңыз</translation>
-<translation id="8551513938758868521">Chrome жабылганда, жашыруун өтмөктөрдү кулпулоо</translation>
+<translation id="3758186583818760252">Saulium жабылганда, жашыруун өтмөктөрдү кулпулоо</translation>
 <translation id="8559990750235505898">Башка тилдердеги барактарды которуу сунушталсын</translation>
 <translation id="8560602726703398413">Окуу тизмеңизди кыстармалардан табыңыз</translation>
 <translation id="85618473456579127">Жогорку оң жактагы профилди таптаңыз</translation>
@@ -2002,25 +2002,25 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8570677896027847510">Файлды коопсуз жүктөп алуу мүмкүн эмес</translation>
 <translation id="8571213806525832805">Акыркы 4 апта</translation>
 <translation id="8580435650274205305">Мөөнөтү аяктоочу күн, талап кылынат</translation>
-<translation id="8584698523080138290">Chrome ар дайым сиз менен</translation>
+<translation id="7024742705546808308">Saulium ар дайым сиз менен</translation>
 <translation id="8585103689515290060">Автотолтуруу кызматтары</translation>
-<translation id="8586116786993312006">Chrome'догу серептөө дайындарын өчүрүү үчүн таптаңыз</translation>
+<translation id="7107352404802007401">Saulium'догу серептөө дайындарын өчүрүү үчүн таптаңыз</translation>
 <translation id="859046281437143747">Баасына "Дагы параметрлер" баскычы аркылуу көз сала аласыз</translation>
 <translation id="859064343657890103"><ph name="TAB_GROUP_TITLE" /> өтмөктөр тобу өчүрүлдү</translation>
 <translation id="860043288473659153">Карта ээсинин аты</translation>
-<translation id="8602358303461588329">Chrome'го кириңиз. Жабылды.</translation>
+<translation id="1436319371903381519">Saulium'го кириңиз. Жабылды.</translation>
 <translation id="860282621117673749">Баалардын түшкөнү жөнүндө эскертүүлөр</translation>
 <translation id="8611922158252451755">Шилтемеси бар колдонуучулар бардык өтмөктөрдү түзөтө алат, андыктан ишенимдүү адамдар менен бөлүшүңүз. Шилтеменин мөөнөтү 48 сааттан кийин аяктайт.</translation>
 <translation id="8616006591992756292">Google аккаунтуңуздун серептөө таржымалынын башка түрлөрү <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дарегинде болушу мүмкүн.</translation>
 <translation id="8622145666696249878">Google Издөө кызматынын ЖИ режими жана туташкан колдонмолор</translation>
 <translation id="8626572875733549102">Төмөнкү тилге которуу: <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Chrome менюсун &gt; Параметрлерди ачыңыз</translation>
+<translation id="2724427073610762371">Saulium менюсун &gt; Параметрлерди ачыңыз</translation>
 <translation id="8634050254805484913">Экраны ичке болгон экрандарда көрсөтүлбөйт</translation>
 <translation id="8635399646025169806">Өтмөктөр тобун калтырасызбы?</translation>
 <translation id="8636825310635137004">Өтмөктөрүңүздү башка түзмөктөрүңүздөн алуу үчүн шайкештирүүнү күйгүзүңүз.</translation>
 <translation id="8639963783467694461">Автотолтуруу параметрлери</translation>
-<translation id="8642256427178803328">Chrome'дон чыкканда жашыруун өтмөктөрдү кулпулоону күйгүзүңүз</translation>
-<translation id="8644482734962137770">Gemini'га Chrome'ду колдонууга уруксат керек</translation>
+<translation id="7916787086044785464">Saulium'дон чыкканда жашыруун өтмөктөрдү кулпулоону күйгүзүңүз</translation>
+<translation id="9016994599341136803">Gemini'га Saulium'ду колдонууга уруксат керек</translation>
 <translation id="8653883575875371543">Gemini'ды төмөнкү жакта көрсөтүү</translation>
 <translation id="8662474268934425487"><ph name="SITE_ETLD_PLUS_ONE" /> түзмөгүнө кириңиз</translation>
 <translation id="8664979001105139458">Мындай аталыштагы файл бар</translation>
@@ -2037,7 +2037,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> жабылат</translation>
 <translation id="8723453889042591629">Бул бетти ыкчам которуңуз. Бул ыкчам баскычты түзөтүү үчүн коё бербей басып туруңуз.</translation>
 <translation id="8725066075913043281">Кайра аракет кылып көрүү</translation>
-<translation id="8727043961453758442">Chrome'дун бардык мүмкүнчүлүктөрүн колдонуңуз</translation>
+<translation id="1023254228725788259">Saulium'дун бардык мүмкүнчүлүктөрүн колдонуңуз</translation>
 <translation id="8728810647305130936">Жаңы өтмөктөрдү ачуу</translation>
 <translation id="8731268612289859741">Коопсуздук коду</translation>
 <translation id="8738163682604285902">Окуу режимин көрөсүзбү?</translation>
@@ -2046,8 +2046,8 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="874918643257405732">Бул өтмөктү кыстарып коюңуз</translation>
 <translation id="8754448020583829686">Шилтемесиз көчүрүү</translation>
 <translation id="8756969031206844760">Сырсөз жаңыртылсынбы?</translation>
-<translation id="8765470054473112089">Дарек тилкесине же издөө кутучасына жазганыңызда, Chrome сизге жакшыраак сунуштарды көрсөтүү максатында сурамды демейки издөө каражатына жөнөтөт. Бул параметр Жашыруун режимде өчүк болот.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome өзгөртүү керектелген начар сырсөздү тапты}other{Chrome өзгөртүү керектелген # начар сырсөздү тапты}}</translation>
+<translation id="3466212910935332964">Дарек тилкесине же издөө кутучасына жазганыңызда, Saulium сизге жакшыраак сунуштарды көрсөтүү максатында сурамды демейки издөө каражатына жөнөтөт. Бул параметр Жашыруун режимде өчүк болот.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium өзгөртүү керектелген начар сырсөздү тапты}other{Saulium өзгөртүү керектелген # начар сырсөздү тапты}}</translation>
 <translation id="8766529642647037772">Ушуга окшош бөлүнүп көрсөтүлгөн шилтемени түзөсүзбү?</translation>
 <translation id="8769783688897433958">Сайттын маалыматын жана уруксаттарын көрүү</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> <ph name="COUNT" /> кеңейтүүнү иштетүү үчүн сиздин уруксатыңыз талап кылынат</translation>
@@ -2057,7 +2057,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8803526663383843427">Күйүп турганда</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Нерсе Google аккаунтуңузга (<ph name="ACCOUNT_EMAIL" />) сакталды.}other{Нерселер Google аккаунтуңузга (<ph name="ACCOUNT_EMAIL" />) сакталды.}}</translation>
 <translation id="8804742093141782941">Топту калтыруу</translation>
-<translation id="880967149107462122">Chrome параметрлерине өтүү</translation>
+<translation id="8070222636726928889">Saulium параметрлерине өтүү</translation>
 <translation id="8812260976093120287">Айрым вебсайттарда, товарлардын акысын жогоруда көрсөтүлгөн төлөм колдонмолору аркылуу түзмөгүңүздөн төлөй аласыз.</translation>
 <translation id="8816556050903368450">Төмөнкү шилтеме камтылган: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Алдын ала көрүү өтмөгүнүн мазмуну жеткиликсиз.</translation>
@@ -2072,7 +2072,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8856607253650333758">Сүрөттөмөлөрдү алуу</translation>
 <translation id="8863714995118816041"><ph name="SITE_NAME" /> сайтына уруксаттар кайра берилди</translation>
 <translation id="8864055848767439877"><ph name="TAB_NAME" /> <ph name="APP_NAME" /> колдонмосу менен бөлүшүлүүдө</translation>
-<translation id="8865415417596392024">Аккаунтуңуздагы Chrome дайын-даректери</translation>
+<translation id="7463236835816626681">Аккаунтуңуздагы Saulium дайын-даректери</translation>
 <translation id="886968456388055613">Карап чыккан адам боюнча чыпкалоо</translation>
 <translation id="8872506776304248286">Колдонмосунда ачуу</translation>
 <translation id="8880275451109933094">Эки бет көрүнүшү</translation>
@@ -2087,7 +2087,7 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8922289737868596582">"Дагы параметрлер" баскычын басып, оффлайн режиминде иштөө үчүн барактарды жүктөп алуу</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Кеңири маалымат<ph name="END_LINK" /></translation>
 <translation id="892496902842311796">Тил (<ph name="LANG" />) жүктөлүп алынды</translation>
-<translation id="8937772741022875483">Chrome'ду колдонуу дайын-даректериңиз Санариптик бакубаттык кызматынан өчүрүлсүнбү?</translation>
+<translation id="8234907766150593988">Saulium'ду колдонуу дайын-даректериңиз Санариптик бакубаттык кызматынан өчүрүлсүнбү?</translation>
 <translation id="8942627711005830162">Башка терезеде ачуу</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - Бул тил жүктөлүп алынбай калды. Кийинчерээк кайталаңыз.</translation>
 <translation id="8945348199139712719">Көчүрүлгөн текстти чаптап, ага өтүү</translation>
@@ -2101,32 +2101,32 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="8970887620466824814">Бир жерден ката кетти.</translation>
 <translation id="8972098258593396643">Демейки папкага жүктөлүп алынсынбы?</translation>
 <translation id="8987736167266086032">Кайсы жерден токтосоңуз, ошол жерден улап кетесиз</translation>
-<translation id="8992769679401294069">Маалыматыңыз сыр сүйлөм менен шифрленген. Google аккаунтуңузга Chrome маалыматын сактоо жана колдонуу үчүн аны киргизиңиз.</translation>
+<translation id="6509468700956741793">Маалыматыңыз сыр сүйлөм менен шифрленген. Google аккаунтуңузга Saulium маалыматын сактоо жана колдонуу үчүн аны киргизиңиз.</translation>
 <translation id="8993760627012879038">Жаңы өтмөктү жашыруун режимде ачуу</translation>
 <translation id="8995521496079646922">Сиз тандаган колдонмолор демейки боюнча колдонулат. Эгер колдонмо бул түзмөктө жок болсо, ал бир аздан кийин жүктөлүп алынат.</translation>
 <translation id="8996847606757455498">Башка провайдерди тандоо</translation>
 <translation id="8998837250940831980">Өтмөк кичирейген жок. Кийинчерээк кайталап көрүңүз.</translation>
 <translation id="9000089900434778519">Издөө каражатыңыз: <ph name="DSE_NAME" />. Издөө таржымалын өчүрүү үчүн, бар болсо, издөө каражатындагы нускамаларды караңыз.</translation>
-<translation id="9001604755921395912">Жашыруун Chrome өтмөгүндө ачуу</translation>
+<translation id="3794801028801786131">Жашыруун Saulium өтмөгүндө ачуу</translation>
 <translation id="9010094279589497751">Керек болгондо Gemini'ды тез ачыңыз</translation>
 <translation id="9012585441087414258">Кооптуу деп таанылган сайттардан, жүктөлүп алынган файлдардан жана кеңейтүүлөрдөн коргойт. Эгер барак шектүү аракетти жасаса, анын URL даректери жана контентинин үлгүлөрү Google Коопсуз серептөөгө жөнөтүлөт.</translation>
 <translation id="9015111999662965458">Бул түзмөктү колдонуу коопсуз экенин текшерүү үчүн уюмуңуз анын операциялык тутуму, серепчи, параметрлер жана түзмөккө орнотулган программа тууралуу маалыматты көрүшү керек болот</translation>
 <translation id="9019199799064251516">Унаа профилинин кулпусу жок улантасызбы?</translation>
 <translation id="9022774213089566801">Көп каралгандар</translation>
-<translation id="9024318700713112071">Chrome'ду демейки серепчи кылуу</translation>
+<translation id="7990395882231134838">Saulium'ду демейки серепчи кылуу</translation>
 <translation id="9027728231343310283"><ph name="SITE" /> сайтына берилген уруксатты кайтаруу</translation>
 <translation id="9035378196785279980">Төмөнкүгө жылдыруу\u2026</translation>
 <translation id="9038316201889095704">Сакталбаган өзгөртүүлөр болгондо барактан издөө өчүрүлөт.</translation>
 <translation id="904146253922032365">Өтмөктөрдү тигинен көрсөтүү үчүн коё бербей басып туруңуз</translation>
 <translation id="9042893549633094279">Купуялык жана коопсуздук</translation>
-<translation id="9047347135558855162">Chrome'до тез издөө</translation>
+<translation id="6743522563461811347">Saulium'до тез издөө</translation>
 <translation id="9050666287014529139">Купуя сөз айкашы</translation>
 <translation id="9057030985451135243">Жалпы өтмөк топтору тууралуу маалымат</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, Тандалган кадалган сүрөттөгү сүрөт өтмөгү</translation>
 <translation id="9063400323119781058">Катталуу токтотулду</translation>
 <translation id="9063523880881406963">Иш тактасынын сайтындагы суроо-талапты өчүрүү</translation>
 <translation id="9065203028668620118">Түзөтүү</translation>
-<translation id="9065383040763568503">Chrome анча маанилүү деп эсептебеген сайттардын дайын-даректери (мис., параметрлери сакталбаган же сиз көп кирбеген сайттар)</translation>
+<translation id="2015965869110495422">Saulium анча маанилүү деп эсептебеген сайттардын дайын-даректери (мис., параметрлери сакталбаган же сиз көп кирбеген сайттар)</translation>
 <translation id="9067341854474068781">Бир да киргизүүчү ачкычтардын бети толук экранда ачылган жок</translation>
 <translation id="906781307897697745"><ph name="PRODUCT_NAME" /> кызматында</translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, Көп жолу тандалган кадалган жашыруун өтмөк (үн иштетилген)</translation>
@@ -2137,8 +2137,8 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Сиз баш баккан сайттар Жашыруун режимде сакталбайт</translation>
 <translation id="9086455579313502267">Тармакка кирүү мүмкүн эмес</translation>
-<translation id="9093915805850895575">Chrome терезесинде ачуу</translation>
-<translation id="909756639352028172">Жекелештирилген кызматтан пайдалануу үчүн Chrome'ду Колдонмолор жана Интернеттеги аракеттер таржымалына жана байланышкан Google кызматтарына кошуңуз</translation>
+<translation id="1007388501703988306">Saulium терезесинде ачуу</translation>
+<translation id="1438554983318736670">Жекелештирилген кызматтан пайдалануу үчүн Saulium'ду Колдонмолор жана Интернеттеги аракеттер таржымалына жана байланышкан Google кызматтарына кошуңуз</translation>
 <translation id="9099674669267916096">Барактардын саны</translation>
 <translation id="9100610230175265781">Купуя сөз айкашы талап кылынат</translation>
 <translation id="9101137867221042551">Башкаруу</translation>
@@ -2159,14 +2159,14 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="916607977885256133">Сүрөт ичиндеги сүрөт</translation>
 <translation id="9168847423516963845">Дарек тилкесин төмөн жылдыруу</translation>
 <translation id="9169507124922466868">Чабыттоо таржымалынын жарымы жабык</translation>
-<translation id="9174218240999351230">Тапшырмаларыңызды аткаруу үчүн Gemini'га бул түзмөктө Chrome'дун авто серептөө функциясын колдонууга уруксат бериңиз</translation>
-<translation id="9183563643084679152">Chrome'го кирүү үчүн QR кодун скандадыңыз. Бул аккаунттагы сырсөздөрдү, кыстармаларды жана башкаларды ала аласыз.</translation>
+<translation id="1467006892270961946">Тапшырмаларыңызды аткаруу үчүн Gemini'га бул түзмөктө Saulium'дун авто серептөө функциясын колдонууга уруксат бериңиз</translation>
+<translation id="7218813329435351985">Saulium'го кирүү үчүн QR кодун скандадыңыз. Бул аккаунттагы сырсөздөрдү, кыстармаларды жана башкаларды ала аласыз.</translation>
 <translation id="9189607089796819144">"<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) файлын баары бир жүктөп аласызбы?</translation>
 <translation id="9190276265094487094">Бардык шайкештирилген түзмөктөрүңүздө таржымал күйгүзүлөт, андыктан ишиңизди токтогон жериңизден уланта аласыз</translation>
 <translation id="9190355771000652811">Дарек тилкесинде бул ыкчам баскычты издөө куралдары жана сайттан издөө ыкчам баскычтары менен колдонуңуз.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, Кадалган, тандалган жашыруун өтмөк</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{1 мүнөт мурда текшерилди}other{# мүнөт мурда текшерилди}}</translation>
-<translation id="9199610579638564405">Сакталган маалыматты жана <ph name="DEVICE_TYPE" /> колдонмосундагы башка нерселерди колдонуу үчүн ушул сайтка жана Chrome'го кириңиз</translation>
+<translation id="7859574231672700232">Сакталган маалыматты жана <ph name="DEVICE_TYPE" /> колдонмосундагы башка нерселерди колдонуу үчүн ушул сайтка жана Saulium'го кириңиз</translation>
 <translation id="9202894533863490414">Бул сайттан жүктөп аласызбы?</translation>
 <translation id="9204836675896933765">1 файл калды</translation>
 <translation id="9205933215779845960">Ал бет табылбай жатат. Ал туура жазылганын текшериңиз же <ph name="SEARCH_ENGINE" /> аркылуу издеп көрүңүз.</translation>
@@ -2175,10 +2175,10 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="9213433120051936369">Көрүнүшүн ыңгайлаштыруу</translation>
 <translation id="9218430445555521422">Демейки катары коюу</translation>
 <translation id="9219103736887031265">Сүрөттөр</translation>
-<translation id="922152298093051471">Chrome'ду ыңгайлаштыруу</translation>
-<translation id="924447568950697217">Chrome'ду демейки серепчи кылуу</translation>
-<translation id="926205370408745186">Chrome'ду колдонуу дайын-даректериңизди Санариптик бакубаттык кызматынан алып салыңыз</translation>
-<translation id="927968626442779827">Google Chrome'до Жөнөкөй режимди колдонуңуз</translation>
+<translation id="4661254527180574792">Saulium'ду ыңгайлаштыруу</translation>
+<translation id="6348606825499637409">Saulium'ду демейки серепчи кылуу</translation>
+<translation id="53906863331482800">Saulium'ду колдонуу дайын-даректериңизди Санариптик бакубаттык кызматынан алып салыңыз</translation>
+<translation id="2804983616447141005">Saulium'до Жөнөкөй режимди колдонуңуз</translation>
 <translation id="930124987204876019">Таржымалды, cookie файлдарын, сайттагы маалыматты, кешти өчүрүү…</translation>
 <translation id="930834144334005936">Учурдагы режимди (<ph name="MODE_NAME" />) Издөө режимине коюу</translation>
 <translation id="938850635132480979">Ката: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Google аккаунтуңуздун башка Google кызматтарынан
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, Кадалган жашыруун өтмөктө сүрөттөгү сүрөт режими</translation>
 <translation id="945522503751344254">Пикириңизди билдириңиз</translation>
 <translation id="948276827484905248">QR кодун түзүү</translation>
-<translation id="95817756606698420">Chrome Кытай жергесинде издөө үчүн <ph name="BEGIN_BOLD" />Sogou'ду<ph name="END_BOLD" /> колдоно алат. Аны <ph name="BEGIN_LINK" />Параметрлерден<ph name="END_LINK" /> өзгөртүп койсоңуз болот.</translation>
-<translation id="959544960061022767">Уюмуңуз Chrome'ду колдонуу үчүн аккаунтуңузга кирүүнү талап кылат</translation>
+<translation id="8890915267409924961">Saulium Кытай жергесинде издөө үчүн <ph name="BEGIN_BOLD" />Sogou'ду<ph name="END_BOLD" /> колдоно алат. Аны <ph name="BEGIN_LINK" />Параметрлерден<ph name="END_LINK" /> өзгөртүп койсоңуз болот.</translation>
+<translation id="6155036928801981173">Уюмуңуз Saulium'ду колдонуу үчүн аккаунтуңузга кирүүнү талап кылат</translation>
 <translation id="961856697154696964">Серептөө дайындарын өчүрүү</translation>
 <translation id="963246339335003378">Маселелерди башкаргычты ачуу</translation>
 <translation id="966337994629449077"><ph name="FROM_EMAIL" /> аккаунтуна кирип турасыз.\n\nКомпьютерден улантуу үчүн <ph name="TO_EMAIL" /> аккаунтуна которулуңуз. Бул аккаунттагы сырсөздөр, кыстармалар жана башка нерселер жеткиликтүү болот.</translation>

@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">cancela o ditado</translation>
 <translation id="1206619573307042055">letreiro</translation>
 <translation id="1207086294218137981">Non hai ningunha cabeceira posterior de nivel 4</translation>
-<translation id="1212770441379271564">Os seguintes atallos non son comandos de ChromeVox, pero son moi útiles para aproveitar Chrome ao máximo.
+<translation id="930352430233493729">Os seguintes atallos non son comandos de ChromeVox, pero son moi útiles para aproveitar Saulium ao máximo.
     Para avanzar por elementos nos que se poida realizar algunha acción, como botóns e ligazóns, preme a tecla Tab. Para retroceder, preme Maiúsculas + Tab.
-    Para ir á caixa de enderezo do navegador Chrome, tamén coñecida como Omnibox, preme Control + L.
+    Para ir á caixa de enderezo do navegador Saulium, tamén coñecida como Omnibox, preme Control + L.
     Para abrir unha nova pestana e ir a ela automaticamente, preme Control + T. O cursor aparecerá na barra de enderezos Omnibox.
     Para pechar unha pestana, preme Control + W.
     Para avanzar entre as pestanas abertas, utiliza Control + Tab.
-    Para abrir o menú do navegador Chrome, preme Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox, a voz de Chrome</translation>
+    Para abrir o menú do navegador Saulium, preme Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox, a voz de Saulium</translation>
 <translation id="1225969361094801578">Gris lousa escuro</translation>
 <translation id="122928249241119550">vai á frase anterior</translation>
 <translation id="1230503547248836149">Inicio de selección</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Erro gramatical</translation>
 <translation id="2603828437139726540">Avanzar un carácter</translation>
 <translation id="2619052155095999743">Inserir</translation>
-<translation id="2619344480613750862">Tamén podes pasar dunha sección da pantalla a outra (por exemplo, o menú de aplicacións, o andel e as pestanas de Chrome). Para ir á seguinte sección, pasa catro dedos da esquerda á dereita. Se queres continuar, próbao agora.</translation>
+<translation id="6862285010967381303">Tamén podes pasar dunha sección da pantalla a outra (por exemplo, o menú de aplicacións, o andel e as pestanas de Saulium). Para ir á seguinte sección, pasa catro dedos da esquerda á dereita. Se queres continuar, próbao agora.</translation>
 <translation id="2624431853467395961">Abrir o modo de aprendizaxe</translation>
 <translation id="2626530649491650971">clicable</translation>
 <translation id="263637551280112393">Premer Buscar + Maiúsculas + Espazo</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Di "maiúsculo" despois da letra</translation>
 <translation id="7533226154149229506">Amarelo dourado claro</translation>
 <translation id="7543255924852002459">Descartar etiqueta</translation>
-<translation id="7552432549459840808">Atallos útiles de Chrome</translation>
+<translation id="4968346463330219220">Atallos útiles de Saulium</translation>
 <translation id="7553679324939294712">insire <ph name="INSERT_PHRASE" /> antes de <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apóstrofo}} *{{{$$COUNT} apóstrofos}}</translation>
 <translation id="7569983096843329377">Negro</translation>

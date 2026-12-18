@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">avbryt</translation>
 <translation id="1206619573307042055">markör</translation>
 <translation id="1207086294218137981">Det finns inga fler rubriker på nivå 4</translation>
-<translation id="1212770441379271564">De följande kortkommandona är inte ChromeVox-kommandon, men de är fortfarande mycket användbara för att få ut så mycket som möjligt av Chrome.
+<translation id="930352430233493729">De följande kortkommandona är inte ChromeVox-kommandon, men de är fortfarande mycket användbara för att få ut så mycket som möjligt av Saulium.
     Navigera framåt genom objekt som knappar och länkar genom att trycka på tabbtangenten. Navigera bakåt genom att trycka på Skift + tabbtangenten.
-    Öppna adressfältet i Chrome genom att trycka på Ctrl + L.
+    Öppna adressfältet i Saulium genom att trycka på Ctrl + L.
     Öppna en ny flik automatiskt genom att trycka på Ctrl + T. Markören är i adressfältet.
     Stäng en flik genom att trycka Ctrl + W.
     Flytta framåt mellan öppna flikar genom att trycka på Ctrl + tabbtangenten.
-    Öppna Chrome-menyn genom att trycka på Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – ger röst åt Chrome</translation>
+    Öppna Saulium-menyn genom att trycka på Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – ger röst åt Saulium</translation>
 <translation id="1225969361094801578">Mörkt skiffergrå</translation>
 <translation id="122928249241119550">flytta till föregående mening</translation>
 <translation id="1230503547248836149">Textmarkeringens början</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Grammatikfel</translation>
 <translation id="2603828437139726540">Flytta framåt ett tecken</translation>
 <translation id="2619052155095999743">Infoga</translation>
-<translation id="2619344480613750862">Du kan även flytta dig från en del av skärmen till en annan. Du kan till exempel flytta dig mellan Appstartaren, hyllan och flikar i Chrome. Du kommer till nästa del genom att svepa från vänster till höger med fyra fingrar. Prova det nu för att fortsätta.</translation>
+<translation id="6862285010967381303">Du kan även flytta dig från en del av skärmen till en annan. Du kan till exempel flytta dig mellan Appstartaren, hyllan och flikar i Saulium. Du kommer till nästa del genom att svepa från vänster till höger med fyra fingrar. Prova det nu för att fortsätta.</translation>
 <translation id="2624431853467395961">Öppna inlärningsläge</translation>
 <translation id="2626530649491650971">klickbart</translation>
 <translation id="263637551280112393">Tryck på Sök + Skift + blanksteg</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Säg ”stort” före bokstaven</translation>
 <translation id="7533226154149229506">Ljust gullrisgul</translation>
 <translation id="7543255924852002459">Ignorera etikett</translation>
-<translation id="7552432549459840808">Användbara kortkommandon i Chrome</translation>
+<translation id="4968346463330219220">Användbara kortkommandon i Saulium</translation>
 <translation id="7553679324939294712">infoga <ph name="INSERT_PHRASE" /> före <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrof}} *{{{$$COUNT} apostrofer}}</translation>
 <translation id="7569983096843329377">Svart</translation>

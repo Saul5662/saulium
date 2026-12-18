@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – priegloba</translation>
 <translation id="1521655867290435174">„Google“ skaičiuoklės</translation>
 <translation id="1556189134700913550">Taikyti visiems</translation>
-<translation id="1561842594491319104">„Chrome“ įrenginiai</translation>
+<translation id="1240489054728408376">„Saulium“ įrenginiai</translation>
 <translation id="1572585716423026576">Nustatyti kaip foną</translation>
 <translation id="1576937952766665062">Bengalų k. transliteracija</translation>
 <translation id="1577977504532381335">Peržiūrėti administratoriaus politiką</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portugalų k. su JAV tarptautine klaviatūra</translation>
 <translation id="1629521517399325891">Naudotojo sertifikatas nepasiekiamas tinklo autentifikavimui.</translation>
 <translation id="1641780993263690097">Kinų k. „Pinyin“</translation>
-<translation id="164969095109328410">„Chrome“ įrenginys</translation>
+<translation id="5082043795038005267">„Saulium“ įrenginys</translation>
 <translation id="1661207570040737402">Išnaudojote visą bendro disko „Google Workspace“ saugyklą.</translation>
 <translation id="1661867754829461514">Trūksta PIN kodo</translation>
 <translation id="166439687370499867">Neleidžiama keisti bendrinamo tinklo konfigūracijos</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Sinchronizuojama</translation>
 <translation id="9099674669267916096">Puslapių skaičius</translation>
 <translation id="9100610230175265781">Būtina slaptafrazė</translation>
-<translation id="9110990317705400362">Nuolat stengiamės padaryti naršymą saugesnį. Anksčiau bet kurioje svetainėje buvo leidžiama raginti jus pridėti plėtinį prie naršyklės. Naudodami naujausių versijų „Google Chrome“, privalote aiškiai nurodyti „Chrome“, kad norite įdiegti šiuos plėtinius, pridėję juos „Plėtinių“ puslapyje. <ph name="BEGIN_LINK" />Sužinokite daugiau<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Nuolat stengiamės padaryti naršymą saugesnį. Anksčiau bet kurioje svetainėje buvo leidžiama raginti jus pridėti plėtinį prie naršyklės. Naudodami naujausių versijų „Saulium“, privalote aiškiai nurodyti „Saulium“, kad norite įdiegti šiuos plėtinius, pridėję juos „Plėtinių“ puslapyje. <ph name="BEGIN_LINK" />Sužinokite daugiau<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Atrakinti</translation>
 <translation id="9116909380156770361">Failo perkėlimas į <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Kodekas</translation>

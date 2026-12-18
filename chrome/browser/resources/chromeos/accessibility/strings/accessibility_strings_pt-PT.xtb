@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">cancelar</translation>
 <translation id="1206619573307042055">painel rolante</translation>
 <translation id="1207086294218137981">Não existe nenhum cabeçalho de nível 4 seguinte.</translation>
-<translation id="1212770441379271564">Os próximos atalhos não são comandos do ChromeVox, mas continuam a ser úteis para tirar o máximo partido do Chrome.
+<translation id="930352430233493729">Os próximos atalhos não são comandos do ChromeVox, mas continuam a ser úteis para tirar o máximo partido do Saulium.
     Para avançar em itens acionáveis, como botões e links, prima a tecla Tab. Para recuar, prima Shift + Tab.
-    Para entrar na caixa de endereço do navegador Chrome, também denominada caixa geral, prima Control + L.
+    Para entrar na caixa de endereço do navegador Saulium, também denominada caixa geral, prima Control + L.
     Para abrir e aceder a um novo separador automaticamente, prima Control + T. O cursor está na caixa geral.
     Para fechar um separador, prima Control + W.
     Para avançar entre separadores abertos, utilize Control + Tab.
-    Para abrir o menu do navegador Chrome, prima Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox - A dar voz ao Chrome</translation>
+    Para abrir o menu do navegador Saulium, prima Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox - A dar voz ao Saulium</translation>
 <translation id="1225969361094801578">Cinzento-ardósia escuro</translation>
 <translation id="122928249241119550">mover para a frase anterior</translation>
 <translation id="1230503547248836149">Início da seleção</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Erro gramatical</translation>
 <translation id="2603828437139726540">Avançar um caráter</translation>
 <translation id="2619052155095999743">Inserir</translation>
-<translation id="2619344480613750862">Também pode deslocar-se entre secções no ecrã. Por exemplo, pode deslocar-se entre o Launcher, a prateleira e os seus separadores do Chrome. Para se deslocar para a secção seguinte, deslize rapidamente da esquerda para a direita com quatro dedos. Experimente agora para continuar.</translation>
+<translation id="6862285010967381303">Também pode deslocar-se entre secções no ecrã. Por exemplo, pode deslocar-se entre o Launcher, a prateleira e os seus separadores do Saulium. Para se deslocar para a secção seguinte, deslize rapidamente da esquerda para a direita com quatro dedos. Experimente agora para continuar.</translation>
 <translation id="2624431853467395961">Abrir modo de aprendizagem</translation>
 <translation id="2626530649491650971">clicável</translation>
 <translation id="263637551280112393">Prima Pesquisa + Shift + Espaço</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Diga "cap" antes da letra.</translation>
 <translation id="7533226154149229506">Amarelo-ouro claro</translation>
 <translation id="7543255924852002459">Ignorar etiqueta</translation>
-<translation id="7552432549459840808">Atalhos úteis do Chrome</translation>
+<translation id="4968346463330219220">Atalhos úteis do Saulium</translation>
 <translation id="7553679324939294712">inserir <ph name="INSERT_PHRASE" /> antes de <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apóstrofo}} *{{{$$COUNT} apóstrofos}}</translation>
 <translation id="7569983096843329377">Preto</translation>

@@ -178,7 +178,7 @@
         Site settings
       </message>
       <message name="IDS_NO_SUPPORT_FOR_LAUNCH_SETTINGS" desc="Text to show in a toast when a user clicks on a site settings shortcut but that feature is not supported by the browser.">
-        To open site settings, update or reinstall <ph name="BROWSER_NAME">%1$s<ex>Chrome</ex></ph>
+        To open site settings, update or reinstall <ph name="BROWSER_NAME">%1$s<ex>Saulium</ex></ph>
       </message>
       <!-- Select host browser dialog -->
       <message name="IDS_CHOOSE_HOST_BROWSER_DIALOG_TITLE" desc="Title for the host browser picker dialog, which is used to ask users to pick a browser to launch the installed WebAPK.">
@@ -191,7 +191,7 @@
         CLOSE
       </message>
       <message name="IDS_HOST_BROWSER_ITEM_NOT_SUPPORTING_WEBAPKS" desc="Text for the host browser item that doesn't support WebAPKs on the choose host browser dialog. ">
-        <ph name="BROWSER_NAME">%1$s<ex>Chrome</ex></ph>\nUnsupported
+        <ph name="BROWSER_NAME">%1$s<ex>Saulium</ex></ph>\nUnsupported
       </message>
       <message name="IDS_INSTALL_HOST_BROWSER_DIALOG_TITLE" desc="Title for the dialog to install the host browser to launch the WebAPK.">
         <ph name="APP_NAME">%1$s<ex>Progressive Web Apps</ex></ph> requires the following app:

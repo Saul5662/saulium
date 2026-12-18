@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">zruš</translation>
 <translation id="1206619573307042055">pohyblivý prvok</translation>
 <translation id="1207086294218137981">Žiadny ďalší nadpis štvrtej úrovne</translation>
-<translation id="1212770441379271564">Nasledujúce skratky nie sú príkazy čítačky ChromeVox, ale sú stále veľmi užitočné a pomôžu vám naplno využívať Chrome.
+<translation id="930352430233493729">Nasledujúce skratky nie sú príkazy čítačky ChromeVox, ale sú stále veľmi užitočné a pomôžu vám naplno využívať Saulium.
     Ak chcete prechádzať dopredu medzi klikateľnými položkami, ako sú tlačidlá a odkazy, stláčajte kláves Tab. Ak chcete prechádzať dozadu, stláčajte klávesy Shift + Tab.
-    Ak chcete aktivovať panel s adresou prehliadača Chrome (nazývaný tiež všeobecné pole), stlačte klávesy Control + L.
+    Ak chcete aktivovať panel s adresou prehliadača Saulium (nazývaný tiež všeobecné pole), stlačte klávesy Control + L.
     Ak chcete otvoriť novú kartu a automaticky na ňu prejsť, stlačte klávesy Ctrl + T. Kurzor sa presunie do omniboxu.
     Ak chcete zavrieť kartu, stlačte kombináciu klávesov Ctrl + W.
     Ak chcete prechádzať dopredu medzi otvorenými kartami, stlačte kombináciu klávesov Ctrl + Tab.
-    Ak chcete otvoriť ponuku prehliadača Chrome, stlačte kombináciu klávesov Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – hlas prehliadača Chrome</translation>
+    Ak chcete otvoriť ponuku prehliadača Saulium, stlačte kombináciu klávesov Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – hlas prehliadača Saulium</translation>
 <translation id="1225969361094801578">Tmavobridlicovosivá</translation>
 <translation id="122928249241119550">prejdi na predchádzajúcu vetu</translation>
 <translation id="1230503547248836149">Začiatok výberu</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Gramatická chyba</translation>
 <translation id="2603828437139726540">Posunúť o znak vpred</translation>
 <translation id="2619052155095999743">Vložiť</translation>
-<translation id="2619344480613750862">Môžete tiež prechádzať medzi sekciami obrazovky Môžete napríklad prechádzať medzi spúšťačom, poličkou a kartami Chromu. Ak chcete prejsť na nasledujúcu sekciu, potiahnite štyrmi prstami zľava doprava. Ak chcete pokračovať, vyskúšajte to.</translation>
+<translation id="6862285010967381303">Môžete tiež prechádzať medzi sekciami obrazovky Môžete napríklad prechádzať medzi spúšťačom, poličkou a kartami Chromu. Ak chcete prejsť na nasledujúcu sekciu, potiahnite štyrmi prstami zľava doprava. Ak chcete pokračovať, vyskúšajte to.</translation>
 <translation id="2624431853467395961">Otvoriť režim učenia</translation>
 <translation id="2626530649491650971">kliknuteľné</translation>
 <translation id="263637551280112393">Stlačte kláves vyhľadávania + Shift + medzerník</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">Povedať pred písmenom „veľké“</translation>
 <translation id="7533226154149229506">Svetlá žltá</translation>
 <translation id="7543255924852002459">Štítok zahodenia</translation>
-<translation id="7552432549459840808">Užitočné skratky Chromu</translation>
+<translation id="4968346463330219220">Užitočné skratky Chromu</translation>
 <translation id="7553679324939294712">vlož <ph name="INSERT_PHRASE" /> pred výraz <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrof}} *{{{$$COUNT} apostrofy}}</translation>
 <translation id="7569983096843329377">Čierna</translation>

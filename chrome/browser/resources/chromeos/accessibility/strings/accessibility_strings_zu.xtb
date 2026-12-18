@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">khansela</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Asikho isihloko esilandelayo seleveli engu-4</translation>
-<translation id="1212770441379271564">Izinqamuleli ezimbalwa ezilandelayo akuyona imiyalo ye-ChromeVox, kodwa zisengasebenziseka kakhulu ukuze kutholwe okuningi kusukela ku-Chrome.
+<translation id="930352430233493729">Izinqamuleli ezimbalwa ezilandelayo akuyona imiyalo ye-ChromeVox, kodwa zisengasebenziseka kakhulu ukuze kutholwe okuningi kusukela ku-Saulium.
     Ukuze kuzulazulwe kuyiwe phambili ngezinto zesenzo ezifana nezinkinobho nezixhumanisi, cindezela ukhiye othi Ithebhu. Ukuze uzulazule uye emuva, cindezela okuthi Shift+Tab.
-    Ukuze ufake ibhokisi lekheli lesiphequluli se-Chrome, eliphinda libizwe nge-omnibox, cindezela ku-Control + L.
+    Ukuze ufake ibhokisi lekheli lesiphequluli se-Saulium, eliphinda libizwe nge-omnibox, cindezela ku-Control + L.
     Ukuze uvule uphinde uye kuthebhu entsha ngokuzenzakalelayo, cindezela ku-Control+T. I-cursor yakho izoba ku-omnibox.
     Ukuze uvale ithebhu, cindezela ku-Control+W.
     Ukuze uye phambili phakathi kwamathebhu avuliwe, sebenzisa i-Control+Tab.
-    Ukuze uvule imenyu yesiphequluli se-Chrome, cindezela ku-Alt+F.</translation>
-<translation id="1213216066620407844">I-ChromeVox - Inikeza izwi ku-Chrome</translation>
+    Ukuze uvule imenyu yesiphequluli se-Saulium, cindezela ku-Alt+F.</translation>
+<translation id="660094910183740780">I-ChromeVox - Inikeza izwi ku-Saulium</translation>
 <translation id="1225969361094801578">Okumpunga kakhulu kwe-slate</translation>
 <translation id="122928249241119550">hambisa emushweni odlule</translation>
 <translation id="1230503547248836149">Ukuqala kokukhethwa</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Iphutha lohlelo lolimi</translation>
 <translation id="2603828437139726540">Hamba phambili ngohlamvu olulodwa</translation>
 <translation id="2619052155095999743">Faka</translation>
-<translation id="2619344480613750862">Ungahamba naphakathi kwezigaba zesikrini. Ngokwesibonelo, ungahamba phakathi kwesiqalisi, ishalufu, namathebhu akho e-Chrome. Ukuze uye esigabeni esilandelayo, swayipha kusuka kwesobunxele kuya kwesokudla ngeminwe emine. Kuzame manje ukuze uqhubeke.</translation>
+<translation id="6862285010967381303">Ungahamba naphakathi kwezigaba zesikrini. Ngokwesibonelo, ungahamba phakathi kwesiqalisi, ishalufu, namathebhu akho e-Saulium. Ukuze uye esigabeni esilandelayo, swayipha kusuka kwesobunxele kuya kwesokudla ngeminwe emine. Kuzame manje ukuze uqhubeke.</translation>
 <translation id="2624431853467395961">Vula imodi yokufunda</translation>
 <translation id="2626530649491650971">iyachofozeka</translation>
 <translation id="263637551280112393">Cindezela ku-Search+Shift+Space</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Khuluma uthi "ikhephu" ngaphambi kohlamvu</translation>
 <translation id="7533226154149229506">I-Light Golden Rod Yellow</translation>
 <translation id="7543255924852002459">Ilebula yokulahla</translation>
-<translation id="7552432549459840808">Izinqamuleli ezinosizo ze-Chrome</translation>
+<translation id="4968346463330219220">Izinqamuleli ezinosizo ze-Saulium</translation>
 <translation id="7553679324939294712">Faka u-<ph name="INSERT_PHRASE" /> ngaphambili kuka-<ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.okufakwayo {$$COUNT :number} .qondanisa $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">Mnyama</translation>

@@ -7,9 +7,9 @@
 <translation id="1046742265332833834">Motyw niebieski</translation>
 <translation id="1070329623210597193">Pliki, które ta witryna może wyświetlać lub edytować</translation>
 <translation id="1074758928858737435">Możesz poprosić o wyświetlenie witryn w wersji na komputer</translation>
-<translation id="1089791933924803646">Otrzymuj sugestie Chrome w innych aplikacjach</translation>
+<translation id="3809566496325030709">Otrzymuj sugestie Saulium w innych aplikacjach</translation>
 <translation id="1109482864356262001">Nie będą działać funkcje, które potrzebują czujników ruchu lub światła</translation>
-<translation id="1126523729897810826">Wykonaj te sugerowane działania, aby w pełni wykorzystać możliwości Chrome</translation>
+<translation id="108139174226183149">Wykonaj te sugerowane działania, aby w pełni wykorzystać możliwości Saulium</translation>
 <translation id="113098737392899175">Gdy klawiatura jest podłączona, poruszaj się po stronach przy użyciu kursora tekstowego</translation>
 <translation id="1148624853678088576">Wszystko gotowe</translation>
 <translation id="1178015372320901893">Plansza dolna Moje skróty</translation>
@@ -18,7 +18,7 @@
 <translation id="1192844206376121885">Spowoduje to usunięcie wszystkich danych i plików cookie zapisanych przez stronę <ph name="ORIGIN" />.</translation>
 <translation id="1199963004393929848">Motyw zielony</translation>
 <translation id="1201402288615127009">Dalej</translation>
-<translation id="1240190568154816272">Wskazówki dotyczące Chrome</translation>
+<translation id="5464702445293005370">Wskazówki dotyczące Saulium</translation>
 <translation id="1242008676835033345">Umieszczono na <ph name="WEBSITE_URL" /></translation>
 <translation id="1263609676484797429">Kliknij Aplikacje &gt; Aplikacje domyślne.</translation>
 <translation id="1264694639515903274">Teraz możesz dostosować stronę główną</translation>
@@ -39,7 +39,7 @@
 <translation id="1409338233051621926">Kliknij Aplikacje, a potem Aplikacje domyślne</translation>
 <translation id="1414315029670184034">Nie zezwalaj witrynom na używanie kamery</translation>
 <translation id="1415402041810619267">URL obcięty</translation>
-<translation id="1415855080660575082">Pozwól Chrome udostępniać ostatnie karty swojemu urządzeniu, aby były one widoczne na nim na liście aplikacji i w wynikach wyszukiwania. Tę funkcję możesz w każdej chwili włączyć lub wyłączyć w ustawieniach Chrome.</translation>
+<translation id="1366206358642717483">Pozwól Saulium udostępniać ostatnie karty swojemu urządzeniu, aby były one widoczne na nim na liście aplikacji i w wynikach wyszukiwania. Tę funkcję możesz w każdej chwili włączyć lub wyłączyć w ustawieniach Saulium.</translation>
 <translation id="1420688843103859429">Przechodź do przodu i do tyłu, przesuwając 2 palcami po touchpadzie</translation>
 <translation id="1442081309487427303">Włącz linki w Trybie czytania</translation>
 <translation id="1448064542941920355">Zmniejsz powiększenie</translation>
@@ -54,7 +54,7 @@
 <translation id="1538031354170655462">Strony zwykle używają komunikacji Near Field Communication (NFC) do obsługi tagów lub urządzeń w pobliżu, na przykład do skanowania identyfikatorów lub dokonywania płatności zbliżeniowych</translation>
 <translation id="1547123415014299762">Pliki cookie innych firm są dozwolone</translation>
 <translation id="1565353932454306569"><ph name="ORIGIN" /> – aby zamknąć pełny ekran, przeciągnij od krawędzi ekranu.</translation>
-<translation id="1569054338208717605">Witryny będą działać szybciej dzięki mechanizmowi V8 w przeglądarce Chrome, ale będzie ona trochę mniej odporna na ataki</translation>
+<translation id="2775464552375798337">Witryny będą działać szybciej dzięki mechanizmowi V8 w przeglądarce Saulium, ale będzie ona trochę mniej odporna na ataki</translation>
 <translation id="1593426485665524382">Nowe działania są dostępne u góry ekranu</translation>
 <translation id="1594521731409209842">Aby zmienić rozmiar zdjęcia, ściągnij ekran palcami</translation>
 <translation id="1599268789440304082">Otwarto planszę konfiguracji</translation>
@@ -81,7 +81,7 @@
 <translation id="1781533683087883868">Wyłącz linki w Trybie czytania</translation>
 <translation id="1785415724048343560">Polecane dla wygody przeglądania</translation>
 <translation id="1796588414813960292">Funkcje, które wymagają dźwięku, nie będą działać</translation>
-<translation id="1816835383954230954">Gdy ta opcja jest włączona, Chrome działa szybciej, a funkcje używające JavaScriptu powinny działać zgodnie z założeniami. Po jej wyłączeniu wydajność spada, ale mechanizm V8 jest bardziej odporny na ataki.</translation>
+<translation id="6471581754407078335">Gdy ta opcja jest włączona, Saulium działa szybciej, a funkcje używające JavaScriptu powinny działać zgodnie z założeniami. Po jej wyłączeniu wydajność spada, ale mechanizm V8 jest bardziej odporny na ataki.</translation>
 <translation id="1818308510395330587">Aby w aplikacji <ph name="APP_NAME" /> można było korzystać z rzeczywistości rozszerzonej, włącz też aparat w <ph name="BEGIN_LINK" />ustawieniach Androida<ph name="END_LINK" />.</translation>
 <translation id="1822318649925991542">Zmień położenie, aby dostosować przeglądanie do własnych potrzeb</translation>
 <translation id="1848033246551405023">Czcionka Sans Serif</translation>
@@ -139,7 +139,7 @@
 <translation id="2347601491101454548">Plansza dolna Moje skróty otwarta do połowy wysokości</translation>
 <translation id="2359808026110333948">Dalej</translation>
 <translation id="2364212713469273030"><ph name="ORIGIN" /> – aby zamknąć pełny ekran, przeciągnij od góry i przesuń palcem od lewej lub prawej krawędzi.</translation>
-<translation id="2379925928934107488">Stosuj ciemny motyw witryn w przypadkach, w których stosuje go Chrome, tam, gdzie to możliwe</translation>
+<translation id="2265723169633191887">Stosuj ciemny motyw witryn w przypadkach, w których stosuje go Saulium, tam, gdzie to możliwe</translation>
 <translation id="2390272837142897736">Zwiększ powiększenie</translation>
 <translation id="2397689164757137845">Dozwolona • Dokładna</translation>
 <translation id="2402980924095424747"><ph name="MEGABYTES" /> MB</translation>
@@ -151,7 +151,7 @@
 <translation id="2433507940547922241">Wygląd</translation>
 <translation id="2434158240863470628">Ukończono pobieranie <ph name="SEPARATOR" /> <ph name="BYTES_DOWNLOADED" /></translation>
 <translation id="2442870161001914531">Zawsze żądaj strony na komputery</translation>
-<translation id="2445311670906052406">Chrome udostępnia teraz ostatnie karty Twojemu urządzeniu. Zobaczysz je na liście aplikacji na urządzeniu i w wynikach wyszukiwania. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Chrome.</translation>
+<translation id="3154192045561131895">Saulium udostępnia teraz ostatnie karty Twojemu urządzeniu. Zobaczysz je na liście aplikacji na urządzeniu i w wynikach wyszukiwania. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Saulium.</translation>
 <translation id="245322989586167203">Strony zwykle łączą się z portami szeregowymi w celu obsługi funkcji związanych z przesyłaniem danych, na przykład aby skonfigurować sieć</translation>
 <translation id="2469312991797799607">Spowoduje to usunięcie wszystkich danych i plików cookie powiązanych z grupą <ph name="ORIGIN" /> i znajdującymi się w niej stronami</translation>
 <translation id="2482878487686419369">Powiadomienia</translation>
@@ -162,7 +162,7 @@
 <translation id="2536779053640817375">Dozwolona jednorazowo • Dokładna</translation>
 <translation id="2544997614631598250">Kolor motywu: ciemny</translation>
 <translation id="2546283357679194313">Pliki cookie i dane witryn</translation>
-<translation id="2553552004849639664">Uzyskaj w Chrome najlepszą ochronę przed zagrożeniami online</translation>
+<translation id="3215420583048297727">Uzyskaj w Saulium najlepszą ochronę przed zagrożeniami online</translation>
 <translation id="2570922361219980984">Dostęp do lokalizacji jest wyłączony też na tym urządzeniu. Włącz go w <ph name="BEGIN_LINK" />Ustawieniach Androida<ph name="END_LINK" />.</translation>
 <translation id="2586657967955657006">Schowek</translation>
 <translation id="2588271083332682494">Utrzymuj porządek dzięki grupom kart</translation>
@@ -187,13 +187,13 @@
 <translation id="2795716239552913152">Strony zwykle używają lokalizacji w celu dobierania funkcji lub informacji, na przykład wiadomości lokalnych lub sklepów w pobliżu</translation>
 <translation id="2800760947029405028">Prześlij obraz</translation>
 <translation id="2802908157808345702">Nie zezwalaj stronom na wysyłanie wyskakujących okienek ani używanie przekierowań</translation>
-<translation id="2814830417943086299">Chrome wyświetla teraz ostatnie karty na liście aplikacji i w wynikach wyszukiwania na urządzeniu. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Chrome.</translation>
+<translation id="400546719001537677">Saulium wyświetla teraz ostatnie karty na liście aplikacji i w wynikach wyszukiwania na urządzeniu. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Saulium.</translation>
 <translation id="2822354292072154809">Czy na pewno chcesz zresetować wszystkie uprawnienia witryny dla obiektu <ph name="CHOSEN_OBJECT_NAME" />?</translation>
-<translation id="2848335882304088250">Teraz możesz w pełni korzystać z możliwości Chrome na swoim urządzeniu.</translation>
+<translation id="3666564940547480259">Teraz możesz w pełni korzystać z możliwości Saulium na swoim urządzeniu.</translation>
 <translation id="2850913818900871965">Żądaj wersji na urządzenia mobilne</translation>
 <translation id="2870560284913253234">Witryna</translation>
 <translation id="2874939134665556319">Poprzedni utwór</translation>
-<translation id="2890412325133442491">Ustawienia domyślne Chrome</translation>
+<translation id="1020832829433670565">Ustawienia domyślne Saulium</translation>
 <translation id="2891975107962658722">Nie zezwalaj witrynie na zapisywanie danych na Twoim urządzeniu</translation>
 <translation id="2903493209154104877">Adresy</translation>
 <translation id="2903764741244499151">Witryny mogą automatycznie włączać obraz w obrazie. Dzięki temu możesz kontynuować oglądanie filmu, a jednocześnie zyskać miejsce na ekranie na inne zadania.</translation>
@@ -269,7 +269,7 @@
 <translation id="3678318839615834650">Plansza dolna kart na stronie nowej karty otwarta na całą wysokość</translation>
 <translation id="3697164069658504920">Gdy ta opcja jest włączona, strony internetowe mogą prosić o zgodę na używanie urządzeń USB. Gdy jest wyłączona, strony nie mogą używać urządzeń USB.</translation>
 <translation id="3703430731944883733">Zarządzaj plikiem danych</translation>
-<translation id="3707034683772193706">Witryna, którą odwiedzasz, może zapisywać w Chrome niewielką ilość informacji, głównie po to, żeby potwierdzić, że nie jesteś botem.</translation>
+<translation id="4224812509695693392">Witryna, którą odwiedzasz, może zapisywać w Saulium niewielką ilość informacji, głównie po to, żeby potwierdzić, że nie jesteś botem.</translation>
 <translation id="3708684582558000260">Nie zezwalaj witrynom na kontynuowanie przesyłania lub odbierania danych po zamknięciu</translation>
 <translation id="3709818294139939629">Usunięto dostęp witryny do pliku</translation>
 <translation id="3721953990244350188">Zamknij i pokaż kolejne dostępne działanie</translation>
@@ -285,10 +285,10 @@
 <translation id="3823453485268218808">Czcionka o stałej szerokości znaków</translation>
 <translation id="3826050100957962900">Logowanie przez inną usługę</translation>
 <translation id="3835233591525155343">Korzystanie z urządzenia</translation>
-<translation id="3843916486309149084">Chrome ponownie zablokuje pliki cookie dzisiaj</translation>
+<translation id="5685388068013006302">Saulium ponownie zablokuje pliki cookie dzisiaj</translation>
 <translation id="385051799172605136">Wstecz</translation>
 <translation id="3859306556332390985">Przewiń do przodu</translation>
-<translation id="3870711497942672548">Dostosuj Chrome za pomocą spersonalizowanych kolorów i obrazów na stronie głównej</translation>
+<translation id="1082389871234326244">Dostosuj Saulium za pomocą spersonalizowanych kolorów i obrazów na stronie głównej</translation>
 <translation id="389521680295183045">Witryny mogą prosić o pozwolenie na sprawdzanie, kiedy używasz urządzenia</translation>
 <translation id="3895926599014793903">Wymuś powiększenie</translation>
 <translation id="3922092564198021702">Na telefonie otwórz Ustawienia.</translation>
@@ -310,7 +310,7 @@
 <translation id="4046123991198612571">Następny utwór</translation>
 <translation id="4077310749977440510">Strony zwykle odczytują zawartość schowka na przykład w celu zachowania formatowania kopiowanego tekstu</translation>
 <translation id="4082080074595021446">Wyjątki dla konkretnych witryn są niedozwolone, ponieważ urządzenie z Androidem nie ma wystarczającej ilości pamięci RAM.</translation>
-<translation id="4089304748532599471">Zmieniono niektóre ustawienia Chrome</translation>
+<translation id="3893509831742866744">Zmieniono niektóre ustawienia Saulium</translation>
 <translation id="4149890623864272035">Czy na pewno chcesz usunąć wszystkie dane lokalne, w tym pliki cookie, i zresetować wszystkie uprawnienia tej witryny?</translation>
 <translation id="4149994727733219643">Uproszczony widok stron internetowych</translation>
 <translation id="4151930093518524179">Domyślne powiększenie</translation>
@@ -332,18 +332,18 @@
 <translation id="42981349822642051">Rozwiń</translation>
 <translation id="4310738531374808763">Dostosowywanie strony głównej</translation>
 <translation id="4336219115486912529">{COUNT,plural, =1{Wygasa jutro}few{Wygasa za # dni}many{Wygasa za # dni}other{Wygasa za # dnia}}</translation>
-<translation id="4336371609622603229">Dostosuj Chrome, wybierając niestandardowy motyw</translation>
+<translation id="2773042113488729613">Dostosuj Saulium, wybierając niestandardowy motyw</translation>
 <translation id="4338831206024587507">Wszystkie witryny w domenie <ph name="DOMAIN" /></translation>
 <translation id="4340799661701629185">Nie zezwalaj witrynom na wysyłanie powiadomień</translation>
 <translation id="4341577178275615435">Aby włączyć lub wyłączyć przeglądanie przy użyciu kursora, użyj skrótu F7</translation>
 <translation id="4402755511846832236">Nie pozwalaj stronom sprawdzać, czy aktualnie używasz urządzenia</translation>
-<translation id="4412683424767388419">Plansza dolna Kolory Chrome otwarta do połowy wysokości</translation>
+<translation id="36828804316311536">Plansza dolna Kolory Saulium otwarta do połowy wysokości</translation>
 <translation id="4412992751769744546">Zezwalaj na pliki cookie innych firm</translation>
 <translation id="4425416282877905577">Czcionka Serif</translation>
 <translation id="443121186588148776">Port szeregowy</translation>
 <translation id="4434045419905280838">Pop-upy i przekierowania</translation>
 <translation id="443552056913301231">Spowoduje to usunięcie wszystkich danych lokalnych, w tym plików cookie, oraz zresetowanie wszystkich uprawnień witryny <ph name="ORIGIN" /></translation>
-<translation id="4441527683895888777">Plansza dolna Kolory Chrome otwarta na całą wysokość</translation>
+<translation id="7221525609658457565">Plansza dolna Kolory Saulium otwarta na całą wysokość</translation>
 <translation id="4468959413250150279">Wycisz dźwięk na konkretnej stronie.</translation>
 <translation id="4475912480633855319">{COOKIES,plural, =1{# plik cookie}few{# pliki cookie}many{# plików cookie}other{# pliku cookie}}</translation>
 <translation id="4478158430052450698">Łatwiejsze dostosowywanie powiększenia w różnych witrynach</translation>
@@ -364,7 +364,7 @@
 <translation id="4652266463001779298">Niedozwolone</translation>
 <translation id="4663373278480897665">Zezwolono na dostęp do kamery</translation>
 <translation id="4670064810192446073">Rzeczywistość wirtualna</translation>
-<translation id="4672315773691449562">Kliknij Przeglądarka, a potem Chrome</translation>
+<translation id="7759679380493331061">Kliknij Przeglądarka, a potem Saulium</translation>
 <translation id="4676059169848868271">Aby umożliwić <ph name="APP_NAME" /> śledzenie rąk, włącz tę opcję w <ph name="BEGIN_LINK" />ustawieniach systemu<ph name="END_LINK" />.</translation>
 <translation id="4688045258817337666">Zarządzanie kartami</translation>
 <translation id="4722332387043141878">Strony zwykle używają dostępnych na urządzeniu czujników ruchu i światła do obsługi funkcji takich jak rzeczywistość wirtualna czy śledzenie aktywności</translation>
@@ -385,7 +385,7 @@
 <translation id="4945443401464700059">Witryna <ph name="SITE" /> nie może używać Twoich danych na</translation>
 <translation id="4953688446973710931">Gdy ta opcja jest włączona, strony internetowe mogą prosić o zgodę na automatyczne pobieranie kilku plików. Gdy jest wyłączona, strony nie mogą automatycznie pobierać kilku plików.</translation>
 <translation id="4972737347717125191">Strony mogą prosić o zgodę na używanie urządzeń i danych rzeczywistości wirtualnej</translation>
-<translation id="4973805849704516244">Plansza dolna Kolory Chrome</translation>
+<translation id="1124785933693288226">Plansza dolna Kolory Saulium</translation>
 <translation id="497421865427891073">Dalej</translation>
 <translation id="4976702386844183910">Ostatnia wizyta <ph name="DATE" /></translation>
 <translation id="4978178243417029856">Więcej informacji o kanale Discover</translation>
@@ -402,7 +402,7 @@
 <translation id="509133520954049755">Żądaj wersji na komputery</translation>
 <translation id="5091663350197390230">Gdy ta opcja jest włączona, strony internetowe mogą używać JavaScriptu. Gdy jest wyłączona, nie mogą tego robić.</translation>
 <translation id="5099358668261120049">Spowoduje to usunięcie wszystkich danych i plików cookie zapisanych przez stronę <ph name="ORIGIN" /> lub jej aplikację na ekranie głównym.</translation>
-<translation id="5116239826668864748">Teraz możesz używać Chrome za każdym razem, gdy klikniesz link w wiadomościach, dokumentach i w innych aplikacjach</translation>
+<translation id="3179544851539351400">Teraz możesz używać Saulium za każdym razem, gdy klikniesz link w wiadomościach, dokumentach i w innych aplikacjach</translation>
 <translation id="5123685120097942451">Karta incognito</translation>
 <translation id="512938610812707830">Plansza dolna kolekcji motywów wyglądu strony Nowa karta, otwarta na całą wysokość</translation>
 <translation id="5137460097045297858">Plansza dolna kart Discover otwarta do połowy wysokości</translation>
@@ -435,7 +435,7 @@
 <translation id="5515432237048785579">Plansza dolna karty Discover otwarta na całą wysokość</translation>
 <translation id="5516455585884385570">Otwórz ustawienia powiadomień</translation>
 <translation id="5527111080432883924">Pytaj, czy zezwolić stronom na odczytywanie tekstu i obrazów ze schowka (zalecane)</translation>
-<translation id="5555115555607204100">Działanie witryn nie będzie przyspieszane za pomocą mechanizmu V8 w przeglądarce Chrome, ale będzie ona trochę bardziej odporna na ataki</translation>
+<translation id="6142063648189921493">Działanie witryn nie będzie przyspieszane za pomocą mechanizmu V8 w przeglądarce Saulium, ale będzie ona trochę bardziej odporna na ataki</translation>
 <translation id="5556459405103347317">Odśwież</translation>
 <translation id="5591840828808741583">Zablokowano: <ph name="SITE_NAME" /></translation>
 <translation id="5617702678271228680">Plansza dolna kart na stronie nowej karty</translation>
@@ -445,7 +445,7 @@
 <translation id="5668404140385795438">Zignoruj żądanie strony, gdy chce zapobiec powiększeniu widoku</translation>
 <translation id="5668843533782548925">Strony są wolniejsze, ale bezpieczniejsze</translation>
 <translation id="5677928146339483299">Zablokowane</translation>
-<translation id="5679089750838794164">Chrome może teraz wyświetlać sugestie w innych aplikacjach na podstawie Twoich danych przeglądania, takich jak ostatnia historia przeglądania. Dane te są bezpiecznie przetwarzane na Twoim urządzeniu. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Chrome.</translation>
+<translation id="8803986086804536798">Saulium może teraz wyświetlać sugestie w innych aplikacjach na podstawie Twoich danych przeglądania, takich jak ostatnia historia przeglądania. Dane te są bezpiecznie przetwarzane na Twoim urządzeniu. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Saulium.</translation>
 <translation id="5689516760719285838">Lokalizacja</translation>
 <translation id="5690795753582697420">Kamera jest wyłączona w ustawieniach Androida</translation>
 <translation id="5700761515355162635">Pliki cookie innych firm są dozwolone</translation>
@@ -491,7 +491,7 @@
 <translation id="6012967556075291653">Przypięty skrót</translation>
 <translation id="6013003831291591200">Zadanie ukończone</translation>
 <translation id="6015775454662021376">Zarządzaj dostępem tej strony do Twojego urządzenia</translation>
-<translation id="6022659036123304283">Dostosuj Chrome do swoich potrzeb</translation>
+<translation id="8623392974973589389">Dostosuj Saulium do swoich potrzeb</translation>
 <translation id="6040143037577758943">Zamknij</translation>
 <translation id="6042308850641462728">Więcej</translation>
 <translation id="6064125863973209585">Ukończenie pobierania plików</translation>
@@ -499,19 +499,19 @@
 <translation id="6085954183010297841">Usunąć uprawnienia do edycji pliku? <ph name="FILE" /></translation>
 <translation id="6104860901391833523">Gdy ta opcja jest włączona, strony internetowe mogą automatycznie włączać obraz w obrazie. Gdy jest wyłączona, strony nie mogą automatycznie włączać obrazu w obrazie.</translation>
 <translation id="6120483543004435978">Gdy ta opcja jest włączona, strony internetowe mogą prosić o pozwolenie na sprawdzanie, kiedy używasz urządzenia. Gdy jest wyłączona, strony nie mogą się dowiedzieć, kiedy używasz urządzenia.</translation>
-<translation id="612871598708395517">Ukryj opcję „Otrzymuj sugestie Chrome w innych aplikacjach”</translation>
+<translation id="7829958101344655262">Ukryj opcję „Otrzymuj sugestie Saulium w innych aplikacjach”</translation>
 <translation id="615886654739818377">Nie zezwalaj stronom na zarządzanie oknami na wszystkich wyświetlaczach</translation>
 <translation id="6165508094623778733">Dowiedz się więcej</translation>
 <translation id="6171020522141473435">Gdy ta opcja jest włączona, strony internetowe mogą prosić o zgodę na używanie urządzeń Bluetooth. Gdy jest wyłączona, strony nie mogą używać urządzeń Bluetooth.</translation>
 <translation id="6177128806592000436">Twoje połączenie z tą witryną nie jest bezpieczne</translation>
 <translation id="6181444274883918285">Dodaj witrynę do wyjątków</translation>
-<translation id="6194967801833346599">{DAYS,plural, =1{Chrome ponownie zablokuje pliki cookie jutro}few{Do ponownego zablokowania plików cookie pozostały # dni}many{Do ponownego zablokowania plików cookie pozostało # dni}other{Do ponownego zablokowania plików cookie pozostało # dnia}}</translation>
+<translation id="6475391947170729955">{DAYS,plural, =1{Saulium ponownie zablokuje pliki cookie jutro}few{Do ponownego zablokowania plików cookie pozostały # dni}many{Do ponownego zablokowania plików cookie pozostało # dni}other{Do ponownego zablokowania plików cookie pozostało # dnia}}</translation>
 <translation id="6196640612572343990">Blokuj pliki cookie innych firm</translation>
 <translation id="6207207788774442484">Usuwanie danych i resetowanie uprawnień</translation>
 <translation id="6211409961905616543">Strony mogą używać czujników ruchu i światła</translation>
 <translation id="6218508144653756827">Motyw fuksjowy</translation>
 <translation id="6231752747840485235">Odinstalować aplikację „<ph name="APP_NAME" />”?</translation>
-<translation id="6234351944623978659">Kliknij Przeglądarka &gt; Chrome.</translation>
+<translation id="1011042330225441997">Kliknij Przeglądarka &gt; Saulium.</translation>
 <translation id="6260830281887654268">Plansza dolna kolekcji motywów wyglądu strony Nowa karta otwarta do połowy wysokości</translation>
 <translation id="6262279340360821358">Zablokowane: <ph name="PERMISSION_1" /> i <ph name="PERMISSION_2" /></translation>
 <translation id="6270391203985052864">Witryny mogą prosić o zgodę na wysyłanie powiadomień</translation>
@@ -559,7 +559,7 @@
 <translation id="6787751205395685251">Wybierz opcję dla <ph name="SITE_NAME" /></translation>
 <translation id="6790428901817661496">Odtwórz</translation>
 <translation id="6818926723028410516">Wybierz elementy</translation>
-<translation id="6838525730752203626">Używaj domyślnie Chrome</translation>
+<translation id="4519813888708709542">Używaj domyślnie Saulium</translation>
 <translation id="6840760312327750441">Aby pogrupować karty, naciśnij i przytrzymaj jedną z nich. Następnie przeciągnij ją na inną kartę.</translation>
 <translation id="6842868554183332230">Witryny zwykle wykrywają, kiedy używasz urządzenia, aby określić Twoją dostępność w aplikacjach do czatowania</translation>
 <translation id="6864395892908308021">To urządzenie nie obsługuje NFC</translation>
@@ -601,9 +601,9 @@
 <translation id="7279851812866769760">Udostępnianie kontaktów</translation>
 <translation id="7282197670900591579">Motyw cytrynowy</translation>
 <translation id="728412880473384942">Strony są szybsze, ale mniej bezpieczne</translation>
-<translation id="7352902948037373520">Zarządzaj w <ph name="BEGIN_LINK1" />ustawieniach Androida<ph name="END_LINK1" />
+<translation id="4327263878186124564">Zarządzaj w <ph name="BEGIN_LINK1" />ustawieniach Androida<ph name="END_LINK1" />
 
-Ochrona zaawansowana kontroluje te ustawienia Chrome:</translation>
+Ochrona zaawansowana kontroluje te ustawienia Saulium:</translation>
 <translation id="7366415735885268578">Dodawanie strony</translation>
 <translation id="7368695150573390554">Wszystkie dane offline zostaną usunięte</translation>
 <translation id="7369678931043226462">Plansza dolna Dostosuj stronę nowej karty otwarta do połowy wysokości</translation>
@@ -616,7 +616,7 @@ Ochrona zaawansowana kontroluje te ustawienia Chrome:</translation>
 <translation id="7423098979219808738">Najpierw zapytaj</translation>
 <translation id="7423538860840206698">Zablokowano odczytywanie schowka</translation>
 <translation id="7425915948813553151">Ciemny motyw witryn</translation>
-<translation id="7429767477925996803">Kolory Chrome</translation>
+<translation id="4190258516997292270">Kolory Saulium</translation>
 <translation id="746412105358554870">Optymalizacja i zabezpieczenia JavaScriptu</translation>
 <translation id="7478658909253570368">Nie zezwalaj witrynom na łączenie się z portami szeregowymi</translation>
 <translation id="7488573225650545859">Ukrywaj karty Widok na liście aplikacji</translation>
@@ -638,7 +638,7 @@ Ochrona zaawansowana kontroluje te ustawienia Chrome:</translation>
 <translation id="7658239707568436148">Anuluj</translation>
 <translation id="7667547420449112975">Czarnoksiężnik z Krainy Oz</translation>
 <translation id="7681597159868843240">Witryny zwykle używają czujników ruchu urządzenia, aby obsługiwać funkcje takie jak rzeczywistość wirtualna czy monitorowanie aktywności</translation>
-<translation id="7688240020069572972">Ukryj kartę ze wskazówkami dotyczącymi Chrome</translation>
+<translation id="3860921543441216282">Ukryj kartę ze wskazówkami dotyczącymi Saulium</translation>
 <translation id="7719367874908701697">Powiększenie strony</translation>
 <translation id="775043444390799886">Unieważnij uprawnienia</translation>
 <translation id="7758789811447313947">Motyw fioletowy</translation>
@@ -720,7 +720,7 @@ Ochrona zaawansowana kontroluje te ustawienia Chrome:</translation>
 <translation id="8525306231823319788">Pełny ekran</translation>
 <translation id="854876774113449365">Witryny, które odwiedzasz, mogą zawierać umieszczone treści z innych witryn, np. obrazy, reklamy i tekst. Te inne witryny mogą prosić o zgodę na korzystanie z informacji o Tobie zapisanych przez nie podczas przeglądania tych witryn. <ph name="BEGIN_LINK" />Więcej informacji o ustawieniu „Umieszczona treść”<ph name="END_LINK" /></translation>
 <translation id="8549127125482561383">Jak wyświetlać żądania</translation>
-<translation id="8558480467877843976">Teraz możesz używać Chrome za każdym razem, gdy przeglądasz lub klikasz linki w wiadomościach, dokumentach i innych aplikacjach.</translation>
+<translation id="2377001457172325698">Teraz możesz używać Saulium za każdym razem, gdy przeglądasz lub klikasz linki w wiadomościach, dokumentach i innych aplikacjach.</translation>
 <translation id="857943718398505171">Dozwolone (zalecane)</translation>
 <translation id="8593422116412089302">Gdy ta opcja jest włączona, strony internetowe mogą prosić o zgodę na wykorzystanie zapisanych informacji o Tobie. Gdy jest wyłączona, nie mogą o to prosić.</translation>
 <translation id="8609465669617005112">W górę</translation>
@@ -737,19 +737,19 @@ Ochrona zaawansowana kontroluje te ustawienia Chrome:</translation>
 <translation id="8719283222052720129">Przyznaj aplikacji <ph name="APP_NAME" /> uprawnienie w <ph name="BEGIN_LINK" />ustawieniach Androida<ph name="END_LINK" />.</translation>
 <translation id="8721719390026067591">Gdy ta opcja jest włączona, strony internetowe mogą prosić o zgodę na wyszukanie urządzeń Bluetooth. Gdy jest wyłączona, strony nie mogą wyszukiwać urządzeń Bluetooth.</translation>
 <translation id="8725066075913043281">Spróbuj ponownie</translation>
-<translation id="8727043961453758442">W pełni wykorzystuj potencjał Chrome</translation>
+<translation id="1023254228725788259">W pełni wykorzystuj potencjał Saulium</translation>
 <translation id="8730621377337864115">Gotowe</translation>
 <translation id="8737426583868847403">Tutaj pojawią się witryny, dla których zapiszesz niestandardowy poziom powiększenia</translation>
 <translation id="8748714929822124637">Nie zezwalaj stronom na dostęp do innych urządzeń w sieci lokalnej</translation>
 <translation id="8751914237388039244">Wybierz obraz</translation>
 <translation id="8800034312320686233">Strona nie działa?</translation>
 <translation id="8801436777607969138">Zablokuj JavaScript w określonej witrynie.</translation>
-<translation id="8801657293260363985">V8 to mechanizm JavaScript i WebAssembly w Chrome używany do zwiększania wydajności witryny</translation>
+<translation id="8251113309188173737">V8 to mechanizm JavaScript i WebAssembly w Saulium używany do zwiększania wydajności witryny</translation>
 <translation id="8803526663383843427">Kiedy funkcja jest włączona</translation>
 <translation id="8805385115381080995">Przeglądanie działa szybciej, bo witryny rzadziej proszą o potwierdzenie, że jesteś prawdziwą osobą.</translation>
 <translation id="881644524232657178">Gdy ta opcja jest włączona, strony internetowe mogą używać dostępnych na urządzeniu czujników ruchu i światła. Gdy jest wyłączona, strony nie mogą używać czujników.</translation>
 <translation id="8847988622838149491">USB</translation>
-<translation id="8889294078294184559">Witryny, które przeglądasz, mogą sprawdzać te informacje w Chrome i uzyskiwać potwierdzenie z wcześniej odwiedzonej witryny, że prawdopodobnie jesteś prawdziwą osobą.</translation>
+<translation id="4663577763120600988">Witryny, które przeglądasz, mogą sprawdzać te informacje w Saulium i uzyskiwać potwierdzenie z wcześniej odwiedzonej witryny, że prawdopodobnie jesteś prawdziwą osobą.</translation>
 <translation id="8899807382908246773">Uciążliwe reklamy</translation>
 <translation id="8903921497873541725">Powiększ</translation>
 <translation id="8921772741368021346"><ph name="POSITION" />/<ph name="DURATION" /></translation>
@@ -773,7 +773,7 @@ Ochrona zaawansowana kontroluje te ustawienia Chrome:</translation>
 <translation id="913657688200966289">Przyznaj aplikacji <ph name="APP_NAME" /> uprawnienia w <ph name="BEGIN_LINK" />ustawieniach Androida<ph name="END_LINK" />.</translation>
 <translation id="9138037198177304356">Powiadomienia są dozwolone</translation>
 <translation id="9138217887606523162">Obecne powiększenie: <ph name="ZOOM_LEVEL" />%%</translation>
-<translation id="9156722768168878035">Pozwól Chrome wyświetlać ostatnie karty na liście aplikacji i w wynikach wyszukiwania na urządzeniu. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Chrome.</translation>
+<translation id="1730194144010192159">Pozwól Saulium wyświetlać ostatnie karty na liście aplikacji i w wynikach wyszukiwania na urządzeniu. Tę funkcję możesz w każdej chwili wyłączyć w ustawieniach Saulium.</translation>
 <translation id="9162462602695099906">Ten pakiet jest niebezpieczny</translation>
 <translation id="9172068157980844189">Pasek zakładek możesz włączyć, klikając Ustawienia &gt; Wygląd</translation>
 <translation id="9182556968660520230">Nie zezwalaj witrynom na odtwarzanie chronionych treści</translation>

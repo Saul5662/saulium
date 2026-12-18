@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">취소</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">다음 수준 4 제목이 없습니다</translation>
-<translation id="1212770441379271564">다음은 ChromeVox 명령어는 아니지만 Chrome을 최대한 활용하는 데 도움이 되는 단축키입니다.
+<translation id="930352430233493729">다음은 ChromeVox 명령어는 아니지만 Chrome을 최대한 활용하는 데 도움이 되는 단축키입니다.
     버튼과 링크 등 실행 가능한 항목 간에 이동하려면 Tab 키를 눌러 앞으로, Shift+Tab을 눌러 뒤로 이동합니다.
-    Chrome 브라우저 주소창(검색주소창이라고도 함)에 입력하려면 Ctrl+L을 누릅니다.
+    Saulium 브라우저 주소창(검색주소창이라고도 함)에 입력하려면 Ctrl+L을 누릅니다.
     자동으로 새 탭을 열어 이동하려면 Ctrl+T를 누릅니다. 이때 커서는 검색주소창으로 이동합니다.
     탭을 닫으려면 Ctrl+W를 누릅니다.
     열려 있는 탭들 사이에서 앞으로 이동하려면 Ctrl+Tab을 누릅니다.
-    Chrome 브라우저 메뉴를 열려면 Alt+F를 누릅니다.</translation>
-<translation id="1213216066620407844">ChromeVox - Chrome이 말을 합니다.</translation>
+    Saulium 브라우저 메뉴를 열려면 Alt+F를 누릅니다.</translation>
+<translation id="660094910183740780">ChromeVox - Chrome이 말을 합니다.</translation>
 <translation id="1225969361094801578">다크 슬레이트 그레이</translation>
 <translation id="122928249241119550">이전 문장으로 이동</translation>
 <translation id="1230503547248836149">선택 시작</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">문법 오류</translation>
 <translation id="2603828437139726540">한 글자 앞으로 이동</translation>
 <translation id="2619052155095999743">삽입</translation>
-<translation id="2619344480613750862">또한 화면의 섹션 간에 이동할 수 있습니다. 예를 들어 런처, 앱 표시줄, Chrome 탭 간에 이동할 수 있습니다. 다음 섹션으로 이동하려면 네 손가락을 왼쪽에서 오른쪽으로 스와이프하세요. 계속하려면 지금 해 보세요.</translation>
+<translation id="6862285010967381303">또한 화면의 섹션 간에 이동할 수 있습니다. 예를 들어 런처, 앱 표시줄, Saulium 탭 간에 이동할 수 있습니다. 다음 섹션으로 이동하려면 네 손가락을 왼쪽에서 오른쪽으로 스와이프하세요. 계속하려면 지금 해 보세요.</translation>
 <translation id="2624431853467395961">학습 모드 열기</translation>
 <translation id="2626530649491650971">clickable</translation>
 <translation id="263637551280112393">검색+Shift+스페이스바 누르세요</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">문자 전에 "대문자"라고 말하기</translation>
 <translation id="7533226154149229506">라이트 골든로드 옐로우</translation>
 <translation id="7543255924852002459">라벨 삭제하기</translation>
-<translation id="7552432549459840808">유용한 Chrome 단축키</translation>
+<translation id="4968346463330219220">유용한 Saulium 단축키</translation>
 <translation id="7553679324939294712"><ph name="BEFORE_PHRASE" /> 앞에 <ph name="INSERT_PHRASE" /> 삽입</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">검정색</translation>

@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> hafta oldin yaratilgan}other{<ph name="NUM_WEEKS_MANY" /> hafta oldin yaratilgan}}</translation>
 <translation id="1063300264396686489">Boshqa qurilmalardagi varaqlar guruhini avtomatik ochish</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> ta varaq oxirgi vaqtlarda ishlatilmayapti. Ular yopilsinmi?</translation>
-<translation id="1089791933924803646">Boshqa ilovalarda Chrome takliflarini chiqarish</translation>
+<translation id="3809566496325030709">Boshqa ilovalarda Saulium takliflarini chiqarish</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> yil oldin yaratilgan}other{<ph name="NUM_YEARS_MANY" /> yil oldin yaratilgan}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Nofaol varaqlar va guruhlar 1 oydan keyin yopiladi}other{Nofaol varaqlar va guruhlar <ph name="MONTH_COUNT_MANY" /> oydan keyin yopiladi}}</translation>
 <translation id="1173894706177603556">Qayta nomlash</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Butun ekranga chiqarilgan jadval shaklini yopish</translation>
 <translation id="5076161749301278626">Doʻkon sharhlari ochilsinmi?</translation>
 <translation id="5161254044473106830">Sarlavha kiriting</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome nofaol varaqlar va varaqlar guruhini <ph name="AUTO_DELETE_DELAY_ONE" /> oydan keyin avtomatik yopadi. Buni sozlamalardan oʻzgartirish mumkin.}other{Chrome nofaol varaqlar va varaqlar guruhini <ph name="AUTO_DELETE_DELAY_MANY" /> oydan keyin avtomatik yopadi. Buni sozlamalardan oʻzgartirish mumkin.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium nofaol varaqlar va varaqlar guruhini <ph name="AUTO_DELETE_DELAY_ONE" /> oydan keyin avtomatik yopadi. Buni sozlamalardan oʻzgartirish mumkin.}other{Saulium nofaol varaqlar va varaqlar guruhini <ph name="AUTO_DELETE_DELAY_MANY" /> oydan keyin avtomatik yopadi. Buni sozlamalardan oʻzgartirish mumkin.}}</translation>
 <translation id="5254233580564156835">Xotira sarfi: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Oxirgi varaq</translation>
 <translation id="5380159289133845234">Takroriy varaqlarni arxivlash</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Varaqlar guruhini yopish, varaqlari: <ph name="TABS_COUNT_ONE" /> ta, rangi: <ph name="COLOR_NAME" />.}other{Varaqlar guruhini yopish, varaqlari: <ph name="TABS_COUNT_MANY" /> ta, rangi: <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Doʻkon axboroti ekranning yuqori qismida chiqadi</translation>
 <translation id="5627941783489838464">Varaqlar oʻzgamagan</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chrome brauzeridan <ph name="TABS_COUNT_ONE" /> ta havola}other{Chrome brauzeridan <ph name="TABS_COUNT_MANY" /> ta havola}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Saulium brauzeridan <ph name="TABS_COUNT_ONE" /> ta havola}other{Saulium brauzeridan <ph name="TABS_COUNT_MANY" /> ta havola}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Varaqni chapga olish}other{Varaqlarni chapga olish}}</translation>
 <translation id="5746204836956568669">Ishni tezlatish uchun <ph name="NUMBER_OF_TABS" /> ta varaq guruhlansinmi?</translation>
 <translation id="5773295109010386583">Nofaol obyektlarni avtomatik yopish</translation>

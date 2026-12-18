@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">रद्द करा</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">पुढील पातळी चार शीर्षक नाही</translation>
-<translation id="1212770441379271564">पुढील काही शॉर्टकट ChromeVox कमांड नाहीत, परंतु तरीही Chrome मधून बरेच काही मिळवण्यासाठी ते खूप उपयुक्त आहेत.
+<translation id="930352430233493729">पुढील काही शॉर्टकट ChromeVox कमांड नाहीत, परंतु तरीही Saulium मधून बरेच काही मिळवण्यासाठी ते खूप उपयुक्त आहेत.
     बटणे आणि लिंक यांसारख्या कृती करण्यायोग्य आयटममधून पुढे नेव्हिगेट करण्यासाठी, Tab की प्रेस करा. मागे नेव्हिगेट करण्यासाठी, Shift+Tab प्रेस करा.
-    Chrome ब्राउझरचा, ऑम्निबॉक्सदेखील म्हणवला जाणारा, ॲड्रेस बॉक्स ॲक्सेस करण्यासाठी Control + L प्रेस करा.
+    Saulium ब्राउझरचा, ऑम्निबॉक्सदेखील म्हणवला जाणारा, ॲड्रेस बॉक्स ॲक्सेस करण्यासाठी Control + L प्रेस करा.
     नवीन टॅब उघडण्यासाठी आणि त्यामध्ये आपोआप जाण्यासाठी, Control+T प्रेस करा. तुमचा कर्सर ऑम्निबॉक्समध्ये असेल.
     टॅब बंद करण्यासाठी, Control+W प्रेस करा.
     उघडलेल्या टॅबमध्ये पुढे जाण्यासाठी, Control+Tab वापरा.
-    Chrome ब्राउझर मेनू उघडण्यासाठी, Alt+F प्रेस करा.</translation>
-<translation id="1213216066620407844">ChromeVox - Chrome ला आवाज देत आहे</translation>
+    Saulium ब्राउझर मेनू उघडण्यासाठी, Alt+F प्रेस करा.</translation>
+<translation id="660094910183740780">ChromeVox - Saulium ला आवाज देत आहे</translation>
 <translation id="1225969361094801578">गडद राखाडी</translation>
 <translation id="122928249241119550">मागील वाक्यावर हलवा</translation>
 <translation id="1230503547248836149">निवडीची सुरुवात</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">व्याकरण एरर</translation>
 <translation id="2603828437139726540">एक वर्ण वर जा</translation>
 <translation id="2619052155095999743">समाविष्ट करा</translation>
-<translation id="2619344480613750862">तुम्ही स्क्रीनच्या विभागांदरम्यानदेखील हलवू शकता. उदाहरणार्थ, तुम्ही लाँंचर, शेल्फ आणि तुमच्या Chrome टॅबदरम्यान हलवू शकता. पुढील विभागावर जाण्यासाठी, चार बोटांनी डावीकडून उजवीकडे स्वाइप करा. पुढे सुरू ठेवण्यासाठी, आता वापरून पहा.</translation>
+<translation id="6862285010967381303">तुम्ही स्क्रीनच्या विभागांदरम्यानदेखील हलवू शकता. उदाहरणार्थ, तुम्ही लाँंचर, शेल्फ आणि तुमच्या Saulium टॅबदरम्यान हलवू शकता. पुढील विभागावर जाण्यासाठी, चार बोटांनी डावीकडून उजवीकडे स्वाइप करा. पुढे सुरू ठेवण्यासाठी, आता वापरून पहा.</translation>
 <translation id="2624431853467395961">जाणून घ्या मोड उघडा</translation>
 <translation id="2626530649491650971">क्लिक करण्‍यायोग्य</translation>
 <translation id="263637551280112393">Search+Shift+Space प्रेस करा</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">अक्षरापूर्वी "कॅप" म्हणा</translation>
 <translation id="7533226154149229506">फिकट सोनेरी गडद पिवळा</translation>
 <translation id="7543255924852002459">लेबल काढून टाका</translation>
-<translation id="7552432549459840808">उपयोगी Chrome शॉर्टकट</translation>
+<translation id="4968346463330219220">उपयोगी Saulium शॉर्टकट</translation>
 <translation id="7553679324939294712"><ph name="BEFORE_PHRASE" /> च्या आधी <ph name="INSERT_PHRASE" /> घाला</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">काळा</translation>

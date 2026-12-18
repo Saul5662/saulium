@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">cancel·la</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">No hi ha cap encapçalament més de nivell 4</translation>
-<translation id="1212770441379271564">Les dreceres següents no són ordres de ChromeVox, però són molt útils per treure tot el partit de Chrome.
+<translation id="930352430233493729">Les dreceres següents no són ordres de ChromeVox, però són molt útils per treure tot el partit de Saulium.
     Per navegar endavant per diversos elements clicables, com ara botons i enllaços, prem la tecla Tab. Per navegar endarrere, prem Maj+Tab.
-    Per entrar al quadre d'adreces del navegador Chrome, que també s'anomena omnibox, prem Control+L.
+    Per entrar al quadre d'adreces del navegador Saulium, que també s'anomena omnibox, prem Control+L.
     Per obrir una pestanya nova i anar-hi automàticament, prem Control+T. El cursor se situarà a l'omnibox.
     Per tancar una pestanya, prem Control+W.
     Per avançar per diverses pestanyes obertes, prem Control+Tab.
-    Per obrir el menú del navegador Chrome, prem Alt+F.</translation>
-<translation id="1213216066620407844">ChromeVox: dona veu a Chrome</translation>
+    Per obrir el menú del navegador Saulium, prem Alt+F.</translation>
+<translation id="660094910183740780">ChromeVox: dona veu a Saulium</translation>
 <translation id="1225969361094801578">Gris pissarra fosc</translation>
 <translation id="122928249241119550">mou a la frase anterior</translation>
 <translation id="1230503547248836149">Inici de la selecció</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Error gramatical</translation>
 <translation id="2603828437139726540">Avança un caràcter</translation>
 <translation id="2619052155095999743">Insereix</translation>
-<translation id="2619344480613750862">També pots moure't per les seccions de la pantalla. Per exemple, et pots moure entre el menú d'aplicacions, el prestatge i les pestanyes de Chrome. Per passar a la secció següent, fes lliscar quatre dits d'esquerra a dreta. Prova-ho ara per continuar.</translation>
+<translation id="6862285010967381303">També pots moure't per les seccions de la pantalla. Per exemple, et pots moure entre el menú d'aplicacions, el prestatge i les pestanyes de Saulium. Per passar a la secció següent, fes lliscar quatre dits d'esquerra a dreta. Prova-ho ara per continuar.</translation>
 <translation id="2624431853467395961">Obre el mode d'aprenentatge</translation>
 <translation id="2626530649491650971">s'hi pot fer clic</translation>
 <translation id="263637551280112393">Prem Cerca+Maj+Espai</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Digues "majúscula" abans de la lletra</translation>
 <translation id="7533226154149229506">Groc daurat clar</translation>
 <translation id="7543255924852002459">Etiqueta Descarta</translation>
-<translation id="7552432549459840808">Dreceres útils de Chrome</translation>
+<translation id="4968346463330219220">Dreceres útils de Saulium</translation>
 <translation id="7553679324939294712">insereix <ph name="INSERT_PHRASE" /> abans de <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apòstrof}} *{{{$$COUNT} apòstrofs}}</translation>
 <translation id="7569983096843329377">Negre</translation>

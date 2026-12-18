@@ -14,7 +14,7 @@
     Google Search in side panel
   </message>
   <message name="IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_CHROME" desc="The label shown in the Customize Chrome settings menu to pin Contextual Tasks to the toolbar.">
-    Google Search in Chrome
+    Google Search in Saulium
   </message>
   <message name="IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_PANEL" desc="The label shown in the Customize Chrome settings menu to pin Contextual Tasks to the toolbar.">
     Google Search panel

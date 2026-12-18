@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">annuleer</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Geen volgende kop van niveau 4</translation>
-<translation id="1212770441379271564">De volgende snelkoppelingen zijn geen ChromeVox-opdrachten, maar wel handig om optimaal gebruik te maken van Chrome.
+<translation id="930352430233493729">De volgende snelkoppelingen zijn geen ChromeVox-opdrachten, maar wel handig om optimaal gebruik te maken van Saulium.
     Als je vooruit door actiegerichte items (zoals knoppen en links) wilt navigeren, druk je op de Tab-toets. Als je terug wilt navigeren, druk je op Shift + Tab. 
-    Als je de cursor naar het adresvak van de Chrome-browser (ook wel omnibox genoemd) wilt verplaatsen, druk je op Ctrl + L.
+    Als je de cursor naar het adresvak van de Saulium-browser (ook wel omnibox genoemd) wilt verplaatsen, druk je op Ctrl + L.
     Druk op Ctrl + T om automatisch naar een nieuw tabblad te gaan. Je cursor wordt in de omnibox geplaatst. 
     Druk op Ctrl + W om een tabblad te sluiten. 
     Gebruik Ctrl + Tab om vooruit door de geopende tabbladen te browsen. 
-    Druk op Alt + F om het menu van de Chrome-browser te openen.</translation>
-<translation id="1213216066620407844">ChromeVox - Geef Chrome een stem</translation>
+    Druk op Alt + F om het menu van de Saulium-browser te openen.</translation>
+<translation id="660094910183740780">ChromeVox - Geef Saulium een stem</translation>
 <translation id="1225969361094801578">Donker leisteengrijs</translation>
 <translation id="122928249241119550">ga naar de vorige zin</translation>
 <translation id="1230503547248836149">Begin selectie</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Grammaticafout</translation>
 <translation id="2603828437139726540">Eén teken vooruit gaan</translation>
 <translation id="2619052155095999743">Invoegen</translation>
-<translation id="2619344480613750862">Je kunt ook bewegen naar andere gedeelten van het scherm. Je kunt bijvoorbeeld heen en weer bewegen tussen de Launcher, de plank en je Chrome-tabbladen. Swipe met 4 vingers van links naar rechts om naar het volgende gedeelte te gaan. Probeer het nu uit.</translation>
+<translation id="6862285010967381303">Je kunt ook bewegen naar andere gedeelten van het scherm. Je kunt bijvoorbeeld heen en weer bewegen tussen de Launcher, de plank en je Saulium-tabbladen. Swipe met 4 vingers van links naar rechts om naar het volgende gedeelte te gaan. Probeer het nu uit.</translation>
 <translation id="2624431853467395961">Leermodus openen</translation>
 <translation id="2626530649491650971">klikbaar</translation>
 <translation id="263637551280112393">Druk op Zoeken + Shift + spatiebalk</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">Eerst 'hoofdletter' zeggen vóór de letter</translation>
 <translation id="7533226154149229506">Licht guldenroedegeel</translation>
 <translation id="7543255924852002459">Label Weggooien</translation>
-<translation id="7552432549459840808">Handige Chrome-snelkoppelingen</translation>
+<translation id="4968346463330219220">Handige Saulium-snelkoppelingen</translation>
 <translation id="7553679324939294712">voeg <ph name="INSERT_PHRASE" /> in vóór <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrof}} *{{{$$COUNT} apostrofs}}</translation>
 <translation id="7569983096843329377">Zwart</translation>

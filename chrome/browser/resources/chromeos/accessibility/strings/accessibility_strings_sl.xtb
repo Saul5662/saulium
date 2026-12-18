@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">preklic</translation>
 <translation id="1206619573307042055">potujoči napis</translation>
 <translation id="1207086294218137981">Ni naslednjega naslova na ravni 4</translation>
-<translation id="1212770441379271564">Naslednje bližnjične tipke niso ukazi za ChromeVox, ampak so kljub temu zelo uporabne, če želite najbolje izkoristiti Chrome.
+<translation id="930352430233493729">Naslednje bližnjične tipke niso ukazi za ChromeVox, ampak so kljub temu zelo uporabne, če želite najbolje izkoristiti Saulium.
     Če se želite pomikati naprej med elementi, ki omogočajo dejanja, na primer med gumbi in povezavami, pritisnite tabulatorko. Če se želite pomikati nazaj, pritisnite tipko Shift in tabulatorko.
     Če želite izbrati Chromovo naslovno vrstico, pritisnite tipko Control in črko L.
     Če želite odpreti in samodejno izbrati novi zavihek, pritisnite tipko Control in črko T. Kazalec se bo pomaknil v naslovno vrstico.
     Če želite zapreti zavihek, pritisnite tipko Control in črko W.
     Če se želite pomikati med odprtimi zavihki, uporabite kombinacijo tipke Control in tabulatorke.
-    Če želite odpreti meni brskalnika Chrome, pritisnite tipko Alt in črko F.</translation>
-<translation id="1213216066620407844">ChromeVox – naj Chrome govori</translation>
+    Če želite odpreti meni brskalnika Saulium, pritisnite tipko Alt in črko F.</translation>
+<translation id="660094910183740780">ChromeVox – naj Saulium govori</translation>
 <translation id="1225969361094801578">Temno skrilasto siva</translation>
 <translation id="122928249241119550">premik na prejšnji stavek</translation>
 <translation id="1230503547248836149">Začetek izbire</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Slovnična napaka</translation>
 <translation id="2603828437139726540">Premik naprej za en znak</translation>
 <translation id="2619052155095999743">Vstavi</translation>
-<translation id="2619344480613750862">Prav tako se lahko pomikate po razdelkih na zaslonu. Pomikate se lahko na primer po zaganjalniku, polici in zavihkih v Chromu. Če se želite pomakniti na naslednji razdelek, s štirimi prsti povlecite z leve proti desni. Preizkusite zdaj, če želite nadaljevati.</translation>
+<translation id="6862285010967381303">Prav tako se lahko pomikate po razdelkih na zaslonu. Pomikate se lahko na primer po zaganjalniku, polici in zavihkih v Chromu. Če se želite pomakniti na naslednji razdelek, s štirimi prsti povlecite z leve proti desni. Preizkusite zdaj, če želite nadaljevati.</translation>
 <translation id="2624431853467395961">Odpiranje načina za učenje</translation>
 <translation id="2626530649491650971">omogoča klikanje</translation>
 <translation id="263637551280112393">Pritisnite tipko za iskanje + tipko Shift + preslednico</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Pred črko izgovorite »cap« (velika črka)</translation>
 <translation id="7533226154149229506">Svetla zlatorumena</translation>
 <translation id="7543255924852002459">Oznaka za opustitev</translation>
-<translation id="7552432549459840808">Uporabne bližnjice za Chrome</translation>
+<translation id="4968346463330219220">Uporabne bližnjice za Saulium</translation>
 <translation id="7553679324939294712">vstavljanje besedne zveze <ph name="INSERT_PHRASE" /> pred besedno zvezo <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{opuščaj}} *{{toliko opuščajev: {$$COUNT}}}</translation>
 <translation id="7569983096843329377">Črna</translation>

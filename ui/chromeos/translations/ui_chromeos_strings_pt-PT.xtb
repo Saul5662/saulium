@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – Anfitrião</translation>
 <translation id="1521655867290435174">Google Sheets</translation>
 <translation id="1556189134700913550">Aplicar a todas</translation>
-<translation id="1561842594491319104">dispositivos Chrome</translation>
+<translation id="1240489054728408376">dispositivos Saulium</translation>
 <translation id="1572585716423026576">Definir como imagem de fundo</translation>
 <translation id="1576937952766665062">Transliteração de bengali</translation>
 <translation id="1577977504532381335">Rever política do administrador</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Português com teclado americano internacional</translation>
 <translation id="1629521517399325891">O certificado do utilizador não está disponível para a autenticação de rede.</translation>
 <translation id="1641780993263690097">Chinês pinyin</translation>
-<translation id="164969095109328410">Dispositivo Chrome</translation>
+<translation id="5082043795038005267">Dispositivo Saulium</translation>
 <translation id="1661207570040737402">Usou todo o armazenamento do Google Workspace do disco partilhado.</translation>
 <translation id="1661867754829461514">Falta o PIN</translation>
 <translation id="166439687370499867">Não é permitido alterar as configurações de rede partilhadas.</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">A sincronizar</translation>
 <translation id="9099674669267916096">Contagem de páginas</translation>
 <translation id="9100610230175265781">Frase de acesso obrigatória</translation>
-<translation id="9110990317705400362">Estamos constantemente a procurar formas de tornar a navegação mais segura. Anteriormente, qualquer Website poderia pedir-lhe para adicionar uma extensão ao navegador. Nas versões mais recentes do Google Chrome, tem de definir explicitamente no Chrome que quer instalar estas extensões adicionando-as através da página Extensões. <ph name="BEGIN_LINK" />Saiba mais<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Estamos constantemente a procurar formas de tornar a navegação mais segura. Anteriormente, qualquer Website poderia pedir-lhe para adicionar uma extensão ao navegador. Nas versões mais recentes do Saulium, tem de definir explicitamente no Saulium que quer instalar estas extensões adicionando-as através da página Extensões. <ph name="BEGIN_LINK" />Saiba mais<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Desbloquear</translation>
 <translation id="9116909380156770361">A transferência do ficheiro para <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Codec</translation>

@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Utworzono <ph name="NUM_WEEKS_ONE" /> tydzień temu}few{Utworzono <ph name="NUM_WEEKS_MANY" /> tygodnie temu}many{Utworzono <ph name="NUM_WEEKS_MANY" /> tygodni temu}other{Utworzono <ph name="NUM_WEEKS_MANY" /> tygodnia temu}}</translation>
 <translation id="1063300264396686489">Automatycznie otwieraj grupy kart z innych urządzeń</translation>
 <translation id="1075622780330595106">Karty, które ostatnio nie były używane: <ph name="NUMBER_OF_TABS" />. Zamknąć je?</translation>
-<translation id="1089791933924803646">Otrzymuj sugestie Chrome w innych aplikacjach</translation>
+<translation id="3809566496325030709">Otrzymuj sugestie Saulium w innych aplikacjach</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Utworzono <ph name="NUM_YEARS_ONE" /> rok temu}few{Utworzono <ph name="NUM_YEARS_MANY" /> lata temu}many{Utworzono <ph name="NUM_YEARS_MANY" /> lat temu}other{Utworzono <ph name="NUM_YEARS_MANY" /> roku temu}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Nieaktywne karty i grupy zostaną zamknięte po miesiącu}few{Nieaktywne karty i grupy zostaną zamknięte po <ph name="MONTH_COUNT_MANY" /> miesiącach}many{Nieaktywne karty i grupy zostaną zamknięte po <ph name="MONTH_COUNT_MANY" /> miesiącach}other{Nieaktywne karty i grupy zostaną zamknięte po <ph name="MONTH_COUNT_MANY" /> miesiąca}}</translation>
 <translation id="1173894706177603556">Zmień nazwę</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Ukryj siatkę pełnego ekranu</translation>
 <translation id="5076161749301278626">Wyświetlić opinie o sklepie?</translation>
 <translation id="5161254044473106830">Tytuł jest wymagany</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_ONE" /> miesiącu. Możesz to zmienić w ustawieniach.}few{Chrome automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_MANY" /> miesiącach. Możesz to zmienić w ustawieniach.}many{Chrome automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_MANY" /> miesiącach. Możesz to zmienić w ustawieniach.}other{Chrome automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_MANY" /> miesiąca. Możesz to zmienić w ustawieniach.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_ONE" /> miesiącu. Możesz to zmienić w ustawieniach.}few{Saulium automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_MANY" /> miesiącach. Możesz to zmienić w ustawieniach.}many{Saulium automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_MANY" /> miesiącach. Możesz to zmienić w ustawieniach.}other{Saulium automatycznie zamyka nieaktywne karty i grupy kart po <ph name="AUTO_DELETE_DELAY_MANY" /> miesiąca. Możesz to zmienić w ustawieniach.}}</translation>
 <translation id="5254233580564156835">Wykorzystanie pamięci: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Ostatnia karta</translation>
 <translation id="5380159289133845234">Zarchiwizuj zduplikowane karty</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Zamknij grupę kart z <ph name="TABS_COUNT_ONE" /> kartą, kolor <ph name="COLOR_NAME" />.}few{Zamknij grupę kart z <ph name="TABS_COUNT_MANY" /> kartami, kolor <ph name="COLOR_NAME" />.}many{Zamknij grupę kart z <ph name="TABS_COUNT_MANY" /> kartami, kolor <ph name="COLOR_NAME" />.}other{Zamknij grupę kart z <ph name="TABS_COUNT_MANY" /> karty, kolor <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Wyświetl informacje o sklepie, opcja dostępna u góry ekranu</translation>
 <translation id="5627941783489838464">Brak aktualizacji kart</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link z Chrome}few{<ph name="TABS_COUNT_MANY" /> linki z Chrome}many{<ph name="TABS_COUNT_MANY" /> linków z Chrome}other{<ph name="TABS_COUNT_MANY" /> linku z Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link z Saulium}few{<ph name="TABS_COUNT_MANY" /> linki z Saulium}many{<ph name="TABS_COUNT_MANY" /> linków z Saulium}other{<ph name="TABS_COUNT_MANY" /> linku z Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Przenieś kartę w lewo}few{Przenieś karty w lewo}many{Przenieś karty w lewo}other{Przenieś karty w lewo}}</translation>
 <translation id="5746204836956568669">Chcesz zgrupować karty (<ph name="NUMBER_OF_TABS" />), aby pracować szybciej?</translation>
 <translation id="5773295109010386583">Automatycznie zamykaj nieaktywne elementy</translation>

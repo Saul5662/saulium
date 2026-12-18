@@ -2,8 +2,8 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="sl">
 <translation id="130631256467250065">Spremembe bodo uveljavljene pri naslednjem vnovičnem zagonu naprave.</translation>
-<translation id="1965068424387304464">Nasvet za Chromium: Shranite gesla</translation>
-<translation id="261308610302996111">Odprite
+<translation id="1101754854122779666">Nasvet za Saulium: Shranite gesla</translation>
+<translation id="6759132275173319069">Odprite
           Chromiumov meni &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
@@ -11,20 +11,20 @@
           &gt;
           <ph name="PROXIES_TITLE" />
           in poskrbite, da je konfiguracija nastavljena na »brez strežnika proxy« ali »neposredno«.</translation>
-<translation id="275588974610408078">Poročanje o zrušitvah ni na voljo v Chromiumu.</translation>
-<translation id="3064346599913645280">Ogledujete si varno stran Chromiuma</translation>
-<translation id="3255926992597692024">Chromium poskuša spremeniti nastavitve za izpolnjevanje podatkov o plačilnih sredstvih.</translation>
-<translation id="358997566136285270">Logotip Chromiuma</translation>
-<translation id="3837584850181228767">Nasvet za Chromium: Izboljšano varno brskanje</translation>
-<translation id="4050599136622776556">Chromium poskuša urediti plačilna sredstva.</translation>
-<translation id="4365115785552740256">Chromium omogočata odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" /> in druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
-<translation id="4622039161600275920">To stran je blokiral Chromium.</translation>
-<translation id="48558539577516920">V nastavitvah požarnega zidu ali protivirusnega programa omogočite Chromiumu dostop do
+<translation id="3418249595611929775">Poročanje o zrušitvah ni na voljo v Chromiumu.</translation>
+<translation id="6795292446117362777">Ogledujete si varno stran Chromiuma</translation>
+<translation id="8289068882755277974">Saulium poskuša spremeniti nastavitve za izpolnjevanje podatkov o plačilnih sredstvih.</translation>
+<translation id="3517270167836580198">Logotip Chromiuma</translation>
+<translation id="6351803779515093636">Nasvet za Saulium: Izboljšano varno brskanje</translation>
+<translation id="5889537226104768335">Saulium poskuša urediti plačilna sredstva.</translation>
+<translation id="8378653885661931662">Saulium omogočata odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />Saulium<ph name="END_LINK_CHROMIUM" /> in druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
+<translation id="8355868893371672534">To stran je blokiral Saulium.</translation>
+<translation id="7873445280617750339">V nastavitvah požarnega zidu ali protivirusnega programa omogočite Chromiumu dostop do
         omrežja.</translation>
 <translation id="4949828774841497663">Odprite »Aplikacije &gt; Sistemske nastavitve &gt; Omrežje«, izberite
           aktivno omrežje, kliknite gumb »Podrobnosti …« in počistite vse strežnike proxy,
           ki so morda izbrani.</translation>
-<translation id="6480456350195404966">Odprite
+<translation id="881532339804590908">Odprite
           Chromiumov meni &gt;
           <ph name="SETTINGS_TITLE" />
           &gt;
@@ -34,13 +34,13 @@
           &gt;
           Omrežje in internet &gt; Strežnik proxy
           in počistite izbiro možnosti »Samodejno zaznaj nastavitve«.</translation>
-<translation id="648062525172759633">Te strani so namenjene razvijalcem za Chromium in morda niso aktivno vzdrževane ali preizkušane. Če jih želite omogočiti, odprite <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite gumb, da omogočite strani za odpravljanje napak, in se znova pomaknite na to stran.</translation>
-<translation id="6549378540556750549">Chromium omogoča tudi druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
-<translation id="6613594504749178791">Spremembe bodo začele veljati ob naslednjem zagonu Chromiuma.</translation>
-<translation id="691026815377248078">Chromium potrebuje dostop do Bluetootha za nadaljevanje 
+<translation id="6957486706598957726">Te strani so namenjene razvijalcem za Saulium in morda niso aktivno vzdrževane ali preizkušane. Če jih želite omogočiti, odprite <ph name="BEGIN_LINK" />chrome://chrome-urls<ph name="LINK_END" />, kliknite gumb, da omogočite strani za odpravljanje napak, in se znova pomaknite na to stran.</translation>
+<translation id="1435091870042375664">Saulium omogoča tudi druga <ph name="BEGIN_LINK_OSS" />odprtokodna programska oprema<ph name="END_LINK_OSS" />.</translation>
+<translation id="4453475741654671643">Spremembe bodo začele veljati ob naslednjem zagonu Chromiuma.</translation>
+<translation id="1489818867228172203">Saulium potrebuje dostop do Bluetootha za nadaljevanje 
  seznanjanja. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK" /></translation>
-<translation id="7681937895330411637">Chromium omogoča odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />Chromium<ph name="END_LINK_CHROMIUM" />.</translation>
-<translation id="7861509383340276692">Odprite
+<translation id="904885578435719230">Saulium omogoča odprtokodni projekt <ph name="BEGIN_LINK_CHROMIUM" />Saulium<ph name="END_LINK_CHROMIUM" />.</translation>
+<translation id="7611820678217804490">Odprite
         meni Chromiuma &gt;
         <ph name="SETTINGS_TITLE" />
         &gt;
@@ -48,7 +48,7 @@
         in počistite polje »<ph name="NO_PREFETCH_DESCRIPTION" />«.
         Če s tem težave ne odpravite, priporočamo, da to možnost
         zaradi izboljšanja delovanja znova izberete.</translation>
-<translation id="8597726643333341451">Ogledujete si varno stran brskalnika Chrome for Testing</translation>
-<translation id="8684913864886094367">Chromium se ni pravilno zaustavil.</translation>
-<translation id="9183331186620388872">Nasvet za Chromium: Iščite z Googlom Lens</translation>
+<translation id="7595968000376936638">Ogledujete si varno stran brskalnika Saulium for Testing</translation>
+<translation id="8110959635822282431">Saulium se ni pravilno zaustavil.</translation>
+<translation id="5742389253540595708">Nasvet za Saulium: Iščite z Googlom Lens</translation>
 </translationbundle>

@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Créé il y a <ph name="NUM_WEEKS_ONE" /> semaine}one{Créé il y a <ph name="NUM_WEEKS_MANY" /> semaine}other{Créé il y a <ph name="NUM_WEEKS_MANY" /> semaines}}</translation>
 <translation id="1063300264396686489">Ouvrir automatiquement les groupes d'onglets d'autres appareils</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> des onglets ouverts n'ont pas été utilisés récemment. Voulez-vous les fermer ?</translation>
-<translation id="1089791933924803646">Obtenir des suggestions Chrome dans d'autres applis</translation>
+<translation id="3809566496325030709">Obtenir des suggestions Saulium dans d'autres applis</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Créé il y a <ph name="NUM_YEARS_ONE" /> an}one{Créé il y a <ph name="NUM_YEARS_MANY" /> an}other{Créé il y a <ph name="NUM_YEARS_MANY" /> ans}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Les onglets et groupes inactifs seront fermés après 1 mois.}one{Les onglets et groupes inactifs seront fermés après <ph name="MONTH_COUNT_MANY" /> mois.}other{Les onglets et groupes inactifs seront fermés après <ph name="MONTH_COUNT_MANY" /> mois.}}</translation>
 <translation id="1173894706177603556">Renommer</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Masquer la grille en plein écran</translation>
 <translation id="5076161749301278626">Afficher les avis sur le magasin ?</translation>
 <translation id="5161254044473106830">Veuillez saisir un titre.</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome ferme automatiquement les onglets et groupes d'onglets inactifs après <ph name="AUTO_DELETE_DELAY_ONE" /> mois. Vous pouvez modifier cette option dans les paramètres.}one{Chrome ferme automatiquement les onglets et groupes d'onglets inactifs après <ph name="AUTO_DELETE_DELAY_MANY" /> mois. Vous pouvez modifier cette option dans les paramètres.}other{Chrome ferme automatiquement les onglets et groupes d'onglets inactifs après <ph name="AUTO_DELETE_DELAY_MANY" /> mois. Vous pouvez modifier cette option dans les paramètres.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium ferme automatiquement les onglets et groupes d'onglets inactifs après <ph name="AUTO_DELETE_DELAY_ONE" /> mois. Vous pouvez modifier cette option dans les paramètres.}one{Saulium ferme automatiquement les onglets et groupes d'onglets inactifs après <ph name="AUTO_DELETE_DELAY_MANY" /> mois. Vous pouvez modifier cette option dans les paramètres.}other{Saulium ferme automatiquement les onglets et groupes d'onglets inactifs après <ph name="AUTO_DELETE_DELAY_MANY" /> mois. Vous pouvez modifier cette option dans les paramètres.}}</translation>
 <translation id="5254233580564156835">Utilisation de la mémoire : <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Votre dernier onglet</translation>
 <translation id="5380159289133845234">Archiver les onglets en double</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Fermer le groupe d'onglets de couleur <ph name="COLOR_NAME" /> comprenant <ph name="TABS_COUNT_ONE" /> onglet.}one{Fermer le groupe d'onglets de couleur <ph name="COLOR_NAME" /> comprenant <ph name="TABS_COUNT_MANY" /> onglet.}other{Fermer le groupe d'onglets de couleur <ph name="COLOR_NAME" /> comprenant <ph name="TABS_COUNT_MANY" /> onglets.}}</translation>
 <translation id="5556417849629758491">Afficher les infos sur le magasin, option disponible en haut de l'écran</translation>
 <translation id="5627941783489838464">Aucun onglet modifié</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> lien de Chrome}one{<ph name="TABS_COUNT_MANY" /> lien de Chrome}other{<ph name="TABS_COUNT_MANY" /> liens de Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> lien de Saulium}one{<ph name="TABS_COUNT_MANY" /> lien de Saulium}other{<ph name="TABS_COUNT_MANY" /> liens de Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Déplacer l'onglet vers la gauche}one{Déplacer l'onglet vers la gauche}other{Déplacer les onglets vers la gauche}}</translation>
 <translation id="5746204836956568669">Regrouper ces <ph name="NUMBER_OF_TABS" /> onglets pour travailler plus rapidement ?</translation>
 <translation id="5773295109010386583">Fermer automatiquement les éléments inactifs</translation>

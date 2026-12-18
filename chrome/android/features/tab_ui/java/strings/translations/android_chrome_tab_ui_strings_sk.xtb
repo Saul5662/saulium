@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Vytvorená pred <ph name="NUM_WEEKS_ONE" /> týždňom}few{Vytvorená pred <ph name="NUM_WEEKS_MANY" /> týždňami}many{Vytvorená pred <ph name="NUM_WEEKS_MANY" /> týždňa}other{Vytvorená pred <ph name="NUM_WEEKS_MANY" /> týždňami}}</translation>
 <translation id="1063300264396686489">Automaticky otvárať skupiny kariet z iných zariadení</translation>
 <translation id="1075622780330595106">V poslednom čase ste nepoužili tento počet kariet: <ph name="NUMBER_OF_TABS" />. Chcete ich zavrieť?</translation>
-<translation id="1089791933924803646">Dostávať návrhy z Chromu v iných aplikáciách</translation>
+<translation id="3809566496325030709">Dostávať návrhy z Chromu v iných aplikáciách</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Vytvorená pred <ph name="NUM_YEARS_ONE" /> rokom}few{Vytvorená pred <ph name="NUM_YEARS_MANY" /> rokmi}many{Vytvorená pred <ph name="NUM_YEARS_MANY" /> roka}other{Vytvorená pred <ph name="NUM_YEARS_MANY" /> rokmi}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Neaktívne karty a skupiny budú zavreté po 1 mesiaci}few{Neaktívne karty a skupiny budú zavreté po <ph name="MONTH_COUNT_MANY" /> mesiacoch}many{Neaktívne karty a skupiny budú zavreté po <ph name="MONTH_COUNT_MANY" /> mesiaca}other{Neaktívne karty a skupiny budú zavreté po <ph name="MONTH_COUNT_MANY" /> mesiacoch}}</translation>
 <translation id="1173894706177603556">Premenovať</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Skryť mriežku na celú obrazovku</translation>
 <translation id="5076161749301278626">Chcete si zobraziť recenzie v obchode?</translation>
 <translation id="5161254044473106830">Musíte zadať názov</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome automaticky zavrie neaktívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_ONE" /> mesiaci. Zmeniť to môžete v nastaveniach.}few{Chrome automaticky zavrie nektívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_MANY" /> mesiacoch. Zmeniť to môžete v nastaveniach.}many{Chrome automaticky zavrie nektívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_MANY" /> mesiaca. Zmeniť to môžete v nastaveniach.}other{Chrome automaticky zavrie nektívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_MANY" /> mesiacoch. Zmeniť to môžete v nastaveniach.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium automaticky zavrie neaktívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_ONE" /> mesiaci. Zmeniť to môžete v nastaveniach.}few{Saulium automaticky zavrie nektívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_MANY" /> mesiacoch. Zmeniť to môžete v nastaveniach.}many{Saulium automaticky zavrie nektívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_MANY" /> mesiaca. Zmeniť to môžete v nastaveniach.}other{Saulium automaticky zavrie nektívne karty a skupiny kariet po <ph name="AUTO_DELETE_DELAY_MANY" /> mesiacoch. Zmeniť to môžete v nastaveniach.}}</translation>
 <translation id="5254233580564156835">Využitie pamäte: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Vaša posledná karta</translation>
 <translation id="5380159289133845234">Archivovať duplicitné karty</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Zavrite skupinu kariet vo farbe <ph name="COLOR_NAME" /> s <ph name="TABS_COUNT_ONE" /> kartou.}few{Zavrite skupinu kariet vo farbe <ph name="COLOR_NAME" /> s <ph name="TABS_COUNT_MANY" /> kartami.}many{Close tab group with <ph name="TABS_COUNT_MANY" /> tabs, color <ph name="COLOR_NAME" />.}other{Zavrite skupinu kariet vo farbe <ph name="COLOR_NAME" /> s <ph name="TABS_COUNT_MANY" /> kartami.}}</translation>
 <translation id="5556417849629758491">Zobraziť informácie o obchode, možnosť je k dispozícii v dolnej časti obrazovky</translation>
 <translation id="5627941783489838464">Žiadne aktualizácie kariet</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> odkaz z Chromu}few{<ph name="TABS_COUNT_MANY" /> odkazy z Chromu}many{<ph name="TABS_COUNT_MANY" /> links from Chrome}other{<ph name="TABS_COUNT_MANY" /> odkazov z Chromu}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> odkaz z Chromu}few{<ph name="TABS_COUNT_MANY" /> odkazy z Chromu}many{<ph name="TABS_COUNT_MANY" /> links from Saulium}other{<ph name="TABS_COUNT_MANY" /> odkazov z Chromu}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Presunúť kartu doľava}few{Presunúť karty doľava}many{Move tabs left}other{Presunúť karty doľava}}</translation>
 <translation id="5746204836956568669">Chcete zoskupiť niekoľko kariet (<ph name="NUMBER_OF_TABS" />), aby ste mohli pracovať rýchlejšie?</translation>
 <translation id="5773295109010386583">Automaticky zatvárať neaktívne položky</translation>

@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> week gelede geskep}other{<ph name="NUM_WEEKS_MANY" /> weke gelede geskep}}</translation>
 <translation id="1063300264396686489">Maak oortjiegroepe outomaties van ander toestelle af oop</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> van jou oortjies is nie onlangs gebruik nie. Maak hulle toe?</translation>
-<translation id="1089791933924803646">Kry Chrome-voorstelle in ander apps</translation>
+<translation id="3809566496325030709">Kry Saulium-voorstelle in ander apps</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> jaar gelede geskep}other{<ph name="NUM_YEARS_MANY" /> jaar gelede geskep}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Onaktiewe oortjies en groepe sal ná 1 maand toegemaak word}other{Onaktiewe oortjies en groepe sal ná <ph name="MONTH_COUNT_MANY" /> maande toegemaak word}}</translation>
 <translation id="1173894706177603556">Hernoem</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Versteek volskermrooster</translation>
 <translation id="5076161749301278626">Sien winkelresensies?</translation>
 <translation id="5161254044473106830">Titel word vereis</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome maak onaktiewe oortjies en oortjiegroepe outomaties ná <ph name="AUTO_DELETE_DELAY_ONE" /> maand toe. Jy kan dit in instellings verander.}other{Chrome maak onaktiewe oortjies en oortjiegroepe outomaties ná <ph name="AUTO_DELETE_DELAY_MANY" /> maande toe. Jy kan dit in instellings verander.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium maak onaktiewe oortjies en oortjiegroepe outomaties ná <ph name="AUTO_DELETE_DELAY_ONE" /> maand toe. Jy kan dit in instellings verander.}other{Saulium maak onaktiewe oortjies en oortjiegroepe outomaties ná <ph name="AUTO_DELETE_DELAY_MANY" /> maande toe. Jy kan dit in instellings verander.}}</translation>
 <translation id="5254233580564156835">Geheuegebruik: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Jou jongste oortjie</translation>
 <translation id="5380159289133845234">Argiveer duplikaatoortjies</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Maak oortjiegroep met <ph name="TABS_COUNT_ONE" /> oortjie, kleur <ph name="COLOR_NAME" /> toe.}other{Maak oortjiegroep met <ph name="TABS_COUNT_MANY" /> oortjies, kleur <ph name="COLOR_NAME" /> toe.}}</translation>
 <translation id="5556417849629758491">Bekyk winkelinligting; opsie beskikbaar naby bokant van die skerm</translation>
 <translation id="5627941783489838464">Geen oortjie-opdaterings nie</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> skakel vanaf Chrome}other{<ph name="TABS_COUNT_MANY" /> skakels vanaf Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> skakel vanaf Saulium}other{<ph name="TABS_COUNT_MANY" /> skakels vanaf Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Skuif oortjie na links}other{Skuif oortjies na links}}</translation>
 <translation id="5746204836956568669">Groepeer <ph name="NUMBER_OF_TABS" /> oortjies om vinniger te werk?</translation>
 <translation id="5773295109010386583">Maak onaktiewe items outomaties toe</translation>

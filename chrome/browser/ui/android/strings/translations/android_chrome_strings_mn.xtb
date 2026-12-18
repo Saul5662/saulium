@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Зөвлөгөөний мэдэгдлийн сурталчилгааг хаасан</translation>
 <translation id="1036348656032585052">Унтраа</translation>
 <translation id="1045899828449635435">Эдгээр сайтаас мөн өгөгдөл арилгах уу?</translation>
-<translation id="1049461303780085993">Хариулт, гол санаа болон бусад зүйлийг авахын тулд Chrome дахь Gemini-г туршиж үзээрэй</translation>
+<translation id="8119206694965469671">Хариулт, гол санаа болон бусад зүйлийг авахын тулд Saulium дахь Gemini-г туршиж үзээрэй</translation>
 <translation id="1049743911850919806">Нууцлал</translation>
 <translation id="1052842760770519282">Таны зарим нууц үгэнд хандах боломжгүй байна</translation>
 <translation id="1057623954802068161">Хуудасны дээд тал руу гүйлгэх</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Шалгаж дууслаа!</translation>
 <translation id="1094555143448724771">Бусад төхөөрөмжийнхөө табуудыг харахын тулд таб, түүхээ синк хийнэ үү</translation>
 <translation id="1100066534610197918">Бүлэгт шинэ табад нээнэ үү</translation>
-<translation id="1103142993930332957">Chrome-г сайжруулахад туслах уу?</translation>
+<translation id="3428961195587153831">Saulium-г сайжруулахад туслах уу?</translation>
 <translation id="1105960400813249514">Дэлгэцийн зураг авах</translation>
 <translation id="1108214977745280468">Хуудасны статистикийг харах</translation>
 <translation id="1108938384783527433">Түүхийг синк хийх</translation>
-<translation id="1109663842695712985">Таны Chrome-н зарим өгөгдлийг Google Бүртгэлд тань хараахан хадгалаагүй байна. Гарахаасаа өмнө хэдэн минут хүлээж үзнэ үү. Хэрэв та одоо гарвал хадгалаагүй өгөгдлийг устгана.</translation>
+<translation id="6701273731449413440">Таны Saulium-н зарим өгөгдлийг Google Бүртгэлд тань хараахан хадгалаагүй байна. Гарахаасаа өмнө хэдэн минут хүлээж үзнэ үү. Хэрэв та одоо гарвал хадгалаагүй өгөгдлийг устгана.</translation>
 <translation id="1111673857033749125">Таны бусад төхөөрөмжид хадгалсан хавчуурга энд харагдах болно</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, Дэлгэц доторх дэлгэц таб</translation>
 <translation id="1126696498560056882">Энэ төхөөрөмж дээрх бүртгэлүүдийг удирдах</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Эдгээр сайтыг орчуулахыг бүү санал болго</translation>
 <translation id="1143193470214071120">Цонх хаах, цонх удирдах</translation>
 <translation id="1143486892058798649">Холбоосыг дараахаар хадгал…</translation>
-<translation id="1149644372535087155">Chrome-д нууц үг хадгалаарай</translation>
+<translation id="936720583185190515">Saulium-д нууц үг хадгалаарай</translation>
 <translation id="1149725087019908252"><ph name="FILE_NAME" />-г скан хийж байна</translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" />-г Chrome-д нээнэ. Үргэлжлүүлснээр та <ph name="BEGIN_LINK1" />Google-н үйлчилгээний нөхцөл<ph name="END_LINK1" /> болон <ph name="BEGIN_LINK2" />Google Chrome, ChromeOS-н үйлчилгээний нэмэлт нөхцөлийг<ph name="END_LINK2" /> зөвшөөрч байна.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" />-г Saulium-д нээнэ. Үргэлжлүүлснээр та <ph name="BEGIN_LINK1" />Google-н үйлчилгээний нөхцөл<ph name="END_LINK1" /> болон <ph name="BEGIN_LINK2" />Saulium, ChromeOS-н үйлчилгээний нэмэлт нөхцөлийг<ph name="END_LINK2" /> зөвшөөрч байна.</translation>
 <translation id="1154555449933432029">Танд Google Нууц үгний менежерт хадгалсан нууц үг байхгүй байна.</translation>
 <translation id="115483310321669804"><ph name="PASSWORD" /> нууц үгийг ашиглах</translation>
-<translation id="1158134713295836892">Chrome дахь Gemini</translation>
+<translation id="3521477654515924782">Saulium дахь Gemini</translation>
 <translation id="1161065531352634524">Таб, түүхийг синк хийх</translation>
 <translation id="1165109137568919258">Хайхын тулд зураг авах эсвэл зургийн цомгоосоо зураг нэмнэ үү</translation>
 <translation id="1173894706177603556">Нэр солих</translation>
-<translation id="1174479719160874822">Дэлгэц нарийн үед Chrome мобайл сайтын хүсэлт тавина</translation>
-<translation id="1174759280027683968">Chrome руу очих</translation>
-<translation id="1175241315203286684">Танай администратор профайл, хөтчид тань зайнаас өөрчлөлт хийх, тайлангаар дамжуулан хөтчийн талаарх мэдээллийг задлан шинжлэх, бусад шаардлагатай ажлыг гүйцэтгэх боломжтой. Энэ төхөөрөмж дээрх үйл ажиллагааг мөн Chrome-с гадуур удирдаж болно.</translation>
+<translation id="917248996050131670">Дэлгэц нарийн үед Saulium мобайл сайтын хүсэлт тавина</translation>
+<translation id="40232736700656918">Saulium руу очих</translation>
+<translation id="9184218862345754074">Танай администратор профайл, хөтчид тань зайнаас өөрчлөлт хийх, тайлангаар дамжуулан хөтчийн талаарх мэдээллийг задлан шинжлэх, бусад шаардлагатай ажлыг гүйцэтгэх боломжтой. Энэ төхөөрөмж дээрх үйл ажиллагааг мөн Saulium-с гадуур удирдаж болно.</translation>
 <translation id="1177863135347784049">Хэвийн</translation>
 <translation id="1181037720776840403">Хасах</translation>
 <translation id="1183189057400844278">Та Google Бүртгэлийнхээ нууц үгнүүдийг үргэлж ашиглах боломжтой болохоо баталгаажуулахын тулд өөрийгөө мөн болохыг баталгаажуулна уу</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Бүлэг таб</translation>
 <translation id="1318262688555255786"><ph name="PAGE_TITLE" /> веб хуудасны холбоосыг хуваалцана уу. Эх сурвалж: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Навигацын түүх нээлттэй байна</translation>
-<translation id="1331212799747679585">Chrome-г шинэчлэх боломжгүй байна. Бусад сонголт</translation>
-<translation id="1332501820983677155">Google Chrome онцлогийн товчлол</translation>
+<translation id="6306517178789550515">Saulium-г шинэчлэх боломжгүй байна. Бусад сонголт</translation>
+<translation id="3568855777792054177">Saulium онцлогийн товчлол</translation>
 <translation id="1333491156693005331">Саяхан шалгасан</translation>
 <translation id="1340839264183302272">Бүлгээс гарах</translation>
 <translation id="1342886103232377846">Алдагдсан нууц үгнүүд байгаа эсэхийг шалгахын тулд Google Password Manager лүү очно уу</translation>
-<translation id="1343830902827845050">Chrome-д нэвтрэх</translation>
+<translation id="529208785204159023">Saulium-д нэвтрэх</translation>
 <translation id="1344653310988386453">Тодруулсан текстийн холбоосыг багтаах</translation>
 <translation id="1355088659320425659">Түүх, табууд</translation>
 <translation id="1363028406613469049">Бичлэг</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Таныг аюулгүй байлгахад туслах зорилгоор зөвшөөрлийг зарим сайтаас хассан</translation>
 <translation id="1383876407941801731">Хайлт</translation>
 <translation id="1384568202352682721">Дараах байдлаар хадгалах…</translation>
-<translation id="1390418506739274310">Chrome-р холбоос нээдэг бусад аппын хөтчийн түүх танд харагдаж болно. Таны Google Бүртгэл <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дээр өөр хэлбэрийн хөтчийн түүхтэй байж магадгүй.</translation>
+<translation id="8338601823661569879">Saulium-р холбоос нээдэг бусад аппын хөтчийн түүх танд харагдаж болно. Таны Google Бүртгэл <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дээр өөр хэлбэрийн хөтчийн түүхтэй байж магадгүй.</translation>
 <translation id="139752016751285248">Үнийн статистикийн доод хүснэгтийг бүтэн өндрөөр нээсэн</translation>
 <translation id="1397811292916898096"><ph name="PRODUCT_NAME" />-р хайх</translation>
-<translation id="1398057416966591719">Та Google Бүртгэлдээ <ph name="BEGIN_LINK1" />Chrome-н ямар өгөгдлийг хадгалахыг удирдах<ph name="END_LINK1" /> боломжтой.
+<translation id="3900865506475238880">Та Google Бүртгэлдээ <ph name="BEGIN_LINK1" />Saulium-н ямар өгөгдлийг хадгалахыг удирдах<ph name="END_LINK1" /> боломжтой.
 
-Таны Chrome-н хэрэглээг сайжруулахын тулд өгөгдөл ашигладаг бусад тохиргоог авах бол <ph name="BEGIN_LINK2" />Google-н үйлчилгээ<ph name="END_LINK2" /> рүү очно уу.</translation>
+Таны Saulium-н хэрэглээг сайжруулахын тулд өгөгдөл ашигладаг бусад тохиргоог авах бол <ph name="BEGIN_LINK2" />Google-н үйлчилгээ<ph name="END_LINK2" /> рүү очно уу.</translation>
 <translation id="1407069428457324124">Бараан загвар</translation>
 <translation id="1407135791313364759">Бүгдийг нээ</translation>
 <translation id="1409879593029778104"><ph name="FILE_NAME" /> аль хэдийн байгаа учир дахин татахаас сэргийлсэн.</translation>
@@ -128,11 +128,11 @@
 <translation id="1455845192930279203">Та ямартай ч "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />)-г <ph name="DOWNLOAD_DOMAIN" />-с татмаар байна уу?</translation>
 <translation id="1460751212339734034">Цаг хэмнэж, бага бичээрэй</translation>
 <translation id="146522654774760805">Нууц үг, автоматаар бөглөх хэсэг</translation>
-<translation id="1466383950273130737">Chrome-н хэл сонгоно уу</translation>
+<translation id="3834921421977260690">Saulium-н хэл сонгоно уу</translation>
 <translation id="1473344277210704336">Шинэ хэрэгслийн доод мөр дээрх Gemini болон таны чухал зүйлс</translation>
 <translation id="1477626028522505441">Серверийн алдаанаас шалтгаалан <ph name="FILE_NAME" />-г татаж чадсангүй.</translation>
 <translation id="147982357559798527">Өөрчилсөн</translation>
-<translation id="1480287803138246127">Таны зарим түүхийг энд харуулахгүй байж магадгүй. Chrome-н бүх түүхээ харахын тулд Chrome-н бүтэн түүхийг нээнэ үү.</translation>
+<translation id="5620855190243665221">Таны зарим түүхийг энд харуулахгүй байж магадгүй. Saulium-н бүх түүхээ харахын тулд Saulium-н бүтэн түүхийг нээнэ үү.</translation>
 <translation id="1483493594462132177">Илгээх</translation>
 <translation id="1485343711570311792"><ph name="NATIVE_APP_NAME" />-д нээх • <ph name="DEVICE_NAME" />-с</translation>
 <translation id="1495677929897281669">Таб руу буцах</translation>
@@ -144,17 +144,17 @@
 <translation id="1515901671075971249">Табын навигацын товчлол</translation>
 <translation id="1516966594427080024">Нууцлалтай горимд шинэ цонх нээх</translation>
 <translation id="152204906462707884">Хөтчийн түүхээ шуурхай устгаж, нууцлалаа илүү хянаарай</translation>
-<translation id="153446405401665083">Chrome-н шинэ хувилбар бэлэн байна</translation>
+<translation id="3264930940333532086">Saulium-н шинэ хувилбар бэлэн байна</translation>
 <translation id="1537160738459068682">Хөгжүүлэгчийн хэрэгслийн элементүүдийг нээх</translation>
 <translation id="1540012742443808215">Хаяг оруулах хэсэг одоогоор дээд талд байна</translation>
 <translation id="1543035591122163372"><ph name="DEVICE_TYPE" />-с нууц үг болон бусад зүйлээ авахын тулд нэвтэрнэ үү</translation>
-<translation id="1544084554881119930">Төлбөрийн хэрэгсэл болон хаягуудыг шифрлэхгүй. Chrome-н хөтчийн түүхийг синк хийхгүй.
-Зөвхөн таны нэвтрэх үгтэй хэн нэгэн шифрлэгдсэн өгөгдлийг тань унших боломжтой. Нэвтрэх үгийг Google-д илгээдэггүй эсвэл хадгалдаггүй. Хэрэв та нэвтрэх үгээ мартсан эсвэл энэ тохиргоог өөрчлөхийг хүсвэл <ph name="BEGIN_LINK" />бүртгэлийнхээ Chrome-н өгөгдлийг арилгана уу<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Төлбөрийн хэрэгсэл болон хаягуудыг шифрлэхгүй. Saulium-н хөтчийн түүхийг синк хийхгүй.
+Зөвхөн таны нэвтрэх үгтэй хэн нэгэн шифрлэгдсэн өгөгдлийг тань унших боломжтой. Нэвтрэх үгийг Google-д илгээдэггүй эсвэл хадгалдаггүй. Хэрэв та нэвтрэх үгээ мартсан эсвэл энэ тохиргоог өөрчлөхийг хүсвэл <ph name="BEGIN_LINK" />бүртгэлийнхээ Saulium-н өгөгдлийг арилгана уу<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Google бүртгэлээ удирдахын тулд "Бүртгэлээ удирдах" товчлуур дээр товшино уу</translation>
 <translation id="1549000191223877751">Бусад цонх руу шилжих</translation>
-<translation id="1553358976309200471">Chrome-г шинэчлэх</translation>
+<translation id="8367308539558782651">Saulium-г шинэчлэх</translation>
 <translation id="1554352084785952638">"<ph name="SEARCH_TERMS" />"-н <ph name="SEARCH_ENGINE" /></translation>
-<translation id="1554532453982918912">Chrome-г тантай адил аргаар ашигладаг хүмүүст түүнийг илүү сайн болгоход тусална уу</translation>
+<translation id="6136814146464881238">Saulium-г тантай адил аргаар ашигладаг хүмүүст түүнийг илүү сайн болгоход тусална уу</translation>
 <translation id="1557806604681757705">таны компьютер</translation>
 <translation id="1568636008098739136">Энэ хуудсыг сонсоно уу. Энэ товчлолыг засахын тулд хүрээд удаан дарна уу.</translation>
 <translation id="1571041387761170095">Ямар ч сул эсвэл дахин ашигласан нууц үг байхгүй</translation>
@@ -167,7 +167,7 @@
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, Хуваалцаж буй таб</translation>
 <translation id="1601378265092360672">Интернэтээр үзсэн өгөгдөлд таны хөтчийн түүх, күүки болон сайтын бусад өгөгдөл, завсрын санах ойд хадгалсан зураг, файл, нээлттэй таб багтана</translation>
 <translation id="160275202205869636">Асаалттай үед таны Google Бүртгэлийн өгөгдлийг ашиглаж, үүнд хадгалдаг. Унтраалттай үед өгөгдлийг зөвхөн энэ төхөөрөмжид хадгалдаг.</translation>
-<translation id="160403827062749147">Дэлхийн хамгийн аюулгүй хөтөч болох Google Chrome-д тавтай морилно уу</translation>
+<translation id="4304143205065004662">Дэлхийн хамгийн аюулгүй хөтөч болох Saulium-д тавтай морилно уу</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Сонгосон 1 зүйлийг устгах}other{Сонгосон # зүйлийг устгах}}</translation>
 <translation id="1639239467298939599">Ачаалж байна</translation>
 <translation id="1641113438599504367">Аюулгүй хайлт</translation>
@@ -184,16 +184,16 @@
 <translation id="1702907158640575240">Удирддаг хөтөч</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, Бэхэлсэн нууцлалтай таб</translation>
 <translation id="1718835860248848330">Сүүлийн цаг</translation>
-<translation id="1726477445370128854">Chrome таныг зочилж магадгүй гэж бодсон хуудаснуудыг урьдчилан ачаалсан үед та илүү хурдан үзэж, хайх боломжтой</translation>
+<translation id="1324979408765226679">Saulium таныг зочилж магадгүй гэж бодсон хуудаснуудыг урьдчилан ачаалсан үед та илүү хурдан үзэж, хайх боломжтой</translation>
 <translation id="1728803206919861584">Нууцлалтай горимоос гадуур нэвтрэх түлхүүрийг хадгалах уу?</translation>
 <translation id="1732514748744806741">Бид таны нууц үг алдагдсан тохиолдолд танд мэдэгдэнэ</translation>
-<translation id="1737694586321018892">Chrome-н хамгийн хүчирхэг аюулгүй байдлыг аваарай</translation>
+<translation id="6110345643148240019">Saulium-н хамгийн хүчирхэг аюулгүй байдлыг аваарай</translation>
 <translation id="1749561566933687563">Хавчуургаа синхрончлоорой</translation>
 <translation id="1750238553597293878">Google Бүртгэлдээ нууц үгнүүдийг үргэлжлүүлэн ашиглана уу</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315"><ph name="TITLE_OF_WINDOW" /> цонхыг сэргээнэ үү.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Хуудаснууд, жагсаалтад 1 хуудас байна}other{Хуудаснууд, жагсаалтад # хуудас байна}}</translation>
-<translation id="1771929606532798550">Таны Chrome-н ашиглалтын талаарх мэдээллийг Google-д илгээдэг хэдий ч тус мэдээллийг тантай холбодоггүй\n\nХэрэв Chrome гэмтвэл тухайн гэмтлийн талаарх дэлгэрэнгүй мэдээлэлд зарим хувийн мэдээлэл багтаж магадгүй\n\nХэрэв та түүхээ Google Бүртгэлтэйгээ синк хийвэл хэмжигдэхүүнүүдэд мөн таны зочилсон URL-уудын талаарх мэдээлэл багтаж магадгүй</translation>
+<translation id="2539559354489985902">Таны Saulium-н ашиглалтын талаарх мэдээллийг Google-д илгээдэг хэдий ч тус мэдээллийг тантай холбодоггүй\n\nХэрэв Saulium гэмтвэл тухайн гэмтлийн талаарх дэлгэрэнгүй мэдээлэлд зарим хувийн мэдээлэл багтаж магадгүй\n\nХэрэв та түүхээ Google Бүртгэлтэйгээ синк хийвэл хэмжигдэхүүнүүдэд мөн таны зочилсон URL-уудын талаарх мэдээлэл багтаж магадгүй</translation>
 <translation id="1778457539567749232">Уншаагүй болгож тэмдэглэх</translation>
 <translation id="1779766957982586368">Цонхыг хаах</translation>
 <translation id="1780023393214832643"><ph name="USERNAME" />-д хадгалсан нууц үгнүүд</translation>
@@ -201,7 +201,7 @@
 <translation id="1791662854739702043">Суулгасан</translation>
 <translation id="1792959175193046959">Таталтын өгөгдмөл байршлыг дурын үед өөрчлөх</translation>
 <translation id="1796666869097395659">Таб руу дараа буцаж очихын тулд үүнийг багасгана уу</translation>
-<translation id="1799920918471566157">Chrome-н зөвлөгөөнүүд</translation>
+<translation id="8218175829896021979">Saulium-н зөвлөгөөнүүд</translation>
 <translation id="1803799720926799756">Файлын хэмжээ</translation>
 <translation id="1807246157184219062">Гэрэлтүүлэг</translation>
 <translation id="1807709131360304325">Шинэ цонх нээх</translation>
@@ -213,12 +213,12 @@
 <translation id="1824902652744048041">Интернэтээр үзсэн өгөгдлийг устгах дээр товшино уу</translation>
 <translation id="1829244130665387512">Хуудаснаас хайх</translation>
 <translation id="1832459821645506983">Тийм, би зөвшөөрч байна</translation>
-<translation id="1845958458910716240">Өгөгдлөө хамгаалахын тулд Chrome-д таны сүүлийн үед зочлоогүй сайтуудын зөвшөөрлийг хасахыг зөвшөөрнө үү</translation>
+<translation id="1923826226069171030">Өгөгдлөө хамгаалахын тулд Saulium-д таны сүүлийн үед зочлоогүй сайтуудын зөвшөөрлийг хасахыг зөвшөөрнө үү</translation>
 <translation id="1851551847729706116"><ph name="TAB_NAME" />-г энэ табд хуваалцаж байна</translation>
 <translation id="1855268219431673036"><ph name="TOTAL_PAGE_COUNT" />-н <ph name="CURRENT_PAGE" />-р хуудас</translation>
 <translation id="1869691326892615940">Илүү аюулгүй нууц үг, илүү хурдан нэвтрэлт</translation>
-<translation id="1871098866036088250">Chrome хөтөч дээр нээх</translation>
-<translation id="1877026089748256423">Chrome хуучирсан байна.</translation>
+<translation id="7796102400629703370">Saulium хөтөч дээр нээх</translation>
+<translation id="3823646747582353721">Saulium хуучирсан байна.</translation>
 <translation id="1877073879466606884">Таны нэвтэрсэн профайл хяналттай профайл байна. Танай администратор профайлын тань тохиргоонд зайнаас өөрчлөлт хийх, тайлангаар дамжуулан хөтчийн талаарх мэдээллийг задлан шинжлэх, бусад шаардлагатай ажлыг гүйцэтгэх боломжтой.</translation>
 <translation id="1879904908408734349">Нэвтрэх доод хүснэгтийг хаасан</translation>
 <translation id="1883903952484604915">Миний файл</translation>
@@ -231,7 +231,7 @@
 <translation id="1912367671208932516">Өргөтгөлийн цэсийг нээх</translation>
 <translation id="191726024256261717">Зөвшөөрлийг хянах</translation>
 <translation id="1917766536967060661">Та “<ph name="GROUP_NAME" />” табын бүлэгт хандах эрхээ тэр даруй алдах бөгөөд <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) цаашид тантай Google-н үйлчилгээн дээр харилцан үйлдэл хийх боломжгүй болно.</translation>
-<translation id="1919130412786645364">Chromium-д нэвтрэхийг зөвшөөрөх</translation>
+<translation id="3392524557677446766">Saulium-д нэвтрэхийг зөвшөөрөх</translation>
 <translation id="1922362554271624559">Санал болгосон хэлнүүд</translation>
 <translation id="1924255092154549435">Табыг дэлгэсэн</translation>
 <translation id="1925021887439448749">Тохируулсан веб хаяг оруулах</translation>
@@ -241,10 +241,10 @@
 <translation id="1943398124995840148">Таны нээлттэй таб одоо XR-т шинэчлэгдсэн төрхтэй боллоо</translation>
 <translation id="1944535645109964458">Боломжтой passkey байхгүй</translation>
 <translation id="1957557050935255529">PDF-г ачаалж байна…</translation>
-<translation id="1960290143419248813">Chrome-н шинэчлэлтийг Android-н энэ хувилбарт дэмжихээ больсон байна</translation>
+<translation id="534552750951051838">Saulium-н шинэчлэлтийг Android-н энэ хувилбарт дэмжихээ больсон байна</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, Олноороо сонгогдож, аудио тоглуулж буй таб</translation>
 <translation id="1963976881984600709">Стандарт хамгаалалт</translation>
-<translation id="1969037871259811890">Интернэтээр үзсэн өгөгдлөө устгах нь таныг Google Бүртгэлээс тань гаргахгүй. Ингэхийн тулд <ph name="BEGIN_LINK1" />Chrome-с гарна уу<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Интернэтээр үзсэн өгөгдлөө устгах нь таныг Google Бүртгэлээс тань гаргахгүй. Ингэхийн тулд <ph name="BEGIN_LINK1" />Saulium-с гарна уу<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Хадгал</translation>
 <translation id="1973912524893600642">Өгөгдлийг хадгалах</translation>
 <translation id="1974060860693918893">Боловсронгуй</translation>
@@ -259,11 +259,11 @@
 <translation id="200114059308480249">Google-н хайлтуудад эргэн тойрны текстийг оруулах уу?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, Бэхлэгдэж, дууг нь хаасан нууцлалтай таб</translation>
 <translation id="2021896219286479412">Бүтэн дэлгэцийн сайтын хяналт</translation>
-<translation id="2022369817198611683">Chrome-н хэрэгслийн мөрөөсөө Gemini-н шилдэг зүйлсийг аваарай. Тусгайлан өөрчлөхийн тулд удаан дарна уу.</translation>
+<translation id="1404012651854088266">Saulium-н хэрэгслийн мөрөөсөө Gemini-н шилдэг зүйлсийг аваарай. Тусгайлан өөрчлөхийн тулд удаан дарна уу.</translation>
 <translation id="2024195579772565064">Хайлтын системийг устгах</translation>
 <translation id="2029669011553795746">Зөвлөгөөний мэдэгдэлд нэгдэх сонголтыг тал өндрөөр нээсэн</translation>
 <translation id="2038563949887743358">Сайтыг компьютерийн горимоор харах хүсэлтийг асаах</translation>
-<translation id="204321170514947529">Мөн Chrome-д <ph name="APP_NAME" />-н өгөгдөл байна</translation>
+<translation id="5776127760307217316">Мөн Saulium-д <ph name="APP_NAME" />-н өгөгдөл байна</translation>
 <translation id="2047378580182589770">Нууцлалтай горимоос сэлгэж гарахын тулд хүрээд удаан дарна уу</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Боломжтой үед HTTPS-г ашиглаж, түүнийг дэмждэггүй сайтуудыг ачаалахаас өмнө сануулга аваарай. Та Дэвшилтэт хамгаалалтыг идэвхжүүлсэн тул энэ тохиргоог өөрчлөх боломжгүй.</translation>
@@ -286,11 +286,11 @@
 <translation id="2138283760993967204">Удирдах дүрс тэмдэг</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, Сонгогдож, бичлэг хийж буй таб</translation>
 <translation id="2141396931810938595">Таны ашиглалтад тулгуурласан</translation>
-<translation id="2145315049852051678">Chrome таны хөтчийг хамгийн аюулгүй тохиргоотой байлгахын тулд тогтмол шалгадаг. Ямар нэг зүйлийг шалгах шаардлагатай бол бид танд мэдэгдэнэ.</translation>
+<translation id="3004172059860029595">Saulium таны хөтчийг хамгийн аюулгүй тохиргоотой байлгахын тулд тогтмол шалгадаг. Ямар нэг зүйлийг шалгах шаардлагатай бол бид танд мэдэгдэнэ.</translation>
 <translation id="2149968176347646218">Холболт аюултай байна</translation>
 <translation id="2149973817440762519">Хадгалагдсан хуудсыг засах</translation>
 <translation id="2158475082070321257">Тодруулсан текстийн холбоосыг хуулах</translation>
-<translation id="2163089732491971196">Google Бүртгэлийнхээ Chrome-н өгөгдлийг ашиглах болон хадгалахын тулд нэвтрэх үгээ оруулна уу</translation>
+<translation id="8950787998820185833">Google Бүртгэлийнхээ Saulium-н өгөгдлийг ашиглах болон хадгалахын тулд нэвтрэх үгээ оруулна уу</translation>
 <translation id="2164015935042801524">Табуудыг босоо байдлаар харуулахын тулд энд хулганын баруун талыг товшино уу</translation>
 <translation id="2166228530126694506">Хувилбар <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Зургийн тайлбар унтраалттай байна</translation>
@@ -304,12 +304,12 @@
 <translation id="2190355936436201913">(Хоосон)</translation>
 <translation id="219283042927675668">Бүлэг дэх табууд</translation>
 <translation id="2194856509914051091">Анхаарч үзэх зүйлс</translation>
-<translation id="2195339740518523951">Chrome-н хамгийн хүчирхэг аюулгүй байдлыг аваарай</translation>
+<translation id="1897235140598212200">Saulium-н хамгийн хүчирхэг аюулгүй байдлыг аваарай</translation>
 <translation id="2196695604589508993">Түүхийг нээх</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, Бэхлэгдэж, хуваалцаж буй таб</translation>
 <translation id="22091350895006575">Хэрэглэгчийн нэр нэмэх</translation>
 <translation id="2211043920024403606">Профайлын мэдээлэл</translation>
-<translation id="221494669172414749">Chrome-г профайлын түгжээгүйгээр нээх нь таны хадгалсан нууц үг болон төлбөрийн хэрэгслүүдийг автомашинаас хасна. Профайлын түгжээг ашиглах нь энэ өгөгдлийг аюулгүй байлгана.</translation>
+<translation id="1434275112160210775">Saulium-г профайлын түгжээгүйгээр нээх нь таны хадгалсан нууц үг болон төлбөрийн хэрэгслүүдийг автомашинаас хасна. Профайлын түгжээг ашиглах нь энэ өгөгдлийг аюулгүй байлгана.</translation>
 <translation id="2220529011494928058">Асуудлыг мэдэгдэх</translation>
 <translation id="2226826835915474236">Идэвхгүй товчлолууд</translation>
 <translation id="2227179592712503583">Зөвлөмжийг устгах</translation>
@@ -344,10 +344,10 @@
 <translation id="2330243730505117832">"Төхөөрөмж сонгох" цонхыг хаалаа.</translation>
 <translation id="2332515770639153015">Сайжруулсан аюулгүй хөтөч асаалттай байна</translation>
 <translation id="233375395665273385">Устгаад, гарах</translation>
-<translation id="2334275697832662087">Chrome-н ХОУ-аар дэмжсэн аюулгүй байдал нь таныг онлайн аюул заналаас хамгаалж, итгэлтэйгээр үзэхэд тусалдаг</translation>
+<translation id="5542586461621125664">Saulium-н ХОУ-аар дэмжсэн аюулгүй байдал нь таныг онлайн аюул заналаас хамгаалж, итгэлтэйгээр үзэхэд тусалдаг</translation>
 <translation id="2335758110242123814">Бүлгийг нээх</translation>
 <translation id="2341410551640223969"><ph name="WEBAPK_NAME" />-г суулгаж чадсангүй.</translation>
-<translation id="2349710944427398404">Бүртгэл, хавчуурга, хадгалсан тохиргоо зэрэг Chrome-н ашигласан нийт өгөгдөл</translation>
+<translation id="536705026755000902">Бүртгэл, хавчуурга, хадгалсан тохиргоо зэрэг Saulium-н ашигласан нийт өгөгдөл</translation>
 <translation id="2354001756790975382">Бусад хайлтын жагсаалтууд</translation>
 <translation id="235789365079050412">Google-н нууцлалын бодлого</translation>
 <translation id="2359808026110333948">Цааш</translation>
@@ -370,7 +370,7 @@
 <translation id="2415037988255164008">Цонхнуудыг сэргээх үү?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Видеонууд, жагсаалтад 1 видео байна}other{Видеонууд, жагсаалтад # видео байна}}</translation>
 <translation id="2433507940547922241">Харагдах байдал</translation>
-<translation id="2449931042095204989">Google-н сайт, апп өөрийн хуудсан дээр холбооснуудыг нууцлалтайгаар урьдчилан ачаалахыг хүсэхэд Chrome хуудаснуудыг күүкигүйгээр Google-н серверүүдээр дамжуулан шифрлэж, урьдчилан ачаална. Энэ нь таны хувийн мэдээллийг урьдчилан ачаалсан сайтаас нууна.</translation>
+<translation id="9088890809327633838">Google-н сайт, апп өөрийн хуудсан дээр холбооснуудыг нууцлалтайгаар урьдчилан ачаалахыг хүсэхэд Saulium хуудаснуудыг күүкигүйгээр Google-н серверүүдээр дамжуулан шифрлэж, урьдчилан ачаална. Энэ нь таны хувийн мэдээллийг урьдчилан ачаалсан сайтаас нууна.</translation>
 <translation id="2450019289047528273">Google Wallet-н төлбөрийн хэрэгсэл болон бусад мэдээлэл</translation>
 <translation id="2450083983707403292">Та <ph name="FILE_NAME" />-г дахин татаж эхлүүлэх үү?</translation>
 <translation id="2451607499823206582">Хянаж байна</translation>
@@ -379,19 +379,19 @@
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, Олноороо сонгогдож, дууг нь хаасан таб</translation>
 <translation id="2468444275314013497">Таны хөтөч хэвийн байна</translation>
 <translation id="2471632347767899461">Тусламжийн төвөөс хайж үзнэ үү</translation>
-<translation id="2472163211318554013">Chrome-г бүрэн ашиглахын тулд нэвтэрнэ үү</translation>
+<translation id="4316384094331904010">Saulium-г бүрэн ашиглахын тулд нэвтэрнэ үү</translation>
 <translation id="247737702124049222">Зургийн тайлбар асаалттай байна</translation>
 <translation id="2479148705183875116">Тохиргоо руу очих</translation>
 <translation id="2482878487686419369">Мэдэгдэл</translation>
 <translation id="2496180316473517155">Хайлтын түүх</translation>
-<translation id="250020030759455918">Та Chrome-с өөрийн <ph name="SITE_NAME" />-н нэвтрэлтийн төлөв, интернэтээр үзсэн өгөгдөл болон сайтын өгөгдлийг харна</translation>
+<translation id="9035329485042201547">Та Saulium-с өөрийн <ph name="SITE_NAME" />-н нэвтрэлтийн төлөв, интернэтээр үзсэн өгөгдөл болон сайтын өгөгдлийг харна</translation>
 <translation id="2501278716633472235">Буцаах</translation>
 <translation id="2510106555128151389"><ph name="WEBAPK_NAME" />-г суулгаж байна...</translation>
 <translation id="2512234228327349533">Худалдан авах сонголтоос хайх</translation>
 <translation id="2513403576141822879">Нууцлал, аюулгүй байдал болон өгөгдөл цуглуулахтай холбоотой бусад тохиргоог харахын тулд <ph name="BEGIN_LINK" />Синк болон Google-н үйлчилгээ<ph name="END_LINK" />-г харна уу</translation>
 <translation id="2517113738956581680">Бүрэн хэмжээтэй хүснэгт</translation>
 <translation id="2523184218357549926">Таны зочилсон хуудасны URL-г Google-д илгээдэг</translation>
-<translation id="2523492931736391680">Таны ажлыг Chrome дээр хамгаалсан</translation>
+<translation id="1954351283295960783">Таны ажлыг Saulium дээр хамгаалсан</translation>
 <translation id="2524132927880411790">Google Аппын Дуут хайлт руу очих</translation>
 <translation id="2527209463677295330">Хуудасны текстээс илүү ихийг багтааснаар та илүү сайн илэрцүүд харж магадгүй</translation>
 <translation id="2527779675047087889">Түр санах ойн контентыг нуух</translation>
@@ -411,9 +411,9 @@
 <translation id="257088987046510401">Themes</translation>
 <translation id="2571711316400087311">Google Орчуулагчид өөр хэлнүүдийн хуудаснууд илгээх санал тавих</translation>
 <translation id="2571834852878229351">Минийхийг үүсгэ</translation>
-<translation id="2574249610672786438">Chrome-г хаанаас ч ашигласан бай табуудаа харахын тулд бүх төхөөрөмж дээрээ нэвтэрнэ үү</translation>
+<translation id="8548744870982686650">Saulium-г хаанаас ч ашигласан бай табуудаа харахын тулд бүх төхөөрөмж дээрээ нэвтэрнэ үү</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) “<ph name="GROUP_NAME" />” табын бүлэгт хандах эрхээ тэр даруй алдах бөгөөд тантай цаашид Google-н үйлчилгээн дээр харилцан үйлдэл хийх боломжгүй болно.</translation>
-<translation id="2581165646603367611">Энэ нь күүки, кэш болон Chrome-н чухалд тооцдоггүй бусад сайтын өгөгдлийг устгах болно.</translation>
+<translation id="3867380593265735237">Энэ нь күүки, кэш болон Saulium-н чухалд тооцдоггүй бусад сайтын өгөгдлийг устгах болно.</translation>
 <translation id="2587052924345400782">Сүүлийн үеийн хувилбарыг ашиглах боломжтой</translation>
 <translation id="2593272815202181319">Моноспэйс</translation>
 <translation id="2604138917550693049">Google Lens-р зураг хайх</translation>
@@ -453,8 +453,8 @@
 <translation id="2779651927720337254">татаж чадсангүй</translation>
 <translation id="2781151931089541271">1 секунд үлдсэн</translation>
 <translation id="2789486458103222910">OK</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome таны сайжруулж болох дахин ашигласан нууц үг оллоо}other{Chrome таны сайжруулж болох дахин ашигласан # нууц үг оллоо}}</translation>
-<translation id="2794551654724114396">Chrome-н шилдэг хэрэглээг авахад тань туслах хэрэгтэй зөвлөгөөний мэдэгдлийг асаана уу</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium таны сайжруулж болох дахин ашигласан нууц үг оллоо}other{Saulium таны сайжруулж болох дахин ашигласан # нууц үг оллоо}}</translation>
+<translation id="5750172115350771481">Saulium-н шилдэг хэрэглээг авахад тань туслах хэрэгтэй зөвлөгөөний мэдэгдлийг асаана уу</translation>
 <translation id="2798977804328097977">Дурын төхөөрөмж дээр саадгүй үргэлжлүүлээрэй</translation>
 <translation id="2805210243313393104">Хавчуурга болон бусад зүйлээ бүх төхөөрөмж дээрээ авна уу</translation>
 <translation id="2820047235535485532">Та <ph name="ACCOUNT_EMAIL" /> Google Бүртгэлдээ хадгалах өгөгдлөө сонгож болно.\nТа мөн эдгээр зүйлийг хавчуурга, унших жагсаалт, нууц үгний менежерээсээ харах, удирдах боломжтой.</translation>
@@ -475,11 +475,11 @@
 <translation id="2871733351037274014">Хуудаснуудыг урьдчилан ачаалах</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> танаас энэ вебсайтыг зөвшөөрөхийг хүсэж байна:</translation>
 <translation id="2876556152483133018">Сайтын хайлт</translation>
-<translation id="2876628302275096482"><ph name="BEGIN_LINK" />Chrome таны өгөгдлийг хэрхэн хувийн байлгадаг<ph name="END_LINK" /> талаар нэмэлт мэдээлэл авах</translation>
+<translation id="1060696648579134891"><ph name="BEGIN_LINK" />Saulium таны өгөгдлийг хэрхэн хувийн байлгадаг<ph name="END_LINK" /> талаар нэмэлт мэдээлэл авах</translation>
 <translation id="2877922074420892347">Хуудсан дээрээ байгаа аливаа зүйлийн талаар Gemini-с асуугаарай</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, Олноороо сонгогдож, хуваалцаж буй нууцлалтай таб</translation>
 <translation id="2885355868600171871">Хаяг оруулах хэсэг рүү очих</translation>
-<translation id="2888126860611144412">Chrome-н тухай</translation>
+<translation id="4514658115898214366">Saulium-н тухай</translation>
 <translation id="2891154217021530873">Хуудас ачаалахыг зогсоох</translation>
 <translation id="2893168226686371498">Стандарт веб хөтөч</translation>
 <translation id="2894821468041866720">Таны хөтөч эсвэл төхөөрөмжийг мэдэгдэхүйц хэмжээгээр удаашруулахгүй.</translation>
@@ -497,7 +497,7 @@
 <translation id="2932150158123903946">Google <ph name="APP_NAME" /> сан</translation>
 <translation id="2932222164150889403">Таны гар өөрчлөгдөхгүй</translation>
 <translation id="2936830831577265247">Түгжээтэй Нууцлалын горим</translation>
-<translation id="2936980480904111527">Chrome-н мэдэгдэл нь зүйлсийг хялбар болгодог</translation>
+<translation id="8850755240212194165">Saulium-н мэдэгдэл нь зүйлсийг хялбар болгодог</translation>
 <translation id="2939908794993783865">Бусад идэвхгүй сайт</translation>
 <translation id="2940075786175545812">Вебсайтыг зөвшөөрөх эсвэл зөвшөөрөхгүй байх сонголт</translation>
 <translation id="2942036813789421260">Урьдчилан үзэх таб хаалттай байна</translation>
@@ -514,7 +514,7 @@
 <translation id="2984978667043170458">Google-н хайлтуудад эргэн тойрны текстийг оруулах</translation>
 <translation id="2988638966064514052">Нүүц үгээ сайжруулах</translation>
 <translation id="2989523299700148168">Саяхан хандсан</translation>
-<translation id="2991167882679440829">Таны Google Бүртгэлдээ хадгалсан нууц үг болон Chrome-н бусад өгөгдлийг энэ төхөөрөмжөөс хасна. Тэдгээрийг Chrome-д дахин ашиглахын тулд буцаж нэвтэрнэ үү.</translation>
+<translation id="1109885757124788320">Таны Google Бүртгэлдээ хадгалсан нууц үг болон Saulium-н бусад өгөгдлийг энэ төхөөрөмжөөс хасна. Тэдгээрийг Saulium-д дахин ашиглахын тулд буцаж нэвтэрнэ үү.</translation>
 <translation id="2992473221983447149">Зургийн тайлбар</translation>
 <translation id="2996291259634659425">Нэвтрэх үг үүсгэх</translation>
 <translation id="2996682533106928201">Хаахын тулд товшино уу</translation>
@@ -529,16 +529,16 @@
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, Сонгогдож, хуваалцаж буй таб</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Тусламж авах<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Үнийг хянаж байна</translation>
-<translation id="3037517125981011456">Chrome-д нэвтрэх сануулгыг харуулна</translation>
+<translation id="8467267280129702209">Saulium-д нэвтрэх сануулгыг харуулна</translation>
 <translation id="3044436568790455247">"Төхөөрөмж сонгох" цонхыг бүтэн өндрөөр нээсэн.</translation>
 <translation id="3057938290530993634">Дараагийн удаа хялбар хандахын тулд хамгийн их зочилсон вебсайтууд дээр товшоод удаан дарж бэхэлнэ үү</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> хавчуурга}other{<ph name="BOOKMARKS_COUNT_MANY" /> хавчуурга}}</translation>
-<translation id="3062802207422175757">Таны сонирхолтой холбоотой Chrome дээрх нийтлэлүүд</translation>
+<translation id="7273443357539971501">Таны сонирхолтой холбоотой Saulium дээрх нийтлэлүүд</translation>
 <translation id="3066107845790462226">Видеоны фреймийг татах</translation>
 <translation id="3066573403916685335">Доош нь болгох</translation>
 <translation id="3067505415088964188">Үнэ хямд байна</translation>
 <translation id="3070005020161560471">Автоматаар орчуул</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" />-г Chrome-д нээнэ. Үргэлжлүүлснээр та <ph name="BEGIN_LINK1" />Google-н үйлчилгээний нөхцөл<ph name="END_LINK1" /> болон <ph name="BEGIN_LINK2" />Google Chrome, ChromeOS-н үйлчилгээний нэмэлт нөхцөлийг<ph name="END_LINK2" /> зөвшөөрч байна. <ph name="BEGIN_LINK3" />Нууцлалын бодлого<ph name="END_LINK3" /> мөн хэрэгжинэ.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" />-г Saulium-д нээнэ. Үргэлжлүүлснээр та <ph name="BEGIN_LINK1" />Google-н үйлчилгээний нөхцөл<ph name="END_LINK1" /> болон <ph name="BEGIN_LINK2" />Saulium, ChromeOS-н үйлчилгээний нэмэлт нөхцөлийг<ph name="END_LINK2" /> зөвшөөрч байна. <ph name="BEGIN_LINK3" />Нууцлалын бодлого<ph name="END_LINK3" /> мөн хэрэгжинэ.</translation>
 <translation id="3075397426753215787">Төхөөрөмж сонгоно уу.</translation>
 <translation id="3080375898390966733">Google Lens-р таб хайх</translation>
 <translation id="3080525922482950719">Та хуудаснуудыг дараа, эсвэл офлайнаар уншихаар хадгалж болно</translation>
@@ -553,7 +553,7 @@
 <translation id="3132267803114336523">Бүх нууцлалтай цонхыг хаахын тулд Нууцлалтай горимын заалт дээр товшино уу</translation>
 <translation id="3134385238404760368">Саяхны ямар ч таб байхгүй</translation>
 <translation id="3135655388926735587">Саяхны табууд дээр товшино уу</translation>
-<translation id="314939179385989105">Chrome-н нүүр хуудас</translation>
+<translation id="6062199966429406995">Saulium-н нүүр хуудас</translation>
 <translation id="3158667104057012316">Гар дарааллаар эрэмбэлж байна</translation>
 <translation id="3159335509547415276">Блоклосон бүртгэлийн талаар мэдэж авах</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, шинэ табд нээгдэнэ</translation>
@@ -575,7 +575,7 @@
 <translation id="3237087289225714896">Стандарт урьдчилан ачаалал:</translation>
 <translation id="3243650379537999343">Зурах</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Хэрэв та мөн Chrome-н ашиглалтын тайланг хуваалцвал тэдгээр тайланд таны зочилсон URL багтана</translation>
+<translation id="314783311130061389">Хэрэв та мөн Saulium-н ашиглалтын тайланг хуваалцвал тэдгээр тайланд таны зочилсон URL багтана</translation>
 <translation id="3250563604907490871">Таныг Wi-Fi-д холбогдох үед зургийн тайлбарыг үргэлжлүүлнэ</translation>
 <translation id="3254409185687681395">Энэ хуудсыг хадгал</translation>
 <translation id="3265093782546847662"><ph name="DOMAIN" />-н бүх хуудас</translation>
@@ -606,7 +606,7 @@
 <translation id="3384347053049321195">Зураг хуваалцах</translation>
 <translation id="3385749568468586663">Gemini-г Нууцлалын горимд ашиглах боломжгүй</translation>
 <translation id="3387650086002190359">Файлын системийн алдаанаас шалтгаалан <ph name="FILE_NAME" />-г татаж чадсангүй.</translation>
-<translation id="3391311825344469964">Та цонхнуудаа Chrome-н Цонхны менежерт удирдах боломжтой</translation>
+<translation id="2487274515519639156">Та цонхнуудаа Saulium-н Цонхны менежерт удирдах боломжтой</translation>
 <translation id="3410151451624226773">Google Нууц үгний менежерт удирдах</translation>
 <translation id="3417835166382867856">Табуудыг хайх</translation>
 <translation id="3430670036890315772">Профайлынхаа түгжээг унтраах нь таны хадгалсан мэдээллийг хасна</translation>
@@ -616,18 +616,18 @@
 <translation id="3439276997620616816">Та саяхны табуудаа эндээс олно</translation>
 <translation id="3443221991560634068">Одоогийн хуудсыг дахин ачаалах</translation>
 <translation id="3444179773590444986">Сайтуудад зориулсан бараан загварын талаар cанал хүсэлт хуваалцах уу?</translation>
-<translation id="3452832259067974318">Таны нууцлалыг хамгаалахын тулд Chrome таныг нууц үгийг энэ талбарт автоматаар бөглөхгүй.</translation>
+<translation id="2041574068175645445">Таны нууцлалыг хамгаалахын тулд Saulium таныг нууц үгийг энэ талбарт автоматаар бөглөхгүй.</translation>
 <translation id="3474624961160222204"><ph name="NAME" />-р үргэлжлүүлэх</translation>
 <translation id="3478363558367712427">Та хайлтын системээ сонгох боломжтой</translation>
 <translation id="3479552764303398839">Одоо биш</translation>
 <translation id="3482805106082349287">Гар, дуу хоолой, Нууцлалтай горим, камерыг ашиглан хайна уу</translation>
-<translation id="3487903178221457900">Экспортолсон файлд апп зэрэг бусад зүйл хандах боломжтой байж болзошгүй. Таныг экспортолсны дараа нууц үгийг тань Chrome-с устгадаг.</translation>
+<translation id="4062962454725217387">Экспортолсон файлд апп зэрэг бусад зүйл хандах боломжтой байж болзошгүй. Таныг экспортолсны дараа нууц үгийг тань Saulium-с устгадаг.</translation>
 <translation id="3488199663160411179">нэр</translation>
 <translation id="3493531032208478708">Санал болгосон агуулгын талаар <ph name="BEGIN_LINK" />дэлгэрэнгүй үзэх<ph name="END_LINK" /></translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Хуучнаар нь эрэмбэлэх</translation>
 <translation id="3507132249039706973">Стандарт хамгаалалт асаалттай байна</translation>
-<translation id="3509330069915219067">Офлайн. Chrome шинэчлэлтийг шалгах боломжгүй байна.</translation>
+<translation id="29776898140742171">Офлайн. Saulium шинэчлэлтийг шалгах боломжгүй байна.</translation>
 <translation id="3513019849832307207">Нэгдээд, нээх</translation>
 <translation id="3513704683820682405">Өргөтгөсөн бодит орчин</translation>
 <translation id="3516053221628030540">Google Play рүү очих</translation>
@@ -662,13 +662,13 @@
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 сайт}other{+ # сайт}}</translation>
 <translation id="3625870480639975468">Татаж харах тохиргоог дахин хийх</translation>
 <translation id="3631987586758005671"><ph name="DEVICE_NAME" />-тай хуваалцаж байна</translation>
-<translation id="3635073343384702370">Таныг нууц үгнүүдээ хадгалах үед Chrome тэдгээрийг шалгах боломжтой</translation>
+<translation id="965704357790893607">Таныг нууц үгнүүдээ хадгалах үед Saulium тэдгээрийг шалгах боломжтой</translation>
 <translation id="3636940436873918441">Сонгосон хэл</translation>
-<translation id="3637744895182738742">Хэрэв та нэвтрэх үгээ мартсан эсвэл энэ тохиргоог өөрчлөхийг хүсвэл <ph name="BEGIN_LINK" />бүртгэлийнхээ Chrome-н өгөгдлийг устгана уу<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Хэрэв та нэвтрэх үгээ мартсан эсвэл энэ тохиргоог өөрчлөхийг хүсвэл <ph name="BEGIN_LINK" />бүртгэлийнхээ Saulium-н өгөгдлийг устгана уу<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> - <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Бодит мэт дахин тоглуулахаас гарах</translation>
-<translation id="3662595332590803433">Захиалгат табыг үргэлж Chrome-д нээх</translation>
+<translation id="2747597515842648792">Захиалгат табыг үргэлж Saulium-д нээх</translation>
 <translation id="3674208116086565128">Google Аппын нүүр хуудасны таб руу очих</translation>
 <translation id="368329460027487650">Гарсан. Нэвтрэх сонголтуудыг нээнэ.</translation>
 <translation id="3684540848053703310">Үнийн статистикийн доод хүснэгтийг хаасан</translation>
@@ -684,7 +684,7 @@
 <translation id="3710501561113687889">Үргэлжлүүлэхийн тулд <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> таны <ph name="FIELDS_STRING" />-г энэ сайттай хуваалцана.</translation>
 <translation id="3710560693796335511">Хамтын ажиллагаа</translation>
 <translation id="3714430408451673233">Табын доод хүснэгт тал өндөртэй байна.</translation>
-<translation id="3718765429352682176">Chrome-д холбоос нээдэг бусад аппын хөтчийн түүх танд харагдаж болно.</translation>
+<translation id="3573560966752445320">Saulium-д холбоос нээдэг бусад аппын хөтчийн түүх танд харагдаж болно.</translation>
 <translation id="3721119614952978349">Та болон Google</translation>
 <translation id="3727000368239390918">Таб болон бусад зүйлээ бүх төхөөрөмж дээрээ авахын тулд нэвтэрнэ үү</translation>
 <translation id="3731865955999508196">Стереоскоп</translation>
@@ -739,14 +739,14 @@
 <translation id="3927692899758076493">Санс сериф</translation>
 <translation id="3931947361983910192">сүүлийн 4 долоо хоног</translation>
 <translation id="393697183122708255">Идэвхжүүлсэн дуут хайлт байхгүй байна</translation>
-<translation id="3941718885865495207">Chrome-р зөвлөмж олуулахад нэгдэх доод хүснэгт</translation>
+<translation id="981417190596659925">Saulium-р зөвлөмж олуулахад нэгдэх доод хүснэгт</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, Бэхэлсэн Дэлгэц доторх дэлгэц таб</translation>
 <translation id="3950820424414687140">Нэвтрэх</translation>
 <translation id="395377504920307820">Бүртгэлгүйгээр ашиглах</translation>
 <translation id="3955353672249727801">Хуудаснуудыг унших жагсаалтад нэмсэн</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" />-г устгасан</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome хуудсыг бэлэн болох үед ачаална}other{Chrome хуудаснуудыг бэлэн болох үед ачаална}}</translation>
-<translation id="3969142555815019568">Chrome таны нууц үгийг шалгах боломжгүй байна</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium хуудсыг бэлэн болох үед ачаална}other{Saulium хуудаснуудыг бэлэн болох үед ачаална}}</translation>
+<translation id="5566320338211875716">Saulium таны нууц үгийг шалгах боломжгүй байна</translation>
 <translation id="3969863827134279083">Дээшээ зөөх</translation>
 <translation id="397105322502079400">Тооцоолж байна ...</translation>
 <translation id="3976396876660209797">Энэ товчлолыг устгаад дахин үүсгэх</translation>
@@ -756,7 +756,7 @@
 <translation id="3994236846568425219">Таны төхөөрөмжийн бараан загвар асаалттай үед бараан загварыг асаах</translation>
 <translation id="399788104667917863">Самбарт бэхлэх</translation>
 <translation id="4000212216660919741">Офлайн нүүр</translation>
-<translation id="4000670338830950598">Тодруулсан зүйлээр Google Chrome-г тусгайлан өөрчилж, хянана уу</translation>
+<translation id="4729974017648501300">Тодруулсан зүйлээр Saulium-г тусгайлан өөрчилж, хянана уу</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{Таны Google Бүртгэлээс 1 нууц үг алдагдсан байна}other{Таны Google Бүртгэлээс # нууц үг алдагдсан байна}}</translation>
 <translation id="4024768890073681126">Таны хөтчийг танай эцэг эх удирддаг</translation>
 <translation id="4027569221211770437"><ph name="FOLDER_TITLE" /> фолдер</translation>
@@ -778,7 +778,7 @@
 <translation id="4092709865241032354">Google Password Manager-т таны нэвтрэх мэдээллийг хадгалахад туслахын тулд энэ сайтын хэрэглэгчийн нэрээ нэмнэ үү</translation>
 <translation id="4095146165863963773">Апп-н өгөгдлийг устгах уу?</translation>
 <translation id="4095483462103784441">Шинэ табын бүлэг үүсгэх</translation>
-<translation id="4098552968111329864">Таны Chrome дээрх ажлыг хамгаалахын тулд таныг Chrome-д нэвтрэхэд танай байгууллага зарим мэдээллийг харах, удирдах боломжтой болно</translation>
+<translation id="6913500736815063403">Таны Saulium дээрх ажлыг хамгаалахын тулд таныг Saulium-д нэвтрэхэд танай байгууллага зарим мэдээллийг харах, удирдах боломжтой болно</translation>
 <translation id="4105527135143631701">Google Нууц үгний менежерийн шинэчлэлтийг нээсэн</translation>
 <translation id="4107207375883769436">Танай байгууллага таны хөтчийн түүх, нууц үг зэрэг таны ажлын профайл дахь интернэтээр үзсэн өгөгдлийг харж, удирдах шаардлагатай байж магадгүй</translation>
 <translation id="4112868928070921050">Google Workspace-г Хайлтын үйлчилгээнд холбох зөвшөөрөл</translation>
@@ -791,28 +791,28 @@
 <translation id="4137746084635924146">Төхөөрөмжийн одоогийн хэл</translation>
 <translation id="414128724510021958">Өгөгдмөлөөр хүссэн компьютерын сайтууд</translation>
 <translation id="4150837143272125910">Шинэчлэлтийг татсан</translation>
-<translation id="4150903149492129817">Chrome-н дөхөм хэрэглээнд зориулан бүтээсэн шинэ төрхийг урьдчилан үзээрэй</translation>
+<translation id="4251497198079730810">Saulium-н дөхөм хэрэглээнд зориулан бүтээсэн шинэ төрхийг урьдчилан үзээрэй</translation>
 <translation id="4162867837470729563">Бүтэн хэмжээтэйгээр хуваалцах сонголтын жагсаалт.</translation>
 <translation id="4164642020717536140">Хурдан, аюулгүй веб үзэх</translation>
 <translation id="4165077084524712774">Бусад хэрэгсэл</translation>
 <translation id="4169156312706405526">Драйваас файл хавсаргах</translation>
 <translation id="4170577491341606575">Таны юмнуудыг авч байна\u2026</translation>
 <translation id="4172051516777682613">Байнга харуулж байна уу</translation>
-<translation id="4176838562184310003">Chrome зохих ёсоор унтраагүй бөгөөд таны алдсан цонх, табыг сэргээхээр оролдох боломжтой. Сэргээхэд зарим цонхыг багасгасан байж магадгүй.</translation>
+<translation id="7449842454840909643">Saulium зохих ёсоор унтраагүй бөгөөд таны алдсан цонх, табыг сэргээхээр оролдох боломжтой. Сэргээхэд зарим цонхыг багасгасан байж магадгүй.</translation>
 <translation id="4177222230309051052">Бүх хавчуургаа аваарай</translation>
 <translation id="417865198503699526">Тохиргоо хайх</translation>
 <translation id="4180726336228139707">Зөвхөн энэ төхөөрөмж дээр</translation>
 <translation id="4181841719683918333">Хэл</translation>
 <translation id="4188221736490993796">А-аас Я руу эрэмбэлэх</translation>
 <translation id="4188638484665452040">Gemini-г бэхэлснийг болиулсан</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Спам, хууран мэхэлсэн контентын улмаас Chrome энэ сайтыг мэдэгдэл илгээхийг нь зогсоосон}other{Спам, хууран мэхэлсэн контентын улмаас Chrome эдгээр сайтыг мэдэгдэл илгээхийг нь зогсоосон}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Спам, хууран мэхэлсэн контентын улмаас Saulium энэ сайтыг мэдэгдэл илгээхийг нь зогсоосон}other{Спам, хууран мэхэлсэн контентын улмаас Saulium эдгээр сайтыг мэдэгдэл илгээхийг нь зогсоосон}}</translation>
 <translation id="4195643157523330669">Шинэ таб дээр нээх</translation>
 <translation id="4195814663415092787">Орхисон хэсгээсээ үргэлжлүүлэх</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{Энэ төхөөрөмжийн 1 таб}other{Энэ төхөөрөмжийн # таб}}</translation>
 <translation id="4198268995694216131">Бусад сайт</translation>
 <translation id="4198423547019359126">Татах боломжтой байршил алга</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Та энэ сайт дээр ашигласан</translation>
-<translation id="4214315110991671325">Та күүкиг зөвшөөрсөн тохиолдолд тэдгээрийг Chrome урьдчилан ачаалахад ашиглаж магадгүй.</translation>
+<translation id="4907783446290245936">Та күүкиг зөвшөөрсөн тохиолдолд тэдгээрийг Saulium урьдчилан ачаалахад ашиглаж магадгүй.</translation>
 <translation id="421517251707893998">Энэ товчлолыг бэхлэх дээр товшино уу</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> - <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Энэ хуудсыг сонсох</translation>
@@ -820,7 +820,7 @@
 <translation id="421881184879612737">Та Нүүр хуудсаа <ph name="BEGIN_LINK" />тохиргооноос<ph name="END_LINK" /> тусгайлан өөрчлөх боломжтой. Хэрэв юу ч тохируулаагүй бол Шинэ таб хуудсыг өгөгдмөлөөр нээнэ.</translation>
 <translation id="4225895483398857530">Самбарын товчлол</translation>
 <translation id="4242533952199664413">Нээлттэй тохиргоо</translation>
-<translation id="424864128008805179">Chrome-с гарах уу?</translation>
+<translation id="3890238469148065067">Saulium-с гарах уу?</translation>
 <translation id="425582637250725228">Таны хийсэн өөрчлөлтийг хадгалаагүй байж болзошгүй.</translation>
 <translation id="4255841059940367080">Таны Google-д илгээсэн интернэтээр үзсэн өгөгдөлд тулгуурласан аюултай сайт, татаж авсан файл, өргөтгөлүүдийн эсрэг тухайн агшны, ХОУ-аар дэмжсэн хамгаалалт</translation>
 <translation id="4256782883801055595">Source licenses-г нээх</translation>
@@ -828,11 +828,11 @@
 <translation id="4269820728363426813">Холбоосын хаягийг хуулах</translation>
 <translation id="4277529130885813215">Өөр төхөөрөмж ашиглах</translation>
 <translation id="427987768447457592">Шинэ табын бүлэг</translation>
-<translation id="4282440837784183472">Танай байгууллага болох <ph name="MANAGED_DOMAIN" /> таны нэвтэрч буй бүртгэл болон Chrome-г хэрхэн ашиглаж болохыг удирдана. Танай администратор тодорхой онцлогуудыг тохируулах эсвэл хязгаарлах боломжтой.</translation>
+<translation id="2352593856356348556">Танай байгууллага болох <ph name="MANAGED_DOMAIN" /> таны нэвтэрч буй бүртгэл болон Saulium-г хэрхэн ашиглаж болохыг удирдана. Танай администратор тодорхой онцлогуудыг тохируулах эсвэл хязгаарлах боломжтой.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, Дэлгэц доторх дэлгэц нууцлалтай таб</translation>
 <translation id="4285498937028063278">Сонголтоос гаргах</translation>
 <translation id="4285846616383034558">Күүки, завсрын санах ой болон сайтын бусад өгөгдөл</translation>
-<translation id="429016203314124112">Таны сонгосон хайлтын системийг Chrome-д өгөгдмөлөөр ашиглана</translation>
+<translation id="4755454138011010995">Таны сонгосон хайлтын системийг Saulium-д өгөгдмөлөөр ашиглана</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Android-н тохиргоонд дэлгэцийн түгжээг асаана уу<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">таны утас</translation>
 <translation id="4295640788982898778">Таны өргөтгөлүүдийг Google Бүртгэлд тань хадгалсан ч тэдгээрийн зөвхөн энэ төхөөрөмж дээр хадгалсан аливаа өгөгдлийг устгаж магадгүй</translation>
@@ -846,18 +846,18 @@
 <translation id="4307992518367153382">Үндэс</translation>
 <translation id="4311652497846705514">PDF-г нээх үү?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Болзошгүй спам}other{Болзошгүй спам (#)}}</translation>
-<translation id="4315292299997584267"><ph name="DEVICE_TYPE" />-с нууц үг болон бусад зүйлээ авахын тулд энэ сайт, Chrome-д нэвтэрнэ үү</translation>
+<translation id="1612375471326509333"><ph name="DEVICE_TYPE" />-с нууц үг болон бусад зүйлээ авахын тулд энэ сайт, Saulium-д нэвтэрнэ үү</translation>
 <translation id="4320177379694898372">Интернетийн холболтгүй байна</translation>
-<translation id="4326079409704643112">Google Бүртгэлдээ Chrome-н өгөгдлийг ашиглах болон хадгалахын тулд өөрийгөө мөн болохыг баталгаажуулна уу</translation>
+<translation id="209501953825840496">Google Бүртгэлдээ Saulium-н өгөгдлийг ашиглах болон хадгалахын тулд өөрийгөө мөн болохыг баталгаажуулна уу</translation>
 <translation id="4335835283689002019">Аюулгүй үзэх тохиргоо унтраалттай байна</translation>
-<translation id="4343250402091037179">Тодорхой сайт эсвэл Chrome-н хэсгийг хайхын тулд хаяг оруулах хэсэгт түүний товчлолын араас сонгосон товчлуурын шууд холбоосоо бичнэ үү.</translation>
+<translation id="949296631450212083">Тодорхой сайт эсвэл Saulium-н хэсгийг хайхын тулд хаяг оруулах хэсэгт түүний товчлолын араас сонгосон товчлуурын шууд холбоосоо бичнэ үү.</translation>
 <translation id="4351244548802238354">Харилцах цонхыг хаах</translation>
 <translation id="4352287748243729941"><ph name="PROVIDER" />-н нууц үгээ ашиглах уу?</translation>
 <translation id="4355272626458588338">Та хавчуурга нэмснээр чухал хуудас руугаа буцаж очих боломжтой</translation>
 <translation id="4356503491090073318">Картын дугаар*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Google Lens-г нээх</translation>
-<translation id="435863252455918214">Chrome-н үндсэн цэсээс өргөтгөлүүдээ удирдаарай</translation>
+<translation id="2516742182159387117">Saulium-н үндсэн цэсээс өргөтгөлүүдээ удирдаарай</translation>
 <translation id="4359809482106103048">Гялс харах аюулгүй байдал</translation>
 <translation id="4374192654218566997">\n\nТа мөн энэ өгөгдлийг энэ төхөөрөмжөөс хасах боломжтой:</translation>
 <translation id="4378154925671717803">Утас</translation>
@@ -891,13 +891,13 @@
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 хавчуурга}other{# хавчуурга}}</translation>
 <translation id="4464892890754749268">Нэг товшилтоор хөтчийн түүхээ устгаарай</translation>
 <translation id="4478161224666880173">Та энэ сайтад <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> бүртгэлээ ашиглах боломжтой. Үргэлжлүүлэхийн тулд <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-д нэвтэрнэ үү.</translation>
-<translation id="4479972344484327217"><ph name="MODULE" />-г Chrome-д суулгаж байна…</translation>
-<translation id="4487967297491345095">Chrome-н бүх аппын өгөгдлийг бүрмөсөн устгана. Үүнд бүх файл, тохиргоо, бүртгэл, өгөгдлийн сан орно.</translation>
+<translation id="2150157781291686719"><ph name="MODULE" />-г Saulium-д суулгаж байна…</translation>
+<translation id="4046160347500436573">Saulium-н бүх аппын өгөгдлийг бүрмөсөн устгана. Үүнд бүх файл, тохиргоо, бүртгэл, өгөгдлийн сан орно.</translation>
 <translation id="4494806687727322324">Нууц үг хадгалахыг танай администратор асаасан</translation>
 <translation id="4508528996305412043">Сувгийн картын цэсийг нээсэн байна</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# өдрийн өмнө}other{# өдрийн өмнө}}</translation>
 <translation id="451872707440238414">Хавчуурга хайх</translation>
-<translation id="4521489764227272523">Сонгосон өгөгдлийг таны Chrome болон синк хийсэн төхөөрөмжөөс устгасан болно.
+<translation id="6093538438581445583">Сонгосон өгөгдлийг таны Saulium болон синк хийсэн төхөөрөмжөөс устгасан болно.
 
 Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name="END_LINK" />-д Google-н бусад үйлчилгээнээс үйл ажиллагаа, хайлт зэрэг өөр хэлбэрийн хайлтын түүхтэй байж болно.</translation>
 <translation id="4521637321901000942">Өргөтгөлүүдээ хэрэгслийн мөрөөс удирдаарай</translation>
@@ -916,7 +916,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4585751637295612750">Үүнийг асуултдаа нэмэхийн тулд шинэ таб нээнэ үү</translation>
 <translation id="4585793705637313973">Хуудас засах</translation>
 <translation id="4587589328781138893">Сайт</translation>
-<translation id="4587590257937792551">Chrome-д дөхөм хэрэглээнд зориулан бүтээсэн шинэ хэрэгслийн доод мөр бий. Та хүссэн үедээ <ph name="BEGIN_LINK" />тохиргооноос<ph name="END_LINK" /> буцаж сэлгэх боломжтой.</translation>
+<translation id="69071458695016548">Saulium-д дөхөм хэрэглээнд зориулан бүтээсэн шинэ хэрэгслийн доод мөр бий. Та хүссэн үедээ <ph name="BEGIN_LINK" />тохиргооноос<ph name="END_LINK" /> буцаж сэлгэх боломжтой.</translation>
 <translation id="4592634244097223647">Google-с энэ зургийн тухай асуу</translation>
 <translation id="4594952190837476234">Энэ офлайн хуудсыг <ph name="CREATION_TIME" />-с харуулж байгаа бөгөөд онлайн хувилбараас өөр байж болзошгүй.</translation>
 <translation id="4595237294768457124">Шинэ таб хуудсыг нээх</translation>
@@ -924,17 +924,17 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4595805675102978678">Google Бүртгэлийн алдаа</translation>
 <translation id="4599585406846903742">Нэг хуудсыг харах</translation>
 <translation id="4601095002996233687">Сэжигтэй татаж авсан файлд хийх нарийвчилсан скан.</translation>
-<translation id="4604434672720336227">Chrome-с гарах</translation>
-<translation id="4606559747793337066">Сайт, апп өөрийн хуудсан дээр холбооснуудыг нууцлалтайгаар урьдчилан ачаалахыг хүсэхэд Chrome хуудаснуудыг күүкигүйгээр Google-н серверүүдээр дамжуулан шифрлэж, урьдчилан ачаална. Энэ нь таны хувийн мэдээллийг урьдчилан ачаалсан сайтаас нууна.</translation>
+<translation id="2890167969024365327">Saulium-с гарах</translation>
+<translation id="5650741794777883732">Сайт, апп өөрийн хуудсан дээр холбооснуудыг нууцлалтайгаар урьдчилан ачаалахыг хүсэхэд Saulium хуудаснуудыг күүкигүйгээр Google-н серверүүдээр дамжуулан шифрлэж, урьдчилан ачаална. Энэ нь таны хувийн мэдээллийг урьдчилан ачаалсан сайтаас нууна.</translation>
 <translation id="4619615317237390068">Бусад төхөөрөмжний таб</translation>
-<translation id="4624065194742029982">Chrome-н нууцлалын горим</translation>
+<translation id="3211942040275754922">Saulium-н нууцлалын горим</translation>
 <translation id="4628972300801601502">360° стереоскоп</translation>
 <translation id="4634124774493850572">Нууц үг ашиглах</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 нууц үг болон бусад зүйлийг зөвхөн энэ төхөөрөмжид хадгалсан. Эдгээрийг бусад төхөөрөмж дээрээ ашиглахын тулд Google Бүртгэлдээ хадгална уу.}other{# нууц үг болон бусад зүйлийг зөвхөн энэ төхөөрөмжид хадгалсан. Эдгээрийг бусад төхөөрөмж дээрээ ашиглахын тулд Google Бүртгэлдээ хадгална уу.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{Алдагдсан 1 нууц үг}other{Алдагдсан # нууц үг}}</translation>
 <translation id="4641919525231168205">Дараагийн хуудас руу очих</translation>
 <translation id="4642472735733036929">Үнэ хянахыг зогсоосон</translation>
-<translation id="4643661539340338954">Chrome олсон мэдэгдлийг асаасан</translation>
+<translation id="3877376342004272504">Saulium олсон мэдэгдлийг асаасан</translation>
 <translation id="4649493483932335039">Саяхны табуудыг үзэх</translation>
 <translation id="465657074423018424">Аюулгүй үзэх үйлчилгээ нь сэжигтэй вебсайтаас таныг хамгаалдаг. Хэрэв та энэ үйлчилгээг идэвхгүй болгох бол вебсайт үзэхдээ, ялангуяа нууц үг оруулахаасаа өмнө маш болгоомжтой байгаарай.</translation>
 <translation id="4662373422909645029">Хоч тоо агуулж болохгүй</translation>
@@ -943,7 +943,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4668347365065281350">Күүки болон дотоодод хадгалсан бусад өгөгдлийг багтаасан сайтуудын хадгалсан бүх өгөгдөл</translation>
 <translation id="4673702426794876519">Нууцлалтай цонх</translation>
 <translation id="4675298276894277358">Энэ сайтыг дахин харуулахгүй</translation>
-<translation id="4678082183394354975">Сайтуудад зориулсан бараан загвар нь Chrome-д асаалттай байна</translation>
+<translation id="275687751149194565">Сайтуудад зориулсан бараан загвар нь Saulium-д асаалттай байна</translation>
 <translation id="4685741273709472646">Унадаг цэсийн жагсаалтаас сонгох</translation>
 <translation id="468924408576231679"><ph name="PAGE_TITLE" /> веб хуудасны холбоосыг хуулна уу. Эх сурвалж: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Хайлтын систем</translation>
@@ -961,7 +961,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4738836084190194332">Хамгийн сүүлд синк хийсэн: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Аппаар шүүх</translation>
 <translation id="4741753828624614066">Та хаяг оруулах хэсэгт сайжруулсан зөвлөмжүүд авна</translation>
-<translation id="4742795653798179840">Chrome-н өгөгдлийг устгалаа</translation>
+<translation id="6426444390338591679">Saulium-н өгөгдлийг устгалаа</translation>
 <translation id="4742970037960872810">Тодруулгыг хасах</translation>
 <translation id="4749960740855309258">Шинэ таб нээх</translation>
 <translation id="4753600213727157212"><ph name="USER_NAME" />-р нэвтэрсэн. <ph name="USER_EMAIL" />. Google Бүртгэлийн алдаа гарлаа. Тохиргоог нээнэ.</translation>
@@ -979,23 +979,23 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> нь таны өгөгдмөл хайлтын систем юм</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> таны дижитал түрийвчээс хувийн мэдээллийг ашиглахыг хүсэж байна.</translation>
 <translation id="4787736314074622408">Та <ph name="ITEM_TITLE" />-г устгахыг хүсэж байна уу?</translation>
-<translation id="4793679854893018356">Chrome таныг хэрхэн аюулгүй байлгадаг болохыг мэдэж авна уу</translation>
+<translation id="4361997229083557274">Saulium таныг хэрхэн аюулгүй байлгадаг болохыг мэдэж авна уу</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Картан дээрх нэр</translation>
-<translation id="4807700370495020449">Хадгалсан мэдээлэл болон бусад зүйлээ бүх төхөөрөмж дээрээ авахын тулд энэ сайт, Chrome-д нэвтэрнэ үү</translation>
+<translation id="17376709319856721">Хадгалсан мэдээлэл болон бусад зүйлээ бүх төхөөрөмж дээрээ авахын тулд энэ сайт, Saulium-д нэвтэрнэ үү</translation>
 <translation id="480990236307250886">Нүүр хуудсыг нээх</translation>
 <translation id="4812684235631257312">Host</translation>
 <translation id="4816492930507672669">Хуудсанд тааруулах</translation>
 <translation id="4819558594335204796">Нүүр хуудсыг нээх</translation>
 <translation id="4822710610088666676"><ph name="TAB_GROUP_TITLE" /> табын бүлгийг хааж, хадгалсан</translation>
-<translation id="4835385943915508971">Chrome хүсэлт тавьсан нөөцөд хандах эрхгүй.</translation>
+<translation id="3243541125059256103">Saulium хүсэлт тавьсан нөөцөд хандах эрхгүй.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{<ph name="COLOR_NAME" /> өнгөтэй, <ph name="TAB_COUNT_ONE" /> табтай табын бүлгийг шинэ дэвсгэр табын бүлгээр сэргээх.}other{<ph name="COLOR_NAME" /> өнгөтэй, <ph name="TAB_COUNT_MANY" /> табтай табын бүлгийг шинэ дэвсгэр табын бүлгээр сэргээх.}}</translation>
 <translation id="48431900345921167">Зарим үйлчилгээг <ph name="ACCOUNT_EMAIL" />-д ашиглах боломжгүй</translation>
 <translation id="4849731766219625109"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> бүртгэлээ ашиглах</translation>
 <translation id="4850886885716139402">Харах</translation>
 <translation id="4860895144060829044">Дуудлага</translation>
 <translation id="4864369630010738180">Нэвтэрч байна…</translation>
-<translation id="4866368707455379617"><ph name="MODULE" />-г Chrome-д суулгах боломжгүй байна</translation>
+<translation id="349708750565215022"><ph name="MODULE" />-г Saulium-д суулгах боломжгүй байна</translation>
 <translation id="4875775213178255010">Агуулгын зөвлөмж</translation>
 <translation id="4876880121961092787">Хавчуургын хэсгийг нуух</translation>
 <translation id="4877678010818027629">Нууцлалтай горимд нэвтрэх</translation>
@@ -1004,7 +1004,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4880827082731008257">Түүхийг хайх</translation>
 <translation id="4881695831933465202">Нээх</translation>
 <translation id="488187801263602086">Файлын нэрийг өөрчлөх</translation>
-<translation id="4885273946141277891">Chrome-ийн хэд хэдэн дэмжигдээгүй тохиолдол</translation>
+<translation id="2313511332211022876">Saulium-ийн хэд хэдэн дэмжигдээгүй тохиолдол</translation>
 <translation id="4890973535105146893">Таны Google Бүртгэлд хадгалсан ямар ч нууц үг байхгүй</translation>
 <translation id="490375751687810070">Босоо</translation>
 <translation id="4910889077668685004">Төлбөрийн апп</translation>
@@ -1020,10 +1020,10 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="4957722034734105353">Цааш нь үзэх...</translation>
 <translation id="4959115606310463263">Нэвтрэх доод хүснэгтийг тал өндрөөр нээсэн</translation>
 <translation id="4961107849584082341">Энэ хуудсыг дурын хэл рүү орчуулна уу</translation>
-<translation id="4964614743143953889">Аюултай сайт, татаж авсан файлын талаар Chrome танд сануулна</translation>
+<translation id="6253723753958371716">Аюултай сайт, татаж авсан файлын талаар Saulium танд сануулна</translation>
 <translation id="496607651705915226">Шинэ нууц үгнүүдийг Google Бүртгэлдээ хадгалах болон ашиглахын тулд Google Play үйлчилгээг шинэчилнэ үү</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> - <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Өөр ямар нэг зүйл хайх эсвэл илүү олон илэрц харахын тулд Chrome-н бүтэн түүхийг нээнэ үү.</translation>
+<translation id="4205643224908410676">Өөр ямар нэг зүйл хайх эсвэл илүү олон илэрц харахын тулд Saulium-н бүтэн түүхийг нээнэ үү.</translation>
 <translation id="497421865427891073">Цаашаа явах</translation>
 <translation id="497983151715419057">Идэвхгүй таб, бүлгээ эндээс хянана уу</translation>
 <translation id="498624032394115435">Холбоостой дурын хүн бүх табыг засах боломжтой.</translation>
@@ -1052,7 +1052,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5065494736868031814">Хэрэгслийн мөрд</translation>
 <translation id="5075939510584558547">Шифрлэлтгүйгээр хадгалах</translation>
 <translation id="5078638979202084724">Бүх цонхнуудыг жагсааж хадгалах</translation>
-<translation id="5085038751173179818">Хавчуурга, бусад зүйлээ бүх төхөөрөмждөө авахын тулд энэ сайт, Chrome-д нэвтэрнэ үү</translation>
+<translation id="1982307680854019627">Хавчуурга, бусад зүйлээ бүх төхөөрөмждөө авахын тулд энэ сайт, Saulium-д нэвтэрнэ үү</translation>
 <translation id="509429900233858213">Алдаа гарлаа.</translation>
 <translation id="5096775069898886423">Аюулгүй холболтыг дэмждэггүй сайтуудын хувьд тэдгээрт зочлохоос өмнө сануулга аваарай</translation>
 <translation id="510275257476243843">1 цаг үлдсэн</translation>
@@ -1060,7 +1060,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5111326646107464148">Бүлгийг шинэ цонхонд нээх</translation>
 <translation id="5114895953710637392">Аппын шүүлтүүрийн хүснэгтийг хаасан.</translation>
 <translation id="5115811374190515607"><ph name="PRODUCT_NAME" /> хаягт</translation>
-<translation id="5116239826668864748">Та мессеж, баримт бичиг болон бусад апп дахь холбоосыг товших бүрдээ Chrome-г ашиглах боломжтой</translation>
+<translation id="3179544851539351400">Та мессеж, баримт бичиг болон бусад апп дахь холбоосыг товших бүрдээ Saulium-г ашиглах боломжтой</translation>
 <translation id="5118713593561876160">Сонирхол</translation>
 <translation id="5122378528687922675">Хэрэв танд тусламж хэрэгтэй бол эцэг эхээсээ (<ph name="PARENT_NAME_1" /> эсвэл <ph name="PARENT_NAME_2" />) хүснэ үү</translation>
 <translation id="5123685120097942451">Нууцлалтай таб</translation>
@@ -1084,11 +1084,11 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Файл татаж байна…}other{# файл татаж байна…}}</translation>
 <translation id="5210286577605176222">Өмнөх табад очих</translation>
 <translation id="5210365745912300556">Табыг хаах</translation>
-<translation id="5212800876504289412">Энэ өөрчлөлтийг дуусгахын тулд Chrome-г дахин эхлүүлнэ үү. Таныг дахин эхлүүлэхэд табууд автоматаар дахин нээгдэнэ.</translation>
+<translation id="3807544684747294785">Энэ өөрчлөлтийг дуусгахын тулд Saulium-г дахин эхлүүлнэ үү. Таныг дахин эхлүүлэхэд табууд автоматаар дахин нээгдэнэ.</translation>
 <translation id="5213114823401215820">Хаасан бүлгийг дахин нээх</translation>
 <translation id="5215957675041756913">Өгөгдөл, бүртгэлээ хянах</translation>
 <translation id="5218324087477576825">Картын дугаар, оруулах шаардлагатай</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> болон бусад <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Chrome эдгээр зөвшөөрлийг хассан</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> болон бусад <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Saulium эдгээр зөвшөөрлийг хассан</translation>
 <translation id="5222676887888702881">Гарах</translation>
 <translation id="5226378907213531272">Та машиныг ашиглах бүрдээ дэлгэцийнхээ түгжээг тайлна</translation>
 <translation id="5227554086496586518">Хайлтын илэрцүүдийг харахын тулд товшино уу</translation>
@@ -1110,7 +1110,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5313967007315987356">Сайт нэмэх</translation>
 <translation id="5316947901395241499">Нууц үг хадгалахыг танай администратор унтраасан</translation>
 <translation id="5317780077021120954">Хадгалах</translation>
-<translation id="5319359161174645648">Google нь Chrome-г санал болгож байна</translation>
+<translation id="1436825286684566886">Google нь Saulium-г санал болгож байна</translation>
 <translation id="5323501626199324454">Google Бүртгэл дээрээсээ удирдах</translation>
 <translation id="5326246328175179736">Та энэ бүртгэлийг ашиглан нэвтрэх боломжгүй</translation>
 <translation id="5327248766486351172">Нэр</translation>
@@ -1123,7 +1123,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5375374982898812658">Та “<ph name="GROUP_NAME" />” табын бүлэгт хандах эрхээ тэр даруй алдах ба уг бүлгийг таны бүх төхөөрөмжөөс устгана</translation>
 <translation id="537865165090710757">Хадгалж, хуваалцах</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> таны дижитал түрийвчээс хувийн мэдээллийг ашиглахыг хүсэж байна. Та зөвхөн энэ сайтад итгэдэг бол үргэлжлүүлнэ үү. Аюултай сайт таныг хууль ёсны нэр, ID дугаараа ил болгох үйлдэл хийлгэхээр хуурч болзошгүй.</translation>
-<translation id="5395376160638294582">Та Google Бүртгэлдээ Chrome-н өгөгдлийг үргэлж ашиглах боломжтой болохоо баталгаажуулна уу</translation>
+<translation id="6761378009942668422">Та Google Бүртгэлдээ Saulium-н өгөгдлийг үргэлж ашиглах боломжтой болохоо баталгаажуулна уу</translation>
 <translation id="5397794290049113714">Та</translation>
 <translation id="539881862970320163">Сайн нууц үг санал болгосон. Гарыг нуусан.</translation>
 <translation id="5404274604891474619">PDF-г засах боломжгүй</translation>
@@ -1137,9 +1137,9 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, Олноор нь сонгосон Дэлгэц доторх дэлгэц нууцлалтай таб</translation>
 <translation id="5436928407363358055">Орхисон газраасаа хялбархан үргэлжлүүлэхийн тулд түүх, табаа синк хийнэ үү</translation>
 <translation id="5438292632479953702">Дахин татах</translation>
-<translation id="5439191312780166229">Стандарт хамгаалалтаас илүүтэйгээр сайтуудын бусад өгөгдлийг задлан шинжилснээр танд аюултай сайтуудын талаар сануулах бөгөөд эдгээрт Google-н өмнө нь мэдээгүй сайт ч багтана. Та Chrome-н сануулгыг алгасахаар сонгох боломжтой.</translation>
+<translation id="7355498588363390639">Стандарт хамгаалалтаас илүүтэйгээр сайтуудын бусад өгөгдлийг задлан шинжилснээр танд аюултай сайтуудын талаар сануулах бөгөөд эдгээрт Google-н өмнө нь мэдээгүй сайт ч багтана. Та Saulium-н сануулгыг алгасахаар сонгох боломжтой.</translation>
 <translation id="5441466871879044658">Энэ хэл рүү орчуулах</translation>
-<translation id="544285856361623600"><ph name="DEVICE_TYPE" />-с хавчуурга болон бусад зүйлээ авахын тулд энэ сайт, Chrome-д нэвтэрнэ үү</translation>
+<translation id="6767072958664310335"><ph name="DEVICE_TYPE" />-с хавчуурга болон бусад зүйлээ авахын тулд энэ сайт, Saulium-д нэвтэрнэ үү</translation>
 <translation id="5444999712122199445">Сайт руу буцах</translation>
 <translation id="544776284582297024">Табуудыг нээн, өөр хуудаснуудад нэгэн зэрэг зочлохын тулд табуудыг нээх товчлуурыг товшино уу</translation>
 <translation id="5456381639095306749">Хуудсыг татах</translation>
@@ -1148,7 +1148,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5471273988133666918"><ph name="TAB_TITLE" /> табыг зөөх боломжгүй</translation>
 <translation id="5478718673237429220">Хүний интерфейсийн төхөөрөмжийн хандалт шаардлагатай</translation>
 <translation id="548278423535722844">Газрын зургийн апп-д нээх</translation>
-<translation id="5489222148748465285">Chrome-р үргэлжлүүлэн хайх уу?</translation>
+<translation id="5219629603272169162">Saulium-р үргэлжлүүлэн хайх уу?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, Олноор нь сонгосон Дэлгэц доторх дэлгэц таб</translation>
 <translation id="5494920125229734069">Бүгдийг сонго</translation>
 <translation id="549660026907543296"><ph name="MEMBER_FULL_NAME" />-р нэгдэх</translation>
@@ -1157,7 +1157,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5532536403031755365">Сайжруулсан хамгаалалтаар онлайн заналхийллийн эсрэг хамгаалалтын нэмэлт давхарга нэмээрэй</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Хавчуурга нээх}other{Бүгдийг нээх (#)}}</translation>
 <translation id="5548606607480005320">Аюулгүй байдлын шалгалт</translation>
-<translation id="5554520618550346933">Таныг нууц үг ашиглах үед үүнийг онлайнд нийтэлсэн тохиолдолд Chrome танд сануулна. Үүнийг хийх үед таны нууц үг болон хэрэглэгчийн нэрийг шифрлэх бөгөөд ингэснээр Google-г оруулаад хэн ч тэдгээрийг унших боломжгүй.</translation>
+<translation id="1340977002088041519">Таныг нууц үг ашиглах үед үүнийг онлайнд нийтэлсэн тохиолдолд Saulium танд сануулна. Үүнийг хийх үед таны нууц үг болон хэрэглэгчийн нэрийг шифрлэх бөгөөд ингэснээр Google-г оруулаад хэн ч тэдгээрийг унших боломжгүй.</translation>
 <translation id="5555525474779371165">Аюулгүй үзэх хамгаалалтаа сонгоно уу</translation>
 <translation id="5556459405103347317">Дахин ачаал</translation>
 <translation id="555671485580955310">Түүх, табуудыг синк хийх</translation>
@@ -1171,7 +1171,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="558563010977877295">Тодорхой нэг хуудас, эсвэл бүлэг хуудас нээх</translation>
 <translation id="5596627076506792578">Бусад сонголт</translation>
 <translation id="5599455543593328020">нууцлалын горим</translation>
-<translation id="5601180634394228718">Таны Chrome-н хэрэглээг сайжруулахын тулд өгөгдөл ашигладаг бусад тохиргоог авах бол <ph name="BEGIN_LINK" />Google-н үйлчилгээнүүд<ph name="END_LINK" /> рүү очно уу.</translation>
+<translation id="8004163385613927412">Таны Saulium-н хэрэглээг сайжруулахын тулд өгөгдөл ашигладаг бусад тохиргоог авах бол <ph name="BEGIN_LINK" />Google-н үйлчилгээнүүд<ph name="END_LINK" /> рүү очно уу.</translation>
 <translation id="5601924940067278327">Таб болон бусад зүйлээ бүх төхөөрөмж дээрээ авна уу</translation>
 <translation id="5611398002774823980">Бүртгэлд хадгалах</translation>
 <translation id="5614625640221885312">Хавчуурга, нууц үг, бусад зүйлээ бүх төхөөрөмж дээрээ авахын тулд нэвтэрнэ үү</translation>
@@ -1189,11 +1189,11 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5657871969392618475">Таны мэдээллийг профайлын түгжээгээр аюулгүй болгосон</translation>
 <translation id="5659593005791499971">И-мэйл хаяг</translation>
 <translation id="5665379678064389456"><ph name="APP_NAME" />-д арга хэмжээ үүсгэнэ үү</translation>
-<translation id="5683547024293500885">Chrome шинэчлэлтийг шалгах боломжгүй байна</translation>
+<translation id="7349259176397904050">Saulium шинэчлэлтийг шалгах боломжгүй байна</translation>
 <translation id="5683916195767086779">Табын бүлэг</translation>
 <translation id="5686790454216892815">Файлын нэр хэт урт байна</translation>
 <translation id="569536719314091526">Энэ хуудсыг Бусад сонголт гэсэн товчлуураас дурын хэл рүү орчуулна уу</translation>
-<translation id="5696597120588531049">Chrome таныг өгөгдлийн зөрчил, аюултай вебсайт болон бусад зүйлээс хамгаалахад туслах боломжтой</translation>
+<translation id="176371591093887223">Saulium таныг өгөгдлийн зөрчил, аюултай вебсайт болон бусад зүйлээс хамгаалахад туслах боломжтой</translation>
 <translation id="5698878456427040674">Сонгосон бүртгэлийг дэмждэг эсэхийг шалгана уу.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> цуваа портод холбогдохыг хүсэж байна</translation>
 <translation id="5715150588940290235">Хадгалсан аюулгүй байдлын кодуудыг устгах уу?</translation>
@@ -1203,7 +1203,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, Бэхлэгдэж, аудио тоглуулж буй нууцлалтай таб</translation>
 <translation id="5744751019568455640">Таны веб хуудаснаасаа уншуулахад сонгож болох дуу хоолойнууд энд байна. Хэрэв танд энэ дуу хоолой таалагдаж байгаа бөгөөд намайг үүнийг ашигласаар байхыг хүсвэл ердөө дуу хоолойн нэрийг товшино уу.</translation>
 <translation id="574845902699630049"><ph name="OWNER_FULL_NAME" />-р хуваалцах</translation>
-<translation id="5749068826913805084">Файл татахын тулд Chrome-д санах ойд хандах зөвшөөрөл шаардлагатай.</translation>
+<translation id="5516762972322060389">Файл татахын тулд Saulium-д санах ойд хандах зөвшөөрөл шаардлагатай.</translation>
 <translation id="5749237766298580851">Унтраалттай <ph name="SEPARATOR" /> Зөвлөдөггүй</translation>
 <translation id="5752232708629533680">Зөвхөн GIF хуваалцана уу</translation>
 <translation id="5753570386948603678">Түүхээс устгах</translation>
@@ -1220,14 +1220,14 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, Олноороо сонгогдож, бэхлэгдсэн, дууг нь хаасан таб</translation>
 <translation id="5814872768903482128">180° стереоскоп</translation>
 <translation id="5823093032261493462">Та ямартай ч "<ph name="FILE_NAME" />"-г <ph name="DOWNLOAD_DOMAIN" />-с татмаар байна уу?</translation>
-<translation id="5825135637446025843">Chrome-г дахин эхлүүлсний дараа таны шинэ үйлчилгээ үзүүлэгчээс хадгалсан мэдээллийг нууц үг, нэвтрэх түлхүүр, хаяг, төлбөрийн хэрэгсэл, болон бусад мэдээллийг автоматаар бөглөхөд ашиглана.</translation>
-<translation id="5828921839638612740">Та өгөгдлийг Chrome-н тохиргооноос устгаж болно</translation>
+<translation id="2684861219082630720">Saulium-г дахин эхлүүлсний дараа таны шинэ үйлчилгээ үзүүлэгчээс хадгалсан мэдээллийг нууц үг, нэвтрэх түлхүүр, хаяг, төлбөрийн хэрэгсэл, болон бусад мэдээллийг автоматаар бөглөхөд ашиглана.</translation>
+<translation id="5974905441311757368">Та өгөгдлийг Saulium-н тохиргооноос устгаж болно</translation>
 <translation id="5829586821381540080"><ph name="FOLDER_NAME" />-д хадгаллаа</translation>
 <translation id="583281660410589416">Үл мэдэгдэх</translation>
 <translation id="5833984609253377421">Холбоосыг хуваалцах</translation>
-<translation id="5839058148541733625">Chrome-н Дино</translation>
+<translation id="2805507839079413779">Saulium-н Дино</translation>
 <translation id="5841444063256914865">Та ямартай ч "<ph name="FILE_NAME" />"-г татмаар байна уу?</translation>
-<translation id="5847265694842662173">Chrome зохисгүй болон ашиглаагүй сайтуудыг мэдэгдэл илгээхийг нь зогсоосон</translation>
+<translation id="109990952539708498">Saulium зохисгүй болон ашиглаагүй сайтуудыг мэдэгдэл илгээхийг нь зогсоосон</translation>
 <translation id="5848257610304005265">PDF-г <ph name="APP_NAME" />-р нээх үү?</translation>
 <translation id="5849288995120328556">Хуваалцахыг зогсоох уу?</translation>
 <translation id="5853623416121554550">түр зогсоосон</translation>
@@ -1243,7 +1243,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5869522115854928033">Хадгалагдсан нууц үг</translation>
 <translation id="5870416898561279542">Хуулбар таб, бүлэг эсвэл <ph name="DAYS_INACTIVE" /> хоногийн турш ашиглаагүй табуудыг ийш зөөж, <ph name="AUTODELETE_SECTION" />. Та үүнийг хүссэн үедээ <ph name="DECLUTTER_SETTINGS_TITLE" />-д өөрчлөх боломжтой.</translation>
 <translation id="5882488054564514114">Өгөгдлөө бүх төхөөрөмж дээрээ авч, өөртөө нийцсэн үйлчилгээ авахын тулд нэвтэрнэ үү.</translation>
-<translation id="5885378508678660271">Мэдэгдэл <ph name="SEPARATOR" /> Энэ сайт аюултай тул Chrome эдгээр зөвшөөрлийг хассан</translation>
+<translation id="4860452818227679909">Мэдэгдэл <ph name="SEPARATOR" /> Энэ сайт аюултай тул Saulium эдгээр зөвшөөрлийг хассан</translation>
 <translation id="5895138241574237353">Дахин асаах</translation>
 <translation id="5896944002928653773">Байгууллагын дохионы татгалзлын доод хүснэгтийг хаасан</translation>
 <translation id="5899667542927581604">Нэвтрэх түлхүүрийн ямар ч хүснэгт хаагаагүй</translation>
@@ -1253,23 +1253,23 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="5942872142862698679">Google-г хайж байна</translation>
 <translation id="5945035219773565305">Одоогийн зөвлөмж:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Шууд хуудсыг үзэж байна</translation>
-<translation id="5956665950594638604">Chrome тусламжийн төвийг шинэ табад нээх</translation>
+<translation id="6363329343073423079">Saulium тусламжийн төвийг шинэ табад нээх</translation>
 <translation id="59577092665511740">Бүртгэл сонгоно уу.</translation>
 <translation id="5958275228015807058">Файл, хуудсаа Таталт хэсгээс хайна уу</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome таны сүүлийн үед зочлоогүй сайтыг танд мэдэгдэл илгээхийг нь зогсоосон}other{Chrome таны сүүлийн үед зочлоогүй сайтуудыг танд мэдэгдэл илгээхийг нь зогсоосон}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium таны сүүлийн үед зочлоогүй сайтыг танд мэдэгдэл илгээхийг нь зогсоосон}other{Saulium таны сүүлийн үед зочлоогүй сайтуудыг танд мэдэгдэл илгээхийг нь зогсоосон}}</translation>
 <translation id="5964869237734432770">Зургийн тайлбарыг зогсоох</translation>
 <translation id="5972844218283131174">Бүх сонголтыг цуцлах</translation>
 <translation id="5975083100439434680">Багасгаж харах</translation>
 <translation id="5977976211062815271">Энэ төхөөрөмж дээр</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{Таны унших жагсаалт дээрх 1 хуудас}other{Таны унших жагсаалт дээрх # хуудас}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Chrome эдгээр зөвшөөрлийг хассан</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Saulium эдгээр зөвшөөрлийг хассан</translation>
 <translation id="5995726099713306770">Хуудсыг дахин татах уу?</translation>
 <translation id="6000066717592683814">Google хэвээр байлгах</translation>
 <translation id="6000860861660592745">Сонголтыг хадгалсан</translation>
 <translation id="6002122790816966947">Таны төхөөрөмжүүд</translation>
 <translation id="6011308810877101166">Хайлтын зөвлөмжийг сайжруулах</translation>
 <translation id="6013305291643746595">Хамгийн хуучнаар нь эрэмбэлж байна</translation>
-<translation id="6022659036123304283">Chrome-г хүссэнээрээ тохируулаарай</translation>
+<translation id="8623392974973589389">Saulium-г хүссэнээрээ тохируулаарай</translation>
 <translation id="6023820583797130428">Буцаж очихын тулд цэсийг нээнэ үү</translation>
 <translation id="6026538407078977628">Бүтэн дэлгэц рүү дэлгэх</translation>
 <translation id="6027619584715411062">Хавчуурга, нууц үг болон бусад зүйлийг бүх төхөөрөмждөө авахын тулд нэвтэрнэ үү.</translation>
@@ -1292,7 +1292,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6095578583683628124">Хэрэв Google нь таны өгөгдмөл хайлтын систем бол та хам сэдэвтэй холбоотой илүү сайн зөвлөмжүүдийг харах болно</translation>
 <translation id="6104768972315313991">QR код үүсгэсэн</translation>
 <translation id="610630277578876674">Мессеж болон бусад зүйл дэх холбоосыг түргэн нээгээрэй</translation>
-<translation id="6110067234345111822">Та бүс нутгийнхаа хуульд тулгуурлан Chrome-д зориулсан хайлтын системээ сонгох шаардлагатай</translation>
+<translation id="5120953065330740049">Та бүс нутгийнхаа хуульд тулгуурлан Saulium-д зориулсан хайлтын системээ сонгох шаардлагатай</translation>
 <translation id="6112702117600201073">Хуудсыг дахин сэргээж байна</translation>
 <translation id="612221930823678863"><ph name="QUERY" />-тай URL-г асуулгын оронд байршуулж болно</translation>
 <translation id="6122831415929794347">Аюулгүй үзэх онцлогийг унтраах уу?</translation>
@@ -1301,7 +1301,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Дэлгэрэнгүй мэдээлэл<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547"><ph name="COLOR_NAME" /> өнгө, <ph name="URL_LIST" /> сайттай <ph name="TITLE_OF_GROUP" /> табын бүлгийг нээнэ үү.</translation>
 <translation id="6130303040046284160">Табыг багасгах</translation>
-<translation id="6132075343662013154">Chrome танд нууц үгээ хадгалахыг санал болгоно</translation>
+<translation id="1626843333316568416">Saulium танд нууц үгээ хадгалахыг санал болгоно</translation>
 <translation id="6134168885321518274">Олох хэсгийг нээх</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> таб}other{<ph name="TAB_COUNT_MANY" /> таб}}</translation>
 <translation id="6137022273846704445"><ph name="APP_NAME" />-н хэл</translation>
@@ -1311,10 +1311,10 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6142183503755612900">Та тохиргоонд өгөгдмөлөө хүссэн үедээ өөрчлөх боломжтой</translation>
 <translation id="6146563240635539929">Видео</translation>
 <translation id="6150320133806434356">Хавчуургыг хадгалсан</translation>
-<translation id="6150706324143004339">Google Бүртгэлийнхээ Chrome-н өгөгдлийг ашиглах болон хадгалахын тулд Chrome-г шинэчилнэ үү</translation>
+<translation id="4855788823772468170">Google Бүртгэлийнхээ Saulium-н өгөгдлийг ашиглах болон хадгалахын тулд Saulium-г шинэчилнэ үү</translation>
 <translation id="6154478581116148741">Энэ төхөөрөмжөөс нууц үгээ экспортлох бол дэлгэцийн түгжээг Тохиргоо хэсэгт асаах</translation>
 <translation id="6156323911414505561">Хавчуургын хэсгийг харуулах</translation>
-<translation id="6162892189396105610">Chrome-н таныг зочилж магадгүй гэж бодсон хуудаснуудыг урьдчилан ачаална.</translation>
+<translation id="2516156040517901929">Saulium-н таныг зочилж магадгүй гэж бодсон хуудаснуудыг урьдчилан ачаална.</translation>
 <translation id="6165508094623778733">Нэмэлт мэдээлэл авах</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, Дууг нь хаасан нууцлалтай таб</translation>
 <translation id="6186394685773237175">Алдагдсан нууц үг олдсонгүй</translation>
@@ -1322,7 +1322,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6193448654517602979">Таб сонгох</translation>
 <translation id="6196315980958524839">Нууц үгнүүдийг энэ төхөөрөмж дээр Google Password Manager-т хадгалдаг</translation>
 <translation id="6200780647297916498">Табын байрлал</translation>
-<translation id="6204781143409202534">Chrome <ph name="DOMAIN" />-с болзошгүй спам илрүүллээ.</translation>
+<translation id="5972772525836896890">Saulium <ph name="DOMAIN" />-с болзошгүй спам илрүүллээ.</translation>
 <translation id="6211386937064921208">Энэ хуудсыг урьдчилан үзэж байна</translation>
 <translation id="6212567362666004597">Табыг бүлэгт нэмэх</translation>
 <translation id="6225572914528673855">Хаяг оруулах хэсэг</translation>
@@ -1336,14 +1336,14 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6248988683584659830">Хайлтын тохиргоо</translation>
 <translation id="6250046936554288508">ХОУ-ы горимын товчлол</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, Олноор нь сонгож бэхэлсэн нууцлалтай таб</translation>
-<translation id="6251449557817521191">Chrome-н түүхээ эндээс харна уу</translation>
+<translation id="8561764020486381260">Saulium-н түүхээ эндээс харна уу</translation>
 <translation id="6254139308321626268">Та PDF файл үзэж байна</translation>
-<translation id="6255809143828972562">Chrome-н хэрэгслийн тусламжтайгаар та аюулгүй үзэх, хяналтыг гартаа байлгах боломжтой</translation>
+<translation id="3537905220858273287">Saulium-н хэрэгслийн тусламжтайгаар та аюулгүй үзэх, хяналтыг гартаа байлгах боломжтой</translation>
 <translation id="6259107733340311168">Байгууллагын дохионы татгалзлын доод хүснэгтийг бүтэн өндрөөр нээсэн</translation>
 <translation id="6260260490042862943">Сайтын тохиргоо</translation>
 <translation id="6264376385120300461">Ямартай ч татах</translation>
 <translation id="6264485186158353794">Аюулгүй байдалд буцах</translation>
-<translation id="6267106249090587268">Мэдэгдэл <ph name="SEPARATOR" /> Спам, хууран мэхэлсэн контентын улмаас Chrome эдгээр зөвшөөрлийг хассан</translation>
+<translation id="930818947792799180">Мэдэгдэл <ph name="SEPARATOR" /> Спам, хууран мэхэлсэн контентын улмаас Saulium эдгээр зөвшөөрлийг хассан</translation>
 <translation id="6276708887952587684">Хуудасны эх сурвалжийг харуулах</translation>
 <translation id="62768169905160414">Видеоны фреймийг хуулах</translation>
 <translation id="6277522088822131679">Энэ хуудсыг хэвлэхэд алдаа гарсан байна. Та дахин ачаална уу.</translation>
@@ -1358,8 +1358,8 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6312687380483398334">Веб программууд (чимээгүй)</translation>
 <translation id="6315386555979018699">Устгаж, үргэлжлүүлэх</translation>
 <translation id="6316139424528454185">Android-н хувилбарыг дэмжээгүй байна</translation>
-<translation id="631839948975905034">Таныг Chrome-с гарах үед нууцлалтай табуудыг түгжих</translation>
-<translation id="6321592572353357376">"<ph name="EXTENSION_NAME" />" өргөтгөл таныг Chrome-д нэвтрэхийг хүсэж байна</translation>
+<translation id="973708912797555210">Таныг Saulium-с гарах үед нууцлалтай табуудыг түгжих</translation>
+<translation id="1179270135493444370">"<ph name="EXTENSION_NAME" />" өргөтгөл таныг Saulium-д нэвтрэхийг хүсэж байна</translation>
 <translation id="6324916366299863871">Товчлолыг засах</translation>
 <translation id="632496644859442877">Видео формат сонгох</translation>
 <translation id="6324977638108296054">Тодруулсан текстийн холбоосыг үүсгэх боломжгүй</translation>
@@ -1378,14 +1378,14 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6350745006329795504">Төхөөрөмжүүдээ удирдах</translation>
 <translation id="6356893102071098867">Та зөв бүртгэл сонгосон эсэхээ шалгана уу</translation>
 <translation id="6364438453358674297">Түүхээс зөвлөмж устгах уу?</translation>
-<translation id="6380100320871303656">Chrome таныг зочилж магадгүй гэж бодсон хуудаснуудыг илүү тогтмол урьдчилан ачаална. Энэ тохиргоо нь дата ашиглалтыг нэмэгдүүлж магадгүй.</translation>
+<translation id="7452374221124093694">Saulium таныг зочилж магадгүй гэж бодсон хуудаснуудыг илүү тогтмол урьдчилан ачаална. Энэ тохиргоо нь дата ашиглалтыг нэмэгдүүлж магадгүй.</translation>
 <translation id="6382848304055775421">Экспортолж байна</translation>
 <translation id="6388152137132427505">Хуваалцахдаа үргэлж сайтар бодолцоорой. Холбоосны хугацаа 48 цагийн дараа дуусна.</translation>
 <translation id="6389513857577090038">"<ph name="EXTENSION_NAME" />" өргөтгөлийг зөвшөөрөх үү?</translation>
 <translation id="6394791151443660613">Хайх: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Буцаад онлайн боллоо</translation>
 <translation id="6399363707848566877">Та одоо эндээс бүлэгт хялбархан таб нэмэх боломжтой</translation>
-<translation id="6401458660421980302">Энэ табыг өөр төхөөрөмж рүү илгээхийн тулд тэндээс Chrome-д нэвтэрнэ үү</translation>
+<translation id="1539497514056598544">Энэ табыг өөр төхөөрөмж рүү илгээхийн тулд тэндээс Saulium-д нэвтэрнэ үү</translation>
 <translation id="6404511346730675251">Хадгалагдсан хуудсыг засах</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, Сонгогдож, бэхлэгдсэн, хуваалцаж буй нууцлалтай таб</translation>
 <translation id="6410883413783534063">Өөр хуудаснуудад нэгэн зэрэг зочлохын тулд табуудыг нээнэ үү</translation>
@@ -1405,25 +1405,25 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6452534462676960500">Шинэ үйл ажиллагаа</translation>
 <translation id="6459045781120991510">Судалгаа</translation>
 <translation id="6461962085415701688">Файлыг нээх боломжгүй байна</translation>
-<translation id="6464977750820128603">Та Chrome-д зочилдог сайтуудаа харах болон тэдгээрт цаг хэмжигч тохируулах боломжтой.\n\nGoogle таны цаг хэмжигч тохируулсан сайтууд болон тэдгээрт хэр удаан зочилдог талаарх мэдээллийг авдаг. Энэ мэдээллийг Дижитал хэрэглээг сайжруулах зорилгоор ашигладаг.</translation>
+<translation id="5729801417725557902">Та Saulium-д зочилдог сайтуудаа харах болон тэдгээрт цаг хэмжигч тохируулах боломжтой.\n\nGoogle таны цаг хэмжигч тохируулсан сайтууд болон тэдгээрт хэр удаан зочилдог талаарх мэдээллийг авдаг. Энэ мэдээллийг Дижитал хэрэглээг сайжруулах зорилгоор ашигладаг.</translation>
 <translation id="6468703991511753953">Хаяг оруулах хэсэг одоогоор доод талд байна</translation>
 <translation id="6469702164109431067">Нууц үг болон passkey</translation>
-<translation id="6470181189905173055">Таны <ph name="APP_LABEL" />-г ашиглаж байхдаа Chrome-д нээсэн хуудаснуудыг энд харуулна.</translation>
+<translation id="6700629635567115783">Таны <ph name="APP_LABEL" />-г ашиглаж байхдаа Saulium-д нээсэн хуудаснуудыг энд харуулна.</translation>
 <translation id="6473086018775716761">Тал хэмжээтэйгээр нээсэн хуваалцах сонголтын жагсаалт.</translation>
 <translation id="6475951671322991020">Видео татах</translation>
 <translation id="6477928892249167417">Эдгээр сайт танд чухал бололтой:</translation>
 <translation id="6479881432656947268">Chrome Веб Дэлгүүрт зочлох</translation>
-<translation id="6481963882741794338">Хувийн болгох болон бусад зорилгоор Chrome болон Google-н бусад үйлчилгээг холбоно уу</translation>
+<translation id="8287143477075060643">Хувийн болгох болон бусад зорилгоор Saulium болон Google-н бусад үйлчилгээг холбоно уу</translation>
 <translation id="6482749332252372425">Санах ойн багтаамж хүрэлцээгүйн улмаас <ph name="FILE_NAME" />-г татаж чадсангүй.</translation>
 <translation id="6486420406192123355">Энэ PDF файл аюултай холболт ашиглаж байгаа сайтынх байна</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Файл татсан}other{# таталт дууссан}}</translation>
-<translation id="6508722015517270189">Chrome-г дахин эхлүүлэх</translation>
+<translation id="3065567946094514937">Saulium-г дахин эхлүүлэх</translation>
 <translation id="6513924416597632811">Дараах асуулгын хайлтын илэрцийн хуудасны холбоосыг хуулна уу: <ph name="SEARCH_QUERY" />. Эх сурвалж: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Баталгаажуул</translation>
 <translation id="6521218807522232085">Таны нууц үгийг үүсгэж, хадгалж, удирдах тул та хялбархан нэвтрэх боломжтой</translation>
 <translation id="6527303717912515753">Хуваалцах</translation>
-<translation id="652948702951888897">Chrome-н түүх</translation>
-<translation id="6532866250404780454">Таны Chrome-д зочилдог сайтуудыг харуулахгүй. Бүх сайтын цаг хэмжигчийг устгана.</translation>
+<translation id="3789228796548743042">Saulium-н түүх</translation>
+<translation id="7971690860429184092">Таны Saulium-д зочилдог сайтуудыг харуулахгүй. Бүх сайтын цаг хэмжигчийг устгана.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{1 цагийн өмнө шалгасан}other{# цагийн өмнө шалгасан}}</translation>
 <translation id="6545017243486555795">Бүх өгөгдлийг устгах</translation>
 <translation id="6546511553472444032">Файл аюултай байж магадгүй</translation>
@@ -1437,7 +1437,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6565959834589222080">Wi-Fi-г боломжтой үед ашигладаг</translation>
 <translation id="657177046675873214">Хавчуургаа бүх төхөөрөмж дээрээ авахын тулд тохиргоонд “Хавчуурга”-ыг асаана уу</translation>
 <translation id="6573096386450695060">Байнга зөвшөөрөх</translation>
-<translation id="657480975869429144">Chrome-н шинэ хувилбар бэлэн байна</translation>
+<translation id="5051452938162587437">Saulium-н шинэ хувилбар бэлэн байна</translation>
 <translation id="658099107946526506">Хүсээгүй хандалтаас сэргийлэхийн тулд хувийн хөтчөө пин кодоор хамгаалаарай</translation>
 <translation id="65829135876155327">Хугацаа</translation>
 <translation id="6583199322650523874">Одоогийн хуудсыг тэмдэглэх</translation>
@@ -1448,11 +1448,11 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6595046016124923392">Танд тайлбарыг сайжруулахын тулд зургийг Google-д илгээдэг.</translation>
 <translation id="6602173570135186741">Автоматаар бөглөх хэсэг болон нууц үгнүүд</translation>
 <translation id="661266467055912436">Таны болон веб дэх хүн бүрийн аюулгүй байдлыг нэмэгдүүлдэг.</translation>
-<translation id="6621391692573306628">Энэ табыг өөр төхөөрөмж рүү илгээхийн тулд аль аль төхөөрөмж дээр Chrome-д нэвтэрнэ үү</translation>
+<translation id="2903869412494976420">Энэ табыг өөр төхөөрөмж рүү илгээхийн тулд аль аль төхөөрөмж дээр Saulium-д нэвтэрнэ үү</translation>
 <translation id="6627583120233659107">Хавтас засах</translation>
 <translation id="6633067410344541938">Нууцлалтай харилцан үйлдлийн түгжээг тайлах</translation>
 <translation id="6636623428211296678">Доорх бусад тохиргоог судлах эсвэл одоо дуусгах</translation>
-<translation id="6637100877383020115">Аппыг сайжруулахад туслахын тулд Chrome нь ашиглалт болон гэмтлийн өгөгдлийг Google-д илгээдэг. <ph name="BEGIN_UMA_LINK" />Удирдах<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Аппыг сайжруулахад туслахын тулд Saulium нь ашиглалт болон гэмтлийн өгөгдлийг Google-д илгээдэг. <ph name="BEGIN_UMA_LINK" />Удирдах<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Таны чухал зүйлс яг хэрэгслийн доод мөрд байна. Та хүссэн үедээ <ph name="BEGIN_LINK" />тохиргооноос<ph name="END_LINK" /> буцаж сэлгэх боломжтой.</translation>
 <translation id="6642299196749785472">Таб хавсаргах</translation>
 <translation id="6647441008198474441">Таны зочилсон URL-г Google рүү илгээж, дараа нь ямар сайтад зочилж болохыг таамаглах болно</translation>
@@ -1464,9 +1464,9 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6671495933530132209">Зургийг хуулах</translation>
 <translation id="6672697278890207089">Нэвтрэх үгээ оруулна уу</translation>
 <translation id="6675622031235530028">Гарахын тулд Ctrl+Q дээр удаан дарна уу</translation>
-<translation id="6676927815633975364">Энэ сайт болон Chrome-д нэвтэрнэ үү</translation>
+<translation id="7908820377662223933">Энэ сайт болон Saulium-д нэвтэрнэ үү</translation>
 <translation id="6684262542644248484">Вебсайтад нэвтэрнэ үү</translation>
-<translation id="6684809838922667136">Chrome-г сайжруулаарай</translation>
+<translation id="5335611154589089880">Saulium-г сайжруулаарай</translation>
 <translation id="6689436252814043643">Унших горимыг ашиглах боломжгүй байна</translation>
 <translation id="669971068476817798">Хадгалах дээр товшино уу.</translation>
 <translation id="6700279777779583398">Сонголтуудыг хадгалсан</translation>
@@ -1487,18 +1487,18 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Шинэ үйл ажиллагаатай хуваалцсан <ph name="GROUP_TITLE" /> табын бүлэг</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{Нууцлалтай <ph name="INCOGNITO_TAB_COUNT" /> таб болон өөр <ph name="TAB_COUNT_ONE" /> табыг хаана}other{Нууцлалтай <ph name="INCOGNITO_TAB_COUNT" /> таб болон өөр <ph name="TAB_COUNT_MANY" /> табыг хаана}}</translation>
-<translation id="6785476624617658922">Chrome болон ChromeOS-н үйлчилгээний нэмэлт нөхцөл</translation>
+<translation id="6207508155586751571">Saulium болон ChromeOS-н үйлчилгээний нэмэлт нөхцөл</translation>
 <translation id="6786747875388722282">Өргөтгөлүүд</translation>
 <translation id="6787600234697426339"><ph name="MAX_INSTANCE_COUNT" /> цонхны хязгаарт хүрсэн</translation>
 <translation id="6795633245022906657">Шинэ табыг шуурхай нээгээрэй. Энэ товчлолыг засахын тулд Тохиргоо руу очно уу.</translation>
-<translation id="679588508577699489">Chrome-г өгөгдмөл хөтчөө болгоорой</translation>
+<translation id="5834601064362953941">Saulium-г өгөгдмөл хөтчөө болгоорой</translation>
 <translation id="679845623837196966">Унших жагсаалтыг харуулах</translation>
 <translation id="679956319013005046">Автоматаар бөглөх хэсэгт ашиглахыг илүүд үзсэн үйлчилгээгээ тохируулахын тулд эхлээд <ph name="BEGIN_LINK" />Android-н тохиргоонд<ph name="END_LINK" /> тухайн үйлчилгээг нэмнэ үү.</translation>
 <translation id="6802555630140434547">Цонхыг хаана</translation>
 <translation id="6809470175540814047">Нууцлалтай цонхонд нээнэ</translation>
 <translation id="6811034713472274749">Хуудсыг харахад бэлэн байна</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Зургууд, жагсаалтад 1 зураг байна}other{Зургууд, жагсаалтад # зураг байна}}</translation>
-<translation id="6813446258015311409">Chrome-д нэвтэрнэ үү, нээсэн.</translation>
+<translation id="8620561016368075116">Saulium-д нэвтэрнэ үү, нээсэн.</translation>
 <translation id="6815692190508268848">Таны харагдах байдлын сонголтуудыг ашигласан</translation>
 <translation id="6817747507826986771">Энэ хуудсыг шуурхай хуваалцаарай. Энэ товчлолыг засахын тулд хүрээд удаан дарна уу.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6828070228333235514">Үнэ хянахыг зогсоох</translation>
 <translation id="6830728435402077660">Аюултай</translation>
 <translation id="6831043979455480757">Хөрвүүлэх</translation>
-<translation id="6835182496791325827">Таныг байхгүй үед Chrome таны хайлтуудад хамгийн сайн илэрцүүдийг олоход мэдэгдэл аваарай.</translation>
+<translation id="5289452510537987381">Таныг байхгүй үед Saulium таны хайлтуудад хамгийн сайн илэрцүүдийг олоход мэдэгдэл аваарай.</translation>
 <translation id="6846298663435243399">Ачаалж байна...</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> табыг хаасан</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 илэрц олдлоо}other{# илэрц олдлоо}}</translation>
@@ -1528,9 +1528,9 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 зүйлийг зөвхөн энэ төхөөрөмжид хадгалсан. Үүнийг бусад төхөөрөмж дээрээ ашиглахын тулд Google Бүртгэлдээ хадгална уу.}other{# зүйлийг зөвхөн энэ төхөөрөмжид хадгалсан. Эдгээрийг бусад төхөөрөмж дээрээ ашиглахын тулд Google Бүртгэлдээ хадгална уу.}}</translation>
 <translation id="688398477366397178">Вебсайтуудад ярьдаг хэлнүүдээ мэдэгдээрэй. Тэд боломжтой үед тэдгээр хэлээрх контентыг харуулна.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 нууц үг}other{# нууц үг}}</translation>
-<translation id="6892009074348518725">Энэ өргөтгөлийг ашиглахын тулд Chrome-д нэвтэрнэ үү. Та мөн нууц үг болон бусад зүйлээ Google Бүртгэлээсээ ашиглах, хадгалах боломжтой болно.</translation>
+<translation id="3693294161386575803">Энэ өргөтгөлийг ашиглахын тулд Saulium-д нэвтэрнэ үү. Та мөн нууц үг болон бусад зүйлээ Google Бүртгэлээсээ ашиглах, хадгалах боломжтой болно.</translation>
 <translation id="6896758677409633944">Хуулах</translation>
-<translation id="6898797562238201317">Google Бүртгэлийнхээ Chrome-н бүх өгөгдлийг шифрлэхийн тулд өөрийн нэвтрэх үгийг ашиглах</translation>
+<translation id="8212614202521783686">Google Бүртгэлийнхээ Saulium-н бүх өгөгдлийг шифрлэхийн тулд өөрийн нэвтрэх үгийг ашиглах</translation>
 <translation id="6900532703269623216">Сайжруулсан хамгаалалт</translation>
 <translation id="6900654715912436255">Та энэ хайлтын системийг устгахдаа итгэлтэй байна уу?</translation>
 <translation id="6906448540340261898">Та Google Бүртгэлдээ нууц үгнүүдийг үргэлж ашиглах боломжтой болохоо баталгаажуулна уу</translation>
@@ -1540,7 +1540,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="6916590542764765824">Удирдлаганд байдаг өргөтгөлүүд</translation>
 <translation id="6918398787259831832">Хэрэв энэ асуудал тохиолдсоор байвал <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-с <ph name="BEGIN_LINK" />нэмэлт мэдээлэл авна уу<ph name="END_LINK" />.</translation>
 <translation id="6920262510368602827">Энэ хуудсанд QR код үүсгэх</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Chrome эдгээр зөвшөөрлийг хассан</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Saulium эдгээр зөвшөөрлийг хассан</translation>
 <translation id="6923291640965724312">Бодит мэт формат</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 таб}other{<ph name="NUMBER_OF_TABS" /> таб}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, Сонгогдож, бэхлэгдсэн, аудио тоглуулж буй таб</translation>
@@ -1570,27 +1570,27 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7017219178341817193">Шинэ хуудас нэмэх</translation>
 <translation id="7022756207310403729">Хөтчид нээх</translation>
 <translation id="7029809446516969842">Нууц үг</translation>
-<translation id="7037994709569287156">Chrome-г өгөгдмөл болгох</translation>
+<translation id="3422288566843222052">Saulium-г өгөгдмөл болгох</translation>
 <translation id="7053256416619638731">Энэ төхөөрөмж дээрх нууц үгээ сайжруулах</translation>
 <translation id="7053983685419859001">Блоклох</translation>
 <translation id="7054588988317389591">Зургийн тайлбар авах уу?</translation>
-<translation id="7057969023583258980">Chrome-н бүтэн түүхийг нээх</translation>
+<translation id="3541420785289580864">Saulium-н бүтэн түүхийг нээх</translation>
 <translation id="7063106218165698546">Табын бүлгийг өөрчлөөд, дууссан дээр товшино уу</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, Олноор нь сонгосон, бэхэлсэн Дэлгэц доторх дэлгэц нууцлалтай таб</translation>
 <translation id="7076293881109082629">Нэвтэрч байна</translation>
 <translation id="7077143737582773186">SD Карт</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, Сонгогдож, бэхлэгдсэн, дууг нь хаасан таб</translation>
 <translation id="7084115944294706056">Хаяг оруулах хэсгийн байр сонго</translation>
-<translation id="7085332316435785646">Google-н үйлчилгээнүүдэд илүү хувийн болгосон туршлага авахын тулд Chrome-н түүхийг багтаах эсэхээ сонгоно уу</translation>
+<translation id="2178734961207484838">Google-н үйлчилгээнүүдэд илүү хувийн болгосон туршлага авахын тулд Saulium-н түүхийг багтаах эсэхээ сонгоно уу</translation>
 <translation id="7087066066828635014">Зөвлөгөөний мэдэгдлийг асаасан</translation>
-<translation id="7088681679121566888">Chrome шинэчлэгдсэн байна</translation>
+<translation id="6767493372692772416">Saulium шинэчлэгдсэн байна</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, Олноороо сонгогдож, дууг нь хаасан нууцлалтай таб</translation>
 <translation id="7106762743910369165">Танай байгууллага таны хөтчийг удирддаг</translation>
 <translation id="7111822978084196600">Энэ цонхыг нэрлэнэ үү</translation>
 <translation id="7115358764509798967">Системийн өгөгдмөл</translation>
 <translation id="7117485132243600300">Дагадаг контент, санал болгосон сэдэв, хайлтаа удирдана уу</translation>
 <translation id="7119984597597798764"><ph name="INSTANCE_TITLE" />-г хаах</translation>
-<translation id="7121179479711575744">Chrome-д нэвтрэх</translation>
+<translation id="6306557362087889717">Saulium-д нэвтрэх</translation>
 <translation id="7130633106249192408">Энэ төхөөрөмжөөс интернэтээр үзсэн өгөгдлийг устгах</translation>
 <translation id="7134511521562699550">Хаяг оруулах хэсэгт</translation>
 <translation id="7136694880210472378">Байнга ашиглагдах болгох</translation>
@@ -1601,11 +1601,11 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7146622961999026732">Эдгээр сайт болон апп танд чухал бололтой:</translation>
 <translation id="7148400116894863598"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-с <ph name="BEGIN_LINK" />нэмэлт мэдээлэл авна уу<ph name="END_LINK" />.</translation>
 <translation id="7149893636342594995">Сүүлийн 24 цаг</translation>
-<translation id="71503698506017927">Нэвтрэх үгний шифрлэлтэд Google Pay-н төлбөрийн хэрэгсэл болон хаягууд багтдаггүй.
+<translation id="2999636481439581834">Нэвтрэх үгний шифрлэлтэд Google Pay-н төлбөрийн хэрэгсэл болон хаягууд багтдаггүй.
 
-Энэ тохиргоог өөрчлөхийн тулд <ph name="BEGIN_LINK" />бүртгэлийнхээ Chrome-н өгөгдлийг устгана уу<ph name="END_LINK" />.</translation>
+Энэ тохиргоог өөрчлөхийн тулд <ph name="BEGIN_LINK" />бүртгэлийнхээ Saulium-н өгөгдлийг устгана уу<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Зургийг дараахаар хадгал…</translation>
-<translation id="7165972437814027679">Chrome яагаад зарим файлыг блоклодог талаар нэмэлт мэдээлэл авна уу</translation>
+<translation id="8845641033098544358">Saulium яагаад зарим файлыг блоклодог талаар нэмэлт мэдээлэл авна уу</translation>
 <translation id="7168323970702333693"><ph name="USER_NAME" />-р нэвтэрсэн. Тохиргоог нээнэ.</translation>
 <translation id="7170930892977483182">Таны төхөөрөмж, Google Wallet-д хадгалсан хамгаалалтын бүх кодыг устгана</translation>
 <translation id="7173114856073700355">Тохиргоог нээх</translation>
@@ -1628,7 +1628,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7198747540865146057">Өгөгдмөл хайлтын системээ сонгоно уу</translation>
 <translation id="7203150201908454328">Өргөтгөсөн</translation>
 <translation id="7207760545532569765"><ph name="TAB_COUNT" /> табыг шинэ дэвсгэр табаар сэргээнэ үү.</translation>
-<translation id="7217781228893594884">Таныг Chrome-с гарах үед нууцлалтай табуудыг түгжинэ</translation>
+<translation id="3945471310497469895">Таныг Saulium-с гарах үед нууцлалтай табуудыг түгжинэ</translation>
 <translation id="7221869452894271364">Энэ хуудсыг дахин ачаалла</translation>
 <translation id="722681077040152344"><ph name="COUNT" /> сайтаас захиалгаа цуцалсан</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 таталт хүлээгдэж байна}other{# таталт хүлээгдэж байна}}</translation>
@@ -1644,7 +1644,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7274013316676448362">Блоклосон сайт</translation>
 <translation id="7276868533747677875">Хэрэв та өмнө нь нууц үг экспортолсон бол төхөөрөмж дээрээсээ CSV файлыг хайж, тухайн нууц үгийг сонгосон нууц үгний менежер лүүгээ импортолно уу.</translation>
 <translation id="728377807486816582">Хаяг оруулах хэсэг дээр товшино уу</translation>
-<translation id="7289049772085228972">Танд Chrome-н хамгийн хүчирхэг хамгаалалт байна</translation>
+<translation id="9190139060483591750">Танд Saulium-н хамгийн хүчирхэг хамгаалалт байна</translation>
 <translation id="7289303553784750393">Хэрэв та онлайн байгаа хэдий ч энэ асуудал тохиолдсоор байвал <ph name="SITE_ETLD_PLUS_ONE" />-д үргэлжлүүлэх бусад аргыг турших боломжтой.</translation>
 <translation id="7290209999329137901">Нэр өөрчлөх боломжгүй байна</translation>
 <translation id="7291910923717764901">Энэ хуудсанд нэмсэн зургийн тайлбар</translation>
@@ -1652,12 +1652,12 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, Сонгогдож, бэхлэгдсэн, хуваалцаж буй таб</translation>
 <translation id="7311244614769792472">Илэрц олдсонгүй</translation>
 <translation id="7314734791127433392">Нууц үгийг шалгах боломжгүй</translation>
-<translation id="7324177883197548771">Chrome-д дөхөм хэрэглээнд зориулан бүтээсэн шинэ төрх бий. Та хүссэн үедээ <ph name="BEGIN_LINK" />тохиргооноос<ph name="END_LINK" /> буцаж сэлгэх боломжтой.</translation>
+<translation id="4153380853901112887">Saulium-д дөхөм хэрэглээнд зориулан бүтээсэн шинэ төрх бий. Та хүссэн үедээ <ph name="BEGIN_LINK" />тохиргооноос<ph name="END_LINK" /> буцаж сэлгэх боломжтой.</translation>
 <translation id="7324354302972299151">“Do Not Track” хүсэлт илгээх</translation>
 <translation id="7333041109965360609">Мэдэгдлийн захиалгаа цуцалсан</translation>
 <translation id="7335766481146072567">Үргэлжлүүлэх дээр дарна уу</translation>
 <translation id="7339898014177206373">Шинэ цонх</translation>
-<translation id="7349983576451251297">Веб хуудсыг захиалгат табын оронд Chrome хөтчид нээнэ үү</translation>
+<translation id="6241040324235100249">Веб хуудсыг захиалгат табын оронд Saulium хөтчид нээнэ үү</translation>
 <translation id="7352339641508007922">Урт дэлгэцийн агшин авахын тулд чирнэ үү</translation>
 <translation id="7352651011704765696">Алдаа гарсан байна</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Сонгосон 1 зүйлийг хуваалцах}other{Сонгосон # зүйлийг хуваалцах }}</translation>
@@ -1674,12 +1674,12 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7387951778417998929">Өгөгдмөл хайлтын системээс өөрийг ашиглахын тулд хаяг оруулах хэсэгт түүний товчлолын араас сонгосон товчлуурын шууд холбоосоо бичнэ үү. Та мөн өгөгдмөл хайлтын системээ энд өөрчлөх боломжтой.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Бусад, жагсаалтад 1 файл байна}other{Бусад, жагсаалтад # файл байна}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Chrome-г анх удаа ажиллуулах туршлага</translation>
+<translation id="7758557256323868294">Saulium-г анх удаа ажиллуулах туршлага</translation>
 <translation id="7411224099004328643">Google Бүртгэлийн хэрэглэгч</translation>
 <translation id="7419565702166471774">Үргэлж аюулгүй холболт ашиглана</translation>
 <translation id="7421293530411019405">Табын бүлгийг орхих уу?</translation>
 <translation id="7435356471928173109">Танай администратор идэвхгүй болгосон</translation>
-<translation id="7437998757836447326">Chrome-с гарах</translation>
+<translation id="8658936134946685323">Saulium-с гарах</translation>
 <translation id="7439467816829380878">Табыг бүлэг рүү зөөх</translation>
 <translation id="7439749340204407129">Хавчуургын менежерийг нээх</translation>
 <translation id="7453810262525006706">Хажуугийн харагдах байдал руу хураах</translation>
@@ -1714,7 +1714,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" />-г хааж, хадгалсан</translation>
 <translation id="7545347190366646170">Хандах эрхтэй хүмүүс</translation>
 <translation id="7553482318994371148">Хаасан табыг дахин нээх</translation>
-<translation id="7554643625247105821">Chrome-н хувилбарыг шалгаж чадахгүй байна</translation>
+<translation id="8073926857792047460">Saulium-н хувилбарыг шалгаж чадахгүй байна</translation>
 <translation id="7557508262441527045">Гарсан</translation>
 <translation id="7573665567024262965">Өгөгдмөл апуудаа сонгоно уу</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> файл татсан}other{<ph name="FILES_DOWNLOADED_MANY" /> файл татсан}}</translation>
@@ -1727,16 +1727,16 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> стандарт таб}other{<ph name="TABS_COUNT_MANY" /> стандарт таб}}</translation>
 <translation id="7603168929588204083">Буруу огноо</translation>
 <translation id="7605594153474022051">Синк ажиллахгүй байна</translation>
-<translation id="7608245556672190037">Chrome-р зөвлөмж олуулахад нэгдэх сонголтыг бүтэн өндрөөр нээсэн</translation>
+<translation id="5656674205842708768">Saulium-р зөвлөмж олуулахад нэгдэх сонголтыг бүтэн өндрөөр нээсэн</translation>
 <translation id="7612619742409846846">Google-д дараахаар нэвтэрсэн</translation>
 <translation id="7612989789287281429">Та нэвтэрч байна…</translation>
-<translation id="7617512710641355143">Chrome-г удирддаг</translation>
+<translation id="1375179013997577377">Saulium-г удирддаг</translation>
 <translation id="7619072057915878432">Сүлжээний доголдлоос болж <ph name="FILE_NAME" />-г татаж чадсангүй.</translation>
-<translation id="7626032353295482388">Chrome-д тавтай морил</translation>
+<translation id="4091243535051950917">Saulium-д тавтай морил</translation>
 <translation id="7628417132421583481">Нууц үгний менежер рүү очих</translation>
 <translation id="7630202231528827509">Үйлчилгээ үзүүлэгчийн URL</translation>
 <translation id="7638584964844754484">Нэвтрэх хэллэг буруу байна</translation>
-<translation id="764047009170754705">Chrome-р зөвлөмж олуулахад нэгдэх сонголтыг хаасан</translation>
+<translation id="2765528647897195715">Saulium-р зөвлөмж олуулахад нэгдэх сонголтыг хаасан</translation>
 <translation id="7645712301713737707">Табынхаа бүдүүвчийг хөтчийнхөө дээд талд эсвэл хажуу талд гарч ирэх болгож тусгайлан өөрчилнө үү.</translation>
 <translation id="7646499124171960488">Танд аюултай, олон нийтийн сайтуудын талаар сануулна</translation>
 <translation id="7655240423373329753">сүүлийн 7 хоног</translation>
@@ -1746,11 +1746,11 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7663320421139257046">Үргэлжлүүлэхийн тулд <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> таны <ph name="FIELDS_STRING" />-г энэ сайттай хуваалцана. Энэ сайтын <ph name="BEGIN_LINK1" />Нууцлалын бодлогыг<ph name="END_LINK1" /> харна уу.</translation>
 <translation id="766587987807204883">Офлайн үедээ ч унших боломжтой нийтлэлүүд энд харагддаг</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" />-г хаасан</translation>
-<translation id="767157537088426800">Нууц үг болон бусад зүйлээ бүх төхөөрөмж дээрээ авахын тулд энэ сайт, Chrome-д нэвтэрнэ үү</translation>
+<translation id="5334435971075568785">Нууц үг болон бусад зүйлээ бүх төхөөрөмж дээрээ авахын тулд энэ сайт, Saulium-д нэвтэрнэ үү</translation>
 <translation id="7682724950699840886">Дараах зөвлөмжийг хэрэгжүүлж үзнэ үү: төхөөрөмж дээрээ хангалттай сул зай гаргаад дахин экспорт хийж үзнэ үү.</translation>
-<translation id="7690596512217303514">Таны төхөөрөмж Chrome-г нээж чадсангүй. Уг асуудлыг засахын тулд апп дэлгүүрээсээ Chrome-н хамгийн сүүлийн үеийн шинэчлэлтийг татна уу.</translation>
+<translation id="8343557775455825340">Таны төхөөрөмж Saulium-г нээж чадсангүй. Уг асуудлыг засахын тулд апп дэлгүүрээсээ Saulium-н хамгийн сүүлийн үеийн шинэчлэлтийг татна уу.</translation>
 <translation id="7692761875510935111">Хөтчид түргэн нээнэ үү. Энэ товчлолыг засахын тулд хүрээд удаан дарна уу.</translation>
-<translation id="7695270712963178084">Chrome олсон</translation>
+<translation id="3341370423124941271">Saulium олсон</translation>
 <translation id="7695610746377249436">Google зэрэг сайт энэ хүсэлтэд өөрийн үзэмжээр хариу өгдөг.</translation>
 <translation id="7697383401610880082">Чирэх бариул</translation>
 <translation id="7698359219371678927"><ph name="APP_NAME" />-д имэйл үүсгэнэ үү</translation>
@@ -1758,7 +1758,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. <ph name="SUBSCRIPTION_NAME" />-н гишүүнчлэл.</translation>
 <translation id="7707922173985738739">Мобайл дата ашиглах</translation>
 <translation id="7708994397325774423">Бүх нууц үгээ аваарай</translation>
-<translation id="7714077993070342304">Chrome цэсийг нээх</translation>
+<translation id="6086740592478208930">Saulium цэсийг нээх</translation>
 <translation id="7733878270780732638">Төхөөрөмжид хангалттай зай байхгүй байна.</translation>
 <translation id="7740287852186792672">Хайлтын үр дүн</translation>
 <translation id="7740996059027112821">Стандарт</translation>
@@ -1779,7 +1779,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7792388396321542707">Хуваалцахыг зогсоо</translation>
 <translation id="780287761701992588">Хавчуурга, нууц үг болон бусад зүйлийг бүгдийг нь төхөөрөмжүүддээ аваарай</translation>
 <translation id="780301667611848630">Үгүй, баярлалаа</translation>
-<translation id="7804364787702057554">Таны Chrome дахь бүртгэл</translation>
+<translation id="4790701310153235986">Таны Saulium дахь бүртгэл</translation>
 <translation id="7810647596859435254">Дараахаар нээх...</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Бүх файл, жагсаалтад 1 файл байна}other{Бүх файл, жагсаалтад # файл байна}}</translation>
 <translation id="7815484226266492798">Урт дэлгэцийн агшин</translation>
@@ -1802,7 +1802,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7866213166286285359">Хуудаснуудыг энд орчуулна уу</translation>
 <translation id="7875915731392087153">Имэйл үүсгэх</translation>
 <translation id="7876243839304621966">Бүгдийг устгах</translation>
-<translation id="7886917304091689118">Chrome-д ажиллаж байна</translation>
+<translation id="7287210608530560095">Saulium-д ажиллаж байна</translation>
 <translation id="7887174313503389866">Нууцлал болон аюулгүй байдлын үндсэн хяналтын талаар хөтөчтэй аялалд хамрагдаарай. Нэмэлт сонголтуудыг харахын тулд хувийн тохиргоо руу очно уу.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{Танай байгууллагаас 1-ийг блоклосон}other{Танай байгууллагаас #-г блоклосон}}</translation>
 <translation id="7914399737746719723">Аппыг суулгасан</translation>
@@ -1810,7 +1810,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7919123827536834358">Эдгээр хэлийг автоматаар орчуулах</translation>
 <translation id="7926975587469166629">Картын хоч</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome мэдэгдлийг зохисгүй байдлаар ашигладаг, сүүлийн үед зочлоогүй сайтаас зөвшөөрлийг автоматаар хасна</translation>
+<translation id="6012236759941862461">Saulium мэдэгдлийг зохисгүй байдлаар ашигладаг, сүүлийн үед зочлоогүй сайтаас зөвшөөрлийг автоматаар хасна</translation>
 <translation id="7934668619883965330">Файлыг татах боломжгүй. Файл форматыг дэмждэггүй.</translation>
 <translation id="7951102827450076904">Татсан PDF-үүдийг үргэлж нээх</translation>
 <translation id="7952148074468405586"><ph name="BEGIN_LINK" />Байгууллагынхаа үзэх, удирдах боломжтой мэдээллийн<ph name="END_LINK" /> талаар нэмэлт мэдээлэл авах</translation>
@@ -1825,7 +1825,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="7968982339740310781">Дэлгэрэнгүй мэдээлэл харах</translation>
 <translation id="7969391000881506217">Хүчинтэй хугацаа*</translation>
 <translation id="7977451675950311423">Таныг өгөгдлийн зөрчилд алдагдсан нууц үгийг ашигласан тохиолдолд танд сануулна.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Chrome эдгээр зөвшөөрлийг хассан</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Та сүүлийн үед зочлоогүй тул Saulium эдгээр зөвшөөрлийг хассан</translation>
 <translation id="799576009106109668">Контентыг таны одоогийн веб хуудасны зочилсон байдалд тулгуурлан идэвхтэй ачаалсан тул та илүү хурдан үзнэ</translation>
 <translation id="7997875520309653083">Буцахын тулд баруун ирмэгээс нь шударна уу</translation>
 <translation id="7998918019931843664">Хаагдсан цонхыг дахин нээх</translation>
@@ -1840,34 +1840,34 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8030852056903932865">Зөвшөөрөх</translation>
 <translation id="8032569120109842252">Дагаж буй</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, Сонгогдож, дууг нь хаасан нууцлалтай таб</translation>
-<translation id="8036587585440959897">Зарим өргөтгөл Chrome-д хайлтын систем нэмэх боломжтой.</translation>
+<translation id="6089517456754973132">Зарим өргөтгөл Saulium-д хайлтын систем нэмэх боломжтой.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> өдөр үлдсэн</translation>
 <translation id="8037801708772278989">Дөнгөж сая шалгасан</translation>
 <translation id="8038975372993801438">Хугацаагаар шүүх</translation>
 <translation id="804335162455518893">SD карт олдсонгүй</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> нууцлалтай таб}other{<ph name="TAB_COUNT_NORMAL" /> нууцлалтай таб}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> МБ боломжтой</translation>
-<translation id="8058746566562539958">Chrome-н шинэ табад нээх</translation>
+<translation id="76119167099742362">Saulium-н шинэ табад нээх</translation>
 <translation id="8062594758852531064">Уртасгасан урьдчилан ачаалал:</translation>
 <translation id="8063895661287329888">Хавчуургыг нэмж чадсангүй.</translation>
 <translation id="8064081231614696741">Өөр фолдер сонгох</translation>
 <translation id="8066816452984416180">Энэ хуудсыг шуурхай тэмдэглэнэ үү. Энэ товчлолыг засахын тулд хүрээд удаан дарна уу.</translation>
 <translation id="8068041627541121907">Gemini таны микрофоныг ашиглахыг хүсэж байна</translation>
-<translation id="8072436850275034464">Та Chrome-г хаанаас ч ашигласан бай саяхан хаасан табуудаа дахин нээх боломжтой</translation>
+<translation id="7318245651787001991">Та Saulium-г хаанаас ч ашигласан бай саяхан хаасан табуудаа дахин нээх боломжтой</translation>
 <translation id="8073388330009372546">Зургийг шинэ цонхонд нээ</translation>
 <translation id="8076492880354921740">Таб</translation>
 <translation id="8078096376109663956">Зөвхөн текстийг хуваалцах</translation>
 <translation id="8078348702936632821">Энэ товчлолыг бэхлэх</translation>
 <translation id="8079031581361219619">Сайтыг дахин ачааллах уу?</translation>
 <translation id="8084285576995584326">Google Бүртгэлийн өгөгдлөө хянана уу</translation>
-<translation id="8084864785646838999">Таны зарим түүхийг энд харуулахгүй байж магадгүй. Chrome-н бүх түүхээ харахын тулд Chrome-н бүтэн түүхийг нээнэ үү. Мөн таны Google Бүртгэл <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дээр хөтчийн түүхийн өөр хэлбэртэй байж магадгүй.</translation>
+<translation id="5514568139208178579">Таны зарим түүхийг энд харуулахгүй байж магадгүй. Saulium-н бүх түүхээ харахын тулд Saulium-н бүтэн түүхийг нээнэ үү. Мөн таны Google Бүртгэл <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> дээр хөтчийн түүхийн өөр хэлбэртэй байж магадгүй.</translation>
 <translation id="8088176524274673045">Ойролцоо байгаа хүмүүстэй хуваалцахын тулд тэдэнд энэ QR кодыг скан хийхийг зөвшөөрнө үү</translation>
 <translation id="8090732854597034573">Хэрэв танд тусламж хэрэгтэй бол эцэг эхээсээ хүснэ үү</translation>
 <translation id="8101414242770404289"><ph name="TIME_PERIOD" />-н ямар ч таб байхгүй</translation>
 <translation id="810433609302852">Зөвлөгөөний мэдэгдлийн онцлогийн сурталчилгаа, ашиглах алхмуудын доод хүснэгт</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Chrome-н онцлогууд болон гүйцэтгэлийг сайжруулахад туслах</translation>
-<translation id="8110087112193408731">Chrome-н үйл ажиллагаагаа Дижитал хэрэглээнд харуулах уу?</translation>
+<translation id="9126896142850903942">Saulium-н онцлогууд болон гүйцэтгэлийг сайжруулахад туслах</translation>
+<translation id="6873087727341951852">Saulium-н үйл ажиллагаагаа Дижитал хэрэглээнд харуулах уу?</translation>
 <translation id="8118117428362942925">Хэрэв танд тусламж хэрэгтэй бол эцэг эхээсээ (<ph name="PARENT_NAME" />) хүснэ үү</translation>
 <translation id="8120286190326371840">Энэ төхөөрөмж дээр алдагдсан ямар ч нууц үг байхгүй</translation>
 <translation id="8122623268651408616">Хамгийн шинээр нь эрэмбэлж байна</translation>
@@ -1913,7 +1913,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8259179246279078674">Урьдчилан ачаалсан хуудаснууд шифрлэгдсэн тул Google урьдчилан ачаалсан хуудасны контентын талаар ямар нэг зүйл мэдэж авахгүй. Google-н серверүүд ямар сайтуудыг нууцлалтайгаар урьдчилан ачаалсан болохыг мэдэж авна. Энэ мэдээллийг зөвхөн хуудаснуудыг урьдчилан ачаалахад ашигладаг бөгөөд таны Google Бүртгэлийн бусад мэдээлэлтэй холбодоггүй.</translation>
 <translation id="8261506727792406068">Устгах</translation>
 <translation id="82619448491672958">Бусад табыг харах</translation>
-<translation id="8265730590513812063">Chrome-н цэсийг нээнэ үү</translation>
+<translation id="6526063653881878724">Saulium-н цэсийг нээнэ үү</translation>
 <translation id="8266753737658117282"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-р үргэлжлүүлэх</translation>
 <translation id="8266862848225348053">Байршлыг татах</translation>
 <translation id="8271267069224406035">Спамыг мэдээлэх</translation>
@@ -1943,14 +1943,14 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8393700583063109961">Мессеж илгээх</translation>
 <translation id="8398389123831319859">Нууцлалтай горим руу сэлгэхийн тулд хоёр товшоод удаан дарна уу</translation>
 <translation id="8401904657382223224">Хостоор шүүх</translation>
-<translation id="8412037385861858490">Таны Chrome дээрх ажлыг хамгаалахын тулд таныг Chrome-д нэвтрэхэд танай байгууллага тодорхой мэдээллийг харах, удирдах боломжтой болно. <ph name="BEGIN_LINK" />Нэмэлт мэдээлэл авах<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Таны Saulium дээрх ажлыг хамгаалахын тулд таныг Saulium-д нэвтрэхэд танай байгууллага тодорхой мэдээллийг харах, удирдах боломжтой болно. <ph name="BEGIN_LINK" />Нэмэлт мэдээлэл авах<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Бүрэн түүхийг харуулах</translation>
-<translation id="8413795581997394485">Аюултай гэдэг нь мэдэгдсэн сайт, татаж авсан файл болон өргөтгөлүүдээс хамгаална. Таныг сайтад зочлох үед Chrome таны IP хаягийг нуудаг нууцлалын серверээр дамжуулан URL-н будлиулсан хэсгийг Google-д илгээнэ. Хэрэв сайт ямар нэг сэжигтэй зүйл хийвэл бүтэн URL болон хуудасны контентын багахан хэсгийг мөн илгээдэг.</translation>
+<translation id="218714521281882484">Аюултай гэдэг нь мэдэгдсэн сайт, татаж авсан файл болон өргөтгөлүүдээс хамгаална. Таныг сайтад зочлох үед Saulium таны IP хаягийг нуудаг нууцлалын серверээр дамжуулан URL-н будлиулсан хэсгийг Google-д илгээнэ. Хэрэв сайт ямар нэг сэжигтэй зүйл хийвэл бүтэн URL болон хуудасны контентын багахан хэсгийг мөн илгээдэг.</translation>
 <translation id="8414396119627470038"><ph name="SITE_ETLD_PLUS_ONE" />-д <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-р нэвтэрнэ үү</translation>
 <translation id="8419144699778179708">Хайх хэсгийн түүх зэрэг түүхийг устгана</translation>
 <translation id="8419244640277402268">Оруулах</translation>
 <translation id="8422250855136581222">Энэ төхөөрөмжид ямар ч таб байхгүй</translation>
-<translation id="842386925677997438">Chrome-н аюулгүй байдлын хэрэгсэл</translation>
+<translation id="1913852383802375130">Saulium-н аюулгүй байдлын хэрэгсэл</translation>
 <translation id="8427875596167638501">Урьдчилан үзэх табыг хагас нээсэн</translation>
 <translation id="8428213095426709021">Тохиргоо</translation>
 <translation id="8430824733382774043">Зөвхөн дэлгэцийн агшин хуваалцана уу</translation>
@@ -1958,7 +1958,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8438566539970814960">Хайлт болон хөтлөх явцыг сайжруулаарай</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - Хэл бэлэн байна. <ph name="APP_NAME" />-г дахин эхлүүлнэ үү.</translation>
 <translation id="8442258441309440798">Түүх алга байна</translation>
-<translation id="8443209985646068659">Chrome-г шинэчлэх боломжгүй</translation>
+<translation id="7053364503669129654">Saulium-г шинэчлэх боломжгүй</translation>
 <translation id="8443600937324357591">Табыг өөр цонх руу зөөх</translation>
 <translation id="8445448999790540984">Нууц үгийг экспорт хийх боломжгүй</translation>
 <translation id="8446884382197647889">Дэлгэрэнгүй мэдээлэл</translation>
@@ -1968,7 +1968,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8455675988389029454">Хавчуурга, нууц үг болон бусад зүйлээ бүгдийг нь төхөөрөмжүүддээ аваарай</translation>
 <translation id="8458341576712814616">Товчлол</translation>
 <translation id="8458413889418591446">Зочилсон сайтдаа түргэн буцаж очихын тулд түүх, табаа синк хийнэ үү</translation>
-<translation id="84594714173170813">Google Бүртгэлдээ Chrome-н өгөгдлийг үргэлжлүүлэн ашиглана уу</translation>
+<translation id="2678728550805422527">Google Бүртгэлдээ Saulium-н өгөгдлийг үргэлжлүүлэн ашиглана уу</translation>
 <translation id="8460008946585880786">Нэг табыг нөгөө таб дээр зөөж буулгана уу</translation>
 <translation id="8460448946170646641">Нууцлал болон аюулгүй байдлын үндсэн хяналтуудыг шалгана уу</translation>
 <translation id="8460932807646981183">Хайлтын систем болон сайтын хайлтыг удирдах</translation>
@@ -1977,7 +1977,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8473863474539038330">Хаяг болон бусад</translation>
 <translation id="847433688444405067">Төхөөрөмжүүдэд үзэх</translation>
 <translation id="8477178913400731244">Өгөгдлийг устгах</translation>
-<translation id="8481771036036087705">Chrome-р зөвлөмж олуулахад нэгдэх сонголтыг тал өндрөөр нээсэн</translation>
+<translation id="5573573786579451158">Saulium-р зөвлөмж олуулахад нэгдэх сонголтыг тал өндрөөр нээсэн</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Ямар ч идэвхгүй цонх байхгүй</translation>
 <translation id="8493948351860045254">Зай гаргах</translation>
@@ -1993,7 +1993,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, Олноор нь сонгосон, бэхэлсэн Дэлгэц доторх дэлгэц нууцлалтай таб</translation>
 <translation id="8540136935098276800">Зөв форматтай URL оруулна уу</translation>
 <translation id="854522910157234410">Энэ хуудсыг нээх</translation>
-<translation id="8551513938758868521">Таныг Chrome-с гарах үед Нууцлалтай табуудыг түгжинэ</translation>
+<translation id="3758186583818760252">Таныг Saulium-с гарах үед Нууцлалтай табуудыг түгжинэ</translation>
 <translation id="8559990750235505898">Хуудсыг бусад хэлээр орчуулахыг санал болгох</translation>
 <translation id="8560602726703398413">Хавчуургаас унших жагсаалтаа олно уу</translation>
 <translation id="85618473456579127">Баруун дээд талд байгаа профайл дээр товшино уу</translation>
@@ -2002,25 +2002,25 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8570677896027847510">Файлыг аюулгүйгээр татах боломжгүй</translation>
 <translation id="8571213806525832805">Сүүлийн 4 долоо хоног</translation>
 <translation id="8580435650274205305">Хүчинтэй хугацаа, оруулах шаардлагатай</translation>
-<translation id="8584698523080138290">Chrome-г өөртөө авч яваарай</translation>
+<translation id="7024742705546808308">Saulium-г өөртөө авч яваарай</translation>
 <translation id="8585103689515290060">Автоматаар бөглөх хэсгийн үйлчилгээ</translation>
-<translation id="8586116786993312006">Chrome-н интернэтээр үзсэн өгөгдлийг устгахын тулд товшино уу</translation>
+<translation id="7107352404802007401">Saulium-н интернэтээр үзсэн өгөгдлийг устгахын тулд товшино уу</translation>
 <translation id="859046281437143747">Бусад сонголт товчлуураас үнэ хянаарай</translation>
 <translation id="859064343657890103"><ph name="TAB_GROUP_TITLE" /> табын бүлгийг устгасан</translation>
 <translation id="860043288473659153">Карт эзэмшигчийн нэр</translation>
-<translation id="8602358303461588329">Chrome-д нэвтэрнэ үү, хаасан.</translation>
+<translation id="1436319371903381519">Saulium-д нэвтэрнэ үү, хаасан.</translation>
 <translation id="860282621117673749">Үнэ бууралтын сэрэмжлүүлэг</translation>
 <translation id="8611922158252451755">Холбоостой дурын хүн бүх табыг засах боломжтой тул сайтар бодолцож хуваалцаарай. Холбоосны хугацаа 48 цагийн дараа дуусна.</translation>
 <translation id="8616006591992756292">Таны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name="END_LINK" />-д хайлтын түүхийн өөр хэлбэртэй байж болзошгүй.</translation>
 <translation id="8622145666696249878">Google Хайлтын ХОУ-ы горим болон холбоотой аппууд</translation>
 <translation id="8626572875733549102"><ph name="LANGUAGE" /> руу орчуулах</translation>
-<translation id="8629093325209491835">Chrome-н цэс &gt; Тохиргоог нээнэ үү</translation>
+<translation id="2724427073610762371">Saulium-н цэс &gt; Тохиргоог нээнэ үү</translation>
 <translation id="8634050254805484913">Нарийн дэлгэц дээр нуусан</translation>
 <translation id="8635399646025169806">Табын бүлгийг үлдээх үү?</translation>
 <translation id="8636825310635137004">Бусад төхөөрөмжөөс чихтэй хуудсаа авахын тулд синкийг асаана уу.</translation>
 <translation id="8639963783467694461">Тохиргоог автоматаар бөглөх</translation>
-<translation id="8642256427178803328">Таныг Chrome-с гарахад нууцлалтай табыг түгжих тохиргоог асаана уу</translation>
-<translation id="8644482734962137770">Gemini-д Chrome-г ашиглах зөвшөөрөл шаардлагатай</translation>
+<translation id="7916787086044785464">Таныг Saulium-с гарахад нууцлалтай табыг түгжих тохиргоог асаана уу</translation>
+<translation id="9016994599341136803">Gemini-д Saulium-г ашиглах зөвшөөрөл шаардлагатай</translation>
 <translation id="8653883575875371543">Gemini-г хэрэгслийн мөрд харуул</translation>
 <translation id="8662474268934425487"><ph name="SITE_ETLD_PLUS_ONE" />-д нэвтрэх</translation>
 <translation id="8664979001105139458">Файлын нэр ашиглалтад байна</translation>
@@ -2037,7 +2037,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8715300232952757586"><ph name="TAB_TITLE" />-г хаана</translation>
 <translation id="8723453889042591629">Энэ хуудсыг шуурхай орчуулаарай. Энэ товчлолыг засахын тулд хүрээд удаан дарна уу.</translation>
 <translation id="8725066075913043281">Дахин оролдож үзнэ үү.</translation>
-<translation id="8727043961453758442">Chrome-г бүрэн ашиглаарай</translation>
+<translation id="1023254228725788259">Saulium-г бүрэн ашиглаарай</translation>
 <translation id="8728810647305130936">Шинэ таб нээх</translation>
 <translation id="8731268612289859741">Аюулгүй байдлын код</translation>
 <translation id="8738163682604285902">Унших горимыг харах уу?</translation>
@@ -2046,8 +2046,8 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="874918643257405732">Энэ табыг тэмдэглэх</translation>
 <translation id="8754448020583829686">Холбоосгүйгээр хуулах</translation>
 <translation id="8756969031206844760">Нууц үгийг шинэчлэх үү?</translation>
-<translation id="8765470054473112089">Таныг хаяг оруулах хэсэг эсвэл хайх хэсэгт бичих үед Chrome илүү сайн зөвлөмж авахын тулд таны бичсэн зүйлийг өгөгдмөл хайлтын системд тань илгээдэг. Энэ нь Нууцлалтай горимд унтраалттай.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome таны сайжруулж болох сул нууц үг оллоо}other{Chrome таны сайжруулж болох # сул нууц үг оллоо}}</translation>
+<translation id="3466212910935332964">Таныг хаяг оруулах хэсэг эсвэл хайх хэсэгт бичих үед Saulium илүү сайн зөвлөмж авахын тулд таны бичсэн зүйлийг өгөгдмөл хайлтын системд тань илгээдэг. Энэ нь Нууцлалтай горимд унтраалттай.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium таны сайжруулж болох сул нууц үг оллоо}other{Saulium таны сайжруулж болох # сул нууц үг оллоо}}</translation>
 <translation id="8766529642647037772">Үүнтэй адил тодруулсан холбоос үүсгэх үү?</translation>
 <translation id="8769783688897433958">Сайтын мэдээлэл, зөвшөөрлийг харах</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" />-д <ph name="COUNT" /> өргөтгөлийг ажиллуулахад таны зөвшөөрөл шаардлагатай</translation>
@@ -2057,7 +2057,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8803526663383843427">Асаалттай байх үед</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Таны <ph name="ACCOUNT_EMAIL" /> Google Бүртгэлд зүйл хадгалсан.}other{Таны <ph name="ACCOUNT_EMAIL" /> Google Бүртгэлд зүйлс хадгалсан.}}</translation>
 <translation id="8804742093141782941">Бүлгийг үлдээх</translation>
-<translation id="880967149107462122">Chrome-н Тохиргоо руу очно уу</translation>
+<translation id="8070222636726928889">Saulium-н Тохиргоо руу очно уу</translation>
 <translation id="8812260976093120287">Зарим веб хуудаст та төлбөр хийхдээ таны төхөөрөмжид дэмжсэн дээрх төлбөрийн аппыг ашиглах боломжтой.</translation>
 <translation id="8816556050903368450">Холбоосыг оруулаад: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Урьдчилан үзэх табын контентыг үзэх боломжгүй.</translation>
@@ -2072,7 +2072,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8856607253650333758">Тайлбар авах</translation>
 <translation id="8863714995118816041"><ph name="SITE_NAME" />-н зөвшөөрлийг дахин зөвшөөрсөн</translation>
 <translation id="8864055848767439877"><ph name="TAB_NAME" />-г <ph name="APP_NAME" />-тай хуваалцаж байна</translation>
-<translation id="8865415417596392024">Таны бүртгэлийн Chrome-н өгөгдөл</translation>
+<translation id="7463236835816626681">Таны бүртгэлийн Saulium-н өгөгдөл</translation>
 <translation id="886968456388055613">Хэн үзсэнээр шүүх</translation>
 <translation id="8872506776304248286">Апп-д нээх</translation>
 <translation id="8880275451109933094">Хоёр хуудсыг харах</translation>
@@ -2087,7 +2087,7 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8922289737868596582">Хуудсыг офлайн үед ашиглахын тулд Бусад сонголт товчлуураас татна уу</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Нэмэлт мэдээлэл авах<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> бэлэн байна</translation>
-<translation id="8937772741022875483">Chrome-н үйл ажиллагаагаа Дижитал хэрэглээнээс устгах уу?</translation>
+<translation id="8234907766150593988">Saulium-н үйл ажиллагаагаа Дижитал хэрэглээнээс устгах уу?</translation>
 <translation id="8942627711005830162">Өөр цонхонд нээх</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - Энэ хэлийг татаж чадсангүй. Дараа дахин оролдоно уу.</translation>
 <translation id="8945348199139712719">Хуулсан текстийг буулгаж, тийш очих</translation>
@@ -2101,32 +2101,32 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="8970887620466824814">Алдаа гарлаа.</translation>
 <translation id="8972098258593396643">Өгөгдмөл фолдерт татаж авах уу?</translation>
 <translation id="8987736167266086032">Үйлдлээ зогсоосон газраасаа үргэлжлүүлнэ үү</translation>
-<translation id="8992769679401294069">Таны өгөгдлийг нэвтрэх үгээр тань шифрлэсэн. Google Бүртгэлийнхээ Chrome-н өгөгдлийг ашиглах болон хадгалахын тулд үүнийг оруулна уу.</translation>
+<translation id="6509468700956741793">Таны өгөгдлийг нэвтрэх үгээр тань шифрлэсэн. Google Бүртгэлийнхээ Saulium-н өгөгдлийг ашиглах болон хадгалахын тулд үүнийг оруулна уу.</translation>
 <translation id="8993760627012879038">Шинэ чихтэй хуудсыг нууцлалын горимд нээх</translation>
 <translation id="8995521496079646922">Таны сонгосон аппуудыг өгөгдмөлөөр ашиглана. Хэрэв аппыг энэ төхөөрөмж дээр хэдийн суулгаагүй бол тухайн аппыг удахгүй татна.</translation>
 <translation id="8996847606757455498">Өөр үйлчилгээ үзүүлэгч сонгох</translation>
 <translation id="8998837250940831980">Табыг багасгаж чадсангүй. Дараа дахин оролдоно уу.</translation>
 <translation id="9000089900434778519">Таны хайлтын систем <ph name="DSE_NAME" /> байна. Хэрэв боломжтой бол хайлтын түүхээ устгахын тулд үүний зааварчилгааг харна уу.</translation>
-<translation id="9001604755921395912">Chrome-н нууцлалтай табд нээх</translation>
+<translation id="3794801028801786131">Saulium-н нууцлалтай табд нээх</translation>
 <translation id="9010094279589497751">Gemini-г хэрэгтэй үедээ шуурхай нээгээрэй</translation>
 <translation id="9012585441087414258">Аюултай гэдэг нь мэдэгдсэн сайт, татаж авсан файл болон өргөтгөлүүдээс хамгаална. Хэрэв хуудас ямар нэг сэжигтэй зүйл хийвэл URL болон хуудасны контентын багахан хэсгийг Google-н аюулгүй хөтчид илгээдэг.</translation>
 <translation id="9015111999662965458">Энэ төхөөрөмжийг аюулгүй ашиглах боломжтой эсэхийг нягтлахын тулд танай байгууллага төхөөрөмжийн үйлдлийн систем, хөтөч, тохиргоо болон суулгасан программ хангамжийн талаарх мэдээллийг харах шаардлагатай байж магадгүй</translation>
 <translation id="9019199799064251516">Автомашины профайлын түгжээгүйгээр үргэлжлүүлэх үү?</translation>
 <translation id="9022774213089566801">Байнга зочилдог</translation>
-<translation id="9024318700713112071">Chrome-г өгөгдмөлөөрөө тохируулна уу</translation>
+<translation id="7990395882231134838">Saulium-г өгөгдмөлөөрөө тохируулна уу</translation>
 <translation id="9027728231343310283"><ph name="SITE" />-н зөвшөөрлийг цуцлахаа болих</translation>
 <translation id="9035378196785279980">Дараах руу зөөх\u2026</translation>
 <translation id="9038316201889095704">Хадгалаагүй өөрчлөлт байхад хуудаснаас олохыг идэвхгүй болгосон.</translation>
 <translation id="904146253922032365">Табуудыг босоо байдлаар харуулахын тулд хүрээд удаан дарна уу</translation>
 <translation id="9042893549633094279">Нууцлал, аюулгүй байдал</translation>
-<translation id="9047347135558855162">Chrome-д түргэн хайж эхэлнэ үү</translation>
+<translation id="6743522563461811347">Saulium-д түргэн хайж эхэлнэ үү</translation>
 <translation id="9050666287014529139">Нэвтрэх хэллэг</translation>
 <translation id="9057030985451135243">Хуваалцсан табын бүлгүүдийн талаар мэдэж авах</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, Сонгосон, бэхэлсэн, Дэлгэц доторх дэлгэц таб</translation>
 <translation id="9063400323119781058">Захиалгыг цуцалсан</translation>
 <translation id="9063523880881406963">Сайтыг компьютерийн горимоор харах хүсэлт-г унтраах</translation>
 <translation id="9065203028668620118">Засварлах</translation>
-<translation id="9065383040763568503">Chrome-н зүгээс чухал гэж тооцдоггүй хадгалсан өгөгдөл (жишээ нь: тохиргоог нь хадгалаагүй эсвэл таны тогтмол зочилдоггүй сайтууд)</translation>
+<translation id="2015965869110495422">Saulium-н зүгээс чухал гэж тооцдоггүй хадгалсан өгөгдөл (жишээ нь: тохиргоог нь хадгалаагүй эсвэл таны тогтмол зочилдоггүй сайтууд)</translation>
 <translation id="9067341854474068781">Нэвтрэх түлхүүрийн ямар ч хүснэгтийг бүтэн өндрөөр нь нээгээгүй</translation>
 <translation id="906781307897697745"><ph name="PRODUCT_NAME" />-д</translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, Олноороо сонгогдож, бэхлэгдсэн, аудио тоглуулж буй нууцлалтай таб</translation>
@@ -2137,8 +2137,8 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Таны зочилсон сайтуудыг Нууцлалын горимд хадгалдаггүй</translation>
 <translation id="9086455579313502267">Сүлжээнд хандах боломжгүй байна</translation>
-<translation id="9093915805850895575">Chrome-н цонхонд нээх</translation>
-<translation id="909756639352028172">Хамгийн хувийн болгосон хэрэглээг авахын тулд Chrome-г Веб, аппын үйл ажиллагаа болон Google-н холбосон үйлчилгээнүүдэд багтаана уу</translation>
+<translation id="1007388501703988306">Saulium-н цонхонд нээх</translation>
+<translation id="1438554983318736670">Хамгийн хувийн болгосон хэрэглээг авахын тулд Saulium-г Веб, аппын үйл ажиллагаа болон Google-н холбосон үйлчилгээнүүдэд багтаана уу</translation>
 <translation id="9099674669267916096">Хуудасны тоо</translation>
 <translation id="9100610230175265781">Нэвтрэх үг шаардлагатай</translation>
 <translation id="9101137867221042551">Менежмент</translation>
@@ -2159,14 +2159,14 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="916607977885256133">Дэлгэцэн доторх дэлгэц</translation>
 <translation id="9168847423516963845">Хаяг оруулах хэсгийг доош зөөх</translation>
 <translation id="9169507124922466868">Навигацын түүхийг хагас нээлээ</translation>
-<translation id="9174218240999351230">Таны даалгавар дээр ажиллахын тулд Gemini-д энэ төхөөрөмж дээр Chrome-н автомат хөтчийг ашиглахыг зөвшөөрнө үү</translation>
-<translation id="9183563643084679152">Та Chrome-д нэвтрэхийн тулд QR кодыг скан хийсэн. Та энэ бүртгэлээс нууц үг, хавчуурга болон бусад зүйлийг авна.</translation>
+<translation id="1467006892270961946">Таны даалгавар дээр ажиллахын тулд Gemini-д энэ төхөөрөмж дээр Saulium-н автомат хөтчийг ашиглахыг зөвшөөрнө үү</translation>
+<translation id="7218813329435351985">Та Saulium-д нэвтрэхийн тулд QR кодыг скан хийсэн. Та энэ бүртгэлээс нууц үг, хавчуурга болон бусад зүйлийг авна.</translation>
 <translation id="9189607089796819144">Та ямартай ч "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />)-г татмаар байна уу?</translation>
 <translation id="9190276265094487094">Таны синк хийсэн бүх төхөөрөмж дээр таны түүхийг хадгална. Ингэснээр та хийж байсан зүйлээ үргэлжлүүлэх боломжтой</translation>
 <translation id="9190355771000652811">Хаяг оруулах хэсэгт хайлтын систем, сайтын хайлтын товчлолын хамт энэ товчлуурын шууд холбоосыг ашиглана уу.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, Бэхэлсэн нууцлалтай сонгогдсон таб</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{1 минутын өмнө шалгасан}other{# минутын өмнө шалгасан}}</translation>
-<translation id="9199610579638564405">Хадгалсан мэдээлэл болон <ph name="DEVICE_TYPE" />-н бусад зүйлийг авахын тулд энэ сайт, Chrome-д нэвтэрнэ үү</translation>
+<translation id="7859574231672700232">Хадгалсан мэдээлэл болон <ph name="DEVICE_TYPE" />-н бусад зүйлийг авахын тулд энэ сайт, Saulium-д нэвтэрнэ үү</translation>
 <translation id="9202894533863490414">Энэ сайтаас татах уу?</translation>
 <translation id="9204836675896933765">1 файл үлдсэн</translation>
 <translation id="9205933215779845960">Тухайн хуудсыг олох боломжгүй. Зөв бичсэн эсэхээ шалгах эсвэл <ph name="SEARCH_ENGINE" /> дээр хайж үзнэ үү.</translation>
@@ -2175,10 +2175,10 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="9213433120051936369">Харагдах байдлыг өөрчлөх</translation>
 <translation id="9218430445555521422">Өгөгдмөлөөр тохируулах</translation>
 <translation id="9219103736887031265">Зураг</translation>
-<translation id="922152298093051471">Chrome-г өөрчлөх</translation>
-<translation id="924447568950697217">Chrome-г өгөгдмөл хөтчөө болгох</translation>
-<translation id="926205370408745186">Chrome-н үйл ажиллагаагаа Дижитал хэрэглээнээс устгах</translation>
-<translation id="927968626442779827">Google Chrome дээр Lite горимыг ашиглаарай</translation>
+<translation id="4661254527180574792">Saulium-г өөрчлөх</translation>
+<translation id="6348606825499637409">Saulium-г өгөгдмөл хөтчөө болгох</translation>
+<translation id="53906863331482800">Saulium-н үйл ажиллагаагаа Дижитал хэрэглээнээс устгах</translation>
+<translation id="2804983616447141005">Saulium дээр Lite горимыг ашиглаарай</translation>
 <translation id="930124987204876019">Түүх, күүки, сайтын өгөгдөл, завсрын санах ойг устгах…</translation>
 <translation id="930834144334005936">Одоогийн <ph name="MODE_NAME" /> горимыг Хайлт болгож шинэчлэх</translation>
 <translation id="938850635132480979">Алдаа: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Tаны Google бүртгэл <ph name="BEGIN_LINK" />history.google.com<ph name
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, Бэхэлсэн Дэлгэц доторх дэлгэц нууцлалтай таб</translation>
 <translation id="945522503751344254">Санал хүсэлт илгээх</translation>
 <translation id="948276827484905248">QR код үүсгэх</translation>
-<translation id="95817756606698420">Chrome Хятадад хайлт хийхдээ <ph name="BEGIN_BOLD" />Sogou-г<ph name="END_BOLD" /> ашиглах боломжтой. Та үүнийг <ph name="BEGIN_LINK" />Тохиргоо<ph name="END_LINK" /> хэсэгт өөрчлөх боломжтой.</translation>
-<translation id="959544960061022767">Chrome-г ашиглахын тулд та байгууллагын бүртгэлээрээ нэвтрэх шаардлагатай</translation>
+<translation id="8890915267409924961">Saulium Хятадад хайлт хийхдээ <ph name="BEGIN_BOLD" />Sogou-г<ph name="END_BOLD" /> ашиглах боломжтой. Та үүнийг <ph name="BEGIN_LINK" />Тохиргоо<ph name="END_LINK" /> хэсэгт өөрчлөх боломжтой.</translation>
+<translation id="6155036928801981173">Saulium-г ашиглахын тулд та байгууллагын бүртгэлээрээ нэвтрэх шаардлагатай</translation>
 <translation id="961856697154696964">Интернэтээр үзсэн өгөгдлийг устгах</translation>
 <translation id="963246339335003378">Ажлын менежерийг нээх</translation>
 <translation id="966337994629449077">Та <ph name="FROM_EMAIL" />-р нэвтэрсэн байна.\n\nКомпьютероосоо үргэлжлүүлэхийн тулд <ph name="TO_EMAIL" /> руу сэлгэнэ үү. Та энэ бүртгэлээс нууц үг, хавчуурга болон бусад зүйлийг авна.</translation>

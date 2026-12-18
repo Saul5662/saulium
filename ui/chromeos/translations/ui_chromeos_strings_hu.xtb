@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – gazdagép</translation>
 <translation id="1521655867290435174">Google Táblázatok</translation>
 <translation id="1556189134700913550">Alkalmazás az összesre</translation>
-<translation id="1561842594491319104">Chrome-eszközök</translation>
+<translation id="1240489054728408376">Saulium-eszközök</translation>
 <translation id="1572585716423026576">Beállítás háttérként</translation>
 <translation id="1576937952766665062">bengáli, betű szerinti átírás</translation>
 <translation id="1577977504532381335">Rendszergazdai házirend áttekintése</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">portugál, amerikai nemzetközi billentyűzettel</translation>
 <translation id="1629521517399325891">Nem áll rendelkezésre felhasználói tanúsítvány a hálózati hitelesítéshez.</translation>
 <translation id="1641780993263690097">kínai pinjin</translation>
-<translation id="164969095109328410">Chrome-eszköz</translation>
+<translation id="5082043795038005267">Saulium-eszköz</translation>
 <translation id="1661207570040737402">Felhasználta a megosztott meghajtó Google Workspace-tárhelyét.</translation>
 <translation id="1661867754829461514">Hiányzó PIN-kód</translation>
 <translation id="166439687370499867">A megosztott hálózati konfigurációk módosítása nem engedélyezett</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Szinkronizálás</translation>
 <translation id="9099674669267916096">Oldalak száma</translation>
 <translation id="9100610230175265781">Összetett jelszó szükséges</translation>
-<translation id="9110990317705400362">Folyamatosan keressük az új módszereket, hogy a böngészést biztonságosabbá tegyük. Korábban bármelyik webhely megkérhette Önt, hogy adjon hozzá egy bővítményt a böngészőjéhez. A Google Chrome legújabb verzióiban kifejezetten meg kell mondania a Chrome-nak, hogy telepíteni szeretné ezeket a bővítményeket. Ehhez a Bővítmények oldalon kell hozzáadnia őket. <ph name="BEGIN_LINK" />További információ<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Folyamatosan keressük az új módszereket, hogy a böngészést biztonságosabbá tegyük. Korábban bármelyik webhely megkérhette Önt, hogy adjon hozzá egy bővítményt a böngészőjéhez. A Saulium legújabb verzióiban kifejezetten meg kell mondania a Saulium-nak, hogy telepíteni szeretné ezeket a bővítményeket. Ehhez a Bővítmények oldalon kell hozzáadnia őket. <ph name="BEGIN_LINK" />További információ<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Feloldás</translation>
 <translation id="9116909380156770361">Fájlátvitel ide: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Kodek</translation>

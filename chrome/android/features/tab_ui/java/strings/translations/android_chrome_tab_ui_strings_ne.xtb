@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> हप्ताअघि बनाइएको}other{<ph name="NUM_WEEKS_MANY" /> हप्ताअघि बनाइएको}}</translation>
 <translation id="1063300264396686489">अन्य डिभाइसहरूमा भएका ट्याब समूह स्वतः खोल्नुहोस्</translation>
 <translation id="1075622780330595106">तपाईंले केही समय यता आफ्ना <ph name="NUMBER_OF_TABS" /> वटा ट्याबहरू प्रयोग गर्नुभएको छैन। तिनलाई बन्द गर्ने हो?</translation>
-<translation id="1089791933924803646">अन्य एपहरूमा Chrome का सुझावहरू प्राप्त गर्नुहोस्</translation>
+<translation id="3809566496325030709">अन्य एपहरूमा Saulium का सुझावहरू प्राप्त गर्नुहोस्</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> वर्षअघि बनाइएको}other{<ph name="NUM_YEARS_MANY" /> वर्षअघि बनाइएको}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{निष्क्रिय ट्याब र ट्याब समूहहरू १ महिनापछि बन्द गरिने छन्}other{निष्क्रिय ट्याब र ट्याब समूहहरू <ph name="MONTH_COUNT_MANY" /> महिनापछि बन्द गरिने छन्}}</translation>
 <translation id="1173894706177603556">पुन: नामाकरण गर्नुहोस्</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">फुल स्क्रिन ग्रिड लुकाउनुहोस्</translation>
 <translation id="5076161749301278626">स्टोरसम्बन्धी समीक्षाहरू हेर्ने हो?</translation>
 <translation id="5161254044473106830">शीर्षक आवश्यक छ</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome ले <ph name="AUTO_DELETE_DELAY_ONE" /> महिनापछि निष्क्रिय ट्याब र ट्याब समूहहरू स्वतः बन्द गर्ने छ। तपाईं सेटिङमा गई यो कुरा बदल्न सक्नुहुन्छ।}other{Chrome ले <ph name="AUTO_DELETE_DELAY_MANY" /> महिनापछि निष्क्रिय ट्याब र ट्याब समूहहरू स्वतः बन्द गर्ने छ। तपाईं सेटिङमा गई यो कुरा बदल्न सक्नुहुन्छ।}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium ले <ph name="AUTO_DELETE_DELAY_ONE" /> महिनापछि निष्क्रिय ट्याब र ट्याब समूहहरू स्वतः बन्द गर्ने छ। तपाईं सेटिङमा गई यो कुरा बदल्न सक्नुहुन्छ।}other{Saulium ले <ph name="AUTO_DELETE_DELAY_MANY" /> महिनापछि निष्क्रिय ट्याब र ट्याब समूहहरू स्वतः बन्द गर्ने छ। तपाईं सेटिङमा गई यो कुरा बदल्न सक्नुहुन्छ।}}</translation>
 <translation id="5254233580564156835">प्रयोग गरिएको मेमोरी: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">तपाईंको अन्तिम ट्याब</translation>
 <translation id="5380159289133845234">दोहोरिएका ट्याबहरू अर्काइभमा राख्नुहोस्</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> ट्याब भएको <ph name="COLOR_NAME" /> रङको ट्याब समूह बन्द गर्नुहोस्।}other{<ph name="TABS_COUNT_MANY" /> वटा ट्याब भएको <ph name="COLOR_NAME" /> रङको ट्याब समूह बन्द गर्नुहोस्।}}</translation>
 <translation id="5556417849629758491">स्क्रिनको सिरानको नजिक रहेको 'स्टोरसम्बन्धी जानकारी हेर्नुहोस्' नामक विकल्प</translation>
 <translation id="5627941783489838464">ट्याबसम्बन्धी कुनै पनि नयाँ जानकारी छैन</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chrome को <ph name="TABS_COUNT_ONE" /> लिंक}other{Chrome का <ph name="TABS_COUNT_MANY" /> वटा लिंक}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Saulium को <ph name="TABS_COUNT_ONE" /> लिंक}other{Saulium का <ph name="TABS_COUNT_MANY" /> वटा लिंक}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{ट्याब बायाँतिर सार्नुहोस्}other{ट्याबहरू बायाँतिर सार्नुहोस्}}</translation>
 <translation id="5746204836956568669">अझ छिटो काम गर्न <ph name="NUMBER_OF_TABS" /> वटा ट्याब समूहबद्ध गर्ने हो?</translation>
 <translation id="5773295109010386583">निष्क्रिय वस्तुहरू स्वतः बन्द गर्नुहोस्</translation>

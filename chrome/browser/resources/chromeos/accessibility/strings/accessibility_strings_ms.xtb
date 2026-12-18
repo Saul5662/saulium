@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">batal</translation>
 <translation id="1206619573307042055">marki</translation>
 <translation id="1207086294218137981">Tiada tajuk tahap 4 seterusnya</translation>
-<translation id="1212770441379271564">Beberapa pintasan yang berikut ini bukan perintah ChromeVox, tetapi pintasan ini sangat berguna untuk memanfaatkan sepenuhnya Chrome.
+<translation id="930352430233493729">Beberapa pintasan yang berikut ini bukan perintah ChromeVox, tetapi pintasan ini sangat berguna untuk memanfaatkan sepenuhnya Saulium.
     Untuk menavigasi ke hadapan daripada satu item yang boleh diambil tindakan kepada satu item yang lain seperti butang dan pautan, tekan kekunci Tab. Untuk menavigasi ke belakang, tekan Shift+Tab. 
-    Untuk memasuki petak alamat penyemak imbas Chrome, yang juga dikenali sebagai kotak omni, tekan Control+L. 
+    Untuk memasuki petak alamat penyemak imbas Saulium, yang juga dikenali sebagai kotak omni, tekan Control+L. 
     Untuk membuka dan mencapai tab baharu secara automatik, tekan Control+T. Kursor anda akan berada dalam kotak omni. 
     Untuk menutup tab, tekan Control+W. 
     Untuk bergerak ke hadapan daripada satu tab terbuka kepada satu tab terbuka yang lain, gunakan Control+Tab. 
-    Untuk membuka menu penyemak imbas Chrome, tekan Alt+F.</translation>
-<translation id="1213216066620407844">ChromeVox - Memberikan Suara kepada Chrome</translation>
+    Untuk membuka menu penyemak imbas Saulium, tekan Alt+F.</translation>
+<translation id="660094910183740780">ChromeVox - Memberikan Suara kepada Saulium</translation>
 <translation id="1225969361094801578">Kelabu Loh Gelap</translation>
 <translation id="122928249241119550">beralih kepada ayat sebelumnya</translation>
 <translation id="1230503547248836149">Permulaan pilihan</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Kesilapan tatabahasa</translation>
 <translation id="2603828437139726540">Beralih satu aksara ke depan</translation>
 <translation id="2619052155095999743">Masukkan</translation>
-<translation id="2619344480613750862">Anda juga boleh beralih antara bahagian skrin. Sebagai contoh, anda boleh beralih antara pelancar, rak dan tab Chrome anda. Untuk beralih ke bahagian seterusnya, leret dari kiri ke kanan dengan empat jari. Cuba sekarang untuk meneruskan.</translation>
+<translation id="6862285010967381303">Anda juga boleh beralih antara bahagian skrin. Sebagai contoh, anda boleh beralih antara pelancar, rak dan tab Saulium anda. Untuk beralih ke bahagian seterusnya, leret dari kiri ke kanan dengan empat jari. Cuba sekarang untuk meneruskan.</translation>
 <translation id="2624431853467395961">Buka mod belajar</translation>
 <translation id="2626530649491650971">boleh klik</translation>
 <translation id="263637551280112393">Tekan Search+Shift+Space</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Sebut "cap" sebelum huruf</translation>
 <translation id="7533226154149229506">Kuning Batang Emas Cerah</translation>
 <translation id="7543255924852002459">Buang label</translation>
-<translation id="7552432549459840808">Pintasan Berguna Chrome</translation>
+<translation id="4968346463330219220">Pintasan Berguna Saulium</translation>
 <translation id="7553679324939294712">sisipkan <ph name="INSERT_PHRASE" /> sebelum <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{koma atas}} *{{{$$COUNT} koma atas}}</translation>
 <translation id="7569983096843329377">Hitam</translation>

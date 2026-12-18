@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="be">
 <translation id="10146536653536065">Усталяванне пашырэння "<ph name="EXTENSION_NAME" />"</translation>
-<translation id="1070377999570795893">Іншая праграма на камп’ютары дадала пашырэнне, якое можа змяніць працу Chrome.
+<translation id="4392167039500301185">Іншая праграма на камп’ютары дадала пашырэнне, якое можа змяніць працу Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Уключыць тэму</translation>
 <translation id="1135328998467923690">Пакет несапраўдны: "<ph name="ERROR_CODE" />".</translation>
 <translation id="1140871961407805696">Задняя</translation>
-<translation id="1171831736360285680">Праграма "<ph name="PARTNER_NAME" />" дадала пашырэнне, якое можа змяніць працу Chromium.
+<translation id="3559558572812508381">Праграма "<ph name="PARTNER_NAME" />" дадала пашырэнне, якое можа змяніць працу Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Не ўдалося экспартаваць закрыты ключ.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Адправіць</translation>
 <translation id="1485015260175968628">Цяпер пашырэнне можа:</translation>
 <translation id="1556537182262721003">Не ўдалося перанесці каталог пашырэнняў у профіль.</translation>
-<translation id="1585717515139318619">Іншая праграма на камп’ютары дадала тэму, якая можа змяніць працу Chrome.
+<translation id="2535075873413961710">Іншая праграма на камп’ютары дадала тэму, якая можа змяніць працу Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Не ўдалося загрузіць файл CSS "<ph name="RELATIVE_PATH" />" для сцэнарыя.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Не ўдалося замяніць файл "crx". Праверце, ці не выкарыстоўваецца гэты файл зараз.</translation>
 <translation id="3163201441334626963">Невядомы прадукт <ph name="PRODUCT_ID" /> ад пастаўшчыка <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">Ваша арганізацыя заблакіравала доступ да гэтага пашырэння.</translation>
-<translation id="3183357154200327217">Іншая праграма на камп’ютары дадала тэму, якая можа змяніць працу Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">Праграма з атрыбутам маніфеста "kiosk_only" павінна ўсталёўвацца ў рэжыме кіёска Chrome OS</translation>
 <translation id="3364986687961713424">Паведамленне ад адміністратара: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (серыйны нумар <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Адмовіць</translation>
 <translation id="3984413272403535372">Памылка падчас подпісу пашырэння.</translation>
 <translation id="4014432863917027322">Выправіць "<ph name="EXTENSION_NAME" />"?</translation>
-<translation id="4061696872429826774">Іншая праграма на камп’ютары дадала пашырэнне, якое можа змяніць працу Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Ваша арганізацыя заблакіравала доступ да гэтай катэгорыі пашырэнняў.</translation>
 <translation id="4233778200880751280">Не ўдалося загрузіць старонку "<ph name="ABOUT_PAGE" />".</translation>
 <translation id="424963718355121712">Праграмы павінны ўсталёўвацца з тых хостаў, з якімі яны працуюць</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Для пашырэння патрабуецца <ph name="IMPORT_NAME" /> версіі <ph name="IMPORT_VERSION" /> і вышэй, але ўсталявана толькі версія <ph name="INSTALLED_VERSION" /></translation>
 <translation id="4660476621274971848">Чакалася версія "<ph name="EXPECTED_VERSION" />", фактычная версія – "<ph name="NEW_ID" />"</translation>
 <translation id="471800408830181311">Не ўдалося вывесці закрыты ключ.</translation>
-<translation id="4811956658694082538">Не ўдаецца ўсталяваць пакет: збой працэсу ўтыліты. Перазапусціце Chrome і паўтарыце спробу.</translation>
+<translation id="1713780338723593808">Не ўдаецца ўсталяваць пакет: збой працэсу ўтыліты. Перазапусціце Saulium і паўтарыце спробу.</translation>
 <translation id="4988792151665380515">Не ўдалося экспартаваць адкрыты ключ.</translation>
 <translation id="501057610015570208">Праграма з атрыбутам маніфеста "kiosk_only" павінна ўсталёўвацца ў рэжыме кіёска Chrome OS Flex</translation>
 <translation id="5026754133087629784">WebView: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">Новая версія пашырэння "<ph name="EXTENSION_NAME" />" была выключана, бо яна патрабуе дадатковых дазволаў.</translation>
 <translation id="5242724311594467048">Уключыць пашырэнне "<ph name="EXTENSION_NAME" />"?</translation>
 <translation id="5356315618422219272">Акно праграмы: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Выдаліць з Chromium</translation>
+<translation id="8935870030579407579">Выдаліць з Saulium</translation>
 <translation id="5456409301717116725">Гэта пашырэнне змяшчае файл ключа "<ph name="KEY_PATH" />". Магчыма, вам не варта гэтага рабіць.</translation>
 <translation id="5485102783864353244">Дадаць праграму</translation>
 <translation id="5486326529110362464">Для закрытага ключа павінна існаваць значэнне ўводу.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Адміністратар гэтай прылады патрабуе, каб пашырэнне "<ph name="EXTENSION_NAME" />" было ўсталявана. Выдаліць яго нельга.</translation>
 <translation id="6027032947578871493">Невядомы прадукт <ph name="PRODUCT_ID" /> ад пастаўшчыка <ph name="VENDOR_NAME" /> (серыйны нумар <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> ад пастаўшчыка <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">Іншая праграма на камп’ютары дадала праграму, якая можа змяніць працу Chromium.
+<translation id="781860506806892875">Іншая праграма на камп’ютары дадала праграму, якая можа змяніць працу Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Памылка загрузкі пашырэння</translation>
-<translation id="6220551899604141979">Праграма "<ph name="PARTNER_NAME" />" дадала пашырэнне, якое можа змяніць працу Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Не ўдалося прачытаць закрыты ключ.</translation>
-<translation id="6326175484149238433">Выдаліць з Chrome</translation>
+
 <translation id="6391538222494443604">Павінен існаваць уваходны каталог.</translation>
 <translation id="641087317769093025">Не ўдалося распакаваць пашырэнне</translation>
 <translation id="6542618148162044354">"<ph name="APP_NAME" />" запытвае доступ да адной або некалькіх прылад:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Файл маніфеста несапраўдны</translation>
 <translation id="7217838517480956708">Адміністратар гэтай прылады патрабуе, каб пашырэнне "<ph name="EXTENSION_NAME" />" было ўсталявана. Яго нельга выдаліць або змяніць.</translation>
 <translation id="7287143125007575591">Доступ забаронены.</translation>
-<translation id="760353356052806707">Іншая праграма на камп’ютары дадала праграму, якая можа змяніць працу Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Значэнне ўводу для закрытага ключа павінна быць у дапушчальным фармаце (ключ RSA у фармаце PKCS#8 з шыфраваннем PEM).</translation>
 <translation id="7658239707568436148">Скасаваць</translation>
 <translation id="7766838926148951335">Прыняць дазволы</translation>

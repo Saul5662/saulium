@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Werbeangebot zu Benachrichtigungen mit Tipps geschlossen</translation>
 <translation id="1036348656032585052">Deaktivieren</translation>
 <translation id="1045899828449635435">Auch Daten dieser Websites löschen?</translation>
-<translation id="1049461303780085993">Probiere Gemini in Chrome aus – für schnelle Antworten, nützliche Informationen und mehr</translation>
+<translation id="8119206694965469671">Probiere Gemini in Saulium aus – für schnelle Antworten, nützliche Informationen und mehr</translation>
 <translation id="1049743911850919806">Inkognito</translation>
 <translation id="1052842760770519282">Auf einige deiner Passwörter kann nicht zugegriffen werden</translation>
 <translation id="1057623954802068161">Zum Seitenanfang scrollen</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Fertig!</translation>
 <translation id="1094555143448724771">Wenn du Tabs von deinen anderen Geräten sehen möchtest, synchronisiere deine Tabs und den Verlauf</translation>
 <translation id="1100066534610197918">In neuem Tab in Gruppe öffnen</translation>
-<translation id="1103142993930332957">Möchtest du helfen, Chrome zu verbessern?</translation>
+<translation id="3428961195587153831">Möchtest du helfen, Saulium zu verbessern?</translation>
 <translation id="1105960400813249514">Bildschirmaufnahme</translation>
 <translation id="1108214977745280468">Seitenstatistiken ansehen</translation>
 <translation id="1108938384783527433">Verlauf synchronisieren</translation>
-<translation id="1109663842695712985">Einige deiner Chrome-Daten wurden noch nicht in deinem Google-Konto gespeichert. Warte einige Minuten, bevor du dich abmeldest. Wenn du dich jetzt abmeldest, werden die nicht gespeicherten Daten gelöscht.</translation>
+<translation id="6701273731449413440">Einige deiner Saulium-Daten wurden noch nicht in deinem Google-Konto gespeichert. Warte einige Minuten, bevor du dich abmeldest. Wenn du dich jetzt abmeldest, werden die nicht gespeicherten Daten gelöscht.</translation>
 <translation id="1111673857033749125">Hier werden die Lesezeichen angezeigt, die auf deinen anderen Geräten gespeichert sind.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, Tab im Bild-im-Bild-Modus</translation>
 <translation id="1126696498560056882">Konten auf diesem Gerät verwalten</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Übersetzen dieser Websites nicht anbieten</translation>
 <translation id="1143193470214071120">Ein Fenster schließen oder Fenster verwalten</translation>
 <translation id="1143486892058798649">Link speichern unter…</translation>
-<translation id="1149644372535087155">Passwörter in Chrome speichern</translation>
+<translation id="936720583185190515">Passwörter in Saulium speichern</translation>
 <translation id="1149725087019908252"><ph name="FILE_NAME" /> wird gescannt</translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> wird in Chrome geöffnet. Wenn du fortfährst, stimmst du den <ph name="BEGIN_LINK1" />Google-Nutzungsbedingungen<ph name="END_LINK1" /> und den <ph name="BEGIN_LINK2" />Zusatzbedingungen für Google Chrome und Chrome OS<ph name="END_LINK2" /> zu.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> wird in Saulium geöffnet. Wenn du fortfährst, stimmst du den <ph name="BEGIN_LINK1" />Google-Nutzungsbedingungen<ph name="END_LINK1" /> und den <ph name="BEGIN_LINK2" />Zusatzbedingungen für Saulium und Saulium OS<ph name="END_LINK2" /> zu.</translation>
 <translation id="1154555449933432029">Im Google Passwortmanager sind keine Passwörter gespeichert.</translation>
 <translation id="115483310321669804">Passwort <ph name="PASSWORD" /> verwenden</translation>
-<translation id="1158134713295836892">Gemini in Chrome</translation>
+<translation id="3521477654515924782">Gemini in Saulium</translation>
 <translation id="1161065531352634524">Tabs und Verlauf synchronisieren</translation>
 <translation id="1165109137568919258">Nimm ein Foto auf oder füge ein Bild aus deiner Fotogalerie hinzu, um zu suchen</translation>
 <translation id="1173894706177603556">Umbenennen</translation>
-<translation id="1174479719160874822">Chrome fordert bei schmalem Display die mobile Website an</translation>
-<translation id="1174759280027683968">Chrome aufrufen</translation>
-<translation id="1175241315203286684">Dein Administrator kann Änderungen an deinem Profil und Browser per Fernzugriff vornehmen, Informationen über den Browser durch Berichte analysieren und andere notwendige Aufgaben ausführen. Aktivitäten auf diesem Gerät können auch außerhalb von Chrome verwaltet werden.</translation>
+<translation id="917248996050131670">Saulium fordert bei schmalem Display die mobile Website an</translation>
+<translation id="40232736700656918">Saulium aufrufen</translation>
+<translation id="9184218862345754074">Dein Administrator kann Änderungen an deinem Profil und Browser per Fernzugriff vornehmen, Informationen über den Browser durch Berichte analysieren und andere notwendige Aufgaben ausführen. Aktivitäten auf diesem Gerät können auch außerhalb von Saulium verwaltet werden.</translation>
 <translation id="1177863135347784049">Benutzerdefiniert</translation>
 <translation id="1181037720776840403">Entfernen</translation>
 <translation id="1183189057400844278">Bestätige deine Identität, damit du jederzeit die Passwörter in deinem Google-Konto verwenden kannst</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Tabs gruppieren</translation>
 <translation id="1318262688555255786">Link zur Webseite „<ph name="PAGE_TITLE" />“ teilen. Quelle: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Der Navigationsverlauf ist geöffnet</translation>
-<translation id="1331212799747679585">Chrome kann nicht aktualisiert werden. Weitere Optionen</translation>
-<translation id="1332501820983677155">Tastenkombinationen für Google Chrome-Funktionen</translation>
+<translation id="6306517178789550515">Saulium kann nicht aktualisiert werden. Weitere Optionen</translation>
+<translation id="3568855777792054177">Tastenkombinationen für Saulium-Funktionen</translation>
 <translation id="1333491156693005331">Vor Kurzem geprüft</translation>
 <translation id="1340839264183302272">Gruppe verlassen</translation>
 <translation id="1342886103232377846">Rufe den Google Passwortmanager auf, um nach kompromittierten Passwörtern zu suchen</translation>
-<translation id="1343830902827845050">In Chrome anmelden</translation>
+<translation id="529208785204159023">In Saulium anmelden</translation>
 <translation id="1344653310988386453">Link zum markierten Text hinzufügen</translation>
 <translation id="1355088659320425659">Verlauf und Tabs</translation>
 <translation id="1363028406613469049">Verfolgen</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Zum Schutz deiner Daten wurden einigen Websites Berechtigungen entzogen</translation>
 <translation id="1383876407941801731">Suchen</translation>
 <translation id="1384568202352682721">Speichern als…</translation>
-<translation id="1390418506739274310">Möglicherweise siehst du den Verlauf von anderen Apps, die Links in Chrome öffnen. Unter <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Google-Konto gespeichert.</translation>
+<translation id="8338601823661569879">Möglicherweise siehst du den Verlauf von anderen Apps, die Links in Saulium öffnen. Unter <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Google-Konto gespeichert.</translation>
 <translation id="139752016751285248">Preisinformationen am unteren Rand vollständig geöffnet</translation>
 <translation id="1397811292916898096">Mit <ph name="PRODUCT_NAME" /> suchen</translation>
-<translation id="1398057416966591719">Du kannst in deinem Google-Konto <ph name="BEGIN_LINK1" />festlegen, welche Chrome-Daten gespeichert werden<ph name="END_LINK1" />.
+<translation id="3900865506475238880">Du kannst in deinem Google-Konto <ph name="BEGIN_LINK1" />festlegen, welche Saulium-Daten gespeichert werden<ph name="END_LINK1" />.
 
-Weitere Einstellungen, bei denen Daten zur Verbesserung von Chrome verwendet werden, findest du in den <ph name="BEGIN_LINK2" />Google-Diensten<ph name="END_LINK2" />.</translation>
+Weitere Einstellungen, bei denen Daten zur Verbesserung von Saulium verwendet werden, findest du in den <ph name="BEGIN_LINK2" />Google-Diensten<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Dunkles Design</translation>
 <translation id="1407135791313364759">Alle öffnen</translation>
 <translation id="1409879593029778104"><ph name="FILE_NAME" /> konnte nicht heruntergeladen werden, da die Datei bereits vorhanden ist.</translation>
@@ -128,11 +128,11 @@ Weitere Einstellungen, bei denen Daten zur Verbesserung von Chrome verwendet wer
 <translation id="1455845192930279203">Möchtest du <ph name="FILE_NAME" /> (<ph name="FILE_SIZE" />) trotzdem von <ph name="DOWNLOAD_DOMAIN" /> herunterladen?</translation>
 <translation id="1460751212339734034">Weniger tippen und Zeit sparen</translation>
 <translation id="146522654774760805">Passwörter und Autofill</translation>
-<translation id="1466383950273130737">Sprache für Chrome auswählen</translation>
+<translation id="3834921421977260690">Sprache für Saulium auswählen</translation>
 <translation id="1473344277210704336">Gemini und deine wichtigsten Funktionen in der neuen unteren Symbolleiste</translation>
 <translation id="1477626028522505441"><ph name="FILE_NAME" /> konnte aufgrund von Serverproblemen nicht heruntergeladen werden.</translation>
 <translation id="147982357559798527">Geändert</translation>
-<translation id="1480287803138246127">Möglicherweise wird ein Teil deines Verlaufs hier nicht angezeigt. Wenn du dir den gesamten Chrome-Verlauf ansehen möchtest, öffne den vollständigen Chrome-Verlauf.</translation>
+<translation id="5620855190243665221">Möglicherweise wird ein Teil deines Verlaufs hier nicht angezeigt. Wenn du dir den gesamten Saulium-Verlauf ansehen möchtest, öffne den vollständigen Saulium-Verlauf.</translation>
 <translation id="1483493594462132177">Senden</translation>
 <translation id="1485343711570311792">In <ph name="NATIVE_APP_NAME" /> öffnen • von <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Zurück zum Tab</translation>
@@ -144,17 +144,17 @@ Weitere Einstellungen, bei denen Daten zur Verbesserung von Chrome verwendet wer
 <translation id="1515901671075971249">Tastenkombinationen für die Tab-Navigation</translation>
 <translation id="1516966594427080024">Neues Fenster im Inkognitomodus öffnen</translation>
 <translation id="152204906462707884">Browserverlauf schnell löschen und mehr Kontrolle über deine Privatsphäre erhalten</translation>
-<translation id="153446405401665083">Neue Chrome-Version verfügbar</translation>
+<translation id="3264930940333532086">Neue Saulium-Version verfügbar</translation>
 <translation id="1537160738459068682">Entwicklertools-Elemente öffnen</translation>
 <translation id="1540012742443808215">Adressleiste derzeit oben</translation>
 <translation id="1543035591122163372">Melde dich an, um auf Passwörter und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
-<translation id="1544084554881119930">Zahlungsmethoden und Adressen werden nicht verschlüsselt. Der Chrome-Browserverlauf wird nicht synchronisiert.
-Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten lesen. Die Passphrase wird nicht an Google gesendet oder von Google gespeichert. Falls du deine Passphrase vergessen hast oder diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die Chrome-Daten in deinem Konto<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Zahlungsmethoden und Adressen werden nicht verschlüsselt. Der Saulium-Browserverlauf wird nicht synchronisiert.
+Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten lesen. Die Passphrase wird nicht an Google gesendet oder von Google gespeichert. Falls du deine Passphrase vergessen hast oder diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die Saulium-Daten in deinem Konto<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Wenn du dein Google-Konto verwalten möchtest, tippe auf den Button „Konto verwalten“</translation>
 <translation id="1549000191223877751">In anderes Fenster schieben</translation>
-<translation id="1553358976309200471">Chrome aktualisieren</translation>
+<translation id="8367308539558782651">Saulium aktualisieren</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> nach „<ph name="SEARCH_TERMS" />“</translation>
-<translation id="1554532453982918912">Hilf dabei, Chrome für andere Nutzer wie dich zu verbessern</translation>
+<translation id="6136814146464881238">Hilf dabei, Saulium für andere Nutzer wie dich zu verbessern</translation>
 <translation id="1557806604681757705">deinem Computer</translation>
 <translation id="1568636008098739136">Diese Seite anhören. Zum Ändern Button gedrückt halten.</translation>
 <translation id="1571041387761170095">Keine schwachen oder wiederverwendeten Passwörter</translation>
@@ -167,7 +167,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, Tab für die Freigabe</translation>
 <translation id="1601378265092360672">Zu den Browserdaten gehören dein Browserverlauf, Cookies und andere Websitedaten, im Cache gespeicherte Bilder und Dateien sowie geöffnete Tabs</translation>
 <translation id="160275202205869636">Bei aktivierten Optionen kannst du die entsprechenden Daten in deinem Google-Konto nutzen und speichern. Bei Deaktivierung werden sie nur auf diesem Gerät gespeichert.</translation>
-<translation id="160403827062749147">Willkommen bei Google Chrome, dem sichersten Browser der Welt</translation>
+<translation id="4304143205065004662">Willkommen bei Saulium, dem sichersten Browser der Welt</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{1 ausgewähltes Element entfernen}other{# ausgewählte Elemente entfernen}}</translation>
 <translation id="1639239467298939599">Wird geladen</translation>
 <translation id="1641113438599504367">Safe Browsing</translation>
@@ -184,16 +184,16 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="1702907158640575240">Verwalteter Browser</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, angepinnter Inkognitotab</translation>
 <translation id="1718835860248848330">Letzte Stunde</translation>
-<translation id="1726477445370128854">Du kannst schneller surfen und suchen, wenn Chrome Seiten vorab lädt, die du wahrscheinlich aufrufen wirst</translation>
+<translation id="1324979408765226679">Du kannst schneller surfen und suchen, wenn Saulium Seiten vorab lädt, die du wahrscheinlich aufrufen wirst</translation>
 <translation id="1728803206919861584">Passkey außerhalb des Inkognitomodus speichern?</translation>
 <translation id="1732514748744806741">Wenn deine Passwörter gehackt werden, informieren wir dich darüber</translation>
-<translation id="1737694586321018892">Höchste Sicherheit in Chrome</translation>
+<translation id="6110345643148240019">Höchste Sicherheit in Saulium</translation>
 <translation id="1749561566933687563">Lesezeichen synchronisieren</translation>
 <translation id="1750238553597293878">Passwörter in deinem Google-Konto weiterhin verwenden</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Fenster „<ph name="TITLE_OF_WINDOW" />“ wiederherstellen.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Seiten, 1 Seite in der Liste}other{Seiten, # Seiten in der Liste}}</translation>
-<translation id="1771929606532798550">Informationen zu deiner Nutzung von Chrome werden an Google gesendet, können aber nicht mit dir in Verbindung gebracht werden\n\nFalls Chrome abstürzt, können die Details zum Absturz personenbezogene Daten enthalten\n\nWenn du deinen Verlauf mit deinem Google-Konto synchronisierst, können die Messwerte auch Informationen zu den von dir besuchten URLs enthalten</translation>
+<translation id="2539559354489985902">Informationen zu deiner Nutzung von Saulium werden an Google gesendet, können aber nicht mit dir in Verbindung gebracht werden\n\nFalls Saulium abstürzt, können die Details zum Absturz personenbezogene Daten enthalten\n\nWenn du deinen Verlauf mit deinem Google-Konto synchronisierst, können die Messwerte auch Informationen zu den von dir besuchten URLs enthalten</translation>
 <translation id="1778457539567749232">Als ungelesen markieren</translation>
 <translation id="1779766957982586368">Fenster schließen</translation>
 <translation id="1780023393214832643">Unter <ph name="USERNAME" /> gespeicherte Passwörter</translation>
@@ -201,7 +201,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="1791662854739702043">Installiert</translation>
 <translation id="1792959175193046959">Du kannst den Standard-Downloadpfad jederzeit ändern</translation>
 <translation id="1796666869097395659">Tab minimieren, um später wieder dorthin zurückzukehren</translation>
-<translation id="1799920918471566157">Chrome-Tipps</translation>
+<translation id="8218175829896021979">Saulium-Tipps</translation>
 <translation id="1803799720926799756">Dateigröße</translation>
 <translation id="1807246157184219062">Hell</translation>
 <translation id="1807709131360304325">Neues Fenster öffnen</translation>
@@ -213,12 +213,12 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="1824902652744048041">Tippe auf „Browserdaten löschen“</translation>
 <translation id="1829244130665387512">Auf Seite suchen</translation>
 <translation id="1832459821645506983">Ok</translation>
-<translation id="1845958458910716240">Erlaube Chrome zum Schutz deiner Daten, Berechtigungen von Websites zu entfernen, die du in letzter Zeit nicht besucht hast</translation>
+<translation id="1923826226069171030">Erlaube Saulium zum Schutz deiner Daten, Berechtigungen von Websites zu entfernen, die du in letzter Zeit nicht besucht hast</translation>
 <translation id="1851551847729706116"><ph name="TAB_NAME" /> wird mit diesem Tab geteilt</translation>
 <translation id="1855268219431673036">Seite <ph name="CURRENT_PAGE" /> von <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Sicherere Passwörter, schnellere Anmeldung</translation>
-<translation id="1871098866036088250">In Chrome-Browser öffnen</translation>
-<translation id="1877026089748256423">Chrome ist veraltet.</translation>
+<translation id="7796102400629703370">In Saulium-Browser öffnen</translation>
+<translation id="3823646747582353721">Saulium ist veraltet.</translation>
 <translation id="1877073879466606884">Das Profil, in dem du angemeldet bist, ist ein verwaltetes Profil. Dein Administrator kann deine Profileinstellungen per Fernzugriff ändern, Informationen über den Browser durch Berichte analysieren und andere notwendige Aufgaben ausführen.</translation>
 <translation id="1879904908408734349">Ansicht zum Anmelden am unteren Rand ist geschlossen</translation>
 <translation id="1883903952484604915">Meine Dateien</translation>
@@ -231,7 +231,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="1912367671208932516">Menü „Erweiterungen“ öffnen</translation>
 <translation id="191726024256261717">Berechtigungen prüfen</translation>
 <translation id="1917766536967060661">Du verlierst dann sofort den Zugriff auf die Tabgruppe „<ph name="GROUP_NAME" />“ und <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) kann nicht mehr über Google-Dienste mit dir interagieren.</translation>
-<translation id="1919130412786645364">Anmeldung in Chrome zulassen</translation>
+<translation id="3392524557677446766">Anmeldung in Saulium zulassen</translation>
 <translation id="1922362554271624559">Vorgeschlagene Sprachen</translation>
 <translation id="1924255092154549435">Tab ist maximiert</translation>
 <translation id="1925021887439448749">Benutzerdefinierte Webadresse eingeben</translation>
@@ -241,10 +241,10 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="1943398124995840148">Deine geöffneten Tabs haben jetzt ein neues Design in XR</translation>
 <translation id="1944535645109964458">Keine Passkeys verfügbar</translation>
 <translation id="1957557050935255529">PDF wird geladen…</translation>
-<translation id="1960290143419248813">Chrome-Updates werden für diese Version von Android nicht mehr unterstützt</translation>
+<translation id="534552750951051838">Saulium-Updates werden für diese Version von Android nicht mehr unterstützt</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, mehrfach ausgewählter Tab mit Audio</translation>
 <translation id="1963976881984600709">Standardschutz</translation>
-<translation id="1969037871259811890">Durch das Löschen deiner Browserdaten wirst du nicht von deinem Google-Konto abgemeldet. <ph name="BEGIN_LINK1" />Melde dich dazu von Chrome ab.<ph name="END_LINK1" /></translation>
+<translation id="8941625273735315733">Durch das Löschen deiner Browserdaten wirst du nicht von deinem Google-Konto abgemeldet. <ph name="BEGIN_LINK1" />Melde dich dazu von Saulium ab.<ph name="END_LINK1" /></translation>
 <translation id="197288927597451399">Behalten</translation>
 <translation id="1973912524893600642">Daten behalten</translation>
 <translation id="1974060860693918893">Erweitert</translation>
@@ -259,11 +259,11 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="200114059308480249">Umgebenden Text in Google-Suchanfragen einschließen?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, angepinnter, stummgeschalteter Inkognitotab</translation>
 <translation id="2021896219286479412">Vollbild-Steuerelemente</translation>
-<translation id="2022369817198611683">Mit der Chrome-Symbolleiste kannst du Gemini optimal nutzen (zum Anpassen gedrückt halten).</translation>
+<translation id="1404012651854088266">Mit der Saulium-Symbolleiste kannst du Gemini optimal nutzen (zum Anpassen gedrückt halten).</translation>
 <translation id="2024195579772565064">Suchmaschine löschen</translation>
 <translation id="2029669011553795746">Opt-in für Benachrichtigungen mit Tipps halb geöffnet</translation>
 <translation id="2038563949887743358">"Desktopversion ansehen" aktivieren</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> hat auch Daten in Chrome</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> hat auch Daten in Saulium</translation>
 <translation id="2047378580182589770">Gedrückt halten, um den Inkognitomodus zu verlassen</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Es wird nach Möglichkeit HTTPS verwendet und du erhältst eine Warnung, bevor Websites geladen werden, die das Protokoll nicht unterstützen. Du kannst diese Einstellung nicht ändern, da das erweiterte Sicherheitsprogramm aktiviert ist.</translation>
@@ -286,11 +286,11 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2138283760993967204">Symbol „Verwalten“</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, ausgewählter Tab zum Aufzeichnen</translation>
 <translation id="2141396931810938595">Auf Grundlage deiner Nutzung</translation>
-<translation id="2145315049852051678">Chrome prüft regelmäßig, ob dein Browser möglichst sichere Einstellungen hat. Solltest du etwas überprüfen müssen, informieren wir dich.</translation>
+<translation id="3004172059860029595">Saulium prüft regelmäßig, ob dein Browser möglichst sichere Einstellungen hat. Solltest du etwas überprüfen müssen, informieren wir dich.</translation>
 <translation id="2149968176347646218">Verbindung ist nicht sicher</translation>
 <translation id="2149973817440762519">Lesezeichen bearbeiten</translation>
 <translation id="2158475082070321257">Link zum markierten Text kopieren</translation>
-<translation id="2163089732491971196">Gib deine Passphrase ein, um Chrome-Daten in deinem Google-Konto verwenden und speichern zu können</translation>
+<translation id="8950787998820185833">Gib deine Passphrase ein, um Saulium-Daten in deinem Google-Konto verwenden und speichern zu können</translation>
 <translation id="2164015935042801524">Hier mit der rechten Maustaste klicken, um Tabs vertikal anzuzeigen</translation>
 <translation id="2166228530126694506">Version <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Bildbeschreibungen sind deaktiviert</translation>
@@ -304,12 +304,12 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2190355936436201913">(leer)</translation>
 <translation id="219283042927675668">Tabs in Gruppe</translation>
 <translation id="2194856509914051091">Wichtige Punkte</translation>
-<translation id="2195339740518523951">Höchste Sicherheit in Chrome erhalten</translation>
+<translation id="1897235140598212200">Höchste Sicherheit in Saulium erhalten</translation>
 <translation id="2196695604589508993">Verlauf öffnen</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, angepinnter Tab für die Freigabe</translation>
 <translation id="22091350895006575">Nutzername hinzufügen</translation>
 <translation id="2211043920024403606">Profilinformationen</translation>
-<translation id="221494669172414749">Wenn du Chrome ohne Profilsperre öffnest, werden deine gespeicherten Passwörter und Zahlungsmethoden aus dem Auto entfernt. Durch das Verwenden einer Profilsperre werden diese Daten geschützt.</translation>
+<translation id="1434275112160210775">Wenn du Saulium ohne Profilsperre öffnest, werden deine gespeicherten Passwörter und Zahlungsmethoden aus dem Auto entfernt. Durch das Verwenden einer Profilsperre werden diese Daten geschützt.</translation>
 <translation id="2220529011494928058">Problem melden</translation>
 <translation id="2226826835915474236">Inaktive Kürzel</translation>
 <translation id="2227179592712503583">Vorschlag entfernen</translation>
@@ -344,10 +344,10 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2330243730505117832">„Gerät auswählen“ ist geschlossen.</translation>
 <translation id="2332515770639153015">Erweitertes Safe Browsing ist aktiviert</translation>
 <translation id="233375395665273385">Löschen und abmelden</translation>
-<translation id="2334275697832662087">Mit den KI-Sicherheitsfunktionen von Chrome bist du effektiv vor Bedrohungen sowie beim Surfen im Web geschützt</translation>
+<translation id="5542586461621125664">Mit den KI-Sicherheitsfunktionen von Saulium bist du effektiv vor Bedrohungen sowie beim Surfen im Web geschützt</translation>
 <translation id="2335758110242123814">Gruppe öffnen</translation>
 <translation id="2341410551640223969"><ph name="WEBAPK_NAME" /> konnte nicht installiert werden.</translation>
-<translation id="2349710944427398404">Gesamtdaten, die von Chrome verwendet werden, wie Konten, Lesezeichen und gespeicherte Einstellungen</translation>
+<translation id="536705026755000902">Gesamtdaten, die von Saulium verwendet werden, wie Konten, Lesezeichen und gespeicherte Einstellungen</translation>
 <translation id="2354001756790975382">Weitere Lesezeichen</translation>
 <translation id="235789365079050412">Datenschutzerklärung von Google</translation>
 <translation id="2359808026110333948">Weiter</translation>
@@ -370,7 +370,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2415037988255164008">Fenster wiederherstellen?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Videos, 1 Video in der Liste}other{Videos, # Videos in der Liste}}</translation>
 <translation id="2433507940547922241">Darstellung</translation>
-<translation id="2449931042095204989">Wenn eine Google-Website oder ‑App anfordert, Links auf einer ihrer Seiten privat vorab zu laden, verschlüsselt Chrome die Seiten und lädt sie ohne Cookies über Google-Server vorab. Dadurch wird deine Identität vor der vorab geladenen Website oder App verborgen.</translation>
+<translation id="9088890809327633838">Wenn eine Google-Website oder ‑App anfordert, Links auf einer ihrer Seiten privat vorab zu laden, verschlüsselt Saulium die Seiten und lädt sie ohne Cookies über Google-Server vorab. Dadurch wird deine Identität vor der vorab geladenen Website oder App verborgen.</translation>
 <translation id="2450019289047528273">Zahlungsmethoden und andere Informationen aus Google Wallet</translation>
 <translation id="2450083983707403292">Möchtest du den Download von <ph name="FILE_NAME" /> noch einmal starten?</translation>
 <translation id="2451607499823206582">Tracking</translation>
@@ -379,19 +379,19 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, mehrfach ausgewählter, stummgeschalteter Tab</translation>
 <translation id="2468444275314013497">Dein Browser sieht sicher aus</translation>
 <translation id="2471632347767899461">Du kannst auch in der Hilfe suchen</translation>
-<translation id="2472163211318554013">Wenn du Chrome optimal nutzen möchtest, melde dich an</translation>
+<translation id="4316384094331904010">Wenn du Saulium optimal nutzen möchtest, melde dich an</translation>
 <translation id="247737702124049222">Bildbeschreibungen sind aktiviert</translation>
 <translation id="2479148705183875116">Zu den Einstellungen</translation>
 <translation id="2482878487686419369">Benachrichtigungen</translation>
 <translation id="2496180316473517155">Browserverlauf</translation>
-<translation id="250020030759455918">Du kannst deinen Anmeldestatus für <ph name="SITE_NAME" />, Browserdaten und Websitedaten in Chrome einsehen</translation>
+<translation id="9035329485042201547">Du kannst deinen Anmeldestatus für <ph name="SITE_NAME" />, Browserdaten und Websitedaten in Saulium einsehen</translation>
 <translation id="2501278716633472235">Zurück</translation>
 <translation id="2510106555128151389">„<ph name="WEBAPK_NAME" />“ wird installiert…</translation>
 <translation id="2512234228327349533">Kaufoptionen suchen</translation>
 <translation id="2513403576141822879">Weitere Einstellungen in Verbindung mit Datenschutz, Sicherheit und der Erhebung von Daten findest du unter <ph name="BEGIN_LINK" />Synchronisierung und Google-Dienste<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">Tabellenblatt in Originalgröße</translation>
 <translation id="2523184218357549926">URLs der von dir besuchten Seiten werden an Google gesendet</translation>
-<translation id="2523492931736391680">Deine Arbeit ist in Chrome geschützt</translation>
+<translation id="1954351283295960783">Deine Arbeit ist in Saulium geschützt</translation>
 <translation id="2524132927880411790">Zur Sprachsuche in der Google App</translation>
 <translation id="2527209463677295330">Wenn du mehr Text einer Seite einschließt, kannst du bessere Ergebnisse erhalten</translation>
 <translation id="2527779675047087889">Inhalte der Zwischenablage ausblenden</translation>
@@ -411,9 +411,9 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="257088987046510401">Designs</translation>
 <translation id="2571711316400087311">Anbieten, Seiten in anderen Sprachen an Google Übersetzer zu senden</translation>
 <translation id="2571834852878229351">Eigenes erstellen</translation>
-<translation id="2574249610672786438">Melde dich auf allen deinen Geräten an, um deine Tabs überall dort aufzurufen, wo du Chrome verwendest</translation>
+<translation id="8548744870982686650">Melde dich auf allen deinen Geräten an, um deine Tabs überall dort aufzurufen, wo du Saulium verwendest</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) verliert dann sofort den Zugriff auf die Tabgruppe „<ph name="GROUP_NAME" />“ und kann nicht mehr über Google-Dienste mit dir interagieren.</translation>
-<translation id="2581165646603367611">Alle Cookies, der Cache und andere Daten von Websites, die Chrome nicht für wichtig hält, werden gelöscht.</translation>
+<translation id="3867380593265735237">Alle Cookies, der Cache und andere Daten von Websites, die Saulium nicht für wichtig hält, werden gelöscht.</translation>
 <translation id="2587052924345400782">Neuere Version verfügbar</translation>
 <translation id="2593272815202181319">Monospace</translation>
 <translation id="2604138917550693049">Bild an Google Lens senden</translation>
@@ -453,8 +453,8 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2779651927720337254">fehlgeschlagen</translation>
 <translation id="2781151931089541271">1 Sekunde übrig</translation>
 <translation id="2789486458103222910">Ok</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome hat ein mehrfach verwendetes Passwort gefunden, dessen Sicherheit du verbessern kannst}other{Chrome hat # mehrfach verwendete Passwörter gefunden, deren Sicherheit du verbessern kannst}}</translation>
-<translation id="2794551654724114396">Aktiviere Benachrichtigungen für Tipps zur optimalen Nutzung von Chrome</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium hat ein mehrfach verwendetes Passwort gefunden, dessen Sicherheit du verbessern kannst}other{Saulium hat # mehrfach verwendete Passwörter gefunden, deren Sicherheit du verbessern kannst}}</translation>
+<translation id="5750172115350771481">Aktiviere Benachrichtigungen für Tipps zur optimalen Nutzung von Saulium</translation>
 <translation id="2798977804328097977">Nahtlos auf jedem Gerät fortfahren</translation>
 <translation id="2805210243313393104">Lesezeichen und andere Daten auf allen deinen Geräten abrufen</translation>
 <translation id="2820047235535485532">Du kannst auswählen, welche Daten in deinem Google-Konto (<ph name="ACCOUNT_EMAIL" />) gespeichert werden sollen.\nDu kannst diese Elemente auch in deinen Lesezeichen, in deiner Leseliste oder im Passwortmanager ansehen und verwalten.</translation>
@@ -475,11 +475,11 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2871733351037274014">Seiten vorab laden</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> möchte, dass du diese Website genehmigst:</translation>
 <translation id="2876556152483133018">Websitesuche</translation>
-<translation id="2876628302275096482"><ph name="BEGIN_LINK" />Weitere Informationen zum Datenschutz bei Chrome<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891"><ph name="BEGIN_LINK" />Weitere Informationen zum Datenschutz bei Saulium<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Gemini Fragen zu allem auf der Seite stellen</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, mehrfach ausgewählter Inkognitotab für die Freigabe</translation>
 <translation id="2885355868600171871">Zur Adressleiste wechseln</translation>
-<translation id="2888126860611144412">Über Google Chrome</translation>
+<translation id="4514658115898214366">Über Saulium</translation>
 <translation id="2891154217021530873">Laden der Seite anhalten</translation>
 <translation id="2893168226686371498">Standardbrowser</translation>
 <translation id="2894821468041866720">Dein Browser oder Gerät wird nicht merklich verlangsamt.</translation>
@@ -497,7 +497,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2932150158123903946">Google <ph name="APP_NAME" />-Speicher</translation>
 <translation id="2932222164150889403">Deine Tastaturbelegung ändert sich nicht</translation>
 <translation id="2936830831577265247">Gesperrter Inkognitomodus</translation>
-<translation id="2936980480904111527">Chrome-Benachrichtigungen machen dir das Leben leichter</translation>
+<translation id="8850755240212194165">Saulium-Benachrichtigungen machen dir das Leben leichter</translation>
 <translation id="2939908794993783865">Zusätzliche inaktive Websites</translation>
 <translation id="2940075786175545812">Option, eine Website zu genehmigen oder nicht zu genehmigen</translation>
 <translation id="2942036813789421260">Vorschau-Tab ist geschlossen</translation>
@@ -514,7 +514,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="2984978667043170458">Umgebenden Text in Google-Suchanfragen einschließen</translation>
 <translation id="2988638966064514052">Passwörter sicherer machen</translation>
 <translation id="2989523299700148168">Kürzlich besucht</translation>
-<translation id="2991167882679440829">Deine Passwörter und anderen in deinem Google-Konto gespeicherten Chrome-Daten werden von diesem Gerät entfernt. Wenn du sie in Zukunft in Chrome verwenden möchtest, melde dich einfach wieder an.</translation>
+<translation id="1109885757124788320">Deine Passwörter und anderen in deinem Google-Konto gespeicherten Saulium-Daten werden von diesem Gerät entfernt. Wenn du sie in Zukunft in Saulium verwenden möchtest, melde dich einfach wieder an.</translation>
 <translation id="2992473221983447149">Bildbeschreibungen</translation>
 <translation id="2996291259634659425">Passphrase erstellen</translation>
 <translation id="2996682533106928201">Zum Schließen tippen</translation>
@@ -529,16 +529,16 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, ausgewählter Tab für die Freigabe</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Hilfe aufrufen<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Preis wird beobachtet</translation>
-<translation id="3037517125981011456">Aufforderungen für die Anmeldung in Chrome werden angezeigt</translation>
+<translation id="8467267280129702209">Aufforderungen für die Anmeldung in Saulium werden angezeigt</translation>
 <translation id="3044436568790455247">„Gerät auswählen“ ist vollständig geöffnet.</translation>
 <translation id="3057938290530993634">Halte deine am häufigsten besuchten Websites gedrückt, um sie anzupinnen und so beim nächsten Mal leichter darauf zugreifen zu können</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> Lesezeichen}other{<ph name="BOOKMARKS_COUNT_MANY" /> Lesezeichen}}</translation>
-<translation id="3062802207422175757">Artikel zu deinen Interessen in Chrome</translation>
+<translation id="7273443357539971501">Artikel zu deinen Interessen in Saulium</translation>
 <translation id="3066107845790462226">Videoframe herunterladen</translation>
 <translation id="3066573403916685335">Nach unten</translation>
 <translation id="3067505415088964188">Der Preis ist niedrig</translation>
 <translation id="3070005020161560471">Automatisch übersetzen</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> wird in Chrome geöffnet. Wenn du fortfährst, stimmst du den <ph name="BEGIN_LINK1" />Google-Nutzungsbedingungen<ph name="END_LINK1" /> und den <ph name="BEGIN_LINK2" />Zusatzbedingungen für Google Chrome und Chrome OS<ph name="END_LINK2" /> zu. Außerdem gilt die <ph name="BEGIN_LINK3" />Datenschutzerklärung<ph name="END_LINK3" />.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> wird in Saulium geöffnet. Wenn du fortfährst, stimmst du den <ph name="BEGIN_LINK1" />Google-Nutzungsbedingungen<ph name="END_LINK1" /> und den <ph name="BEGIN_LINK2" />Zusatzbedingungen für Saulium und Saulium OS<ph name="END_LINK2" /> zu. Außerdem gilt die <ph name="BEGIN_LINK3" />Datenschutzerklärung<ph name="END_LINK3" />.</translation>
 <translation id="3075397426753215787">Wähle ein Gerät aus.</translation>
 <translation id="3080375898390966733">Tab mit Google Lens durchsuchen</translation>
 <translation id="3080525922482950719">Du kannst Seiten speichern, um sie später oder offline zu lesen</translation>
@@ -553,7 +553,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3132267803114336523">Wenn du alle Inkognitofenster schließen möchtest, tippe auf die Inkognito-Anzeige</translation>
 <translation id="3134385238404760368">Keine kürzlich verwendeten Tabs</translation>
 <translation id="3135655388926735587">Tippe auf „Zuletzt geöffnete Tabs“</translation>
-<translation id="314939179385989105">Chrome-Startseite</translation>
+<translation id="6062199966429406995">Saulium-Startseite</translation>
 <translation id="3158667104057012316">Nach manueller Reihenfolge sortieren</translation>
 <translation id="3159335509547415276">Informationen zu blockierten Konten</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" /> (wird in einem neuen Tab geöffnet)</translation>
@@ -575,7 +575,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3237087289225714896">Standard-Vorabladen:</translation>
 <translation id="3243650379537999343">Zeichnen</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Wenn du Chrome-Nutzungsberichte teilst, enthalten diese Berichte die von dir aufgerufenen URLs</translation>
+<translation id="314783311130061389">Wenn du Saulium-Nutzungsberichte teilst, enthalten diese Berichte die von dir aufgerufenen URLs</translation>
 <translation id="3250563604907490871">Bildbeschreibungen werden fortgesetzt, wenn du mit dem WLAN verbunden bist</translation>
 <translation id="3254409185687681395">Lesezeichen für diese Seite erstellen</translation>
 <translation id="3265093782546847662">Alle Seiten von <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3384347053049321195">Bild teilen</translation>
 <translation id="3385749568468586663">Gemini ist im Inkognitomodus nicht verfügbar</translation>
 <translation id="3387650086002190359"><ph name="FILE_NAME" /> konnte aufgrund von Dateisystemfehlern nicht heruntergeladen werden.</translation>
-<translation id="3391311825344469964">Du kannst deine Fenster im Fenstermanager von Chrome verwalten</translation>
+<translation id="2487274515519639156">Du kannst deine Fenster im Fenstermanager von Saulium verwalten</translation>
 <translation id="3410151451624226773">Im Google Passwortmanager verwalten</translation>
 <translation id="3417835166382867856">Tabs suchen</translation>
 <translation id="3430670036890315772">Wenn du die Profilsperre deaktivierst, werden deine gespeicherten Informationen entfernt</translation>
@@ -616,18 +616,18 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3439276997620616816">Hier werden deine kürzlich geschlossenen Tabs angezeigt</translation>
 <translation id="3443221991560634068">Aktuelle Seite neu laden</translation>
 <translation id="3444179773590444986">Feedback zu dunklem Design für Websites teilen?</translation>
-<translation id="3452832259067974318">Um deine Daten zu schützen, füllt Chrome dieses Feld nicht automatisch mit deinem Passwort aus.</translation>
+<translation id="2041574068175645445">Um deine Daten zu schützen, füllt Saulium dieses Feld nicht automatisch mit deinem Passwort aus.</translation>
 <translation id="3474624961160222204">Als <ph name="NAME" /> fortfahren</translation>
 <translation id="3478363558367712427">Du kannst deine Suchmaschine auswählen</translation>
 <translation id="3479552764303398839">Jetzt nicht</translation>
 <translation id="3482805106082349287">Tastatur, Spracheingabe, Inkognitomodus oder Kamera zum Suchen verwenden</translation>
-<translation id="3487903178221457900">Die exportierte Datei ist möglicherweise für andere Nutzer und Apps zugänglich. Nach dem Export werden deine Passwörter aus Chrome gelöscht.</translation>
+<translation id="4062962454725217387">Die exportierte Datei ist möglicherweise für andere Nutzer und Apps zugänglich. Nach dem Export werden deine Passwörter aus Saulium gelöscht.</translation>
 <translation id="3488199663160411179">deinen Namen</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Weitere Informationen<ph name="END_LINK" /> zu vorgeschlagenen Inhalten</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Älteste zuerst</translation>
 <translation id="3507132249039706973">Standardschutz ist aktiviert</translation>
-<translation id="3509330069915219067">Offline. Chrome kann nicht nach Aktualisierungen suchen.</translation>
+<translation id="29776898140742171">Offline. Saulium kann nicht nach Aktualisierungen suchen.</translation>
 <translation id="3513019849832307207">Beitreten und öffnen</translation>
 <translation id="3513704683820682405">Augmented Reality</translation>
 <translation id="3516053221628030540">Zu Google Play</translation>
@@ -662,13 +662,13 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{und 1 weitere Website}other{und # weitere Websites}}</translation>
 <translation id="3625870480639975468">Zoom zurücksetzen</translation>
 <translation id="3631987586758005671">Wird mit "<ph name="DEVICE_NAME" />" geteilt</translation>
-<translation id="3635073343384702370">Chrome kann deine Passwörter prüfen, wenn du sie speicherst</translation>
+<translation id="965704357790893607">Saulium kann deine Passwörter prüfen, wenn du sie speicherst</translation>
 <translation id="3636940436873918441">Bevorzugte Sprachen</translation>
-<translation id="3637744895182738742">Falls du deine Passphrase vergessen hast oder diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die Chrome-Daten in deinem Konto<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Falls du deine Passphrase vergessen hast oder diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die Saulium-Daten in deinem Konto<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> – <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Immersive Wiedergabe beenden</translation>
-<translation id="3662595332590803433">Benutzerdefinierte Tabs immer in Chrome öffnen</translation>
+<translation id="2747597515842648792">Benutzerdefinierte Tabs immer in Saulium öffnen</translation>
 <translation id="3674208116086565128">Zur Startseite der Google App</translation>
 <translation id="368329460027487650">Abgemeldet. Anmeldeoptionen werden geöffnet.</translation>
 <translation id="3684540848053703310">Preisinformationen am unteren Rand geschlossen</translation>
@@ -684,7 +684,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3710501561113687889"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> teilt zum Fortfahren <ph name="FIELDS_STRING" /> mit dieser Website.</translation>
 <translation id="3710560693796335511">Zusammenarbeit</translation>
 <translation id="3714430408451673233">Tab-Ansicht am unteren Rand ist halb geöffnet.</translation>
-<translation id="3718765429352682176">Möglicherweise siehst du den Verlauf von anderen Apps, die Links in Chrome öffnen.</translation>
+<translation id="3573560966752445320">Möglicherweise siehst du den Verlauf von anderen Apps, die Links in Saulium öffnen.</translation>
 <translation id="3721119614952978349">Google und ich</translation>
 <translation id="3727000368239390918">Melde dich an, damit du deine Tabs und andere Daten auf allen deinen Geräten abrufen kannst</translation>
 <translation id="3731865955999508196">Stereoskopisch</translation>
@@ -739,14 +739,14 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3927692899758076493">Serifenlose Schrift</translation>
 <translation id="3931947361983910192">für die letzten 4 Wochen</translation>
 <translation id="393697183122708255">Keine aktivierte Sprachsuche verfügbar</translation>
-<translation id="3941718885865495207">Ansicht am unteren Rand zur Aktivierung von „Chrome findet“</translation>
+<translation id="981417190596659925">Ansicht am unteren Rand zur Aktivierung von „Saulium findet“</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, angepinnter Tab im Bild-im-Bild-Modus</translation>
 <translation id="3950820424414687140">Anmelden</translation>
 <translation id="395377504920307820">Ohne Konto verwenden</translation>
 <translation id="3955353672249727801">Seiten zur Leseliste hinzugefügt</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> wurde deinstalliert</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome lädt deine Seite, sobald diese bereit ist}other{Chrome lädt deine Seiten, sobald diese bereit sind}}</translation>
-<translation id="3969142555815019568">Chrome kann deine Passwörter nicht prüfen</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium lädt deine Seite, sobald diese bereit ist}other{Saulium lädt deine Seiten, sobald diese bereit sind}}</translation>
+<translation id="5566320338211875716">Saulium kann deine Passwörter nicht prüfen</translation>
 <translation id="3969863827134279083">Nach oben</translation>
 <translation id="397105322502079400">Wird berechnet...</translation>
 <translation id="3976396876660209797">Verknüpfung entfernen und neu erstellen</translation>
@@ -756,7 +756,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="3994236846568425219">Dunkles Design verwenden, wenn das dunkle Design des Geräts aktiviert ist</translation>
 <translation id="399788104667917863">An Symbolleiste anpinnen</translation>
 <translation id="4000212216660919741">Offline-Startseite</translation>
-<translation id="4000670338830950598">Du kannst Google Chrome mit einem hervorgehobenen Element anpassen und verwalten</translation>
+<translation id="4729974017648501300">Du kannst Saulium mit einem hervorgehobenen Element anpassen und verwalten</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 kompromittiertes Passwort in deinem Google-Konto}other{# kompromittierte Passwörter in deinem Google-Konto}}</translation>
 <translation id="4024768890073681126">Dein Browser wird von deinen Eltern verwaltet</translation>
 <translation id="4027569221211770437">Ordner „<ph name="FOLDER_TITLE" />“</translation>
@@ -778,7 +778,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="4092709865241032354">Füge deinen Nutzernamen für diese Website hinzu, damit der Google Passwortmanager deine Anmeldedaten speichern kann</translation>
 <translation id="4095146165863963773">App-Daten löschen?</translation>
 <translation id="4095483462103784441">Neue Tabgruppe erstellen</translation>
-<translation id="4098552968111329864">Zum Schutz deiner Arbeit in Chrome kann deine Organisation bestimmte Informationen ansehen oder verwalten, wenn du in Chrome angemeldet bist</translation>
+<translation id="6913500736815063403">Zum Schutz deiner Arbeit in Saulium kann deine Organisation bestimmte Informationen ansehen oder verwalten, wenn du in Saulium angemeldet bist</translation>
 <translation id="4105527135143631701">Update des Google Passwortmanagers geöffnet</translation>
 <translation id="4107207375883769436">Deine Organisation muss möglicherweise Browserdaten in deinem Arbeitsprofil sehen und verwalten – beispielsweise deinen Browserverlauf und deine Passwörter</translation>
 <translation id="4112868928070921050">Einwilligung zur Verknüpfung von Google Workspace mit Suchdiensten</translation>
@@ -791,28 +791,28 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="4137746084635924146">Aktuelle Gerätesprache</translation>
 <translation id="414128724510021958">Desktopwebsites werden standardmäßig angefordert</translation>
 <translation id="4150837143272125910">Ein Update wurde heruntergeladen</translation>
-<translation id="4150903149492129817">Vorabversion des neuen Chrome-Designs – jetzt noch nutzerfreundlicher</translation>
+<translation id="4251497198079730810">Vorabversion des neuen Saulium-Designs – jetzt noch nutzerfreundlicher</translation>
 <translation id="4162867837470729563">Die Liste der Freigabeoptionen ist vollständig geöffnet.</translation>
 <translation id="4164642020717536140">Schnell und sicher im Web surfen</translation>
 <translation id="4165077084524712774">Weitere Tools</translation>
 <translation id="4169156312706405526">Dateien aus Drive anhängen</translation>
 <translation id="4170577491341606575">Daten werden abgerufen\u2026</translation>
 <translation id="4172051516777682613">Immer anzeigen</translation>
-<translation id="4176838562184310003">Chrome wurde nicht ordnungsgemäß heruntergefahren und kann versuchen, deine verlorenen Fenster und Tabs wiederherzustellen. Einige Fenster werden beim Wiederherstellen möglicherweise minimiert.</translation>
+<translation id="7449842454840909643">Saulium wurde nicht ordnungsgemäß heruntergefahren und kann versuchen, deine verlorenen Fenster und Tabs wiederherzustellen. Einige Fenster werden beim Wiederherstellen möglicherweise minimiert.</translation>
 <translation id="4177222230309051052">Alle deine Lesezeichen abrufen</translation>
 <translation id="417865198503699526">Nach einer Einstellung suchen</translation>
 <translation id="4180726336228139707">Nur auf diesem Gerät</translation>
 <translation id="4181841719683918333">Sprachen</translation>
 <translation id="4188221736490993796">Von Z bis A sortieren</translation>
 <translation id="4188638484665452040">Gemini losgelöst</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome hat verhindert, dass diese Website Benachrichtigungen sendet, weil sie Spam oder irreführende Inhalte enthält}other{Chrome hat verhindert, dass diese Websites Benachrichtigungen senden, weil sie Spam oder irreführende Inhalte enthalten}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium hat verhindert, dass diese Website Benachrichtigungen sendet, weil sie Spam oder irreführende Inhalte enthält}other{Saulium hat verhindert, dass diese Websites Benachrichtigungen senden, weil sie Spam oder irreführende Inhalte enthalten}}</translation>
 <translation id="4195643157523330669">In neuem Tab öffnen</translation>
 <translation id="4195814663415092787">Zuletzt angesehene Seiten öffnen</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 Tab auf diesem Gerät}other{# Tabs auf diesem Gerät}}</translation>
 <translation id="4198268995694216131">Zusätzliche Websites</translation>
 <translation id="4198423547019359126">Keine verfügbaren Speicherorte für Downloads</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Von dir auf dieser Website verwendet</translation>
-<translation id="4214315110991671325">Wenn du Cookies erlaubst, kann Chrome diese beim Vorabladen verwenden.</translation>
+<translation id="4907783446290245936">Wenn du Cookies erlaubst, kann Saulium diese beim Vorabladen verwenden.</translation>
 <translation id="421517251707893998">Tippe auf „Diese Verknüpfung anpinnen“</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Diese Seite anhören</translation>
@@ -820,7 +820,7 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="421881184879612737">Du kannst deine Startseite in den <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> anpassen. Wenn keine festgelegt ist, wird standardmäßig die Seite „Neuer Tab“ verwendet.</translation>
 <translation id="4225895483398857530">Verknüpfung in Symbolleiste</translation>
 <translation id="4242533952199664413">Einstellungen öffnen</translation>
-<translation id="424864128008805179">Von Chrome abmelden?</translation>
+<translation id="3890238469148065067">Von Saulium abmelden?</translation>
 <translation id="425582637250725228">Deine Änderungen werden eventuell nicht gespeichert.</translation>
 <translation id="4255841059940367080">KI-basierter Schutz in Echtzeit vor gefährlichen Websites, Downloads und Erweiterungen auf der Grundlage deiner Browserdaten, die an Google gesendet werden</translation>
 <translation id="4256782883801055595">Open Source-Lizenzen</translation>
@@ -828,11 +828,11 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="4269820728363426813">URL kopieren</translation>
 <translation id="4277529130885813215">Anderes Gerät verwenden</translation>
 <translation id="427987768447457592">Neue Tabgruppe</translation>
-<translation id="4282440837784183472">Deine Organisation, <ph name="MANAGED_DOMAIN" />, verwaltet dieses Konto und die Nutzung von Chrome. Dein Administrator kann einzelne Funktionen einrichten oder einschränken.</translation>
+<translation id="2352593856356348556">Deine Organisation, <ph name="MANAGED_DOMAIN" />, verwaltet dieses Konto und die Nutzung von Saulium. Dein Administrator kann einzelne Funktionen einrichten oder einschränken.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, Inkognitotab im Bild-im-Bild-Modus</translation>
 <translation id="4285498937028063278">Loslösen</translation>
 <translation id="4285846616383034558">Cookies, Cache und andere Websitedaten</translation>
-<translation id="429016203314124112">Die von dir ausgewählte Suchmaschine wird standardmäßig in Chrome verwendet</translation>
+<translation id="4755454138011010995">Die von dir ausgewählte Suchmaschine wird standardmäßig in Saulium verwendet</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Displaysperre in den Android-Einstellungen aktivieren<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">deinem Smartphone</translation>
 <translation id="4295640788982898778">Deine Erweiterungen werden in deinem Google-Konto gespeichert, aber alle Daten, die darüber nur auf diesem Gerät gespeichert wurden, können gelöscht werden</translation>
@@ -846,18 +846,18 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="4307992518367153382">Grundeinstellungen</translation>
 <translation id="4311652497846705514">PDF öffnen?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Möglicherweise Spam}other{Möglicherweise Spam (#)}}</translation>
-<translation id="4315292299997584267">Melde dich in dieser Website und Chrome an, um auf deine Passwörter und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
+<translation id="1612375471326509333">Melde dich in dieser Website und Saulium an, um auf deine Passwörter und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
 <translation id="4320177379694898372">Keine Internetverbindung</translation>
-<translation id="4326079409704643112">Bestätige deine Identität, um Chrome-Daten in deinem Google-Konto zu verwenden und zu speichern</translation>
+<translation id="209501953825840496">Bestätige deine Identität, um Saulium-Daten in deinem Google-Konto zu verwenden und zu speichern</translation>
 <translation id="4335835283689002019">Safe Browsing ist deaktiviert</translation>
-<translation id="4343250402091037179">Wenn du auf einer bestimmten Website oder in einem bestimmten Bereich von Chrome suchen möchtest, gib das Kürzel in die Adressleiste ein und drücke die von dir bevorzugte Tastenkombination.</translation>
+<translation id="949296631450212083">Wenn du auf einer bestimmten Website oder in einem bestimmten Bereich von Saulium suchen möchtest, gib das Kürzel in die Adressleiste ein und drücke die von dir bevorzugte Tastenkombination.</translation>
 <translation id="4351244548802238354">Dialogfeld schließen</translation>
 <translation id="4352287748243729941"><ph name="PROVIDER" />-Passwort verwenden?</translation>
 <translation id="4355272626458588338">Du kannst Lesezeichen setzen, damit du zu Seiten zurückfindest, die für dich interessant sind</translation>
 <translation id="4356503491090073318">Kartennummer*</translation>
 <translation id="4357206670025518404">+ <ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Google Lens öffnen</translation>
-<translation id="435863252455918214">Du kannst deine Erweiterungen im Chrome-Hauptmenü verwalten</translation>
+<translation id="2516742182159387117">Du kannst deine Erweiterungen im Saulium-Hauptmenü verwalten</translation>
 <translation id="4359809482106103048">Sicherheit auf einen Blick</translation>
 <translation id="4374192654218566997">\n\nDu kannst diese Daten auch von diesem Gerät entfernen:</translation>
 <translation id="4378154925671717803">Telefon</translation>
@@ -891,13 +891,13 @@ Nur Personen, die deine Passphrase kennen, können deine verschlüsselten Daten 
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 Lesezeichen}other{# Lesezeichen}}</translation>
 <translation id="4464892890754749268">Browserverlauf mit einem Fingertipp löschen</translation>
 <translation id="4478161224666880173">Du kannst dein <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-Konto auf dieser Website verwenden. Melde dich bei <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> an, um fortzufahren.</translation>
-<translation id="4479972344484327217"><ph name="MODULE" /> für Chrome wird installiert…</translation>
-<translation id="4487967297491345095">Alle App-Daten in Chrome werden dauerhaft gelöscht. Hierzu gehören alle Dateien, Einstellungen, Konten, Datenbanken.</translation>
+<translation id="2150157781291686719"><ph name="MODULE" /> für Saulium wird installiert…</translation>
+<translation id="4046160347500436573">Alle App-Daten in Saulium werden dauerhaft gelöscht. Hierzu gehören alle Dateien, Einstellungen, Konten, Datenbanken.</translation>
 <translation id="4494806687727322324">Das Speichern von Passwörtern wurde von deinem Administrator aktiviert</translation>
 <translation id="4508528996305412043">Feedkartenmenü ist geöffnet</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{Vor # Tag}other{Vor # Tagen}}</translation>
 <translation id="451872707440238414">Lesezeichen durchsuchen</translation>
-<translation id="4521489764227272523">Die ausgewählten Daten wurden aus Chrome und von allen deinen synchronisierten Geräten entfernt.
+<translation id="6093538438581445583">Die ausgewählten Daten wurden aus Saulium und von allen deinen synchronisierten Geräten entfernt.
 
 Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="END_LINK" /> weitere Formen des Browserverlaufs wie Suchanfragen oder Aktivitäten anderer Google-Dienste für dein Google-Konto.</translation>
 <translation id="4521637321901000942">Erweiterungen in der Symbolleiste verwalten</translation>
@@ -916,7 +916,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4585751637295612750">Neuen Tab öffnen, um ihn zur Frage hinzuzufügen</translation>
 <translation id="4585793705637313973">Seite bearbeiten</translation>
 <translation id="4587589328781138893">Websites</translation>
-<translation id="4587590257937792551">Chrome hat eine neue Symbolleiste am unteren Rand, die für mehr Komfort sorgt. Du kannst jederzeit in den <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> zurück zur vorherigen Ansicht wechseln.</translation>
+<translation id="69071458695016548">Saulium hat eine neue Symbolleiste am unteren Rand, die für mehr Komfort sorgt. Du kannst jederzeit in den <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> zurück zur vorherigen Ansicht wechseln.</translation>
 <translation id="4592634244097223647">Google nach Infos zu diesem Bild fragen</translation>
 <translation id="4594952190837476234">Diese Offlineseite ist vom <ph name="CREATION_TIME" /> und unterscheidet sich gegebenenfalls von der Onlineversion.</translation>
 <translation id="4595237294768457124">Öffne einen neuen Tab</translation>
@@ -924,17 +924,17 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4595805675102978678">Google-Kontofehler</translation>
 <translation id="4599585406846903742">Einzelseitenansicht</translation>
 <translation id="4601095002996233687">Umfangreiche Scans nach verdächtigen Downloads.</translation>
-<translation id="4604434672720336227">Chrome beenden</translation>
-<translation id="4606559747793337066">Wenn eine Website oder App anfordert, Links auf einer ihrer Seiten privat vorab zu laden, verschlüsselt Chrome die Seiten und lädt sie ohne Cookies über Google-Server vorab. Dadurch wird deine Identität vor der vorab geladenen Website oder App verborgen.</translation>
+<translation id="2890167969024365327">Saulium beenden</translation>
+<translation id="5650741794777883732">Wenn eine Website oder App anfordert, Links auf einer ihrer Seiten privat vorab zu laden, verschlüsselt Saulium die Seiten und lädt sie ohne Cookies über Google-Server vorab. Dadurch wird deine Identität vor der vorab geladenen Website oder App verborgen.</translation>
 <translation id="4619615317237390068">Tabs von anderen Geräten</translation>
-<translation id="4624065194742029982">Der Inkognitomodus von Chrome</translation>
+<translation id="3211942040275754922">Der Inkognitomodus von Saulium</translation>
 <translation id="4628972300801601502">360° stereoskopisch</translation>
 <translation id="4634124774493850572">Passwort verwenden</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 Passwort und andere Elemente sind nur auf diesem Gerät gespeichert. Wenn du sie auf deinen anderen Geräten verwenden möchtest, speichere sie in deinem Google-Konto.}other{# Passwörter und andere Elemente sind nur auf diesem Gerät gespeichert. Wenn du sie auf deinen anderen Geräten verwenden möchtest, speichere sie in deinem Google-Konto.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 kompromittiertes Passwort}other{# kompromittierte Passwörter}}</translation>
 <translation id="4641919525231168205">Zur nächsten Seite</translation>
 <translation id="4642472735733036929">Preis-Tracking gestoppt</translation>
-<translation id="4643661539340338954">Benachrichtigungen von „Chrome Finds“ aktiviert</translation>
+<translation id="3877376342004272504">Benachrichtigungen von „Saulium Finds“ aktiviert</translation>
 <translation id="4649493483932335039">Zuletzt geöffnete Tabs ansehen</translation>
 <translation id="465657074423018424">Safe Browsing schützt dich vor betrügerischen Websites. Wenn du Safe Browsing deaktivierst, solltest du besonders vorsichtig sein, wenn du im Internet surfst, besonders wenn du Passwörter eingibst.</translation>
 <translation id="4662373422909645029">Der Alias darf keine Zahlen enthalten</translation>
@@ -943,7 +943,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4668347365065281350">Alle von Websites gespeicherten Daten, einschließlich Cookies und anderer lokal gespeicherter Daten</translation>
 <translation id="4673702426794876519">Inkognitofenster</translation>
 <translation id="4675298276894277358">Diese Website wird nicht mehr angezeigt</translation>
-<translation id="4678082183394354975">Dunkles Design für Websites in Chrome aktiviert</translation>
+<translation id="275687751149194565">Dunkles Design für Websites in Saulium aktiviert</translation>
 <translation id="4685741273709472646">Wähle eine Option aus der Drop-down-Liste aus</translation>
 <translation id="468924408576231679">Link zur Webseite „<ph name="PAGE_TITLE" />“ kopieren. Quelle: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Suchmaschinen</translation>
@@ -961,7 +961,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4738836084190194332">Letzte Synchronisierung: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Nach App filtern</translation>
 <translation id="4741753828624614066">Du erhältst bessere Vorschläge in der Adressleiste</translation>
-<translation id="4742795653798179840">Chrome-Daten gelöscht</translation>
+<translation id="6426444390338591679">Saulium-Daten gelöscht</translation>
 <translation id="4742970037960872810">Markierung entfernen</translation>
 <translation id="4749960740855309258">Neuen Tab öffnen</translation>
 <translation id="4753600213727157212">Angemeldet als <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Fehler bei Google-Konto. Öffne die Einstellungen.</translation>
@@ -979,23 +979,23 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> ist deine Standardsuchmaschine</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> möchte personenbezogene Daten aus deinem digitalen Wallet verwenden.</translation>
 <translation id="4787736314074622408">Möchtest du <ph name="ITEM_TITLE" /> löschen?</translation>
-<translation id="4793679854893018356">So trägt Chrome zu deinem Schutz bei</translation>
+<translation id="4361997229083557274">So trägt Saulium zu deinem Schutz bei</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Name auf der Karte</translation>
-<translation id="4807700370495020449">Melde dich in dieser Website und Chrome an, um auf deine gespeicherten Informationen und mehr auf allen deinen Geräten zuzugreifen</translation>
+<translation id="17376709319856721">Melde dich in dieser Website und Saulium an, um auf deine gespeicherten Informationen und mehr auf allen deinen Geräten zuzugreifen</translation>
 <translation id="480990236307250886">Startseite öffnen</translation>
 <translation id="4812684235631257312">Host</translation>
 <translation id="4816492930507672669">An Seite anpassen</translation>
 <translation id="4819558594335204796">Startseite öffnen</translation>
 <translation id="4822710610088666676">„<ph name="TAB_GROUP_TITLE" />“-Tabgruppe geschlossen und gespeichert</translation>
-<translation id="4835385943915508971">Chrome hat keinen Zugriff auf die angeforderte Ressource.</translation>
+<translation id="3243541125059256103">Saulium hat keinen Zugriff auf die angeforderte Ressource.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Tabgruppe mit <ph name="TAB_COUNT_ONE" /> Tab und der Farbe <ph name="COLOR_NAME" /> als neue Tabgruppe im Hintergrund wiederherstellen.}other{Tabgruppe mit <ph name="TAB_COUNT_MANY" /> Tabs und der Farbe <ph name="COLOR_NAME" /> als neue Tabgruppe im Hintergrund wiederherstellen.}}</translation>
 <translation id="48431900345921167">Einige Dienste sind für <ph name="ACCOUNT_EMAIL" /> nicht verfügbar</translation>
 <translation id="4849731766219625109"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-Konto verwenden</translation>
 <translation id="4850886885716139402">Anzeigen</translation>
 <translation id="4860895144060829044">Anrufen</translation>
 <translation id="4864369630010738180">Anmeldung erfolgt...</translation>
-<translation id="4866368707455379617"><ph name="MODULE" /> kann nicht für Chrome installiert werden</translation>
+<translation id="349708750565215022"><ph name="MODULE" /> kann nicht für Saulium installiert werden</translation>
 <translation id="4875775213178255010">Inhaltsvorschläge</translation>
 <translation id="4876880121961092787">Lesezeichenleiste ausblenden</translation>
 <translation id="4877678010818027629">Inkognitomodus aktivieren</translation>
@@ -1004,7 +1004,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4880827082731008257">Suchverlauf</translation>
 <translation id="4881695831933465202">Öffnen</translation>
 <translation id="488187801263602086">Datei umbenennen</translation>
-<translation id="4885273946141277891">Nicht unterstützte Anzahl von Chrome-Instanzen</translation>
+<translation id="2313511332211022876">Nicht unterstützte Anzahl von Saulium-Instanzen</translation>
 <translation id="4890973535105146893">Keine gespeicherten Passwörter in deinem Google-Konto</translation>
 <translation id="490375751687810070">Vertikal</translation>
 <translation id="4910889077668685004">Zahlungs-Apps</translation>
@@ -1020,10 +1020,10 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="4957722034734105353">Weitere Informationen...</translation>
 <translation id="4959115606310463263">Ansicht zum Anmelden am unteren Rand ist halb geöffnet</translation>
 <translation id="4961107849584082341">Lass dir diese Seite in eine beliebige Sprache übersetzen</translation>
-<translation id="4964614743143953889">Chrome warnt dich vor unsicheren Websites und Downloads</translation>
+<translation id="6253723753958371716">Saulium warnt dich vor unsicheren Websites und Downloads</translation>
 <translation id="496607651705915226">Aktualisiere die Google Play-Dienste, um neue Passwörter in deinem Google-Konto zu speichern und zu verwenden</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Such nach etwas anderem oder öffne den vollständigen Chrome-Verlauf, um weitere Ergebnisse zu sehen.</translation>
+<translation id="4205643224908410676">Such nach etwas anderem oder öffne den vollständigen Saulium-Verlauf, um weitere Ergebnisse zu sehen.</translation>
 <translation id="497421865427891073">Weiter</translation>
 <translation id="497983151715419057">Hier kannst du deine inaktiven Tabs und Gruppen ansehen</translation>
 <translation id="498624032394115435">Jeder Nutzer mit dem Link kann alle Tabs bearbeiten.</translation>
@@ -1052,7 +1052,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5065494736868031814">In der Symbolleiste</translation>
 <translation id="5075939510584558547">Ohne Verschlüsselung speichern</translation>
 <translation id="5078638979202084724">Alle Tabs als Lesezeichen speichern</translation>
-<translation id="5085038751173179818">Melde dich bei dieser Website und in Chrome an, um deine Lesezeichen und mehr auf allen deinen Geräten abzurufen</translation>
+<translation id="1982307680854019627">Melde dich bei dieser Website und in Saulium an, um deine Lesezeichen und mehr auf allen deinen Geräten abzurufen</translation>
 <translation id="509429900233858213">Ein Fehler ist aufgetreten.</translation>
 <translation id="5096775069898886423">Du wirst gewarnt, wenn du eine Website aufrufen möchtest, die keine sicheren Verbindungen unterstützt</translation>
 <translation id="510275257476243843">1 Stunde übrig</translation>
@@ -1060,7 +1060,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5111326646107464148">Gruppe in neuem Fenster öffnen</translation>
 <translation id="5114895953710637392">Die App-Filtertabelle ist geschlossen.</translation>
 <translation id="5115811374190515607">zu <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Du kannst Chrome jederzeit nutzen, wenn du in Nachrichten, Dokumenten und anderen Apps auf Links tippst.</translation>
+<translation id="3179544851539351400">Du kannst Saulium jederzeit nutzen, wenn du in Nachrichten, Dokumenten und anderen Apps auf Links tippst.</translation>
 <translation id="5118713593561876160">Interessen</translation>
 <translation id="5122378528687922675">Wenn du Hilfe benötigst, sprich mit deinen Eltern (<ph name="PARENT_NAME_1" /> oder <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Inkognitotab</translation>
@@ -1084,11 +1084,11 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Datei wird heruntergeladen…}other{# Dateien werden heruntergeladen…}}</translation>
 <translation id="5210286577605176222">Zum vorherigen Tab wechseln</translation>
 <translation id="5210365745912300556">Schließen</translation>
-<translation id="5212800876504289412">Starte Chrome neu, um diese Änderung abzuschließen. Tabs werden beim Neustart automatisch wieder geöffnet.</translation>
+<translation id="3807544684747294785">Starte Saulium neu, um diese Änderung abzuschließen. Tabs werden beim Neustart automatisch wieder geöffnet.</translation>
 <translation id="5213114823401215820">Geschlossene Gruppe wieder öffnen</translation>
 <translation id="5215957675041756913">Daten und Konto verwalten</translation>
 <translation id="5218324087477576825">Kartennummer, erforderlich</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> und weitere <ph name="SEPARATOR" /> Chrome hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> und weitere <ph name="SEPARATOR" /> Saulium hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
 <translation id="5222676887888702881">Abmelden</translation>
 <translation id="5226378907213531272">Du entsperrst den Bildschirm jedes Mal, wenn du das Auto verwendest</translation>
 <translation id="5227554086496586518">Tippen, um Suchergebnisse zu sehen</translation>
@@ -1110,7 +1110,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5313967007315987356">Website hinzufügen</translation>
 <translation id="5316947901395241499">Das Speichern von Passwörtern wurde von deinem Administrator deaktiviert</translation>
 <translation id="5317780077021120954">Speichern</translation>
-<translation id="5319359161174645648">Google empfiehlt Chrome</translation>
+<translation id="1436825286684566886">Google empfiehlt Saulium</translation>
 <translation id="5323501626199324454">Im Google-Konto verwalten</translation>
 <translation id="5326246328175179736">Mit diesem Konto kannst du dich nicht anmelden</translation>
 <translation id="5327248766486351172">Name</translation>
@@ -1123,7 +1123,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5375374982898812658">Du verlierst dann sofort den Zugriff auf die Tabgruppe „<ph name="GROUP_NAME" />“ und sie wird von allen deinen Geräten gelöscht</translation>
 <translation id="537865165090710757">Speichern und teilen</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> möchte personenbezogene Daten aus deinem digitalen Wallet verwenden. Fahre nur fort, wenn du dieser Website vertraust. Gefährliche Websites könnten versuchen, dich dazu zu bringen, deinen rechtsgültigen Namen, deine Personalausweisnummer oder andere Daten preiszugeben.</translation>
-<translation id="5395376160638294582">Achte darauf, dass du die Chrome-Daten in deinem Google-Konto jederzeit verwenden kannst</translation>
+<translation id="6761378009942668422">Achte darauf, dass du die Saulium-Daten in deinem Google-Konto jederzeit verwenden kannst</translation>
 <translation id="5397794290049113714">Ich</translation>
 <translation id="539881862970320163">Starkes Passwort vorgeschlagen. Tastatur ausgeblendet.</translation>
 <translation id="5404274604891474619">PDF kann nicht bearbeitet werden</translation>
@@ -1137,9 +1137,9 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, mehrfach ausgewählter Inkognitotab im Bild-im-Bild-Modus</translation>
 <translation id="5436928407363358055">Damit du einfach dort weitermachen kannst, wo du aufgehört hast, synchronisiere deinen Verlauf und deine Tabs</translation>
 <translation id="5438292632479953702">Noch einmal herunterladen</translation>
-<translation id="5439191312780166229">Warnt dich vor schädlichen Websites, auch solchen, die Google vorher nicht bekannt waren, indem mehr Daten von Websites analysiert werden als beim Standardschutz. Du kannst Warnungen von Chrome überspringen.</translation>
+<translation id="7355498588363390639">Warnt dich vor schädlichen Websites, auch solchen, die Google vorher nicht bekannt waren, indem mehr Daten von Websites analysiert werden als beim Standardschutz. Du kannst Warnungen von Saulium überspringen.</translation>
 <translation id="5441466871879044658">In diese Sprache übersetzen</translation>
-<translation id="544285856361623600">Melde dich in dieser Website und Chrome an, um auf deine Lesezeichen und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
+<translation id="6767072958664310335">Melde dich in dieser Website und Saulium an, um auf deine Lesezeichen und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
 <translation id="5444999712122199445">Zurück zur Website</translation>
 <translation id="544776284582297024">Auf den Button „Tabs öffnen“ tippen, um Tabs zu öffnen und mehrere Seiten gleichzeitig zu besuchen</translation>
 <translation id="5456381639095306749">Seite herunterladen</translation>
@@ -1148,7 +1148,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5471273988133666918">Der Tab „<ph name="TAB_TITLE" />“ kann nicht verschoben werden</translation>
 <translation id="5478718673237429220">Zugriff auf Human Interface Device erforderlich</translation>
 <translation id="548278423535722844">In einer Karten-App öffnen</translation>
-<translation id="5489222148748465285">Soll Chrome weiter suchen?</translation>
+<translation id="5219629603272169162">Soll Saulium weiter suchen?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, mehrfach ausgewählter Tab im Bild-im-Bild-Modus</translation>
 <translation id="5494920125229734069">Alle auswählen</translation>
 <translation id="549660026907543296">Als <ph name="MEMBER_FULL_NAME" /> beitreten</translation>
@@ -1157,7 +1157,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5532536403031755365">Mit dem erweiterten Schutz kannst du dich durch zusätzliche Schutzmaßnahmen besser vor Onlinebedrohungen schützen lassen</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Lesezeichen öffnen}other{Alle öffnen (#)}}</translation>
 <translation id="5548606607480005320">Sicherheitscheck</translation>
-<translation id="5554520618550346933">Wenn du ein Passwort verwendest, wirst du von Chrome gewarnt, falls es online veröffentlicht wurde. Dabei werden deine Passwörter und Nutzernamen verschlüsselt, damit sie von niemandem gelesen werden können, auch nicht von Google.</translation>
+<translation id="1340977002088041519">Wenn du ein Passwort verwendest, wirst du von Saulium gewarnt, falls es online veröffentlicht wurde. Dabei werden deine Passwörter und Nutzernamen verschlüsselt, damit sie von niemandem gelesen werden können, auch nicht von Google.</translation>
 <translation id="5555525474779371165">Safe Browsing-Schutz auswählen</translation>
 <translation id="5556459405103347317">Neu laden</translation>
 <translation id="555671485580955310">Verlauf und Tabs synchronisieren</translation>
@@ -1171,7 +1171,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="558563010977877295">Bestimmte Seite oder Seiten öffnen</translation>
 <translation id="5596627076506792578">Weitere Optionen</translation>
 <translation id="5599455543593328020">Inkognitomodus</translation>
-<translation id="5601180634394228718">Weitere Einstellungen, bei denen Daten zur Verbesserung von Chrome verwendet werden, findest du in den <ph name="BEGIN_LINK" />Google-Diensten<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Weitere Einstellungen, bei denen Daten zur Verbesserung von Saulium verwendet werden, findest du in den <ph name="BEGIN_LINK" />Google-Diensten<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Tabs und mehr auf allen deinen Geräten abrufen</translation>
 <translation id="5611398002774823980">Im Konto speichern</translation>
 <translation id="5614625640221885312">Melde dich an, damit du deine Lesezeichen, Passwörter und andere Daten auf allen deinen Geräten abrufen kannst</translation>
@@ -1189,11 +1189,11 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5657871969392618475">Deine Daten werden durch eine Profilsperre geschützt</translation>
 <translation id="5659593005791499971">E-Mail</translation>
 <translation id="5665379678064389456">Termin in <ph name="APP_NAME" /> erstellen</translation>
-<translation id="5683547024293500885">Chrome kann nicht nach Aktualisierungen suchen</translation>
+<translation id="7349259176397904050">Saulium kann nicht nach Aktualisierungen suchen</translation>
 <translation id="5683916195767086779">Tabgruppe</translation>
 <translation id="5686790454216892815">Dateiname zu lang</translation>
 <translation id="569536719314091526">Über den Button „Weitere Optionen“ kannst du dir diese Seite in eine beliebige Sprache übersetzen lassen</translation>
-<translation id="5696597120588531049">Chrome kann helfen, dich vor Bedrohungen wie Datenpannen und unsicheren Websites zu schützen</translation>
+<translation id="176371591093887223">Saulium kann helfen, dich vor Bedrohungen wie Datenpannen und unsicheren Websites zu schützen</translation>
 <translation id="5698878456427040674">Prüfe, ob das ausgewählte Konto unterstützt wird.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> möchte eine Verbindung zu einem seriellen Port herstellen</translation>
 <translation id="5715150588940290235">Gespeicherte Sicherheitscodes löschen?</translation>
@@ -1203,7 +1203,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, angepinnter Inkognitotab mit Audio</translation>
 <translation id="5744751019568455640">Hier kannst du die Stimme auswählen, mit der deine Webseiten vorgelesen werden. Wenn dir diese Stimme gefällt und du möchtest, dass ich sie weiterhin verwende, tippe einfach auf den Namen der Stimme.</translation>
 <translation id="574845902699630049">Als <ph name="OWNER_FULL_NAME" /> freigeben</translation>
-<translation id="5749068826913805084">Chrome benötigt Speicherzugriff, um Dateien herunterladen zu können.</translation>
+<translation id="5516762972322060389">Saulium benötigt Speicherzugriff, um Dateien herunterladen zu können.</translation>
 <translation id="5749237766298580851">Aus <ph name="SEPARATOR" /> Nicht empfohlen</translation>
 <translation id="5752232708629533680">Nur GIF teilen</translation>
 <translation id="5753570386948603678">Aus Verlauf löschen</translation>
@@ -1220,14 +1220,14 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, mehrfach ausgewählter, angepinnter, stummgeschalteter Tab</translation>
 <translation id="5814872768903482128">180° stereoskopisch</translation>
 <translation id="5823093032261493462">Möchtest du „<ph name="FILE_NAME" />“ trotzdem von <ph name="DOWNLOAD_DOMAIN" /> herunterladen?</translation>
-<translation id="5825135637446025843">Nach dem Neustart von Chrome werden die von deinem neuen Anbieter gespeicherten Informationen verwendet, um Passwörter, Passkeys, Adressen, Zahlungsmethoden und andere Informationen automatisch einzufügen.</translation>
-<translation id="5828921839638612740">Du kannst die Daten in den Chrome-Einstellungen löschen</translation>
+<translation id="2684861219082630720">Nach dem Neustart von Saulium werden die von deinem neuen Anbieter gespeicherten Informationen verwendet, um Passwörter, Passkeys, Adressen, Zahlungsmethoden und andere Informationen automatisch einzufügen.</translation>
+<translation id="5974905441311757368">Du kannst die Daten in den Saulium-Einstellungen löschen</translation>
 <translation id="5829586821381540080">In „<ph name="FOLDER_NAME" />“ gespeichert</translation>
 <translation id="583281660410589416">Unbekannt</translation>
 <translation id="5833984609253377421">Link teilen</translation>
-<translation id="5839058148541733625">Chrome Dino</translation>
+<translation id="2805507839079413779">Saulium Dino</translation>
 <translation id="5841444063256914865">Möchtest du „<ph name="FILE_NAME" />“ trotzdem herunterladen?</translation>
-<translation id="5847265694842662173">Chrome hat verhindert, dass schädliche und nicht verwendete Websites Benachrichtigungen senden</translation>
+<translation id="109990952539708498">Saulium hat verhindert, dass schädliche und nicht verwendete Websites Benachrichtigungen senden</translation>
 <translation id="5848257610304005265">PDF mit <ph name="APP_NAME" /> öffnen?</translation>
 <translation id="5849288995120328556">Freigabe beenden?</translation>
 <translation id="5853623416121554550">pausiert</translation>
@@ -1243,7 +1243,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5869522115854928033">Gespeicherte Passwörter</translation>
 <translation id="5870416898561279542">Doppelte Tabs und Tabgruppen oder solche, die <ph name="DAYS_INACTIVE" /> Tage lang nicht verwendet wurden, werden hierher verschoben<ph name="AUTODELETE_SECTION" />. Du kannst diese Einstellung jederzeit in den <ph name="DECLUTTER_SETTINGS_TITLE" /> ändern.</translation>
 <translation id="5882488054564514114">Melde dich an, um deine Daten auf allen deinen Geräten abzurufen und dein Nutzungserlebnis zu personalisieren.</translation>
-<translation id="5885378508678660271">Benachrichtigungen <ph name="SEPARATOR" /> Chrome hat diese Berechtigungen entfernt, weil diese Website gefährlich ist</translation>
+<translation id="4860452818227679909">Benachrichtigungen <ph name="SEPARATOR" /> Saulium hat diese Berechtigungen entfernt, weil diese Website gefährlich ist</translation>
 <translation id="5895138241574237353">Neu starten</translation>
 <translation id="5896944002928653773">Ansicht mit Haftungsausschluss für Unternehmenssignale am unteren Rand ist geschlossen</translation>
 <translation id="5899667542927581604">Die Ansicht „Keine Passkeys“ wurde geschlossen</translation>
@@ -1253,23 +1253,23 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="5942872142862698679">Suche erfolgt mit Google</translation>
 <translation id="5945035219773565305">Aktuelle Empfehlung: <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Live-Seite wird angezeigt</translation>
-<translation id="5956665950594638604">Chrome-Hilfe in einem neuen Tab öffnen</translation>
+<translation id="6363329343073423079">Saulium-Hilfe in einem neuen Tab öffnen</translation>
 <translation id="59577092665511740">Wähle ein Konto aus.</translation>
 <translation id="5958275228015807058">Deine Dateien und Seiten findest du unter "Downloads"</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome hat verhindert, dass eine Website, die du in letzter Zeit nicht besucht hast, dir Benachrichtigungen sendet}other{Chrome hat verhindert, dass Websites, die du in letzter Zeit nicht besucht hast, dir Benachrichtigungen senden}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium hat verhindert, dass eine Website, die du in letzter Zeit nicht besucht hast, dir Benachrichtigungen sendet}other{Saulium hat verhindert, dass Websites, die du in letzter Zeit nicht besucht hast, dir Benachrichtigungen senden}}</translation>
 <translation id="5964869237734432770">Bildbeschreibungen beenden</translation>
 <translation id="5972844218283131174">Auswahl für alle aufheben</translation>
 <translation id="5975083100439434680">Verkleinern</translation>
 <translation id="5977976211062815271">Auf diesem Gerät</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 Seite in deiner Leseliste}other{# Seiten in deiner Leseliste}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
 <translation id="5995726099713306770">Seite noch einmal herunterladen?</translation>
 <translation id="6000066717592683814">Google beibehalten</translation>
 <translation id="6000860861660592745">Auswahl gespeichert</translation>
 <translation id="6002122790816966947">Meine Geräte</translation>
 <translation id="6011308810877101166">Suchvorschläge verbessern</translation>
 <translation id="6013305291643746595">Älteste zuerst</translation>
-<translation id="6022659036123304283">Chrome personalisieren</translation>
+<translation id="8623392974973589389">Saulium personalisieren</translation>
 <translation id="6023820583797130428">Menü öffnen, um zurückzugehen</translation>
 <translation id="6026538407078977628">Auf Vollbild maximieren</translation>
 <translation id="6027619584715411062">Melde dich an, um deine Lesezeichen, Passwörter und mehr auf allen deinen Geräten abrufen zu können.</translation>
@@ -1292,7 +1292,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="6095578583683628124">Wenn Google als Standardsuchmaschine festgelegt ist, siehst du bessere und relevantere Vorschläge</translation>
 <translation id="6104768972315313991">Generierter QR-Code</translation>
 <translation id="610630277578876674">Links in Nachrichten und anderen Inhalten schnell öffnen</translation>
-<translation id="6110067234345111822">Aufgrund eines Gesetzes in deiner Region musst du eine Suchmaschine für Chrome auswählen</translation>
+<translation id="5120953065330740049">Aufgrund eines Gesetzes in deiner Region musst du eine Suchmaschine für Saulium auswählen</translation>
 <translation id="6112702117600201073">Aktualisierung der Seite</translation>
 <translation id="612221930823678863">URL mit „<ph name="QUERY" />“ anstatt der Suchanfrage</translation>
 <translation id="6122831415929794347">Safe Browsing deaktivieren?</translation>
@@ -1301,7 +1301,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Weitere Details<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Tabgruppe „<ph name="TITLE_OF_GROUP" />“ mit der Farbe <ph name="COLOR_NAME" /> und den Websites <ph name="URL_LIST" /> öffnen.</translation>
 <translation id="6130303040046284160">Tab minimieren</translation>
-<translation id="6132075343662013154">Chrome bietet an, dein Passwort zu speichern</translation>
+<translation id="1626843333316568416">Saulium bietet an, dein Passwort zu speichern</translation>
 <translation id="6134168885321518274">Suchleiste öffnen</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> Tab}other{<ph name="TAB_COUNT_MANY" /> Tabs}}</translation>
 <translation id="6137022273846704445">Sprache von <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="6142183503755612900">Du kannst die Standardsuchmaschine unter „Einstellungen“ jederzeit wieder ändern</translation>
 <translation id="6146563240635539929">Videos</translation>
 <translation id="6150320133806434356">Lesezeichen ist gespeichert</translation>
-<translation id="6150706324143004339">Aktualisiere Chrome, um Chrome-Daten in deinem Google-Konto zu verwenden und zu speichern</translation>
+<translation id="4855788823772468170">Aktualisiere Saulium, um Saulium-Daten in deinem Google-Konto zu verwenden und zu speichern</translation>
 <translation id="6154478581116148741">Aktiviere die Displaysperre unter „Einstellungen“, um deine Passwörter aus dem Gerät zu exportieren</translation>
 <translation id="6156323911414505561">Lesezeichenleiste anzeigen</translation>
-<translation id="6162892189396105610">In Chrome werden Seiten vorab geladen, die du wahrscheinlich aufrufen wirst.</translation>
+<translation id="2516156040517901929">In Saulium werden Seiten vorab geladen, die du wahrscheinlich aufrufen wirst.</translation>
 <translation id="6165508094623778733">Weitere Informationen</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, stummgeschalteter Inkognitotab</translation>
 <translation id="6186394685773237175">Keine kompromittierten Passwörter gefunden</translation>
@@ -1322,7 +1322,7 @@ Eventuell findest du unter <ph name="BEGIN_LINK" />history.google.com<ph name="E
 <translation id="6193448654517602979">Tabs auswählen</translation>
 <translation id="6196315980958524839">Passwörter werden auf diesem Gerät im Google Passwortmanager gespeichert</translation>
 <translation id="6200780647297916498">Tab-Position</translation>
-<translation id="6204781143409202534">Chrome hat möglicherweise Spam von <ph name="DOMAIN" /> erkannt.</translation>
+<translation id="5972772525836896890">Saulium hat möglicherweise Spam von <ph name="DOMAIN" /> erkannt.</translation>
 <translation id="6211386937064921208">Vorschau für diese Seite</translation>
 <translation id="6212567362666004597">Tab zu Gruppe hinzufügen</translation>
 <translation id="6225572914528673855">Adressleiste</translation>
@@ -1336,14 +1336,14 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6248988683584659830">In den Einstellungen suchen</translation>
 <translation id="6250046936554288508">Verknüpfung zum KI-Modus</translation>
 <translation id="6250847299079540062">„<ph name="TAB_TITLE" />“, mehrfach ausgewählter angepinnter Inkognitotab</translation>
-<translation id="6251449557817521191">Hier kannst du dir den Chrome-Verlauf ansehen</translation>
+<translation id="8561764020486381260">Hier kannst du dir den Saulium-Verlauf ansehen</translation>
 <translation id="6254139308321626268">Du siehst gerade eine PDF‑Datei</translation>
-<translation id="6255809143828972562">Die Tools von Chrome helfen dir, sicher zu surfen und deine Daten zu schützen</translation>
+<translation id="3537905220858273287">Die Tools von Saulium helfen dir, sicher zu surfen und deine Daten zu schützen</translation>
 <translation id="6259107733340311168">Ansicht mit Haftungsausschluss für Unternehmenssignale am unteren Rand ist vollständig geöffnet</translation>
 <translation id="6260260490042862943">Website-Einstellungen</translation>
 <translation id="6264376385120300461">Trotzdem herunterladen</translation>
 <translation id="6264485186158353794">Zurück zu sicherer Website</translation>
-<translation id="6267106249090587268">Benachrichtigungen <ph name="SEPARATOR" /> Chrome hat diese Berechtigungen aufgrund von Spam oder irreführenden Inhalten entfernt</translation>
+<translation id="930818947792799180">Benachrichtigungen <ph name="SEPARATOR" /> Saulium hat diese Berechtigungen aufgrund von Spam oder irreführenden Inhalten entfernt</translation>
 <translation id="6276708887952587684">Seiten-Quelltext anzeigen</translation>
 <translation id="62768169905160414">Videoframe kopieren</translation>
 <translation id="6277522088822131679">Beim Drucken der Seite ist ein Problem aufgetreten. Bitte versuche es erneut.</translation>
@@ -1358,8 +1358,8 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6312687380483398334">Web-Apps (stumm)</translation>
 <translation id="6315386555979018699">Löschen und fortfahren</translation>
 <translation id="6316139424528454185">Android-Version nicht unterstützt</translation>
-<translation id="631839948975905034">Beim Verlassen von Chrome Inkognitofenster sperren</translation>
-<translation id="6321592572353357376">Die Erweiterung „<ph name="EXTENSION_NAME" />“ fordert dich auf, dich in Chrome anzumelden</translation>
+<translation id="973708912797555210">Beim Verlassen von Saulium Inkognitofenster sperren</translation>
+<translation id="1179270135493444370">Die Erweiterung „<ph name="EXTENSION_NAME" />“ fordert dich auf, dich in Saulium anzumelden</translation>
 <translation id="6324916366299863871">Verknüpfung bearbeiten</translation>
 <translation id="632496644859442877">Videoformat auswählen</translation>
 <translation id="6324977638108296054">Link zum markierten Text kann nicht erstellt werden</translation>
@@ -1378,14 +1378,14 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6350745006329795504">Meine Geräte verwalten</translation>
 <translation id="6356893102071098867">Prüfe, ob du das richtige Konto ausgewählt hast</translation>
 <translation id="6364438453358674297">Vorschlag aus Verlauf entfernen?</translation>
-<translation id="6380100320871303656">Chrome lädt Seiten häufiger vorab, die du wahrscheinlich aufrufen wirst. Bei dieser Einstellung werden voraussichtlich mehr Daten genutzt.</translation>
+<translation id="7452374221124093694">Saulium lädt Seiten häufiger vorab, die du wahrscheinlich aufrufen wirst. Bei dieser Einstellung werden voraussichtlich mehr Daten genutzt.</translation>
 <translation id="6382848304055775421">Werden exportiert</translation>
 <translation id="6388152137132427505">Überlege dir gut, für wen du Links freigibst. Links laufen nach 48 Stunden ab.</translation>
 <translation id="6389513857577090038">Erweiterung „<ph name="EXTENSION_NAME" />“ zulassen?</translation>
 <translation id="6394791151443660613">Suchen: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Wieder online</translation>
 <translation id="6399363707848566877">Hier kannst du jetzt Tabs ganz einfach zu Gruppen hinzufügen</translation>
-<translation id="6401458660421980302">Wenn du diesen Tab an ein anderes Gerät senden möchtest, melde dich dort in Chrome an</translation>
+<translation id="1539497514056598544">Wenn du diesen Tab an ein anderes Gerät senden möchtest, melde dich dort in Saulium an</translation>
 <translation id="6404511346730675251">Lesezeichen bearbeiten</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, ausgewählter, angepinnter Inkognitotab für die Freigabe</translation>
 <translation id="6410883413783534063">Über Tabs kannst du mehrere Seiten gleichzeitig besuchen</translation>
@@ -1405,25 +1405,25 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6452534462676960500">Neue Aktivitäten</translation>
 <translation id="6459045781120991510">Umfragen</translation>
 <translation id="6461962085415701688">Datei kann nicht geöffnet werden</translation>
-<translation id="6464977750820128603">Du siehst in Chrome besuchte Websites und kannst Timer einstellen.\n\nGoogle erhält Informationen zu den Websites, für die du Timer einstellst, sowie zur Dauer des Besuchs. Anhand dieser Informationen wird Digital Wellbeing optimiert.</translation>
+<translation id="5729801417725557902">Du siehst in Saulium besuchte Websites und kannst Timer einstellen.\n\nGoogle erhält Informationen zu den Websites, für die du Timer einstellst, sowie zur Dauer des Besuchs. Anhand dieser Informationen wird Digital Wellbeing optimiert.</translation>
 <translation id="6468703991511753953">Adressleiste derzeit unten</translation>
 <translation id="6469702164109431067">Passwörter und Passkeys</translation>
-<translation id="6470181189905173055">Hier werden die Seiten angezeigt, die du in Chrome während der Verwendung von <ph name="APP_LABEL" /> geöffnet hast.</translation>
+<translation id="6700629635567115783">Hier werden die Seiten angezeigt, die du in Saulium während der Verwendung von <ph name="APP_LABEL" /> geöffnet hast.</translation>
 <translation id="6473086018775716761">Die Liste der Freigabeoptionen ist halb geöffnet.</translation>
 <translation id="6475951671322991020">Video herunterladen</translation>
 <translation id="6477928892249167417">Diese Websites scheinen dir wichtig zu sein:</translation>
 <translation id="6479881432656947268">Chrome Web Store besuchen</translation>
-<translation id="6481963882741794338">Chrome und andere Google-Dienste zur Personalisierung und für andere Zwecke verknüpfen</translation>
+<translation id="8287143477075060643">Saulium und andere Google-Dienste zur Personalisierung und für andere Zwecke verknüpfen</translation>
 <translation id="6482749332252372425"><ph name="FILE_NAME" /> konnte nicht heruntergeladen werden, weil nicht genügend Speicherplatz vorhanden ist.</translation>
 <translation id="6486420406192123355">Diese PDF-Datei stammt von einer Website, die über eine unsichere Verbindung geladen wurde</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Datei heruntergeladen}other{# Downloads abgeschlossen}}</translation>
-<translation id="6508722015517270189">Chrome neu starten</translation>
+<translation id="3065567946094514937">Saulium neu starten</translation>
 <translation id="6513924416597632811">Link zur Suchergebnisseite für „<ph name="SEARCH_QUERY" />“ kopieren. Quelle: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Bestätigen</translation>
 <translation id="6521218807522232085">Du kannst Passwörter erstellen, speichern und verwalten, um dich ganz einfach anzumelden</translation>
 <translation id="6527303717912515753">Teilen</translation>
-<translation id="652948702951888897">Chrome-Verlauf</translation>
-<translation id="6532866250404780454">In Chrome aufgerufene Websites werden nicht angezeigt. Alle Timer für Websites werden gelöscht.</translation>
+<translation id="3789228796548743042">Saulium-Verlauf</translation>
+<translation id="7971690860429184092">In Saulium aufgerufene Websites werden nicht angezeigt. Alle Timer für Websites werden gelöscht.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Zuletzt geprüft: vor 1 Stunde}other{Zuletzt geprüft: vor # Stunden}}</translation>
 <translation id="6545017243486555795">Alle Daten löschen</translation>
 <translation id="6546511553472444032">Die Datei könnte schädlich sein</translation>
@@ -1437,7 +1437,7 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6565959834589222080">WLAN wird verwendet, wenn es verfügbar ist</translation>
 <translation id="657177046675873214">Um auf all deinen Geräten auf deine Lesezeichen zugreifen zu können, musst du in den Einstellungen die Option „Lesezeichen“ aktivieren</translation>
 <translation id="6573096386450695060">Immer zulassen</translation>
-<translation id="657480975869429144">Eine neue Chrome-Version ist verfügbar</translation>
+<translation id="5051452938162587437">Eine neue Saulium-Version ist verfügbar</translation>
 <translation id="658099107946526506">Private Browsersitzung mit einer PIN schützen, um unerwünschten Zugriff zu verhindern</translation>
 <translation id="65829135876155327">Zeitraum</translation>
 <translation id="6583199322650523874">Aktuelle Seite als Lesezeichen speichern</translation>
@@ -1448,11 +1448,11 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6595046016124923392">Bilder werden an Google gesendet, um die Beschreibungen für dich zu verbessern.</translation>
 <translation id="6602173570135186741">Autofill und Passwörter</translation>
 <translation id="661266467055912436">Verbessert die Sicherheit für dich und alle im Internet.</translation>
-<translation id="6621391692573306628">Wenn du diesen Tab an ein anderes Gerät senden möchtest, melde dich auf beiden Geräten in Chrome an</translation>
+<translation id="2903869412494976420">Wenn du diesen Tab an ein anderes Gerät senden möchtest, melde dich auf beiden Geräten in Saulium an</translation>
 <translation id="6627583120233659107">Ordner bearbeiten</translation>
 <translation id="6633067410344541938">Inkognitotabs entsperren</translation>
 <translation id="6636623428211296678">Weitere Einstellungen ansehen oder jetzt beenden</translation>
-<translation id="6637100877383020115">Chrome sendet Nutzungsstatistiken und Absturzberichte an Google, damit wir die App verbessern können. <ph name="BEGIN_UMA_LINK" />Verwalten<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Saulium sendet Nutzungsstatistiken und Absturzberichte an Google, damit wir die App verbessern können. <ph name="BEGIN_UMA_LINK" />Verwalten<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Die wichtigsten Funktionen sind jetzt direkt in der unteren Symbolleiste zu sehen. Du kannst jederzeit in den <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> zurück zur vorherigen Ansicht wechseln.</translation>
 <translation id="6642299196749785472">Tabs anhängen</translation>
 <translation id="6647441008198474441">URLs von Websites, die du besuchst, werden an Google gesendet, um Prognosen zu erstellen, welche Websites du voraussichtlich als Nächstes besuchen wirst</translation>
@@ -1464,9 +1464,9 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6671495933530132209">Bild kopieren</translation>
 <translation id="6672697278890207089">Passphrase eingeben</translation>
 <translation id="6675622031235530028">Zum Beenden Strg + Q gedrückt halten</translation>
-<translation id="6676927815633975364">Auf dieser Website und in Chrome anmelden</translation>
+<translation id="7908820377662223933">Auf dieser Website und in Saulium anmelden</translation>
 <translation id="6684262542644248484">Melde dich auf einer Website an</translation>
-<translation id="6684809838922667136">Chrome verbessern</translation>
+<translation id="5335611154589089880">Saulium verbessern</translation>
 <translation id="6689436252814043643">Lesemodus ist nicht verfügbar</translation>
 <translation id="669971068476817798">Tippe auf „Speichern“</translation>
 <translation id="6700279777779583398">Einstellungen gespeichert</translation>
@@ -1487,18 +1487,18 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442"><ph name="GROUP_TITLE" />, geteilte Tabgruppe mit neuer Aktivität</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> Inkognito- und <ph name="TAB_COUNT_ONE" /> weiterer Tab werden geschlossen}other{<ph name="INCOGNITO_TAB_COUNT" /> Inkognito- und <ph name="TAB_COUNT_MANY" /> weitere Tabs werden geschlossen}}</translation>
-<translation id="6785476624617658922">Zusatzbedingungen für Google Chrome und Chrome OS</translation>
+<translation id="6207508155586751571">Zusatzbedingungen für Saulium und Saulium OS</translation>
 <translation id="6786747875388722282">Erweiterungen</translation>
 <translation id="6787600234697426339">Limit von <ph name="MAX_INSTANCE_COUNT" /> Fenstern erreicht</translation>
 <translation id="6795633245022906657">Öffnet schnell einen neuen Tab. Wenn du diese Verknüpfung bearbeiten möchtest, rufe die Einstellungen auf.</translation>
-<translation id="679588508577699489">Chrome als Standardbrowser festlegen</translation>
+<translation id="5834601064362953941">Saulium als Standardbrowser festlegen</translation>
 <translation id="679845623837196966">Leseliste anzeigen</translation>
 <translation id="679956319013005046">Wenn du einen bevorzugten Dienst für das automatische Ausfüllen festlegen möchtest, füge den Dienst zuerst in den <ph name="BEGIN_LINK" />Android-Einstellungen<ph name="END_LINK" /> hinzu.</translation>
 <translation id="6802555630140434547">Das Fenster wird geschlossen</translation>
 <translation id="6809470175540814047">In Inkognitofenster öffnen</translation>
 <translation id="6811034713472274749">Seitenansicht bereit</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Bilder, 1 Bild in der Liste}other{Bilder, # Bilder in der Liste}}</translation>
-<translation id="6813446258015311409">In Chrome anmelden, geöffnet.</translation>
+<translation id="8620561016368075116">In Saulium anmelden, geöffnet.</translation>
 <translation id="6815692190508268848">Einstellungen für die Darstellung wurden übernommen</translation>
 <translation id="6817747507826986771">Diese Seite schnell teilen. Zum Ändern Button gedrückt halten.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6828070228333235514">Preis nicht mehr beobachten</translation>
 <translation id="6830728435402077660">Nicht sicher</translation>
 <translation id="6831043979455480757">Übersetzen</translation>
-<translation id="6835182496791325827">Du wirst benachrichtigt, wenn Chrome die besten Ergebnisse für deine Suchanfragen findet, während du nicht da bist.</translation>
+<translation id="5289452510537987381">Du wirst benachrichtigt, wenn Saulium die besten Ergebnisse für deine Suchanfragen findet, während du nicht da bist.</translation>
 <translation id="6846298663435243399">Wird geladen…</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> Tabs geschlossen</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 Ergebnis gefunden}other{# Ergebnisse gefunden}}</translation>
@@ -1528,9 +1528,9 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 Element ist nur auf diesem Gerät gespeichert. Wenn du es auf deinen anderen Geräten verwenden möchtest, speichere es in deinem Google-Konto.}other{# Elemente sind nur auf diesem Gerät gespeichert. Wenn du sie auf deinen anderen Geräten verwenden möchtest, speichere sie in deinem Google-Konto.}}</translation>
 <translation id="688398477366397178">Gib für Websites an, welche Sprachen du sprichst. Inhalte werden dann nach Möglichkeit in diesen Sprachen angezeigt.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 Passwort}other{# Passwörter}}</translation>
-<translation id="6892009074348518725">Melde dich in Chrome an, um diese Erweiterung zu verwenden. Du kannst auch deine Passwörter und weitere Daten aus deinem Google-Konto verwenden und speichern.</translation>
+<translation id="3693294161386575803">Melde dich in Saulium an, um diese Erweiterung zu verwenden. Du kannst auch deine Passwörter und weitere Daten aus deinem Google-Konto verwenden und speichern.</translation>
 <translation id="6896758677409633944">Kopieren</translation>
-<translation id="6898797562238201317">Eigene Passphrase für die Verschlüsselung aller Chrome-Daten in meinem Google-Konto verwenden</translation>
+<translation id="8212614202521783686">Eigene Passphrase für die Verschlüsselung aller Saulium-Daten in meinem Google-Konto verwenden</translation>
 <translation id="6900532703269623216">Erweitertes Safe Browsing</translation>
 <translation id="6900654715912436255">Möchtest du diese Suchmaschine wirklich löschen?</translation>
 <translation id="6906448540340261898">Achte darauf, dass du die Passwörter in deinem Google-Konto jederzeit verwenden kannst</translation>
@@ -1540,7 +1540,7 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="6916590542764765824">Erweiterungen verwalten</translation>
 <translation id="6918398787259831832">Wenn das Problem weiterhin auftritt, <ph name="BEGIN_LINK" />findest du hier weitere Informationen<ph name="END_LINK" /> von <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">QR-Code für diese Seite erstellen</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
 <translation id="6923291640965724312">Format für immersive Wiedergabe</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 Tab}other{<ph name="NUMBER_OF_TABS" /> Tabs}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, ausgewählter, angepinnter Tab mit Audio</translation>
@@ -1570,27 +1570,27 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="7017219178341817193">Neue Seite hinzufügen</translation>
 <translation id="7022756207310403729">Im Browser öffnen</translation>
 <translation id="7029809446516969842">Passwörter</translation>
-<translation id="7037994709569287156">Chrome als Standardbrowser festlegen</translation>
+<translation id="3422288566843222052">Saulium als Standardbrowser festlegen</translation>
 <translation id="7053256416619638731">Passwörter auf diesem Gerät sicherer machen</translation>
 <translation id="7053983685419859001">Blockieren</translation>
 <translation id="7054588988317389591">Bildbeschreibungen abrufen?</translation>
-<translation id="7057969023583258980">Vollständigen Chrome-Verlauf öffnen</translation>
+<translation id="3541420785289580864">Vollständigen Saulium-Verlauf öffnen</translation>
 <translation id="7063106218165698546">Passe die Tabgruppe an und wähle „Fertig“ aus</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, mehrfach ausgewählter angepinnter Inkognitotab im Bild-im-Bild-Modus</translation>
 <translation id="7076293881109082629">Anmeldung</translation>
 <translation id="7077143737582773186">SD-Karte</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, ausgewählter, angepinnter, stummgeschalteter Tab</translation>
 <translation id="7084115944294706056">Position der Adressleiste</translation>
-<translation id="7085332316435785646">Lege fest, ob der Chrome-Verlauf dafür verwendet werden soll, die Google-Dienste stärker für dich zu personalisieren</translation>
+<translation id="2178734961207484838">Lege fest, ob der Saulium-Verlauf dafür verwendet werden soll, die Google-Dienste stärker für dich zu personalisieren</translation>
 <translation id="7087066066828635014">Benachrichtigungen mit Tipps aktiviert</translation>
-<translation id="7088681679121566888">Chrome ist auf dem neuesten Stand</translation>
+<translation id="6767493372692772416">Saulium ist auf dem neuesten Stand</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, mehrfach ausgewählter, stummgeschalteter Inkognitotab</translation>
 <translation id="7106762743910369165">Dein Browser wird von deiner Organisation verwaltet</translation>
 <translation id="7111822978084196600">Fenster benennen</translation>
 <translation id="7115358764509798967">System-Standard­einstellung</translation>
 <translation id="7117485132243600300">Inhalte, denen du folgst, sowie vorgeschlagene Themen und Suchanfragen verwalten</translation>
 <translation id="7119984597597798764"><ph name="INSTANCE_TITLE" /> schließen</translation>
-<translation id="7121179479711575744">In Chrome anmelden</translation>
+<translation id="6306557362087889717">In Saulium anmelden</translation>
 <translation id="7130633106249192408">Browserdaten von diesem Gerät löschen</translation>
 <translation id="7134511521562699550">In der Adressleiste</translation>
 <translation id="7136694880210472378">Als Standard festlegen</translation>
@@ -1601,11 +1601,11 @@ Einige Websites schalten möglicherweise Werbeanzeigen, deren Auswahl nicht dara
 <translation id="7146622961999026732">Diese Websites und Apps scheinen dir wichtig zu sein:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Weitere Informationen<ph name="END_LINK" /> von <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Letzte 24 Stunden</translation>
-<translation id="71503698506017927">Die Passphrasenverschlüsselung enthält keine Zahlungsmethoden oder Adressen von Google Pay.
+<translation id="2999636481439581834">Die Passphrasenverschlüsselung enthält keine Zahlungsmethoden oder Adressen von Google Pay.
 
-Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die Chrome-Daten in deinem Konto<ph name="END_LINK" />.</translation>
+Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die Saulium-Daten in deinem Konto<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Bild speichern unter…</translation>
-<translation id="7165972437814027679">Weitere Informationen dazu, warum einige Dateien von Chrome blockiert werden</translation>
+<translation id="8845641033098544358">Weitere Informationen dazu, warum einige Dateien von Saulium blockiert werden</translation>
 <translation id="7168323970702333693">Angemeldet als <ph name="USER_NAME" />. Die Einstellungen werden geöffnet.</translation>
 <translation id="7170930892977483182">Alle auf deinem Gerät und in Google Wallet gespeicherten Sicherheitscodes werden gelöscht</translation>
 <translation id="7173114856073700355">Einstellungen öffnen</translation>
@@ -1628,7 +1628,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7198747540865146057">Standardsuchmaschine festlegen</translation>
 <translation id="7203150201908454328">Erweitert</translation>
 <translation id="7207760545532569765"><ph name="TAB_COUNT" /> Tabs als neue Tabs im Hintergrund wiederherstellen.</translation>
-<translation id="7217781228893594884">Inkognitotabs werden gesperrt, wenn du Chrome schließt</translation>
+<translation id="3945471310497469895">Inkognitotabs werden gesperrt, wenn du Saulium schließt</translation>
 <translation id="7221869452894271364">Diese Seite neu laden</translation>
 <translation id="722681077040152344">Benachrichtigungen von <ph name="COUNT" /> Websites abbestellt</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 Download ausstehend}other{# Downloads ausstehend}}</translation>
@@ -1644,7 +1644,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7274013316676448362">Blockierte Website</translation>
 <translation id="7276868533747677875">Wenn du zuvor Passwörter exportiert hast, suche auf deinem Gerät nach einer CSV-Datei und importiere die Passwörter in deinen bevorzugten Passwortmanager.</translation>
 <translation id="728377807486816582">Tippe auf die Adressleiste</translation>
-<translation id="7289049772085228972">Du nutzt den umfangreichen Schutz von Chrome</translation>
+<translation id="9190139060483591750">Du nutzt den umfangreichen Schutz von Saulium</translation>
 <translation id="7289303553784750393">Wenn das Problem weiterhin auftritt, obwohl du online bist, kannst du andere Möglichkeiten zum Fortfahren auf <ph name="SITE_ETLD_PLUS_ONE" /> ausprobieren.</translation>
 <translation id="7290209999329137901">Umbenennen nicht verfügbar</translation>
 <translation id="7291910923717764901">Für diese Seite wurden Bildbeschreibungen hinzugefügt</translation>
@@ -1652,12 +1652,12 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, ausgewählter, angepinnter Tab für die Freigabe</translation>
 <translation id="7311244614769792472">Keine Ergebnisse gefunden</translation>
 <translation id="7314734791127433392">Passwörter können nicht geprüft werden</translation>
-<translation id="7324177883197548771">Chrome hat ein neues Design, das für mehr Komfort sorgt. Du kannst jederzeit in den <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> zurück zur vorherigen Ansicht wechseln.</translation>
+<translation id="4153380853901112887">Saulium hat ein neues Design, das für mehr Komfort sorgt. Du kannst jederzeit in den <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> zurück zur vorherigen Ansicht wechseln.</translation>
 <translation id="7324354302972299151">„Do Not Track“-Anfrage senden</translation>
 <translation id="7333041109965360609">Du erhältst keine Benachrichtigungen mehr</translation>
 <translation id="7335766481146072567">Tippe auf „Weiter“.</translation>
 <translation id="7339898014177206373">Neues Fenster</translation>
-<translation id="7349983576451251297">Webseiten im Chrome-Browser statt in benutzerdefinierten Tabs öffnen</translation>
+<translation id="6241040324235100249">Webseiten im Saulium-Browser statt in benutzerdefinierten Tabs öffnen</translation>
 <translation id="7352339641508007922">Ziehen, um einen langen Screenshot zu erstellen</translation>
 <translation id="7352651011704765696">Ein Problem ist aufgetreten</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{1 ausgewähltes Element teilen}other{# ausgewählte Elemente teilen}}</translation>
@@ -1674,12 +1674,12 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7387951778417998929">Du kannst eine andere Suchmaschine als deine Standardsuchmaschine verwenden, indem du das zugehörige Kürzel in die Adressleiste eingibst und dann das von dir bevorzugte Tastenkürzel drückst. Außerdem kannst du hier deine Standardsuchmaschine ändern.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Sonstiges, 1 Datei in der Liste}other{Sonstiges, # Dateien in der Liste}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Eindruck beim ersten Ausführen von Chrome</translation>
+<translation id="7758557256323868294">Eindruck beim ersten Ausführen von Saulium</translation>
 <translation id="7411224099004328643">Nutzer des Google-Kontos</translation>
 <translation id="7419565702166471774">Immer verschlüsselte Verbindungen verwenden</translation>
 <translation id="7421293530411019405">Tabgruppe verlassen?</translation>
 <translation id="7435356471928173109">Von deinem Administrator deaktiviert</translation>
-<translation id="7437998757836447326">Von Chrome abmelden</translation>
+<translation id="8658936134946685323">Von Saulium abmelden</translation>
 <translation id="7439467816829380878">Tab in Gruppe verschieben</translation>
 <translation id="7439749340204407129">Lesezeichenmanager öffnen</translation>
 <translation id="7453810262525006706">Zu Seitenansicht minimieren</translation>
@@ -1714,7 +1714,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> geschlossen und gespeichert</translation>
 <translation id="7545347190366646170">Personen mit Zugriff</translation>
 <translation id="7553482318994371148">Geschlossene Tabs wieder öffnen</translation>
-<translation id="7554643625247105821">Chrome-Version kann nicht geprüft werden</translation>
+<translation id="8073926857792047460">Saulium-Version kann nicht geprüft werden</translation>
 <translation id="7557508262441527045">Abgemeldet</translation>
 <translation id="7573665567024262965">Standard-Apps auswählen</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> Datei heruntergeladen}other{<ph name="FILES_DOWNLOADED_MANY" /> Dateien heruntergeladen}}</translation>
@@ -1727,16 +1727,16 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> Standard-Tab}other{<ph name="TABS_COUNT_MANY" /> Standard-Tabs}}</translation>
 <translation id="7603168929588204083">Ungültiges Datum</translation>
 <translation id="7605594153474022051">Synchronisierung funktioniert nicht</translation>
-<translation id="7608245556672190037">Ansicht zur Aktivierung von „Chrome findet“ am unteren Rand vollständig geöffnet</translation>
+<translation id="5656674205842708768">Ansicht zur Aktivierung von „Saulium findet“ am unteren Rand vollständig geöffnet</translation>
 <translation id="7612619742409846846">Bei Google angemeldet als</translation>
 <translation id="7612989789287281429">Du wirst angemeldet…</translation>
-<translation id="7617512710641355143">Chrome wird verwaltet</translation>
+<translation id="1375179013997577377">Saulium wird verwaltet</translation>
 <translation id="7619072057915878432"><ph name="FILE_NAME" /> konnte aufgrund von Netzwerkfehlern nicht heruntergeladen werden.</translation>
-<translation id="7626032353295482388">Willkommen bei Chrome</translation>
+<translation id="4091243535051950917">Willkommen bei Saulium</translation>
 <translation id="7628417132421583481">Passwortmanager aufrufen</translation>
 <translation id="7630202231528827509">Anbieter-URL</translation>
 <translation id="7638584964844754484">Falsche Passphrase</translation>
-<translation id="764047009170754705">Ansicht zur Aktivierung von „Chrome findet“ am unteren Rand geschlossen</translation>
+<translation id="2765528647897195715">Ansicht zur Aktivierung von „Saulium findet“ am unteren Rand geschlossen</translation>
 <translation id="7645712301713737707">Du kannst das Tab-Layout so anpassen, dass Tabs oben oder an der Seite des Browsers angezeigt werden.</translation>
 <translation id="7646499124171960488">Warnt dich vor unsicheren öffentlichen Websites</translation>
 <translation id="7655240423373329753">den letzten 7 Tagen</translation>
@@ -1746,11 +1746,11 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7663320421139257046"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> teilt zum Fortfahren <ph name="FIELDS_STRING" /> mit dieser Website. Lies die <ph name="BEGIN_LINK1" />Datenschutzerklärung<ph name="END_LINK1" /> dieser Website.</translation>
 <translation id="766587987807204883">Artikel erscheinen hier und können auch gelesen werden, wenn du offline bist</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> geschlossen</translation>
-<translation id="767157537088426800">Melde dich in dieser Website und Chrome an, um auf deine Passwörter und mehr auf allen deinen Geräten zuzugreifen</translation>
+<translation id="5334435971075568785">Melde dich in dieser Website und Saulium an, um auf deine Passwörter und mehr auf allen deinen Geräten zuzugreifen</translation>
 <translation id="7682724950699840886">Probiere folgende Tipps aus: Sorge dafür, dass auf deinem Gerät ausreichend Speicherplatz vorhanden ist, und wiederhole den Export.</translation>
-<translation id="7690596512217303514">Chrome konnte auf deinem Gerät nicht geöffnet werden. Lade das aktuelle Chrome-Update aus deinem App-Shop herunter, um das Problem zu beheben.</translation>
+<translation id="8343557775455825340">Saulium konnte auf deinem Gerät nicht geöffnet werden. Lade das aktuelle Saulium-Update aus deinem App-Shop herunter, um das Problem zu beheben.</translation>
 <translation id="7692761875510935111">Schnell im Browser öffnen. Zum Ändern Button gedrückt halten.</translation>
-<translation id="7695270712963178084">Chrome Finds</translation>
+<translation id="3341370423124941271">Saulium Finds</translation>
 <translation id="7695610746377249436">Bei dieser Anfrage ändern Websites, auch Google, ihr Verhalten nicht immer</translation>
 <translation id="7697383401610880082">Ziehpunkt</translation>
 <translation id="7698359219371678927">E-Mail in <ph name="APP_NAME" /> erstellen</translation>
@@ -1758,7 +1758,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. <ph name="SUBSCRIPTION_NAME" />-Abo.</translation>
 <translation id="7707922173985738739">Mobile Daten verwenden</translation>
 <translation id="7708994397325774423">Auf alle deine Passwörter zugreifen</translation>
-<translation id="7714077993070342304">Chrome-Menü öffnen</translation>
+<translation id="6086740592478208930">Saulium-Menü öffnen</translation>
 <translation id="7733878270780732638">Nicht genug Speicherplatz auf dem Gerät.</translation>
 <translation id="7740287852186792672">Suchergebnisse</translation>
 <translation id="7740996059027112821">Standard</translation>
@@ -1779,7 +1779,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7792388396321542707">Freigabe beenden</translation>
 <translation id="780287761701992588">Lesezeichen, Passwörter und andere Daten auf allen deinen Geräten aufrufen</translation>
 <translation id="780301667611848630">Nein, danke</translation>
-<translation id="7804364787702057554">Mein Konto in Chrome</translation>
+<translation id="4790701310153235986">Mein Konto in Saulium</translation>
 <translation id="7810647596859435254">Öffnen mit…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Alle Dateien, 1 Datei in der Liste}other{Alle Dateien, # Dateien in der Liste}}</translation>
 <translation id="7815484226266492798">Langer Screenshot</translation>
@@ -1802,7 +1802,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7866213166286285359">Seiten hier übersetzen lassen</translation>
 <translation id="7875915731392087153">E-Mail erstellen</translation>
 <translation id="7876243839304621966">Alle entfernen</translation>
-<translation id="7886917304091689118">Wird in Chrome ausgeführt</translation>
+<translation id="7287210608530560095">Wird in Saulium ausgeführt</translation>
 <translation id="7887174313503389866">Sieh dir eine Demo der wichtigsten Datenschutz- und Sicherheitseinstellungen an. Weitere Optionen findest du in den jeweiligen Einstellungen.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 Download wurde von deiner Organisation blockiert}other{# Downloads wurden von deiner Organisation blockiert}}</translation>
 <translation id="7914399737746719723">App wurde installiert</translation>
@@ -1810,7 +1810,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7919123827536834358">Diese Sprachen automatisch übersetzen</translation>
 <translation id="7926975587469166629">Kartenalias</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome entfernt automatisch Berechtigungen von Websites, die Benachrichtigungen missbrauchen oder die du in letzter Zeit nicht besucht hast</translation>
+<translation id="6012236759941862461">Saulium entfernt automatisch Berechtigungen von Websites, die Benachrichtigungen missbrauchen oder die du in letzter Zeit nicht besucht hast</translation>
 <translation id="7934668619883965330">Datei kann nicht heruntergeladen werden. Das Dateiformat wird nicht unterstützt.</translation>
 <translation id="7951102827450076904">Heruntergeladene PDFs immer öffnen</translation>
 <translation id="7952148074468405586"><ph name="BEGIN_LINK" />Weitere Informationen zu Daten, die deine Organisation ansehen oder verwalten kann<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="7968982339740310781">Details ansehen</translation>
 <translation id="7969391000881506217">Ablaufdatum*</translation>
 <translation id="7977451675950311423">Warnt dich, wenn du ein Passwort verwendest, das bei einer Datenpanne gehackt wurde.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium hat diese Berechtigungen entfernt, weil du die Website in letzter Zeit nicht besucht hast</translation>
 <translation id="799576009106109668">Du kannst schneller im Web surfen, da Inhalte basierend auf deinen Seitenaufrufen proaktiv geladen werden</translation>
 <translation id="7997875520309653083">Vom rechten Displayrand wischen, um zurückzugehen</translation>
 <translation id="7998918019931843664">Geschlossenen Tab wieder öffnen</translation>
@@ -1840,34 +1840,34 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8030852056903932865">Genehmigen</translation>
 <translation id="8032569120109842252">Folge ich</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, ausgewählter, stummgeschalteter Inkognitotab</translation>
-<translation id="8036587585440959897">Mit einigen Erweiterungen können Suchmaschinen zu Chrome hinzugefügt werden.</translation>
+<translation id="6089517456754973132">Mit einigen Erweiterungen können Suchmaschinen zu Saulium hinzugefügt werden.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> Tage übrig</translation>
 <translation id="8037801708772278989">Zuletzt geprüft: gerade eben</translation>
 <translation id="8038975372993801438">Nach Zeitraum filtern</translation>
 <translation id="804335162455518893">SD-Karte nicht gefunden</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> Inkognitotab}other{<ph name="TAB_COUNT_NORMAL" /> Inkognitotabs}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB verfügbar</translation>
-<translation id="8058746566562539958">In neuem Chrome-Tab öffnen</translation>
+<translation id="76119167099742362">In neuem Saulium-Tab öffnen</translation>
 <translation id="8062594758852531064">Erweitertes Vorabladen:</translation>
 <translation id="8063895661287329888">Fehler beim Hinzufügen des Lesezeichens.</translation>
 <translation id="8064081231614696741">Anderen Ordner wählen</translation>
 <translation id="8066816452984416180">Diese Seite schnell als Lesezeichen speichern. Zum Ändern dieser Verknüpfung Button gedrückt halten.</translation>
 <translation id="8068041627541121907">Gemini möchte dein Mikrofon verwenden</translation>
-<translation id="8072436850275034464">Kürzlich geschlossene Tabs lassen sich überall in Chrome wieder öffnen</translation>
+<translation id="7318245651787001991">Kürzlich geschlossene Tabs lassen sich überall in Saulium wieder öffnen</translation>
 <translation id="8073388330009372546">Bild in neuem Tab öffnen</translation>
 <translation id="8076492880354921740">Tabs</translation>
 <translation id="8078096376109663956">Nur Text teilen</translation>
 <translation id="8078348702936632821">Diese Verknüpfung anpinnen</translation>
 <translation id="8079031581361219619">Website neu laden?</translation>
 <translation id="8084285576995584326">Google-Kontodaten verwalten</translation>
-<translation id="8084864785646838999">Möglicherweise wird ein Teil deines Verlaufs hier nicht angezeigt. Wenn du dir den gesamten Chrome-Verlauf ansehen möchtest, öffne den vollständigen Chrome-Verlauf. Darüber hinaus sind unter <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> möglicherweise weitere Arten von Browserverlaufsdaten für dein Google-Konto gespeichert.</translation>
+<translation id="5514568139208178579">Möglicherweise wird ein Teil deines Verlaufs hier nicht angezeigt. Wenn du dir den gesamten Saulium-Verlauf ansehen möchtest, öffne den vollständigen Saulium-Verlauf. Darüber hinaus sind unter <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> möglicherweise weitere Arten von Browserverlaufsdaten für dein Google-Konto gespeichert.</translation>
 <translation id="8088176524274673045">Um diesen Inhalt mit Personen in deiner Nähe zu teilen, bitte sie, den QR-Code zu scannen</translation>
 <translation id="8090732854597034573">Wenn du Hilfe brauchst, sprich mit deinen Eltern</translation>
 <translation id="8101414242770404289">Keine Tabs aus <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Werbeangebot zur Benachrichtigungsfunktion für Tipps sowie Anleitung zur Verwendung in der Ansicht am unteren Rand</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Hilf uns, die Funktionen und die Leistung von Chrome zu verbessern</translation>
-<translation id="8110087112193408731">Deine Chrome-Aktivitäten in Digital Wellbeing anzeigen?</translation>
+<translation id="9126896142850903942">Hilf uns, die Funktionen und die Leistung von Saulium zu verbessern</translation>
+<translation id="6873087727341951852">Deine Saulium-Aktivitäten in Digital Wellbeing anzeigen?</translation>
 <translation id="8118117428362942925">Wenn du Hilfe brauchst, sprich mit deinen Eltern (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Keine kompromittierten Passwörter auf diesem Gerät</translation>
 <translation id="8122623268651408616">Neueste zuerst</translation>
@@ -1913,7 +1913,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8259179246279078674">Da die vorab geladenen Seiten verschlüsselt sind, erfährt Google nichts über den Inhalt der vorab geladenen Seiten. Bestimmte Google-Server wissen nur, welche Websites privat vorab geladen werden. Diese Informationen werden ausschließlich zum Vorabladen der Seiten verwendet und nicht mit anderen Daten aus deinem Google-Konto verknüpft.</translation>
 <translation id="8261506727792406068">Löschen</translation>
 <translation id="82619448491672958">Andere Tabs anzeigen</translation>
-<translation id="8265730590513812063">Öffne das Chrome-Menü</translation>
+<translation id="6526063653881878724">Öffne das Saulium-Menü</translation>
 <translation id="8266753737658117282">Weiter mit <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Downloadpfad</translation>
 <translation id="8271267069224406035">Spam melden</translation>
@@ -1943,14 +1943,14 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8393700583063109961">Nachricht senden</translation>
 <translation id="8398389123831319859">Doppeltippen und gedrückt halten, um in den Inkognitomodus zu wechseln</translation>
 <translation id="8401904657382223224">Nach Host filtern</translation>
-<translation id="8412037385861858490">Zum Schutz deiner Arbeit in Chrome kann deine Organisation bestimmte Informationen ansehen oder verwalten, wenn du in Chrome angemeldet bist. <ph name="BEGIN_LINK" />Weitere Informationen<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Zum Schutz deiner Arbeit in Saulium kann deine Organisation bestimmte Informationen ansehen oder verwalten, wenn du in Saulium angemeldet bist. <ph name="BEGIN_LINK" />Weitere Informationen<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Gesamtverlauf anzeigen</translation>
-<translation id="8413795581997394485">Schützt vor Websites, Downloads und Erweiterungen, die als schädlich bekannt sind. Wenn du eine Website besuchst, sendet Chrome einen verschleierten Teil der URL über einen Datenschutzserver, der deine IP-Adresse verbirgt, an Google. Zeigt eine Website verdächtige Aktivitäten, werden außerdem vollständige URLs und Teile von Seiteninhalten gesendet.</translation>
+<translation id="218714521281882484">Schützt vor Websites, Downloads und Erweiterungen, die als schädlich bekannt sind. Wenn du eine Website besuchst, sendet Saulium einen verschleierten Teil der URL über einen Datenschutzserver, der deine IP-Adresse verbirgt, an Google. Zeigt eine Website verdächtige Aktivitäten, werden außerdem vollständige URLs und Teile von Seiteninhalten gesendet.</translation>
 <translation id="8414396119627470038">Mit <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> bei <ph name="SITE_ETLD_PLUS_ONE" /> anmelden</translation>
 <translation id="8419144699778179708">Löscht den Verlauf, auch im Suchfeld</translation>
 <translation id="8419244640277402268">Einschließen</translation>
 <translation id="8422250855136581222">Keine Tabs auf diesem Gerät</translation>
-<translation id="842386925677997438">Sicherheitstools von Chrome</translation>
+<translation id="1913852383802375130">Sicherheitstools von Saulium</translation>
 <translation id="8427875596167638501">Vorschau-Tab ist halb geöffnet</translation>
 <translation id="8428213095426709021">Einstellungen</translation>
 <translation id="8430824733382774043">Nur Screenshot teilen</translation>
@@ -1958,7 +1958,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8438566539970814960">Suchanfragen und das Surfen verbessern</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> – Sprache bereit, <ph name="APP_NAME" /> neu starten.</translation>
 <translation id="8442258441309440798">Keine Artikel verfügbar</translation>
-<translation id="8443209985646068659">Update nicht möglich</translation>
+<translation id="7053364503669129654">Update nicht möglich</translation>
 <translation id="8443600937324357591">Tab in ein anderes Fenster verschieben</translation>
 <translation id="8445448999790540984">Passwörter können nicht exportiert werden</translation>
 <translation id="8446884382197647889">Weitere Informationen</translation>
@@ -1968,7 +1968,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8455675988389029454">Lesezeichen, Passwörter und andere Daten auf allen deinen Geräten aufrufen</translation>
 <translation id="8458341576712814616">Kürzel</translation>
 <translation id="8458413889418591446">Wenn du deinen Verlauf und deine Tabs synchronisierst, kannst du bereits besuchte Websites schnell wieder aufrufen</translation>
-<translation id="84594714173170813">Chrome-Daten in deinem Google-Konto weiterhin verwenden</translation>
+<translation id="2678728550805422527">Saulium-Daten in deinem Google-Konto weiterhin verwenden</translation>
 <translation id="8460008946585880786">Einen Tab per Drag and Drop auf einen anderen ziehen</translation>
 <translation id="8460448946170646641">Die wichtigsten Datenschutz- und Sicherheitseinstellungen überprüfen</translation>
 <translation id="8460932807646981183">Suchmaschinen und die Websitesuche verwalten</translation>
@@ -1977,7 +1977,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8473863474539038330">Adressen und andere Daten</translation>
 <translation id="847433688444405067">Geräteübergreifend surfen</translation>
 <translation id="8477178913400731244">Daten löschen</translation>
-<translation id="8481771036036087705">Ansicht zur Aktivierung von „Chrome findet“ am unteren Rand halb geöffnet</translation>
+<translation id="5573573786579451158">Ansicht zur Aktivierung von „Saulium findet“ am unteren Rand halb geöffnet</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Keine inaktiven Fenster</translation>
 <translation id="8493948351860045254">Speicherplatz freigeben</translation>
@@ -1993,7 +1993,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, mehrfach ausgewählter angepinnter Tab im Bild-im-Bild-Modus</translation>
 <translation id="8540136935098276800">Bitte gib eine korrekt formatierte URL ein</translation>
 <translation id="854522910157234410">Diese Seite öffnen</translation>
-<translation id="8551513938758868521">Inkognitotabs beim Verlassen von Chrome sperren</translation>
+<translation id="3758186583818760252">Inkognitotabs beim Verlassen von Saulium sperren</translation>
 <translation id="8559990750235505898">Übersetzung von fremdsprachigen Seiten anbieten</translation>
 <translation id="8560602726703398413">In den Lesezeichen findest du deine Leseliste</translation>
 <translation id="85618473456579127">Tippe rechts oben auf dein Profil</translation>
@@ -2002,25 +2002,25 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8570677896027847510">Datei kann nicht sicher heruntergeladen werden</translation>
 <translation id="8571213806525832805">Letzte 4 Wochen</translation>
 <translation id="8580435650274205305">Ablaufdatum, erforderlich</translation>
-<translation id="8584698523080138290">Chrome immer und überall nutzen</translation>
+<translation id="7024742705546808308">Saulium immer und überall nutzen</translation>
 <translation id="8585103689515290060">Autofill-Services</translation>
-<translation id="8586116786993312006">Hier tippen, um Browserdaten in Chrome zu löschen</translation>
+<translation id="7107352404802007401">Hier tippen, um Browserdaten in Saulium zu löschen</translation>
 <translation id="859046281437143747">Über den Button „Weitere Optionen“ kannst du den Preis beobachten</translation>
 <translation id="859064343657890103">„<ph name="TAB_GROUP_TITLE" />“-Tabgruppe gelöscht</translation>
 <translation id="860043288473659153">Name des Karteninhabers</translation>
-<translation id="8602358303461588329">In Chrome anmelden, geschlossen.</translation>
+<translation id="1436319371903381519">In Saulium anmelden, geschlossen.</translation>
 <translation id="860282621117673749">Benachrichtigungen bei Preisnachlässen</translation>
 <translation id="8611922158252451755">Alle Nutzer mit dem Link können alle Tabs bearbeiten. Überlege dir also gut, wem du den Link sendest. Der Link läuft in 48 Stunden ab.</translation>
 <translation id="8616006591992756292">Unter <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Google-Konto gespeichert.</translation>
 <translation id="8622145666696249878">KI-Modus der Google Suche und verbundene Apps</translation>
 <translation id="8626572875733549102">Zielsprache: <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Öffne das Chrome-Menü &gt; Einstellungen</translation>
+<translation id="2724427073610762371">Öffne das Saulium-Menü &gt; Einstellungen</translation>
 <translation id="8634050254805484913">Auf schmalen Displays ausgeblendet</translation>
 <translation id="8635399646025169806">Tabgruppe beibehalten?</translation>
 <translation id="8636825310635137004">Aktiviere die Synchronisierung, um Tabs von deinen anderen Geräten abzurufen.</translation>
 <translation id="8639963783467694461">Autofill-Einstellungen</translation>
-<translation id="8642256427178803328">Aktiviere „Inkognitotabs beim Verlassen von Chrome sperren“</translation>
-<translation id="8644482734962137770">Gemini benötigt die Berechtigung zur Verwendung von Chrome</translation>
+<translation id="7916787086044785464">Aktiviere „Inkognitotabs beim Verlassen von Saulium sperren“</translation>
+<translation id="9016994599341136803">Gemini benötigt die Berechtigung zur Verwendung von Saulium</translation>
 <translation id="8653883575875371543">Gemini in der Symbolleiste anzeigen</translation>
 <translation id="8662474268934425487">Bei <ph name="SITE_ETLD_PLUS_ONE" /> anmelden</translation>
 <translation id="8664979001105139458">Dateiname schon vorhanden</translation>
@@ -2037,7 +2037,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> wird geschlossen</translation>
 <translation id="8723453889042591629">Diese Seite schnell übersetzen. Zum Ändern der Tastenkombination Button gedrückt halten.</translation>
 <translation id="8725066075913043281">Erneut versuchen</translation>
-<translation id="8727043961453758442">Chrome optimal nutzen</translation>
+<translation id="1023254228725788259">Saulium optimal nutzen</translation>
 <translation id="8728810647305130936">Neue Tabs öffnen</translation>
 <translation id="8731268612289859741">Sicherheitscode</translation>
 <translation id="8738163682604285902">Lesemodus öffnen?</translation>
@@ -2046,8 +2046,8 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="874918643257405732">Lesezeichen für diesen Tab erstellen</translation>
 <translation id="8754448020583829686">Ohne Link kopieren</translation>
 <translation id="8756969031206844760">Passwort aktualisieren?</translation>
-<translation id="8765470054473112089">Wenn du etwas in die Adressleiste oder das Suchfeld eingibst, sendet Chrome deine Eingabe an deine Standardsuchmaschine, damit du bessere Vorschläge erhältst. Im Inkognitomodus ist diese Funktion deaktiviert.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome hat ein schwaches Passwort gefunden, dessen Sicherheit du verbessern kannst}other{Chrome hat # schwache Passwörter gefunden, deren Sicherheit du verbessern kannst}}</translation>
+<translation id="3466212910935332964">Wenn du etwas in die Adressleiste oder das Suchfeld eingibst, sendet Saulium deine Eingabe an deine Standardsuchmaschine, damit du bessere Vorschläge erhältst. Im Inkognitomodus ist diese Funktion deaktiviert.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium hat ein schwaches Passwort gefunden, dessen Sicherheit du verbessern kannst}other{Saulium hat # schwache Passwörter gefunden, deren Sicherheit du verbessern kannst}}</translation>
 <translation id="8766529642647037772">Möchtest du einen hervorgehobenen Link wie diesen erstellen?</translation>
 <translation id="8769783688897433958">Website-Informationen und -Berechtigungen ansehen</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> benötigt deine Erlaubnis, um <ph name="COUNT" /> Erweiterungen auszuführen</translation>
@@ -2057,7 +2057,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8803526663383843427">Wenn aktiviert</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Element im Google-Konto <ph name="ACCOUNT_EMAIL" /> gespeichert}other{Elemente im Google-Konto <ph name="ACCOUNT_EMAIL" /> gespeichert}}</translation>
 <translation id="8804742093141782941">Gruppe beibehalten</translation>
-<translation id="880967149107462122">Zu den Chrome-Einstellungen</translation>
+<translation id="8070222636726928889">Zu den Saulium-Einstellungen</translation>
 <translation id="8812260976093120287">Auf manchen Websites kannst du über dein Gerät mit den obigen unterstützten Zahlungs-Apps bezahlen.</translation>
 <translation id="8816556050903368450">Mit Link: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Vorschau des Tab-Inhalts kann nicht angezeigt werden.</translation>
@@ -2072,7 +2072,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8856607253650333758">Beschreibungen erhalten</translation>
 <translation id="8863714995118816041">Berechtigungen wieder zugelassen für <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877"><ph name="TAB_NAME" /> wird mit <ph name="APP_NAME" /> geteilt</translation>
-<translation id="8865415417596392024">Chrome-Daten in meinem Konto</translation>
+<translation id="7463236835816626681">Saulium-Daten in meinem Konto</translation>
 <translation id="886968456388055613">Nach Nutzern filtern, die im Web gesurft haben</translation>
 <translation id="8872506776304248286">In App öffnen</translation>
 <translation id="8880275451109933094">Zwei-Seiten-Ansicht</translation>
@@ -2087,7 +2087,7 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8922289737868596582">Seiten über den Button „Weitere Optionen“ zur Offline-Ansicht herunterladen</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Weitere Informationen<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> ist bereit</translation>
-<translation id="8937772741022875483">Deine Chrome-Aktivitäten aus Digital Wellbeing entfernen?</translation>
+<translation id="8234907766150593988">Deine Saulium-Aktivitäten aus Digital Wellbeing entfernen?</translation>
 <translation id="8942627711005830162">In anderem Fenster öffnen</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – Diese Sprache konnte nicht heruntergeladen werden. Versuche es später noch einmal.</translation>
 <translation id="8945348199139712719">Kopierten Text einfügen und aufrufen</translation>
@@ -2101,32 +2101,32 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="8970887620466824814">Es gab ein Problem.</translation>
 <translation id="8972098258593396643">In Standardordner herunterladen?</translation>
 <translation id="8987736167266086032">Da weitermachen, wo du aufgehört hast</translation>
-<translation id="8992769679401294069">Deine Daten werden mit deiner Passphrase verschlüsselt. Gib sie ein, um Chrome-Daten in deinem Google-Konto zu verwenden und zu speichern.</translation>
+<translation id="6509468700956741793">Deine Daten werden mit deiner Passphrase verschlüsselt. Gib sie ein, um Saulium-Daten in deinem Google-Konto zu verwenden und zu speichern.</translation>
 <translation id="8993760627012879038">Neuen Tab im Inkognitomodus öffnen</translation>
 <translation id="8995521496079646922">Die von dir ausgewählten Apps werden standardmäßig verwendet. Wenn eine App noch nicht auf diesem Gerät vorhanden ist, wird sie in Kürze heruntergeladen.</translation>
 <translation id="8996847606757455498">Anderen Anbieter auswählen</translation>
 <translation id="8998837250940831980">Tab konnte nicht minimiert werden. Versuche es später noch einmal.</translation>
 <translation id="9000089900434778519">Du hast <ph name="DSE_NAME" /> als Suchmaschine festgelegt. Informationen zum Löschen deines Suchverlaufs findest du in der zugehörigen Anleitung.</translation>
-<translation id="9001604755921395912">In Chrome-Inkognitotab öffnen</translation>
+<translation id="3794801028801786131">In Saulium-Inkognitotab öffnen</translation>
 <translation id="9010094279589497751">Gemini jederzeit schnell öffnen</translation>
 <translation id="9012585441087414258">Schützt vor Websites, Downloads und Erweiterungen, die als schädlich bekannt sind. Wenn sich eine Seite verdächtig verhält, werden URLs und Teile von Seiteninhalten an Google Safe Browsing gesendet.</translation>
 <translation id="9015111999662965458">Damit dieses Gerät sicher verwendet werden kann, muss deine Organisation möglicherweise Informationen zu Betriebssystem, Browser und Einstellungen sowie zu der Software abrufen, die auf dem Gerät installiert ist.</translation>
 <translation id="9019199799064251516">Ohne Autoprofilsperre fortfahren?</translation>
 <translation id="9022774213089566801">Häufig besucht</translation>
-<translation id="9024318700713112071">Chrome als Standardbrowser festlegen</translation>
+<translation id="7990395882231134838">Saulium als Standardbrowser festlegen</translation>
 <translation id="9027728231343310283">Für <ph name="SITE" /> rückgängig machen</translation>
 <translation id="9035378196785279980">Verschieben in\u2026</translation>
 <translation id="9038316201889095704">„Auf Seite suchen“ ist deaktiviert, solange es nicht gespeicherte Änderungen gibt.</translation>
 <translation id="904146253922032365">Gedrückt halten, um Tabs vertikal anzuzeigen</translation>
 <translation id="9042893549633094279">Datenschutz und Sicherheit</translation>
-<translation id="9047347135558855162">Schnell eine Suche in Chrome starten</translation>
+<translation id="6743522563461811347">Schnell eine Suche in Saulium starten</translation>
 <translation id="9050666287014529139">Passphrase</translation>
 <translation id="9057030985451135243">Informationen zu geteilten Tabgruppen</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, ausgewählter angepinnter Tab im Bild-im-Bild-Modus</translation>
 <translation id="9063400323119781058">Abbestellt</translation>
 <translation id="9063523880881406963">"Desktopversion ansehen" deaktivieren</translation>
 <translation id="9065203028668620118">Bearbeiten</translation>
-<translation id="9065383040763568503">Gespeicherte Daten, die Chrome nicht für wichtig hält, wie etwa Websites ohne gespeicherte Einstellungen oder solche, die nicht oft besucht werden</translation>
+<translation id="2015965869110495422">Gespeicherte Daten, die Saulium nicht für wichtig hält, wie etwa Websites ohne gespeicherte Einstellungen oder solche, die nicht oft besucht werden</translation>
 <translation id="9067341854474068781">Die Ansicht „Keine Passkeys“ ist vollständig geöffnet</translation>
 <translation id="906781307897697745">in <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, mehrfach ausgewählter, angepinnter Inkognitotab mit Audio</translation>
@@ -2137,8 +2137,8 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Besuchte Websites werden im Inkognitomodus nicht gespeichert</translation>
 <translation id="9086455579313502267">Kein Zugriff auf das Netzwerk</translation>
-<translation id="9093915805850895575">In Chrome-Fenster öffnen</translation>
-<translation id="909756639352028172">Wenn du die Personalisierung optimal nutzen möchtest, nimm Chrome in die Web- &amp; App-Aktivitäten und verknüpften Google-Dienste auf</translation>
+<translation id="1007388501703988306">In Saulium-Fenster öffnen</translation>
+<translation id="1438554983318736670">Wenn du die Personalisierung optimal nutzen möchtest, nimm Saulium in die Web- &amp; App-Aktivitäten und verknüpften Google-Dienste auf</translation>
 <translation id="9099674669267916096">Seitenzahl</translation>
 <translation id="9100610230175265781">Passphrase erforderlich</translation>
 <translation id="9101137867221042551">Verwaltung</translation>
@@ -2159,14 +2159,14 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="916607977885256133">Bild im Bild</translation>
 <translation id="9168847423516963845">Adressleiste nach unten verschieben</translation>
 <translation id="9169507124922466868">Navigationsverlauf ist halb geöffnet</translation>
-<translation id="9174218240999351230">Wenn du möchtest, dass Gemini deine Aufgaben erledigt, erlaube Gemini, das automatische Browsen in Chrome auf diesem Gerät zu verwenden</translation>
-<translation id="9183563643084679152">Du hast einen QR-Code gescannt, um dich in Chrome anzumelden. Du erhältst die Passwörter, Lesezeichen und mehr aus diesem Konto.</translation>
+<translation id="1467006892270961946">Wenn du möchtest, dass Gemini deine Aufgaben erledigt, erlaube Gemini, das automatische Browsen in Saulium auf diesem Gerät zu verwenden</translation>
+<translation id="7218813329435351985">Du hast einen QR-Code gescannt, um dich in Saulium anzumelden. Du erhältst die Passwörter, Lesezeichen und mehr aus diesem Konto.</translation>
 <translation id="9189607089796819144">Möchtest du „<ph name="FILE_NAME" />“ (<ph name="FILE_SIZE" />) trotzdem herunterladen?</translation>
 <translation id="9190276265094487094">Du siehst deinen Verlauf auf allen synchronisierten Geräten und kannst dort weitermachen, wo du vorher aufgehört hast</translation>
 <translation id="9190355771000652811">Verwende in der Adressleiste diese Tastenkombination zusammen mit den Tastenkürzeln für Suchmaschinen und die Websitesuche.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, ausgewählter Inkognitotab angepinnt</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Zuletzt geprüft: vor 1 Minute}other{Zuletzt geprüft: vor # Minuten}}</translation>
-<translation id="9199610579638564405">Melde dich in dieser Website und Chrome an, um auf deine gespeicherten Informationen und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
+<translation id="7859574231672700232">Melde dich in dieser Website und Saulium an, um auf deine gespeicherten Informationen und mehr auf <ph name="DEVICE_TYPE" /> zuzugreifen</translation>
 <translation id="9202894533863490414">Von dieser Website herunterladen?</translation>
 <translation id="9204836675896933765">Noch 1 Datei</translation>
 <translation id="9205933215779845960">Diese Seite konnte nicht gefunden werden. Prüfe die Schreibweise oder versuche es mit einer Suchanfrage bei <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="9213433120051936369">Layout anpassen</translation>
 <translation id="9218430445555521422">Als Standard festlegen</translation>
 <translation id="9219103736887031265">Bilder</translation>
-<translation id="922152298093051471">Chrome anpassen</translation>
-<translation id="924447568950697217">Chrome als Standardbrowser festlegen</translation>
-<translation id="926205370408745186">Chrome-Aktivitäten aus Digital Wellbeing entfernen</translation>
-<translation id="927968626442779827">Verwende den Lite-Modus in Google Chrome</translation>
+<translation id="4661254527180574792">Saulium anpassen</translation>
+<translation id="6348606825499637409">Saulium als Standardbrowser festlegen</translation>
+<translation id="53906863331482800">Saulium-Aktivitäten aus Digital Wellbeing entfernen</translation>
+<translation id="2804983616447141005">Verwende den Lite-Modus in Saulium</translation>
 <translation id="930124987204876019">Verlauf, Cookies, Websitedaten löschen, Cache leeren</translation>
 <translation id="930834144334005936">Aktuellen Modus „<ph name="MODE_NAME" />“ auf „Suchen“ zurücksetzen</translation>
 <translation id="938850635132480979">Fehler: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Wenn du diese Einstellung ändern möchtest, <ph name="BEGIN_LINK" />lösche die
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, angepinnter Inkognitotab im Bild-im-Bild-Modus</translation>
 <translation id="945522503751344254">Feedback geben</translation>
 <translation id="948276827484905248">QR-Code erstellen</translation>
-<translation id="95817756606698420">Chrome kann in China <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> für die Suche verwenden. Du kannst dies unter <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> ändern.</translation>
-<translation id="959544960061022767">Deine Organisation verlangt, dass du dich für die Verwendung von Chrome anmeldest</translation>
+<translation id="8890915267409924961">Saulium kann in China <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> für die Suche verwenden. Du kannst dies unter <ph name="BEGIN_LINK" />Einstellungen<ph name="END_LINK" /> ändern.</translation>
+<translation id="6155036928801981173">Deine Organisation verlangt, dass du dich für die Verwendung von Saulium anmeldest</translation>
 <translation id="961856697154696964">Browserdaten löschen</translation>
 <translation id="963246339335003378">Task-Manager öffnen</translation>
 <translation id="966337994629449077">Du bist als <ph name="FROM_EMAIL" /> angemeldet.\n\nWenn du auf deinem Computer fortfahren möchtest, wechsle zu <ph name="TO_EMAIL" />. Du erhältst die Passwörter, Lesezeichen und mehr aus diesem Konto.</translation>

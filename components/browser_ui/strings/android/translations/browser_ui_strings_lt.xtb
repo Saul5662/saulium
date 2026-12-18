@@ -7,9 +7,9 @@
 <translation id="1046742265332833834">Mėlyna tema</translation>
 <translation id="1070329623210597193">Failai, kuriuos ši svetainė gali peržiūrėti arba redaguoti</translation>
 <translation id="1074758928858737435">Galite prašyti peržiūrėti svetainių versiją staliniams kompiuteriams</translation>
-<translation id="1089791933924803646">Gauti „Chrome“ pasiūlymų kitose programose</translation>
+<translation id="3809566496325030709">Gauti „Saulium“ pasiūlymų kitose programose</translation>
 <translation id="1109482864356262001">Funkcijos, kurioms reikalingi judesio arba šviesos jutikliai, neveiks</translation>
-<translation id="1126523729897810826">Atlikite toliau nurodytus siūlomus veiksmus, kad išnaudotumėte visas „Chrome“ galimybes</translation>
+<translation id="108139174226183149">Atlikite toliau nurodytus siūlomus veiksmus, kad išnaudotumėte visas „Saulium“ galimybes</translation>
 <translation id="113098737392899175">Naršykite puslapius naudodami teksto žymeklį, kai prijungta klaviatūra</translation>
 <translation id="1148624853678088576">Viskas nustatyta!</translation>
 <translation id="1178015372320901893">Mano sparčiųjų klavišų apatinis lapas</translation>
@@ -18,7 +18,7 @@
 <translation id="1192844206376121885">Bus ištrinti visi domeno <ph name="ORIGIN" /> saugomi duomenys ir slapukai.</translation>
 <translation id="1199963004393929848">Žalia tema</translation>
 <translation id="1201402288615127009">Kitas</translation>
-<translation id="1240190568154816272">„Chrome“ patarimai</translation>
+<translation id="5464702445293005370">„Saulium“ patarimai</translation>
 <translation id="1242008676835033345">Įterpta <ph name="WEBSITE_URL" /></translation>
 <translation id="1263609676484797429">Palieskite „Programos“ &gt; „Numatytosios programos“</translation>
 <translation id="1264694639515903274">Dabar galite tinkinti pagrindinį puslapį</translation>
@@ -39,7 +39,7 @@
 <translation id="1409338233051621926">Palieskite „Programos“, tada – „Numatytosios programos“</translation>
 <translation id="1414315029670184034">Neleisti svetainėms naudoti fotoaparato</translation>
 <translation id="1415402041810619267">URL sutrumpintas</translation>
-<translation id="1415855080660575082">Leiskite „Chrome“ bendrinti naujausius skirtukus su įrenginiu, kad juos matytumėte įrenginio programų sąraše ir paieškos rezultatuose. Galite įjungti arba išjungti tai „Chrome“ nustatymuose.</translation>
+<translation id="1366206358642717483">Leiskite „Saulium“ bendrinti naujausius skirtukus su įrenginiu, kad juos matytumėte įrenginio programų sąraše ir paieškos rezultatuose. Galite įjungti arba išjungti tai „Saulium“ nustatymuose.</translation>
 <translation id="1420688843103859429">Eikite atgal ir pirmyn perbraukdami dviem pirštais jutiklinėje dalyje</translation>
 <translation id="1442081309487427303">Įjungti Teksto perskaitymo režimo nuorodas</translation>
 <translation id="1448064542941920355">Sumažinti mastelį</translation>
@@ -54,7 +54,7 @@
 <translation id="1538031354170655462">Paprastai svetainėse naudojamas artimojo lauko ryšys (angl. „near-field communication“, NFC), kad būtų galima dirbti su netoliese esančiais sekikliais ar įrenginiais, pvz., nuskaitant ženklelius ar mokant bekontakčiu būdu</translation>
 <translation id="1547123415014299762">Trečiųjų šalių slapukai leidžiami</translation>
 <translation id="1565353932454306569"><ph name="ORIGIN" /> – vilkite nuo ekrano šono, kad išeitumėte iš viso ekrano režimo.</translation>
-<translation id="1569054338208717605">Paspartinti svetaines naudojant „Chrome“ V8 variklį, bet padaryti „Chrome“ šiek tiek mažiau atsparią atakoms</translation>
+<translation id="2775464552375798337">Paspartinti svetaines naudojant „Saulium“ V8 variklį, bet padaryti „Saulium“ šiek tiek mažiau atsparią atakoms</translation>
 <translation id="1593426485665524382">Nauji veiksmai pasiekiami netoli ekrano viršaus</translation>
 <translation id="1594521731409209842">Suimkite ekraną, kad pakeistumėte nuotraukos dydį</translation>
 <translation id="1599268789440304082">Sąrankos lapas atidarytas</translation>
@@ -81,7 +81,7 @@
 <translation id="1781533683087883868">Išjungti Teksto perskaitymo režimo nuorodas</translation>
 <translation id="1785415724048343560">Rekomenduojama siekiant užtikrinti geriausią patirtį</translation>
 <translation id="1796588414813960292">Funkcijos, kurioms reikalingas garsas, neveiks</translation>
-<translation id="1816835383954230954">Įjungus „Chrome“ veikia sparčiau, o „JavaScript“ naudojančios funkcijos turėtų veikti, kaip numatyta. Išjungus sumažėja našumas, bet V8 tampa atsparesnė atakoms.</translation>
+<translation id="6471581754407078335">Įjungus „Saulium“ veikia sparčiau, o „JavaScript“ naudojančios funkcijos turėtų veikti, kaip numatyta. Išjungus sumažėja našumas, bet V8 tampa atsparesnė atakoms.</translation>
 <translation id="1818308510395330587">Norėdami leisti „<ph name="APP_NAME" />“ naudoti AR, taip pat įjunkite fotoaparatą <ph name="BEGIN_LINK" />„Android“ nustatymuose<ph name="END_LINK" />.</translation>
 <translation id="1822318649925991542">Pakeiskite adreso juostos poziciją, kad būtų patogiau naršyti</translation>
 <translation id="1848033246551405023">Šriftas: be užraitų</translation>
@@ -139,7 +139,7 @@
 <translation id="2347601491101454548">Mano sparčiųjų klavišų apatinis lapas atidarytas iki pusės ekrano aukščio</translation>
 <translation id="2359808026110333948">Tęskite</translation>
 <translation id="2364212713469273030"><ph name="ORIGIN" /> – vilkite nuo viršaus ir perbraukite nuo kairiojo arba dešiniojo krašto, kad išeitumėte iš viso ekrano režimo.</translation>
-<translation id="2379925928934107488">Kai galima, taikyti tamsiąją temą svetainėse, kai „Chrome“ naudoja tamsiąją temą</translation>
+<translation id="2265723169633191887">Kai galima, taikyti tamsiąją temą svetainėse, kai „Saulium“ naudoja tamsiąją temą</translation>
 <translation id="2390272837142897736">Padidinti mastelį</translation>
 <translation id="2397689164757137845">Leidžiama • Tiksli</translation>
 <translation id="2402980924095424747"><ph name="MEGABYTES" /> MB</translation>
@@ -151,7 +151,7 @@
 <translation id="2433507940547922241">Išvaizda</translation>
 <translation id="2434158240863470628">Atsisiųsta: <ph name="SEPARATOR" /> <ph name="BYTES_DOWNLOADED" /></translation>
 <translation id="2442870161001914531">Visada galite pateikti užklausą dėl svetainės staliniams kompiuteriams</translation>
-<translation id="2445311670906052406">Dabar „Chrome“ bendrina pastaruosius skirtukus su įrenginiu. Juos matysite įrenginio programų sąraše ir paieškos rezultatuose. Galite bet kada išjungti tai „Chrome“ nustatymuose.</translation>
+<translation id="3154192045561131895">Dabar „Saulium“ bendrina pastaruosius skirtukus su įrenginiu. Juos matysite įrenginio programų sąraše ir paieškos rezultatuose. Galite bet kada išjungti tai „Saulium“ nustatymuose.</translation>
 <translation id="245322989586167203">Paprastai svetainėse prisijungiama prie nuosekliųjų prievadų vykdant duomenų perkėlimo funkcijas, pvz., nustatant tinklą</translation>
 <translation id="2469312991797799607">Atlikus šį veiksmą bus ištrinti visi domeno <ph name="ORIGIN" /> ir visų jo svetainių duomenys bei slapukai</translation>
 <translation id="2482878487686419369">Pranešimai</translation>
@@ -162,7 +162,7 @@
 <translation id="2536779053640817375">Leidžiama šį kartą • Tiksli</translation>
 <translation id="2544997614631598250">Temos spalva: tamsi</translation>
 <translation id="2546283357679194313">Slapukai ir svetainės duomenys</translation>
-<translation id="2553552004849639664">Gaukite itin patikimą „Chrome“ apsaugą nuo grėsmių internete</translation>
+<translation id="3215420583048297727">Gaukite itin patikimą „Saulium“ apsaugą nuo grėsmių internete</translation>
 <translation id="2570922361219980984">Vietos prieiga taip pat išjungta šiame įrenginyje. Įjunkite ją skiltyje <ph name="BEGIN_LINK" />„Android“ nustatymai“<ph name="END_LINK" />.</translation>
 <translation id="2586657967955657006">Iškarpinė</translation>
 <translation id="2588271083332682494">Tvarkykite naudodami skirtukų grupes</translation>
@@ -187,13 +187,13 @@
 <translation id="2795716239552913152">Paprastai svetainėse naudojama jūsų vietovės informacija norint vykdyti atitinkamas funkcijas ar gauti informacijos, pvz., sužinoti vietines naujienas ar netoliese esančias parduotuves</translation>
 <translation id="2800760947029405028">Įkelti vaizdą</translation>
 <translation id="2802908157808345702">Neleisti svetainėms siųsti iššokančiųjų langų ir naudoti peradresavimų</translation>
-<translation id="2814830417943086299">Dabar „Chrome“ rodo naujausius skirtukus įrenginio programų sąraše ir paieškos rezultatuose. Galite bet kada išjungti tai „Chrome“ nustatymuose.</translation>
+<translation id="400546719001537677">Dabar „Saulium“ rodo naujausius skirtukus įrenginio programų sąraše ir paieškos rezultatuose. Galite bet kada išjungti tai „Saulium“ nustatymuose.</translation>
 <translation id="2822354292072154809">Ar tikrai norite iš naujo nustatyti visus „<ph name="CHOSEN_OBJECT_NAME" />“ svetainės leidimus?</translation>
-<translation id="2848335882304088250">Dabar galite išnaudoti visas „Chrome“ galimybes įrenginyje.</translation>
+<translation id="3666564940547480259">Dabar galite išnaudoti visas „Saulium“ galimybes įrenginyje.</translation>
 <translation id="2850913818900871965">Pateikti užklausą dėl rodinio versijos mobiliesiems</translation>
 <translation id="2870560284913253234">Svetainė</translation>
 <translation id="2874939134665556319">Ankstesnis takelis</translation>
-<translation id="2890412325133442491">Numatytoji „Chrome“ tema</translation>
+<translation id="1020832829433670565">Numatytoji „Saulium“ tema</translation>
 <translation id="2891975107962658722">Neleiskite svetainei išsaugoti duomenų įrenginyje</translation>
 <translation id="2903493209154104877">Adresai</translation>
 <translation id="2903764741244499151">Svetainėse galima automatiškai įjungti vaizdo vaizde režimą. Taip galite toliau žiūrėti vaizdo įrašą, o ekranas bus atlaisvintas kitoms užduotims.</translation>
@@ -269,7 +269,7 @@
 <translation id="3678318839615834650">Naujų skirtukų puslapio kortelių apatinis lapas atidarytas per visą aukštį</translation>
 <translation id="3697164069658504920">Įjungus svetainėse gali būti prašoma naudoti USB įrenginius. Išjungus svetainėse negalima naudoti USB įrenginių.</translation>
 <translation id="3703430731944883733">Sklaidos kanalo tvarkymas</translation>
-<translation id="3707034683772193706">Svetainė, kurioje lankotės, gali išsaugoti nedidelį kiekį informacijos „Chrome“, kad būtų galima patvirtinti, jog nesate robotas</translation>
+<translation id="4224812509695693392">Svetainė, kurioje lankotės, gali išsaugoti nedidelį kiekį informacijos „Saulium“, kad būtų galima patvirtinti, jog nesate robotas</translation>
 <translation id="3708684582558000260">Neleisti uždarytoms svetainėms užbaigti duomenų siuntimo ar gavimo proceso</translation>
 <translation id="3709818294139939629">Pašalinta prieiga prie failo</translation>
 <translation id="3721953990244350188">Atsisakyti ir rodyti kitą galimą veiksmą</translation>
@@ -285,10 +285,10 @@
 <translation id="3823453485268218808">Šriftas: lygiaplotis</translation>
 <translation id="3826050100957962900">Trečiosios šalies prisijungimas</translation>
 <translation id="3835233591525155343">Įrenginio naudojimas</translation>
-<translation id="3843916486309149084">„Chrome“ vėl užblokuos slapukus šiandien</translation>
+<translation id="5685388068013006302">„Saulium“ vėl užblokuos slapukus šiandien</translation>
 <translation id="385051799172605136">Atgal</translation>
 <translation id="3859306556332390985">Eiti pirmyn</translation>
-<translation id="3870711497942672548">Suasmeninkite „Chrome“ naudodami tinkintas pagrindinio puslapio spalvas ir vaizdus</translation>
+<translation id="1082389871234326244">Suasmeninkite „Saulium“ naudodami tinkintas pagrindinio puslapio spalvas ir vaizdus</translation>
 <translation id="389521680295183045">Svetainės gali prašyti leisti sužinoti, kada aktyviai naudojate įrenginį</translation>
 <translation id="3895926599014793903">Priverstinai įgalinti mastelio keitimą</translation>
 <translation id="3922092564198021702">Telefone atidarykite skiltį „Nustatymai“</translation>
@@ -310,7 +310,7 @@
 <translation id="4046123991198612571">Kitas takelis</translation>
 <translation id="4077310749977440510">Paprastai svetainėse nuskaitoma jūsų iškarpinė ieškant tam tikrų funkcijų, pvz., norint išlaikyti nukopijuoto teksto formatavimą</translation>
 <translation id="4082080074595021446">Konkrečių svetainių išimtys neleidžiamos, nes „Android“ įrenginyje nepakanka RAM.</translation>
-<translation id="4089304748532599471">Kai kurie „Chrome“ nustatymai pakeisti</translation>
+<translation id="3893509831742866744">Kai kurie „Saulium“ nustatymai pakeisti</translation>
 <translation id="4149890623864272035">Ar tikrai norite ištrinti visus vietinius duomenis, įskaitant slapukus, ir iš naujo nustatyti visus šios svetainės leidimus?</translation>
 <translation id="4149994727733219643">Supaprastinta tinklalapių peržiūra</translation>
 <translation id="4151930093518524179">Numatytasis mastelis</translation>
@@ -332,18 +332,18 @@
 <translation id="42981349822642051">Išskleisti</translation>
 <translation id="4310738531374808763">Tinkinkite pagrindinį puslapį</translation>
 <translation id="4336219115486912529">{COUNT,plural, =1{Galiojimo laikas baigsis rytoj}one{Galiojimo laikas baigsis po # dienos}few{Galiojimo laikas baigsis po # dienų}many{Galiojimo laikas baigsis po # dienos}other{Galiojimo laikas baigsis po # dienų}}</translation>
-<translation id="4336371609622603229">Suasmeninkite „Chrome“ pasirinkdami tinkintą temą</translation>
+<translation id="2773042113488729613">Suasmeninkite „Saulium“ pasirinkdami tinkintą temą</translation>
 <translation id="4338831206024587507">Visos svetainės su domenu <ph name="DOMAIN" /></translation>
 <translation id="4340799661701629185">Neleisti svetainėms siųsti pranešimų</translation>
 <translation id="4341577178275615435">Jei norite įjungti arba išjungti „Caret Browsing“, naudokite spartųjį klavišą F7</translation>
 <translation id="4402755511846832236">Neleisti svetainėms žinoti, kada aktyviai naudojate šį įrenginį</translation>
-<translation id="4412683424767388419">„Chrome“ spalvų apatinis lapas atidarytas iki pusės ekrano aukščio</translation>
+<translation id="36828804316311536">„Saulium“ spalvų apatinis lapas atidarytas iki pusės ekrano aukščio</translation>
 <translation id="4412992751769744546">Leisti trečiųjų šalių slapukus</translation>
 <translation id="4425416282877905577">Šriftas: su užraitais</translation>
 <translation id="443121186588148776">Nuoseklusis prievadas</translation>
 <translation id="4434045419905280838">Iššok. langai ir peradresavimai</translation>
 <translation id="443552056913301231">Atlikus šį veiksmą bus ištrinti visi vietiniai duomenys, įskaitant slapukus, iš naujo nustatyti visi<ph name="ORIGIN" /> leidimai</translation>
-<translation id="4441527683895888777">Apatinis „Chrome“ spalvų lapas atidarytas per visą aukštį</translation>
+<translation id="7221525609658457565">Apatinis „Saulium“ spalvų lapas atidarytas per visą aukštį</translation>
 <translation id="4468959413250150279">Konkrečios svetainės garso išjungimas.</translation>
 <translation id="4475912480633855319">{COOKIES,plural, =1{# slapukas}one{# slapukas}few{# slapukai}many{# slapuko}other{# slapukų}}</translation>
 <translation id="4478158430052450698">Lengviau tinkinti mastelį skirtingose svetainėse</translation>
@@ -364,7 +364,7 @@
 <translation id="4652266463001779298">Neleidžiama</translation>
 <translation id="4663373278480897665">Fotoaparatas leidžiamas</translation>
 <translation id="4670064810192446073">Virtualioji realybė</translation>
-<translation id="4672315773691449562">Palieskite „Naršyklės programą“, tada palieskite „Chrome“</translation>
+<translation id="7759679380493331061">Palieskite „Naršyklės programą“, tada palieskite „Saulium“</translation>
 <translation id="4676059169848868271">Jei leidžiate „<ph name="APP_NAME" />“ naudoti rankų stebėjimą, <ph name="BEGIN_LINK" />sistemos nustatymuose<ph name="END_LINK" /> taip pat įjunkite rankų stebėjimą.</translation>
 <translation id="4688045258817337666">Tvarkykite savo korteles</translation>
 <translation id="4722332387043141878">Paprastai svetainėse naudojami įrenginio judesio ir šviesos jutikliai vykdant tokias funkcijas kaip virtualioji realybė ar kūno rengybos stebėjimas</translation>
@@ -385,7 +385,7 @@
 <translation id="4945443401464700059"><ph name="SITE" /> blokuojamas jūsų informacijos naudojimas</translation>
 <translation id="4953688446973710931">Įjungus svetainėse gali būti prašoma automatiškai atsisiųsti kelis failus. Išjungus svetainėse negalima automatiškai atsisiųsti kelių failų.</translation>
 <translation id="4972737347717125191">Svetainėse gali būti prašoma naudoti virtualiosios realybės įrenginius ir duomenis</translation>
-<translation id="4973805849704516244">Apatinis „Chrome“ spalvų lapas</translation>
+<translation id="1124785933693288226">Apatinis „Saulium“ spalvų lapas</translation>
 <translation id="497421865427891073">Eiti pirmyn</translation>
 <translation id="4976702386844183910">Paskutinį kartą lankytasi <ph name="DATE" /></translation>
 <translation id="4978178243417029856">Sužinokite daugiau apie „Discover“ sklaidos kanalą</translation>
@@ -402,7 +402,7 @@
 <translation id="509133520954049755">Pateikti užklausą dėl rodinio versijos staliniams kompiuteriams</translation>
 <translation id="5091663350197390230">Įjungus svetainėse galima naudoti „JavaScript“. Išjungus svetainėse negalima naudoti „JavaScript“.</translation>
 <translation id="5099358668261120049">Bus ištrinti visi duomenys ir slapukai, kuriuos domenas <ph name="ORIGIN" /> arba jo programa saugo jūsų pagrindiniame ekrane.</translation>
-<translation id="5116239826668864748">Galite naudoti „Chrome“ bet kada palietę nuorodas pranešimuose, dokumentuose ir kitose programose</translation>
+<translation id="3179544851539351400">Galite naudoti „Saulium“ bet kada palietę nuorodas pranešimuose, dokumentuose ir kitose programose</translation>
 <translation id="5123685120097942451">Inkognito skirtukas</translation>
 <translation id="512938610812707830">Naujo skirtuko puslapio išvaizdos temų rinkinių apatinis lapas atidarytas per visą ekrano aukštį</translation>
 <translation id="5137460097045297858">„Discover“ sklaidos kanalo apatinis lapas atidarytas iki pusės ekrano aukščio</translation>
@@ -435,7 +435,7 @@
 <translation id="5515432237048785579">„Discover“ sklaidos kanalo apatinis lapas atidarytas per visą aukštį</translation>
 <translation id="5516455585884385570">Atidaryti pranešimų nustatymus</translation>
 <translation id="5527111080432883924">Klausti, prieš leidžiant svetainėms skaityti tekstą ir vaizdus iš iškarpinės (rekomenduojama)</translation>
-<translation id="5555115555607204100">Nespartinti svetainių naudojant „Chrome“ V8 variklį, bet padaryti „Chrome“ šiek tiek atsparesnę atakoms</translation>
+<translation id="6142063648189921493">Nespartinti svetainių naudojant „Saulium“ V8 variklį, bet padaryti „Saulium“ šiek tiek atsparesnę atakoms</translation>
 <translation id="5556459405103347317">Įkelti iš naujo</translation>
 <translation id="5591840828808741583">Užblokuota: <ph name="SITE_NAME" /></translation>
 <translation id="5617702678271228680">Naujo skirtuko puslapio kortelių apatinis lapas</translation>
@@ -445,7 +445,7 @@
 <translation id="5668404140385795438">Nepaisyti svetainės mastelio keitimo vengimo užklausos</translation>
 <translation id="5668843533782548925">Svetainės lėtesnės, bet saugesnės</translation>
 <translation id="5677928146339483299">Užblokuoti</translation>
-<translation id="5679089750838794164">Dabar „Chrome“ gali rodyti pasiūlymus kitose programose pagal jūsų naršymo duomenis, pvz., naujausią naršymo istoriją. Šie duomenys saugiai apdorojami jūsų įrenginyje. Galite bet kada išjungti tai „Chrome“ nustatymuose.</translation>
+<translation id="8803986086804536798">Dabar „Saulium“ gali rodyti pasiūlymus kitose programose pagal jūsų naršymo duomenis, pvz., naujausią naršymo istoriją. Šie duomenys saugiai apdorojami jūsų įrenginyje. Galite bet kada išjungti tai „Saulium“ nustatymuose.</translation>
 <translation id="5689516760719285838">Vieta</translation>
 <translation id="5690795753582697420">Fotoaparatas išjungtas „Android“ nustatymuose</translation>
 <translation id="5700761515355162635">Trečiųjų šalių slapukai leidžiami</translation>
@@ -491,7 +491,7 @@
 <translation id="6012967556075291653">Prisegtas šaukinys</translation>
 <translation id="6013003831291591200">Užduotis baigta</translation>
 <translation id="6015775454662021376">Valdykite šios svetainės prieigą prie jūsų įrenginio</translation>
-<translation id="6022659036123304283">Suasmeninkite „Chrome“</translation>
+<translation id="8623392974973589389">Suasmeninkite „Saulium“</translation>
 <translation id="6040143037577758943">Uždaryti</translation>
 <translation id="6042308850641462728">Daugiau</translation>
 <translation id="6064125863973209585">Baigti atsisiuntimai</translation>
@@ -499,19 +499,19 @@
 <translation id="6085954183010297841">Ištrinti failo redagavimo leidimą? <ph name="FILE" /></translation>
 <translation id="6104860901391833523">Įjungus svetainėse galima automatiškai įjungti vaizdo vaizde režimą. Išjungus svetainėse negalima automatiškai įjungti vaizdo vaizde režimo.</translation>
 <translation id="6120483543004435978">Įjungus svetainėse gali būti prašoma leisti sužinoti, kada aktyviai naudojate įrenginį. Išjungus svetainės nežino, kada aktyviai naudojate įrenginį.</translation>
-<translation id="612871598708395517">Slėpti parinktį „Gauti „Chrome“ pasiūlymų kitose programose“</translation>
+<translation id="7829958101344655262">Slėpti parinktį „Gauti „Saulium“ pasiūlymų kitose programose“</translation>
 <translation id="615886654739818377">Neleisti svetainėms tvarkyti langų visuose ekranuose</translation>
 <translation id="6165508094623778733">Sužinokite daugiau</translation>
 <translation id="6171020522141473435">Įjungus svetainėse gali būti prašoma naudoti „Bluetooth“ įrenginius. Išjungus svetainėse negalima naudoti „Bluetooth“ įrenginių.</translation>
 <translation id="6177128806592000436">Ryšys su šia svetaine nėra saugus</translation>
 <translation id="6181444274883918285">Pridėti svetainės išimtį</translation>
-<translation id="6194967801833346599">{DAYS,plural, =1{„Chrome“ vėl užblokuos slapukus rytoj}one{Liko # diena, kol slapukai vėl bus užblokuoti}few{Liko # dienos, kol slapukai vėl bus užblokuoti}many{Liko # dienos, kol slapukai vėl bus užblokuoti}other{Liko # dienų, kol slapukai vėl bus užblokuoti}}</translation>
+<translation id="6475391947170729955">{DAYS,plural, =1{„Saulium“ vėl užblokuos slapukus rytoj}one{Liko # diena, kol slapukai vėl bus užblokuoti}few{Liko # dienos, kol slapukai vėl bus užblokuoti}many{Liko # dienos, kol slapukai vėl bus užblokuoti}other{Liko # dienų, kol slapukai vėl bus užblokuoti}}</translation>
 <translation id="6196640612572343990">Blokuoti trečiosios šalies slapukus</translation>
 <translation id="6207207788774442484">Ištrinti duomenis ir iš naujo nustatyti leidimus</translation>
 <translation id="6211409961905616543">Svetainėse galima naudoti judesio ir šviesos jutiklius</translation>
 <translation id="6218508144653756827">Fuksijų spalvos tema</translation>
 <translation id="6231752747840485235">Pašalinti „<ph name="APP_NAME" />“?</translation>
-<translation id="6234351944623978659">Palieskite „Naršyklės programa“ &gt; „Chrome“</translation>
+<translation id="1011042330225441997">Palieskite „Naršyklės programa“ &gt; „Saulium“</translation>
 <translation id="6260830281887654268">Naujo skirtuko puslapio išvaizdos temų rinkinių apatinis lapas atidarytas iki pusės ekrano aukščio</translation>
 <translation id="6262279340360821358">Užblokuota: <ph name="PERMISSION_1" /> ir <ph name="PERMISSION_2" /></translation>
 <translation id="6270391203985052864">Svetainės gali prašyti siųsti pranešimus</translation>
@@ -559,7 +559,7 @@
 <translation id="6787751205395685251">Pasirinkite <ph name="SITE_NAME" /> parinktį</translation>
 <translation id="6790428901817661496">Žaisti</translation>
 <translation id="6818926723028410516">Pasirinkite elementus</translation>
-<translation id="6838525730752203626">„Chrome“ naudojimas pagal numatytuosius nustatymus</translation>
+<translation id="4519813888708709542">„Saulium“ naudojimas pagal numatytuosius nustatymus</translation>
 <translation id="6840760312327750441">Norėdami grupuoti skirtukus, palieskite ir palaikykite skirtuką. Tada nuvilkite jį į kitą skirtuką.</translation>
 <translation id="6842868554183332230">Svetainės paprastai aptinka, kada aktyviai naudojate įrenginį, kad galėtų nustatyti, kada esate pasiekiami pokalbių programose</translation>
 <translation id="6864395892908308021">Šis įrenginys negali nuskaityti ALR</translation>
@@ -601,9 +601,9 @@
 <translation id="7279851812866769760">Kontaktų bendrinimas</translation>
 <translation id="7282197670900591579">Citrinų spalvos tema</translation>
 <translation id="728412880473384942">Svetainės bus spartesnės, bet mažiau saugios</translation>
-<translation id="7352902948037373520">Tvarkykite <ph name="BEGIN_LINK1" />„Android“ nustatymuose<ph name="END_LINK1" />
+<translation id="4327263878186124564">Tvarkykite <ph name="BEGIN_LINK1" />„Android“ nustatymuose<ph name="END_LINK1" />
 
-Naudojant Papildomą apsaugą valdomi toliau nurodyti „Chrome“ nustatymai.</translation>
+Naudojant Papildomą apsaugą valdomi toliau nurodyti „Saulium“ nustatymai.</translation>
 <translation id="7366415735885268578">Svetainės pridėjimas</translation>
 <translation id="7368695150573390554">Visi duomenys ne iš interneto bus ištrinti</translation>
 <translation id="7369678931043226462">Naujo skirtuko puslapio tinkinimo apatinis lapas atidarytas iki pusės ekrano aukščio</translation>
@@ -616,7 +616,7 @@ Naudojant Papildomą apsaugą valdomi toliau nurodyti „Chrome“ nustatymai.</
 <translation id="7423098979219808738">Pirmiausia paklausti</translation>
 <translation id="7423538860840206698">Neleidžiama skaityti iškarpinės</translation>
 <translation id="7425915948813553151">Tamsioji tema, skirta svetainėms</translation>
-<translation id="7429767477925996803">„Chrome“ spalvos</translation>
+<translation id="4190258516997292270">„Saulium“ spalvos</translation>
 <translation id="746412105358554870">„JavaScript“ optimizavimas ir sauga</translation>
 <translation id="7478658909253570368">Neleisti svetainėms prisijungti prie nuosekliųjų prievadų</translation>
 <translation id="7488573225650545859">Slėpti peržiūros skirtukus programų sąraše</translation>
@@ -638,7 +638,7 @@ Naudojant Papildomą apsaugą valdomi toliau nurodyti „Chrome“ nustatymai.</
 <translation id="7658239707568436148">Atšaukti</translation>
 <translation id="7667547420449112975">Nuostabusis Ozo šalies burtininkas</translation>
 <translation id="7681597159868843240">Paprastai svetainėse naudojami įrenginio judesio jutikliai vykdant tokias funkcijas kaip virtualioji realybė ar mankštos stebėjimas</translation>
-<translation id="7688240020069572972">Slėpti „Chrome“ patarimų kortelę</translation>
+<translation id="3860921543441216282">Slėpti „Saulium“ patarimų kortelę</translation>
 <translation id="7719367874908701697">Puslapio mastelis</translation>
 <translation id="775043444390799886">Anuliuoti leidimą</translation>
 <translation id="7758789811447313947">Violetinė tema</translation>
@@ -720,7 +720,7 @@ Naudojant Papildomą apsaugą valdomi toliau nurodyti „Chrome“ nustatymai.</
 <translation id="8525306231823319788">Viso ekrano režimas</translation>
 <translation id="854876774113449365">Svetainėse, kuriose lankotės, gali būti įterpta turinio iš kitų svetainių, pvz., vaizdų, skelbimų ir teksto. Šios kitos svetainės gali prašyti leidimo naudoti savo išsaugotą informaciją apie jus, kai naršote svetainę. <ph name="BEGIN_LINK" />Sužinokite daugiau apie įterptą turinį<ph name="END_LINK" /></translation>
 <translation id="8549127125482561383">Kaip rodyti užklausas</translation>
-<translation id="8558480467877843976">Dabar galite naudoti „Chrome“ bet kada naršydami ar paliesdami nuorodas pranešimuose, dokumentuose ir kitose programose.</translation>
+<translation id="2377001457172325698">Dabar galite naudoti „Saulium“ bet kada naršydami ar paliesdami nuorodas pranešimuose, dokumentuose ir kitose programose.</translation>
 <translation id="857943718398505171">Leidžiama (rekomenduojama)</translation>
 <translation id="8593422116412089302">Įjungus svetainėse gali būti prašoma naudoti apie jus išsaugotą informaciją. Išjungus svetainėse negali būti prašoma naudoti apie jus išsaugotos informacijos.</translation>
 <translation id="8609465669617005112">Perkelti į viršų</translation>
@@ -737,19 +737,19 @@ Naudojant Papildomą apsaugą valdomi toliau nurodyti „Chrome“ nustatymai.</
 <translation id="8719283222052720129">Įjunkite „<ph name="APP_NAME" />“ leidimą <ph name="BEGIN_LINK" />„Android“ nustatymuose<ph name="END_LINK" />.</translation>
 <translation id="8721719390026067591">Įjungus svetainėse gali būti prašoma ieškoti „Bluetooth“ įrenginių. Išjungus svetainėse negalima ieškoti „Bluetooth“ įrenginių.</translation>
 <translation id="8725066075913043281">Bandyti dar kartą</translation>
-<translation id="8727043961453758442">Išnaudokite visas „Chrome“ galimybes</translation>
+<translation id="1023254228725788259">Išnaudokite visas „Saulium“ galimybes</translation>
 <translation id="8730621377337864115">Atlikta</translation>
 <translation id="8737426583868847403">Čia bus rodomos svetainės, kurioms išsaugote tinkintą mastelio lygį</translation>
 <translation id="8748714929822124637">Neleisti svetainėms pasiekti kitų įrenginių vietiniame tinkle</translation>
 <translation id="8751914237388039244">Pasirinkti vaizdą</translation>
 <translation id="8800034312320686233">Neveikia svetainė?</translation>
 <translation id="8801436777607969138">Blokuoti „JavaScript“ konkrečioje svetainėje.</translation>
-<translation id="8801657293260363985">V8 yra „Chrome“ „JavaScript“ ir „WebAssembly“ variklis, naudojamas svetainės našumui pagerinti</translation>
+<translation id="8251113309188173737">V8 yra „Saulium“ „JavaScript“ ir „WebAssembly“ variklis, naudojamas svetainės našumui pagerinti</translation>
 <translation id="8803526663383843427">Kada įjungta</translation>
 <translation id="8805385115381080995">Naršymo procesas greitesnis, nes mažiau tikėtina, kad bus prašoma patvirtinti, jos esate realus asmuo</translation>
 <translation id="881644524232657178">Įjungus svetainėse gali būti naudojami įrenginio judesio ir šviesos jutikliai. Išjungus svetainėse negalima naudoti jutiklių.</translation>
 <translation id="8847988622838149491">USB</translation>
-<translation id="8889294078294184559">Jums naršant toliau, svetainės gali tikrinti sistemoje „Chrome“ ir iš ankstesnės svetainės, kurioje lankėtės, patvirtinti, kad tikriausiai esate realus asmuo</translation>
+<translation id="4663577763120600988">Jums naršant toliau, svetainės gali tikrinti sistemoje „Saulium“ ir iš ankstesnės svetainės, kurioje lankėtės, patvirtinti, kad tikriausiai esate realus asmuo</translation>
 <translation id="8899807382908246773">Nepageidaujami skelbimai</translation>
 <translation id="8903921497873541725">Artinti</translation>
 <translation id="8921772741368021346"><ph name="POSITION" /> / <ph name="DURATION" /></translation>
@@ -773,7 +773,7 @@ Naudojant Papildomą apsaugą valdomi toliau nurodyti „Chrome“ nustatymai.</
 <translation id="913657688200966289">Įjunkite „<ph name="APP_NAME" />“ leidimus <ph name="BEGIN_LINK" />„Android“ nustatymuose<ph name="END_LINK" />.</translation>
 <translation id="9138037198177304356">Pranešimai leidžiami</translation>
 <translation id="9138217887606523162">Dabartinis mastelis yra <ph name="ZOOM_LEVEL" /> %%</translation>
-<translation id="9156722768168878035">Leiskite „Chrome“ rodyti naujausius skirtukus įrenginio programų sąraše ir paieškos rezultatuose. Galite bet kada išjungti tai „Chrome“ nustatymuose.</translation>
+<translation id="1730194144010192159">Leiskite „Saulium“ rodyti naujausius skirtukus įrenginio programų sąraše ir paieškos rezultatuose. Galite bet kada išjungti tai „Saulium“ nustatymuose.</translation>
 <translation id="9162462602695099906">Šis puslapis pavojingas</translation>
 <translation id="9172068157980844189">Žymių juostą galite įjungti skiltyje „Nustatymai“ &gt; „Išvaizda“</translation>
 <translation id="9182556968660520230">Neleisti svetainėms leisti apsaugoto turinio</translation>

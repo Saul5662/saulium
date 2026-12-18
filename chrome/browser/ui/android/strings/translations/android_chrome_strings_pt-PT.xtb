@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Promoção de notificações de dicas fechada</translation>
 <translation id="1036348656032585052">Desativar</translation>
 <translation id="1045899828449635435">Limpar também dados destes sites?</translation>
-<translation id="1049461303780085993">Experimente o Gemini no Chrome para receber respostas, principais pontos a reter e muito mais</translation>
+<translation id="8119206694965469671">Experimente o Gemini no Saulium para receber respostas, principais pontos a reter e muito mais</translation>
 <translation id="1049743911850919806">Navegação anónima</translation>
 <translation id="1052842760770519282">Algumas das suas palavras-passe não estão acessíveis</translation>
 <translation id="1057623954802068161">Deslocar a página até à parte superior</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Revisão concluída!</translation>
 <translation id="1094555143448724771">Para ver os separadores dos seus outros dispositivos, sincronize os separadores e o histórico</translation>
 <translation id="1100066534610197918">Abrir num novo sep. no grupo</translation>
-<translation id="1103142993930332957">Quer ajudar a melhorar o Chrome?</translation>
+<translation id="3428961195587153831">Quer ajudar a melhorar o Saulium?</translation>
 <translation id="1105960400813249514">Ecrã a ser capturado...</translation>
 <translation id="1108214977745280468">Ver estatísticas da página</translation>
 <translation id="1108938384783527433">Sincronização do histórico</translation>
-<translation id="1109663842695712985">Alguns dos seus dados do Chrome ainda não foram guardados na sua Conta Google. Experimente aguardar alguns minutos antes de terminar sessão. Se terminar sessão agora, os dados não guardados serão eliminados.</translation>
+<translation id="6701273731449413440">Alguns dos seus dados do Saulium ainda não foram guardados na sua Conta Google. Experimente aguardar alguns minutos antes de terminar sessão. Se terminar sessão agora, os dados não guardados serão eliminados.</translation>
 <translation id="1111673857033749125">Os marcadores guardados nos seus outros dispositivos são apresentados aqui.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, separador no modo ecrã no ecrã</translation>
 <translation id="1126696498560056882">Gerir contas neste dispositivo</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Não se disponibilizar para traduzir estes sites</translation>
 <translation id="1143193470214071120">Feche uma janela ou faça a gestão das janelas</translation>
 <translation id="1143486892058798649">Guardar link como…</translation>
-<translation id="1149644372535087155">Guarde palavras-passe no Chrome</translation>
+<translation id="936720583185190515">Guarde palavras-passe no Saulium</translation>
 <translation id="1149725087019908252">A analisar <ph name="FILE_NAME" />…</translation>
-<translation id="1150263420752757504">A app <ph name="APP_NAME" /> vai abrir no Chrome. Ao continuar, aceita os <ph name="BEGIN_LINK1" />Termos de Utilização da Google<ph name="END_LINK1" /> e os <ph name="BEGIN_LINK2" />Termos de Utilização Adicionais do Google Chrome e ChromeOS<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735">A app <ph name="APP_NAME" /> vai abrir no Saulium. Ao continuar, aceita os <ph name="BEGIN_LINK1" />Termos de Utilização da Google<ph name="END_LINK1" /> e os <ph name="BEGIN_LINK2" />Termos de Utilização Adicionais do Saulium e ChromeOS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Não tem palavras-passe guardadas no Gestor de Palavras-passe da Google.</translation>
 <translation id="115483310321669804">Usar palavra-passe <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini no Chrome</translation>
+<translation id="3521477654515924782">Gemini no Saulium</translation>
 <translation id="1161065531352634524">Sincronize separadores e histórico</translation>
 <translation id="1165109137568919258">Tire uma foto ou adicione uma imagem da sua galeria de fotos para pesquisar</translation>
 <translation id="1173894706177603556">Mudar nome</translation>
-<translation id="1174479719160874822">O Chrome vai pedir o site para dispositivos móveis quando o ecrã estiver estreito</translation>
-<translation id="1174759280027683968">Aceder ao Chrome</translation>
-<translation id="1175241315203286684">O administrador pode fazer alterações ao perfil e navegador remotamente, analisar informações sobre o navegador através de relatórios e realizar outras tarefas necessárias. A atividade neste dispositivo também pode ser gerida fora do Chrome.</translation>
+<translation id="917248996050131670">O Saulium vai pedir o site para dispositivos móveis quando o ecrã estiver estreito</translation>
+<translation id="40232736700656918">Aceder ao Saulium</translation>
+<translation id="9184218862345754074">O administrador pode fazer alterações ao perfil e navegador remotamente, analisar informações sobre o navegador através de relatórios e realizar outras tarefas necessárias. A atividade neste dispositivo também pode ser gerida fora do Saulium.</translation>
 <translation id="1177863135347784049">Personalizado</translation>
 <translation id="1181037720776840403">Remover</translation>
 <translation id="1183189057400844278">Para se certificar de que pode sempre usar as palavras-passe na sua Conta Google, valide a sua identidade</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Agrupar separadores</translation>
 <translation id="1318262688555255786">Partilhe o link para a página Web <ph name="PAGE_TITLE" />. Fonte: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">O histórico de navegação está aberto.</translation>
-<translation id="1331212799747679585">Não é possível atualizar o Chrome. Mais opções.</translation>
-<translation id="1332501820983677155">Atalhos das funcionalidades do Google Chrome</translation>
+<translation id="6306517178789550515">Não é possível atualizar o Saulium. Mais opções.</translation>
+<translation id="3568855777792054177">Atalhos das funcionalidades do Saulium</translation>
 <translation id="1333491156693005331">Última verificação feita recentemente</translation>
 <translation id="1340839264183302272">Sair do grupo</translation>
 <translation id="1342886103232377846">Para verificar se existem palavras-passe comprometidas, aceda ao Gestor de Palavras-passe da Google</translation>
-<translation id="1343830902827845050">Inicie sessão no Chrome</translation>
+<translation id="529208785204159023">Inicie sessão no Saulium</translation>
 <translation id="1344653310988386453">Incluir link para realçar</translation>
 <translation id="1355088659320425659">Histórico e separadores</translation>
 <translation id="1363028406613469049">Faixa</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Para ajudar a manter a sua segurança, foram removidas as autorizações de alguns sites</translation>
 <translation id="1383876407941801731">Pesquisar</translation>
 <translation id="1384568202352682721">Guardar como…</translation>
-<translation id="1390418506739274310">Pode ver o histórico de outras apps que abrem links no Chrome. A sua Conta Google pode ter outras formas do histórico de navegação em <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Pode ver o histórico de outras apps que abrem links no Saulium. A sua Conta Google pode ter outras formas do histórico de navegação em <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Secção inferior das estatísticas de preços aberta à altura total</translation>
 <translation id="1397811292916898096">Pesquisar com o <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Pode <ph name="BEGIN_LINK1" />gerir que dados do Chrome são guardados<ph name="END_LINK1" /> na sua Conta Google.
+<translation id="3900865506475238880">Pode <ph name="BEGIN_LINK1" />gerir que dados do Saulium são guardados<ph name="END_LINK1" /> na sua Conta Google.
 
-Para ver mais definições que usam dados para melhorar a sua experiência do Chrome, aceda aos <ph name="BEGIN_LINK2" />serviços Google<ph name="END_LINK2" />.</translation>
+Para ver mais definições que usam dados para melhorar a sua experiência do Saulium, aceda aos <ph name="BEGIN_LINK2" />serviços Google<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Tema escuro</translation>
 <translation id="1407135791313364759">Abrir tudo</translation>
 <translation id="1409879593029778104">A transferência de <ph name="FILE_NAME" /> foi impedida porque o ficheiro já existe.</translation>
@@ -128,11 +128,11 @@ Para ver mais definições que usam dados para melhorar a sua experiência do Ch
 <translation id="1455845192930279203">Quer transferir "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) de <ph name="DOWNLOAD_DOMAIN" /> mesmo assim?</translation>
 <translation id="1460751212339734034">Poupe tempo, escreva menos</translation>
 <translation id="146522654774760805">Palavras-passe e preenchimento automático</translation>
-<translation id="1466383950273130737">Escolha o idioma do Chrome</translation>
+<translation id="3834921421977260690">Escolha o idioma do Saulium</translation>
 <translation id="1473344277210704336">O Gemini e os seus itens essenciais na nova barra de ferramentas inferior</translation>
 <translation id="1477626028522505441">A transferência de <ph name="FILE_NAME" /> falhou devido a problemas do servidor.</translation>
 <translation id="147982357559798527">Alterado</translation>
-<translation id="1480287803138246127">Algum do seu histórico pode não ser apresentado aqui. Para ver todo o Histórico do Chrome, abra o Histórico do Chrome completo.</translation>
+<translation id="5620855190243665221">Algum do seu histórico pode não ser apresentado aqui. Para ver todo o Histórico do Saulium, abra o Histórico do Saulium completo.</translation>
 <translation id="1483493594462132177">Enviar</translation>
 <translation id="1485343711570311792">Abrir na app <ph name="NATIVE_APP_NAME" /> • De <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Voltar ao separador</translation>
@@ -144,17 +144,17 @@ Para ver mais definições que usam dados para melhorar a sua experiência do Ch
 <translation id="1515901671075971249">Atalhos de navegação de separadores</translation>
 <translation id="1516966594427080024">Abra uma nova janela no Modo de navegação anónima</translation>
 <translation id="152204906462707884">Elimine rapidamente o histórico de navegação e tenha mais controlo sobre a sua privacidade</translation>
-<translation id="153446405401665083">Está disponível uma nova versão do Chrome</translation>
+<translation id="3264930940333532086">Está disponível uma nova versão do Saulium</translation>
 <translation id="1537160738459068682">Abrir elementos das Ferramentas para programadores</translation>
 <translation id="1540012742443808215">A barra de endereço está atualmente na parte superior</translation>
 <translation id="1543035591122163372">Inicie sessão para ter acesso às suas palavras-passe e muito mais do <ph name="DEVICE_TYPE" /></translation>
-<translation id="1544084554881119930">Os métodos de pagamento e as moradas não são encriptados. O histórico de navegação do Chrome não é sincronizado.
-Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google não recebe nem armazena a frase de acesso. Se se esquecer da frase de acesso ou quiser alterar esta definição, <ph name="BEGIN_LINK" />limpe os dados do Chrome na sua conta<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Os métodos de pagamento e as moradas não são encriptados. O histórico de navegação do Saulium não é sincronizado.
+Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google não recebe nem armazena a frase de acesso. Se se esquecer da frase de acesso ou quiser alterar esta definição, <ph name="BEGIN_LINK" />limpe os dados do Saulium na sua conta<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Para gerir a sua Conta Google, toque no botão "Gerir conta".</translation>
 <translation id="1549000191223877751">Mover para outra janela</translation>
-<translation id="1553358976309200471">Atualizar o Chrome</translation>
+<translation id="8367308539558782651">Atualizar o Saulium</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> "<ph name="SEARCH_TERMS" />"</translation>
-<translation id="1554532453982918912">Ajude a melhorar o Chrome para as pessoas que o utilizam de forma semelhante à sua</translation>
+<translation id="6136814146464881238">Ajude a melhorar o Saulium para as pessoas que o utilizam de forma semelhante à sua</translation>
 <translation id="1557806604681757705">seu computador</translation>
 <translation id="1568636008098739136">Ouça esta página. Para editar este atalho, toque sem soltar.</translation>
 <translation id="1571041387761170095">Não existem palavras-passe fracas ou reutilizadas</translation>
@@ -167,7 +167,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, separador a partilhar</translation>
 <translation id="1601378265092360672">Os dados de navegação incluem o histórico de navegação, os cookies e outros dados de sites, as imagens e os ficheiros em cache, bem como os separadores abertos</translation>
 <translation id="160275202205869636">Quando esta opção está ativada, use e guarde os dados na sua Conta Google. Quando está desativada, os dados são guardados apenas neste dispositivo.</translation>
-<translation id="160403827062749147">Damos-lhe as boas-vindas ao Google Chrome, o navegador mais seguro do mundo</translation>
+<translation id="4304143205065004662">Damos-lhe as boas-vindas ao Saulium, o navegador mais seguro do mundo</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Remover 1 item selecionado}other{Remover # itens selecionados}}</translation>
 <translation id="1639239467298939599">A carregar…</translation>
 <translation id="1641113438599504367">Navegação segura</translation>
@@ -184,16 +184,16 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="1702907158640575240">Navegador gerido</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, separador de navegação anónima fixo</translation>
 <translation id="1718835860248848330">Última hora</translation>
-<translation id="1726477445370128854">Pode explorar e pesquisar mais rapidamente quando o Chrome pré-carrega páginas que pensa que poderá visitar</translation>
+<translation id="1324979408765226679">Pode explorar e pesquisar mais rapidamente quando o Saulium pré-carrega páginas que pensa que poderá visitar</translation>
 <translation id="1728803206919861584">Guardar chave de acesso fora da Navegação anónima?</translation>
 <translation id="1732514748744806741">Informamos se as suas palavras-passe estiverem comprometidas</translation>
-<translation id="1737694586321018892">Segurança mais avançada do Chrome</translation>
+<translation id="6110345643148240019">Segurança mais avançada do Saulium</translation>
 <translation id="1749561566933687563">Sincronizar os marcadores</translation>
 <translation id="1750238553597293878">Continue a usar as palavras-passe na sua Conta Google</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Restaure a janela <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Páginas, 1 página na lista}other{Páginas, # páginas na lista}}</translation>
-<translation id="1771929606532798550">São enviadas à Google informações sobre a sua utilização do Chrome, mas estas não são associadas a si\n\nSe o Chrome falhar, os detalhes acerca da falha podem incluir algumas informações pessoais\n\nSe sincronizar o histórico com a sua Conta Google, as métricas também podem incluir informações sobre os URLs que visita</translation>
+<translation id="2539559354489985902">São enviadas à Google informações sobre a sua utilização do Saulium, mas estas não são associadas a si\n\nSe o Saulium falhar, os detalhes acerca da falha podem incluir algumas informações pessoais\n\nSe sincronizar o histórico com a sua Conta Google, as métricas também podem incluir informações sobre os URLs que visita</translation>
 <translation id="1778457539567749232">Marcar como não lida</translation>
 <translation id="1779766957982586368">Fechar janela</translation>
 <translation id="1780023393214832643">Palavras-passe guardadas em <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="1791662854739702043">Instalado</translation>
 <translation id="1792959175193046959">Altere a localização de transferência predefinida em qualquer altura.</translation>
 <translation id="1796666869097395659">Minimize o separador para regressar mais tarde</translation>
-<translation id="1799920918471566157">Sugestões do Chrome</translation>
+<translation id="8218175829896021979">Sugestões do Saulium</translation>
 <translation id="1803799720926799756">Tamanho do ficheiro</translation>
 <translation id="1807246157184219062">Claro</translation>
 <translation id="1807709131360304325">Abrir uma nova janela</translation>
@@ -213,12 +213,12 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="1824902652744048041">Toque em Eliminar dados de navegação</translation>
 <translation id="1829244130665387512">Localizar na página</translation>
 <translation id="1832459821645506983">Sim, aceito</translation>
-<translation id="1845958458910716240">Para proteger os seus dados, permita que o Chrome remova as autorizações de sites que não visitou recentemente</translation>
+<translation id="1923826226069171030">Para proteger os seus dados, permita que o Saulium remova as autorizações de sites que não visitou recentemente</translation>
 <translation id="1851551847729706116">A partilhar <ph name="TAB_NAME" /> com este separador</translation>
 <translation id="1855268219431673036">Página <ph name="CURRENT_PAGE" /> de <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Palavras-passe mais seguras, início de sessão mais rápido</translation>
-<translation id="1871098866036088250">Abrir no navegador Chrome</translation>
-<translation id="1877026089748256423">O Chrome está desatualizado</translation>
+<translation id="7796102400629703370">Abrir no navegador Saulium</translation>
+<translation id="3823646747582353721">O Saulium está desatualizado</translation>
 <translation id="1877073879466606884">O perfil no qual tem sessão iniciada é um perfil gerido. O administrador pode alterar as definições do perfil remotamente, analisar informações sobre o navegador através de relatórios e realizar outras tarefas necessárias.</translation>
 <translation id="1879904908408734349">Secção inferior de início de sessão fechada</translation>
 <translation id="1883903952484604915">Os meus ficheiros</translation>
@@ -231,7 +231,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="1912367671208932516">Abrir menu de extensões</translation>
 <translation id="191726024256261717">Rever autorizações</translation>
 <translation id="1917766536967060661">Vai perder imediatamente o acesso ao grupo de separadores "<ph name="GROUP_NAME" />", e <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) vai deixar de poder interagir consigo nos serviços Google.</translation>
-<translation id="1919130412786645364">Permitir o início de sessão no Chrome</translation>
+<translation id="3392524557677446766">Permitir o início de sessão no Saulium</translation>
 <translation id="1922362554271624559">Idiomas sugeridos</translation>
 <translation id="1924255092154549435">O separador está expandido</translation>
 <translation id="1925021887439448749">Introduzir endereço Web personalizado</translation>
@@ -241,10 +241,10 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="1943398124995840148">Os seus separadores abertos têm agora um aspeto atualizado no XR</translation>
 <translation id="1944535645109964458">Nenhuma token de acesso disponível</translation>
 <translation id="1957557050935255529">A carregar o PDF…</translation>
-<translation id="1960290143419248813">As atualizações do Chrome já não são suportadas para esta versão do Android.</translation>
+<translation id="534552750951051838">As atualizações do Saulium já não são suportadas para esta versão do Android.</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, separador audível multisselecionado</translation>
 <translation id="1963976881984600709">Proteção padrão</translation>
-<translation id="1969037871259811890">A eliminação dos dados de navegação não termina a sessão na sua Conta Google. Para isso, <ph name="BEGIN_LINK1" />termine sessão no Chrome<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">A eliminação dos dados de navegação não termina a sessão na sua Conta Google. Para isso, <ph name="BEGIN_LINK1" />termine sessão no Saulium<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Manter</translation>
 <translation id="1973912524893600642">Manter dados</translation>
 <translation id="1974060860693918893">Avançadas</translation>
@@ -259,11 +259,11 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="200114059308480249">Quer incluir o texto circundante nas pesquisas no Google?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, separador de navegação anónima com som desativado fixado</translation>
 <translation id="2021896219286479412">Controlos de site em ecrã int.</translation>
-<translation id="2022369817198611683">Aceda ao melhor do Gemini a partir da barra de ferramentas do Chrome. Mantenha o botão premido para personalizar.</translation>
+<translation id="1404012651854088266">Aceda ao melhor do Gemini a partir da barra de ferramentas do Saulium. Mantenha o botão premido para personalizar.</translation>
 <translation id="2024195579772565064">Elimine o motor de pesquisa</translation>
 <translation id="2029669011553795746">Ativação de notificações de dicas aberta a meia altura</translation>
 <translation id="2038563949887743358">Ativar Pedir site para computador</translation>
-<translation id="204321170514947529">A aplicação <ph name="APP_NAME" /> também tem dados no Chrome</translation>
+<translation id="5776127760307217316">A aplicação <ph name="APP_NAME" /> também tem dados no Saulium</translation>
 <translation id="2047378580182589770">Toque sem soltar para sair da Navegação anónima</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Use HTTPS sempre que possível e receba um aviso antes de carregar sites que não suportam este protocolo. Não pode alterar esta definição porque tem a Proteção avançada ativada.</translation>
@@ -286,11 +286,11 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2138283760993967204">Ícone Gerir</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, separador a gravar selecionado</translation>
 <translation id="2141396931810938595">Com base na sua utilização</translation>
-<translation id="2145315049852051678">O Chrome verifica regularmente se o navegador tem as definições mais seguras. Entramos em contacto consigo se algo precisar de revisão.</translation>
+<translation id="3004172059860029595">O Saulium verifica regularmente se o navegador tem as definições mais seguras. Entramos em contacto consigo se algo precisar de revisão.</translation>
 <translation id="2149968176347646218">A ligação não é segura</translation>
 <translation id="2149973817440762519">Editar marcador</translation>
 <translation id="2158475082070321257">Copiar link para realçar</translation>
-<translation id="2163089732491971196">Para usar e guardar dados do Chrome na sua Conta Google, introduza a frase de acesso</translation>
+<translation id="8950787998820185833">Para usar e guardar dados do Saulium na sua Conta Google, introduza a frase de acesso</translation>
 <translation id="2164015935042801524">Clique com o botão direito do rato aqui para mostrar os separadores na vertical</translation>
 <translation id="2166228530126694506">Versão <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">As descrições das imagens estão desativadas.</translation>
@@ -304,12 +304,12 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2190355936436201913">(vazio)</translation>
 <translation id="219283042927675668">Separadores no grupo</translation>
 <translation id="2194856509914051091">Aspetos a considerar</translation>
-<translation id="2195339740518523951">Obtenha a segurança mais avançada do Chrome</translation>
+<translation id="1897235140598212200">Obtenha a segurança mais avançada do Saulium</translation>
 <translation id="2196695604589508993">Abrir histórico</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, separador a partilhar fixado</translation>
 <translation id="22091350895006575">Adicionar nome de utilizador</translation>
 <translation id="2211043920024403606">Informações do perfil</translation>
-<translation id="221494669172414749">Abrir o Chrome sem um bloqueio do perfil remove as palavras-passe guardadas e os métodos de pagamento do carro. A utilização de um bloqueio do perfil mantém estes dados seguros.</translation>
+<translation id="1434275112160210775">Abrir o Saulium sem um bloqueio do perfil remove as palavras-passe guardadas e os métodos de pagamento do carro. A utilização de um bloqueio do perfil mantém estes dados seguros.</translation>
 <translation id="2220529011494928058">Comunicar um problema</translation>
 <translation id="2226826835915474236">Atalhos inativos</translation>
 <translation id="2227179592712503583">Remover sugestão</translation>
@@ -344,10 +344,10 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2330243730505117832">A lista "Escolha um dispositivo" está fechada.</translation>
 <translation id="2332515770639153015">A Navegação segura melhorada está ativada</translation>
 <translation id="233375395665273385">Eliminar e terminar sessão</translation>
-<translation id="2334275697832662087">A segurança baseada em IA do Chrome ajuda a proteger a sua conta contra ameaças online, para que possa navegar com confiança</translation>
+<translation id="5542586461621125664">A segurança baseada em IA do Saulium ajuda a proteger a sua conta contra ameaças online, para que possa navegar com confiança</translation>
 <translation id="2335758110242123814">Abrir grupo</translation>
 <translation id="2341410551640223969">Não foi possível instalar <ph name="WEBAPK_NAME" />.</translation>
-<translation id="2349710944427398404">Total de dados utilizados pelo Chrome, incluindo contas, marcadores e definições guardadas</translation>
+<translation id="536705026755000902">Total de dados utilizados pelo Saulium, incluindo contas, marcadores e definições guardadas</translation>
 <translation id="2354001756790975382">Outros marcadores</translation>
 <translation id="235789365079050412">Política de Privacidade da Google</translation>
 <translation id="2359808026110333948">Continuar</translation>
@@ -370,7 +370,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2415037988255164008">Restaurar as janelas?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Vídeos, 1 vídeo na lista}other{Vídeos, # vídeos na lista}}</translation>
 <translation id="2433507940547922241">Aspeto</translation>
-<translation id="2449931042095204989">Quando um site ou uma app Google pede para pré-carregar links de forma privada na respetiva página, o Chrome encripta e pré-carrega as páginas através dos servidores da Google sem cookies. Isto oculta a sua identidade no site pré-carregado.</translation>
+<translation id="9088890809327633838">Quando um site ou uma app Google pede para pré-carregar links de forma privada na respetiva página, o Saulium encripta e pré-carrega as páginas através dos servidores da Google sem cookies. Isto oculta a sua identidade no site pré-carregado.</translation>
 <translation id="2450019289047528273">Métodos de pagamento e outras informações da Carteira do Google</translation>
 <translation id="2450083983707403292">Quer começar a transferir <ph name="FILE_NAME" /> novamente?</translation>
 <translation id="2451607499823206582">Monitorizar</translation>
@@ -379,19 +379,19 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, separador com som desativado multisselecionado</translation>
 <translation id="2468444275314013497">Está tudo bem no seu navegador</translation>
 <translation id="2471632347767899461">Pesquise no Centro de Ajuda</translation>
-<translation id="2472163211318554013">Inicie sessão para tirar o máximo partido do Chrome</translation>
+<translation id="4316384094331904010">Inicie sessão para tirar o máximo partido do Saulium</translation>
 <translation id="247737702124049222">As descrições de imagens estão ativadas.</translation>
 <translation id="2479148705183875116">Aceder às Definições</translation>
 <translation id="2482878487686419369">Notificações</translation>
 <translation id="2496180316473517155">Histórico de navegação</translation>
-<translation id="250020030759455918">Pode ver o seu estado de início de sessão em <ph name="SITE_NAME" />, os dados de navegação e os dados do site no Chrome.</translation>
+<translation id="9035329485042201547">Pode ver o seu estado de início de sessão em <ph name="SITE_NAME" />, os dados de navegação e os dados do site no Saulium.</translation>
 <translation id="2501278716633472235">Voltar</translation>
 <translation id="2510106555128151389">A instalar a app <ph name="WEBAPK_NAME" />…</translation>
 <translation id="2512234228327349533">Pesquisar opções de compra</translation>
 <translation id="2513403576141822879">Para obter mais definições relacionadas com privacidade, segurança e recolha de dados, consulte <ph name="BEGIN_LINK" />Sincronização e serviços Google<ph name="END_LINK" />.</translation>
 <translation id="2517113738956581680">Secção com tamanho original</translation>
 <translation id="2523184218357549926">Envia para a Google os URLs das páginas que visita.</translation>
-<translation id="2523492931736391680">O seu trabalho está seguro no Chrome</translation>
+<translation id="1954351283295960783">O seu trabalho está seguro no Saulium</translation>
 <translation id="2524132927880411790">Aceda à pesquisa por voz da app Google</translation>
 <translation id="2527209463677295330">Ao incluir mais texto de uma página, poderá ver melhores resultados</translation>
 <translation id="2527779675047087889">Ocultar conteúdos de Copiar e colar</translation>
@@ -411,9 +411,9 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="257088987046510401">Temas</translation>
 <translation id="2571711316400087311">Disponibilizar-se para enviar páginas noutros idiomas para o Google Tradutor</translation>
 <translation id="2571834852878229351">Criar a minha</translation>
-<translation id="2574249610672786438">Para ver os seus separadores onde quer que esteja a utilizar o Chrome, inicie sessão em todos os seus dispositivos.</translation>
+<translation id="8548744870982686650">Para ver os seus separadores onde quer que esteja a utilizar o Saulium, inicie sessão em todos os seus dispositivos.</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) vai perder imediatamente o acesso ao grupo de separadores "<ph name="GROUP_NAME" />" e vai deixar de poder interagir consigo nos serviços Google.</translation>
-<translation id="2581165646603367611">Esta ação elimina os cookies, a cache e outros dados de sites que o Chrome não considera importantes.</translation>
+<translation id="3867380593265735237">Esta ação elimina os cookies, a cache e outros dados de sites que o Saulium não considera importantes.</translation>
 <translation id="2587052924345400782">Versão mais recente dispon.</translation>
 <translation id="2593272815202181319">Monoespaço</translation>
 <translation id="2604138917550693049">Pesquisar imagem com o Google Lens</translation>
@@ -453,8 +453,8 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2779651927720337254">falhou</translation>
 <translation id="2781151931089541271">Falta 1 segundo</translation>
 <translation id="2789486458103222910">Ok</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{O Chrome encontrou uma palavra-passe reutilizada que pode melhorar}other{O Chrome encontrou # palavras-passe reutilizadas que pode melhorar}}</translation>
-<translation id="2794551654724114396">Ative as notificações para receber dicas úteis que ajudam a tirar o máximo partido do Chrome</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{O Saulium encontrou uma palavra-passe reutilizada que pode melhorar}other{O Saulium encontrou # palavras-passe reutilizadas que pode melhorar}}</translation>
+<translation id="5750172115350771481">Ative as notificações para receber dicas úteis que ajudam a tirar o máximo partido do Saulium</translation>
 <translation id="2798977804328097977">Sincronização fácil em qualquer dispositivo</translation>
 <translation id="2805210243313393104">Tenha os seus marcadores e muito mais em todos os seus dispositivos</translation>
 <translation id="2820047235535485532">Pode escolher que dados guardar na sua Conta Google, <ph name="ACCOUNT_EMAIL" />.\nTambém pode ver e gerir estes itens nos marcadores, na Lista de leitura ou no Gestor de Palavras-passe.</translation>
@@ -475,11 +475,11 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2871733351037274014">Pré-carregar páginas</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> quer que aprove este Website:</translation>
 <translation id="2876556152483133018">Site Search</translation>
-<translation id="2876628302275096482">Saiba <ph name="BEGIN_LINK" />como o Chrome mantém os seus dados privados<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Saiba <ph name="BEGIN_LINK" />como o Saulium mantém os seus dados privados<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Faça perguntas ao Gemini sobre qualquer coisa na sua página</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, separador de navegação anónima a partilhar multisselecionado</translation>
 <translation id="2885355868600171871">Ir para a barra de endereço</translation>
-<translation id="2888126860611144412">Acerca do Chrome</translation>
+<translation id="4514658115898214366">Acerca do Saulium</translation>
 <translation id="2891154217021530873">Parar carregamento da página</translation>
 <translation id="2893168226686371498">Navegador predefinido</translation>
 <translation id="2894821468041866720">Não diminui consideravelmente a velocidade do navegador ou dispositivo.</translation>
@@ -497,7 +497,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2932150158123903946">Armazenamento do Google <ph name="APP_NAME" /></translation>
 <translation id="2932222164150889403">O idioma do teclado não será alterado</translation>
 <translation id="2936830831577265247">Modo de navegação anónima bloqueado</translation>
-<translation id="2936980480904111527">As notificações do Chrome facilitam as ações</translation>
+<translation id="8850755240212194165">As notificações do Saulium facilitam as ações</translation>
 <translation id="2939908794993783865">Sites inativos adicionais</translation>
 <translation id="2940075786175545812">Opção para aprovar ou não aprovar um Website</translation>
 <translation id="2942036813789421260">O separador Pré-visualização está fechado</translation>
@@ -514,7 +514,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="2984978667043170458">Incluir o texto circundante nas pesquisas no Google</translation>
 <translation id="2988638966064514052">Reforce as suas palavras-passe</translation>
 <translation id="2989523299700148168">Visitados recentemente</translation>
-<translation id="2991167882679440829">As suas palavras-passe e outros dados do Chrome que guardou na sua Conta Google vão ser removidos deste dispositivo. Para os usar novamente no Chrome, volte a iniciar sessão.</translation>
+<translation id="1109885757124788320">As suas palavras-passe e outros dados do Saulium que guardou na sua Conta Google vão ser removidos deste dispositivo. Para os usar novamente no Saulium, volte a iniciar sessão.</translation>
 <translation id="2992473221983447149">Descrições de imagens</translation>
 <translation id="2996291259634659425">Criar frase de acesso</translation>
 <translation id="2996682533106928201">Toque para ignorar</translation>
@@ -529,16 +529,16 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, separador a partilhar selecionado</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Obter ajuda<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Monitorizar o preço</translation>
-<translation id="3037517125981011456">Mostra pedidos para iniciar sessão no Chrome</translation>
+<translation id="8467267280129702209">Mostra pedidos para iniciar sessão no Saulium</translation>
 <translation id="3044436568790455247">A lista "Escolha um dispositivo" está aberta à altura total.</translation>
 <translation id="3057938290530993634">Toque sem soltar para fixar os seus Websites mais visitados para facilitar o acesso da próxima vez</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> marcador}other{<ph name="BOOKMARKS_COUNT_MANY" /> marcadores}}</translation>
-<translation id="3062802207422175757">Artigos acerca dos seus interesses no Chrome.</translation>
+<translation id="7273443357539971501">Artigos acerca dos seus interesses no Saulium.</translation>
 <translation id="3066107845790462226">Transferir frame do vídeo</translation>
 <translation id="3066573403916685335">Mover para baixo</translation>
 <translation id="3067505415088964188">O preço é baixo</translation>
 <translation id="3070005020161560471">Traduzir automaticamente</translation>
-<translation id="3072980200212375806">A app <ph name="APP_NAME" /> vai abrir no Chrome. Ao continuar, aceita os <ph name="BEGIN_LINK1" />Termos de Utilização da Google<ph name="END_LINK1" /> e os <ph name="BEGIN_LINK2" />Termos de Utilização Adicionais do Google Chrome e ChromeOS<ph name="END_LINK2" />. A <ph name="BEGIN_LINK3" />Política de Privacidade<ph name="END_LINK3" /> também se aplica.</translation>
+<translation id="474387317436187632">A app <ph name="APP_NAME" /> vai abrir no Saulium. Ao continuar, aceita os <ph name="BEGIN_LINK1" />Termos de Utilização da Google<ph name="END_LINK1" /> e os <ph name="BEGIN_LINK2" />Termos de Utilização Adicionais do Saulium e ChromeOS<ph name="END_LINK2" />. A <ph name="BEGIN_LINK3" />Política de Privacidade<ph name="END_LINK3" /> também se aplica.</translation>
 <translation id="3075397426753215787">Escolha um dispositivo.</translation>
 <translation id="3080375898390966733">Pesquisar separador com Google Lens</translation>
 <translation id="3080525922482950719">Pode guardar páginas para ler mais tarde ou offline.</translation>
@@ -553,7 +553,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3132267803114336523">Para fechar todas as janelas de navegação anónima, toque no indicador de navegação anónima</translation>
 <translation id="3134385238404760368">Sem separadores recentes</translation>
 <translation id="3135655388926735587">Toque em Separadores recentes</translation>
-<translation id="314939179385989105">Página inicial do Chrome</translation>
+<translation id="6062199966429406995">Página inicial do Saulium</translation>
 <translation id="3158667104057012316">Ordenação manual</translation>
 <translation id="3159335509547415276">Saiba mais sobre contas bloqueadas</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, abre num novo separador</translation>
@@ -575,7 +575,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3237087289225714896">Pré-carregamento padrão:</translation>
 <translation id="3243650379537999343">Desenhar</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Se também partilhar relatórios de utilização do Chrome, esses relatórios incluem os URLs que visita</translation>
+<translation id="314783311130061389">Se também partilhar relatórios de utilização do Saulium, esses relatórios incluem os URLs que visita</translation>
 <translation id="3250563604907490871">As descrições de imagens irão retomar quando estabelecer ligação ao Wi-Fi.</translation>
 <translation id="3254409185687681395">Marcar esta página</translation>
 <translation id="3265093782546847662">Todas as páginas de <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3384347053049321195">Partilhar imagem</translation>
 <translation id="3385749568468586663">O Gemini não está disponível no modo de navegação anónima</translation>
 <translation id="3387650086002190359">A transferência de <ph name="FILE_NAME" /> falhou devido a erros do sistema de ficheiros.</translation>
-<translation id="3391311825344469964">Pode gerir as suas janelas no Gestor de janelas do Chrome</translation>
+<translation id="2487274515519639156">Pode gerir as suas janelas no Gestor de janelas do Saulium</translation>
 <translation id="3410151451624226773">Faça a gestão no Gestor de Palavras-passe da Google</translation>
 <translation id="3417835166382867856">Pesquisar separadores</translation>
 <translation id="3430670036890315772">Desativar o bloqueio do perfil remove as suas informações guardadas</translation>
@@ -616,18 +616,18 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3439276997620616816">Os seus separadores recentes vão ser apresentados aqui</translation>
 <translation id="3443221991560634068">Atualizar a página atual</translation>
 <translation id="3444179773590444986">Quer partilhar feedback sobre o tema escuro para os sites?</translation>
-<translation id="3452832259067974318">Para proteger a sua privacidade, o Chrome não irá preencher automaticamente a palavra-passe neste campo.</translation>
+<translation id="2041574068175645445">Para proteger a sua privacidade, o Saulium não irá preencher automaticamente a palavra-passe neste campo.</translation>
 <translation id="3474624961160222204">Continuar como <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Pode escolher o seu motor de pesquisa.</translation>
 <translation id="3479552764303398839">Agora não</translation>
 <translation id="3482805106082349287">Pesquise com o teclado, a voz, a Navegação anónima ou a câmara</translation>
-<translation id="3487903178221457900">O ficheiro exportado pode ser acedido por outras pessoas, incluindo apps. Depois de exportar, as suas palavras-passe são eliminadas do Chrome.</translation>
+<translation id="4062962454725217387">O ficheiro exportado pode ser acedido por outras pessoas, incluindo apps. Depois de exportar, as suas palavras-passe são eliminadas do Saulium.</translation>
 <translation id="3488199663160411179">nome</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Saiba mais<ph name="END_LINK" /> acerca do conteúdo sugerido</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Ordenar pelo mais antigo</translation>
 <translation id="3507132249039706973">A Proteção padrão está ativada.</translation>
-<translation id="3509330069915219067">Está offline. O Chrome não consegue verificar se existem atualizações.</translation>
+<translation id="29776898140742171">Está offline. O Saulium não consegue verificar se existem atualizações.</translation>
 <translation id="3513019849832307207">Aderir e abrir</translation>
 <translation id="3513704683820682405">Realidade aumentada</translation>
 <translation id="3516053221628030540">Aceder ao Google Play</translation>
@@ -662,13 +662,13 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 site}other{+ # sites}}</translation>
 <translation id="3625870480639975468">Repor zoom</translation>
 <translation id="3631987586758005671">A partilhar com <ph name="DEVICE_NAME" />…</translation>
-<translation id="3635073343384702370">O Chrome consegue verificar as suas palavras-passe quando as guarda</translation>
+<translation id="965704357790893607">O Saulium consegue verificar as suas palavras-passe quando as guarda</translation>
 <translation id="3636940436873918441">Idiomas preferidos</translation>
-<translation id="3637744895182738742">Se se esquecer da frase de acesso ou quiser alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrome na sua conta<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Se se esquecer da frase de acesso ou quiser alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Saulium na sua conta<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> – <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Sair da reprodução concentrada</translation>
-<translation id="3662595332590803433">Abrir sempre separadores personalizados no Chrome</translation>
+<translation id="2747597515842648792">Abrir sempre separadores personalizados no Saulium</translation>
 <translation id="3674208116086565128">Aceda à página inicial da app Google</translation>
 <translation id="368329460027487650">Sessão terminada. Abre as opções para iniciar sessão.</translation>
 <translation id="3684540848053703310">Secção inferior das estatísticas de preço fechada</translation>
@@ -684,7 +684,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3710501561113687889">Para continuar, o fornecedor <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> vai partilhar o seu <ph name="FIELDS_STRING" /> com este site.</translation>
 <translation id="3710560693796335511">Colaboração</translation>
 <translation id="3714430408451673233">Secção inferior do separador a meia altura.</translation>
-<translation id="3718765429352682176">Pode ver o histórico de outras apps que abrem links no Chrome.</translation>
+<translation id="3573560966752445320">Pode ver o histórico de outras apps que abrem links no Saulium.</translation>
 <translation id="3721119614952978349">Eu e a Google</translation>
 <translation id="3727000368239390918">Inicie sessão para ter acesso aos seus separadores e muito mais em todos os seus dispositivos</translation>
 <translation id="3731865955999508196">Estereoscópico</translation>
@@ -739,14 +739,14 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">das últimas 4 semanas</translation>
 <translation id="393697183122708255">Nenhuma pesq. por voz ativada disponível</translation>
-<translation id="3941718885865495207">Secção inferior da ativação do Chrome Finds</translation>
+<translation id="981417190596659925">Secção inferior da ativação do Saulium Finds</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, separador no modo ecrã no ecrã fixo</translation>
 <translation id="3950820424414687140">Iniciar sessão</translation>
 <translation id="395377504920307820">Usar sem uma conta</translation>
 <translation id="3955353672249727801">Páginas adicionadas à Lista de leitura</translation>
 <translation id="3958283758104508528">A app <ph name="APP_NAME" /> foi desinstalada</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{O Chrome irá carregar a página quando estiver pronta.}other{O Chrome irá carregar as páginas quando estiverem prontas.}}</translation>
-<translation id="3969142555815019568">O Chrome não consegue verificar as suas palavras-passe.</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{O Saulium irá carregar a página quando estiver pronta.}other{O Saulium irá carregar as páginas quando estiverem prontas.}}</translation>
+<translation id="5566320338211875716">O Saulium não consegue verificar as suas palavras-passe.</translation>
 <translation id="3969863827134279083">Mover para cima</translation>
 <translation id="397105322502079400">A calcular...</translation>
 <translation id="3976396876660209797">Remova este atalho e crie-o novamente</translation>
@@ -756,7 +756,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="3994236846568425219">Ative o tema escuro quando o tema escuro do dispositivo estiver ativado</translation>
 <translation id="399788104667917863">Fixar na barra de ferramentas</translation>
 <translation id="4000212216660919741">Em casa offline</translation>
-<translation id="4000670338830950598">Personalize e controle o Google Chrome com um item realçado</translation>
+<translation id="4729974017648501300">Personalize e controle o Saulium com um item realçado</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 palavra-passe comprometida na sua Conta Google}other{# palavras-passe comprometidas na sua Conta Google}}</translation>
 <translation id="4024768890073681126">O teu navegador é gerido por um dos teus pais</translation>
 <translation id="4027569221211770437">Pasta <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="4092709865241032354">Para ajudar o Gestor de Palavras-passe da Google a guardar as suas informações de início de sessão, adicione o seu nome de utilizador para este site</translation>
 <translation id="4095146165863963773">Eliminar os dados da aplicação?</translation>
 <translation id="4095483462103784441">Criar novo grupo de separadores</translation>
-<translation id="4098552968111329864">Para proteger o seu trabalho no Chrome, a sua organização vai poder ver ou gerir determinadas informações quando tiver sessão iniciada no Chrome</translation>
+<translation id="6913500736815063403">Para proteger o seu trabalho no Saulium, a sua organização vai poder ver ou gerir determinadas informações quando tiver sessão iniciada no Saulium</translation>
 <translation id="4105527135143631701">Atualização do Gestor de Palavras-passe da Google aberta</translation>
 <translation id="4107207375883769436">A sua organização pode precisar de ver e gerir os dados de navegação no seu perfil de trabalho, como o histórico de navegação e as palavras-passe</translation>
 <translation id="4112868928070921050">Consentimento para associar o Google Workspace aos serviços da Pesquisa</translation>
@@ -791,28 +791,28 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="4137746084635924146">Idioma do dispositivo atual</translation>
 <translation id="414128724510021958">Sites para computador pedidos por predefinição</translation>
 <translation id="4150837143272125910">Foi transferida uma atualização</translation>
-<translation id="4150903149492129817">Pré-visualize o novo aspeto do Chrome, concebido para maior conveniência</translation>
+<translation id="4251497198079730810">Pré-visualize o novo aspeto do Saulium, concebido para maior conveniência</translation>
 <translation id="4162867837470729563">Lista de opções de partilha à altura total.</translation>
 <translation id="4164642020717536140">Navegação na Web rápida e segura</translation>
 <translation id="4165077084524712774">Mais ferramentas</translation>
 <translation id="4169156312706405526">Anexe ficheiros do Drive</translation>
 <translation id="4170577491341606575">A aceder ao seu conteúdo\u2026</translation>
 <translation id="4172051516777682613">Mostrar sempre</translation>
-<translation id="4176838562184310003">O Chrome não foi encerrado corretamente e pode tentar restaurar as suas janelas e separadores perdidos. Algumas janelas podem ser minimizadas quando são restauradas.</translation>
+<translation id="7449842454840909643">O Saulium não foi encerrado corretamente e pode tentar restaurar as suas janelas e separadores perdidos. Algumas janelas podem ser minimizadas quando são restauradas.</translation>
 <translation id="4177222230309051052">Obtenha todos os marcadores</translation>
 <translation id="417865198503699526">Pesquise uma definição</translation>
 <translation id="4180726336228139707">Apenas neste dispositivo</translation>
 <translation id="4181841719683918333">Idiomas</translation>
 <translation id="4188221736490993796">Ordenar de Z a A</translation>
 <translation id="4188638484665452040">Gemini desafixado</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{O Chrome impediu este site de enviar notificações devido a spam ou conteúdo enganoso}other{O Chrome impediu estes sites de enviar notificações devido a spam ou conteúdo enganoso}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{O Saulium impediu este site de enviar notificações devido a spam ou conteúdo enganoso}other{O Saulium impediu estes sites de enviar notificações devido a spam ou conteúdo enganoso}}</translation>
 <translation id="4195643157523330669">Abrir num novo separador</translation>
 <translation id="4195814663415092787">Continuar onde deixou</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 separador neste dispositivo}other{# separadores neste dispositivo}}</translation>
 <translation id="4198268995694216131">Sites adicionais</translation>
 <translation id="4198423547019359126">Não existem localizações de transferência disponíveis.</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Usada neste site</translation>
-<translation id="4214315110991671325">Se permitir cookies, o Chrome pode utilizá-los para o pré-carregamento.</translation>
+<translation id="4907783446290245936">Se permitir cookies, o Saulium pode utilizá-los para o pré-carregamento.</translation>
 <translation id="421517251707893998">Toque em Afixar este atalho</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Ouvir esta página</translation>
@@ -820,7 +820,7 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="421881184879612737">Pode personalizar a sua página inicial nas <ph name="BEGIN_LINK" />definições<ph name="END_LINK" />. Predefinição para página Novo separador se não for definida nenhuma.</translation>
 <translation id="4225895483398857530">Atalho da barra de ferramentas</translation>
 <translation id="4242533952199664413">Abrir definições</translation>
-<translation id="424864128008805179">Quer terminar sessão no Chrome?</translation>
+<translation id="3890238469148065067">Quer terminar sessão no Saulium?</translation>
 <translation id="425582637250725228">É possível que as alterações não tenham sido efetuadas.</translation>
 <translation id="4255841059940367080">Proteção com tecnologia de IA em tempo real contra sites, transferências e extensões perigosas, com base no envio dos seus dados de navegação para a Google</translation>
 <translation id="4256782883801055595">Licenças de código aberto</translation>
@@ -828,11 +828,11 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="4269820728363426813">Copiar endereço do link</translation>
 <translation id="4277529130885813215">Usar outro dispositivo</translation>
 <translation id="427987768447457592">Novo grupo separadores</translation>
-<translation id="4282440837784183472">A sua organização, <ph name="MANAGED_DOMAIN" />, gere a conta na qual está a iniciar sessão e a forma como o Chrome pode ser usado. O seu administrador pode configurar ou restringir determinadas funcionalidades.</translation>
+<translation id="2352593856356348556">A sua organização, <ph name="MANAGED_DOMAIN" />, gere a conta na qual está a iniciar sessão e a forma como o Saulium pode ser usado. O seu administrador pode configurar ou restringir determinadas funcionalidades.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, separador de navegação anónima no modo ecrã no ecrã</translation>
 <translation id="4285498937028063278">Desafixar</translation>
 <translation id="4285846616383034558">Cookies, cache e outros dados de sites</translation>
-<translation id="429016203314124112">O motor de pesquisa que escolheu vai ser usado por predefinição no Chrome</translation>
+<translation id="4755454138011010995">O motor de pesquisa que escolheu vai ser usado por predefinição no Saulium</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Ative o bloqueio de ecrã nas definições do Android<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">o seu telemóvel</translation>
 <translation id="4295640788982898778">As suas extensões são guardadas na sua Conta Google, mas todos os dados que estas tenham guardado apenas neste dispositivo poderão ser eliminados</translation>
@@ -846,18 +846,18 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="4307992518367153382">Noções básicas</translation>
 <translation id="4311652497846705514">Abrir o PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Possível spam}other{Possível spam (#)}}</translation>
-<translation id="4315292299997584267">Inicie sessão neste site e no Chrome para aceder às suas palavras-passe e muito mais do <ph name="DEVICE_TYPE" /></translation>
+<translation id="1612375471326509333">Inicie sessão neste site e no Saulium para aceder às suas palavras-passe e muito mais do <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Sem ligação à Internet</translation>
-<translation id="4326079409704643112">Para usar e guardar dados do Chrome na sua Conta Google, valide a sua identidade</translation>
+<translation id="209501953825840496">Para usar e guardar dados do Saulium na sua Conta Google, valide a sua identidade</translation>
 <translation id="4335835283689002019">A Navegação segura está desativada.</translation>
-<translation id="4343250402091037179">Para pesquisar um site específico ou parte do Chrome, introduza o respetivo atalho na barra de endereço, seguido do seu atalho de teclado preferido.</translation>
+<translation id="949296631450212083">Para pesquisar um site específico ou parte do Saulium, introduza o respetivo atalho na barra de endereço, seguido do seu atalho de teclado preferido.</translation>
 <translation id="4351244548802238354">Fechar caixa de diálogo</translation>
 <translation id="4352287748243729941">Usar a sua palavra-passe de <ph name="PROVIDER" />?</translation>
 <translation id="4355272626458588338">Pode regressar a uma página importante para si ao adicionar um marcador</translation>
 <translation id="4356503491090073318">Número do cartão*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Abrir Google Lens</translation>
-<translation id="435863252455918214">Gerir as suas extensões no menu principal do Chrome</translation>
+<translation id="2516742182159387117">Gerir as suas extensões no menu principal do Saulium</translation>
 <translation id="4359809482106103048">Resumo de segurança</translation>
 <translation id="4374192654218566997">\n\nTambém pode remover estes dados deste dispositivo:</translation>
 <translation id="4378154925671717803">Telemóvel</translation>
@@ -891,13 +891,13 @@ Só alguém com a sua frase de acesso pode ler os dados encriptados. A Google n�
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 marcador}other{# marcadores}}</translation>
 <translation id="4464892890754749268">Elimine o histórico de navegação com um toque</translation>
 <translation id="4478161224666880173">Pode usar a sua conta <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> neste site. Para continuar, inicie sessão na conta <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">A instalar o módulo <ph name="MODULE" /> para o Chrome…</translation>
-<translation id="4487967297491345095">Todos os dados de apps do Chrome são eliminados permanentemente, incluindo todos os ficheiros, definições, contas, bases de dados, etc.</translation>
+<translation id="2150157781291686719">A instalar o módulo <ph name="MODULE" /> para o Saulium…</translation>
+<translation id="4046160347500436573">Todos os dados de apps do Saulium são eliminados permanentemente, incluindo todos os ficheiros, definições, contas, bases de dados, etc.</translation>
 <translation id="4494806687727322324">O seu administrador ativou a gravação de palavras-passe</translation>
 <translation id="4508528996305412043">O menu do cartão do feed está aberto.</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{Há # dia}other{Há # dias}}</translation>
 <translation id="451872707440238414">Pesquisar os marcadores</translation>
-<translation id="4521489764227272523">Os dados selecionados foram removidos do Chrome e dos dispositivos sincronizados.
+<translation id="6093538438581445583">Os dados selecionados foram removidos do Saulium e dos dispositivos sincronizados.
 
 A sua Conta Google pode ter outras formas do histórico de navegação, como pesquisas e atividade de outros serviços Google, em <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Faça a gestão das suas extensões na barra de ferramentas</translation>
@@ -916,7 +916,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4585751637295612750">Abra um novo separador para o adicionar à sua pergunta</translation>
 <translation id="4585793705637313973">Editar página</translation>
 <translation id="4587589328781138893">Sites</translation>
-<translation id="4587590257937792551">O Chrome tem uma nova barra de ferramentas inferior, concebida para maior conveniência. Pode reverter esta ação em qualquer altura nas <ph name="BEGIN_LINK" />definições<ph name="END_LINK" />.</translation>
+<translation id="69071458695016548">O Saulium tem uma nova barra de ferramentas inferior, concebida para maior conveniência. Pode reverter esta ação em qualquer altura nas <ph name="BEGIN_LINK" />definições<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">Pergunte ao Google acerca desta imagem</translation>
 <translation id="4594952190837476234">Esta página foi criada a <ph name="CREATION_TIME" /> e pode ser diferente da versão online.</translation>
 <translation id="4595237294768457124">Abra uma página Novo separador</translation>
@@ -924,17 +924,17 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4595805675102978678">Erro da Conta Google</translation>
 <translation id="4599585406846903742">Vista de página única</translation>
 <translation id="4601095002996233687">Análises detalhadas de transferências suspeitas.</translation>
-<translation id="4604434672720336227">Sair do Chrome</translation>
-<translation id="4606559747793337066">Quando um site ou uma app pede para pré-carregar links de forma privada na respetiva página, o Chrome encripta e pré-carrega as páginas através dos servidores da Google sem cookies. Isto oculta a sua identidade no site pré-carregado.</translation>
+<translation id="2890167969024365327">Sair do Saulium</translation>
+<translation id="5650741794777883732">Quando um site ou uma app pede para pré-carregar links de forma privada na respetiva página, o Saulium encripta e pré-carrega as páginas através dos servidores da Google sem cookies. Isto oculta a sua identidade no site pré-carregado.</translation>
 <translation id="4619615317237390068">Separadores de outros dispositivos</translation>
-<translation id="4624065194742029982">Navegação anónima do Chrome</translation>
+<translation id="3211942040275754922">Navegação anónima do Saulium</translation>
 <translation id="4628972300801601502">Estereoscópico de 360°</translation>
 <translation id="4634124774493850572">Usar palavra-passe</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 palavra-passe e outros itens estão guardados apenas neste dispositivo. Para usá-los nos seus outros dispositivos, guarde-os na sua Conta Google.}other{# palavras-passe e outros itens estão guardados apenas neste dispositivo. Para usá-los nos seus outros dispositivos, guarde-os na sua Conta Google.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 palavra-passe comprometida.}other{# palavras-passe comprometidas.}}</translation>
 <translation id="4641919525231168205">Ir para a página seguinte</translation>
 <translation id="4642472735733036929">Acompanhamento de preços parado</translation>
-<translation id="4643661539340338954">Notificações do Chrome Finds ativadas</translation>
+<translation id="3877376342004272504">Notificações do Saulium Finds ativadas</translation>
 <translation id="4649493483932335039">Ver separadores recentes</translation>
 <translation id="465657074423018424">A Navegação segura protege contra Websites fraudulentos. Se a desativar, tenha um cuidado adicional ao navegar, especialmente antes de introduzir palavras-passe.</translation>
 <translation id="4662373422909645029">A alcunha n/ pode ter núm.</translation>
@@ -943,7 +943,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4668347365065281350">Todos os dados armazenados pelos sites, incluindo cookies e outros dados armazenados localmente.</translation>
 <translation id="4673702426794876519">Janela de navegação anónima</translation>
 <translation id="4675298276894277358">Este site não vai ser mostrado novamente</translation>
-<translation id="4678082183394354975">O tema escuro para os sites está ativado no Chrome</translation>
+<translation id="275687751149194565">O tema escuro para os sites está ativado no Saulium</translation>
 <translation id="4685741273709472646">Selecione a partir da lista pendente</translation>
 <translation id="468924408576231679">Copie o link para a página Web <ph name="PAGE_TITLE" />. Fonte: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Motores de pesquisa</translation>
@@ -961,7 +961,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4738836084190194332">Última sincronização: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Filtrar por app</translation>
 <translation id="4741753828624614066">Receberá sugestões melhoradas na barra de endereço</translation>
-<translation id="4742795653798179840">Dados do Chrome eliminados</translation>
+<translation id="6426444390338591679">Dados do Saulium eliminados</translation>
 <translation id="4742970037960872810">Remover realce</translation>
 <translation id="4749960740855309258">Abrir um novo separador</translation>
 <translation id="4753600213727157212">Com sessão iniciada como <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Erro da Conta Google. Abre as definições.</translation>
@@ -979,23 +979,23 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4782929588435725897">O <ph name="SEARCH_ENGINE" /> é o seu motor de pesquisa predefinido</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> quer usar informações pessoais da sua carteira digital.</translation>
 <translation id="4787736314074622408">Quer eliminar <ph name="ITEM_TITLE" />?</translation>
-<translation id="4793679854893018356">Saiba como o Chrome mantém a sua segurança</translation>
+<translation id="4361997229083557274">Saiba como o Saulium mantém a sua segurança</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Nome no cartão</translation>
-<translation id="4807700370495020449">Inicie sessão neste site e no Chrome para ter acesso às suas informações guardadas e muito mais em todos os seus dispositivos</translation>
+<translation id="17376709319856721">Inicie sessão neste site e no Saulium para ter acesso às suas informações guardadas e muito mais em todos os seus dispositivos</translation>
 <translation id="480990236307250886">Abrir a página de início</translation>
 <translation id="4812684235631257312">Anfitrião</translation>
 <translation id="4816492930507672669">Ajustar à página</translation>
 <translation id="4819558594335204796">Abrir a página inicial</translation>
 <translation id="4822710610088666676">Grupo de separadores <ph name="TAB_GROUP_TITLE" /> fechado e guardado</translation>
-<translation id="4835385943915508971">O Chrome não tem acesso ao recurso solicitado.</translation>
+<translation id="3243541125059256103">O Saulium não tem acesso ao recurso solicitado.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Restaure o grupo de <ph name="TAB_COUNT_ONE" /> separador, com a cor <ph name="COLOR_NAME" />, como um novo grupo de separadores em segundo plano.}other{Restaure o grupo de <ph name="TAB_COUNT_MANY" /> separadores, com a cor <ph name="COLOR_NAME" />, como um novo grupo de separadores em segundo plano.}}</translation>
 <translation id="48431900345921167">Alguns serviços não estão disponíveis para a conta <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Usar conta do <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="4850886885716139402">Ver</translation>
 <translation id="4860895144060829044">Telefonar</translation>
 <translation id="4864369630010738180">A iniciar sessão...</translation>
-<translation id="4866368707455379617">Não é possível instalar o módulo <ph name="MODULE" /> para o Chrome.</translation>
+<translation id="349708750565215022">Não é possível instalar o módulo <ph name="MODULE" /> para o Saulium.</translation>
 <translation id="4875775213178255010">Sugestões de conteúdo</translation>
 <translation id="4876880121961092787">Ocultar barra de marcadores</translation>
 <translation id="4877678010818027629">Entre no Modo de navegação anónima</translation>
@@ -1004,7 +1004,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4880827082731008257">Pesquisar histórico</translation>
 <translation id="4881695831933465202">Abrir</translation>
 <translation id="488187801263602086">Mudar o nome do ficheiro</translation>
-<translation id="4885273946141277891">Número não suportado de instâncias do Chrome.</translation>
+<translation id="2313511332211022876">Número não suportado de instâncias do Saulium.</translation>
 <translation id="4890973535105146893">Não existem palavras-passe guardadas na sua Conta Google</translation>
 <translation id="490375751687810070">Vertical</translation>
 <translation id="4910889077668685004">Apps de pagamento</translation>
@@ -1020,10 +1020,10 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="4957722034734105353">Saiba mais...</translation>
 <translation id="4959115606310463263">Secção inferior de início de sessão aberta a meia altura</translation>
 <translation id="4961107849584082341">Traduzir esta página para qualquer idioma</translation>
-<translation id="4964614743143953889">O Chrome avisa sobre transferências e sites inseguros</translation>
+<translation id="6253723753958371716">O Saulium avisa sobre transferências e sites inseguros</translation>
 <translation id="496607651705915226">Para guardar e usar novas palavras-passe na sua Conta Google, atualize os Serviços do Google Play</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Experimente pesquisar outro conteúdo ou abra o Histórico do Chrome completo para ver mais resultados.</translation>
+<translation id="4205643224908410676">Experimente pesquisar outro conteúdo ou abra o Histórico do Saulium completo para ver mais resultados.</translation>
 <translation id="497421865427891073">Avançar</translation>
 <translation id="497983151715419057">Reveja os seus separadores e grupos inativos aqui</translation>
 <translation id="498624032394115435">Qualquer pessoa com o link pode editar todos os separadores.</translation>
@@ -1052,7 +1052,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5065494736868031814">Na barra de ferramentas</translation>
 <translation id="5075939510584558547">Guarde sem encriptação</translation>
 <translation id="5078638979202084724">Adicionar todos os separadores aos marcadores</translation>
-<translation id="5085038751173179818">Inicie sessão neste site e no Chrome para ter acesso aos seus marcadores e muito mais em todos os seus dispositivos</translation>
+<translation id="1982307680854019627">Inicie sessão neste site e no Saulium para ter acesso aos seus marcadores e muito mais em todos os seus dispositivos</translation>
 <translation id="509429900233858213">Ocorreu um erro.</translation>
 <translation id="5096775069898886423">Relativamente aos sites que não suportam ligações seguras, receba um aviso antes de visitar o site</translation>
 <translation id="510275257476243843">Falta 1 hora</translation>
@@ -1060,7 +1060,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5111326646107464148">Abrir o grupo numa nova janela</translation>
 <translation id="5114895953710637392">A página para filtrar por app está fechada.</translation>
 <translation id="5115811374190515607">para <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Pode usar o Chrome sempre que tocar em links de mensagens, documentos e outras apps</translation>
+<translation id="3179544851539351400">Pode usar o Saulium sempre que tocar em links de mensagens, documentos e outras apps</translation>
 <translation id="5118713593561876160">Interesses</translation>
 <translation id="5122378528687922675">Se precisares de ajuda, pede à pessoa adulta responsável (<ph name="PARENT_NAME_1" /> ou <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Separador de navegação anónima</translation>
@@ -1084,11 +1084,11 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{A transferir o ficheiro…}other{A transferir # ficheiros…}}</translation>
 <translation id="5210286577605176222">Ir para o separador anterior</translation>
 <translation id="5210365745912300556">Fechar separador</translation>
-<translation id="5212800876504289412">Reinicie o Chrome para concluir esta alteração. Os separadores são reabertos automaticamente quando reiniciar.</translation>
+<translation id="3807544684747294785">Reinicie o Saulium para concluir esta alteração. Os separadores são reabertos automaticamente quando reiniciar.</translation>
 <translation id="5213114823401215820">Voltar a abrir grupo fechado</translation>
 <translation id="5215957675041756913">Controle os seus dados e conta</translation>
 <translation id="5218324087477576825">Número do cartão, obrigatório</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> e mais <ph name="SEPARATOR" /> O Chrome removeu estas autorizações porque não visitou recentemente o site</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> e mais <ph name="SEPARATOR" /> O Saulium removeu estas autorizações porque não visitou recentemente o site</translation>
 <translation id="5222676887888702881">Terminar sessão</translation>
 <translation id="5226378907213531272">Vai desbloquear o ecrã sempre que usar o carro</translation>
 <translation id="5227554086496586518">Toque para ver os resultados da pesquisa</translation>
@@ -1110,7 +1110,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5313967007315987356">Adicionar site</translation>
 <translation id="5316947901395241499">O seu administrador desativou a gravação de palavras-passe</translation>
 <translation id="5317780077021120954">Guardar</translation>
-<translation id="5319359161174645648">A Google recomenda o Chrome</translation>
+<translation id="1436825286684566886">A Google recomenda o Saulium</translation>
 <translation id="5323501626199324454">Faça a gestão na sua Conta Google</translation>
 <translation id="5326246328175179736">Não pode iniciar sessão com esta conta</translation>
 <translation id="5327248766486351172">Nome</translation>
@@ -1123,7 +1123,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5375374982898812658">Vai perder imediatamente o acesso ao grupo de separadores "<ph name="GROUP_NAME" />", e este vai ser eliminado de todos os seus dispositivos</translation>
 <translation id="537865165090710757">Guardar e partilhar</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> quer usar informações pessoais da sua carteira digital. Continue apenas se confiar neste site. Os sites perigosos podem fazer com que revele informações como o seu nome legal ou número de ID.</translation>
-<translation id="5395376160638294582">Certifique-se de que pode sempre usar os dados do Chrome na sua Conta Google</translation>
+<translation id="6761378009942668422">Certifique-se de que pode sempre usar os dados do Saulium na sua Conta Google</translation>
 <translation id="5397794290049113714">Utilizador</translation>
 <translation id="539881862970320163">Palavra-passe forte sugerida. Teclado oculto.</translation>
 <translation id="5404274604891474619">Não é possível editar o PDF</translation>
@@ -1137,9 +1137,9 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, separador de navegação anónima no modo ecrã no ecrã numa seleção múltipla</translation>
 <translation id="5436928407363358055">Para continuar facilmente a partir do ponto em que ficou, sincronize o histórico e os separadores</translation>
 <translation id="5438292632479953702">Transferir novamente</translation>
-<translation id="5439191312780166229">Envia-lhe avisos sobre sites perigosos, mesmo aqueles que a Google desconhecia, ao analisar mais dados de sites do que a Proteção padrão. Pode optar por ignorar os avisos do Chrome.</translation>
+<translation id="7355498588363390639">Envia-lhe avisos sobre sites perigosos, mesmo aqueles que a Google desconhecia, ao analisar mais dados de sites do que a Proteção padrão. Pode optar por ignorar os avisos do Saulium.</translation>
 <translation id="5441466871879044658">Traduza para este idioma</translation>
-<translation id="544285856361623600">Inicie sessão neste site e no Chrome para aceder aos seus marcadores e muito mais do <ph name="DEVICE_TYPE" /></translation>
+<translation id="6767072958664310335">Inicie sessão neste site e no Saulium para aceder aos seus marcadores e muito mais do <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Voltar ao site</translation>
 <translation id="544776284582297024">Para abrir separadores e visitar várias páginas em simultâneo, toque no botão Abrir separadores.</translation>
 <translation id="5456381639095306749">Transferir página</translation>
@@ -1148,7 +1148,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5471273988133666918">Não é possível mover o separador <ph name="TAB_TITLE" /></translation>
 <translation id="5478718673237429220">É necessário acesso a dispositivos de interface humana</translation>
 <translation id="548278423535722844">Abrir na aplicação de mapas</translation>
-<translation id="5489222148748465285">Deixar o Chrome procurar?</translation>
+<translation id="5219629603272169162">Deixar o Saulium procurar?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, separador no modo ecrã no ecrã numa seleção múltipla</translation>
 <translation id="5494920125229734069">Selecionar tudo</translation>
 <translation id="549660026907543296">Aderir como <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5532536403031755365">Adicione uma camada extra de proteção contra ameaças online com a Proteção melhorada</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Abrir marcador}other{Abrir tudo (#)}}</translation>
 <translation id="5548606607480005320">Verificação de segurança</translation>
-<translation id="5554520618550346933">Quando usa uma palavra-passe, o Chrome avisa se esta tiver sido publicada online. Ao fazê-lo, as suas palavras-passe e nomes de utilizador estão encriptados e, por isso, não podem ser lidos por ninguém, incluindo a Google.</translation>
+<translation id="1340977002088041519">Quando usa uma palavra-passe, o Saulium avisa se esta tiver sido publicada online. Ao fazê-lo, as suas palavras-passe e nomes de utilizador estão encriptados e, por isso, não podem ser lidos por ninguém, incluindo a Google.</translation>
 <translation id="5555525474779371165">Escolha a sua proteção de Navegação segura</translation>
 <translation id="5556459405103347317">Recarregar</translation>
 <translation id="555671485580955310">Sincronizar histórico e separadores</translation>
@@ -1171,7 +1171,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="558563010977877295">Abrir uma página específica ou um conjunto de páginas</translation>
 <translation id="5596627076506792578">Mais opções</translation>
 <translation id="5599455543593328020">Modo de navegação anónima</translation>
-<translation id="5601180634394228718">Para ver mais definições que usam dados para melhorar a sua experiência do Chrome, aceda aos <ph name="BEGIN_LINK" />serviços Google<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Para ver mais definições que usam dados para melhorar a sua experiência do Saulium, aceda aos <ph name="BEGIN_LINK" />serviços Google<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Tenha os seus separadores e muito mais em todos os seus dispositivos</translation>
 <translation id="5611398002774823980">Guardar na conta</translation>
 <translation id="5614625640221885312">Inicie sessão para ter acesso aos seus marcadores, palavras-passe e muito mais em todos os seus dispositivos</translation>
@@ -1189,11 +1189,11 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5657871969392618475">As suas informações estão protegidas com um bloqueio do perfil</translation>
 <translation id="5659593005791499971">Email</translation>
 <translation id="5665379678064389456">Criar evento no <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">O Chrome não consegue verificar se existem atualizações.</translation>
+<translation id="7349259176397904050">O Saulium não consegue verificar se existem atualizações.</translation>
 <translation id="5683916195767086779">Grupo de separadores</translation>
 <translation id="5686790454216892815">O nome do ficheiro é demasiado longo</translation>
 <translation id="569536719314091526">Traduzir esta página para qualquer idioma a partir do botão Mais opções</translation>
-<translation id="5696597120588531049">O Chrome pode ajudar a proteger contra violações de dados, Websites não seguros e muito mais.</translation>
+<translation id="176371591093887223">O Saulium pode ajudar a proteger contra violações de dados, Websites não seguros e muito mais.</translation>
 <translation id="5698878456427040674">Verifique se a conta selecionada é suportada.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> quer estabelecer ligação a uma porta de série</translation>
 <translation id="5715150588940290235">Eliminar os códigos de segurança guardados?</translation>
@@ -1203,7 +1203,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, separador de navegação anónima audível fixado</translation>
 <translation id="5744751019568455640">Veja as vozes que pode escolher para ouvir as páginas Web lidas em voz alta. Se gostar desta voz e quiser que continue a usá-la, basta tocar no nome da voz.</translation>
 <translation id="574845902699630049">Partilhar como <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">O Chrome necessita de acesso ao armazenamento para transferir ficheiros.</translation>
+<translation id="5516762972322060389">O Saulium necessita de acesso ao armazenamento para transferir ficheiros.</translation>
 <translation id="5749237766298580851">Desativada <ph name="SEPARATOR" /> Não recomendado</translation>
 <translation id="5752232708629533680">Apenas partilhar GIF</translation>
 <translation id="5753570386948603678">Eliminar do histórico</translation>
@@ -1220,14 +1220,14 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, separador com som desativado fixado multisselecionado</translation>
 <translation id="5814872768903482128">Estereoscópico de 180°</translation>
 <translation id="5823093032261493462">Quer transferir "<ph name="FILE_NAME" />" de <ph name="DOWNLOAD_DOMAIN" /> mesmo assim?</translation>
-<translation id="5825135637446025843">Depois de o Chrome reiniciar, as informações guardadas do seu novo fornecedor são usadas para preencher automaticamente palavras-passe, chaves de acesso, moradas, métodos de pagamento e outras informações.</translation>
-<translation id="5828921839638612740">Pode eliminar os dados nas Definições do Chrome</translation>
+<translation id="2684861219082630720">Depois de o Saulium reiniciar, as informações guardadas do seu novo fornecedor são usadas para preencher automaticamente palavras-passe, chaves de acesso, moradas, métodos de pagamento e outras informações.</translation>
+<translation id="5974905441311757368">Pode eliminar os dados nas Definições do Saulium</translation>
 <translation id="5829586821381540080">Guardado em <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Desconhecido</translation>
 <translation id="5833984609253377421">Partilhar link</translation>
-<translation id="5839058148541733625">Chrome Dino</translation>
+<translation id="2805507839079413779">Saulium Dino</translation>
 <translation id="5841444063256914865">Quer transferir "<ph name="FILE_NAME" />" mesmo assim?</translation>
-<translation id="5847265694842662173">O Chrome parou o envio de notificações por parte de sites abusivos e não usados</translation>
+<translation id="109990952539708498">O Saulium parou o envio de notificações por parte de sites abusivos e não usados</translation>
 <translation id="5848257610304005265">Abrir o PDF com a app <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Parar a partilha?</translation>
 <translation id="5853623416121554550">em pausa</translation>
@@ -1243,7 +1243,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5869522115854928033">Palavras-passe guardadas</translation>
 <translation id="5870416898561279542">Os separadores e os grupos duplicados ou que não são usados há <ph name="DAYS_INACTIVE" /> dias são movidos para aqui<ph name="AUTODELETE_SECTION" />. Pode alterar esta definição em qualquer altura nas <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Inicie sessão para obter os seus dados nos seus dispositivos e personalizar a sua experiência.</translation>
-<translation id="5885378508678660271">Notificações <ph name="SEPARATOR" /> O Chrome removeu estas autorizações porque este site é perigoso</translation>
+<translation id="4860452818227679909">Notificações <ph name="SEPARATOR" /> O Saulium removeu estas autorizações porque este site é perigoso</translation>
 <translation id="5895138241574237353">Reiniciar</translation>
 <translation id="5896944002928653773">A secção inferior da exclusão de responsabilidade dos sinais empresariais está fechada</translation>
 <translation id="5899667542927581604">Não foi fechada nenhuma página de chaves de acesso</translation>
@@ -1253,23 +1253,23 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="5942872142862698679">A utilizar o Google para pesquisa</translation>
 <translation id="5945035219773565305">Recomendação atual:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">A ver a página publicada…</translation>
-<translation id="5956665950594638604">Abrir Centro de Ajuda do Chrome num novo separador</translation>
+<translation id="6363329343073423079">Abrir Centro de Ajuda do Saulium num novo separador</translation>
 <translation id="59577092665511740">Selecione uma conta.</translation>
 <translation id="5958275228015807058">Encontre os seus ficheiros e páginas nas Transferências.</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{O Chrome impediu um site que não visitou recentemente de lhe enviar notificações}other{O Chrome impediu que sites que não visitou recentemente lhe enviassem notificações}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{O Saulium impediu um site que não visitou recentemente de lhe enviar notificações}other{O Saulium impediu que sites que não visitou recentemente lhe enviassem notificações}}</translation>
 <translation id="5964869237734432770">Parar descrições de imagens</translation>
 <translation id="5972844218283131174">Desmarcar tudo</translation>
 <translation id="5975083100439434680">Reduzir</translation>
 <translation id="5977976211062815271">Neste dispositivo</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 página na sua Lista de leitura}other{# páginas na sua Lista de leitura}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" /> e <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> O Chrome removeu estas autorizações porque não visitou recentemente o site</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" /> e <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> O Saulium removeu estas autorizações porque não visitou recentemente o site</translation>
 <translation id="5995726099713306770">Quer transferir a página novamente?</translation>
 <translation id="6000066717592683814">Manter o Google</translation>
 <translation id="6000860861660592745">Escolha guardada</translation>
 <translation id="6002122790816966947">Os seus dispositivos</translation>
 <translation id="6011308810877101166">Melhorar sugestões de pesquisa</translation>
 <translation id="6013305291643746595">Ordenação por mais antigos</translation>
-<translation id="6022659036123304283">Personalize o Google Chrome</translation>
+<translation id="8623392974973589389">Personalize o Saulium</translation>
 <translation id="6023820583797130428">Abra o menu para voltar</translation>
 <translation id="6026538407078977628">Expandir para ecrã inteiro</translation>
 <translation id="6027619584715411062">Inicie sessão para obter marcadores, palavras-passe e muito mais em todos os seus dispositivos.</translation>
@@ -1292,7 +1292,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="6095578583683628124">Se o Google também for o seu motor de pesquisa predefinido, verá melhores sugestões contextualmente relevantes</translation>
 <translation id="6104768972315313991">Código QR gerado</translation>
 <translation id="610630277578876674">Abra rapidamente links em mensagens e muito mais</translation>
-<translation id="6110067234345111822">Com base numa lei na sua região, tem de escolher o seu motor de pesquisa para o Chrome</translation>
+<translation id="5120953065330740049">Com base numa lei na sua região, tem de escolher o seu motor de pesquisa para o Saulium</translation>
 <translation id="6112702117600201073">A atualizar a página</translation>
 <translation id="612221930823678863">URL com <ph name="QUERY" /> em vez da consulta</translation>
 <translation id="6122831415929794347">Desativar a Navegação segura?</translation>
@@ -1301,7 +1301,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Mais detalhes<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Abra o grupo de separadores <ph name="TITLE_OF_GROUP" />, cor <ph name="COLOR_NAME" />, com os sites <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Minimizar separador</translation>
-<translation id="6132075343662013154">O Chrome vai oferecer a opção de guardar a sua palavra-passe</translation>
+<translation id="1626843333316568416">O Saulium vai oferecer a opção de guardar a sua palavra-passe</translation>
 <translation id="6134168885321518274">Abrir a barra Localizar</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> separador}other{<ph name="TAB_COUNT_MANY" /> separadores}}</translation>
 <translation id="6137022273846704445">Idioma da app <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="6142183503755612900">Pode alterar a predefinição em qualquer altura nas definições</translation>
 <translation id="6146563240635539929">Vídeos</translation>
 <translation id="6150320133806434356">Marcador guardado</translation>
-<translation id="6150706324143004339">Para usar e guardar dados do Chrome na sua Conta Google, atualize o Chrome</translation>
+<translation id="4855788823772468170">Para usar e guardar dados do Saulium na sua Conta Google, atualize o Saulium</translation>
 <translation id="6154478581116148741">Ative o bloqueio de ecrã nas Definições para exportar as suas palavras-passe a partir deste dispositivo.</translation>
 <translation id="6156323911414505561">Mostrar barra de marcadores</translation>
-<translation id="6162892189396105610">Pré-carrega páginas que o Chrome pensa que provavelmente irá visitar.</translation>
+<translation id="2516156040517901929">Pré-carrega páginas que o Saulium pensa que provavelmente irá visitar.</translation>
 <translation id="6165508094623778733">Saiba mais</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, separador de navegação anónima com som desativado</translation>
 <translation id="6186394685773237175">Não foram encontradas palavras-passe comprometidas.</translation>
@@ -1322,7 +1322,7 @@ A sua Conta Google pode ter outras formas do histórico de navegação, como pes
 <translation id="6193448654517602979">Selecione separadores</translation>
 <translation id="6196315980958524839">As palavras-passe são guardadas no Gestor de Palavras-passe da Google neste dispositivo</translation>
 <translation id="6200780647297916498">Posição do separador</translation>
-<translation id="6204781143409202534">O Chrome detetou um possível spam de <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">O Saulium detetou um possível spam de <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">A pré-visualizar esta página…</translation>
 <translation id="6212567362666004597">Adicionar separador a grupo</translation>
 <translation id="6225572914528673855">Barra de endereço</translation>
@@ -1336,14 +1336,14 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6248988683584659830">Pesquise definições</translation>
 <translation id="6250046936554288508">Atalho do Modo IA</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, separador de navegação anónima fixo e multisselecionado</translation>
-<translation id="6251449557817521191">Veja o Histórico do Chrome aqui</translation>
+<translation id="8561764020486381260">Veja o Histórico do Saulium aqui</translation>
 <translation id="6254139308321626268">Está a ver um ficheiro PDF</translation>
-<translation id="6255809143828972562">Com as ferramentas do Chrome, pode navegar em segurança e manter o controlo</translation>
+<translation id="3537905220858273287">Com as ferramentas do Saulium, pode navegar em segurança e manter o controlo</translation>
 <translation id="6259107733340311168">Secção inferior de exclusão de responsabilidade de sinais empresariais aberta à altura total</translation>
 <translation id="6260260490042862943">Controlos do site</translation>
 <translation id="6264376385120300461">Transferir mesmo assim</translation>
 <translation id="6264485186158353794">Voltar para segurança</translation>
-<translation id="6267106249090587268">Notificações <ph name="SEPARATOR" /> O Chrome removeu estas autorizações devido a spam ou conteúdos enganosos</translation>
+<translation id="930818947792799180">Notificações <ph name="SEPARATOR" /> O Saulium removeu estas autorizações devido a spam ou conteúdos enganosos</translation>
 <translation id="6276708887952587684">Ver código-fonte da página</translation>
 <translation id="62768169905160414">Copiar frame do vídeo</translation>
 <translation id="6277522088822131679">Ocorreu um problema ao imprimir a página. Tente novamente.</translation>
@@ -1358,8 +1358,8 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6312687380483398334">Apps para a Web (silenciosas)</translation>
 <translation id="6315386555979018699">Eliminar e continuar</translation>
 <translation id="6316139424528454185">Versão Android não suportada.</translation>
-<translation id="631839948975905034">Bloqueie as janelas de navegação anónima quando sai do Chrome</translation>
-<translation id="6321592572353357376">A extensão "<ph name="EXTENSION_NAME" />" quer que inicie sessão no Chrome</translation>
+<translation id="973708912797555210">Bloqueie as janelas de navegação anónima quando sai do Saulium</translation>
+<translation id="1179270135493444370">A extensão "<ph name="EXTENSION_NAME" />" quer que inicie sessão no Saulium</translation>
 <translation id="6324916366299863871">Editar atalho</translation>
 <translation id="632496644859442877">Selecionar formato de vídeo</translation>
 <translation id="6324977638108296054">Não é possível criar o link para realçar.</translation>
@@ -1378,14 +1378,14 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6350745006329795504">Gerir os seus dispositivos</translation>
 <translation id="6356893102071098867">Verifique se escolheu a conta correta</translation>
 <translation id="6364438453358674297">Remover a sugestão do histórico?</translation>
-<translation id="6380100320871303656">Pré-carrega mais frequentemente páginas que o Chrome pensa que provavelmente irá visitar. Esta definição pode resultar numa maior utilização de dados.</translation>
+<translation id="7452374221124093694">Pré-carrega mais frequentemente páginas que o Saulium pensa que provavelmente irá visitar. Esta definição pode resultar numa maior utilização de dados.</translation>
 <translation id="6382848304055775421">A exportar</translation>
 <translation id="6388152137132427505">Partilhe sempre de forma inteligente. Os links expiram em 48 horas.</translation>
 <translation id="6389513857577090038">Permitir a extensão "<ph name="EXTENSION_NAME" />"?</translation>
 <translation id="6394791151443660613">Pesquisar: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Ligação retomada</translation>
 <translation id="6399363707848566877">Agora, pode adicionar facilmente separadores a grupos aqui</translation>
-<translation id="6401458660421980302">Para enviar este separador para outro dispositivo, inicie sessão no Chrome nesse dispositivo</translation>
+<translation id="1539497514056598544">Para enviar este separador para outro dispositivo, inicie sessão no Saulium nesse dispositivo</translation>
 <translation id="6404511346730675251">Editar marcador</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, separador de navegação anónima a partilhar fixado selecionado</translation>
 <translation id="6410883413783534063">Abra separadores para visitar várias páginas em simultâneo.</translation>
@@ -1405,25 +1405,25 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6452534462676960500">Nova atividade</translation>
 <translation id="6459045781120991510">Inquéritos</translation>
 <translation id="6461962085415701688">Não é possível abrir o ficheiro</translation>
-<translation id="6464977750820128603">Pode ver os sites que visita no Chrome e definir temporizadores para os mesmos.\n\nA Google obtém informações sobre os sites para os quais define temporizadores e durante quanto tempo os visita. Estas informações são utilizadas para melhorar o Bem-estar digital.</translation>
+<translation id="5729801417725557902">Pode ver os sites que visita no Saulium e definir temporizadores para os mesmos.\n\nA Google obtém informações sobre os sites para os quais define temporizadores e durante quanto tempo os visita. Estas informações são utilizadas para melhorar o Bem-estar digital.</translation>
 <translation id="6468703991511753953">A barra de endereço está atualmente na parte inferior</translation>
 <translation id="6469702164109431067">Palavras-passe e chaves de acesso</translation>
-<translation id="6470181189905173055">As páginas que abriu no Chrome enquanto usava <ph name="APP_LABEL" /> são apresentadas aqui.</translation>
+<translation id="6700629635567115783">As páginas que abriu no Saulium enquanto usava <ph name="APP_LABEL" /> são apresentadas aqui.</translation>
 <translation id="6473086018775716761">Lista de opções de partilha aberta a meia altura.</translation>
 <translation id="6475951671322991020">Transferir vídeo</translation>
 <translation id="6477928892249167417">Estes sites parecem ser importantes para si:</translation>
 <translation id="6479881432656947268">Visite a Web Store do Chrome</translation>
-<translation id="6481963882741794338">Associe o Chrome e outros serviços Google para personalização e outras finalidades</translation>
+<translation id="8287143477075060643">Associe o Saulium e outros serviços Google para personalização e outras finalidades</translation>
 <translation id="6482749332252372425">A transferência de <ph name="FILE_NAME" /> falhou devido à falta de espaço de armazenamento.</translation>
 <translation id="6486420406192123355">Este ficheiro PDF é de um site que está a usar uma ligação insegura</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Ficheiro transferido}other{# transferências concluídas}}</translation>
-<translation id="6508722015517270189">Reiniciar o Chrome</translation>
+<translation id="3065567946094514937">Reiniciar o Saulium</translation>
 <translation id="6513924416597632811">Copie o link para a página de resultados da pesquisa de <ph name="SEARCH_QUERY" />. Fonte: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Rever</translation>
 <translation id="6521218807522232085">Crie, guarde e faça a gestão das suas palavras-passe para poder iniciar sessão facilmente</translation>
 <translation id="6527303717912515753">Partilhar</translation>
-<translation id="652948702951888897">Histórico do Chrome</translation>
-<translation id="6532866250404780454">Os sites que visitar no Chrome não serão apresentados. Todos os temporizadores do site serão eliminados.</translation>
+<translation id="3789228796548743042">Histórico do Saulium</translation>
+<translation id="7971690860429184092">Os sites que visitar no Saulium não serão apresentados. Todos os temporizadores do site serão eliminados.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Última verificação há 1 hora}other{Última verificação há # horas}}</translation>
 <translation id="6545017243486555795">Limpar todos os dados</translation>
 <translation id="6546511553472444032">O ficheiro pode ser prejudicial</translation>
@@ -1437,7 +1437,7 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6565959834589222080">O Wi-Fi é utilizado quando estiver disponível.</translation>
 <translation id="657177046675873214">Para ver os seus marcadores em todos os dispositivos, ative os "Marcadores" nas definições</translation>
 <translation id="6573096386450695060">Permitir sempre</translation>
-<translation id="657480975869429144">Está disponível uma nova versão do Chrome</translation>
+<translation id="5051452938162587437">Está disponível uma nova versão do Saulium</translation>
 <translation id="658099107946526506">Proteja a sua navegação anónima com um PIN para evitar o acesso indesejado</translation>
 <translation id="65829135876155327">Período</translation>
 <translation id="6583199322650523874">Adicionar a página atual aos marcadores</translation>
@@ -1448,11 +1448,11 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6595046016124923392">As imagens são enviadas para a Google para melhorar as descrições.</translation>
 <translation id="6602173570135186741">Preenchimento automático e palavras-passe</translation>
 <translation id="661266467055912436">Melhora a segurança para si e todas as pessoas na Web.</translation>
-<translation id="6621391692573306628">Para enviar este separador para outro dispositivo, inicie sessão no Chrome em ambos os dispositivos</translation>
+<translation id="2903869412494976420">Para enviar este separador para outro dispositivo, inicie sessão no Saulium em ambos os dispositivos</translation>
 <translation id="6627583120233659107">Editar pasta</translation>
 <translation id="6633067410344541938">Desbloquear a Navegação anónima</translation>
 <translation id="6636623428211296678">Explore mais definições abaixo ou conclua agora</translation>
-<translation id="6637100877383020115">Para ajudar a melhorar a app, o Chrome envia dados de utilização e falhas de sistema para a Google. <ph name="BEGIN_UMA_LINK" />Faça a gestão<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Para ajudar a melhorar a app, o Saulium envia dados de utilização e falhas de sistema para a Google. <ph name="BEGIN_UMA_LINK" />Faça a gestão<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Os seus itens essenciais, diretamente na barra de ferramentas inferior. Pode reverter esta ação em qualquer altura nas <ph name="BEGIN_LINK" />definições<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">Anexar separadores</translation>
 <translation id="6647441008198474441">Os URLs que visitar são enviados para a Google para prever os sites que pode visitar a seguir</translation>
@@ -1464,9 +1464,9 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6671495933530132209">Copiar imagem</translation>
 <translation id="6672697278890207089">Introduza a frase de acesso</translation>
 <translation id="6675622031235530028">Mantenha premidas as teclas Ctrl + Q para sair</translation>
-<translation id="6676927815633975364">Inicie sessão neste site e no Chrome</translation>
+<translation id="7908820377662223933">Inicie sessão neste site e no Saulium</translation>
 <translation id="6684262542644248484">Inicie sessão num Website</translation>
-<translation id="6684809838922667136">Melhore o Chrome</translation>
+<translation id="5335611154589089880">Melhore o Saulium</translation>
 <translation id="6689436252814043643">O modo de leitura não está disponível</translation>
 <translation id="669971068476817798">Toque em Guardar.</translation>
 <translation id="6700279777779583398">Escolhas guardadas</translation>
@@ -1487,18 +1487,18 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Grupo de separadores <ph name="GROUP_TITLE" /> partilhado com nova atividade</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> separador de navegação anónima e mais <ph name="TAB_COUNT_ONE" /> separador vão ser fechados}other{<ph name="INCOGNITO_TAB_COUNT" /> separador de navegação anónima e mais <ph name="TAB_COUNT_MANY" /> separadores vão ser fechados}}</translation>
-<translation id="6785476624617658922">Termos de Utilização Adicionais do Chrome e ChromeOS</translation>
+<translation id="6207508155586751571">Termos de Utilização Adicionais do Saulium e ChromeOS</translation>
 <translation id="6786747875388722282">Extensões</translation>
 <translation id="6787600234697426339">Limite de <ph name="MAX_INSTANCE_COUNT" /> janelas alcançado</translation>
 <translation id="6795633245022906657">Abra um novo separador rapidamente. Para editar este atalho, aceda às Definições.</translation>
-<translation id="679588508577699489">Torne o Chrome o seu navegador predefinido</translation>
+<translation id="5834601064362953941">Torne o Saulium o seu navegador predefinido</translation>
 <translation id="679845623837196966">Mostrar Lista de leitura</translation>
 <translation id="679956319013005046">Para definir o seu serviço preferido para o preenchimento automático, adicione primeiro o serviço nas <ph name="BEGIN_LINK" />Definições do Android<ph name="END_LINK" />.</translation>
 <translation id="6802555630140434547">A janela será fechada</translation>
 <translation id="6809470175540814047">Abra na janela de navegação anónima</translation>
 <translation id="6811034713472274749">A página está preparada para ser visualizada</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Imagens, 1 imagem na lista}other{Imagens, # imagens na lista}}</translation>
-<translation id="6813446258015311409">Iniciar sessão no Chrome, aberto.</translation>
+<translation id="8620561016368075116">Iniciar sessão no Saulium, aberto.</translation>
 <translation id="6815692190508268848">Preferências de aspeto aplicadas</translation>
 <translation id="6817747507826986771">Partilhe esta página rapidamente. Para editar este atalho, toque sem soltar.</translation>
 <translation id="6820686453637990663">Código de segurança</translation>
@@ -1507,7 +1507,7 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6828070228333235514">Parar monitorização do preço</translation>
 <translation id="6830728435402077660">Inseguro</translation>
 <translation id="6831043979455480757">Traduzir</translation>
-<translation id="6835182496791325827">Receba notificações quando o Chrome encontrar os melhores resultados para as suas pesquisas enquanto estiver ausente.</translation>
+<translation id="5289452510537987381">Receba notificações quando o Saulium encontrar os melhores resultados para as suas pesquisas enquanto estiver ausente.</translation>
 <translation id="6846298663435243399">A carregar...</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> separadores fechados</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 resultado encontrado}other{# resultados encontrados}}</translation>
@@ -1528,9 +1528,9 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 item está guardado apenas neste dispositivo. Para usá-lo nos seus outros dispositivos, guarde-o na sua Conta Google.}other{# itens estão guardados apenas neste dispositivo. Para usá-los nos seus outros dispositivos, guarde-os na sua Conta Google.}}</translation>
 <translation id="688398477366397178">Permita que os Websites conheçam os idiomas que fala. Vão apresentar conteúdo nesses idiomas, sempre que possível.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 palavra-passe}other{# palavras-passe}}</translation>
-<translation id="6892009074348518725">Para usar esta extensão, inicie sessão no Chrome. Também vai poder usar e guardar as suas palavras-passe e muito mais a partir da sua Conta Google.</translation>
+<translation id="3693294161386575803">Para usar esta extensão, inicie sessão no Saulium. Também vai poder usar e guardar as suas palavras-passe e muito mais a partir da sua Conta Google.</translation>
 <translation id="6896758677409633944">Copiar</translation>
-<translation id="6898797562238201317">Usar a sua própria frase de acesso para encriptar todos os dados do Chrome na sua Conta Google</translation>
+<translation id="8212614202521783686">Usar a sua própria frase de acesso para encriptar todos os dados do Saulium na sua Conta Google</translation>
 <translation id="6900532703269623216">Proteção melhorada</translation>
 <translation id="6900654715912436255">Tem a certeza de que quer eliminar este motor de pesquisa?</translation>
 <translation id="6906448540340261898">Certifique-se de que pode sempre usar as palavras-passe na sua Conta Google</translation>
@@ -1540,7 +1540,7 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="6916590542764765824">Gerir extensões</translation>
 <translation id="6918398787259831832">Se este problema continuar a acontecer, <ph name="BEGIN_LINK" />receba mais informações<ph name="END_LINK" /> de <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Criar código QR para esta página</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> O Chrome removeu estas autorizações porque não visitou recentemente o site</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> O Saulium removeu estas autorizações porque não visitou recentemente o site</translation>
 <translation id="6923291640965724312">Formato concentrado</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 separador}other{<ph name="NUMBER_OF_TABS" /> separadores}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, separador audível fixado selecionado</translation>
@@ -1570,27 +1570,27 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="7017219178341817193">Adicionar uma nova página</translation>
 <translation id="7022756207310403729">Abrir no navegador</translation>
 <translation id="7029809446516969842">Palavras-passe</translation>
-<translation id="7037994709569287156">Defina o Chrome como navegador predefinido</translation>
+<translation id="3422288566843222052">Defina o Saulium como navegador predefinido</translation>
 <translation id="7053256416619638731">Reforce as suas palavras-passe neste dispositivo</translation>
 <translation id="7053983685419859001">Bloquear</translation>
 <translation id="7054588988317389591">Quer obter descrições de imagens?</translation>
-<translation id="7057969023583258980">Abrir Histórico do Chrome completo</translation>
+<translation id="3541420785289580864">Abrir Histórico do Saulium completo</translation>
 <translation id="7063106218165698546">Personalize o grupo de separadores e prima Concluir</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, separador de navegação anónima no modo ecrã no ecrã fixo numa seleção múltipla</translation>
 <translation id="7076293881109082629">Iniciar sessão</translation>
 <translation id="7077143737582773186">Cartão SD</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, separador com som desativado fixado selecionado</translation>
 <translation id="7084115944294706056">Escolha a pos. da barra de end.</translation>
-<translation id="7085332316435785646">Escolha se quer incluir o Histórico do Chrome para obter mais experiências personalizadas nos serviços Google</translation>
+<translation id="2178734961207484838">Escolha se quer incluir o Histórico do Saulium para obter mais experiências personalizadas nos serviços Google</translation>
 <translation id="7087066066828635014">Notificações de dicas ativadas</translation>
-<translation id="7088681679121566888">O Chrome está atualizado.</translation>
+<translation id="6767493372692772416">O Saulium está atualizado.</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, separador de navegação anónima com som desativado multisselecionado</translation>
 <translation id="7106762743910369165">O seu navegador é gerido pela sua entidade</translation>
 <translation id="7111822978084196600">Dê um nome a esta janela</translation>
 <translation id="7115358764509798967">Predefinição do sistema</translation>
 <translation id="7117485132243600300">Faça a gestão do conteúdo que segue e dos tópicos e pesquisas sugeridos</translation>
 <translation id="7119984597597798764">Fechar <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Iniciar sessão no Chrome</translation>
+<translation id="6306557362087889717">Iniciar sessão no Saulium</translation>
 <translation id="7130633106249192408">Eliminar dados de navegação deste dispositivo</translation>
 <translation id="7134511521562699550">Na barra de endereço</translation>
 <translation id="7136694880210472378">Predefinir</translation>
@@ -1601,11 +1601,11 @@ Por exemplo, alguns Sites podem responder a este pedido ao mostrar-lhe anúncios
 <translation id="7146622961999026732">Estes sites e apps parecem ser importantes para si:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Receba mais informações<ph name="END_LINK" /> de <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Últimas 24 horas</translation>
-<translation id="71503698506017927">A encriptação da frase de acesso não inclui métodos de pagamento nem moradas do Google Pay.
+<translation id="2999636481439581834">A encriptação da frase de acesso não inclui métodos de pagamento nem moradas do Google Pay.
 
-Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrome na sua conta<ph name="END_LINK" />.</translation>
+Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Saulium na sua conta<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Guardar imagem como…</translation>
-<translation id="7165972437814027679">Saiba mais sobre o motivo pelo qual o Chrome bloqueia alguns ficheiros</translation>
+<translation id="8845641033098544358">Saiba mais sobre o motivo pelo qual o Saulium bloqueia alguns ficheiros</translation>
 <translation id="7168323970702333693">Com sessão iniciada como <ph name="USER_NAME" />. Abre as definições.</translation>
 <translation id="7170930892977483182">Todos os códigos de segurança guardados no seu dispositivo e na Carteira do Google são eliminados</translation>
 <translation id="7173114856073700355">Abrir Definições</translation>
@@ -1628,7 +1628,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7198747540865146057">Escolha o motor de pesquisa predefinido</translation>
 <translation id="7203150201908454328">Expandido</translation>
 <translation id="7207760545532569765">Restaure <ph name="TAB_COUNT" /> separadores como novos separadores em segundo plano.</translation>
-<translation id="7217781228893594884">Os separadores de navegação anónima serão bloqueados quando sair do Chrome</translation>
+<translation id="3945471310497469895">Os separadores de navegação anónima serão bloqueados quando sair do Saulium</translation>
 <translation id="7221869452894271364">Recarregar esta página</translation>
 <translation id="722681077040152344">Anulou a subscrição de <ph name="COUNT" /> sites</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 transferência pendente}other{# transferências pendentes}}</translation>
@@ -1644,7 +1644,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7274013316676448362">Site bloqueado</translation>
 <translation id="7276868533747677875">Se exportou palavras-passe anteriormente, procure um ficheiro CSV no seu dispositivo e importe-as para o seu gestor de palavras-passe preferido.</translation>
 <translation id="728377807486816582">Toque em Barra de endereço</translation>
-<translation id="7289049772085228972">Tem a segurança mais avançada do Chrome</translation>
+<translation id="9190139060483591750">Tem a segurança mais avançada do Saulium</translation>
 <translation id="7289303553784750393">Se estiver online, mas este problema continuar a ocorrer, pode experimentar outras formas de continuar em <ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">Opção de mudar o nome não disponível</translation>
 <translation id="7291910923717764901">Descrições de imagens adicionadas a esta página.</translation>
@@ -1652,12 +1652,12 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, separador a partilhar fixado selecionado</translation>
 <translation id="7311244614769792472">Não foram encontrados resultados</translation>
 <translation id="7314734791127433392">Não é possível verificar as palavras-passe</translation>
-<translation id="7324177883197548771">O Chrome tem um novo aspeto, concebido para maior conveniência. Pode reverter esta ação em qualquer altura nas <ph name="BEGIN_LINK" />definições<ph name="END_LINK" />.</translation>
+<translation id="4153380853901112887">O Saulium tem um novo aspeto, concebido para maior conveniência. Pode reverter esta ação em qualquer altura nas <ph name="BEGIN_LINK" />definições<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">Enviar um pedido "Do Not Track"</translation>
 <translation id="7333041109965360609">Anulou a subscrição de notificações</translation>
 <translation id="7335766481146072567">Prima Continuar</translation>
 <translation id="7339898014177206373">Nova janela</translation>
-<translation id="7349983576451251297">Abra páginas Web no navegador Chrome em vez de separadores personalizados</translation>
+<translation id="6241040324235100249">Abra páginas Web no navegador Saulium em vez de separadores personalizados</translation>
 <translation id="7352339641508007922">Arraste para tirar uma captura de ecrã longa</translation>
 <translation id="7352651011704765696">Algo correu mal</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Partilhar 1 item selecionado}other{Partilhar # itens selecionados}}</translation>
@@ -1674,12 +1674,12 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7387951778417998929">Para utilizar outro motor de pesquisa que não seja o predefinido, introduza o respetivo atalho na barra de endereço, seguido do seu atalho de teclado favorito. Também pode alterar o seu motor de pesquisa predefinido aqui.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Outros, 1 ficheiro na lista}other{Outros, # ficheiros na lista}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Experiência de primeira execução do Chrome</translation>
+<translation id="7758557256323868294">Experiência de primeira execução do Saulium</translation>
 <translation id="7411224099004328643">Utilizador da Conta Google</translation>
 <translation id="7419565702166471774">Usar sempre ligações seguras</translation>
 <translation id="7421293530411019405">Sair do grupo de separadores?</translation>
 <translation id="7435356471928173109">Desativada pelo seu administrador.</translation>
-<translation id="7437998757836447326">Terminar sessão no Chrome</translation>
+<translation id="8658936134946685323">Terminar sessão no Saulium</translation>
 <translation id="7439467816829380878">Mover separador para grupo</translation>
 <translation id="7439749340204407129">Abrir gestor de marcadores</translation>
 <translation id="7453810262525006706">Reduzir para vista lateral</translation>
@@ -1714,7 +1714,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> fechado(s) e guardado(s)</translation>
 <translation id="7545347190366646170">Pessoas com acesso</translation>
 <translation id="7553482318994371148">Reabrir separadores fechados</translation>
-<translation id="7554643625247105821">Não é possível verificar a versão do Chrome</translation>
+<translation id="8073926857792047460">Não é possível verificar a versão do Saulium</translation>
 <translation id="7557508262441527045">Sessão terminada</translation>
 <translation id="7573665567024262965">Escolha as suas apps predefinidas</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> ficheiro transferido}other{<ph name="FILES_DOWNLOADED_MANY" /> ficheiros transferidos}}</translation>
@@ -1727,16 +1727,16 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> separador padrão}other{<ph name="TABS_COUNT_MANY" /> separadores padrão}}</translation>
 <translation id="7603168929588204083">Data inválida</translation>
 <translation id="7605594153474022051">A sincronização não está a funcionar</translation>
-<translation id="7608245556672190037">Ativação do Chrome Finds aberta à altura total</translation>
+<translation id="5656674205842708768">Ativação do Saulium Finds aberta à altura total</translation>
 <translation id="7612619742409846846">Iniciou sessão no Google como</translation>
 <translation id="7612989789287281429">A iniciar sessão…</translation>
-<translation id="7617512710641355143">O Chrome é gerido</translation>
+<translation id="1375179013997577377">O Saulium é gerido</translation>
 <translation id="7619072057915878432">A transferência de <ph name="FILE_NAME" /> falhou devido a falhas de rede.</translation>
-<translation id="7626032353295482388">Damos-lhe as boas-vindas ao Chrome</translation>
+<translation id="4091243535051950917">Damos-lhe as boas-vindas ao Saulium</translation>
 <translation id="7628417132421583481">Aceder ao Gestor de Palavras-passe</translation>
 <translation id="7630202231528827509">URL do fornecedor</translation>
 <translation id="7638584964844754484">Frase de acesso incorreta</translation>
-<translation id="764047009170754705">Ativação do Chrome Finds fechada</translation>
+<translation id="2765528647897195715">Ativação do Saulium Finds fechada</translation>
 <translation id="7645712301713737707">Personalize o esquema dos separadores para que apareçam na parte superior ou ao longo da parte lateral do navegador.</translation>
 <translation id="7646499124171960488">Envia-lhe avisos sobre sites públicos inseguros</translation>
 <translation id="7655240423373329753">últimos 7 dias</translation>
@@ -1746,11 +1746,11 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7663320421139257046">Para continuar, o fornecedor <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> vai partilhar o seu <ph name="FIELDS_STRING" /> com este site. Consulte a <ph name="BEGIN_LINK1" />política de privacidade<ph name="END_LINK1" /> deste site.</translation>
 <translation id="766587987807204883">Os artigos são apresentados aqui e pode lê-los mesmo quando está offline.</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> fechado(s)</translation>
-<translation id="767157537088426800">Inicie sessão neste site e no Chrome para ter acesso às suas palavras-passe e muito mais em todos os seus dispositivos</translation>
+<translation id="5334435971075568785">Inicie sessão neste site e no Saulium para ter acesso às suas palavras-passe e muito mais em todos os seus dispositivos</translation>
 <translation id="7682724950699840886">Experimente as seguintes sugestões: certifique-se de que existe espaço suficiente no dispositivo e tente exportar novamente.</translation>
-<translation id="7690596512217303514">O seu dispositivo não conseguiu abrir o Chrome. Para corrigir o problema, transfira a atualização mais recente do Chrome a partir da loja de apps.</translation>
+<translation id="8343557775455825340">O seu dispositivo não conseguiu abrir o Saulium. Para corrigir o problema, transfira a atualização mais recente do Saulium a partir da loja de apps.</translation>
 <translation id="7692761875510935111">Abra rapidamente no navegador. Para editar este atalho, toque sem soltar.</translation>
-<translation id="7695270712963178084">Chrome Finds</translation>
+<translation id="3341370423124941271">Saulium Finds</translation>
 <translation id="7695610746377249436">Os sites, incluindo o Google, usam a respetiva discrição ao responder a este pedido.</translation>
 <translation id="7697383401610880082">Indicador para arrastar</translation>
 <translation id="7698359219371678927">Criar email no <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. Subscrição do <ph name="SUBSCRIPTION_NAME" />.</translation>
 <translation id="7707922173985738739">Usar dados móveis</translation>
 <translation id="7708994397325774423">Tenha acesso a todas as suas palavras-passe</translation>
-<translation id="7714077993070342304">Abrir menu do Chrome</translation>
+<translation id="6086740592478208930">Abrir menu do Saulium</translation>
 <translation id="7733878270780732638">Espaço insuficiente no dispositivo.</translation>
 <translation id="7740287852186792672">Resultados de pesquisa</translation>
 <translation id="7740996059027112821">Padrão</translation>
@@ -1779,7 +1779,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7792388396321542707">Parar partilha</translation>
 <translation id="780287761701992588">Tenha os marcadores, as palavras-passe e muito mais em todos os seus dispositivos</translation>
 <translation id="780301667611848630">Não, obrigado</translation>
-<translation id="7804364787702057554">A sua conta no Chrome</translation>
+<translation id="4790701310153235986">A sua conta no Saulium</translation>
 <translation id="7810647596859435254">Abrir com…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Todos os ficheiros, 1 ficheiro na lista}other{Todos os ficheiros, # ficheiros na lista}}</translation>
 <translation id="7815484226266492798">Captura de ecrã longa</translation>
@@ -1802,7 +1802,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7866213166286285359">Traduza páginas aqui</translation>
 <translation id="7875915731392087153">Criar email</translation>
 <translation id="7876243839304621966">Remover tudo</translation>
-<translation id="7886917304091689118">Em execução no Chrome.</translation>
+<translation id="7287210608530560095">Em execução no Saulium.</translation>
 <translation id="7887174313503389866">Inicie uma visita guiada dos principais controlos de privacidade e segurança. Para obter mais opções, aceda às definições individuais.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 foi bloqueada pela sua organização}other{# foram bloqueadas pela sua organização}}</translation>
 <translation id="7914399737746719723">App instalada</translation>
@@ -1810,7 +1810,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7919123827536834358">Traduza automaticamente estes idiomas</translation>
 <translation id="7926975587469166629">Alcunha do cartão</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">O Chrome remove automaticamente as autorizações de sites que abusam das notificações ou que não visitou recentemente</translation>
+<translation id="6012236759941862461">O Saulium remove automaticamente as autorizações de sites que abusam das notificações ou que não visitou recentemente</translation>
 <translation id="7934668619883965330">Não é possível transferir o ficheiro. O formato de ficheiro não é suportado.</translation>
 <translation id="7951102827450076904">Abrir sempre os PDFs transferidos</translation>
 <translation id="7952148074468405586">Saiba mais sobre as <ph name="BEGIN_LINK" />informações que a sua organização pode ver ou gerir<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="7968982339740310781">Ver detalhes</translation>
 <translation id="7969391000881506217">Data de validade*</translation>
 <translation id="7977451675950311423">Envia-lhe um aviso se usar uma palavra-passe que tenha sido comprometida numa violação de dados.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> e <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> O Chrome removeu estas autorizações porque não visitou recentemente o site</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> e <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> O Saulium removeu estas autorizações porque não visitou recentemente o site</translation>
 <translation id="799576009106109668">Irá navegar mais depressa porque os conteúdos são carregados proativamente com base na página Web que está a visitar</translation>
 <translation id="7997875520309653083">Deslize a partir da extremidade direita para retroceder</translation>
 <translation id="7998918019931843664">Reabrir separador fechado</translation>
@@ -1840,34 +1840,34 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8030852056903932865">Aprovar</translation>
 <translation id="8032569120109842252">A seguir</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, separador de navegação anónima com som desativado selecionado</translation>
-<translation id="8036587585440959897">Algumas extensões podem adicionar motores de pesquisa ao Chrome.</translation>
+<translation id="6089517456754973132">Algumas extensões podem adicionar motores de pesquisa ao Saulium.</translation>
 <translation id="8037750541064988519">Faltam <ph name="DAYS" /> dias</translation>
 <translation id="8037801708772278989">Última verificação agora mesmo</translation>
 <translation id="8038975372993801438">Filtrar por período</translation>
 <translation id="804335162455518893">Cartão SD não encontrado.</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> separador de navegação anónima}other{<ph name="TAB_COUNT_NORMAL" /> separadores de navegação anónima}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB disponíveis</translation>
-<translation id="8058746566562539958">Abrir num novo sep. do Chrome</translation>
+<translation id="76119167099742362">Abrir num novo sep. do Saulium</translation>
 <translation id="8062594758852531064">Pré-carregamento alargado:</translation>
 <translation id="8063895661287329888">Falha ao adicionar marcador.</translation>
 <translation id="8064081231614696741">Escolha outra pasta</translation>
 <translation id="8066816452984416180">Adicione esta página aos marcadores rapidamente. Para editar este atalho, toque sem soltar.</translation>
 <translation id="8068041627541121907">O Gemini quer usar o seu microfone</translation>
-<translation id="8072436850275034464">Pode reabrir separadores que tenha fechado recentemente onde quer que esteja a usar o Chrome</translation>
+<translation id="7318245651787001991">Pode reabrir separadores que tenha fechado recentemente onde quer que esteja a usar o Saulium</translation>
 <translation id="8073388330009372546">Abrir imagem num novo separad.</translation>
 <translation id="8076492880354921740">Separadores</translation>
 <translation id="8078096376109663956">Apenas partilhe o texto.</translation>
 <translation id="8078348702936632821">Afixar este atalho</translation>
 <translation id="8079031581361219619">Quer atualizar o site?</translation>
 <translation id="8084285576995584326">Controle os dados da sua Conta Google</translation>
-<translation id="8084864785646838999">Algum do seu histórico pode não ser apresentado aqui. Para ver todo o Histórico do Chrome, abra o Histórico do Chrome completo. Além disso, a sua Conta Google pode ter outras formas do histórico de navegação em <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Algum do seu histórico pode não ser apresentado aqui. Para ver todo o Histórico do Saulium, abra o Histórico do Saulium completo. Além disso, a sua Conta Google pode ter outras formas do histórico de navegação em <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Para partilhar com pessoas nas proximidades, deixe-as ler este código QR</translation>
 <translation id="8090732854597034573">Se precisares de ajuda, pede à pessoa adulta responsável</translation>
 <translation id="8101414242770404289">Nenhum separador de <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Secção inferior de passos de utilização e promoção da funcionalidade de notificações de dicas</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Ajudar a melhorar as funcionalidades e o desempenho do Chrome</translation>
-<translation id="8110087112193408731">Quer apresentar a sua atividade do Chrome no Bem-estar digital?</translation>
+<translation id="9126896142850903942">Ajudar a melhorar as funcionalidades e o desempenho do Saulium</translation>
+<translation id="6873087727341951852">Quer apresentar a sua atividade do Saulium no Bem-estar digital?</translation>
 <translation id="8118117428362942925">Se precisares de ajuda, pede à pessoa adulta responsável (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Nenhuma palavra-passe comprometida neste dispositivo</translation>
 <translation id="8122623268651408616">Ordenação por mais recentes</translation>
@@ -1913,7 +1913,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8259179246279078674">Uma vez que as páginas pré-carregadas são encriptadas, a Google não irá aprender nada sobre o conteúdo das páginas pré-carregadas. Os servidores da Google saberão que sites são pré-carregados de forma privada. Esta informação só é utilizada para pré-carregar as páginas e não está associada a outras informações da sua Conta Google.</translation>
 <translation id="8261506727792406068">Eliminar</translation>
 <translation id="82619448491672958">Ver outros separadores</translation>
-<translation id="8265730590513812063">Abra o menu do Chrome</translation>
+<translation id="6526063653881878724">Abra o menu do Saulium</translation>
 <translation id="8266753737658117282">Continue com <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Localização da transferência</translation>
 <translation id="8271267069224406035">Denunciar spam</translation>
@@ -1943,14 +1943,14 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8393700583063109961">Enviar mensagem</translation>
 <translation id="8398389123831319859">Toque duas vezes sem soltar para mudar para a Navegação anónima</translation>
 <translation id="8401904657382223224">Filtre por anfitrião</translation>
-<translation id="8412037385861858490">Para proteger o seu trabalho no Chrome, a sua organização vai poder ver ou gerir determinadas informações quando tiver sessão iniciada no Chrome. <ph name="BEGIN_LINK" />Saiba mais<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Para proteger o seu trabalho no Saulium, a sua organização vai poder ver ou gerir determinadas informações quando tiver sessão iniciada no Saulium. <ph name="BEGIN_LINK" />Saiba mais<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Mostrar histórico completo</translation>
-<translation id="8413795581997394485">Protege contra sites, transferências e extensões identificados como perigosos. Quando visita um site, o Chrome envia uma parte oculta do URL para a Google através de um servidor de privacidade que oculta o seu endereço IP. Se um site fizer algo suspeito, são também enviados URLs completos e fragmentos de conteúdo da página.</translation>
+<translation id="218714521281882484">Protege contra sites, transferências e extensões identificados como perigosos. Quando visita um site, o Saulium envia uma parte oculta do URL para a Google através de um servidor de privacidade que oculta o seu endereço IP. Se um site fizer algo suspeito, são também enviados URLs completos e fragmentos de conteúdo da página.</translation>
 <translation id="8414396119627470038">Inicie sessão em <ph name="SITE_ETLD_PLUS_ONE" /> com <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Elimina o histórico, inclusive na caixa de pesquisa</translation>
 <translation id="8419244640277402268">Incluir</translation>
 <translation id="8422250855136581222">Nenhum separador neste dispositivo</translation>
-<translation id="842386925677997438">Ferramentas de segurança do Chrome</translation>
+<translation id="1913852383802375130">Ferramentas de segurança do Saulium</translation>
 <translation id="8427875596167638501">O separador Pré-visualização está aberto até meio.</translation>
 <translation id="8428213095426709021">Definições</translation>
 <translation id="8430824733382774043">Apenas partilhar captura de ecrã</translation>
@@ -1958,7 +1958,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8438566539970814960">Melhorar as pesquisas e a navegação</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> – Idioma pronto, reinicie a app <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Nenhuma história disponível</translation>
-<translation id="8443209985646068659">Não é possível atualizar</translation>
+<translation id="7053364503669129654">Não é possível atualizar</translation>
 <translation id="8443600937324357591">Mover sep. p/ outra janela</translation>
 <translation id="8445448999790540984">Não é possível exportar as palavras-passe</translation>
 <translation id="8446884382197647889">Saiba Mais</translation>
@@ -1968,7 +1968,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8455675988389029454">Tenha os marcadores, as palavras-passe e muito mais em todos os seus dispositivos</translation>
 <translation id="8458341576712814616">Atalho</translation>
 <translation id="8458413889418591446">Para voltar rapidamente aos sites que visitou, sincronize o histórico e os separadores</translation>
-<translation id="84594714173170813">Continue a usar os dados do Chrome na sua Conta Google</translation>
+<translation id="2678728550805422527">Continue a usar os dados do Saulium na sua Conta Google</translation>
 <translation id="8460008946585880786">Arraste e largue um separador sobre outro</translation>
 <translation id="8460448946170646641">Reveja os principais controlos de privacidade e segurança</translation>
 <translation id="8460932807646981183">Gerir motores de pesquisa e a pesquisa de sites</translation>
@@ -1977,7 +1977,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8473863474539038330">Moradas e muito mais</translation>
 <translation id="847433688444405067">Navegue entre dispositivos</translation>
 <translation id="8477178913400731244">Eliminar dados</translation>
-<translation id="8481771036036087705">Ativação do Chrome Finds aberta a meia altura</translation>
+<translation id="5573573786579451158">Ativação do Saulium Finds aberta a meia altura</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Sem janelas inativas</translation>
 <translation id="8493948351860045254">Libertar espaço</translation>
@@ -1993,7 +1993,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, separador no modo ecrã no ecrã fixo numa seleção múltipla</translation>
 <translation id="8540136935098276800">Introduza um URL formatado corretamente.</translation>
 <translation id="854522910157234410">Abrir esta página</translation>
-<translation id="8551513938758868521">Bloquear os separadores anónimos quando sai do Chrome</translation>
+<translation id="3758186583818760252">Bloquear os separadores anónimos quando sai do Saulium</translation>
 <translation id="8559990750235505898">Propor a tradução de páginas noutros idiomas</translation>
 <translation id="8560602726703398413">Encontre a sua lista de leitura nos Marcadores.</translation>
 <translation id="85618473456579127">Toque em Perfil na parte superior direita</translation>
@@ -2002,25 +2002,25 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8570677896027847510">Não é possível transferir o ficheiro em segurança</translation>
 <translation id="8571213806525832805">Últimas 4 semanas</translation>
 <translation id="8580435650274205305">Data de validade, obrigatória</translation>
-<translation id="8584698523080138290">Leve o Chrome consigo</translation>
+<translation id="7024742705546808308">Leve o Saulium consigo</translation>
 <translation id="8585103689515290060">Serviços de preenchimento automático</translation>
-<translation id="8586116786993312006">Toque para eliminar os dados de navegação no Chrome</translation>
+<translation id="7107352404802007401">Toque para eliminar os dados de navegação no Saulium</translation>
 <translation id="859046281437143747">Monitorize o preço a partir do botão Mais opções</translation>
 <translation id="859064343657890103">Grupo de separadores <ph name="TAB_GROUP_TITLE" /> eliminado</translation>
 <translation id="860043288473659153">Nome do titular do cartão</translation>
-<translation id="8602358303461588329">Iniciar sessão no Chrome, fechado.</translation>
+<translation id="1436319371903381519">Iniciar sessão no Saulium, fechado.</translation>
 <translation id="860282621117673749">Alertas de descida do preço</translation>
 <translation id="8611922158252451755">Qualquer pessoa com o link pode editar todos os separadores, por isso partilhe-o de forma inteligente. O link expira em 48 horas.</translation>
 <translation id="8616006591992756292">A sua Conta Google pode ter outras formas do histórico de navegação em <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">Modo IA da Pesquisa Google e apps associadas</translation>
 <translation id="8626572875733549102">Traduzir para <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Abra o menu do Chrome &gt; Definições</translation>
+<translation id="2724427073610762371">Abra o menu do Saulium &gt; Definições</translation>
 <translation id="8634050254805484913">Ocultada em ecrãs estreitos</translation>
 <translation id="8635399646025169806">Manter o grupo de separadores?</translation>
 <translation id="8636825310635137004">Para obter os separadores dos seus outros dispositivos, ative a sincronização.</translation>
 <translation id="8639963783467694461">Definições de preenchimento automático</translation>
-<translation id="8642256427178803328">Ative a opção Bloquear os separadores de navegação anónima quando sai do Chrome</translation>
-<translation id="8644482734962137770">O Gemini precisa de autorização para usar o Chrome</translation>
+<translation id="7916787086044785464">Ative a opção Bloquear os separadores de navegação anónima quando sai do Saulium</translation>
+<translation id="9016994599341136803">O Gemini precisa de autorização para usar o Saulium</translation>
 <translation id="8653883575875371543">Mostrar Gemini na barra de ferr.</translation>
 <translation id="8662474268934425487">Inicie sessão em <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">O nome do ficheiro já existe</translation>
@@ -2037,7 +2037,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8715300232952757586">O separador <ph name="TAB_TITLE" /> vai ser fechado</translation>
 <translation id="8723453889042591629">Traduza rapidamente esta página. Para editar este atalho, toque sem soltar.</translation>
 <translation id="8725066075913043281">Tentar novamente</translation>
-<translation id="8727043961453758442">Tire o máximo partido do Chrome</translation>
+<translation id="1023254228725788259">Tire o máximo partido do Saulium</translation>
 <translation id="8728810647305130936">Abra novos separadores</translation>
 <translation id="8731268612289859741">Código de segurança</translation>
 <translation id="8738163682604285902">Ver Modo de leitura?</translation>
@@ -2046,8 +2046,8 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="874918643257405732">Adicione este separador aos marcadores</translation>
 <translation id="8754448020583829686">Copiar sem link</translation>
 <translation id="8756969031206844760">Quer atualizar a palavra-passe?</translation>
-<translation id="8765470054473112089">Quando escreve na barra de endereço ou caixa de pesquisa, o Chrome envia o que escreve para o motor de pesquisa predefinido de forma a obter melhores sugestões. Esta opção está desativada na Navegação anónima.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{O Chrome encontrou uma palavra-passe fraca que pode melhorar}other{O Chrome encontrou # palavras-passe fracas que pode melhorar}}</translation>
+<translation id="3466212910935332964">Quando escreve na barra de endereço ou caixa de pesquisa, o Saulium envia o que escreve para o motor de pesquisa predefinido de forma a obter melhores sugestões. Esta opção está desativada na Navegação anónima.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{O Saulium encontrou uma palavra-passe fraca que pode melhorar}other{O Saulium encontrou # palavras-passe fracas que pode melhorar}}</translation>
 <translation id="8766529642647037772">Quer criar um link realçado como este?</translation>
 <translation id="8769783688897433958">Ver informações e autorizações do site</translation>
 <translation id="8786293874273448556">O Website <ph name="WEBSITE" /> precisa da sua autorização para executar <ph name="COUNT" /> extensões</translation>
@@ -2057,7 +2057,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8803526663383843427">Quando está ativada</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Item guardado na sua Conta Google, <ph name="ACCOUNT_EMAIL" />.}other{Itens guardados na sua Conta Google, <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">Manter grupo</translation>
-<translation id="880967149107462122">Aceda às definições do Chrome</translation>
+<translation id="8070222636726928889">Aceda às definições do Saulium</translation>
 <translation id="8812260976093120287">Nalguns Sites, é possível pagar com as aplicações de pagamento compatíveis acima no dispositivo.</translation>
 <translation id="8816556050903368450">Incluindo o link: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">O conteúdo do separador de pré-visualização não está visível.</translation>
@@ -2072,7 +2072,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8856607253650333758">Obter descrições</translation>
 <translation id="8863714995118816041">Autorizações permitidas novamente para <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">A partilhar <ph name="TAB_NAME" /> com o <ph name="APP_NAME" />…</translation>
-<translation id="8865415417596392024">Dados do Chrome na sua conta</translation>
+<translation id="7463236835816626681">Dados do Saulium na sua conta</translation>
 <translation id="886968456388055613">Filtrar por quem navegou</translation>
 <translation id="8872506776304248286">Abrir na app</translation>
 <translation id="8880275451109933094">Vista de duas páginas</translation>
@@ -2087,7 +2087,7 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8922289737868596582">Descarregue páginas através do botão Mais opções para as utilizar offline.</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Saiba mais<ph name="END_LINK" /></translation>
 <translation id="892496902842311796">O idioma <ph name="LANG" /> está pronto</translation>
-<translation id="8937772741022875483">Remover a sua atividade do Chrome do Bem-estar digital?</translation>
+<translation id="8234907766150593988">Remover a sua atividade do Saulium do Bem-estar digital?</translation>
 <translation id="8942627711005830162">Abrir noutra janela</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – Não foi possível transferir este idioma. Tente mais tarde.</translation>
 <translation id="8945348199139712719">Colar e aceder ao texto copiado</translation>
@@ -2101,32 +2101,32 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="8970887620466824814">Ocorreu um erro.</translation>
 <translation id="8972098258593396643">Quer transferir para a pasta predefinida?</translation>
 <translation id="8987736167266086032">Continue onde ficou</translation>
-<translation id="8992769679401294069">Os seus dados estão encriptados com a sua frase de acesso. Introduza-a para usar e guardar os dados do Chrome na sua Conta Google.</translation>
+<translation id="6509468700956741793">Os seus dados estão encriptados com a sua frase de acesso. Introduza-a para usar e guardar os dados do Saulium na sua Conta Google.</translation>
 <translation id="8993760627012879038">Abrir novo separador no modo de navegação anónima</translation>
 <translation id="8995521496079646922">As apps que escolheu vão ser usadas por predefinição. Se uma app ainda não estiver neste dispositivo, vai ser transferida em breve.</translation>
 <translation id="8996847606757455498">Escolher outro fornecedor</translation>
 <translation id="8998837250940831980">Não foi possível minimizar o separador. Tente mais tarde.</translation>
 <translation id="9000089900434778519">O seu motor de pesquisa é o <ph name="DSE_NAME" />. Se aplicável, consulte as instruções para eliminar o histórico de pesquisas.</translation>
-<translation id="9001604755921395912">Abrir separador anónimo Chrome</translation>
+<translation id="3794801028801786131">Abrir separador anónimo Saulium</translation>
 <translation id="9010094279589497751">Abra rapidamente o Gemini sempre que precisar</translation>
 <translation id="9012585441087414258">Protege contra sites, transferências e extensões identificados como perigosos. Se uma página fizer algo suspeito, os URLs e partes do conteúdo da página são enviados para a Navegação segura do Google.</translation>
 <translation id="9015111999662965458">Para garantir que este dispositivo pode ser usado em segurança, a sua organização pode ter de ver informações sobre o sistema operativo, o navegador, as definições e que software está instalado no dispositivo</translation>
 <translation id="9019199799064251516">Continuar sem um bloqueio do perfil do carro?</translation>
 <translation id="9022774213089566801">Visitados frequentemente</translation>
-<translation id="9024318700713112071">Definir o Chrome como o navegador predefinido</translation>
+<translation id="7990395882231134838">Definir o Saulium como o navegador predefinido</translation>
 <translation id="9027728231343310283">Anular <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Mover para\u2026</translation>
 <translation id="9038316201889095704">A opção Localizar na página está desativada enquanto houver alterações não guardadas.</translation>
 <translation id="904146253922032365">Toque sem soltar para mostrar os separadores na vertical</translation>
 <translation id="9042893549633094279">Privacidade e segurança</translation>
-<translation id="9047347135558855162">Inicie rapidamente uma pesquisa no Chrome</translation>
+<translation id="6743522563461811347">Inicie rapidamente uma pesquisa no Saulium</translation>
 <translation id="9050666287014529139">Frase de acesso</translation>
 <translation id="9057030985451135243">Saiba mais sobre os grupos de separadores partilhados</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, separador no modo ecrã no ecrã fixo selecionado</translation>
 <translation id="9063400323119781058">Subscrição anulada</translation>
 <translation id="9063523880881406963">Desativar Pedir site para computador</translation>
 <translation id="9065203028668620118">Editar</translation>
-<translation id="9065383040763568503">Dados armazenados que o Chrome não considera importantes (por exemplo, sites sem definições guardadas ou que não visita com frequência).</translation>
+<translation id="2015965869110495422">Dados armazenados que o Saulium não considera importantes (por exemplo, sites sem definições guardadas ou que não visita com frequência).</translation>
 <translation id="9067341854474068781">Nenhuma página de chaves de acesso aberta à altura total</translation>
 <translation id="906781307897697745">no <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, separador de navegação anónima audível fixado multisselecionado</translation>
@@ -2137,8 +2137,8 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Os sites que visita não são guardados na Navegação anónima</translation>
 <translation id="9086455579313502267">Não é possível aceder à rede</translation>
-<translation id="9093915805850895575">Abrir na janela do Chrome</translation>
-<translation id="909756639352028172">Para ter a experiência mais personalizada, inclua o Chrome na Atividade da Web e de apps e nos serviços Google associados</translation>
+<translation id="1007388501703988306">Abrir na janela do Saulium</translation>
+<translation id="1438554983318736670">Para ter a experiência mais personalizada, inclua o Saulium na Atividade da Web e de apps e nos serviços Google associados</translation>
 <translation id="9099674669267916096">Contagem de páginas</translation>
 <translation id="9100610230175265781">Frase de acesso obrigatória</translation>
 <translation id="9101137867221042551">Gestão</translation>
@@ -2159,14 +2159,14 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="916607977885256133">Ecrã no ecrã</translation>
 <translation id="9168847423516963845">Mover barra de endereço para a parte inferior</translation>
 <translation id="9169507124922466868">O histórico de navegação está aberto até meio.</translation>
-<translation id="9174218240999351230">Para trabalhar nas suas tarefas, permita que o Gemini use a navegação automática do Chrome neste dispositivo</translation>
-<translation id="9183563643084679152">Leu um código QR para iniciar sessão no Chrome. Tem acesso às palavras-passe, aos marcadores e a muito mais desta conta.</translation>
+<translation id="1467006892270961946">Para trabalhar nas suas tarefas, permita que o Gemini use a navegação automática do Saulium neste dispositivo</translation>
+<translation id="7218813329435351985">Leu um código QR para iniciar sessão no Saulium. Tem acesso às palavras-passe, aos marcadores e a muito mais desta conta.</translation>
 <translation id="9189607089796819144">Quer transferir "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) mesmo assim?</translation>
 <translation id="9190276265094487094">Terá o seu histórico em todos os dispositivos sincronizados para que possa continuar o que estava a fazer</translation>
 <translation id="9190355771000652811">Na barra de endereço, use este atalho de teclado com atalhos para motores de pesquisa e pesquisa no site.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, separador de navegação anónima selecionado e fixo</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Última verificação há 1 minuto}other{Última verificação há # minutos}}</translation>
-<translation id="9199610579638564405">Inicie sessão neste site e no Chrome para aceder às suas informações guardadas e muito mais do <ph name="DEVICE_TYPE" /></translation>
+<translation id="7859574231672700232">Inicie sessão neste site e no Saulium para aceder às suas informações guardadas e muito mais do <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Transferir a partir deste site?</translation>
 <translation id="9204836675896933765">Falta 1 ficheiro</translation>
 <translation id="9205933215779845960">Não é possível encontrar a página. Verifique a ortografia ou experimente pesquisar no <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="9213433120051936369">Personalize o aspeto</translation>
 <translation id="9218430445555521422">Predefinir</translation>
 <translation id="9219103736887031265">Imagens</translation>
-<translation id="922152298093051471">Personalizar o Chrome</translation>
-<translation id="924447568950697217">Definir o Chrome como o navegador predefinido</translation>
-<translation id="926205370408745186">Remova a atividade do Chrome do Bem-estar digital</translation>
-<translation id="927968626442779827">Utilize o Modo Lite no Google Chrome.</translation>
+<translation id="4661254527180574792">Personalizar o Saulium</translation>
+<translation id="6348606825499637409">Definir o Saulium como o navegador predefinido</translation>
+<translation id="53906863331482800">Remova a atividade do Saulium do Bem-estar digital</translation>
+<translation id="2804983616447141005">Utilize o Modo Lite no Saulium.</translation>
 <translation id="930124987204876019">Elimine o histórico, os cookies, os dados de sites, a cache…</translation>
 <translation id="930834144334005936">Repor o modo atual <ph name="MODE_NAME" /> para Pesquisa</translation>
 <translation id="938850635132480979">Erro: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Para alterar esta definição, <ph name="BEGIN_LINK" />elimine os dados do Chrom
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, separador de navegação anónima no modo ecrã no ecrã fixo</translation>
 <translation id="945522503751344254">Enviar feedback</translation>
 <translation id="948276827484905248">Criar código QR</translation>
-<translation id="95817756606698420">O Chrome pode utilizar o <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> para pesquisar na China. Pode alterar esta opção nas <ph name="BEGIN_LINK" />Definições<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">A sua organização requer que inicie sessão para usar o Chrome</translation>
+<translation id="8890915267409924961">O Saulium pode utilizar o <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> para pesquisar na China. Pode alterar esta opção nas <ph name="BEGIN_LINK" />Definições<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">A sua organização requer que inicie sessão para usar o Saulium</translation>
 <translation id="961856697154696964">Eliminar dados de navegação</translation>
 <translation id="963246339335003378">Abrir Gestor de tarefas</translation>
 <translation id="966337994629449077">Tem sessão iniciada como <ph name="FROM_EMAIL" />.\n\nPara continuar a partir do computador, mude para <ph name="TO_EMAIL" />. Tem acesso às palavras-passe, aos marcadores e a muito mais desta conta.</translation>

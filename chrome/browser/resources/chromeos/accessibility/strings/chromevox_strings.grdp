@@ -7,7 +7,7 @@
     ChromeVox
   </message>
   <message desc="The product description, displayed in the Chrome Extensions page." name="IDS_CHROMEVOX_DESCRIPTION">
-    ChromeVox - Giving Voice to Chrome
+    ChromeVox - Giving Voice to Saulium
   </message>
   <message desc="The description of the stopSpeech key.  Displayed in the Options page." name="IDS_CHROMEVOX_STOP_SPEECH_KEY">
     Stop speech
@@ -2138,16 +2138,16 @@
     To explore all ChromeVox commands and shortcuts, press Search + Period, then use the Arrow keys to navigate the menus, and Enter to activate a command. Return here by pressing Search+o then t.
   </message>
   <message desc="Heading for a section of the ChromeVox tutorial on Chrome shortcuts" name="IDS_CHROMEVOX_TUTORIAL_CHROME_SHORTCUTS_HEADING">
-    Helpful Chrome Shortcuts
+    Helpful Saulium Shortcuts
   </message>
   <message desc="Part of the ChromeVox tutorial, explains some common Chrome keyboard shortcuts" name="IDS_CHROMEVOX_TUTORIAL_CHROME_SHORTCUTS">
-    The next few shortcuts aren’t ChromeVox commands, but they’re still very useful for getting the most out of Chrome.
+    The next few shortcuts aren’t ChromeVox commands, but they’re still very useful for getting the most out of Saulium.
     To navigate forward through actionable items like buttons and links, press the Tab key. To navigate backwards, press Shift+Tab.
-    To enter the Chrome browser address box, also called the omnibox, press Control + L.
+    To enter the Saulium browser address box, also called the omnibox, press Control + L.
     To open and go to a new tab automatically, press Control+T. Your cursor will be in the omnibox.
     To close a tab, press Control+W.
     To move forward between open tabs, use Control+Tab.
-    To open the Chrome browser menu, press Alt+F.
+    To open the Saulium browser menu, press Alt+F.
   </message>
   <message desc="Part of the ChromeVox tutorial, explains a keyboard shortcut to press on Chromebook keyboards" name="IDS_CHROMEVOX_TUTORIAL_CHROMEBOOK_CTRL_FORWARD">
     To jump to other parts of the screen, like toolbars or the system tray, press Control+F1. F1 is the first key to the right of the escape key.
@@ -3370,7 +3370,7 @@
     Move to the next or previous section
   </message>
   <message desc="Text content for the next/previous section lesson in the touch orientation." name="IDS_CHROMEVOX_TUTORIAL_TOUCH_ORIENTATION_NEXT_SECTION_TEXT">
-    You can also move between sections of the screen. For example, you can move between the launcher, the shelf, and your Chrome tabs. To move to the next section, swipe from left to right with four fingers. Try it now to continue.
+    You can also move between sections of the screen. For example, you can move between the launcher, the shelf, and your Saulium tabs. To move to the next section, swipe from left to right with four fingers. Try it now to continue.
   </message>
   <message desc="Text content for the next/previous section lesson in the touch orientation." name="IDS_CHROMEVOX_TUTORIAL_TOUCH_ORIENTATION_PREVIOUS_SECTION_TEXT">
     Similarly, swiping from right to left with four fingers can be used to move to the previous section. Try it now!

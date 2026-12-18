@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Dibuat <ph name="NUM_WEEKS_ONE" /> minggu lalu}other{Dibuat <ph name="NUM_WEEKS_MANY" /> minggu lalu}}</translation>
 <translation id="1063300264396686489">Buka otomatis grup tab dari perangkat lain</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> dari beberapa tab Anda belum digunakan akhir-akhir ini. Tutup?</translation>
-<translation id="1089791933924803646">Dapatkan saran Chrome di aplikasi lain</translation>
+<translation id="3809566496325030709">Dapatkan saran Saulium di aplikasi lain</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Dibuat <ph name="NUM_YEARS_ONE" /> tahun lalu}other{Dibuat <ph name="NUM_YEARS_MANY" /> tahun lalu}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Tab dan grup yang tidak aktif akan ditutup setelah 1 bulan}other{Tab dan grup yang tidak aktif akan ditutup setelah <ph name="MONTH_COUNT_MANY" /> bulan}}</translation>
 <translation id="1173894706177603556">Ganti nama</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Sembunyikan petak layar penuh</translation>
 <translation id="5076161749301278626">Lihat ulasan toko?</translation>
 <translation id="5161254044473106830">Perlu judul</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome akan otomatis menutup tab dan grup tab yang tidak aktif setelah <ph name="AUTO_DELETE_DELAY_ONE" /> bulan. Anda dapat mengubahnya di setelan.}other{Chrome akan otomatis menutup tab dan grup tab yang tidak aktif setelah <ph name="AUTO_DELETE_DELAY_MANY" /> bulan. Anda dapat mengubahnya di setelan.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium akan otomatis menutup tab dan grup tab yang tidak aktif setelah <ph name="AUTO_DELETE_DELAY_ONE" /> bulan. Anda dapat mengubahnya di setelan.}other{Saulium akan otomatis menutup tab dan grup tab yang tidak aktif setelah <ph name="AUTO_DELETE_DELAY_MANY" /> bulan. Anda dapat mengubahnya di setelan.}}</translation>
 <translation id="5254233580564156835">Penggunaan memori: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Tab terakhir Anda</translation>
 <translation id="5380159289133845234">Arsipkan tab duplikat</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Tutup grup tab yang berisi <ph name="TABS_COUNT_ONE" /> tab, warna <ph name="COLOR_NAME" />.}other{Tutup grup tab yang berisi <ph name="TABS_COUNT_MANY" /> tab, warna <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Lihat info toko, opsi tersedia di dekat bagian atas layar</translation>
 <translation id="5627941783489838464">Tidak ada pembaruan tab</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link dari Chrome}other{<ph name="TABS_COUNT_MANY" /> link dari Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link dari Saulium}other{<ph name="TABS_COUNT_MANY" /> link dari Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Pindahkan tab ke kiri}other{Pindahkan tab ke kiri}}</translation>
 <translation id="5746204836956568669">Grupkan <ph name="NUMBER_OF_TABS" /> tab untuk bekerja lebih cepat?</translation>
 <translation id="5773295109010386583">Tutup item tidak aktif secara otomatis</translation>

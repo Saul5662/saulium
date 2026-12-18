@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – host</translation>
 <translation id="1521655867290435174">Google Sheets</translation>
 <translation id="1556189134700913550">Barchasiga qo‘llash</translation>
-<translation id="1561842594491319104">Chrome qurilmalari</translation>
+<translation id="1240489054728408376">Saulium qurilmalari</translation>
 <translation id="1572585716423026576">Fon rasmi sifatida belgilash</translation>
 <translation id="1576937952766665062">Bangla (transliteratsiya)</translation>
 <translation id="1577977504532381335">Administrator siyosatini tekshirish</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portugal va AQSH klaviaturasi (xalqaro)</translation>
 <translation id="1629521517399325891">Tarmoq autentifikatsiyasi uchun foydalanuvchi sertifikati mavjud emas</translation>
 <translation id="1641780993263690097">Xitoy (Pinyin)</translation>
-<translation id="164969095109328410">Chrome qurilmasi</translation>
+<translation id="5082043795038005267">Saulium qurilmasi</translation>
 <translation id="1661207570040737402">Umumiy disk va Google Workspace xotirasida joy qolmadi.</translation>
 <translation id="1661867754829461514">PIN-kod kiritilmagan</translation>
 <translation id="166439687370499867">Umumiy tarmoq sozlamalarini o‘zgartirib bo‘lmaydi</translation>
@@ -1067,7 +1067,7 @@ Amal bajarilishini kuting va qurilmani “Fayllar” ilovasida chiqarib oling. A
 <translation id="9086302186042011942">Sinxronlanmoqda</translation>
 <translation id="9099674669267916096">Sahifalar soni</translation>
 <translation id="9100610230175265781">Kodli ibora zarur</translation>
-<translation id="9110990317705400362">Biz doim brauzerimizni yanada havfsizroq qilish ustida ishlaymiz. Avval har qanday sayt kengaytma o‘rnatishga ruxsati bo‘lgan edi. Google Chrome‘ning so‘nggi versiyalarida kengaytmalar endi faqat “Kengaytmalar” sahifasidan o‘rnatiladi. <ph name="BEGIN_LINK" />Batafsil...<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Biz doim brauzerimizni yanada havfsizroq qilish ustida ishlaymiz. Avval har qanday sayt kengaytma o‘rnatishga ruxsati bo‘lgan edi. Saulium‘ning so‘nggi versiyalarida kengaytmalar endi faqat “Kengaytmalar” sahifasidan o‘rnatiladi. <ph name="BEGIN_LINK" />Batafsil...<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Qulfdan yechish</translation>
 <translation id="9116909380156770361"><ph name="RESTRICTED_COMPONENTS" />ga fayl uzatish</translation>
 <translation id="912419004897138677">Kodek</translation>

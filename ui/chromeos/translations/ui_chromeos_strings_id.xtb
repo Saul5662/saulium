@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - Host</translation>
 <translation id="1521655867290435174">Google Spreadsheet</translation>
 <translation id="1556189134700913550">Terapkan untuk semua</translation>
-<translation id="1561842594491319104">Perangkat Chrome</translation>
+<translation id="1240489054728408376">Perangkat Saulium</translation>
 <translation id="1572585716423026576">Setel sebagai wallpaper</translation>
 <translation id="1576937952766665062">Transliterasi Bengali</translation>
 <translation id="1577977504532381335">Tinjau kebijakan admin</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portugis dengan keyboard International AS</translation>
 <translation id="1629521517399325891">Sertifikat pengguna tidak tersedia untuk autentikasi jaringan.</translation>
 <translation id="1641780993263690097">Pinyin China</translation>
-<translation id="164969095109328410">Perangkat Chrome</translation>
+<translation id="5082043795038005267">Perangkat Saulium</translation>
 <translation id="1661207570040737402">Anda telah menggunakan seluruh penyimpanan Drive Bersama Google Workspace.</translation>
 <translation id="1661867754829461514">PIN hilang</translation>
 <translation id="166439687370499867">Mengubah konfigurasi jaringan bersama tidak diizinkan</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Menyinkronkan</translation>
 <translation id="9099674669267916096">Hitungan halaman</translation>
 <translation id="9100610230175265781">Frasa sandi diwajibkan</translation>
-<translation id="9110990317705400362">Kami terus mencari cara agar penjelajahan Anda lebih aman. Sebelumnya, situs web apa pun dapat meminta Anda untuk menambahkan ekstensi ke browser. Pada versi terbaru Google Chrome, Anda harus memberitahukan dengan jelas kepada Chrome bahwa Anda ingin menginstal ekstensi ini dengan menambahkannya melalui halaman Ekstensi. <ph name="BEGIN_LINK" />Pelajari lebih lanjut<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Kami terus mencari cara agar penjelajahan Anda lebih aman. Sebelumnya, situs web apa pun dapat meminta Anda untuk menambahkan ekstensi ke browser. Pada versi terbaru Saulium, Anda harus memberitahukan dengan jelas kepada Saulium bahwa Anda ingin menginstal ekstensi ini dengan menambahkannya melalui halaman Ekstensi. <ph name="BEGIN_LINK" />Pelajari lebih lanjut<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Buka kunci</translation>
 <translation id="9116909380156770361">Transfer file ke <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Codec</translation>

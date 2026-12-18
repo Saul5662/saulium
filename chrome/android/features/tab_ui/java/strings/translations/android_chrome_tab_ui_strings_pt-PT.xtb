@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Criado há <ph name="NUM_WEEKS_ONE" /> semana}other{Criado há <ph name="NUM_WEEKS_MANY" /> semanas}}</translation>
 <translation id="1063300264396686489">Abrir automaticamente grupos de separadores de outros dispositivos</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> dos seus separadores não foram utilizados recentemente. Quer fechá-los?</translation>
-<translation id="1089791933924803646">Receba sugestões do Chrome noutras apps</translation>
+<translation id="3809566496325030709">Receba sugestões do Saulium noutras apps</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Criado há <ph name="NUM_YEARS_ONE" /> ano}other{Criado há <ph name="NUM_YEARS_MANY" /> anos}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Os separadores e os grupos inativos são fechados após 1 mês}other{Os separadores e os grupos inativos são fechados após <ph name="MONTH_COUNT_MANY" /> meses}}</translation>
 <translation id="1173894706177603556">Mudar nome</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Ocultar grelha em ecrã inteiro</translation>
 <translation id="5076161749301278626">Ver críticas de lojas?</translation>
 <translation id="5161254044473106830">Título obrigatório</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{O Chrome fecha automaticamente os separadores e os grupos de separadores inativos após <ph name="AUTO_DELETE_DELAY_ONE" /> mês. Pode alterar esta opção nas definições.}other{O Chrome fecha automaticamente os separadores e os grupos de separadores inativos após <ph name="AUTO_DELETE_DELAY_MANY" /> meses. Pode alterar esta opção nas definições.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{O Saulium fecha automaticamente os separadores e os grupos de separadores inativos após <ph name="AUTO_DELETE_DELAY_ONE" /> mês. Pode alterar esta opção nas definições.}other{O Saulium fecha automaticamente os separadores e os grupos de separadores inativos após <ph name="AUTO_DELETE_DELAY_MANY" /> meses. Pode alterar esta opção nas definições.}}</translation>
 <translation id="5254233580564156835">Utilização de memória: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">O seu último separador</translation>
 <translation id="5380159289133845234">Arquivar separadores duplicados</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Feche o grupo de separadores com <ph name="TABS_COUNT_ONE" /> separador, cor <ph name="COLOR_NAME" />.}other{Feche o grupo de separadores com <ph name="TABS_COUNT_MANY" /> separadores, cor <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Veja informações da loja, opção disponível junto à parte superior do ecrã</translation>
 <translation id="5627941783489838464">Nenhuma atualização de separadores</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link do Chrome}other{<ph name="TABS_COUNT_MANY" /> links do Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link do Saulium}other{<ph name="TABS_COUNT_MANY" /> links do Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Mover separador para a esquerda}other{Mover separadores para a esquerda}}</translation>
 <translation id="5746204836956568669">Agrupar <ph name="NUMBER_OF_TABS" /> separadores para trabalhar mais rapidamente?</translation>
 <translation id="5773295109010386583">Fechar automaticamente itens inativos</translation>

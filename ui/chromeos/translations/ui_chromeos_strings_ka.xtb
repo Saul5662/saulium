@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> — ჰოსტი</translation>
 <translation id="1521655867290435174">Google Sheets</translation>
 <translation id="1556189134700913550">ყველასთვის გამოყენება</translation>
-<translation id="1561842594491319104">Chrome მოწყობილობები</translation>
+<translation id="1240489054728408376">Saulium მოწყობილობები</translation>
 <translation id="1572585716423026576">ფონად დაყენება</translation>
 <translation id="1576937952766665062">ბენგალური ტრანსლიტერაცია</translation>
 <translation id="1577977504532381335">ადმინისტრატორის წესების შემოწმება</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">პორტუგალიური აშშ-ის საერთაშორისო კლავიატურით</translation>
 <translation id="1629521517399325891">მომხმარებლის სერტიფიკატი მიუწვდომელია ქსელის ავტორიზაციისთვის.</translation>
 <translation id="1641780993263690097">ჩინური პინ-ინი</translation>
-<translation id="164969095109328410">Chrome მოწყობილობა</translation>
+<translation id="5082043795038005267">Saulium მოწყობილობა</translation>
 <translation id="1661207570040737402">საზიარო დისკზე მთლიანად გამოყენებული გაქვთ Google Workspace მეხსიერება.</translation>
 <translation id="1661867754829461514">PIN არ არის</translation>
 <translation id="166439687370499867">ზიარი ქსელების კონფიგურაციების შეცვლა დაუშვებელია</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">სინქრონიზაცია</translation>
 <translation id="9099674669267916096">გვერდების რაოდენობა</translation>
 <translation id="9100610230175265781">აუცილებელია კოდური ფრაზის მითითება</translation>
-<translation id="9110990317705400362">ჩვენ მუდამ ვზრუნავთ იმაზე, თუ როგორ გავზარდოთ ჩვენი ბრაუზერის უსაფრთხოება. ადრე ნებისმიერ საიტს შეეძლო თქვენთვის ბრაუზერში გაფართოების დამატების შემოთავაზება. Google Chrome-ის უახლეს ვერსიებში პირდაპირ უნდა მიუთითოთ Chrome-ს, რომ გსურთ გაფართოების დაინსტალირება, გაფართოების გევრდზე მისი დამატების გზით. <ph name="BEGIN_LINK" />შეიტყვეთ მეტი<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">ჩვენ მუდამ ვზრუნავთ იმაზე, თუ როგორ გავზარდოთ ჩვენი ბრაუზერის უსაფრთხოება. ადრე ნებისმიერ საიტს შეეძლო თქვენთვის ბრაუზერში გაფართოების დამატების შემოთავაზება. Saulium-ის უახლეს ვერსიებში პირდაპირ უნდა მიუთითოთ Saulium-ს, რომ გსურთ გაფართოების დაინსტალირება, გაფართოების გევრდზე მისი დამატების გზით. <ph name="BEGIN_LINK" />შეიტყვეთ მეტი<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">განბლოკვა</translation>
 <translation id="9116909380156770361">ფაილების გადაცემა <ph name="RESTRICTED_COMPONENTS" />-ზე</translation>
 <translation id="912419004897138677">კოდეკი</translation>

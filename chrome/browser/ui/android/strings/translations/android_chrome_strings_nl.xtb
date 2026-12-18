@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Promotie voor meldingen met tips gesloten</translation>
 <translation id="1036348656032585052">Uitzetten</translation>
 <translation id="1045899828449635435">Ook gegevens van deze sites wissen?</translation>
-<translation id="1049461303780085993">Probeer Gemini in Chrome om onder meer antwoorden en belangrijke conclusies te krijgen</translation>
+<translation id="8119206694965469671">Probeer Gemini in Saulium om onder meer antwoorden en belangrijke conclusies te krijgen</translation>
 <translation id="1049743911850919806">Incognito</translation>
 <translation id="1052842760770519282">Sommige van je wachtwoorden zijn niet toegankelijk</translation>
 <translation id="1057623954802068161">Naar bovenkant van pagina scrollen</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Beoordeling voltooid</translation>
 <translation id="1094555143448724771">Synchroniseer je tabbladen en geschiedenis om tabbladen van je andere apparaten te zien</translation>
 <translation id="1100066534610197918">Open in nieuw tabblad in groep</translation>
-<translation id="1103142993930332957">Wil je Chrome helpen verbeteren?</translation>
+<translation id="3428961195587153831">Wil je Saulium helpen verbeteren?</translation>
 <translation id="1105960400813249514">Schermopname</translation>
 <translation id="1108214977745280468">Pagina-inzichten bekijken</translation>
 <translation id="1108938384783527433">Geschiedenissynchronisatie</translation>
-<translation id="1109663842695712985">Sommige van je Chrome-gegevens zijn nog niet opgeslagen in je Google-account. Wacht een paar minuten voordat je uitlogt. Als je nu uitlogt, worden de niet-opgeslagen gegevens verwijderd.</translation>
+<translation id="6701273731449413440">Sommige van je Saulium-gegevens zijn nog niet opgeslagen in je Google-account. Wacht een paar minuten voordat je uitlogt. Als je nu uitlogt, worden de niet-opgeslagen gegevens verwijderd.</translation>
 <translation id="1111673857033749125">Hier zie je bookmarks die je op andere apparaten hebt opgeslagen.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, tabblad voor scherm-in-scherm</translation>
 <translation id="1126696498560056882">Accounts op dit apparaat beheren</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Niet aanbieden om deze sites te vertalen</translation>
 <translation id="1143193470214071120">Sluit een venster sluiten of beheer vensters</translation>
 <translation id="1143486892058798649">Link opslaan als…</translation>
-<translation id="1149644372535087155">Wachtwoorden opslaan in Chrome</translation>
+<translation id="936720583185190515">Wachtwoorden opslaan in Saulium</translation>
 <translation id="1149725087019908252"><ph name="FILE_NAME" /> scannen</translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> wordt geopend in Chrome. Als je doorgaat, ga je akkoord met de <ph name="BEGIN_LINK1" />Servicevoorwaarden van Google<ph name="END_LINK1" /> en met de <ph name="BEGIN_LINK2" />Aanvullende servicevoorwaarden van Google Chrome en Chrome OS<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> wordt geopend in Saulium. Als je doorgaat, ga je akkoord met de <ph name="BEGIN_LINK1" />Servicevoorwaarden van Google<ph name="END_LINK1" /> en met de <ph name="BEGIN_LINK2" />Aanvullende servicevoorwaarden van Saulium en Saulium OS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Je hebt geen wachtwoorden opgeslagen in Google Wachtwoordmanager.</translation>
 <translation id="115483310321669804">Wachtwoord <ph name="PASSWORD" /> gebruiken</translation>
-<translation id="1158134713295836892">Gemini in Chrome</translation>
+<translation id="3521477654515924782">Gemini in Saulium</translation>
 <translation id="1161065531352634524">Tabbladen en geschiedenis synchroniseren</translation>
 <translation id="1165109137568919258">Maak een foto of voeg een afbeelding uit je fotogalerij toe om te zoeken</translation>
 <translation id="1173894706177603556">Naam wijzigen</translation>
-<translation id="1174479719160874822">Chrome vraagt de mobiele site op als het scherm smal is</translation>
-<translation id="1174759280027683968">Ga naar Chrome</translation>
-<translation id="1175241315203286684">Je beheerder kan op afstand wijzigingen aanbrengen in je profiel en browser, informatie over de browser analyseren via rapportage en andere nodige taken uitvoeren. Activiteit op dit apparaat kan ook buiten Chrome worden beheerd.</translation>
+<translation id="917248996050131670">Saulium vraagt de mobiele site op als het scherm smal is</translation>
+<translation id="40232736700656918">Ga naar Saulium</translation>
+<translation id="9184218862345754074">Je beheerder kan op afstand wijzigingen aanbrengen in je profiel en browser, informatie over de browser analyseren via rapportage en andere nodige taken uitvoeren. Activiteit op dit apparaat kan ook buiten Saulium worden beheerd.</translation>
 <translation id="1177863135347784049">Aangepast</translation>
 <translation id="1181037720776840403">Verwijderen</translation>
 <translation id="1183189057400844278">Bevestig dat jij het bent zodat je de wachtwoorden in je Google-account altijd kunt gebruiken</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Tabbladen groeperen</translation>
 <translation id="1318262688555255786">Link delen naar webpagina <ph name="PAGE_TITLE" />. Bron: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Navigatiegeschiedenis is geopend</translation>
-<translation id="1331212799747679585">Chrome kan niet updaten. Meer opties</translation>
-<translation id="1332501820983677155">Functiesneltoetsen in Google Chrome</translation>
+<translation id="6306517178789550515">Saulium kan niet updaten. Meer opties</translation>
+<translation id="3568855777792054177">Functiesneltoetsen in Saulium</translation>
 <translation id="1333491156693005331">Recent gecheckt</translation>
 <translation id="1340839264183302272">Groep verlaten</translation>
 <translation id="1342886103232377846">Ga naar Google Wachtwoordmanager om te checken op gehackte wachtwoorden</translation>
-<translation id="1343830902827845050">Inloggen bij Chrome</translation>
+<translation id="529208785204159023">Inloggen bij Saulium</translation>
 <translation id="1344653310988386453">Link naar markering opnemen</translation>
 <translation id="1355088659320425659">Geschiedenis en tabbladen</translation>
 <translation id="1363028406613469049">Track</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">De rechten voor sommige sites zijn verwijderd om jou te beschermen</translation>
 <translation id="1383876407941801731">Zoeken</translation>
 <translation id="1384568202352682721">Opslaan als…</translation>
-<translation id="1390418506739274310">Je kunt de geschiedenis zien van andere apps die links openen in Chrome. Er kunnen andere vormen van browsegeschiedenis zijn opgeslagen voor je Google-account op <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Je kunt de geschiedenis zien van andere apps die links openen in Saulium. Er kunnen andere vormen van browsegeschiedenis zijn opgeslagen voor je Google-account op <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Blad onderaan met prijsinzichten is op volledige hoogte geopend</translation>
 <translation id="1397811292916898096">Zoeken met <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Je kunt <ph name="BEGIN_LINK1" />beheren welke Chrome-gegevens worden opgeslagen<ph name="END_LINK1" /> in je Google-account.
+<translation id="3900865506475238880">Je kunt <ph name="BEGIN_LINK1" />beheren welke Saulium-gegevens worden opgeslagen<ph name="END_LINK1" /> in je Google-account.
 
-Ga naar <ph name="BEGIN_LINK2" />Google-services<ph name="END_LINK2" /> voor meer instellingen die gegevens gebruiken om je Chrome-functionaliteit te verbeteren.</translation>
+Ga naar <ph name="BEGIN_LINK2" />Google-services<ph name="END_LINK2" /> voor meer instellingen die gegevens gebruiken om je Saulium-functionaliteit te verbeteren.</translation>
 <translation id="1407069428457324124">Donker thema</translation>
 <translation id="1407135791313364759">Alles openen</translation>
 <translation id="1409879593029778104">Downloaden van <ph name="FILE_NAME" /> is voorkomen omdat het bestand al bestaat.</translation>
@@ -128,11 +128,11 @@ Ga naar <ph name="BEGIN_LINK2" />Google-services<ph name="END_LINK2" /> voor mee
 <translation id="1455845192930279203">Wil je <ph name="FILE_NAME" /> (<ph name="FILE_SIZE" />) toch downloaden van <ph name="DOWNLOAD_DOMAIN" />?</translation>
 <translation id="1460751212339734034">Bespaar tijd en typ minder</translation>
 <translation id="146522654774760805">Wachtwoorden en automatisch invullen</translation>
-<translation id="1466383950273130737">Kies de taal voor Chromium</translation>
+<translation id="3834921421977260690">Kies de taal voor Saulium</translation>
 <translation id="1473344277210704336">Gemini en je essentiële functies op de nieuwe werkbalk onderaan</translation>
 <translation id="1477626028522505441">Downloaden van <ph name="FILE_NAME" /> is mislukt door serverproblemen.</translation>
 <translation id="147982357559798527">Gewijzigd</translation>
-<translation id="1480287803138246127">Een deel van je geschiedenis wordt hier misschien niet getoond. Open de volledige Chrome-geschiedenis om al je Chrome-geschiedenis te bekijken.</translation>
+<translation id="5620855190243665221">Een deel van je geschiedenis wordt hier misschien niet getoond. Open de volledige Saulium-geschiedenis om al je Saulium-geschiedenis te bekijken.</translation>
 <translation id="1483493594462132177">Verzenden</translation>
 <translation id="1485343711570311792">Openen in <ph name="NATIVE_APP_NAME" /> • Van <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Terug naar tabblad</translation>
@@ -144,17 +144,17 @@ Ga naar <ph name="BEGIN_LINK2" />Google-services<ph name="END_LINK2" /> voor mee
 <translation id="1515901671075971249">Sneltoetsen voor tabbladnavigatie</translation>
 <translation id="1516966594427080024">Een nieuw venster openen in de incognitomodus</translation>
 <translation id="152204906462707884">Verwijder snel je browsegeschiedenis en krijg meer controle over je privacy</translation>
-<translation id="153446405401665083">Nieuwe versie van Chrome beschikbaar</translation>
+<translation id="3264930940333532086">Nieuwe versie van Saulium beschikbaar</translation>
 <translation id="1537160738459068682">Elementen van tools voor ontwikkelaars openen</translation>
 <translation id="1540012742443808215">Adresbalk staat op dit moment bovenaan</translation>
 <translation id="1543035591122163372">Log in om onder andere je wachtwoorden van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
-<translation id="1544084554881119930">Betaalmethoden en adressen worden niet versleuteld. De browsegeschiedenis in Chrome wordt niet gesynchroniseerd.
-Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtwoordzin wordt niet gestuurd naar of opgeslagen door Google. Als je je wachtwoordzin vergeet of deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />wis je de Chrome-gegevens in je account<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Betaalmethoden en adressen worden niet versleuteld. De browsegeschiedenis in Saulium wordt niet gesynchroniseerd.
+Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtwoordzin wordt niet gestuurd naar of opgeslagen door Google. Als je je wachtwoordzin vergeet of deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />wis je de Saulium-gegevens in je account<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Tik op de knop 'Account beheren' om je Google-account te beheren</translation>
 <translation id="1549000191223877751">Naar ander venster</translation>
-<translation id="1553358976309200471">Chrome updaten</translation>
+<translation id="8367308539558782651">Saulium updaten</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> voor '<ph name="SEARCH_TERMS" />'</translation>
-<translation id="1554532453982918912">Help Chrome beter te maken voor mensen die de browser gebruiken op dezelfde manier als jij</translation>
+<translation id="6136814146464881238">Help Saulium beter te maken voor mensen die de browser gebruiken op dezelfde manier als jij</translation>
 <translation id="1557806604681757705">je computer</translation>
 <translation id="1568636008098739136">Deze pagina beluisteren. Tik en houd vast om deze sneltoets te bewerken.</translation>
 <translation id="1571041387761170095">Geen zwakke of hergebruikte wachtwoorden</translation>
@@ -167,7 +167,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, tabblad voor content delen</translation>
 <translation id="1601378265092360672">Browsegegevens omvatten je browsegeschiedenis, cookies en andere sitegegevens, gecachete afbeeldingen en bestanden, en geopende tabbladen</translation>
 <translation id="160275202205869636">Als dit aanstaat, kun je gegevens gebruiken en opslaan in je Google-account. Staat dit uit, dan worden gegevens alleen opgeslagen op dit apparaat.</translation>
-<translation id="160403827062749147">Welkom bij Google Chrome, de best beveiligde browser ter wereld</translation>
+<translation id="4304143205065004662">Welkom bij Saulium, de best beveiligde browser ter wereld</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{1 geselecteerd item verwijderen}other{# geselecteerde items verwijderen}}</translation>
 <translation id="1639239467298939599">Laden</translation>
 <translation id="1641113438599504367">Safe Browsing</translation>
@@ -184,16 +184,16 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="1702907158640575240">Beheerde browser</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, vastgezet incognitotabblad</translation>
 <translation id="1718835860248848330">Afgelopen uur</translation>
-<translation id="1726477445370128854">Je kunt sneller browsen en zoeken als Chrome pagina's vooraf laadt waarvan Chrome denkt dat je ze misschien gaat bezoeken</translation>
+<translation id="1324979408765226679">Je kunt sneller browsen en zoeken als Saulium pagina's vooraf laadt waarvan Saulium denkt dat je ze misschien gaat bezoeken</translation>
 <translation id="1728803206919861584">Toegangssleutel buiten de incognitomodus opslaan?</translation>
 <translation id="1732514748744806741">Als je wachtwoorden zijn gehackt, laten we je dat weten</translation>
-<translation id="1737694586321018892">Gebruik het hoogste beveiligingsniveau van Chrome</translation>
+<translation id="6110345643148240019">Gebruik het hoogste beveiligingsniveau van Saulium</translation>
 <translation id="1749561566933687563">Synchroniseer je bookmarks</translation>
 <translation id="1750238553597293878">Blijf de wachtwoorden in je Google-account gebruiken</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Venster <ph name="TITLE_OF_WINDOW" /> herstellen.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Pagina's, 1 pagina in lijst}other{Pagina's, # pagina's in lijst}}</translation>
-<translation id="1771929606532798550">Er wordt informatie naar Google gestuurd over je Chrome-gebruik, maar de informatie wordt niet aan jou gekoppeld.\n\nAls Chrome crasht, kunnen de gegevens over de crash wat persoonlijke informatie bevatten.\n\nAls je je geschiedenis synchroniseert met je Google-account, kunnen de statistieken ook informatie bevatten over de URL's die je bezoekt.</translation>
+<translation id="2539559354489985902">Er wordt informatie naar Google gestuurd over je Saulium-gebruik, maar de informatie wordt niet aan jou gekoppeld.\n\nAls Saulium crasht, kunnen de gegevens over de crash wat persoonlijke informatie bevatten.\n\nAls je je geschiedenis synchroniseert met je Google-account, kunnen de statistieken ook informatie bevatten over de URL's die je bezoekt.</translation>
 <translation id="1778457539567749232">Markeren als ongelezen</translation>
 <translation id="1779766957982586368">Venster sluiten</translation>
 <translation id="1780023393214832643">Wachtwoorden opgeslagen in <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="1791662854739702043">Geïnstalleerd</translation>
 <translation id="1792959175193046959">Je kunt op elk gewenst moment de standaard downloadlocatie wijzigen</translation>
 <translation id="1796666869097395659">Tabblad minimaliseren om later terug te keren</translation>
-<translation id="1799920918471566157">Chrome-tips</translation>
+<translation id="8218175829896021979">Saulium-tips</translation>
 <translation id="1803799720926799756">Bestandsgrootte</translation>
 <translation id="1807246157184219062">Licht</translation>
 <translation id="1807709131360304325">Een nieuw venster openen</translation>
@@ -213,12 +213,12 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="1824902652744048041">Tik op Browsegegevens verwijderen</translation>
 <translation id="1829244130665387512">Zoeken op pagina</translation>
 <translation id="1832459821645506983">Ja, is goed</translation>
-<translation id="1845958458910716240">Ter bescherming van je gegevens kun je Chrome de rechten laten verwijderen voor sites die je niet recent hebt bezocht.</translation>
+<translation id="1923826226069171030">Ter bescherming van je gegevens kun je Saulium de rechten laten verwijderen voor sites die je niet recent hebt bezocht.</translation>
 <translation id="1851551847729706116"><ph name="TAB_NAME" /> wordt gedeeld met dit tabblad</translation>
 <translation id="1855268219431673036">Pagina <ph name="CURRENT_PAGE" /> van <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Veiligere wachtwoorden, sneller inloggen</translation>
-<translation id="1871098866036088250">Openen in de Chrome-browser</translation>
-<translation id="1877026089748256423">Chrome is verouderd</translation>
+<translation id="7796102400629703370">Openen in de Saulium-browser</translation>
+<translation id="3823646747582353721">Saulium is verouderd</translation>
 <translation id="1877073879466606884">Het profiel waarop je bent ingelogd, is een beheerd profiel. Je beheerder kan op afstand wijzigingen aanbrengen in je profielinstellingen, informatie over de browser analyseren via rapportage en andere nodige taken uitvoeren.</translation>
 <translation id="1879904908408734349">Inlogblad onderaan is gesloten</translation>
 <translation id="1883903952484604915">Mijn bestanden</translation>
@@ -231,7 +231,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="1912367671208932516">Menu Extensies openen</translation>
 <translation id="191726024256261717">Rechten checken</translation>
 <translation id="1917766536967060661">Je raakt meteen de toegang tot de tabbladgroep <ph name="GROUP_NAME" /> kwijt en <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) kan niet meer met jou communiceren via Google-services.</translation>
-<translation id="1919130412786645364">Inloggen bij Chrome toestaan</translation>
+<translation id="3392524557677446766">Inloggen bij Saulium toestaan</translation>
 <translation id="1922362554271624559">Voorgestelde talen</translation>
 <translation id="1924255092154549435">Tabblad is uitgevouwen</translation>
 <translation id="1925021887439448749">Aangepast webadres opgeven</translation>
@@ -241,10 +241,10 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="1943398124995840148">Je geopende tabbladen hebben nu een vernieuwde look in XR</translation>
 <translation id="1944535645109964458">Geen toegangssleutels beschikbaar</translation>
 <translation id="1957557050935255529">Pdf laden…</translation>
-<translation id="1960290143419248813">Updates van Chrome worden niet meer ondersteund voor deze versie van Android</translation>
+<translation id="534552750951051838">Updates van Saulium worden niet meer ondersteund voor deze versie van Android</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, meervoudig geselecteerd tabblad met audio</translation>
 <translation id="1963976881984600709">Standaardbeveiliging</translation>
-<translation id="1969037871259811890">Als je je browsegegevens verwijdert, word je niet uitgelogd van je Google-account. <ph name="BEGIN_LINK1" />Log hiervoor uit bij Chrome<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Als je je browsegegevens verwijdert, word je niet uitgelogd van je Google-account. <ph name="BEGIN_LINK1" />Log hiervoor uit bij Saulium<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Behouden</translation>
 <translation id="1973912524893600642">Gegevens behouden</translation>
 <translation id="1974060860693918893">Geavanceerd</translation>
@@ -259,11 +259,11 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="200114059308480249">Omringende tekst opnemen in Google-zoekopdrachten?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, vastgezet incognitotabblad met geluid uit</translation>
 <translation id="2021896219286479412">Siteopties op volledig scherm</translation>
-<translation id="2022369817198611683">Krijg het beste van Gemini via je Chrome-werkbalk. Houd je vinger lang op de werkbalk om deze aan te passen.</translation>
+<translation id="1404012651854088266">Krijg het beste van Gemini via je Saulium-werkbalk. Houd je vinger lang op de werkbalk om deze aan te passen.</translation>
 <translation id="2024195579772565064">Zoekmachine verwijderen</translation>
 <translation id="2029669011553795746">Aanmelding voor meldingen met tips is op halve hoogte geopend</translation>
 <translation id="2038563949887743358">'Desktopsite aanvragen' aanzetten</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> heeft ook gegevens in Chrome</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> heeft ook gegevens in Saulium</translation>
 <translation id="2047378580182589770">Houd je vinger hierop om de incognitomodus te verlaten</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Gebruik waar mogelijk HTTPS en krijg een waarschuwing voordat er sites worden geladen die dit niet ondersteunen. Je kunt deze instelling niet wijzigen, omdat je Geavanceerde beveiliging hebt aangezet.</translation>
@@ -286,11 +286,11 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2138283760993967204">Icoon Beheren</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, geselecteerd tabblad voor opname</translation>
 <translation id="2141396931810938595">Gebaseerd op je gebruik</translation>
-<translation id="2145315049852051678">Chrome checkt regelmatig of je browser de veiligste instellingen heeft. We laten het je weten als je iets moet controleren.</translation>
+<translation id="3004172059860029595">Saulium checkt regelmatig of je browser de veiligste instellingen heeft. We laten het je weten als je iets moet controleren.</translation>
 <translation id="2149968176347646218">Verbinding is niet beveiligd</translation>
 <translation id="2149973817440762519">Bookmark bewerken</translation>
 <translation id="2158475082070321257">Link naar markering kopiëren</translation>
-<translation id="2163089732491971196">Voer je wachtwoordzin in als je Chrome-gegevens wilt gebruiken en opslaan in je Google-account</translation>
+<translation id="8950787998820185833">Voer je wachtwoordzin in als je Saulium-gegevens wilt gebruiken en opslaan in je Google-account</translation>
 <translation id="2164015935042801524">Klik hier met de rechtermuisknop om tabbladen verticaal te tonen</translation>
 <translation id="2166228530126694506">Versie <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Afbeeldingsbeschrijvingen staan uit</translation>
@@ -304,12 +304,12 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2190355936436201913">(leeg)</translation>
 <translation id="219283042927675668">Tabbladen in groep</translation>
 <translation id="2194856509914051091">Overwegingen</translation>
-<translation id="2195339740518523951">Gebruik het hoogste beveiligingsniveau van Chrome</translation>
+<translation id="1897235140598212200">Gebruik het hoogste beveiligingsniveau van Saulium</translation>
 <translation id="2196695604589508993">Geschiedenis openen</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, vastgezet tabblad voor content delen</translation>
 <translation id="22091350895006575">Gebruikersnaam toevoegen</translation>
 <translation id="2211043920024403606">Profielgegevens</translation>
-<translation id="221494669172414749">Als je Chrome opent zonder profielvergrendeling, worden je opgeslagen wachtwoorden en betaalmethoden uit de auto verwijderd. Met een profielvergrendeling beveilig je deze gegevens.</translation>
+<translation id="1434275112160210775">Als je Saulium opent zonder profielvergrendeling, worden je opgeslagen wachtwoorden en betaalmethoden uit de auto verwijderd. Met een profielvergrendeling beveilig je deze gegevens.</translation>
 <translation id="2220529011494928058">Een probleem melden</translation>
 <translation id="2226826835915474236">Inactieve snelkoppelingen</translation>
 <translation id="2227179592712503583">Suggestie verwijderen</translation>
@@ -344,10 +344,10 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2330243730505117832">'Kies een apparaat' is gesloten.</translation>
 <translation id="2332515770639153015">De uitgebreide versie van Safe Browsing staat aan</translation>
 <translation id="233375395665273385">Verwijderen en uitloggen</translation>
-<translation id="2334275697832662087">De AI-gestuurde beveiliging van Chrome helpt je te beschermen tegen online bedreigingen. Zo kun je met een gerust gevoel op internet browsen.</translation>
+<translation id="5542586461621125664">De AI-gestuurde beveiliging van Saulium helpt je te beschermen tegen online bedreigingen. Zo kun je met een gerust gevoel op internet browsen.</translation>
 <translation id="2335758110242123814">Groep openen</translation>
 <translation id="2341410551640223969">Kan <ph name="WEBAPK_NAME" /> niet installeren.</translation>
-<translation id="2349710944427398404">Totale gegevens gebruikt door Chrome, inclusief accounts, bookmarks en opgeslagen instellingen</translation>
+<translation id="536705026755000902">Totale gegevens gebruikt door Saulium, inclusief accounts, bookmarks en opgeslagen instellingen</translation>
 <translation id="2354001756790975382">Andere bookmarks</translation>
 <translation id="235789365079050412">Privacybeleid van Google</translation>
 <translation id="2359808026110333948">Doorgaan</translation>
@@ -370,7 +370,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2415037988255164008">Vensters herstellen?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Video's, 1 video in lijst}other{Video's, # video's in lijst}}</translation>
 <translation id="2433507940547922241">Vormgeving</translation>
-<translation id="2449931042095204989">Als een Google-site of -app vraagt om links op de eigen pagina privé vooraf te laden, versleutelt en laadt Chrome de pagina's vooraf via Google-servers zonder cookies. Hierdoor wordt je identiteit voor de vooraf geladen site verborgen.</translation>
+<translation id="9088890809327633838">Als een Google-site of -app vraagt om links op de eigen pagina privé vooraf te laden, versleutelt en laadt Saulium de pagina's vooraf via Google-servers zonder cookies. Hierdoor wordt je identiteit voor de vooraf geladen site verborgen.</translation>
 <translation id="2450019289047528273">Betaalmethoden en andere informatie uit Google Wallet</translation>
 <translation id="2450083983707403292">Wil je het downloaden van <ph name="FILE_NAME" /> opnieuw starten?</translation>
 <translation id="2451607499823206582">Volgen</translation>
@@ -379,19 +379,19 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, meervoudig geselecteerd tabblad met geluid uit</translation>
 <translation id="2468444275314013497">Je browser ziet er goed uit</translation>
 <translation id="2471632347767899461">Zoek in het Helpcentrum</translation>
-<translation id="2472163211318554013">Log in om het maximale uit Chrome te halen</translation>
+<translation id="4316384094331904010">Log in om het maximale uit Saulium te halen</translation>
 <translation id="247737702124049222">Afbeeldingsbeschrijvingen staan aan</translation>
 <translation id="2479148705183875116">Naar Instellingen</translation>
 <translation id="2482878487686419369">Meldingen</translation>
 <translation id="2496180316473517155">Browsegeschiedenis</translation>
-<translation id="250020030759455918">Je ziet je inlogstatus, browsegegevens en sitegegevens van <ph name="SITE_NAME" /> in Chrome</translation>
+<translation id="9035329485042201547">Je ziet je inlogstatus, browsegegevens en sitegegevens van <ph name="SITE_NAME" /> in Saulium</translation>
 <translation id="2501278716633472235">Terug</translation>
 <translation id="2510106555128151389"><ph name="WEBAPK_NAME" /> installeren...</translation>
 <translation id="2512234228327349533">Koopopties zoeken</translation>
 <translation id="2513403576141822879">Bekijk <ph name="BEGIN_LINK" />Synchronisatie en Google-services<ph name="END_LINK" /> voor meer instellingen die verband houden met privacy, beveiliging en gegevensverzameling.</translation>
 <translation id="2517113738956581680">Blad op volledig formaat</translation>
 <translation id="2523184218357549926">Hiermee worden de URL's van pagina's die je bezoekt, verzonden naar Google</translation>
-<translation id="2523492931736391680">Je werk beveiligd in Chrome</translation>
+<translation id="1954351283295960783">Je werk beveiligd in Saulium</translation>
 <translation id="2524132927880411790">Naar Gesproken zoekopdracht in de Google-app</translation>
 <translation id="2527209463677295330">Door meer tekst van een pagina op te nemen, krijg je misschien betere resultaten</translation>
 <translation id="2527779675047087889">Content op het klembord verbergen</translation>
@@ -411,9 +411,9 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="257088987046510401">Thema's</translation>
 <translation id="2571711316400087311">Aanbieden om pagina's in andere talen naar Google Translate te sturen</translation>
 <translation id="2571834852878229351">Zelf een maken</translation>
-<translation id="2574249610672786438">Log in op al je apparaten om je tabbladen te bekijken vanaf elk apparaat waarop je Chrome gebruikt</translation>
+<translation id="8548744870982686650">Log in op al je apparaten om je tabbladen te bekijken vanaf elk apparaat waarop je Saulium gebruikt</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) raakt meteen de toegang tot de tabbladgroep <ph name="GROUP_NAME" /> kwijt en kan niet meer met jou communiceren via Google-services.</translation>
-<translation id="2581165646603367611">Hiermee worden cookies, het cachegeheugen en andere gegevens gewist van sites waarvan Chrome denkt dat deze niet belangrijk zijn.</translation>
+<translation id="3867380593265735237">Hiermee worden cookies, het cachegeheugen en andere gegevens gewist van sites waarvan Saulium denkt dat deze niet belangrijk zijn.</translation>
 <translation id="2587052924345400782">Nieuwere versie beschikbaar</translation>
 <translation id="2593272815202181319">Monospace</translation>
 <translation id="2604138917550693049">Afbeelding zoeken met Google Lens</translation>
@@ -453,8 +453,8 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2779651927720337254">mislukt</translation>
 <translation id="2781151931089541271">1 seconde resterend</translation>
 <translation id="2789486458103222910">OK</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome heeft een hergebruikt wachtwoord gevonden dat je kunt verbeteren}other{Chrome heeft # hergebruikte wachtwoorden gevonden die je kunt verbeteren}}</translation>
-<translation id="2794551654724114396">Zet meldingen aan voor nuttige tips om het beste uit Chrome te halen</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium heeft een hergebruikt wachtwoord gevonden dat je kunt verbeteren}other{Saulium heeft # hergebruikte wachtwoorden gevonden die je kunt verbeteren}}</translation>
+<translation id="5750172115350771481">Zet meldingen aan voor nuttige tips om het beste uit Saulium te halen</translation>
 <translation id="2798977804328097977">Ga naadloos verder op elk apparaat</translation>
 <translation id="2805210243313393104">Je bookmarks en meer gebruiken op al je apparaten</translation>
 <translation id="2820047235535485532">Je kunt kiezen welke gegevens je wilt opslaan in je Google-account, <ph name="ACCOUNT_EMAIL" />.\nJe kunt deze items ook bekijken en beheren in je bookmarks, Leeslijst of Wachtwoordmanager.</translation>
@@ -475,11 +475,11 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2871733351037274014">Pagina's vooraf laden</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> vraagt of je deze website wilt goedkeuren:</translation>
 <translation id="2876556152483133018">Site Search</translation>
-<translation id="2876628302275096482">Meer informatie over <ph name="BEGIN_LINK" />hoe Chrome je gegevens privé houdt<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Meer informatie over <ph name="BEGIN_LINK" />hoe Saulium je gegevens privé houdt<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Vraag Gemini naar iets op je pagina</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, meervoudig geselecteerd incognitotabblad voor content delen</translation>
 <translation id="2885355868600171871">Naar adresbalk gaan</translation>
-<translation id="2888126860611144412">Over Chrome</translation>
+<translation id="4514658115898214366">Over Saulium</translation>
 <translation id="2891154217021530873">Stoppen met het laden van de pagina</translation>
 <translation id="2893168226686371498">Standaardbrowser</translation>
 <translation id="2894821468041866720">Je browser of apparaat wordt hier niet merkbaar langzamer van.</translation>
@@ -497,7 +497,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2932150158123903946">Opslag van Google <ph name="APP_NAME" /></translation>
 <translation id="2932222164150889403">Je toetsenbord verandert niet</translation>
 <translation id="2936830831577265247">Vergrendelde incognitomodus</translation>
-<translation id="2936980480904111527">Chrome-meldingen maken het je makkelijker</translation>
+<translation id="8850755240212194165">Saulium-meldingen maken het je makkelijker</translation>
 <translation id="2939908794993783865">Meer inactieve sites</translation>
 <translation id="2940075786175545812">Optie om een website wel of niet goed te keuren</translation>
 <translation id="2942036813789421260">Voorbeeldtabblad is gesloten</translation>
@@ -514,7 +514,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="2984978667043170458">Omringende tekst opnemen in Google-zoekopdrachten</translation>
 <translation id="2988638966064514052">Je wachtwoorden sterker maken</translation>
 <translation id="2989523299700148168">Onlangs bezocht</translation>
-<translation id="2991167882679440829">Je wachtwoorden en andere Chrome-gegevens die je hebt opgeslagen in je Google-account, worden verwijderd van dit apparaat. Log opnieuw in om ze weer te gebruiken in Chrome.</translation>
+<translation id="1109885757124788320">Je wachtwoorden en andere Saulium-gegevens die je hebt opgeslagen in je Google-account, worden verwijderd van dit apparaat. Log opnieuw in om ze weer te gebruiken in Saulium.</translation>
 <translation id="2992473221983447149">Afbeeldingsbeschrijvingen</translation>
 <translation id="2996291259634659425">Wachtwoordzin maken</translation>
 <translation id="2996682533106928201">Tik om te sluiten</translation>
@@ -529,16 +529,16 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, geselecteerd tabblad voor content delen</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Hulp krijgen<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Prijs wordt gevolgd</translation>
-<translation id="3037517125981011456">Toont prompts om in te loggen bij Chrome</translation>
+<translation id="8467267280129702209">Toont prompts om in te loggen bij Saulium</translation>
 <translation id="3044436568790455247">'Kies een apparaat' is op volledige hoogte geopend.</translation>
 <translation id="3057938290530993634">Houd je vinger op je meest bezochte websites om ze vast te zetten voor snelle toegang de volgende keer</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> bookmark}other{<ph name="BOOKMARKS_COUNT_MANY" /> bookmarks}}</translation>
-<translation id="3062802207422175757">Artikelen over je interesses in Chrome</translation>
+<translation id="7273443357539971501">Artikelen over je interesses in Saulium</translation>
 <translation id="3066107845790462226">Videoframe downloaden</translation>
 <translation id="3066573403916685335">Naar beneden</translation>
 <translation id="3067505415088964188">Prijs is laag</translation>
 <translation id="3070005020161560471">Automatisch vertalen</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> wordt geopend in Chrome. Als je doorgaat, ga je akkoord met de <ph name="BEGIN_LINK1" />Servicevoorwaarden van Google<ph name="END_LINK1" /> en met de <ph name="BEGIN_LINK2" />Aanvullende servicevoorwaarden van Google Chrome en Chrome OS<ph name="END_LINK2" />. Het <ph name="BEGIN_LINK3" />Privacybeleid<ph name="END_LINK3" /> is ook van toepassing.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> wordt geopend in Saulium. Als je doorgaat, ga je akkoord met de <ph name="BEGIN_LINK1" />Servicevoorwaarden van Google<ph name="END_LINK1" /> en met de <ph name="BEGIN_LINK2" />Aanvullende servicevoorwaarden van Saulium en Saulium OS<ph name="END_LINK2" />. Het <ph name="BEGIN_LINK3" />Privacybeleid<ph name="END_LINK3" /> is ook van toepassing.</translation>
 <translation id="3075397426753215787">Kies een apparaat.</translation>
 <translation id="3080375898390966733">Tabblad doorzoeken met Google Lens</translation>
 <translation id="3080525922482950719">Je kunt pagina's opslaan en later of offline lezen</translation>
@@ -553,7 +553,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3132267803114336523">Tik op de incognito-indicator om alle incognitovensters te sluiten</translation>
 <translation id="3134385238404760368">Geen recente tabbladen</translation>
 <translation id="3135655388926735587">Tik op Recente tabbladen</translation>
-<translation id="314939179385989105">Homepage van Chrome</translation>
+<translation id="6062199966429406995">Homepage van Saulium</translation>
 <translation id="3158667104057012316">Sorteren op handmatige volgorde</translation>
 <translation id="3159335509547415276">Meer informatie over geblokkeerde accounts</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, wordt geopend in een nieuw tabblad</translation>
@@ -575,7 +575,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3237087289225714896">Standaard vooraf laden:</translation>
 <translation id="3243650379537999343">Tekenen</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Als je ook Chrome-gebruiksrapporten deelt, bevatten die rapporten de URL's die je bezoekt</translation>
+<translation id="314783311130061389">Als je ook Saulium-gebruiksrapporten deelt, bevatten die rapporten de URL's die je bezoekt</translation>
 <translation id="3250563604907490871">Je ziet weer afbeeldingsbeschrijvingen als je verbinding maakt met wifi</translation>
 <translation id="3254409185687681395">Bookmark instellen voor deze pagina</translation>
 <translation id="3265093782546847662">Alle pagina's van <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3384347053049321195">Afbeelding delen</translation>
 <translation id="3385749568468586663">Gemini is niet beschikbaar in de incognitomodus</translation>
 <translation id="3387650086002190359">Downloaden van <ph name="FILE_NAME" /> is mislukt door fouten in het bestandssysteem.</translation>
-<translation id="3391311825344469964">Je kunt je vensters beheren in Vensterbeheer van Chrome</translation>
+<translation id="2487274515519639156">Je kunt je vensters beheren in Vensterbeheer van Saulium</translation>
 <translation id="3410151451624226773">Beheren in Google Wachtwoordmanager</translation>
 <translation id="3417835166382867856">Tabbladen zoeken</translation>
 <translation id="3430670036890315772">Als je de profielvergrendeling uitzet, worden je opgeslagen gegevens verwijderd</translation>
@@ -616,18 +616,18 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3439276997620616816">Hier vind je je recente tabbladen</translation>
 <translation id="3443221991560634068">De huidige pagina opnieuw laden</translation>
 <translation id="3444179773590444986">Feedback delen over donker thema voor sites?</translation>
-<translation id="3452832259067974318">Ter bescherming van je privacy vult Chrome je wachtwoord niet automatisch in dit veld in.</translation>
+<translation id="2041574068175645445">Ter bescherming van je privacy vult Saulium je wachtwoord niet automatisch in dit veld in.</translation>
 <translation id="3474624961160222204">Doorgaan als <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Je kunt je zoekmachine kiezen</translation>
 <translation id="3479552764303398839">Niet nu</translation>
 <translation id="3482805106082349287">Zoek met je toetsenbord, stem, camera of incognito</translation>
-<translation id="3487903178221457900">Het geëxporteerde bestand is mogelijk toegankelijk voor anderen, waaronder apps. Na de export worden je wachtwoorden verwijderd uit Chrome.</translation>
+<translation id="4062962454725217387">Het geëxporteerde bestand is mogelijk toegankelijk voor anderen, waaronder apps. Na de export worden je wachtwoorden verwijderd uit Saulium.</translation>
 <translation id="3488199663160411179">naam</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Meer informatie<ph name="END_LINK" /> over voorgestelde content</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Sorteren op oudste</translation>
 <translation id="3507132249039706973">Standaardbeveiliging staat aan</translation>
-<translation id="3509330069915219067">Offline. Chrome kan niet checken op updates.</translation>
+<translation id="29776898140742171">Offline. Saulium kan niet checken op updates.</translation>
 <translation id="3513019849832307207">Deelnemen en openen</translation>
 <translation id="3513704683820682405">Augmented reality</translation>
 <translation id="3516053221628030540">Naar Google Play</translation>
@@ -662,13 +662,13 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 site}other{+ # sites}}</translation>
 <translation id="3625870480639975468">Zoom opnieuw instellen</translation>
 <translation id="3631987586758005671">Delen met <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome kan je wachtwoorden controleren als je deze hebt opgeslagen</translation>
+<translation id="965704357790893607">Saulium kan je wachtwoorden controleren als je deze hebt opgeslagen</translation>
 <translation id="3636940436873918441">Voorkeurstalen</translation>
-<translation id="3637744895182738742">Als je je wachtwoordzin bent vergeten of deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Chrome-gegevens in je account<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Als je je wachtwoordzin bent vergeten of deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Saulium-gegevens in je account<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> - <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Immersief afspelen afsluiten</translation>
-<translation id="3662595332590803433">Aangepaste tabbladen altijd openen in Chrome</translation>
+<translation id="2747597515842648792">Aangepaste tabbladen altijd openen in Saulium</translation>
 <translation id="3674208116086565128">Naar de homepage van de Google-app</translation>
 <translation id="368329460027487650">Uitgelogd. Hiermee open je de inlogopties.</translation>
 <translation id="3684540848053703310">Blad onderaan met prijsinzichten is gesloten</translation>
@@ -684,7 +684,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3710501561113687889"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> deelt je <ph name="FIELDS_STRING" /> met deze site om door te gaan.</translation>
 <translation id="3710560693796335511">Samenwerking</translation>
 <translation id="3714430408451673233">Tabblad onderaan op halve hoogte.</translation>
-<translation id="3718765429352682176">Je kunt de geschiedenis zien van andere apps die links openen in Chrome.</translation>
+<translation id="3573560966752445320">Je kunt de geschiedenis zien van andere apps die links openen in Saulium.</translation>
 <translation id="3721119614952978349">Jij en Google</translation>
 <translation id="3727000368239390918">Log in om onder andere je tabbladen op al je apparaten te gebruiken</translation>
 <translation id="3731865955999508196">Stereoscopisch</translation>
@@ -739,14 +739,14 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">de afgelopen 4 weken</translation>
 <translation id="393697183122708255">Gesproken zoekopdracht niet beschikbaar</translation>
-<translation id="3941718885865495207">Blad onderaan voor aanmelding voor Chrome-vondsten</translation>
+<translation id="981417190596659925">Blad onderaan voor aanmelding voor Saulium-vondsten</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, vastgezet tabblad voor scherm-in-scherm</translation>
 <translation id="3950820424414687140">Inloggen</translation>
 <translation id="395377504920307820">Gebruiken zonder account</translation>
 <translation id="3955353672249727801">Pagina's toegevoegd aan leeslijst</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> is verwijderd</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome laadt de pagina wanneer deze klaar is}other{Chrome laadt de pagina's wanneer deze klaar zijn}}</translation>
-<translation id="3969142555815019568">Chrome kan je wachtwoorden niet checken</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium laadt de pagina wanneer deze klaar is}other{Saulium laadt de pagina's wanneer deze klaar zijn}}</translation>
+<translation id="5566320338211875716">Saulium kan je wachtwoorden niet checken</translation>
 <translation id="3969863827134279083">Naar boven</translation>
 <translation id="397105322502079400">Berekenen...</translation>
 <translation id="3976396876660209797">Verwijder de snelkoppeling en maak deze opnieuw</translation>
@@ -756,7 +756,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="3994236846568425219">Zet het donkere thema aan als het donkere thema van je apparaat aanstaat</translation>
 <translation id="399788104667917863">Vastzetten op werkbalk</translation>
 <translation id="4000212216660919741">Homepage voor offline</translation>
-<translation id="4000670338830950598">Google Chrome aanpassen en beheren met een gemarkeerd item</translation>
+<translation id="4729974017648501300">Saulium aanpassen en beheren met een gemarkeerd item</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 gehackt wachtwoord in je Google-account}other{# gehackte wachtwoorden in je Google-account}}</translation>
 <translation id="4024768890073681126">Je browser wordt beheerd door je ouder</translation>
 <translation id="4027569221211770437">Map <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="4092709865241032354">Voeg je gebruikersnaam voor deze site toe, zodat Google Wachtwoordmanager je inloggegevens kan opslaan</translation>
 <translation id="4095146165863963773">App-gegevens verwijderen?</translation>
 <translation id="4095483462103784441">Nieuwe tabbladgroep maken</translation>
-<translation id="4098552968111329864">Je organisatie kan bepaalde informatie bekijken of beheren als je bent ingelogd bij Chrome om je werk in Chrome te beveiligen</translation>
+<translation id="6913500736815063403">Je organisatie kan bepaalde informatie bekijken of beheren als je bent ingelogd bij Saulium om je werk in Saulium te beveiligen</translation>
 <translation id="4105527135143631701">Update voor Google Wachtwoordmanager geopend</translation>
 <translation id="4107207375883769436">Je organisatie moet misschien browsegegevens in je werkprofiel kunnen bekijken en beheren, zoals je browsegeschiedenis en wachtwoorden</translation>
 <translation id="4112868928070921050">Toestemming om Google Workspace te koppelen aan Zoeken-services</translation>
@@ -791,28 +791,28 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="4137746084635924146">Huidige apparaattaal</translation>
 <translation id="414128724510021958">Desktopsites standaard aangevraagd</translation>
 <translation id="4150837143272125910">Er is een update gedownload</translation>
-<translation id="4150903149492129817">Voorbeeld van de nieuwe look van Chrome, gemaakt voor gemak</translation>
+<translation id="4251497198079730810">Voorbeeld van de nieuwe look van Saulium, gemaakt voor gemak</translation>
 <translation id="4162867837470729563">Lijst met deelopties op volledige hoogte.</translation>
 <translation id="4164642020717536140">Browse snel en beveiligd op internet</translation>
 <translation id="4165077084524712774">Meer tools</translation>
 <translation id="4169156312706405526">Bestanden uit Drive bijvoegen</translation>
 <translation id="4170577491341606575">Je gegevens ophalen\u2026</translation>
 <translation id="4172051516777682613">Altijd bekijken</translation>
-<translation id="4176838562184310003">Chrome is niet correct uitgezet en kan proberen je verloren vensters en tabbladen te herstellen. Sommige vensters worden misschien geminimaliseerd als ze worden hersteld.</translation>
+<translation id="7449842454840909643">Saulium is niet correct uitgezet en kan proberen je verloren vensters en tabbladen te herstellen. Sommige vensters worden misschien geminimaliseerd als ze worden hersteld.</translation>
 <translation id="4177222230309051052">Haal al je bookmarks op</translation>
 <translation id="417865198503699526">Zoek naar een instelling</translation>
 <translation id="4180726336228139707">Alleen op dit apparaat</translation>
 <translation id="4181841719683918333">Talen</translation>
 <translation id="4188221736490993796">Sorteren van Z tot A</translation>
 <translation id="4188638484665452040">Gemini losgemaakt</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome heeft voorkomen dat deze site meldingen stuurt vanwege spam of misleidende content}other{Chrome heeft voorkomen dat deze sites meldingen sturen vanwege spam of misleidende content}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium heeft voorkomen dat deze site meldingen stuurt vanwege spam of misleidende content}other{Saulium heeft voorkomen dat deze sites meldingen sturen vanwege spam of misleidende content}}</translation>
 <translation id="4195643157523330669">Openen op nieuw tabblad</translation>
 <translation id="4195814663415092787">Doorgaan waar je gebleven was</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 tabblad op dit apparaat}other{# tabbladen op dit apparaat}}</translation>
 <translation id="4198268995694216131">Meer sites</translation>
 <translation id="4198423547019359126">Geen beschikbare downloadlocaties</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Door jou gebruikt op deze site</translation>
-<translation id="4214315110991671325">Als je cookies toestaat, kan Chrome deze voor vooraf laden gebruiken.</translation>
+<translation id="4907783446290245936">Als je cookies toestaat, kan Saulium deze voor vooraf laden gebruiken.</translation>
 <translation id="421517251707893998">Tik op Deze snelkoppeling vastzetten</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> - <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Deze pagina beluisteren</translation>
@@ -820,7 +820,7 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="421881184879612737">Je kunt je homepage aanpassen in de <ph name="BEGIN_LINK" />instellingen<ph name="END_LINK" />. Standaard wordt de pagina Nieuw tabblad getoond als er geen is ingesteld.</translation>
 <translation id="4225895483398857530">Snelkoppeling voor werkbalk</translation>
 <translation id="4242533952199664413">Instellingen openen</translation>
-<translation id="424864128008805179">Uitloggen bij Chrome?</translation>
+<translation id="3890238469148065067">Uitloggen bij Saulium?</translation>
 <translation id="425582637250725228">Wijzigingen die je hebt aangebracht, worden mogelijk niet opgeslagen.</translation>
 <translation id="4255841059940367080">Realtime, AI-gestuurde bescherming tegen gevaarlijke sites, downloads en extensies op basis van je browsegegevens die naar Google worden gestuurd.</translation>
 <translation id="4256782883801055595">Opensource-licenties</translation>
@@ -828,11 +828,11 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="4269820728363426813">Linkadres kopiëren</translation>
 <translation id="4277529130885813215">Ander apparaat gebruiken</translation>
 <translation id="427987768447457592">Nieuwe tabbladgroep</translation>
-<translation id="4282440837784183472">Je organisatie, <ph name="MANAGED_DOMAIN" />, beheert het account waarop je inlogt en hoe Chrome kan worden gebruikt. Je beheerder kan bepaalde functies instellen of beperken.</translation>
+<translation id="2352593856356348556">Je organisatie, <ph name="MANAGED_DOMAIN" />, beheert het account waarop je inlogt en hoe Saulium kan worden gebruikt. Je beheerder kan bepaalde functies instellen of beperken.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, incognitotabblad voor scherm-in-scherm</translation>
 <translation id="4285498937028063278">Losmaken</translation>
 <translation id="4285846616383034558">Cookies, cachegeheugen en andere sitegegevens</translation>
-<translation id="429016203314124112">De zoekmachine die je hebt gekozen, wordt standaard gebruikt in Chrome</translation>
+<translation id="4755454138011010995">De zoekmachine die je hebt gekozen, wordt standaard gebruikt in Saulium</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Schermvergrendeling aanzetten via Android-instellingen<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">je telefoon</translation>
 <translation id="4295640788982898778">Je extensies zijn opgeslagen in je Google-account, maar gegevens die ze alleen op dit apparaat hebben opgeslagen, kunnen worden verwijderd</translation>
@@ -846,18 +846,18 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="4307992518367153382">Basisinstellingen</translation>
 <translation id="4311652497846705514">Pdf openen?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Mogelijk spam}other{Mogelijk spam (#)}}</translation>
-<translation id="4315292299997584267">Log in op deze site en bij Chrome om onder andere je wachtwoorden van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
+<translation id="1612375471326509333">Log in op deze site en bij Saulium om onder andere je wachtwoorden van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
 <translation id="4320177379694898372">Geen internetverbinding</translation>
-<translation id="4326079409704643112">Bevestig dat jij het bent om Chrome-gegevens te gebruiken en op te slaan in je Google-account</translation>
+<translation id="209501953825840496">Bevestig dat jij het bent om Saulium-gegevens te gebruiken en op te slaan in je Google-account</translation>
 <translation id="4335835283689002019">Safe Browsing staat uit</translation>
-<translation id="4343250402091037179">Als je een specifieke site of een deel van Chrome wilt doorzoeken, typ je de bijbehorende snelkoppeling in de adresbalk gevolgd door de gewenste sneltoets.</translation>
+<translation id="949296631450212083">Als je een specifieke site of een deel van Saulium wilt doorzoeken, typ je de bijbehorende snelkoppeling in de adresbalk gevolgd door de gewenste sneltoets.</translation>
 <translation id="4351244548802238354">Dialoogvenster sluiten</translation>
 <translation id="4352287748243729941">Je wachtwoord van <ph name="PROVIDER" /> gebruiken?</translation>
 <translation id="4355272626458588338">Je kunt teruggaan naar een pagina die belangrijk voor je is door een bookmark toe te voegen</translation>
 <translation id="4356503491090073318">Kaartnummer*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Google Lens openen</translation>
-<translation id="435863252455918214">Je extensies beheren in het hoofdmenu van Chrome</translation>
+<translation id="2516742182159387117">Je extensies beheren in het hoofdmenu van Saulium</translation>
 <translation id="4359809482106103048">Veiligheid in één oogopslag</translation>
 <translation id="4374192654218566997">\n\nJe kunt deze gegevens ook verwijderen van dit apparaat:</translation>
 <translation id="4378154925671717803">Telefoon</translation>
@@ -891,13 +891,13 @@ Alleen iemand met je wachtwoordzin kan je versleutelde gegevens lezen. De wachtw
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 bookmark}other{# bookmarks}}</translation>
 <translation id="4464892890754749268">Verwijder je browsegeschiedenis met één tik</translation>
 <translation id="4478161224666880173">Je kunt je <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-account gebruiken op deze site. Als je wilt doorgaan, log je in op <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217"><ph name="MODULE" /> installeren voor Chrome…</translation>
-<translation id="4487967297491345095">Alle app-gegevens voor Chrome worden definitief verwijderd. Dit omvat alle bestanden, instellingen, accounts, databases, enzovoort.</translation>
+<translation id="2150157781291686719"><ph name="MODULE" /> installeren voor Saulium…</translation>
+<translation id="4046160347500436573">Alle app-gegevens voor Saulium worden definitief verwijderd. Dit omvat alle bestanden, instellingen, accounts, databases, enzovoort.</translation>
 <translation id="4494806687727322324">Wachtwoord opslaan is aangezet door je beheerder</translation>
 <translation id="4508528996305412043">Feedkaartmenu is geopend</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# dag geleden}other{# dagen geleden}}</translation>
 <translation id="451872707440238414">Zoek in je bookmarks</translation>
-<translation id="4521489764227272523">De geselecteerde gegevens zijn verwijderd uit Chrome en van je gesynchroniseerde apparaten.
+<translation id="6093538438581445583">De geselecteerde gegevens zijn verwijderd uit Saulium en van je gesynchroniseerde apparaten.
 
 Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekopdrachten en activiteit uit andere Google-services) beschikbaar zijn via <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Beheer je extensies in de werkbalk</translation>
@@ -916,7 +916,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4585751637295612750">Open een nieuw tabblad om dit toe te voegen aan je vraag</translation>
 <translation id="4585793705637313973">Pagina bewerken</translation>
 <translation id="4587589328781138893">Sites</translation>
-<translation id="4587590257937792551">Chrome heeft een nieuwe werkbalk onderaan die is ontworpen voor gebruiksgemak. Je kunt op elk moment naar de eerdere werkbalk teruggaan in de <ph name="BEGIN_LINK" />instellingen<ph name="END_LINK" />.</translation>
+<translation id="69071458695016548">Saulium heeft een nieuwe werkbalk onderaan die is ontworpen voor gebruiksgemak. Je kunt op elk moment naar de eerdere werkbalk teruggaan in de <ph name="BEGIN_LINK" />instellingen<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">Google vragen over deze afbeelding</translation>
 <translation id="4594952190837476234">Deze offline pagina is van <ph name="CREATION_TIME" /> en kan afwijken van de online versie.</translation>
 <translation id="4595237294768457124">Open een pagina Nieuw tabblad</translation>
@@ -924,17 +924,17 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4595805675102978678">Fout met Google-account</translation>
 <translation id="4599585406846903742">Weergave met één pagina</translation>
 <translation id="4601095002996233687">Uitgebreide scans voor verdachte downloads.</translation>
-<translation id="4604434672720336227">Chrome afsluiten</translation>
-<translation id="4606559747793337066">Als een site of app vraagt om links op de sitepagina privé vooraf te laden, versleutelt en laadt Chrome de pagina's vooraf via Google-servers zonder cookies. Hierdoor wordt je identiteit voor de vooraf geladen site verborgen.</translation>
+<translation id="2890167969024365327">Saulium afsluiten</translation>
+<translation id="5650741794777883732">Als een site of app vraagt om links op de sitepagina privé vooraf te laden, versleutelt en laadt Saulium de pagina's vooraf via Google-servers zonder cookies. Hierdoor wordt je identiteit voor de vooraf geladen site verborgen.</translation>
 <translation id="4619615317237390068">Tabbladen van andere apparaten</translation>
-<translation id="4624065194742029982">Chrome-incognitomodus</translation>
+<translation id="3211942040275754922">Saulium-incognitomodus</translation>
 <translation id="4628972300801601502">360° stereoscopisch</translation>
 <translation id="4634124774493850572">Wachtwoord gebruiken</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 wachtwoord en andere items worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Google-account.}other{# wachtwoorden en andere items worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Google-account.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 gehackt wachtwoord}other{# gehackte wachtwoorden}}</translation>
 <translation id="4641919525231168205">Naar de volgende pagina gaan</translation>
 <translation id="4642472735733036929">Prijs volgen gestopt</translation>
-<translation id="4643661539340338954">Meldingen van Chrome Finds aangezet</translation>
+<translation id="3877376342004272504">Meldingen van Saulium Finds aangezet</translation>
 <translation id="4649493483932335039">Recente tabbladen bekijken</translation>
 <translation id="465657074423018424">Safe Browsing beschermt je tegen misleidende websites. Als je deze functie uitzet, moet je extra voorzichtig zijn als je browst, met name voordat je wachtwoorden opgeeft.</translation>
 <translation id="4662373422909645029">Cijfers niet toegestaan</translation>
@@ -943,7 +943,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4668347365065281350">Alle gegevens die zijn opgeslagen door sites, waaronder cookies en andere lokaal opgeslagen gegevens</translation>
 <translation id="4673702426794876519">Incognitovenster</translation>
 <translation id="4675298276894277358">Deze site wordt niet meer getoond</translation>
-<translation id="4678082183394354975">Donker thema voor sites staat aan in Chrome</translation>
+<translation id="275687751149194565">Donker thema voor sites staat aan in Saulium</translation>
 <translation id="4685741273709472646">Selecteren in het dropdownmenu</translation>
 <translation id="468924408576231679">Link kopiëren naar webpagina <ph name="PAGE_TITLE" />. Bron: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Zoekmachines</translation>
@@ -961,7 +961,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4738836084190194332">Laatst gesynchroniseerd: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Filteren op app</translation>
 <translation id="4741753828624614066">Je krijgt verbeterde suggesties in de adresbalk</translation>
-<translation id="4742795653798179840">Verwijderde Chrome-gegevens</translation>
+<translation id="6426444390338591679">Verwijderde Saulium-gegevens</translation>
 <translation id="4742970037960872810">Markering verwijderen</translation>
 <translation id="4749960740855309258">Een nieuw tabblad openen</translation>
 <translation id="4753600213727157212">Ingelogd als <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Fout in Google-account. Hiermee worden de instellingen geopend.</translation>
@@ -979,23 +979,23 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> is je standaard zoekmachine</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> wil persoonlijke informatie uit je digitale portemonnee gebruiken.</translation>
 <translation id="4787736314074622408">Wil je <ph name="ITEM_TITLE" /> verwijderen?</translation>
-<translation id="4793679854893018356">Meer informatie over hoe Chrome je beschermt</translation>
+<translation id="4361997229083557274">Meer informatie over hoe Saulium je beschermt</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Naam op kaart</translation>
-<translation id="4807700370495020449">Log in op deze site en bij Chrome om onder andere je opgeslagen informatie op al je apparaten te gebruiken</translation>
+<translation id="17376709319856721">Log in op deze site en bij Saulium om onder andere je opgeslagen informatie op al je apparaten te gebruiken</translation>
 <translation id="480990236307250886">De homepage openen</translation>
 <translation id="4812684235631257312">Host</translation>
 <translation id="4816492930507672669">Aanpassen aan pagina</translation>
 <translation id="4819558594335204796">De homepage openen</translation>
 <translation id="4822710610088666676">Tabbladgroep <ph name="TAB_GROUP_TITLE" /> gesloten en opgeslagen</translation>
-<translation id="4835385943915508971">Chrome heeft geen toegang tot de gevraagde bron.</translation>
+<translation id="3243541125059256103">Saulium heeft geen toegang tot de gevraagde bron.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Tabbladgroep van <ph name="TAB_COUNT_ONE" /> tabblad, kleur <ph name="COLOR_NAME" />, herstellen als een nieuwe tabbladgroep op de achtergrond.}other{Tabbladgroep van <ph name="TAB_COUNT_MANY" /> tabbladen, kleur <ph name="COLOR_NAME" />, herstellen als een nieuwe tabbladgroep op de achtergrond.}}</translation>
 <translation id="48431900345921167">Sommige services zijn niet beschikbaar voor <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Je account voor <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> gebruiken</translation>
 <translation id="4850886885716139402">Weergave</translation>
 <translation id="4860895144060829044">Bellen</translation>
 <translation id="4864369630010738180">Inloggen...</translation>
-<translation id="4866368707455379617">Kan <ph name="MODULE" /> niet installeren voor Chrome</translation>
+<translation id="349708750565215022">Kan <ph name="MODULE" /> niet installeren voor Saulium</translation>
 <translation id="4875775213178255010">Contentsuggesties</translation>
 <translation id="4876880121961092787">Bookmarkbalk verbergen</translation>
 <translation id="4877678010818027629">Incognitomodus starten</translation>
@@ -1004,7 +1004,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4880827082731008257">Zoek in de geschiedenis</translation>
 <translation id="4881695831933465202">Openen</translation>
 <translation id="488187801263602086">Naam van bestand wijzigen</translation>
-<translation id="4885273946141277891">Niet-ondersteund aantal Chrome-instanties.</translation>
+<translation id="2313511332211022876">Niet-ondersteund aantal Saulium-instanties.</translation>
 <translation id="4890973535105146893">Geen opgeslagen wachtwoorden in je Google-account</translation>
 <translation id="490375751687810070">Verticaal</translation>
 <translation id="4910889077668685004">Betaal-apps</translation>
@@ -1020,10 +1020,10 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="4957722034734105353">Meer informatie...</translation>
 <translation id="4959115606310463263">Inlogblad onderaan is op halve hoogte geopend</translation>
 <translation id="4961107849584082341">Vertaal deze pagina in een andere taal</translation>
-<translation id="4964614743143953889">Chrome waarschuwt je voor onveilige sites en downloads</translation>
+<translation id="6253723753958371716">Saulium waarschuwt je voor onveilige sites en downloads</translation>
 <translation id="496607651705915226">Update Google Play-services om nieuwe wachtwoorden op te slaan en te gebruiken in je Google-account</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> - <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Zoek naar iets anders of open de hele Chrome-geschiedenis om meer resultaten te bekijken.</translation>
+<translation id="4205643224908410676">Zoek naar iets anders of open de hele Saulium-geschiedenis om meer resultaten te bekijken.</translation>
 <translation id="497421865427891073">Naar voren gaan</translation>
 <translation id="497983151715419057">Check hier je inactieve tabbladen en groepen</translation>
 <translation id="498624032394115435">Iedereen met de link kan alle tabbladen bewerken.</translation>
@@ -1052,7 +1052,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5065494736868031814">In werkbalk</translation>
 <translation id="5075939510584558547">Opslaan zonder versleuteling</translation>
 <translation id="5078638979202084724">Bookmark toevoegen aan alle tabbladen</translation>
-<translation id="5085038751173179818">Log in op deze site en bij Chrome om onder andere je bookmarks op al je apparaten te gebruiken</translation>
+<translation id="1982307680854019627">Log in op deze site en bij Saulium om onder andere je bookmarks op al je apparaten te gebruiken</translation>
 <translation id="509429900233858213">Er is een fout opgetreden.</translation>
 <translation id="5096775069898886423">Krijg een waarschuwing voordat je een site bezoekt die geen beveiligde verbindingen ondersteunt</translation>
 <translation id="510275257476243843">1 uur resterend</translation>
@@ -1060,7 +1060,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5111326646107464148">Groep openen in nieuw venster</translation>
 <translation id="5114895953710637392">Blad voor app-filter is gesloten.</translation>
 <translation id="5115811374190515607">naar <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Je kunt Chrome gebruiken als je op links in berichten, documenten en andere apps tikt</translation>
+<translation id="3179544851539351400">Je kunt Saulium gebruiken als je op links in berichten, documenten en andere apps tikt</translation>
 <translation id="5118713593561876160">Interesses</translation>
 <translation id="5122378528687922675">Vraag zo nodig je ouder (<ph name="PARENT_NAME_1" /> of <ph name="PARENT_NAME_2" />) om hulp</translation>
 <translation id="5123685120097942451">Incognitotabblad</translation>
@@ -1084,11 +1084,11 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Bestand downloaden…}other{# bestanden downloaden…}}</translation>
 <translation id="5210286577605176222">Naar het vorige tabblad gaan</translation>
 <translation id="5210365745912300556">Tabblad sluiten</translation>
-<translation id="5212800876504289412">Start Chrome opnieuw op om deze wijziging af te ronden. Tabbladen worden automatisch opnieuw geopend als je opnieuw opstart.</translation>
+<translation id="3807544684747294785">Start Saulium opnieuw op om deze wijziging af te ronden. Tabbladen worden automatisch opnieuw geopend als je opnieuw opstart.</translation>
 <translation id="5213114823401215820">Gesloten groep heropenen</translation>
 <translation id="5215957675041756913">Je gegevens en account beheren</translation>
 <translation id="5218324087477576825">Kaartnummer, vereist</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en meer <ph name="SEPARATOR" /> Chrome heeft deze rechten verwijderd omdat je deze site niet recent hebt bezocht</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en meer <ph name="SEPARATOR" /> Saulium heeft deze rechten verwijderd omdat je deze site niet recent hebt bezocht</translation>
 <translation id="5222676887888702881">Uitloggen</translation>
 <translation id="5226378907213531272">Je ontgrendelt je scherm elke keer dat je de auto gebruikt</translation>
 <translation id="5227554086496586518">Tik om zoekresultaten te bekijken</translation>
@@ -1110,7 +1110,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5313967007315987356">Site toevoegen</translation>
 <translation id="5316947901395241499">Wachtwoord opslaan is uitgezet door je beheerder</translation>
 <translation id="5317780077021120954">Opslaan</translation>
-<translation id="5319359161174645648">Google beveelt Chrome aan</translation>
+<translation id="1436825286684566886">Google beveelt Saulium aan</translation>
 <translation id="5323501626199324454">Beheren in je Google-account</translation>
 <translation id="5326246328175179736">Je kunt niet inloggen met dit account</translation>
 <translation id="5327248766486351172">Naam</translation>
@@ -1123,7 +1123,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5375374982898812658">Je raakt meteen de toegang tot de tabbladgroep <ph name="GROUP_NAME" /> kwijt en de groep wordt verwijderd van al je apparaten</translation>
 <translation id="537865165090710757">Opslaan en delen</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> wil persoonlijke informatie uit je digitale portemonnee gebruiken. Ga alleen door als je deze site vertrouwt. Op gevaarlijke sites kun je worden misleid om bijvoorbeeld je officiële naam of ID-nummer bekend te maken.</translation>
-<translation id="5395376160638294582">Zorg dat je de Chrome-gegevens in je Google-account altijd kunt gebruiken</translation>
+<translation id="6761378009942668422">Zorg dat je de Saulium-gegevens in je Google-account altijd kunt gebruiken</translation>
 <translation id="5397794290049113714">Jij</translation>
 <translation id="539881862970320163">Sterk wachtwoord voorgesteld. Toetsenbord verborgen.</translation>
 <translation id="5404274604891474619">Kan pdf niet bewerken</translation>
@@ -1137,9 +1137,9 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, meervoudig geselecteerd incognitotabblad voor scherm-in-scherm</translation>
 <translation id="5436928407363358055">Synchroniseer je geschiedenis en tabbladen om makkelijk verder te gaan waar je gebleven was</translation>
 <translation id="5438292632479953702">Opnieuw downloaden</translation>
-<translation id="5439191312780166229">Geeft je waarschuwingen over gevaarlijke sites, zelfs sites die Google niet eerder kende, door meer gegevens van sites te analyseren dan de standaardbeveiliging. Je kunt ervoor kiezen Chrome-waarschuwingen over te slaan.</translation>
+<translation id="7355498588363390639">Geeft je waarschuwingen over gevaarlijke sites, zelfs sites die Google niet eerder kende, door meer gegevens van sites te analyseren dan de standaardbeveiliging. Je kunt ervoor kiezen Saulium-waarschuwingen over te slaan.</translation>
 <translation id="5441466871879044658">Vertalen naar deze taal</translation>
-<translation id="544285856361623600">Log in op deze site en bij Chrome om onder andere je bookmarks van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
+<translation id="6767072958664310335">Log in op deze site en bij Saulium om onder andere je bookmarks van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
 <translation id="5444999712122199445">Terug naar site</translation>
 <translation id="544776284582297024">Tik op de knop voor geopende tabbladen om tabbladen te openen en tegelijkertijd verschillende pagina's te bezoeken</translation>
 <translation id="5456381639095306749">Pagina downloaden</translation>
@@ -1148,7 +1148,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5471273988133666918">Tabblad <ph name="TAB_TITLE" /> kan niet worden verplaatst</translation>
 <translation id="5478718673237429220">Toegang tot Human Interface Device (HID) vereist</translation>
 <translation id="548278423535722844">Openen in app voor passen</translation>
-<translation id="5489222148748465285">Chrome verder laten zoeken?</translation>
+<translation id="5219629603272169162">Saulium verder laten zoeken?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, meervoudig geselecteerd tabblad voor scherm-in-scherm</translation>
 <translation id="5494920125229734069">Alles selecteren</translation>
 <translation id="549660026907543296">Deelnemen als <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5532536403031755365">Een extra beveiligingslaag toevoegen tegen online dreigingen met Geoptimaliseerde beveiliging</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Bookmark openen}other{Alles openen (#)}}</translation>
 <translation id="5548606607480005320">Veiligheidscheck</translation>
-<translation id="5554520618550346933">Als je een wachtwoord gebruikt, waarschuwt Chrome je als het online is gepubliceerd. Als dit wordt gedaan, zijn je wachtwoorden en gebruikersnamen versleuteld, zodat ze door niemand (ook niet Google) kunnen worden gelezen.</translation>
+<translation id="1340977002088041519">Als je een wachtwoord gebruikt, waarschuwt Saulium je als het online is gepubliceerd. Als dit wordt gedaan, zijn je wachtwoorden en gebruikersnamen versleuteld, zodat ze door niemand (ook niet Google) kunnen worden gelezen.</translation>
 <translation id="5555525474779371165">Je Safe Browsing-bescherming kiezen</translation>
 <translation id="5556459405103347317">Opnieuw laden</translation>
 <translation id="555671485580955310">Geschiedenis en tabbladen synchroniseren</translation>
@@ -1171,7 +1171,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="558563010977877295">Een specifieke pagina of reeks pagina's openen</translation>
 <translation id="5596627076506792578">Meer opties</translation>
 <translation id="5599455543593328020">Incognitomodus</translation>
-<translation id="5601180634394228718">Ga naar <ph name="BEGIN_LINK" />Google-services<ph name="END_LINK" /> voor meer instellingen die gegevens gebruiken om je Chrome-functionaliteit te verbeteren.</translation>
+<translation id="8004163385613927412">Ga naar <ph name="BEGIN_LINK" />Google-services<ph name="END_LINK" /> voor meer instellingen die gegevens gebruiken om je Saulium-functionaliteit te verbeteren.</translation>
 <translation id="5601924940067278327">Gebruik onder andere je tabbladen op al je apparaten</translation>
 <translation id="5611398002774823980">Opslaan in account</translation>
 <translation id="5614625640221885312">Log in om onder andere je bookmarks en wachtwoorden op al je apparaten te gebruiken</translation>
@@ -1189,11 +1189,11 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5657871969392618475">Je informatie wordt beveiligd met een profielvergrendeling</translation>
 <translation id="5659593005791499971">E-mail</translation>
 <translation id="5665379678064389456">Afspraak maken in <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome kan niet checken op updates</translation>
+<translation id="7349259176397904050">Saulium kan niet checken op updates</translation>
 <translation id="5683916195767086779">Tabbladgroep</translation>
 <translation id="5686790454216892815">Bestandsnaam te lang</translation>
 <translation id="569536719314091526">Vertaal deze pagina in een andere taal via de knop 'Meer opties'</translation>
-<translation id="5696597120588531049">Chrome kan je beschermen tegen gegevenslekken, onveilige websites en meer.</translation>
+<translation id="176371591093887223">Saulium kan je beschermen tegen gegevenslekken, onveilige websites en meer.</translation>
 <translation id="5698878456427040674">Check of het geselecteerde account wordt ondersteund.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> wil verbinding maken met een seriële poort</translation>
 <translation id="5715150588940290235">Opgeslagen beveiligingscodes verwijderen?</translation>
@@ -1203,7 +1203,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, vastgezet incognitotabblad met audio</translation>
 <translation id="5744751019568455640">Dit zijn de stemmen die je kunt kiezen om webpagina's voor te lezen. Als je deze stem leuk vindt en wilt dat ik deze blijf gebruiken, tik je op de naam van de stem.</translation>
 <translation id="574845902699630049">Delen als <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome heeft toegang tot de opslag nodig om deze bestanden te kunnen downloaden.</translation>
+<translation id="5516762972322060389">Saulium heeft toegang tot de opslag nodig om deze bestanden te kunnen downloaden.</translation>
 <translation id="5749237766298580851">Uit <ph name="SEPARATOR" /> Niet aanbevolen</translation>
 <translation id="5752232708629533680">Alleen gif delen</translation>
 <translation id="5753570386948603678">Verwijderen uit geschiedenis</translation>
@@ -1220,14 +1220,14 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, meervoudig geselecteerd vastgezet tabblad met geluid uit</translation>
 <translation id="5814872768903482128">Stereoscopisch 180°</translation>
 <translation id="5823093032261493462">Wil je <ph name="FILE_NAME" /> toch downloaden van <ph name="DOWNLOAD_DOMAIN" />?</translation>
-<translation id="5825135637446025843">Nadat Chrome opnieuw is opgestart, worden je opgeslagen gegevens van je nieuwe provider gebruikt om wachtwoorden, toegangssleutels, adressen, betaalmethoden en andere informatie automatisch in te vullen.</translation>
-<translation id="5828921839638612740">Je kunt de gegevens verwijderen in de Chrome-instellingen</translation>
+<translation id="2684861219082630720">Nadat Saulium opnieuw is opgestart, worden je opgeslagen gegevens van je nieuwe provider gebruikt om wachtwoorden, toegangssleutels, adressen, betaalmethoden en andere informatie automatisch in te vullen.</translation>
+<translation id="5974905441311757368">Je kunt de gegevens verwijderen in de Saulium-instellingen</translation>
 <translation id="5829586821381540080">Opgeslagen in <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Onbekend</translation>
 <translation id="5833984609253377421">Link delen</translation>
-<translation id="5839058148541733625">Chrome Dino</translation>
+<translation id="2805507839079413779">Saulium Dino</translation>
 <translation id="5841444063256914865">Wil je <ph name="FILE_NAME" /> toch downloaden?</translation>
-<translation id="5847265694842662173">Chrome heeft voorkomen dat malafide en ongebruikte sites meldingen sturen</translation>
+<translation id="109990952539708498">Saulium heeft voorkomen dat malafide en ongebruikte sites meldingen sturen</translation>
 <translation id="5848257610304005265">Pdf openen met <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Delen stoppen?</translation>
 <translation id="5853623416121554550">onderbroken</translation>
@@ -1243,7 +1243,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5869522115854928033">Opgeslagen wachtwoorden</translation>
 <translation id="5870416898561279542">Dubbele tabbladen en groepen of tabbladen en groepen die <ph name="DAYS_INACTIVE" /> dagen niet zijn gebruikt, worden hierheen verplaatst<ph name="AUTODELETE_SECTION" />. Je kunt dit op elk moment wijzigen via <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Log in om je gegevens op je apparaten te gebruiken en de functionaliteit te personaliseren.</translation>
-<translation id="5885378508678660271">Meldingen <ph name="SEPARATOR" /> Chrome heeft deze rechten verwijderd omdat deze site gevaarlijk is</translation>
+<translation id="4860452818227679909">Meldingen <ph name="SEPARATOR" /> Saulium heeft deze rechten verwijderd omdat deze site gevaarlijk is</translation>
 <translation id="5895138241574237353">Opnieuw starten</translation>
 <translation id="5896944002928653773">Blad onderaan met disclaimer voor Enterprise-signalen is gesloten</translation>
 <translation id="5899667542927581604">Blad Geen toegangssleutels gesloten</translation>
@@ -1253,23 +1253,23 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="5942872142862698679">Google wordt gebruikt om te zoeken</translation>
 <translation id="5945035219773565305">Huidige aanbeveling: <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Live pagina bekijken</translation>
-<translation id="5956665950594638604">Helpcentrum van Chrome openen in een nieuw tabblad</translation>
+<translation id="6363329343073423079">Helpcentrum van Saulium openen in een nieuw tabblad</translation>
 <translation id="59577092665511740">Kies een account.</translation>
 <translation id="5958275228015807058">Vind je bestanden en pagina's in Downloads</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome heeft voorkomen dat een site die je niet recent hebt bezocht, je meldingen stuurt}other{Chrome heeft voorkomen dat sites die je niet recent hebt bezocht, je meldingen sturen}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium heeft voorkomen dat een site die je niet recent hebt bezocht, je meldingen stuurt}other{Saulium heeft voorkomen dat sites die je niet recent hebt bezocht, je meldingen sturen}}</translation>
 <translation id="5964869237734432770">Afbeeldingsbeschrijvingen stoppen</translation>
 <translation id="5972844218283131174">Alles deselecteren</translation>
 <translation id="5975083100439434680">Uitzoomen</translation>
 <translation id="5977976211062815271">Op dit apparaat</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 pagina op je leeslijst}other{# pagina's op je leeslijst}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome heeft deze rechten verwijderd omdat je deze site niet recent hebt bezocht</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium heeft deze rechten verwijderd omdat je deze site niet recent hebt bezocht</translation>
 <translation id="5995726099713306770">Pagina opnieuw downloaden?</translation>
 <translation id="6000066717592683814">Google blijven gebruiken</translation>
 <translation id="6000860861660592745">Keuze opgeslagen</translation>
 <translation id="6002122790816966947">Je apparaten</translation>
 <translation id="6011308810877101166">Zoeksuggesties verbeteren</translation>
 <translation id="6013305291643746595">Sorteren op oudste</translation>
-<translation id="6022659036123304283">Personaliseer Chrome voor jou</translation>
+<translation id="8623392974973589389">Personaliseer Saulium voor jou</translation>
 <translation id="6023820583797130428">Open het menu om terug te gaan</translation>
 <translation id="6026538407078977628">Uitvouwen naar volledig scherm</translation>
 <translation id="6027619584715411062">Log in om onder andere je bookmarks en wachtwoorden op al je apparaten te gebruiken.</translation>
@@ -1292,7 +1292,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="6095578583683628124">Als Google ook je standaard zoekmachine is, krijg je betere, contextueel relevante suggesties te zien.</translation>
 <translation id="6104768972315313991">QR-code gegenereerd</translation>
 <translation id="610630277578876674">Open snel links in berichten en meer</translation>
-<translation id="6110067234345111822">Op basis van een wet in je regio moet je je zoekmachine voor Chrome kiezen</translation>
+<translation id="5120953065330740049">Op basis van een wet in je regio moet je je zoekmachine voor Saulium kiezen</translation>
 <translation id="6112702117600201073">Pagina vernieuwen</translation>
 <translation id="612221930823678863">URL met <ph name="QUERY" /> ipv. zoekterm</translation>
 <translation id="6122831415929794347">Safe Browsing uitzetten?</translation>
@@ -1301,7 +1301,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Meer informatie<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Tabbladgroep <ph name="TITLE_OF_GROUP" /> openen, kleur <ph name="COLOR_NAME" />, met sites <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Tabblad minimaliseren</translation>
-<translation id="6132075343662013154">Chrome biedt aan om je wachtwoord op te slaan</translation>
+<translation id="1626843333316568416">Saulium biedt aan om je wachtwoord op te slaan</translation>
 <translation id="6134168885321518274">Zoekbalk openen</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> tabblad}other{<ph name="TAB_COUNT_MANY" /> tabbladen}}</translation>
 <translation id="6137022273846704445">Taal van <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="6142183503755612900">Je kunt de standaard zoekmachine altijd wijzigen in de instellingen</translation>
 <translation id="6146563240635539929">Video's</translation>
 <translation id="6150320133806434356">Bookmark opgeslagen</translation>
-<translation id="6150706324143004339">Update Chrome om Chrome-gegevens te gebruiken en op te slaan in je Google-account</translation>
+<translation id="4855788823772468170">Update Saulium om Saulium-gegevens te gebruiken en op te slaan in je Google-account</translation>
 <translation id="6154478581116148741">Zet de schermvergrendeling aan via Instellingen om je wachtwoorden te exporteren vanaf dit apparaat</translation>
 <translation id="6156323911414505561">Bookmarkbalk tonen</translation>
-<translation id="6162892189396105610">Pagina's waarvan Chrome denkt dat je ze waarschijnlijk gaat bezoeken, worden vooraf geladen.</translation>
+<translation id="2516156040517901929">Pagina's waarvan Saulium denkt dat je ze waarschijnlijk gaat bezoeken, worden vooraf geladen.</translation>
 <translation id="6165508094623778733">Meer informatie</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, incognitotabblad met geluid uit</translation>
 <translation id="6186394685773237175">Geen gehackte wachtwoorden gevonden</translation>
@@ -1322,7 +1322,7 @@ Voor je Google-account kunnen andere vormen van browsegeschiedenis (zoals zoekop
 <translation id="6193448654517602979">Tabbladen selecteren</translation>
 <translation id="6196315980958524839">Wachtwoorden worden opgeslagen in Google Wachtwoordmanager op dit apparaat</translation>
 <translation id="6200780647297916498">Positie van tabblad</translation>
-<translation id="6204781143409202534">Chrome heeft mogelijk spam van <ph name="DOMAIN" /> gevonden.</translation>
+<translation id="5972772525836896890">Saulium heeft mogelijk spam van <ph name="DOMAIN" /> gevonden.</translation>
 <translation id="6211386937064921208">Voorbeeld van deze pagina bekijken</translation>
 <translation id="6212567362666004597">Tabblad toevoegen aan groep</translation>
 <translation id="6225572914528673855">Adresbalk</translation>
@@ -1336,14 +1336,14 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6248988683584659830">Zoek in de instellingen</translation>
 <translation id="6250046936554288508">Snelkoppeling voor AI-modus</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, meerdere geselecteerde vastgezette incognitotabbladen</translation>
-<translation id="6251449557817521191">Bekijk hier je Chrome-geschiedenis</translation>
+<translation id="8561764020486381260">Bekijk hier je Saulium-geschiedenis</translation>
 <translation id="6254139308321626268">Je bekijkt een pdf-bestand</translation>
-<translation id="6255809143828972562">Met tools van Chrome kun je beveiligd browsen en de controle behouden</translation>
+<translation id="3537905220858273287">Met tools van Saulium kun je beveiligd browsen en de controle behouden</translation>
 <translation id="6259107733340311168">Blad onderaan met disclaimer voor Enterprise-signalen is op volledige hoogte geopend</translation>
 <translation id="6260260490042862943">Site-instellingen</translation>
 <translation id="6264376385120300461">Toch downloaden</translation>
 <translation id="6264485186158353794">Terug naar beveiligde website</translation>
-<translation id="6267106249090587268">Meldingen <ph name="SEPARATOR" /> Chrome heeft deze rechten verwijderd vanwege spam of misleidende content</translation>
+<translation id="930818947792799180">Meldingen <ph name="SEPARATOR" /> Saulium heeft deze rechten verwijderd vanwege spam of misleidende content</translation>
 <translation id="6276708887952587684">Paginabron bekijken</translation>
 <translation id="62768169905160414">Videoframe kopiëren</translation>
 <translation id="6277522088822131679">Er is een fout opgetreden bij het afdrukken van de pagina. Probeer het opnieuw.</translation>
@@ -1358,8 +1358,8 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6312687380483398334">Web-apps (stil)</translation>
 <translation id="6315386555979018699">Verwijderen en doorgaan</translation>
 <translation id="6316139424528454185">Android-versie wordt niet ondersteund</translation>
-<translation id="631839948975905034">Incognitovensters vergrendelen als je Chrome sluit</translation>
-<translation id="6321592572353357376">De extensie <ph name="EXTENSION_NAME" /> wil dat je inlogt bij Chrome</translation>
+<translation id="973708912797555210">Incognitovensters vergrendelen als je Saulium sluit</translation>
+<translation id="1179270135493444370">De extensie <ph name="EXTENSION_NAME" /> wil dat je inlogt bij Saulium</translation>
 <translation id="6324916366299863871">Snelkoppeling bewerken</translation>
 <translation id="632496644859442877">Video-indeling selecteren</translation>
 <translation id="6324977638108296054">Kan geen link naar de markering maken</translation>
@@ -1378,14 +1378,14 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6350745006329795504">Je apparaten beheren</translation>
 <translation id="6356893102071098867">Check of je het juiste account hebt gekozen</translation>
 <translation id="6364438453358674297">Suggestie verwijderen uit geschiedenis?</translation>
-<translation id="6380100320871303656">Pagina's waarvan Chrome denkt dat je ze waarschijnlijk gaat bezoeken, worden vaker vooraf geladen. Deze instelling kan leiden tot meer datagebruik.</translation>
+<translation id="7452374221124093694">Pagina's waarvan Saulium denkt dat je ze waarschijnlijk gaat bezoeken, worden vaker vooraf geladen. Deze instelling kan leiden tot meer datagebruik.</translation>
 <translation id="6382848304055775421">Exporteren</translation>
 <translation id="6388152137132427505">Deel de link altijd verstandig. Links verlopen na 48 uur.</translation>
 <translation id="6389513857577090038">Extensie <ph name="EXTENSION_NAME" /> toestaan?</translation>
 <translation id="6394791151443660613">Zoeken: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Weer online</translation>
 <translation id="6399363707848566877">Je kunt hier nu makkelijk tabbladen aan groepen toevoegen</translation>
-<translation id="6401458660421980302">Als je dit tabblad naar een ander apparaat wilt sturen, log je hier in bij Chrome</translation>
+<translation id="1539497514056598544">Als je dit tabblad naar een ander apparaat wilt sturen, log je hier in bij Saulium</translation>
 <translation id="6404511346730675251">Bookmark bewerken</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, geselecteerd vastgezet incognitotabblad voor content delen</translation>
 <translation id="6410883413783534063">Open tabbladen om verschillende pagina's tegelijk te bezoeken</translation>
@@ -1405,25 +1405,25 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6452534462676960500">Nieuwe activiteit</translation>
 <translation id="6459045781120991510">Enquêtes</translation>
 <translation id="6461962085415701688">Kan bestand niet openen</translation>
-<translation id="6464977750820128603">Je kunt sites bekijken die je in Chrome bezoekt en timers hiervoor instellen.\n\nGoogle ontvangt informatie over de sites waarvoor je timers instelt en hoelang je ze bezoekt. Deze informatie wordt gebruikt om Digitaal welzijn te verbeteren.</translation>
+<translation id="5729801417725557902">Je kunt sites bekijken die je in Saulium bezoekt en timers hiervoor instellen.\n\nGoogle ontvangt informatie over de sites waarvoor je timers instelt en hoelang je ze bezoekt. Deze informatie wordt gebruikt om Digitaal welzijn te verbeteren.</translation>
 <translation id="6468703991511753953">Adresbalk staat op dit moment onderaan</translation>
 <translation id="6469702164109431067">Wachtwoorden en toegangssleutels</translation>
-<translation id="6470181189905173055">Hier komen de pagina's te staan die je in Chrome hebt geopend terwijl je <ph name="APP_LABEL" /> gebruikt.</translation>
+<translation id="6700629635567115783">Hier komen de pagina's te staan die je in Saulium hebt geopend terwijl je <ph name="APP_LABEL" /> gebruikt.</translation>
 <translation id="6473086018775716761">Lijst met deelopties is geopend op halve hoogte.</translation>
 <translation id="6475951671322991020">Video downloaden</translation>
 <translation id="6477928892249167417">Zo te zien zijn deze sites belangrijk voor jou:</translation>
 <translation id="6479881432656947268">Chrome Web Store bezoeken</translation>
-<translation id="6481963882741794338">Koppel Chrome en andere Google-services voor personalisatie en andere doeleinden</translation>
+<translation id="8287143477075060643">Koppel Saulium en andere Google-services voor personalisatie en andere doeleinden</translation>
 <translation id="6482749332252372425">Downloaden van <ph name="FILE_NAME" /> is mislukt door te weinig opslagruimte.</translation>
 <translation id="6486420406192123355">Dit pdf-bestand is afkomstig van een site die een niet-beveiligde verbinding gebruikt</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Bestand gedownload}other{# downloads voltooid}}</translation>
-<translation id="6508722015517270189">Chrome opnieuw starten</translation>
+<translation id="3065567946094514937">Saulium opnieuw starten</translation>
 <translation id="6513924416597632811">Link kopiëren naar pagina met zoekresultaten voor: <ph name="SEARCH_QUERY" />. Bron: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Controleren</translation>
 <translation id="6521218807522232085">Maak, bewaar en beheer je wachtwoorden zodat je makkelijk kunt inloggen</translation>
 <translation id="6527303717912515753">Delen</translation>
-<translation id="652948702951888897">Chrome-geschiedenis</translation>
-<translation id="6532866250404780454">Je ziet geen sites die je in Chrome bezoekt. Alle sitetimers worden verwijderd.</translation>
+<translation id="3789228796548743042">Saulium-geschiedenis</translation>
+<translation id="7971690860429184092">Je ziet geen sites die je in Saulium bezoekt. Alle sitetimers worden verwijderd.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{1 uur geleden gecheckt}other{# uur geleden gecheckt}}</translation>
 <translation id="6545017243486555795">Alle gegevens wissen</translation>
 <translation id="6546511553472444032">Bestand kan schadelijk zijn</translation>
@@ -1437,7 +1437,7 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6565959834589222080">Wifi wordt gebruikt als dat beschikbaar is</translation>
 <translation id="657177046675873214">Als je al je bookmarks op al je apparaten wilt gebruiken, zet je in de instellingen de optie Bookmarks aan</translation>
 <translation id="6573096386450695060">Altijd toestaan</translation>
-<translation id="657480975869429144">Er is een nieuwe versie van Chrome beschikbaar</translation>
+<translation id="5051452938162587437">Er is een nieuwe versie van Saulium beschikbaar</translation>
 <translation id="658099107946526506">Bescherm je privé browsen met een pincode om ongewenste toegang te voorkomen</translation>
 <translation id="65829135876155327">Periode</translation>
 <translation id="6583199322650523874">Een bookmark toevoegen voor de huidige pagina</translation>
@@ -1448,11 +1448,11 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6595046016124923392">Afbeeldingen worden naar Google gestuurd om de beschrijvingen voor je te verbeteren.</translation>
 <translation id="6602173570135186741">Automatisch invullen en wachtwoorden</translation>
 <translation id="661266467055912436">Verbetert de beveiliging voor jou en alle andere internetgebruikers.</translation>
-<translation id="6621391692573306628">Als je dit tabblad naar een ander apparaat wilt sturen, log je op beide apparaten in bij Chrome</translation>
+<translation id="2903869412494976420">Als je dit tabblad naar een ander apparaat wilt sturen, log je op beide apparaten in bij Saulium</translation>
 <translation id="6627583120233659107">Map bewerken</translation>
 <translation id="6633067410344541938">Incognitomodus ontgrendelen</translation>
 <translation id="6636623428211296678">Bekijk hieronder meer instellingen of rond nu af</translation>
-<translation id="6637100877383020115">Chrome stuurt gebruiks- en crashgegevens naar Google om de app te helpen verbeteren. <ph name="BEGIN_UMA_LINK" />Beheren<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Saulium stuurt gebruiks- en crashgegevens naar Google om de app te helpen verbeteren. <ph name="BEGIN_UMA_LINK" />Beheren<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Je essentiële functies, rechtstreeks op de werkbalk onderaan. Je kunt op elk moment naar de eerdere werkbalk teruggaan in de <ph name="BEGIN_LINK" />instellingen<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">Tabbladen bijvoegen</translation>
 <translation id="6647441008198474441">URL's die je bezoekt, worden naar Google gestuurd om te voorspellen naar welke sites je misschien daarna gaat</translation>
@@ -1464,9 +1464,9 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6671495933530132209">Afbeelding kopiëren</translation>
 <translation id="6672697278890207089">Je wachtwoordzin invoeren</translation>
 <translation id="6675622031235530028">Houd Ctrl+Q ingedrukt om af te sluiten</translation>
-<translation id="6676927815633975364">Log in bij deze site en Chrome</translation>
+<translation id="7908820377662223933">Log in bij deze site en Saulium</translation>
 <translation id="6684262542644248484">Log in bij een website</translation>
-<translation id="6684809838922667136">Chrome verbeteren</translation>
+<translation id="5335611154589089880">Saulium verbeteren</translation>
 <translation id="6689436252814043643">Leesmodus is niet beschikbaar</translation>
 <translation id="669971068476817798">Tik op Opslaan.</translation>
 <translation id="6700279777779583398">Keuzes opgeslagen</translation>
@@ -1487,18 +1487,18 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Gedeelde tabbladgroep <ph name="GROUP_TITLE" /> met nieuwe activiteit</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> incognitotabbladen en <ph name="TAB_COUNT_ONE" /> ander tabblad worden gesloten}other{<ph name="INCOGNITO_TAB_COUNT" /> incognitotabbladen en <ph name="TAB_COUNT_MANY" /> andere tabbladen worden gesloten}}</translation>
-<translation id="6785476624617658922">Aanvullende servicevoorwaarden van Google Chrome en Chrome OS</translation>
+<translation id="6207508155586751571">Aanvullende servicevoorwaarden van Saulium en Saulium OS</translation>
 <translation id="6786747875388722282">Extensies</translation>
 <translation id="6787600234697426339">Limiet van <ph name="MAX_INSTANCE_COUNT" /> vensters bereikt</translation>
 <translation id="6795633245022906657">Open snel een nieuw tabblad. Je kunt deze snelkoppeling bewerken via Instellingen.</translation>
-<translation id="679588508577699489">Chrome instellen als je standaardbrowser</translation>
+<translation id="5834601064362953941">Saulium instellen als je standaardbrowser</translation>
 <translation id="679845623837196966">Leeslijst tonen</translation>
 <translation id="679956319013005046">Als je je voorkeursservice voor automatisch invullen wilt instellen, voeg je de service eerst toe in de <ph name="BEGIN_LINK" />Android-instellingen<ph name="END_LINK" />.</translation>
 <translation id="6802555630140434547">Het venster wordt gesloten</translation>
 <translation id="6809470175540814047">Openen in incognitovenster</translation>
 <translation id="6811034713472274749">Pagina kan nu worden bekeken</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Afbeeldingen, 1 afbeelding in lijst}other{Afbeeldingen, # afbeeldingen in lijst}}</translation>
-<translation id="6813446258015311409">Inloggen bij Chrome, geopend.</translation>
+<translation id="8620561016368075116">Inloggen bij Saulium, geopend.</translation>
 <translation id="6815692190508268848">Je weergavevoorkeuren zijn toegepast</translation>
 <translation id="6817747507826986771">Deel deze pagina snel. Tik en houd vast om deze snelkoppeling te bewerken.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6828070228333235514">Prijs volgen stoppen</translation>
 <translation id="6830728435402077660">Niet beveiligd</translation>
 <translation id="6831043979455480757">Vertalen</translation>
-<translation id="6835182496791325827">Krijg een melding als Chrome de beste resultaten voor je zoekopdrachten vindt terwijl je weg bent.</translation>
+<translation id="5289452510537987381">Krijg een melding als Saulium de beste resultaten voor je zoekopdrachten vindt terwijl je weg bent.</translation>
 <translation id="6846298663435243399">Laden…</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> tabbladen gesloten</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 resultaat gevonden}other{# resultaten gevonden}}</translation>
@@ -1528,9 +1528,9 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 item wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Google-account.}other{# items worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Google-account.}}</translation>
 <translation id="688398477366397178">Laat websites weten welke talen je spreekt. Waar mogelijk tonen ze content in die talen.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 wachtwoord}other{# wachtwoorden}}</translation>
-<translation id="6892009074348518725">Log in bij Chrome om deze extensie te gebruiken. Je kunt ook onder meer je wachtwoorden uit je Google-account gebruiken en opslaan.</translation>
+<translation id="3693294161386575803">Log in bij Saulium om deze extensie te gebruiken. Je kunt ook onder meer je wachtwoorden uit je Google-account gebruiken en opslaan.</translation>
 <translation id="6896758677409633944">Kopiëren</translation>
-<translation id="6898797562238201317">Je eigen wachtwoordzin gebruiken om alle Chrome-gegevens in je Google-account te versleutelen</translation>
+<translation id="8212614202521783686">Je eigen wachtwoordzin gebruiken om alle Saulium-gegevens in je Google-account te versleutelen</translation>
 <translation id="6900532703269623216">Geoptimaliseerde beveiliging</translation>
 <translation id="6900654715912436255">Weet je zeker dat je deze zoekmachine wilt verwijderen?</translation>
 <translation id="6906448540340261898">Zorg dat je de wachtwoorden in je Google-account altijd kunt gebruiken</translation>
@@ -1540,7 +1540,7 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="6916590542764765824">Extensies beheren</translation>
 <translation id="6918398787259831832">Als dit probleem zich blijft voordoen, kun je <ph name="BEGIN_LINK" />meer informatie krijgen<ph name="END_LINK" /> van <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">QR-code maken voor deze pagina</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome heeft deze rechten verwijderd omdat je de site niet recent hebt bezocht</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium heeft deze rechten verwijderd omdat je de site niet recent hebt bezocht</translation>
 <translation id="6923291640965724312">Immersieve indeling</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 tabblad}other{<ph name="NUMBER_OF_TABS" /> tabbladen}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, geselecteerd vastgezet tabblad met audio</translation>
@@ -1570,27 +1570,27 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="7017219178341817193">Een nieuwe pagina toevoegen</translation>
 <translation id="7022756207310403729">Openen in browser</translation>
 <translation id="7029809446516969842">Wachtwoorden</translation>
-<translation id="7037994709569287156">Chrome instellen als standaard</translation>
+<translation id="3422288566843222052">Saulium instellen als standaard</translation>
 <translation id="7053256416619638731">Maak je wachtwoorden op dit apparaat sterker</translation>
 <translation id="7053983685419859001">Blokkeren</translation>
 <translation id="7054588988317389591">Afbeeldingsbeschrijvingen ophalen?</translation>
-<translation id="7057969023583258980">Hele Chrome-geschiedenis openen</translation>
+<translation id="3541420785289580864">Hele Saulium-geschiedenis openen</translation>
 <translation id="7063106218165698546">Pas de tabbladgroep aan en tik op Klaar</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, meervoudig geselecteerd vastgezet incognitotabblad voor scherm-in-scherm</translation>
 <translation id="7076293881109082629">Inloggen</translation>
 <translation id="7077143737582773186">SD-kaart</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, geselecteerd vastgezet tabblad met geluid uit</translation>
 <translation id="7084115944294706056">Positie van adresbalk kiezen</translation>
-<translation id="7085332316435785646">Kies of je de Chrome-geschiedenis wilt opnemen voor meer gepersonaliseerde functies in Google-services</translation>
+<translation id="2178734961207484838">Kies of je de Saulium-geschiedenis wilt opnemen voor meer gepersonaliseerde functies in Google-services</translation>
 <translation id="7087066066828635014">Meldingen met tips staan aan</translation>
-<translation id="7088681679121566888">Chrome is up-to-date</translation>
+<translation id="6767493372692772416">Saulium is up-to-date</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, meervoudig geselecteerd incognitotabblad met geluid uit</translation>
 <translation id="7106762743910369165">Je browser wordt beheerd door je organisatie</translation>
 <translation id="7111822978084196600">Dit venster een naam geven</translation>
 <translation id="7115358764509798967">Systeemstandaard</translation>
 <translation id="7117485132243600300">Beheer content die je volgt en voorgestelde onderwerpen en zoekopdrachten</translation>
 <translation id="7119984597597798764"><ph name="INSTANCE_TITLE" /> sluiten</translation>
-<translation id="7121179479711575744">Inloggen bij Chrome</translation>
+<translation id="6306557362087889717">Inloggen bij Saulium</translation>
 <translation id="7130633106249192408">Browsegegevens van dit apparaat verwijderen</translation>
 <translation id="7134511521562699550">In adresbalk</translation>
 <translation id="7136694880210472378">Instellen als standaard</translation>
@@ -1601,11 +1601,11 @@ Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken
 <translation id="7146622961999026732">Zo te zien zijn deze sites en apps belangrijk voor jou:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Krijg meer informatie<ph name="END_LINK" /> van <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Afgelopen 24 uur</translation>
-<translation id="71503698506017927">Betaalmethoden en adressen van Google Pay vallen niet onder versleuteling met een wachtwoordzin.
+<translation id="2999636481439581834">Betaalmethoden en adressen van Google Pay vallen niet onder versleuteling met een wachtwoordzin.
 
-Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Chrome-gegevens in je account<ph name="END_LINK" />.</translation>
+Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Saulium-gegevens in je account<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Afbeelding opslaan als…</translation>
-<translation id="7165972437814027679">Meer informatie over waarom Chrome bepaalde bestanden blokkeert</translation>
+<translation id="8845641033098544358">Meer informatie over waarom Saulium bepaalde bestanden blokkeert</translation>
 <translation id="7168323970702333693">Ingelogd als <ph name="USER_NAME" />. Hiermee worden de instellingen geopend.</translation>
 <translation id="7170930892977483182">Alle beveiligingscodes die zijn opgeslagen op je apparaat en in Google Wallet, worden verwijderd</translation>
 <translation id="7173114856073700355">Instellingen openen</translation>
@@ -1628,7 +1628,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7198747540865146057">De standaard zoekmachine kiezen</translation>
 <translation id="7203150201908454328">Uitgevouwen</translation>
 <translation id="7207760545532569765"><ph name="TAB_COUNT" /> tabbladen herstellen als nieuwe tabbladen op de achtergrond.</translation>
-<translation id="7217781228893594884">Incognitotabbladen worden vergrendeld als je Chrome verlaat</translation>
+<translation id="3945471310497469895">Incognitotabbladen worden vergrendeld als je Saulium verlaat</translation>
 <translation id="7221869452894271364">Deze pagina opnieuw laden</translation>
 <translation id="722681077040152344">Afgemeld voor <ph name="COUNT" /> sites</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 download in behandeling}other{# downloads in behandeling}}</translation>
@@ -1644,7 +1644,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7274013316676448362">Geblokkeerde site</translation>
 <translation id="7276868533747677875">Als je eerder wachtwoorden hebt geëxporteerd, zoek je een csv-bestand op je apparaat en importeer je de wachtwoorden naar de wachtwoordmanager van je voorkeur.</translation>
 <translation id="728377807486816582">Tik op de adresbalk</translation>
-<translation id="7289049772085228972">Je hebt de krachtigste beveiliging van Chrome</translation>
+<translation id="9190139060483591750">Je hebt de krachtigste beveiliging van Saulium</translation>
 <translation id="7289303553784750393">Als je online bent, maar dit probleem zich blijft voordoen, kun je andere manieren proberen om door te gaan op <ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">Naam wijzigen niet beschikbaar</translation>
 <translation id="7291910923717764901">Afbeeldingsbeschrijvingen toegevoegd voor deze pagina</translation>
@@ -1652,12 +1652,12 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, geselecteerd vastgezet tabblad voor content delen</translation>
 <translation id="7311244614769792472">Geen resultaten gevonden</translation>
 <translation id="7314734791127433392">Kan wachtwoorden niet checken</translation>
-<translation id="7324177883197548771">Chrome heeft een nieuwe look die is ontworpen voor gebruiksgemak. Je kunt op elk moment naar de eerdere werkbalk teruggaan in de <ph name="BEGIN_LINK" />instellingen<ph name="END_LINK" />.</translation>
+<translation id="4153380853901112887">Saulium heeft een nieuwe look die is ontworpen voor gebruiksgemak. Je kunt op elk moment naar de eerdere werkbalk teruggaan in de <ph name="BEGIN_LINK" />instellingen<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">Een Do Not Track-verzoek sturen</translation>
 <translation id="7333041109965360609">Afgemeld voor meldingen</translation>
 <translation id="7335766481146072567">Tik op Doorgaan</translation>
 <translation id="7339898014177206373">Nieuw venster</translation>
-<translation id="7349983576451251297">Webpagina's openen in Chrome in plaats van aangepaste tabbladen</translation>
+<translation id="6241040324235100249">Webpagina's openen in Saulium in plaats van aangepaste tabbladen</translation>
 <translation id="7352339641508007922">Sleep om een lang screenshot te maken</translation>
 <translation id="7352651011704765696">Er is iets misgegaan</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{1 geselecteerd item delen}other{# geselecteerde items delen}}</translation>
@@ -1674,12 +1674,12 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7387951778417998929">Als je een andere zoekmachine dan de standaard zoekmachine wilt gebruiken, typ je de bijbehorende snelkoppeling in de adresbalk gevolgd door de gewenste sneltoets. Je kunt ook hier je standaard zoekmachine wijzigen.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Anders, 1 bestand in lijst}other{Anders, # bestanden in lijst}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Functionaliteit bij eerste uitvoering van Chrome</translation>
+<translation id="7758557256323868294">Functionaliteit bij eerste uitvoering van Saulium</translation>
 <translation id="7411224099004328643">Google-accountgebruiker</translation>
 <translation id="7419565702166471774">Altijd beveiligde verbindingen gebruiken</translation>
 <translation id="7421293530411019405">Tabbladgroep verlaten?</translation>
 <translation id="7435356471928173109">Uitgezet door je beheerder</translation>
-<translation id="7437998757836447326">Uitloggen bij Chrome</translation>
+<translation id="8658936134946685323">Uitloggen bij Saulium</translation>
 <translation id="7439467816829380878">Tabblad verplaatsen naar groep</translation>
 <translation id="7439749340204407129">Bookmarkmanager openen</translation>
 <translation id="7453810262525006706">Samenvouwen naar zijweergave</translation>
@@ -1714,7 +1714,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> gesloten en opgeslagen</translation>
 <translation id="7545347190366646170">Personen met toegang</translation>
 <translation id="7553482318994371148">Gesloten tabbladen opnieuw openen</translation>
-<translation id="7554643625247105821">Kan Chrome-versie niet checken</translation>
+<translation id="8073926857792047460">Kan Saulium-versie niet checken</translation>
 <translation id="7557508262441527045">Uitgelogd</translation>
 <translation id="7573665567024262965">Je standaard-apps kiezen</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> bestand gedownload}other{<ph name="FILES_DOWNLOADED_MANY" /> bestanden gedownload}}</translation>
@@ -1727,16 +1727,16 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> standaardtabblad}other{<ph name="TABS_COUNT_MANY" /> standaardtabbladen}}</translation>
 <translation id="7603168929588204083">Ongeldige datum</translation>
 <translation id="7605594153474022051">Synchronisatie werkt niet</translation>
-<translation id="7608245556672190037">Aanmelding voor Chrome-vondsten is op volledige hoogte geopend</translation>
+<translation id="5656674205842708768">Aanmelding voor Saulium-vondsten is op volledige hoogte geopend</translation>
 <translation id="7612619742409846846">Ingelogd bij Google als</translation>
 <translation id="7612989789287281429">Inloggen…</translation>
-<translation id="7617512710641355143">Chrome wordt beheerd</translation>
+<translation id="1375179013997577377">Saulium wordt beheerd</translation>
 <translation id="7619072057915878432">Downloaden van <ph name="FILE_NAME" /> is mislukt door netwerkfouten.</translation>
-<translation id="7626032353295482388">Welkom bij Chrome</translation>
+<translation id="4091243535051950917">Welkom bij Saulium</translation>
 <translation id="7628417132421583481">Naar Wachtwoordmanager</translation>
 <translation id="7630202231528827509">Provider-URL</translation>
 <translation id="7638584964844754484">Onjuiste wachtwoordzin</translation>
-<translation id="764047009170754705">Aanmelding voor Chrome-vondsten gesloten</translation>
+<translation id="2765528647897195715">Aanmelding voor Saulium-vondsten gesloten</translation>
 <translation id="7645712301713737707">Pas je tabbladindeling aan zodat deze bovenaan of aan de zijkant van je browser wordt getoond.</translation>
 <translation id="7646499124171960488">Waarschuwt je voor niet-beveiligde openbare sites</translation>
 <translation id="7655240423373329753">afgelopen 7 dagen</translation>
@@ -1746,11 +1746,11 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7663320421139257046"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> deelt je <ph name="FIELDS_STRING" /> met deze site om door te gaan. Bekijk het <ph name="BEGIN_LINK1" />privacybeleid<ph name="END_LINK1" /> van deze site.</translation>
 <translation id="766587987807204883">Hier zie je artikelen die je zelfs kunt lezen wanneer je offline bent</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> gesloten</translation>
-<translation id="767157537088426800">Log in op deze site en bij Chrome om onder andere je wachtwoorden op al je apparaten te gebruiken</translation>
+<translation id="5334435971075568785">Log in op deze site en bij Saulium om onder andere je wachtwoorden op al je apparaten te gebruiken</translation>
 <translation id="7682724950699840886">Probeer de volgende tips: zorg dat er voldoende ruimte op je apparaat beschikbaar is, probeer opnieuw te exporteren.</translation>
-<translation id="7690596512217303514">Chrome kan niet worden geopend op je apparaat. Download de nieuwste Chrome-update via de appstore om het probleem op te lossen.</translation>
+<translation id="8343557775455825340">Saulium kan niet worden geopend op je apparaat. Download de nieuwste Saulium-update via de appstore om het probleem op te lossen.</translation>
 <translation id="7692761875510935111">Snel openen in browser. Houd je vinger op het scherm om deze snelkoppeling te bewerken.</translation>
-<translation id="7695270712963178084">Chrome Finds</translation>
+<translation id="3341370423124941271">Saulium Finds</translation>
 <translation id="7695610746377249436">Sites, waaronder Google, kunnen naar eigen goeddunken op dit verzoek reageren.</translation>
 <translation id="7697383401610880082">Handgreep voor slepen</translation>
 <translation id="7698359219371678927">E-mail in <ph name="APP_NAME" /> maken</translation>
@@ -1758,7 +1758,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. <ph name="SUBSCRIPTION_NAME" />-lidmaatschap.</translation>
 <translation id="7707922173985738739">Mobiele data gebruiken</translation>
 <translation id="7708994397325774423">Al je wachtwoorden ophalen</translation>
-<translation id="7714077993070342304">Chrome-menu openen</translation>
+<translation id="6086740592478208930">Saulium-menu openen</translation>
 <translation id="7733878270780732638">Onvoldoende ruimte op het apparaat.</translation>
 <translation id="7740287852186792672">Zoekresultaten</translation>
 <translation id="7740996059027112821">Standaard</translation>
@@ -1779,7 +1779,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7792388396321542707">Delen stoppen</translation>
 <translation id="780287761701992588">Gebruik je bookmarks, wachtwoorden en meer op al je apparaten</translation>
 <translation id="780301667611848630">Nee, bedankt</translation>
-<translation id="7804364787702057554">Account in Chrome</translation>
+<translation id="4790701310153235986">Account in Saulium</translation>
 <translation id="7810647596859435254">Openen met…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Alle bestanden, 1 bestand in lijst}other{Alle bestanden, # bestanden in lijst}}</translation>
 <translation id="7815484226266492798">Lang screenshot</translation>
@@ -1802,7 +1802,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7866213166286285359">Vertaal hier pagina's</translation>
 <translation id="7875915731392087153">E-mail maken</translation>
 <translation id="7876243839304621966">Alles verwijderen</translation>
-<translation id="7886917304091689118">Actief in Chrome</translation>
+<translation id="7287210608530560095">Actief in Saulium</translation>
 <translation id="7887174313503389866">Volg een rondleiding langs belangrijke privacy- en beveiligingsopties. Ga voor meer opties naar de afzonderlijke instellingen.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 is geblokkeerd door je organisatie}other{# zijn geblokkeerd door je organisatie}}</translation>
 <translation id="7914399737746719723">App geïnstalleerd</translation>
@@ -1810,7 +1810,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7919123827536834358">Deze talen automatisch vertalen</translation>
 <translation id="7926975587469166629">Bijnaam kaart</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome verwijdert automatisch rechten voor sites die misbruik maken van meldingen of die je niet recent hebt bezocht</translation>
+<translation id="6012236759941862461">Saulium verwijdert automatisch rechten voor sites die misbruik maken van meldingen of die je niet recent hebt bezocht</translation>
 <translation id="7934668619883965330">Kan bestand niet downloaden. Bestandsindeling wordt niet ondersteund.</translation>
 <translation id="7951102827450076904">Gedownloade pdf's altijd openen</translation>
 <translation id="7952148074468405586">Meer informatie over <ph name="BEGIN_LINK" />informatie die je organisatie kan bekijken of beheren<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="7968982339740310781">Details bekijken</translation>
 <translation id="7969391000881506217">Vervaldatum*</translation>
 <translation id="7977451675950311423">Waarschuwt je als je een wachtwoord gebruikt dat is gevonden bij een gegevenslek.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome heeft deze rechten verwijderd omdat je deze site niet recent hebt bezocht</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium heeft deze rechten verwijderd omdat je deze site niet recent hebt bezocht</translation>
 <translation id="799576009106109668">Je browst sneller, omdat content proactief wordt geladen op basis van je huidige webpagina</translation>
 <translation id="7997875520309653083">Swipe vanaf de rechterrand om terug te gaan</translation>
 <translation id="7998918019931843664">Gesloten tabblad opnieuw openen</translation>
@@ -1840,34 +1840,34 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8030852056903932865">Goedkeuren</translation>
 <translation id="8032569120109842252">Je volgt</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, geselecteerd incognitotabblad met geluid uit</translation>
-<translation id="8036587585440959897">Met sommige extensies kun je zoekmachines aan Chrome toevoegen.</translation>
+<translation id="6089517456754973132">Met sommige extensies kun je zoekmachines aan Saulium toevoegen.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> dagen resterend</translation>
 <translation id="8037801708772278989">Zojuist gecheckt</translation>
 <translation id="8038975372993801438">Filteren op periode</translation>
 <translation id="804335162455518893">SD-kaart niet gevonden</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> incognitotabblad}other{<ph name="TAB_COUNT_NORMAL" /> incognitotabbladen}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB beschikbaar</translation>
-<translation id="8058746566562539958">Openen op nieuw Chrome-tabblad</translation>
+<translation id="76119167099742362">Openen op nieuw Saulium-tabblad</translation>
 <translation id="8062594758852531064">Uitgebreid vooraf laden:</translation>
 <translation id="8063895661287329888">Kan bookmark niet toevoegen.</translation>
 <translation id="8064081231614696741">Kies een andere map</translation>
 <translation id="8066816452984416180">Bookmark deze pagina snel. Houd je vinger op het scherm om deze snelkoppeling te bewerken.</translation>
 <translation id="8068041627541121907">Gemini wil je microfoon gebruiken</translation>
-<translation id="8072436850275034464">Je kunt tabbladen die je onlangs hebt gesloten opnieuw openen vanaf elk apparaat waarop je Chrome gebruikt</translation>
+<translation id="7318245651787001991">Je kunt tabbladen die je onlangs hebt gesloten opnieuw openen vanaf elk apparaat waarop je Saulium gebruikt</translation>
 <translation id="8073388330009372546">Openen op nieuw tabblad</translation>
 <translation id="8076492880354921740">Tabbladen</translation>
 <translation id="8078096376109663956">Alleen tekst delen</translation>
 <translation id="8078348702936632821">Deze snelkoppeling vastzetten</translation>
 <translation id="8079031581361219619">Site opnieuw laden?</translation>
 <translation id="8084285576995584326">De gegevens van je Google-account beheren</translation>
-<translation id="8084864785646838999">Een deel van je geschiedenis wordt hier misschien niet getoond. Open de hele Chrome-geschiedenis om alles te bekijken. Er kunnen ook andere vormen van browsegeschiedenis zijn opgeslagen voor je Google-account op <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Een deel van je geschiedenis wordt hier misschien niet getoond. Open de hele Saulium-geschiedenis om alles te bekijken. Er kunnen ook andere vormen van browsegeschiedenis zijn opgeslagen voor je Google-account op <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Als je wilt delen met mensen in de buurt, laat je ze deze QR-code scannen</translation>
 <translation id="8090732854597034573">Vraag zo nodig je ouder om hulp</translation>
 <translation id="8101414242770404289">Geen tabbladen in <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Promotie van de functie voor meldingen met tips en stappen voor gebruik in het onderste blad</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Help de functies en prestaties van Chrome te verbeteren</translation>
-<translation id="8110087112193408731">Chrome-activiteit in Digitaal welzijn bekijken?</translation>
+<translation id="9126896142850903942">Help de functies en prestaties van Saulium te verbeteren</translation>
+<translation id="6873087727341951852">Saulium-activiteit in Digitaal welzijn bekijken?</translation>
 <translation id="8118117428362942925">Vraag zo nodig je ouder (<ph name="PARENT_NAME" />) om hulp</translation>
 <translation id="8120286190326371840">Geen gehackte wachtwoorden op dit apparaat</translation>
 <translation id="8122623268651408616">Sorteren op nieuwste</translation>
@@ -1913,7 +1913,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8259179246279078674">Omdat de vooraf geladen pagina's versleuteld zijn, krijgt Google geen informatie over de content van de vooraf geladen pagina. Google-servers kunnen wel zien welke sites privé vooraf worden geladen. Deze informatie wordt alleen gebruikt om de pagina's vooraf te laden en is niet gekoppeld aan andere informatie in je Google-account.</translation>
 <translation id="8261506727792406068">Verwijderen</translation>
 <translation id="82619448491672958">Andere tabbladen bekijken</translation>
-<translation id="8265730590513812063">Het Chrome-menu openen</translation>
+<translation id="6526063653881878724">Het Saulium-menu openen</translation>
 <translation id="8266753737658117282">Doorgaan met <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Downloadlocatie</translation>
 <translation id="8271267069224406035">Spam melden</translation>
@@ -1943,14 +1943,14 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8393700583063109961">Bericht verzenden</translation>
 <translation id="8398389123831319859">Dubbeltik en houd je vinger hierop om te wisselen naar de incognitomodus</translation>
 <translation id="8401904657382223224">Filteren op host</translation>
-<translation id="8412037385861858490">Je organisatie kan bepaalde informatie bekijken of beheren als je bent ingelogd bij Chrome om je werk in Chrome te beveiligen. <ph name="BEGIN_LINK" />Meer informatie<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Je organisatie kan bepaalde informatie bekijken of beheren als je bent ingelogd bij Saulium om je werk in Saulium te beveiligen. <ph name="BEGIN_LINK" />Meer informatie<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Hele geschiedenis bekijken</translation>
-<translation id="8413795581997394485">Beschermt tegen sites, downloads en extensies die als gevaarlijk zijn bestempeld. Als je een site bezoekt, stuurt Chrome een geobfusceerd gedeelte van de URL naar Google via een privacyserver die je IP-adres verbergt. Doet een site iets verdachts, dan worden ook volledige URL's en delen van de paginacontent verstuurd.</translation>
+<translation id="218714521281882484">Beschermt tegen sites, downloads en extensies die als gevaarlijk zijn bestempeld. Als je een site bezoekt, stuurt Saulium een geobfusceerd gedeelte van de URL naar Google via een privacyserver die je IP-adres verbergt. Doet een site iets verdachts, dan worden ook volledige URL's en delen van de paginacontent verstuurd.</translation>
 <translation id="8414396119627470038">Log in bij <ph name="SITE_ETLD_PLUS_ONE" /> met <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Hiermee verwijder je de geschiedenis, waaronder die in het zoekvak</translation>
 <translation id="8419244640277402268">Opnemen</translation>
 <translation id="8422250855136581222">Geen tabbladen op dit apparaat</translation>
-<translation id="842386925677997438">Veiligheidstools van Chrome</translation>
+<translation id="1913852383802375130">Veiligheidstools van Saulium</translation>
 <translation id="8427875596167638501">Voorbeeldtabblad is half geopend</translation>
 <translation id="8428213095426709021">Instellingen</translation>
 <translation id="8430824733382774043">Alleen screenshot delen</translation>
@@ -1958,7 +1958,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8438566539970814960">Zoekopdrachten en browsefunctionaliteit verbeteren</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - Taal klaar, start <ph name="APP_NAME" /> opnieuw op.</translation>
 <translation id="8442258441309440798">Geen artikelen beschikbaar</translation>
-<translation id="8443209985646068659">Chrome kan niet updaten</translation>
+<translation id="7053364503669129654">Saulium kan niet updaten</translation>
 <translation id="8443600937324357591">Tabblad verplaatsen naar ander venster</translation>
 <translation id="8445448999790540984">Wachtwoorden kunnen niet worden geëxporteerd</translation>
 <translation id="8446884382197647889">Meer informatie</translation>
@@ -1968,7 +1968,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8455675988389029454">Je bookmarks, wachtwoorden en meer op al je apparaten gebruiken</translation>
 <translation id="8458341576712814616">Snelkoppeling</translation>
 <translation id="8458413889418591446">Synchroniseer je geschiedenis en tabbladen om snel terug te gaan naar sites die je hebt bezocht</translation>
-<translation id="84594714173170813">Blijf de Chrome-gegevens in je Google-account gebruiken</translation>
+<translation id="2678728550805422527">Blijf de Saulium-gegevens in je Google-account gebruiken</translation>
 <translation id="8460008946585880786">Sleep een tabblad over een ander tabblad</translation>
 <translation id="8460448946170646641">Neem belangrijke privacy- en beveiligingsopties door</translation>
 <translation id="8460932807646981183">Zoekmachines en Site Search beheren</translation>
@@ -1977,7 +1977,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8473863474539038330">Adressen en meer</translation>
 <translation id="847433688444405067">Browse op verschillende apparaten</translation>
 <translation id="8477178913400731244">Gegevens verwijderen</translation>
-<translation id="8481771036036087705">Aanmelding voor Chrome-vondsten is op halve hoogte geopend</translation>
+<translation id="5573573786579451158">Aanmelding voor Saulium-vondsten is op halve hoogte geopend</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Geen inactieve vensters</translation>
 <translation id="8493948351860045254">Ruimte vrijmaken</translation>
@@ -1993,7 +1993,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, meervoudig geselecteerd vastgezet tabblad voor scherm-in-scherm</translation>
 <translation id="8540136935098276800">Geef een correct opgemaakte URL op</translation>
 <translation id="854522910157234410">Deze pagina openen</translation>
-<translation id="8551513938758868521">Incognitotabbladen vergrendelen als je Chrome sluit</translation>
+<translation id="3758186583818760252">Incognitotabbladen vergrendelen als je Saulium sluit</translation>
 <translation id="8559990750235505898">Aanbieden pagina's in andere talen te vertalen</translation>
 <translation id="8560602726703398413">Bekijk je leeslijst in Bookmarks</translation>
 <translation id="85618473456579127">Tik rechtsboven op Profiel</translation>
@@ -2002,25 +2002,25 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8570677896027847510">Bestand kan niet beveiligd worden gedownload</translation>
 <translation id="8571213806525832805">Afgelopen 4 weken</translation>
 <translation id="8580435650274205305">Vervaldatum, vereist</translation>
-<translation id="8584698523080138290">Neem Chrome met je mee</translation>
+<translation id="7024742705546808308">Neem Saulium met je mee</translation>
 <translation id="8585103689515290060">Services voor automatisch invullen</translation>
-<translation id="8586116786993312006">Tik om browsegegevens in Chrome te verwijderen</translation>
+<translation id="7107352404802007401">Tik om browsegegevens in Saulium te verwijderen</translation>
 <translation id="859046281437143747">Volg de prijs via de knop Meer opties</translation>
 <translation id="859064343657890103">Tabbladgroep <ph name="TAB_GROUP_TITLE" /> verwijderd</translation>
 <translation id="860043288473659153">Naam kaarthouder</translation>
-<translation id="8602358303461588329">Inloggen bij Chrome, gesloten.</translation>
+<translation id="1436319371903381519">Inloggen bij Saulium, gesloten.</translation>
 <translation id="860282621117673749">Meldingen over prijsdalingen</translation>
 <translation id="8611922158252451755">Iedereen met de link kan alle tabbladen bewerken. Wees dus voorzichtig met delen. De link verloopt over 48 uur.</translation>
 <translation id="8616006591992756292">Er kunnen andere vormen van browsegeschiedenis zijn opgeslagen voor je Google-account op <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">AI-modus van Google Zoeken en gekoppelde apps</translation>
 <translation id="8626572875733549102">Vertalen naar het <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Open het Chrome-menu &gt; Instellingen</translation>
+<translation id="2724427073610762371">Open het Saulium-menu &gt; Instellingen</translation>
 <translation id="8634050254805484913">Verborgen op smalle schermen</translation>
 <translation id="8635399646025169806">Tabbladgroep behouden?</translation>
 <translation id="8636825310635137004">Zet synchronisatie aan om de tabbladen op je andere apparaten te bekijken</translation>
 <translation id="8639963783467694461">Instellingen voor Automatisch invullen</translation>
-<translation id="8642256427178803328">Zet Incognitotabbladen vergrendelen als je Chrome sluit aan</translation>
-<translation id="8644482734962137770">Gemini heeft toestemming nodig om Chrome te gebruiken</translation>
+<translation id="7916787086044785464">Zet Incognitotabbladen vergrendelen als je Saulium sluit aan</translation>
+<translation id="9016994599341136803">Gemini heeft toestemming nodig om Saulium te gebruiken</translation>
 <translation id="8653883575875371543">Gemini tonen in de werkbalk</translation>
 <translation id="8662474268934425487">Inloggen op <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">Bestandsnaam bestaat al</translation>
@@ -2037,7 +2037,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> wordt gesloten</translation>
 <translation id="8723453889042591629">Vertaal deze pagina snel. Houd je vinger op het scherm om deze snelkoppeling te bewerken.</translation>
 <translation id="8725066075913043281">Opnieuw proberen</translation>
-<translation id="8727043961453758442">Haal het maximale uit Chrome</translation>
+<translation id="1023254228725788259">Haal het maximale uit Saulium</translation>
 <translation id="8728810647305130936">Nieuwe tabbladen openen</translation>
 <translation id="8731268612289859741">Beveiligingscode</translation>
 <translation id="8738163682604285902">Leesmodus bekijken?</translation>
@@ -2046,8 +2046,8 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="874918643257405732">Bookmark toevoegen voor dit tabblad</translation>
 <translation id="8754448020583829686">Kopiëren zonder link</translation>
 <translation id="8756969031206844760">Wachtwoord updaten?</translation>
-<translation id="8765470054473112089">Als je in de adresbalk of het zoekvak typt, stuurt Chrome wat je typt naar je standaard zoekmachine om betere suggesties te krijgen. Dit staat uit in de incognitomodus.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome heeft een zwak wachtwoord gevonden dat je kunt verbeteren}other{Chrome heeft # zwakke wachtwoorden gevonden die je kunt verbeteren}}</translation>
+<translation id="3466212910935332964">Als je in de adresbalk of het zoekvak typt, stuurt Saulium wat je typt naar je standaard zoekmachine om betere suggesties te krijgen. Dit staat uit in de incognitomodus.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium heeft een zwak wachtwoord gevonden dat je kunt verbeteren}other{Saulium heeft # zwakke wachtwoorden gevonden die je kunt verbeteren}}</translation>
 <translation id="8766529642647037772">Wil je een gemarkeerde link zoals deze maken?</translation>
 <translation id="8769783688897433958">Sitegegevens en -rechten bekijken</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> heeft je toestemming nodig om <ph name="COUNT" /> extensies uit te voeren</translation>
@@ -2057,7 +2057,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8803526663383843427">Als dit aanstaat</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Item opgeslagen in je Google-account, <ph name="ACCOUNT_EMAIL" />.}other{Items opgeslagen in je Google-account, <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">Groep behouden</translation>
-<translation id="880967149107462122">Naar de Chrome-instellingen</translation>
+<translation id="8070222636726928889">Naar de Saulium-instellingen</translation>
 <translation id="8812260976093120287">Op sommige websites kun je betalen met de bovenstaande ondersteunde betaal-apps op je apparaat.</translation>
 <translation id="8816556050903368450">Inclusief link: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Content van voorbeeldtabblad is niet zichtbaar.</translation>
@@ -2072,7 +2072,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8856607253650333758">Beschrijvingen ophalen</translation>
 <translation id="8863714995118816041">Rechten opnieuw toegestaan voor <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877"><ph name="TAB_NAME" /> wordt gedeeld met <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Chrome-gegevens in je account</translation>
+<translation id="7463236835816626681">Saulium-gegevens in je account</translation>
 <translation id="886968456388055613">Filteren op wie heeft gebrowsd</translation>
 <translation id="8872506776304248286">Openen in app</translation>
 <translation id="8880275451109933094">Weergave met twee pagina's</translation>
@@ -2087,7 +2087,7 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8922289737868596582">Download pagina's via de knop 'Meer opties' om ze offline te gebruiken</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Meer informatie<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> is klaar</translation>
-<translation id="8937772741022875483">Je Chrome-activiteit verwijderen uit Digitaal welzijn?</translation>
+<translation id="8234907766150593988">Je Saulium-activiteit verwijderen uit Digitaal welzijn?</translation>
 <translation id="8942627711005830162">Openen in een ander venster</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - Deze taal kan niet worden gedownload. Probeer het later opnieuw.</translation>
 <translation id="8945348199139712719">Plakken en naar gekopieerde tekst gaan</translation>
@@ -2101,32 +2101,32 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="8970887620466824814">Er is iets misgegaan.</translation>
 <translation id="8972098258593396643">Downloaden naar standaardmap?</translation>
 <translation id="8987736167266086032">Ga verder waar je gebleven was</translation>
-<translation id="8992769679401294069">Je gegevens zijn versleuteld met je wachtwoordzin. Voer deze in om Chrome-gegevens te gebruiken en op te slaan in je Google-account.</translation>
+<translation id="6509468700956741793">Je gegevens zijn versleuteld met je wachtwoordzin. Voer deze in om Saulium-gegevens te gebruiken en op te slaan in je Google-account.</translation>
 <translation id="8993760627012879038">Een nieuw venster openen in de incognitomodus</translation>
 <translation id="8995521496079646922">De door jou gekozen apps worden standaard gebruikt. Als een app nog niet op dit apparaat staat, wordt deze binnenkort gedownload.</translation>
 <translation id="8996847606757455498">Een andere provider kiezen</translation>
 <translation id="8998837250940831980">Kan tabblad niet minimaliseren. Probeer het later opnieuw.</translation>
 <translation id="9000089900434778519">Je zoekmachine is <ph name="DSE_NAME" />. Bekijk de instructies van je zoekmachine voor het verwijderen van je zoekgeschiedenis (indien van toepassing).</translation>
-<translation id="9001604755921395912">Openen in Chrome-incognitotabblad</translation>
+<translation id="3794801028801786131">Openen in Saulium-incognitotabblad</translation>
 <translation id="9010094279589497751">Open Gemini snel wanneer je het nodig hebt</translation>
 <translation id="9012585441087414258">Beschermt tegen sites, downloads en extensies die als gevaarlijk zijn bestempeld. Als een pagina iets verdachts doet, worden URL's en delen van de paginacontent naar Google Safe Browsing gestuurd.</translation>
 <translation id="9015111999662965458">Je organisatie moet misschien informatie nagaan over het besturingssysteem, de browser, de instellingen en de geïnstalleerde software op het apparaat om te zorgen dat dit apparaat veiliger kan worden gebruikt</translation>
 <translation id="9019199799064251516">Doorgaan zonder profielvergrendeling voor de auto?</translation>
 <translation id="9022774213089566801">Veelbezocht</translation>
-<translation id="9024318700713112071">Chrome instellen als je standaardbrowser</translation>
+<translation id="7990395882231134838">Saulium instellen als je standaardbrowser</translation>
 <translation id="9027728231343310283">Actie voor <ph name="SITE" /> ongedaan maken</translation>
 <translation id="9035378196785279980">Verplaatsen naar\u2026</translation>
 <translation id="9038316201889095704">Zoeken op pagina uitgezet terwijl er niet-opgeslagen wijzigingen zijn.</translation>
 <translation id="904146253922032365">Houd je vinger op het scherm om tabbladen verticaal te tonen</translation>
 <translation id="9042893549633094279">Privacy en beveiliging</translation>
-<translation id="9047347135558855162">Start snel een zoekopdracht in Chrome</translation>
+<translation id="6743522563461811347">Start snel een zoekopdracht in Saulium</translation>
 <translation id="9050666287014529139">Wachtwoordzin</translation>
 <translation id="9057030985451135243">Meer informatie over gedeelde tabbladgroepen</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, geselecteerd vastgezet tabblad voor scherm-in-scherm</translation>
 <translation id="9063400323119781058">Afgemeld</translation>
 <translation id="9063523880881406963">'Desktopsite opvragen' uitzetten</translation>
 <translation id="9065203028668620118">Bewerken</translation>
-<translation id="9065383040763568503">Opgeslagen gegevens waarvan Chrome denkt dat deze niet belangrijk zijn (bijvoorbeeld sites zonder opgeslagen instellingen of sites die je niet vaak bezoekt)</translation>
+<translation id="2015965869110495422">Opgeslagen gegevens waarvan Saulium denkt dat deze niet belangrijk zijn (bijvoorbeeld sites zonder opgeslagen instellingen of sites die je niet vaak bezoekt)</translation>
 <translation id="9067341854474068781">Blad Geen toegangssleutels geopend op volledige hoogte</translation>
 <translation id="906781307897697745">in <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, meervoudig geselecteerd vastgezet incognitotabblad met audio</translation>
@@ -2137,8 +2137,8 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Sites die je bezoekt, worden niet opgeslagen in de incognitomodus</translation>
 <translation id="9086455579313502267">Geen toegang tot het netwerk</translation>
-<translation id="9093915805850895575">Openen in Chrome-venster</translation>
-<translation id="909756639352028172">Voor de meest gepersonaliseerde functionaliteit neem je Chrome op in Web- en app-activiteit en gekoppelde Google-services</translation>
+<translation id="1007388501703988306">Openen in Saulium-venster</translation>
+<translation id="1438554983318736670">Voor de meest gepersonaliseerde functionaliteit neem je Saulium op in Web- en app-activiteit en gekoppelde Google-services</translation>
 <translation id="9099674669267916096">Aantal pagina's</translation>
 <translation id="9100610230175265781">Wachtwoordzin vereist</translation>
 <translation id="9101137867221042551">Beheer</translation>
@@ -2159,14 +2159,14 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="916607977885256133">Scherm-in-scherm</translation>
 <translation id="9168847423516963845">Adresbalk naar beneden verplaatsen</translation>
 <translation id="9169507124922466868">Navigatiegeschiedenis is half geopend</translation>
-<translation id="9174218240999351230">Laat Gemini automatisch browsen in Chrome op dit apparaat om aan je taken te werken</translation>
-<translation id="9183563643084679152">Je hebt een QR-code gescand om in te loggen bij Chrome. Je krijgt onder andere de wachtwoorden en bookmarks van dit account.</translation>
+<translation id="1467006892270961946">Laat Gemini automatisch browsen in Saulium op dit apparaat om aan je taken te werken</translation>
+<translation id="7218813329435351985">Je hebt een QR-code gescand om in te loggen bij Saulium. Je krijgt onder andere de wachtwoorden en bookmarks van dit account.</translation>
 <translation id="9189607089796819144">Wil je <ph name="FILE_NAME" /> (<ph name="FILE_SIZE" />) toch downloaden?</translation>
 <translation id="9190276265094487094">Je krijgt je geschiedenis op al je gesynchroniseerde apparaten, zodat je kunt doorgaan met waar je mee bezig was</translation>
 <translation id="9190355771000652811">Je kunt in de adresbalk deze sneltoetsen met snelkoppelingen voor zoekmachines en het doorzoeken van sites gebruiken.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, vastgezet geselecteerd incognitotabblad</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{1 minuut geleden gecheckt}other{# minuten geleden gecheckt}}</translation>
-<translation id="9199610579638564405">Log in op deze site en bij Chrome om onder andere je opgeslagen informatie van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
+<translation id="7859574231672700232">Log in op deze site en bij Saulium om onder andere je opgeslagen informatie van <ph name="DEVICE_TYPE" /> te gebruiken</translation>
 <translation id="9202894533863490414">Downloaden van deze site?</translation>
 <translation id="9204836675896933765">1 bestand over</translation>
 <translation id="9205933215779845960">Kan die pagina niet vinden. Check je spelling of voer een zoekopdracht uit met <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="9213433120051936369">Weergave aanpassen</translation>
 <translation id="9218430445555521422">Instellen als standaard</translation>
 <translation id="9219103736887031265">Afbeeldingen</translation>
-<translation id="922152298093051471">Chrome aanpassen</translation>
-<translation id="924447568950697217">Chrome instellen als je standaardbrowser</translation>
-<translation id="926205370408745186">Je Chrome-activiteit verwijderen uit Digitaal welzijn</translation>
-<translation id="927968626442779827">Lite-versie van Google Chrome gebruiken</translation>
+<translation id="4661254527180574792">Saulium aanpassen</translation>
+<translation id="6348606825499637409">Saulium instellen als je standaardbrowser</translation>
+<translation id="53906863331482800">Je Saulium-activiteit verwijderen uit Digitaal welzijn</translation>
+<translation id="2804983616447141005">Lite-versie van Saulium gebruiken</translation>
 <translation id="930124987204876019">Geschiedenis, cookies, sitegegevens, cachegeheugen verwijderen…</translation>
 <translation id="930834144334005936">Huidige modus <ph name="MODE_NAME" /> resetten naar Zoeken</translation>
 <translation id="938850635132480979">Fout: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Als je deze instelling wilt wijzigen, <ph name="BEGIN_LINK" />verwijder je de Ch
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, vastgezet incognitotabblad voor scherm-in-scherm</translation>
 <translation id="945522503751344254">Feedback sturen</translation>
 <translation id="948276827484905248">QR-code maken</translation>
-<translation id="95817756606698420">Chrome kan <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> gebruiken voor zoekopdrachten in China. Je kunt dit wijzigen in <ph name="BEGIN_LINK" />Instellingen<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Je organisatie vereist dat je inlogt om Chrome te gebruiken</translation>
+<translation id="8890915267409924961">Saulium kan <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> gebruiken voor zoekopdrachten in China. Je kunt dit wijzigen in <ph name="BEGIN_LINK" />Instellingen<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">Je organisatie vereist dat je inlogt om Saulium te gebruiken</translation>
 <translation id="961856697154696964">Browsegegevens verwijderen</translation>
 <translation id="963246339335003378">Taakbeheer openen</translation>
 <translation id="966337994629449077">Je bent ingelogd als <ph name="FROM_EMAIL" />.\n\nWissel naar <ph name="TO_EMAIL" /> om door te gaan vanaf je computer. Je krijgt onder andere de wachtwoorden en bookmarks van dit account.</translation>

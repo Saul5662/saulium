@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Създадено преди <ph name="NUM_WEEKS_ONE" /> седмица}other{Създадено преди <ph name="NUM_WEEKS_MANY" /> седмици}}</translation>
 <translation id="1063300264396686489">Автоматично отваряне на групи раздели от други устройства</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> от разделите ви не са използвани наскоро. Искате ли да ги затворите?</translation>
-<translation id="1089791933924803646">Получаване на предложения от Chrome в други приложения</translation>
+<translation id="3809566496325030709">Получаване на предложения от Saulium в други приложения</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Създадено преди <ph name="NUM_YEARS_ONE" /> година}other{Създадено преди <ph name="NUM_YEARS_MANY" /> години}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Неактивните раздели и групи ще бъдат затворени след 1 месец}other{Неактивните раздели и групи ще бъдат затворени след <ph name="MONTH_COUNT_MANY" /> месеца}}</translation>
 <translation id="1173894706177603556">Преименуване</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Скриване на решетката на цял екран</translation>
 <translation id="5076161749301278626">Искате ли да видите отзивите за магазина?</translation>
 <translation id="5161254044473106830">Изисква се заглавие</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome автоматично затваря неактивните раздели и групи раздели след <ph name="AUTO_DELETE_DELAY_ONE" /> месец. Можете да промените това от настройките.}other{Chrome автоматично затваря неактивните раздели и групи раздели след <ph name="AUTO_DELETE_DELAY_MANY" /> месеца. Можете да промените това от настройките.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium автоматично затваря неактивните раздели и групи раздели след <ph name="AUTO_DELETE_DELAY_ONE" /> месец. Можете да промените това от настройките.}other{Saulium автоматично затваря неактивните раздели и групи раздели след <ph name="AUTO_DELETE_DELAY_MANY" /> месеца. Можете да промените това от настройките.}}</translation>
 <translation id="5254233580564156835">Използвана памет: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Последният ви раздел</translation>
 <translation id="5380159289133845234">Архивиране на дублиращите се раздели</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Затваряне на групата раздели с(ъс) <ph name="COLOR_NAME" /> цвят, в която има <ph name="TABS_COUNT_ONE" /> раздел.}other{Затваряне на групата раздели с(ъс) <ph name="COLOR_NAME" /> цвят, в която има <ph name="TABS_COUNT_MANY" /> раздела.}}</translation>
 <translation id="5556417849629758491">Преглед на информацията за магазина – опцията е близо до горната част на екрана</translation>
 <translation id="5627941783489838464">Няма актуализации на разделите</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> връзка от Chrome}other{<ph name="TABS_COUNT_MANY" /> връзки от Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> връзка от Saulium}other{<ph name="TABS_COUNT_MANY" /> връзки от Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Преместване на раздела наляво}other{Преместване на разделите наляво}}</translation>
 <translation id="5746204836956568669">Искате ли да групирате <ph name="NUMBER_OF_TABS" /> раздела, за да работите по-бързо?</translation>
 <translation id="5773295109010386583">Автоматично затваряне на неактивните елементи</translation>

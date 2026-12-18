@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="ar">
 <translation id="10146536653536065">تثبيت "<ph name="EXTENSION_NAME" />"</translation>
-<translation id="1070377999570795893">‏أضاف برنامج آخر بجهاز الكمبيوتر إضافة قد تؤدي إلى تغيير طريقة عمل Chrome.
+<translation id="4392167039500301185">‏أضاف برنامج آخر بجهاز الكمبيوتر إضافة قد تؤدي إلى تغيير طريقة عمل Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">تفعيل المظهر</translation>
 <translation id="1135328998467923690">الحزمة غير صالحة: "<ph name="ERROR_CODE" />".</translation>
 <translation id="1140871961407805696">الكاميرا الخلفية المواجهة للبيئة</translation>
-<translation id="1171831736360285680">‏ثبَّت الشريك <ph name="PARTNER_NAME" /> إضافة جديدة قد تؤدي إلى تغيير طريقة عمل Chromium.
+<translation id="3559558572812508381">‏ثبَّت الشريك <ph name="PARTNER_NAME" /> إضافة جديدة قد تؤدي إلى تغيير طريقة عمل Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">تعذّر تصدير المفتاح الخاص.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">إرسال</translation>
 <translation id="1485015260175968628">يمكنه الآن:</translation>
 <translation id="1556537182262721003">تعذر نقل دليل الإضافة إلى الملف الشخصي.</translation>
-<translation id="1585717515139318619">‏أضاف برنامج آخر بجهاز الكمبيوتر مظهرًا قد يؤدي إلى تغيير طريقة عمل Chrome.
+<translation id="2535075873413961710">‏أضاف برنامج آخر بجهاز الكمبيوتر مظهرًا قد يؤدي إلى تغيير طريقة عمل Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">‏تعذَّر تحميل ملف css (صفحات الأنماط المتتالية) '<ph name="RELATIVE_PATH" />' للنص البرمجي.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">‏تعذّر استبدال ملف crx. تحقق ما إذا كان قيد الاستخدام.</translation>
 <translation id="3163201441334626963">المنتج غير معروف <ph name="PRODUCT_ID" /> من المورّد‬ <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">حظرت مؤسستك الوصول إلى هذه الإضافة.</translation>
-<translation id="3183357154200327217">‏أضاف برنامج آخر على جهاز الكمبيوتر مظهرًا قد يؤدي إلى تغيير طريقة عمل Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">‏يجب تثبيت التطبيق الذي يحمل سمة البيان "kiosk_only" في وضع الكشك على نظام التشغيل Chrome.</translation>
 <translation id="3364986687961713424">من مُشرفك: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (الرقم التسلسلي <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">رفض</translation>
 <translation id="3984413272403535372">حدث خطأ أثناء التوقيع على الإضافة.</translation>
 <translation id="4014432863917027322">هل ترغب في إصلاح "<ph name="EXTENSION_NAME" />"؟</translation>
-<translation id="4061696872429826774">‏ثبَّتَ برنامج آخر موجود على الكمبيوتر إضافة جديدة قد تؤدي إلى تغيير طريقة عمل Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">حظرت مؤسستك الوصول إلى فئة الإضافات هذه.</translation>
 <translation id="4233778200880751280">تعذر تحميل حول الصفحة "<ph name="ABOUT_PAGE" />".</translation>
 <translation id="424963718355121712">يجب عرض التطبيقات من المضيف الذي تؤثر فيه.</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">تتطلب الإضافة "<ph name="IMPORT_NAME" />" بإصدار لا يقل عن "<ph name="IMPORT_VERSION" />" لكن يتم تثبيت "<ph name="INSTALLED_VERSION" />" فقط.</translation>
 <translation id="4660476621274971848">الإصدار المتوقع "<ph name="EXPECTED_VERSION" />"، ولكن الإصدار كان "<ph name="NEW_ID" />".</translation>
 <translation id="471800408830181311">تعذّر إخراج المفتاح الخاص.</translation>
-<translation id="4811956658694082538">‏تعذر تثبيت الحزمة بسبب تعطل معالجة الأداة المساعدة. جرّب إعادة تشغيل Chrome وحاول مرة أخرى.</translation>
+<translation id="1713780338723593808">‏تعذر تثبيت الحزمة بسبب تعطل معالجة الأداة المساعدة. جرّب إعادة تشغيل Saulium وحاول مرة أخرى.</translation>
 <translation id="4988792151665380515">تعذّر تصدير المفتاح العام.</translation>
 <translation id="501057610015570208">‏يجب أن يتم تثبيت التطبيق الذي يحمل سمة البيان "kiosk_only" في وضع الكشك على نظام التشغيل ChromeOS Flex.</translation>
 <translation id="5026754133087629784">عرض الويب: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">تم إيقاف أحدث إصدار من "<ph name="EXTENSION_NAME" />" لأنه يتطلب المزيد من الأذونات.</translation>
 <translation id="5242724311594467048">تفعيل "<ph name="EXTENSION_NAME" />"؟</translation>
 <translation id="5356315618422219272">عرض التطبيق: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">‏إزالة من Chromium</translation>
+<translation id="8935870030579407579">‏إزالة من Saulium</translation>
 <translation id="5456409301717116725">تتضمن هذه الإضافة ملف المفتاح '<ph name="KEY_PATH" />'. ربما لا تريد إجراء ذلك.</translation>
 <translation id="5485102783864353244">إضافة تطبيق</translation>
 <translation id="5486326529110362464">يجب أن تكون قيمة الإدخال للمفتاح الخاص موجودة.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">يتطلب مشرف هذا الجهاز تثبيت <ph name="EXTENSION_NAME" />. لا يمكن إلغاء تثبيته.</translation>
 <translation id="6027032947578871493">المنتج غير معروف <ph name="PRODUCT_ID" /> من <ph name="VENDOR_NAME" /> (الرقم التسلسلي <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> من المورّد <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">‏ثبَّتَ برنامج آخر على جهاز الكمبيوتر تطبيقًا قد يؤدي إلى تغيير طريقة عمل Chromium.
+<translation id="781860506806892875">‏ثبَّتَ برنامج آخر على جهاز الكمبيوتر تطبيقًا قد يؤدي إلى تغيير طريقة عمل Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">خطأ في تحميل الإضافة</translation>
-<translation id="6220551899604141979">‏ثبَّت الشريك <ph name="PARTNER_NAME" /> إضافة جديدة قد تؤدي إلى تغيير طريقة عمل Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">تعذّرت قراءة المفتاح الخاص.</translation>
-<translation id="6326175484149238433">‏إزالة من Chrome</translation>
+
 <translation id="6391538222494443604">يجب أن يكون دليل الإدخال موجودًا.</translation>
 <translation id="641087317769093025">تعذر فك ضغط الإضافة</translation>
 <translation id="6542618148162044354">يطلب تطبيق "<ph name="APP_NAME" />" الدخول إلى جهاز أو أكثر من أجهزتك:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">ملف البيان غير صالح</translation>
 <translation id="7217838517480956708">يطلب مشرف هذا الجهاز تثبيت <ph name="EXTENSION_NAME" />. لا يمكن إزالتها أو تعديلها.</translation>
 <translation id="7287143125007575591">تم رفض الدخول</translation>
-<translation id="760353356052806707">‏أضاف برنامج آخر بجهاز الكمبيوتر تطبيقًا قد يؤدي إلى تغيير طريقة عمل Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">‏يجب أن تكون قيمة الإدخال للمفتاح الخاص تنسيقًا صالحًا (PKCS#8-format مفتاح RSA بتنسيق PEM).</translation>
 <translation id="7658239707568436148">إلغاء</translation>
 <translation id="7766838926148951335">قبول الأذونات</translation>

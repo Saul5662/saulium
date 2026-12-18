@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Isinara ang promo na mga notification tungkol sa mga tip</translation>
 <translation id="1036348656032585052">I-off</translation>
 <translation id="1045899828449635435">I-clear ang data sa mga site?</translation>
-<translation id="1049461303780085993">Subukan ang Gemini sa Chrome para makakuha ng mga sagot, pangunahing takeaway, at higit pa</translation>
+<translation id="8119206694965469671">Subukan ang Gemini sa Saulium para makakuha ng mga sagot, pangunahing takeaway, at higit pa</translation>
 <translation id="1049743911850919806">Incognito</translation>
 <translation id="1052842760770519282">Hindi ma-access ang ilan sa iyong mga password</translation>
 <translation id="1057623954802068161">Mag-scroll pataas ng page</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Tapos na ang pagsusuri!</translation>
 <translation id="1094555143448724771">Para makita ang mga tab mula sa iba mong device, i-sync ang iyong mga tab at history</translation>
 <translation id="1100066534610197918">Buksan sa bagong tab sa grupo</translation>
-<translation id="1103142993930332957">Tumulong na pahusayin ang Chrome?</translation>
+<translation id="3428961195587153831">Tumulong na pahusayin ang Saulium?</translation>
 <translation id="1105960400813249514">Screen Capture</translation>
 <translation id="1108214977745280468">Tingnan ang insight ng page</translation>
 <translation id="1108938384783527433">Pag-sync ng history</translation>
-<translation id="1109663842695712985">Hindi pa nase-save sa Google Account mo ang ilan sa iyong data sa Chrome. Subukang maghintay nang ilang minuto bago mag-sign out. Kung magsa-sign out ka ngayon, made-delete ang hindi na-save na data.</translation>
+<translation id="6701273731449413440">Hindi pa nase-save sa Google Account mo ang ilan sa iyong data sa Saulium. Subukang maghintay nang ilang minuto bago mag-sign out. Kung magsa-sign out ka ngayon, made-delete ang hindi na-save na data.</translation>
 <translation id="1111673857033749125">Dito lalabas ang mga naka-save na bookmark sa iba mo pang mga device.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, Picture-in-Picture na Tab</translation>
 <translation id="1126696498560056882">Pamahalaan ang mga account sa device na ito</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Huwag mag-alok na isalin ang mga site na ito</translation>
 <translation id="1143193470214071120">Magsara ng window o pamahalaan ang mga window</translation>
 <translation id="1143486892058798649">I-save ang link bilang…</translation>
-<translation id="1149644372535087155">Mag-save ng mga password sa Chrome</translation>
+<translation id="936720583185190515">Mag-save ng mga password sa Saulium</translation>
 <translation id="1149725087019908252">Sina-scan ang <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504">Bubukas ang <ph name="APP_NAME" /> sa Chrome. Sa pamamagitan ng pagpapatuloy, sumasang-ayon ka sa <ph name="BEGIN_LINK1" />Mga Tuntunin ng Serbisyo ng Google<ph name="END_LINK1" />, at sa <ph name="BEGIN_LINK2" />Mga Karagdagang Tuntunin ng Serbisyo ng Google Chrome at ChromeOS<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735">Bubukas ang <ph name="APP_NAME" /> sa Saulium. Sa pamamagitan ng pagpapatuloy, sumasang-ayon ka sa <ph name="BEGIN_LINK1" />Mga Tuntunin ng Serbisyo ng Google<ph name="END_LINK1" />, at sa <ph name="BEGIN_LINK2" />Mga Karagdagang Tuntunin ng Serbisyo ng Saulium at ChromeOS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Wala kang naka-save na password sa Google Password Manager.</translation>
 <translation id="115483310321669804">Gamitin ang password na <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini sa Chrome</translation>
+<translation id="3521477654515924782">Gemini sa Saulium</translation>
 <translation id="1161065531352634524">I-sync ang mga tab at history</translation>
 <translation id="1165109137568919258">Kumuha ng larawan o magdagdag ng imahe mula sa iyong gallery ng larawan para maghanap</translation>
 <translation id="1173894706177603556">Pangalanang muli</translation>
-<translation id="1174479719160874822">Ire-request ng Chrome ang pang-mobile na site kapag makitid ang screen</translation>
-<translation id="1174759280027683968">Pumunta sa Chrome</translation>
-<translation id="1175241315203286684">Puwedeng remote na gumawa ng mga pagbabago sa profile at browser mo, magsuri ng impormasyon tungkol sa browser sa pamamagitan ng pag-uulat, at gumawa ng iba pang kinakailangang gawain ang iyong administrator. Puwede ring pamahalaan sa labas ng Chrome ang aktibidad sa device na ito.</translation>
+<translation id="917248996050131670">Ire-request ng Saulium ang pang-mobile na site kapag makitid ang screen</translation>
+<translation id="40232736700656918">Pumunta sa Saulium</translation>
+<translation id="9184218862345754074">Puwedeng remote na gumawa ng mga pagbabago sa profile at browser mo, magsuri ng impormasyon tungkol sa browser sa pamamagitan ng pag-uulat, at gumawa ng iba pang kinakailangang gawain ang iyong administrator. Puwede ring pamahalaan sa labas ng Saulium ang aktibidad sa device na ito.</translation>
 <translation id="1177863135347784049">Custom</translation>
 <translation id="1181037720776840403">Alisin</translation>
 <translation id="1183189057400844278">Para matiyak na magagamit mo sa anumang oras ang mga password sa iyong Google Account, i-verify na ikaw ito</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Igrupo ang mga tab</translation>
 <translation id="1318262688555255786">I-share ang link sa webpage <ph name="PAGE_TITLE" />. Source: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Nakabukas ang history ng pag-navigate</translation>
-<translation id="1331212799747679585">Hindi ma-update ang Chrome. Higit pang opsyon</translation>
-<translation id="1332501820983677155">Mga shortcut ng feature ng Google Chrome</translation>
+<translation id="6306517178789550515">Hindi ma-update ang Saulium. Higit pang opsyon</translation>
+<translation id="3568855777792054177">Mga shortcut ng feature ng Saulium</translation>
 <translation id="1333491156693005331">Sinuri kamakailan</translation>
 <translation id="1340839264183302272">Umalis sa grupo</translation>
 <translation id="1342886103232377846">Para tingnan kung may mga nakompromisong password, pumunta sa Google Password Manager</translation>
-<translation id="1343830902827845050">Mag-sign in sa Chrome</translation>
+<translation id="529208785204159023">Mag-sign in sa Saulium</translation>
 <translation id="1344653310988386453">Isama ang link sa highlight</translation>
 <translation id="1355088659320425659">History at mga tab</translation>
 <translation id="1363028406613469049">Track</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Para mapanatili kang ligtas, inalis ang mga pahintulot sa ilang site</translation>
 <translation id="1383876407941801731">Hanapin</translation>
 <translation id="1384568202352682721">I-save bilang…</translation>
-<translation id="1390418506739274310">Puwede mong makita ang history mula sa iba pang app na nagbubukas ng mga link sa Chrome. Posibleng may iba pang uri ng history ng pag-browse ang iyong Google Account sa <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Puwede mong makita ang history mula sa iba pang app na nagbubukas ng mga link sa Saulium. Posibleng may iba pang uri ng history ng pag-browse ang iyong Google Account sa <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Binuksan nang buo ang bottom sheet ng mga insight sa presyo</translation>
 <translation id="1397811292916898096">Maghanap gamit ang <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Puwede mong <ph name="BEGIN_LINK1" />pamahalaan kung anong data ng Chrome ang nase-save<ph name="END_LINK1" /> sa iyong Google Account.
+<translation id="3900865506475238880">Puwede mong <ph name="BEGIN_LINK1" />pamahalaan kung anong data ng Saulium ang nase-save<ph name="END_LINK1" /> sa iyong Google Account.
 
-Para sa higit pang setting na gumagamit ng data para pahusayin ang iyong experience sa Chrome, pumunta sa <ph name="BEGIN_LINK2" />Mga Serbisyo ng Google<ph name="END_LINK2" />.</translation>
+Para sa higit pang setting na gumagamit ng data para pahusayin ang iyong experience sa Saulium, pumunta sa <ph name="BEGIN_LINK2" />Mga Serbisyo ng Google<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Madilim na tema</translation>
 <translation id="1407135791313364759">Buksan lahat</translation>
 <translation id="1409879593029778104">Pinigilan ang pag-download sa <ph name="FILE_NAME" /> dahil may ganitong file na sa kasalukuyan.</translation>
@@ -128,11 +128,11 @@ Para sa higit pang setting na gumagamit ng data para pahusayin ang iyong experie
 <translation id="1455845192930279203">Gusto mo bang i-download pa rin ang "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) mula sa <ph name="DOWNLOAD_DOMAIN" />?</translation>
 <translation id="1460751212339734034">Makatipid ng oras, mag-type ng mas kaunti</translation>
 <translation id="146522654774760805">Mga password at autofill</translation>
-<translation id="1466383950273130737">Piliin ang wika ng Chrome</translation>
+<translation id="3834921421977260690">Piliin ang wika ng Saulium</translation>
 <translation id="1473344277210704336">Ang Gemini at ang iyong mga essential sa bagong toolbar sa ibaba</translation>
 <translation id="1477626028522505441">Hindi na-download ang <ph name="FILE_NAME" /> dahil sa mga isyu sa server.</translation>
 <translation id="147982357559798527">Binago</translation>
-<translation id="1480287803138246127">Posibleng hindi lumabas dito ang ilan sa iyong history. Buksan ang buong history sa Chrome para makita ang lahat ng iyong history sa Chrome.</translation>
+<translation id="5620855190243665221">Posibleng hindi lumabas dito ang ilan sa iyong history. Buksan ang buong history sa Saulium para makita ang lahat ng iyong history sa Saulium.</translation>
 <translation id="1483493594462132177">Ipadala</translation>
 <translation id="1485343711570311792">Buksan sa <ph name="NATIVE_APP_NAME" /> • Mula sa <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Bumalik sa tab</translation>
@@ -144,17 +144,17 @@ Para sa higit pang setting na gumagamit ng data para pahusayin ang iyong experie
 <translation id="1515901671075971249">Mga shortcut sa pag-navigate sa tab</translation>
 <translation id="1516966594427080024">Magbukas ng bagong window sa Incognito mode</translation>
 <translation id="152204906462707884">Mabilis na i-delete ang iyong history ng pag-browse at mas kontrolin ang privacy mo</translation>
-<translation id="153446405401665083">May available na bagong bersyon ng Chrome</translation>
+<translation id="3264930940333532086">May available na bagong bersyon ng Saulium</translation>
 <translation id="1537160738459068682">Buksan ang Mga Element ng Mga Tool ng Developer</translation>
 <translation id="1540012742443808215">Kasalukuyang nasa itaas ang address bar</translation>
 <translation id="1543035591122163372">Mag-sign in para makuha ang iyong mga password at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
-<translation id="1544084554881119930">Hindi mae-encrypt ang mga paraan ng pagbabayad at address. Hindi masi-sync ang history ng pag-browse mula sa Chrome.
-Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. Hindi ipinapadala sa o hindi sino-store ng Google ang passphrase. Kung makalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-clear ang data sa Chrome sa iyong account<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Hindi mae-encrypt ang mga paraan ng pagbabayad at address. Hindi masi-sync ang history ng pag-browse mula sa Saulium.
+Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. Hindi ipinapadala sa o hindi sino-store ng Google ang passphrase. Kung makalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-clear ang data sa Saulium sa iyong account<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Para pamahalaan ang iyong Google account, i-tap ang button na "Pamahalaan ang account"</translation>
 <translation id="1549000191223877751">Lumipat sa ibang window</translation>
-<translation id="1553358976309200471">I-update ang Chrome</translation>
+<translation id="8367308539558782651">I-update ang Saulium</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> para sa "<ph name="SEARCH_TERMS" />"</translation>
-<translation id="1554532453982918912">Tumulong na pahusayin ang Chrome para sa mga taong ginagamit ito gaya ng paggamit mo</translation>
+<translation id="6136814146464881238">Tumulong na pahusayin ang Saulium para sa mga taong ginagamit ito gaya ng paggamit mo</translation>
 <translation id="1557806604681757705">iyong computer</translation>
 <translation id="1568636008098739136">Makinig sa page na ito. Para i-edit ang shortcut na ito, pindutin ito nang matagal.</translation>
 <translation id="1571041387761170095">Walang password na mahina o ginamit ulit</translation>
@@ -167,7 +167,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, Nagshe-share na Tab</translation>
 <translation id="1601378265092360672">Kasama sa data ng pagba-browse ang iyong history ng pag-browse, cookies at iba pang data ng site, naka-cache na larawan at file, at nakabukas na tab</translation>
 <translation id="160275202205869636">Kapag naka-on, gagamitin at ise-save ang data sa Google Account mo. Kapag naka-off, ise-save lang ang data sa device na ito.</translation>
-<translation id="160403827062749147">Welcome sa Google Chrome, ang pinakaligtas na browser sa mundo</translation>
+<translation id="4304143205065004662">Welcome sa Saulium, ang pinakaligtas na browser sa mundo</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Alisin ang 1 piniling item}one{Alisin ang # piniling item}other{Alisin ang # na piniling item}}</translation>
 <translation id="1639239467298939599">Naglo-load</translation>
 <translation id="1641113438599504367">Ligtas na Pagba-browse</translation>
@@ -184,16 +184,16 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="1702907158640575240">Pinapamahalaang browser</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, Naka-pin na Tab na Incognito</translation>
 <translation id="1718835860248848330">Huling oras</translation>
-<translation id="1726477445370128854">Makakapag-browse at makakapaghanap ka nang mas mabilis kapag nag-preload ang Chrome ng mga page na sa palagay nito ay posibleng bisitahin mo</translation>
+<translation id="1324979408765226679">Makakapag-browse at makakapaghanap ka nang mas mabilis kapag nag-preload ang Saulium ng mga page na sa palagay nito ay posibleng bisitahin mo</translation>
 <translation id="1728803206919861584">I-save ang passkey sa labas ng Incognito?</translation>
 <translation id="1732514748744806741">Ipapaalam namin sa iyo kung nakompromiso ang mga password mo</translation>
-<translation id="1737694586321018892">Ang strongest security ng Chrome</translation>
+<translation id="6110345643148240019">Ang strongest security ng Saulium</translation>
 <translation id="1749561566933687563">I-sync ang iyong mga bookmark</translation>
 <translation id="1750238553597293878">Patuloy na gamitin ang mga password sa iyong Google Account</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">I-restore ang window na <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Mga Page, may 1 page sa listahan}one{Mga Page, may # page sa listahan}other{Mga Page, may # na page sa listahan}}</translation>
-<translation id="1771929606532798550">Magpapadala ng impormasyon sa Google tungkol sa paggamit mo ng Chrome, pero hindi ito iuugnay sa iyo\n\nKung magka-crash ang Chrome, posibleng may kasamang ilang personal na impormasyon sa mga detalye tungkol sa crash\n\nKung isi-sync mo ang iyong history sa Google Account mo, posibleng may kasama rin sa mga sukatan na impormasyon tungkol sa mga URL na binibisita mo</translation>
+<translation id="2539559354489985902">Magpapadala ng impormasyon sa Google tungkol sa paggamit mo ng Saulium, pero hindi ito iuugnay sa iyo\n\nKung magka-crash ang Saulium, posibleng may kasamang ilang personal na impormasyon sa mga detalye tungkol sa crash\n\nKung isi-sync mo ang iyong history sa Google Account mo, posibleng may kasama rin sa mga sukatan na impormasyon tungkol sa mga URL na binibisita mo</translation>
 <translation id="1778457539567749232">Markahan bilang hindi pa nababasa</translation>
 <translation id="1779766957982586368">Isara ang window</translation>
 <translation id="1780023393214832643">Mga password na naka-save sa <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="1791662854739702043">Na-install</translation>
 <translation id="1792959175193046959">Baguhin ang default na lokasyon ng pag-download anumang oras</translation>
 <translation id="1796666869097395659">I-minimize ang tab para mabalikan ito sa ibang pagkakataon</translation>
-<translation id="1799920918471566157">Mga Tip sa Chrome</translation>
+<translation id="8218175829896021979">Mga Tip sa Saulium</translation>
 <translation id="1803799720926799756">Laki ng file</translation>
 <translation id="1807246157184219062">Maliwanag</translation>
 <translation id="1807709131360304325">Magbukas ng bagong window</translation>
@@ -213,12 +213,12 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="1824902652744048041">I-tap ang I-delete ang data mula sa pag-browse</translation>
 <translation id="1829244130665387512">Hanapin sa page</translation>
 <translation id="1832459821645506983">Oo, payag ako</translation>
-<translation id="1845958458910716240">Para protektahan ang iyong data, hayaan ang Chrome na alisin ang mga pahintulot sa mga site na hindi mo binisita kamakailan</translation>
+<translation id="1923826226069171030">Para protektahan ang iyong data, hayaan ang Saulium na alisin ang mga pahintulot sa mga site na hindi mo binisita kamakailan</translation>
 <translation id="1851551847729706116">Shine-share ang <ph name="TAB_NAME" /> sa tab na ito</translation>
 <translation id="1855268219431673036">Page <ph name="CURRENT_PAGE" /> sa <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Mas ligtas na mga password, mas mabilis na pag-sign in</translation>
-<translation id="1871098866036088250">Buksan sa Chrome browser</translation>
-<translation id="1877026089748256423">Luma na ang Chrome</translation>
+<translation id="7796102400629703370">Buksan sa Saulium browser</translation>
+<translation id="3823646747582353721">Luma na ang Saulium</translation>
 <translation id="1877073879466606884">Naka-sign in ka sa isang pinapamahalaang profile. Puwedeng remote na gumawa ng mga pagbabago sa mga setting ng profile mo, magsuri ng impormasyon tungkol sa browser sa pamamagitan ng pag-uulat, at gumawa ng iba pang kinakailangang gawain ang iyong administrator.</translation>
 <translation id="1879904908408734349">Nakasara ang bottom sheet sa pag-sign in</translation>
 <translation id="1883903952484604915">Aking Mga File</translation>
@@ -231,7 +231,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="1912367671208932516">Buksan ang extensions menu</translation>
 <translation id="191726024256261717">Suriin ang mga pahintulot</translation>
 <translation id="1917766536967060661">Mawawalan ka kaagad ng access sa grupo ng tab na “<ph name="GROUP_NAME" />,” at hindi na magagawa ni <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) na makipag-interact sa iyo sa mga serbisyo ng Google.</translation>
-<translation id="1919130412786645364">Pagayan ang pag-sign in sa Chrome</translation>
+<translation id="3392524557677446766">Pagayan ang pag-sign in sa Saulium</translation>
 <translation id="1922362554271624559">Mga iminumungkahing wika</translation>
 <translation id="1924255092154549435">Pinalawak ang tab</translation>
 <translation id="1925021887439448749">Maglagay ng custom na address sa web</translation>
@@ -241,10 +241,10 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="1943398124995840148">May updated na hitsura na ngayon sa XR ang iyong mga nakabukas na tab</translation>
 <translation id="1944535645109964458">Walang available na passkey</translation>
 <translation id="1957557050935255529">Nilo-load ang PDF…</translation>
-<translation id="1960290143419248813">Hindi na sinusuportahan ang mga update sa Chrome para sa bersyong ito ng Android.</translation>
+<translation id="534552750951051838">Hindi na sinusuportahan ang mga update sa Saulium para sa bersyong ito ng Android.</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, Naka-multiselect na Tab na May Naririnig na Audio</translation>
 <translation id="1963976881984600709">Standard protection</translation>
-<translation id="1969037871259811890">Hindi ka masa-sign out sa Google Account mo kapag nag-delete ka ng iyong data mula sa pag-browse. Para magawa ito, <ph name="BEGIN_LINK1" />mag-sign out sa Chrome<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Hindi ka masa-sign out sa Google Account mo kapag nag-delete ka ng iyong data mula sa pag-browse. Para magawa ito, <ph name="BEGIN_LINK1" />mag-sign out sa Saulium<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Panatilihin</translation>
 <translation id="1973912524893600642">Panatilihin ang Data</translation>
 <translation id="1974060860693918893">Advanced</translation>
@@ -259,11 +259,11 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="200114059308480249">Isama ang katabing text sa mga paghahanap sa Google?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, Naka-pin at Naka-mute na Tab na Incognito</translation>
 <translation id="2021896219286479412">Control ng full screen sa site</translation>
-<translation id="2022369817198611683">Sulitin ang Gemini mula sa toolbar ng Chrome mo. Pindutin nang matagal para i-customize.</translation>
+<translation id="1404012651854088266">Sulitin ang Gemini mula sa toolbar ng Saulium mo. Pindutin nang matagal para i-customize.</translation>
 <translation id="2024195579772565064">I-delete ang search engine</translation>
 <translation id="2029669011553795746">Binuksan nang kalahati ang pag-opt in sa mga notification sa Mga Tip</translation>
 <translation id="2038563949887743358">I-on ang Hilingin ang site sa desktop</translation>
-<translation id="204321170514947529">May data rin ang <ph name="APP_NAME" /> sa Chrome</translation>
+<translation id="5776127760307217316">May data rin ang <ph name="APP_NAME" /> sa Saulium</translation>
 <translation id="2047378580182589770">Pindutin nang matagal para umalis sa Incognito</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Gamitin ang HTTPS sa tuwing posible at makatanggap ng babala bago mag-load ng mga site na hindi sumusuporta rito. Hindi mo mababago ang setting na ito dahil naka-enable sa iyo ang Advanced na Proteksyon.</translation>
@@ -286,11 +286,11 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2138283760993967204">Icon ng pamamahala</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, Piniling Nagre-record na Tab</translation>
 <translation id="2141396931810938595">Batay sa iyong paggamit</translation>
-<translation id="2145315049852051678">Regular na nagsusuri ang Chrome para tiyaking may mga pinakaligtas na setting ang iyong browser. Ipapaalam namin sa iyo kung may anumang nangangailangan ng pagsusuri.</translation>
+<translation id="3004172059860029595">Regular na nagsusuri ang Saulium para tiyaking may mga pinakaligtas na setting ang iyong browser. Ipapaalam namin sa iyo kung may anumang nangangailangan ng pagsusuri.</translation>
 <translation id="2149968176347646218">Hindi secure ang koneksyon</translation>
 <translation id="2149973817440762519">I-edit ang Bookmark</translation>
 <translation id="2158475082070321257">Kopyahin ang link sa highlight</translation>
-<translation id="2163089732491971196">Para magamit at ma-save ang data sa Chrome sa iyong Google Account, ilagay ang passphrase mo</translation>
+<translation id="8950787998820185833">Para magamit at ma-save ang data sa Saulium sa iyong Google Account, ilagay ang passphrase mo</translation>
 <translation id="2164015935042801524">Mag-right click dito para ipakita ang mga tab nang patayo</translation>
 <translation id="2166228530126694506">Bersyon <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Naka-off ang mga paglalarawan ng larawan</translation>
@@ -304,12 +304,12 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2190355936436201913">(walang laman)</translation>
 <translation id="219283042927675668">Mga tab sa grupo</translation>
 <translation id="2194856509914051091">Mga bagay na dapat isaalang-alang</translation>
-<translation id="2195339740518523951">Kunin ang pinakamahusay na seguridad ng Chrome</translation>
+<translation id="1897235140598212200">Kunin ang pinakamahusay na seguridad ng Saulium</translation>
 <translation id="2196695604589508993">Buksan ang history</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, Naka-pin at Nagshe-share na Tab</translation>
 <translation id="22091350895006575">Magdagdag ng username</translation>
 <translation id="2211043920024403606">Impormasyon ng profile</translation>
-<translation id="221494669172414749">Kapag binuksan ang Chrome nang walang lock ng profile, maaalis ang iyong mga naka-save na password at mga paraan ng pagbabayad sa kotse. Kapag gumamit ng lock ng profile, mananatiling secure ang data na ito.</translation>
+<translation id="1434275112160210775">Kapag binuksan ang Saulium nang walang lock ng profile, maaalis ang iyong mga naka-save na password at mga paraan ng pagbabayad sa kotse. Kapag gumamit ng lock ng profile, mananatiling secure ang data na ito.</translation>
 <translation id="2220529011494928058">Mag-ulat ng isyu</translation>
 <translation id="2226826835915474236">Mga hindi aktibong shortcut</translation>
 <translation id="2227179592712503583">Alisin ang suhestyon</translation>
@@ -344,10 +344,10 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2330243730505117832">Isinara ang "Pumili ng device."</translation>
 <translation id="2332515770639153015">Naka-on ang Pinahusay na Ligtas na Pag-browse</translation>
 <translation id="233375395665273385">I-delete at mag-sign out</translation>
-<translation id="2334275697832662087">Nakakatulong ang AI-powered na seguridad ng Chrome na protektahan ka laban sa mga banta online, na nagbibigay sa iyo ng kumpiyansa habang nagba-browse ka</translation>
+<translation id="5542586461621125664">Nakakatulong ang AI-powered na seguridad ng Saulium na protektahan ka laban sa mga banta online, na nagbibigay sa iyo ng kumpiyansa habang nagba-browse ka</translation>
 <translation id="2335758110242123814">Buksan ang grupo</translation>
 <translation id="2341410551640223969">Hindi ma-install ang <ph name="WEBAPK_NAME" />.</translation>
-<translation id="2349710944427398404">Kabuuang data na ginagamit ng Chrome, kabilang ang mga account, bookmark at naka-save na setting</translation>
+<translation id="536705026755000902">Kabuuang data na ginagamit ng Saulium, kabilang ang mga account, bookmark at naka-save na setting</translation>
 <translation id="2354001756790975382">Iba pang mga bookmark</translation>
 <translation id="235789365079050412">Patakaran sa Privacy ng Google</translation>
 <translation id="2359808026110333948">Magpatuloy</translation>
@@ -370,7 +370,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2415037988255164008">I-restore ang mga window?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Mga Video, may 1 video sa listahan}one{Mga Video, may # video sa listahan}other{Mga Video, may # na video sa listahan}}</translation>
 <translation id="2433507940547922241">Hitsura</translation>
-<translation id="2449931042095204989">Kapag hiniling ng isang site o app ng Google na pribadong mag-preload ng mga link sa page nito, mag-e-encrypt at magpi-preload ng mga page ang Chrome sa pamamagitan ng mga server ng Google nang walang cookies. Iha-hide nito ang iyong pagkakakilanlan sa na-preload na site.</translation>
+<translation id="9088890809327633838">Kapag hiniling ng isang site o app ng Google na pribadong mag-preload ng mga link sa page nito, mag-e-encrypt at magpi-preload ng mga page ang Saulium sa pamamagitan ng mga server ng Google nang walang cookies. Iha-hide nito ang iyong pagkakakilanlan sa na-preload na site.</translation>
 <translation id="2450019289047528273">Mga paraan ng pagbabayad at iba pang impormasyon mula sa Google Wallet</translation>
 <translation id="2450083983707403292">Gusto mo bang simulang muli ang pag-download sa <ph name="FILE_NAME" />?</translation>
 <translation id="2451607499823206582">Pagsubaybay</translation>
@@ -379,19 +379,19 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, Naka-multiselect at Naka-mute na Tab</translation>
 <translation id="2468444275314013497">Mukhang ligtas ang iyong browser</translation>
 <translation id="2471632347767899461">Subukang maghanap sa help center</translation>
-<translation id="2472163211318554013">Mag-sign in para masulit ang Chrome</translation>
+<translation id="4316384094331904010">Mag-sign in para masulit ang Saulium</translation>
 <translation id="247737702124049222">Naka-on ang mga paglalarawan ng larawan</translation>
 <translation id="2479148705183875116">Pumunta sa Mga Setting</translation>
 <translation id="2482878487686419369">Mga Abiso</translation>
 <translation id="2496180316473517155">History ng Pag-browse</translation>
-<translation id="250020030759455918">Makikita mo sa Chrome ang iyong status ng pag-sign in sa <ph name="SITE_NAME" />, data mula sa pag-browse, at data ng site</translation>
+<translation id="9035329485042201547">Makikita mo sa Saulium ang iyong status ng pag-sign in sa <ph name="SITE_NAME" />, data mula sa pag-browse, at data ng site</translation>
 <translation id="2501278716633472235">Bumalik</translation>
 <translation id="2510106555128151389">Ini-install ang <ph name="WEBAPK_NAME" />...</translation>
 <translation id="2512234228327349533">Maghanap ng mga opsyon sa pagbili</translation>
 <translation id="2513403576141822879">Para sa higit pang setting na nauugnay sa privacy, seguridad, at pangongolekta ng data, tingnan ang <ph name="BEGIN_LINK" />Pag-sync at mga serbisyo ng Google<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">Full-size sheet</translation>
 <translation id="2523184218357549926">Ipinapadala sa Google ang mga URL ng mga page na binibisita mo</translation>
-<translation id="2523492931736391680">Secure ang iyong gawa sa Chrome</translation>
+<translation id="1954351283295960783">Secure ang iyong gawa sa Saulium</translation>
 <translation id="2524132927880411790">Pumunta sa Paghahanap Gamit ang Boses ng Google App</translation>
 <translation id="2527209463677295330">Kapag nagsama ka ng mas maraming text ng isang page, posibleng makakita ka ng mas magagandang resulta</translation>
 <translation id="2527779675047087889">Itago ang mga content ng clipboard</translation>
@@ -411,9 +411,9 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="257088987046510401">Mga tema</translation>
 <translation id="2571711316400087311">Mag-alok na ipadala sa Google Translate ang mga page na nasa iba pang wika</translation>
 <translation id="2571834852878229351">Gumawa ng sarili kong password</translation>
-<translation id="2574249610672786438">Para makita ang iyong mga tab sa kahit saan ka man gumagamit ng Chrome, mag-sign in sa lahat ng device mo</translation>
+<translation id="8548744870982686650">Para makita ang iyong mga tab sa kahit saan ka man gumagamit ng Saulium, mag-sign in sa lahat ng device mo</translation>
 <translation id="2577981599306533385">Mawawalan kaagad ng access si <ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) sa grupo ng tab na “<ph name="GROUP_NAME" />,” at hindi na niya magagawang makipag-interact sa iyo sa lahat ng serbisyo ng Google.</translation>
-<translation id="2581165646603367611">Iki-clear nito ang cookies, cache at iba pang data ng mga site na sa tingin ng Chrome ay hindi mahalaga.</translation>
+<translation id="3867380593265735237">Iki-clear nito ang cookies, cache at iba pang data ng mga site na sa tingin ng Saulium ay hindi mahalaga.</translation>
 <translation id="2587052924345400782">May available na mas bagong bersyon</translation>
 <translation id="2593272815202181319">Monospace</translation>
 <translation id="2604138917550693049">Hanapin gamit ang Google Lens</translation>
@@ -453,8 +453,8 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2779651927720337254">nabigo</translation>
 <translation id="2781151931089541271">1 segundo na lang ang natitira</translation>
 <translation id="2789486458103222910">Okay</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Nakakita ang Chrome ng password na ginamit ulit na puwede mo pang palakasin}one{Nakakita ang Chrome ng # password na ginamit ulit na puwede mo pang palakasin}other{Nakakita ang Chrome ng # na password na ginamit ulit na puwede mo pang palakasin}}</translation>
-<translation id="2794551654724114396">I-on ang mga notification para sa mga kapaki-pakinabang na tip para matulungan kang masulit ang Chrome</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Nakakita ang Saulium ng password na ginamit ulit na puwede mo pang palakasin}one{Nakakita ang Saulium ng # password na ginamit ulit na puwede mo pang palakasin}other{Nakakita ang Saulium ng # na password na ginamit ulit na puwede mo pang palakasin}}</translation>
+<translation id="5750172115350771481">I-on ang mga notification para sa mga kapaki-pakinabang na tip para matulungan kang masulit ang Saulium</translation>
 <translation id="2798977804328097977">Walang kahirap-hirap na magpatuloy sa anumang device</translation>
 <translation id="2805210243313393104">Makuha ang iyong mga bookmark at higit pa sa lahat ng device mo</translation>
 <translation id="2820047235535485532">Puwede mong piliin kung anong data ang ise-save sa iyong Google Account na <ph name="ACCOUNT_EMAIL" />.\nPuwede mo ring tingnan at pamahalaan ang mga item na ito sa iyong mga bookmark, listahan ng babasahin, o password manager.</translation>
@@ -475,11 +475,11 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2871733351037274014">Mag-preload ng mga page</translation>
 <translation id="2876136027428473467">Gusto ni <ph name="CHILD_NAME" /> na aprubahan mo ang website na ito:</translation>
 <translation id="2876556152483133018">Paghahanap sa site</translation>
-<translation id="2876628302275096482">Matuto pa tungkol sa kung <ph name="BEGIN_LINK" />paano pinapanatiling pribado ng Chrome ang iyong data<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Matuto pa tungkol sa kung <ph name="BEGIN_LINK" />paano pinapanatiling pribado ng Saulium ang iyong data<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Magtanong sa Gemini tungkol sa kahit ano sa iyong page</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, Naka-multiselect at Nagshe-share na Tab na Incognito</translation>
 <translation id="2885355868600171871">Pumunta sa address bar</translation>
-<translation id="2888126860611144412">Tungkol sa Chrome</translation>
+<translation id="4514658115898214366">Tungkol sa Saulium</translation>
 <translation id="2891154217021530873">Ihinto ang pag-load ng page</translation>
 <translation id="2893168226686371498">Default na browser</translation>
 <translation id="2894821468041866720">Hindi kapansin-pansing pababagalin ang iyong browser o device.</translation>
@@ -497,7 +497,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2932150158123903946">Storage ng <ph name="APP_NAME" /> sa Google</translation>
 <translation id="2932222164150889403">Hindi magbabago ang iyong keyboard</translation>
 <translation id="2936830831577265247">Naka-lock na Incognito mode</translation>
-<translation id="2936980480904111527">Mas pinapadali ng mga notification ng Chrome ang mga bagay</translation>
+<translation id="8850755240212194165">Mas pinapadali ng mga notification ng Saulium ang mga bagay</translation>
 <translation id="2939908794993783865">Mga karagdagang hindi aktibong site</translation>
 <translation id="2940075786175545812">Opsyong aprubahan o huwag aprubahan ang isang website</translation>
 <translation id="2942036813789421260">Nakasara ang tab na preview</translation>
@@ -514,7 +514,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="2984978667043170458">Isama ang katabing text sa mga paghahanap sa Google</translation>
 <translation id="2988638966064514052">Palakasin ang iyong mga password</translation>
 <translation id="2989523299700148168">Mga kamakailang binisita</translation>
-<translation id="2991167882679440829">Aalisin sa device na ito ang iyong mga password at iba pang data sa Chrome na na-save mo sa iyong Google Account. Para magamit ulit ang mga ito sa Chrome, mag-sign in ulit.</translation>
+<translation id="1109885757124788320">Aalisin sa device na ito ang iyong mga password at iba pang data sa Saulium na na-save mo sa iyong Google Account. Para magamit ulit ang mga ito sa Saulium, mag-sign in ulit.</translation>
 <translation id="2992473221983447149">Mga paglalarawan ng larawan</translation>
 <translation id="2996291259634659425">Gumawa ng passphrase</translation>
 <translation id="2996682533106928201">I-tap para i-dismiss</translation>
@@ -529,16 +529,16 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, Piniling Nagshe-share na Tab</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Humingi ng tulong<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Sinusubaybayan ang presyo</translation>
-<translation id="3037517125981011456">Nagpapakita ng mga prompt na mag-sign in sa Chrome</translation>
+<translation id="8467267280129702209">Nagpapakita ng mga prompt na mag-sign in sa Saulium</translation>
 <translation id="3044436568790455247">Binuksan nang buo ang "Pumili ng device."</translation>
 <translation id="3057938290530993634">I-tap at i-hold para i-pin ang mga website na pinakamadalas mong bisitahin para sa madaling pag-access sa susunod</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> bookmark}one{<ph name="BOOKMARKS_COUNT_MANY" /> bookmark}other{<ph name="BOOKMARKS_COUNT_MANY" /> na bookmark}}</translation>
-<translation id="3062802207422175757">Mga artikulo tungkol sa iyong mga interes sa Chrome</translation>
+<translation id="7273443357539971501">Mga artikulo tungkol sa iyong mga interes sa Saulium</translation>
 <translation id="3066107845790462226">I-download ang video frame</translation>
 <translation id="3066573403916685335">Lumipat Pababa</translation>
 <translation id="3067505415088964188">Mababa ang presyo</translation>
 <translation id="3070005020161560471">Awtomatikong isalin</translation>
-<translation id="3072980200212375806">Bubukas ang <ph name="APP_NAME" /> sa Chrome. Sa pamamagitan ng pagpapatuloy, sumasang-ayon ka sa <ph name="BEGIN_LINK1" />Mga Tuntunin ng Serbisyo ng Google<ph name="END_LINK1" />, at sa <ph name="BEGIN_LINK2" />Mga Karagdagang Tuntunin ng Serbisyo ng Google Chrome at ChromeOS<ph name="END_LINK2" />. Nalalapat din ang <ph name="BEGIN_LINK3" />Patakaran sa Privacy<ph name="END_LINK3" />.</translation>
+<translation id="474387317436187632">Bubukas ang <ph name="APP_NAME" /> sa Saulium. Sa pamamagitan ng pagpapatuloy, sumasang-ayon ka sa <ph name="BEGIN_LINK1" />Mga Tuntunin ng Serbisyo ng Google<ph name="END_LINK1" />, at sa <ph name="BEGIN_LINK2" />Mga Karagdagang Tuntunin ng Serbisyo ng Saulium at ChromeOS<ph name="END_LINK2" />. Nalalapat din ang <ph name="BEGIN_LINK3" />Patakaran sa Privacy<ph name="END_LINK3" />.</translation>
 <translation id="3075397426753215787">Pumili ng device.</translation>
 <translation id="3080375898390966733">Maghanap sa tab gamit ang Google Lens</translation>
 <translation id="3080525922482950719">Puwede kang mag-save ng mga page para basahin sa ibang pagkakataon o nang offline</translation>
@@ -553,7 +553,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3132267803114336523">Para isara ang lahat ng Incognito window, i-tap ang indicator ng Incognito</translation>
 <translation id="3134385238404760368">Walang kamakailang tab</translation>
 <translation id="3135655388926735587">I-tap ang Mga kamakailang tab</translation>
-<translation id="314939179385989105">Homepage ng Chrome</translation>
+<translation id="6062199966429406995">Homepage ng Saulium</translation>
 <translation id="3158667104057012316">Ibinubukod-bukod ayon sa manual na pagkakasunod-sunod</translation>
 <translation id="3159335509547415276">Matuto tungkol sa mga naka-block na account</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, bubukas sa bagong tab</translation>
@@ -575,7 +575,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3237087289225714896">Karaniwang pag-preload:</translation>
 <translation id="3243650379537999343">Draw</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">Kung nagbabahagi ka rin ng mga ulat ng paggamit sa Chrome, isasama sa mga ulat na iyon ang mga URL na binibisita mo</translation>
+<translation id="314783311130061389">Kung nagbabahagi ka rin ng mga ulat ng paggamit sa Saulium, isasama sa mga ulat na iyon ang mga URL na binibisita mo</translation>
 <translation id="3250563604907490871">Magpapatuloy ang mga paglalarawan ng larawan kapag kumonekta ka sa Wi-Fi</translation>
 <translation id="3254409185687681395">I-bookmark ang page na ito</translation>
 <translation id="3265093782546847662">Lahat ng page ng <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3384347053049321195">Magbahagi ng larawan</translation>
 <translation id="3385749568468586663">Hindi available ang Gemini sa Incognito mode</translation>
 <translation id="3387650086002190359">Hindi na-download ang <ph name="FILE_NAME" /> dahil sa mga error sa file system.</translation>
-<translation id="3391311825344469964">Puwede mong pamahalaan ang iyong mga window sa Window Manager ng Chrome</translation>
+<translation id="2487274515519639156">Puwede mong pamahalaan ang iyong mga window sa Window Manager ng Saulium</translation>
 <translation id="3410151451624226773">Pamahalaan sa Google Password Manager</translation>
 <translation id="3417835166382867856">Maghanap sa mga tab</translation>
 <translation id="3430670036890315772">Kapag in-off ang iyong lock ng profile, maaalis ang naka-save na impormasyon mo</translation>
@@ -616,18 +616,18 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3439276997620616816">Makikita mo rito ang iyong mga kamakailang tab</translation>
 <translation id="3443221991560634068">I-reload ang kasalukuyang page</translation>
 <translation id="3444179773590444986">Magbahagi ng feedback sa madilim na tema para sa mga site?</translation>
-<translation id="3452832259067974318">Para protektahan ang iyong privacy, hindi io-autofill ng Chrome ang password mo sa field na ito.</translation>
+<translation id="2041574068175645445">Para protektahan ang iyong privacy, hindi io-autofill ng Saulium ang password mo sa field na ito.</translation>
 <translation id="3474624961160222204">Magpatuloy bilang si <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Puwede mong piliin ang iyong search engine</translation>
 <translation id="3479552764303398839">Hindi ngayon</translation>
 <translation id="3482805106082349287">Maghanap gamit ang keyboard, boses, Incognito, o camera</translation>
-<translation id="3487903178221457900">Ang na-export na file ay posibleng ma-access ng iba, kabilang ang mga app. Kapag nag-export ka na, made-delete na sa Chrome ang iyong mga password.</translation>
+<translation id="4062962454725217387">Ang na-export na file ay posibleng ma-access ng iba, kabilang ang mga app. Kapag nag-export ka na, made-delete na sa Saulium ang iyong mga password.</translation>
 <translation id="3488199663160411179">pangalan</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Matuto pa<ph name="END_LINK" /> tungkol sa iminumungkahing content</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Ayon sa pinakaluma</translation>
 <translation id="3507132249039706973">Naka-on ang Standard Protection</translation>
-<translation id="3509330069915219067">Offline. Hindi matingnan ng Chrome kung may mga update.</translation>
+<translation id="29776898140742171">Offline. Hindi matingnan ng Saulium kung may mga update.</translation>
 <translation id="3513019849832307207">Sumali at buksan</translation>
 <translation id="3513704683820682405">Augmented Reality</translation>
 <translation id="3516053221628030540">Pumunta sa Google Play</translation>
@@ -662,13 +662,13 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 site}one{+ # site}other{+ # na site}}</translation>
 <translation id="3625870480639975468">I-reset ang zoom</translation>
 <translation id="3631987586758005671">Ibinabahagi sa <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Masusuri ng Chrome ang iyong mga password kapag na-save mo ang mga ito</translation>
+<translation id="965704357790893607">Masusuri ng Saulium ang iyong mga password kapag na-save mo ang mga ito</translation>
 <translation id="3636940436873918441">Mga gustong wika</translation>
-<translation id="3637744895182738742">Kung nakalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Chrome sa iyong account<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Kung nakalimutan mo ang iyong passphrase o gusto mong baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Saulium sa iyong account<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> - <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Lumabas sa immersive na pag-playback</translation>
-<translation id="3662595332590803433">Palaging buksan ang custom tab sa Chrome</translation>
+<translation id="2747597515842648792">Palaging buksan ang custom tab sa Saulium</translation>
 <translation id="3674208116086565128">Pumunta sa Home sa Google App</translation>
 <translation id="368329460027487650">Naka-sign out. Magbubukas ng mga opsyon sa pag-sign in.</translation>
 <translation id="3684540848053703310">Isinara ang bottom sheet ng mga insight sa presyo</translation>
@@ -684,7 +684,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3710501561113687889">Para magpatuloy, ishe-share ng <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> ang iyong <ph name="FIELDS_STRING" /> sa site na ito.</translation>
 <translation id="3710560693796335511">Pakikipag-collaborate</translation>
 <translation id="3714430408451673233">Binuksan nang kalahati ang Bottom Sheet ng Tab.</translation>
-<translation id="3718765429352682176">Puwede mong makita ang history mula sa iba pang app na nagbubukas ng mga link sa Chrome.</translation>
+<translation id="3573560966752445320">Puwede mong makita ang history mula sa iba pang app na nagbubukas ng mga link sa Saulium.</translation>
 <translation id="3721119614952978349">Ikaw at ang Google</translation>
 <translation id="3727000368239390918">Mag-sign in para makuha ang iyong mga tab at higit pa sa lahat ng device mo</translation>
 <translation id="3731865955999508196">Stereoscopic</translation>
@@ -739,14 +739,14 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">nakalipas na 4 na linggo</translation>
 <translation id="393697183122708255">Walang available na naka-enable na paghahanap gamit ang boses</translation>
-<translation id="3941718885865495207">Bottom sheet ng pag-opt in sa mga nahanap ng Chrome</translation>
+<translation id="981417190596659925">Bottom sheet ng pag-opt in sa mga nahanap ng Saulium</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, Naka-pin na Picture-in-Picture na Tab</translation>
 <translation id="3950820424414687140">Mag-sign in</translation>
 <translation id="395377504920307820">Gamitin nang walang account</translation>
 <translation id="3955353672249727801">Idinagdag ang mga page sa listahan ng babasahin</translation>
 <translation id="3958283758104508528">Na-uninstall ang <ph name="APP_NAME" /></translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Ilo-load ng Chrome ang iyong page kapag handa na}one{Ilo-load ng Chrome ang iyong mga page kapag handa na}other{Ilo-load ng Chrome ang iyong mga page kapag handa na}}</translation>
-<translation id="3969142555815019568">Hindi masuri ng Chrome ang iyong mga password</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Ilo-load ng Saulium ang iyong page kapag handa na}one{Ilo-load ng Saulium ang iyong mga page kapag handa na}other{Ilo-load ng Saulium ang iyong mga page kapag handa na}}</translation>
+<translation id="5566320338211875716">Hindi masuri ng Saulium ang iyong mga password</translation>
 <translation id="3969863827134279083">Lumipat Pataas</translation>
 <translation id="397105322502079400">Kinakalkula...</translation>
 <translation id="3976396876660209797">Alisin at gawing muli ang shortcut na ito</translation>
@@ -756,7 +756,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="3994236846568425219">I-on ang dark theme kapag naka-on ang dark theme ng iyong device</translation>
 <translation id="399788104667917863">I-pin sa toolbar</translation>
 <translation id="4000212216660919741">Offline Home</translation>
-<translation id="4000670338830950598">I-customize at kontrolin ang Google Chrome gamit ang naka-highlight na item</translation>
+<translation id="4729974017648501300">I-customize at kontrolin ang Saulium gamit ang naka-highlight na item</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 nakompromisong password sa iyong Google Account}one{# nakompromisong password sa iyong Google Account}other{# na nakompromisong password sa iyong Google Account}}</translation>
 <translation id="4024768890073681126">Pinapamahalaan ng iyong magulang ang browser mo</translation>
 <translation id="4027569221211770437">Folder na <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="4092709865241032354">Para makatulong na ma-save ng Google Password Manager ang iyong impormasyon sa pag-sign in, idagdag ang username mo para sa site na ito</translation>
 <translation id="4095146165863963773">I-delete ang data ng app?</translation>
 <translation id="4095483462103784441">Gumawa ng bagong grupo ng tab</translation>
-<translation id="4098552968111329864">Para ma-secure ang iyong trabaho sa Chrome, makikita o mapapamahalaan ng organisasyon mo ang ilang partikular na impormasyon kapag naka-sign in ka sa Chrome</translation>
+<translation id="6913500736815063403">Para ma-secure ang iyong trabaho sa Saulium, makikita o mapapamahalaan ng organisasyon mo ang ilang partikular na impormasyon kapag naka-sign in ka sa Saulium</translation>
 <translation id="4105527135143631701">Binuksan ang update sa Google Password Manager</translation>
 <translation id="4107207375883769436">Posibleng kailanganing tingnan at pamahalaan ng organisasyon mo ang data ng pagba-browse sa iyong profile sa trabaho, tulad ng history ng pag-browse at mga password mo</translation>
 <translation id="4112868928070921050">Pahintulot na ikonekta ang Google Workspace sa mga serbisyo ng Search</translation>
@@ -791,28 +791,28 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="4137746084635924146">Kasalukuyang wika ng device</translation>
 <translation id="414128724510021958">Hinihiling bilang default ang mga pang-desktop na site</translation>
 <translation id="4150837143272125910">May na-download na update</translation>
-<translation id="4150903149492129817">I-preview ang bagong hitsura ng Chrome, na binuo para sa kaginhawaan</translation>
+<translation id="4251497198079730810">I-preview ang bagong hitsura ng Saulium, na binuo para sa kaginhawaan</translation>
 <translation id="4162867837470729563">Nakabukas nang buo ang taas ang listahan ng mga opsyon sa pagbabahagi.</translation>
 <translation id="4164642020717536140">Mabilis at secure na pag-browse sa web</translation>
 <translation id="4165077084524712774">Higit pang tool</translation>
 <translation id="4169156312706405526">Mag-attach ng mga file mula sa Drive</translation>
 <translation id="4170577491341606575">Kinukuha ang iyong bagay-bagay\u2026</translation>
 <translation id="4172051516777682613">Palaging ipakita</translation>
-<translation id="4176838562184310003">Hindi nag-shut down nang tama ang Chrome at puwede nitong subukang i-restore ang iyong mga nawalang window at tab. Posibleng ma-minimize ang ilang window kapag na-restore.</translation>
+<translation id="7449842454840909643">Hindi nag-shut down nang tama ang Saulium at puwede nitong subukang i-restore ang iyong mga nawalang window at tab. Posibleng ma-minimize ang ilang window kapag na-restore.</translation>
 <translation id="4177222230309051052">Kunin ang lahat ng bookmark mo</translation>
 <translation id="417865198503699526">Maghanap ng setting</translation>
 <translation id="4180726336228139707">Sa device lang na ito</translation>
 <translation id="4181841719683918333">Mga Wika</translation>
 <translation id="4188221736490993796">Isaayos: Z hanggang A</translation>
 <translation id="4188638484665452040">Na-unpin ang Gemini</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Pinahinto ng Chrome ang site na ito sa pagpapadala ng mga notification dahil sa spam o mapanlinlang na content}one{Pinahinto ng Chrome ang mga site na ito sa pagpapadala ng mga notification dahil sa spam o mapanlinlang na content}other{Pinahinto ng Chrome ang mga site na ito sa pagpapadala ng mga notification dahil sa spam o mapanlinlang na content}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Pinahinto ng Saulium ang site na ito sa pagpapadala ng mga notification dahil sa spam o mapanlinlang na content}one{Pinahinto ng Saulium ang mga site na ito sa pagpapadala ng mga notification dahil sa spam o mapanlinlang na content}other{Pinahinto ng Saulium ang mga site na ito sa pagpapadala ng mga notification dahil sa spam o mapanlinlang na content}}</translation>
 <translation id="4195643157523330669">Buksan sa bagong tab</translation>
 <translation id="4195814663415092787">Magpatuloy kung saan ka tumigil</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 tab sa device na ito}one{# tab sa device na ito}other{# na tab sa device na ito}}</translation>
 <translation id="4198268995694216131">Mga karagdagang site</translation>
 <translation id="4198423547019359126">Walang available na lokasyon ng pag-download</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Ginamit mo sa site na ito</translation>
-<translation id="4214315110991671325">Kung papayagan mo ang cookies, posibleng gamitin ng Chrome ang mga ito para sa pag-preload.</translation>
+<translation id="4907783446290245936">Kung papayagan mo ang cookies, posibleng gamitin ng Saulium ang mga ito para sa pag-preload.</translation>
 <translation id="421517251707893998">I-tap ang i-pin ang shortcut na ito</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> - <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Makinig sa page na ito</translation>
@@ -820,7 +820,7 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="421881184879612737">Puwede mong i-customize ang iyong Homepage sa <ph name="BEGIN_LINK" />mga setting<ph name="END_LINK" />. Nagde-default sa page na Bagong Tab kung walang nakatakda.</translation>
 <translation id="4225895483398857530">Shortcut ng toolbar</translation>
 <translation id="4242533952199664413">Buksan ang mga setting</translation>
-<translation id="424864128008805179">Mag-sign out sa Chrome?</translation>
+<translation id="3890238469148065067">Mag-sign out sa Saulium?</translation>
 <translation id="425582637250725228">Maaaring hindi ma-save ang mga pagbabagong ginawa mo.</translation>
 <translation id="4255841059940367080">Real-time at AI-powered na proteksyon laban sa mga mapanganib na site, download, at extension na nakabatay sa iyong data mula sa pag-browse na ipinapadala sa Google</translation>
 <translation id="4256782883801055595">Mga lisensya ng open source</translation>
@@ -828,11 +828,11 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="4269820728363426813">Kopyahin ang address ng link</translation>
 <translation id="4277529130885813215">Gumamit ng ibang device</translation>
 <translation id="427987768447457592">Bagong grupo ng tab</translation>
-<translation id="4282440837784183472">Pinapamahalaan ng iyong organisasyong <ph name="MANAGED_DOMAIN" /> ang account kung saan ka nagsa-sign in at kung paano magagamit ang Chrome. Puwedeng i-set up o paghigpitan ng iyong administrator ang ilang partikular na feature.</translation>
+<translation id="2352593856356348556">Pinapamahalaan ng iyong organisasyong <ph name="MANAGED_DOMAIN" /> ang account kung saan ka nagsa-sign in at kung paano magagamit ang Saulium. Puwedeng i-set up o paghigpitan ng iyong administrator ang ilang partikular na feature.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, Picture-in-Picture na Tab na Incognito</translation>
 <translation id="4285498937028063278">I-unpin</translation>
 <translation id="4285846616383034558">Cookies, cache, at iba pang data ng site</translation>
-<translation id="429016203314124112">Gagamitin ang pinili mong search engine bilang default sa Chrome</translation>
+<translation id="4755454138011010995">Gagamitin ang pinili mong search engine bilang default sa Saulium</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />I-on ang lock ng screen sa mga setting ng Android<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">iyong telepono</translation>
 <translation id="4295640788982898778">Sine-save sa iyong Google Account ang mga extension mo, pero posibleng ma-delete ang anumang data na na-save lang ng mga ito sa device na ito</translation>
@@ -846,18 +846,18 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="4307992518367153382">Mga Pangunahing Kaalaman</translation>
 <translation id="4311652497846705514">Buksan ang PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Posibleng spam}one{Posibleng spam (#)}other{Posibleng spam (#)}}</translation>
-<translation id="4315292299997584267">Mag-sign in sa site na ito at sa Chrome para makuha ang iyong mga password at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
+<translation id="1612375471326509333">Mag-sign in sa site na ito at sa Saulium para makuha ang iyong mga password at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Walang koneksyon sa internet</translation>
-<translation id="4326079409704643112">Para magamit at ma-save ang data sa Chrome sa iyong Google Account, i-verify na ikaw ito</translation>
+<translation id="209501953825840496">Para magamit at ma-save ang data sa Saulium sa iyong Google Account, i-verify na ikaw ito</translation>
 <translation id="4335835283689002019">Naka-off ang Ligtas na Pag-browse</translation>
-<translation id="4343250402091037179">Para maghanap sa partikular na site o bahagi ng Chrome, i-type ang shortcut nito sa address bar, kasunod ang iyong gustong keyboard shortcut.</translation>
+<translation id="949296631450212083">Para maghanap sa partikular na site o bahagi ng Saulium, i-type ang shortcut nito sa address bar, kasunod ang iyong gustong keyboard shortcut.</translation>
 <translation id="4351244548802238354">Isara ang dialog</translation>
 <translation id="4352287748243729941">Gamitin ang iyong password sa <ph name="PROVIDER" />?</translation>
 <translation id="4355272626458588338">Mababalikan mo ang isang page na mahalaga sa iyo sa pamamagitan ng pagdaragdag ng bookmark</translation>
 <translation id="4356503491090073318">Numero ng card*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Buksan ang Google Lens</translation>
-<translation id="435863252455918214">Pamahalaan ang iyong mga extension sa pangunahing menu ng Chrome</translation>
+<translation id="2516742182159387117">Pamahalaan ang iyong mga extension sa pangunahing menu ng Saulium</translation>
 <translation id="4359809482106103048">Kaligtasan sa isang sulyap</translation>
 <translation id="4374192654218566997">\n\nPuwede mo ring alisin ang data na ito sa device na ito:</translation>
 <translation id="4378154925671717803">Telepono</translation>
@@ -891,13 +891,13 @@ Ang taong may passphrase mo lang ang makakabasa ng iyong naka-encrypt na data. H
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 bookmark}one{# bookmark}other{# na bookmark}}</translation>
 <translation id="4464892890754749268">I-delete ang iyong history ng pag-browse sa isang pag-tap</translation>
 <translation id="4478161224666880173">Magagamit mo ang iyong <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> account sa site na ito. Para magpatuloy, mag-sign in sa <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">Ini-install ang <ph name="MODULE" /> para sa Chrome…</translation>
-<translation id="4487967297491345095">Permanenteng ide-delete ang lahat ng data ng app ng Chrome. Kabilang dito ang lahat ng file, setting, account, database, atbp.</translation>
+<translation id="2150157781291686719">Ini-install ang <ph name="MODULE" /> para sa Saulium…</translation>
+<translation id="4046160347500436573">Permanenteng ide-delete ang lahat ng data ng app ng Saulium. Kabilang dito ang lahat ng file, setting, account, database, atbp.</translation>
 <translation id="4494806687727322324">In-on ng iyong administrator ang pag-save ng password</translation>
 <translation id="4508528996305412043">Nakabukas ang menu ng feed card</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# araw ang nakalipas}one{# araw ang nakalipas}other{# na araw ang nakalipas}}</translation>
 <translation id="451872707440238414">Maghanap sa iyong mga bookmark</translation>
-<translation id="4521489764227272523">Inalis ang napiling data sa Chrome at sa iyong mga naka-sync na device.
+<translation id="6093538438581445583">Inalis ang napiling data sa Saulium at sa iyong mga naka-sync na device.
 
 Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad ng mga paghahanap at aktibidad mula sa iba pang serbisyo ng Google sa <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Pamahalaan ang iyong mga extension sa toolbar</translation>
@@ -916,7 +916,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4585751637295612750">Magbukas ng bagong tab para idagdag ito sa iyong tanong</translation>
 <translation id="4585793705637313973">I-edit ang page</translation>
 <translation id="4587589328781138893">Mga Site</translation>
-<translation id="4587590257937792551">May bagong toolbar sa ibaba ang Chrome, na binuo para sa kaginhawaan. Puwede kang bumalik anumang oras sa <ph name="BEGIN_LINK" />mga setting<ph name="END_LINK" />.</translation>
+<translation id="69071458695016548">May bagong toolbar sa ibaba ang Saulium, na binuo para sa kaginhawaan. Puwede kang bumalik anumang oras sa <ph name="BEGIN_LINK" />mga setting<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">Magtanong sa Google tungkol sa larawang ito</translation>
 <translation id="4594952190837476234">Naka-offline ang page na ito mula noong <ph name="CREATION_TIME" /> at maaaring iba ito sa online na bersyon.</translation>
 <translation id="4595237294768457124">Magbukas ng page ng Bagong tab.</translation>
@@ -924,17 +924,17 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4595805675102978678">Error sa Google Account</translation>
 <translation id="4599585406846903742">Isang page na view</translation>
 <translation id="4601095002996233687">Mga detalyadong pag-scan para sa mga kahina-hinalang pag-download.</translation>
-<translation id="4604434672720336227">Umalis sa Chrome</translation>
-<translation id="4606559747793337066">Kapag hiniling ng isang site o app na pribadong mag-preload ng mga link sa page nito, mag-e-encrypt at magpi-preload ng mga page ang Chrome sa pamamagitan ng mga server ng Google nang walang cookies. Iha-hide nito ang iyong pagkakakilanlan sa na-preload na site.</translation>
+<translation id="2890167969024365327">Umalis sa Saulium</translation>
+<translation id="5650741794777883732">Kapag hiniling ng isang site o app na pribadong mag-preload ng mga link sa page nito, mag-e-encrypt at magpi-preload ng mga page ang Saulium sa pamamagitan ng mga server ng Google nang walang cookies. Iha-hide nito ang iyong pagkakakilanlan sa na-preload na site.</translation>
 <translation id="4619615317237390068">Mga tab mula sa iba pang device</translation>
-<translation id="4624065194742029982">Incognito sa Chrome</translation>
+<translation id="3211942040275754922">Incognito sa Saulium</translation>
 <translation id="4628972300801601502">360° Stereoscopic</translation>
 <translation id="4634124774493850572">Gamitin ang password</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{Mase-save ang 1 password at iba pang item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Google Account.}one{Mase-save ang # password at iba pang item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Google Account.}other{Mase-save ang # na password at iba pang item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Google Account.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 nakompromisong password}one{# nakompromisong password}other{# na nakompromisong password}}</translation>
 <translation id="4641919525231168205">Pumunta sa susunod na page</translation>
 <translation id="4642472735733036929">Ihininto ang pagsubaybay sa presyo</translation>
-<translation id="4643661539340338954">Naka-on ang mga notification sa Chrome finds</translation>
+<translation id="3877376342004272504">Naka-on ang mga notification sa Saulium finds</translation>
 <translation id="4649493483932335039">Tingnan ang mga kamakailang tab</translation>
 <translation id="465657074423018424">Pinoprotektahan ka ng Ligtas na Pag-browse laban sa mga mapanlinlang na website. Kung io-off mo ito, maging mas maingat kapag nagba-browse, lalo na kapag maglalagay ng mga password.</translation>
 <translation id="4662373422909645029">Bawal numero sa nickname</translation>
@@ -943,7 +943,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4668347365065281350">Lahat ng data na na-store ng mga site, kabilang ang cookies at iba pang data na lokal na naka-store</translation>
 <translation id="4673702426794876519">Incognito window</translation>
 <translation id="4675298276894277358">Hindi na ipapakita ulit ang site na ito</translation>
-<translation id="4678082183394354975">Naka-on sa Chrome ang madilim na tema para sa mga site</translation>
+<translation id="275687751149194565">Naka-on sa Saulium ang madilim na tema para sa mga site</translation>
 <translation id="4685741273709472646">Pumili mula sa dropdown na listahan</translation>
 <translation id="468924408576231679">Kopyahin ang link sa webpage <ph name="PAGE_TITLE" />. Source: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Mga search engine</translation>
@@ -961,7 +961,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4738836084190194332">Huling na-sync: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">I-filter ayon sa app</translation>
 <translation id="4741753828624614066">Makakakuha ka ng mas magagandang suhestiyon sa address bar</translation>
-<translation id="4742795653798179840">Na-delete na ang data sa Chrome</translation>
+<translation id="6426444390338591679">Na-delete na ang data sa Saulium</translation>
 <translation id="4742970037960872810">Alisin ang highlight</translation>
 <translation id="4749960740855309258">Magbukas ng bagong tab</translation>
 <translation id="4753600213727157212">Naka-sign in bilang <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. May error sa Google Account. Binubuksan ang mga setting.</translation>
@@ -979,23 +979,23 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4782929588435725897">Ang <ph name="SEARCH_ENGINE" /> ang iyong default na search engine</translation>
 <translation id="4784349455504343791">Gustong gamitin ng <ph name="WEBSITE_ORIGIN" /> ang personal na impormasyon mula sa iyong digital wallet.</translation>
 <translation id="4787736314074622408">Gusto mo bang i-delete ang <ph name="ITEM_TITLE" />?</translation>
-<translation id="4793679854893018356">Alamin kung paano ka pinapanatiling ligtas ng Chrome</translation>
+<translation id="4361997229083557274">Alamin kung paano ka pinapanatiling ligtas ng Saulium</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Pangalang makikita sa card</translation>
-<translation id="4807700370495020449">Mag-sign in sa site na ito at sa Chrome para makuha ang iyong naka-save na impormasyon at higit pa sa lahat ng device mo</translation>
+<translation id="17376709319856721">Mag-sign in sa site na ito at sa Saulium para makuha ang iyong naka-save na impormasyon at higit pa sa lahat ng device mo</translation>
 <translation id="480990236307250886">Buksan ang home page</translation>
 <translation id="4812684235631257312">Host</translation>
 <translation id="4816492930507672669">Pagkasyahin sa pahina</translation>
 <translation id="4819558594335204796">Buksan ang Homepage</translation>
 <translation id="4822710610088666676">Isinara at na-save ang grupo ng tab na <ph name="TAB_GROUP_TITLE" /></translation>
-<translation id="4835385943915508971">Walang access ang Chrome sa hiniling na mapagkukunan.</translation>
+<translation id="3243541125059256103">Walang access ang Saulium sa hiniling na mapagkukunan.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{I-restore ang grupo ng tab na may <ph name="TAB_COUNT_ONE" /> tab, na kulay <ph name="COLOR_NAME" />, bilang bagong background na grupo ng tab.}one{I-restore ang grupo ng tab na may <ph name="TAB_COUNT_MANY" /> tab, na kulay <ph name="COLOR_NAME" />, bilang bagong background na grupo ng tab.}other{I-restore ang grupo ng tab na may <ph name="TAB_COUNT_MANY" /> na tab, na kulay <ph name="COLOR_NAME" />, bilang bagong background na grupo ng tab.}}</translation>
 <translation id="48431900345921167">Hindi available ang ilang serbisyo para sa <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Gamitin ang iyong <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> account</translation>
 <translation id="4850886885716139402">View</translation>
 <translation id="4860895144060829044">Tawagan</translation>
 <translation id="4864369630010738180">Nagsa-sign in...</translation>
-<translation id="4866368707455379617">Hindi ma-install ang <ph name="MODULE" /> para sa Chrome</translation>
+<translation id="349708750565215022">Hindi ma-install ang <ph name="MODULE" /> para sa Saulium</translation>
 <translation id="4875775213178255010">Mga Iminumungkahing Content</translation>
 <translation id="4876880121961092787">I-hide ang bookmarks bar</translation>
 <translation id="4877678010818027629">Pumasok sa Incognito mode</translation>
@@ -1004,7 +1004,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4880827082731008257">History ng paghahanap</translation>
 <translation id="4881695831933465202">Buksan</translation>
 <translation id="488187801263602086">Palitan ang pangalan ng file</translation>
-<translation id="4885273946141277891">Hindi sinusuportahang bilang ng mga instance ng Chrome.</translation>
+<translation id="2313511332211022876">Hindi sinusuportahang bilang ng mga instance ng Saulium.</translation>
 <translation id="4890973535105146893">Walang naka-save na password sa iyong Google Account</translation>
 <translation id="490375751687810070">Vertical</translation>
 <translation id="4910889077668685004">Mga app sa pagbabayad</translation>
@@ -1020,10 +1020,10 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="4957722034734105353">Matuto pa...</translation>
 <translation id="4959115606310463263">Binuksan nang kalahati ang bottom sheet sa pag-sign in</translation>
 <translation id="4961107849584082341">Isalin ang page na ito sa anumang wika</translation>
-<translation id="4964614743143953889">Babalaan ka ng Chrome tungkol sa mga hindi ligtas na site at download</translation>
+<translation id="6253723753958371716">Babalaan ka ng Saulium tungkol sa mga hindi ligtas na site at download</translation>
 <translation id="496607651705915226">Para mag-save at gumamit ng mga bagong password sa iyong Google Account, i-update ang mga serbisyo ng Google Play</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> - <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Subukang maghanap ng iba pa o buksan ang buong history sa Chrome para tumingin ng higit pang resulta.</translation>
+<translation id="4205643224908410676">Subukang maghanap ng iba pa o buksan ang buong history sa Saulium para tumingin ng higit pang resulta.</translation>
 <translation id="497421865427891073">Sumulong</translation>
 <translation id="497983151715419057">Suriin dito ang iyong mga hindi aktibong tab at grupo</translation>
 <translation id="498624032394115435">Mae-edit ng sinumang may link ang lahat ng tab.</translation>
@@ -1052,7 +1052,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5065494736868031814">Sa toolbar</translation>
 <translation id="5075939510584558547">I-save nang walang pag-encrypt</translation>
 <translation id="5078638979202084724">I-bookmark ang lahat ng mga tab</translation>
-<translation id="5085038751173179818">Mag-sign in sa site na ito at sa Chrome para makuha ang iyong mga bookmark at higit pa sa lahat ng device mo</translation>
+<translation id="1982307680854019627">Mag-sign in sa site na ito at sa Saulium para makuha ang iyong mga bookmark at higit pa sa lahat ng device mo</translation>
 <translation id="509429900233858213">May naganap na error.</translation>
 <translation id="5096775069898886423">Para sa mga site na hindi sinusuportahan ang mga secure na koneksyon, mabigyan ng babala bago bisitahin ang site</translation>
 <translation id="510275257476243843">1 oras na lang ang natitira</translation>
@@ -1060,7 +1060,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5111326646107464148">Buksan ang grupo sa bagong window</translation>
 <translation id="5114895953710637392">Nakasara ang sheet para sa filter ng app.</translation>
 <translation id="5115811374190515607">sa <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Magagamit mo ang Chrome sa tuwing magta-tap ka ng mga link sa mga mensahe, dokumento, at iba pang app</translation>
+<translation id="3179544851539351400">Magagamit mo ang Saulium sa tuwing magta-tap ka ng mga link sa mga mensahe, dokumento, at iba pang app</translation>
 <translation id="5118713593561876160">Mga Interes</translation>
 <translation id="5122378528687922675">Kung kailangan mo ng tulong, magpatulong sa iyong magulang (<ph name="PARENT_NAME_1" /> o <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Tab na incognito</translation>
@@ -1084,11 +1084,11 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Dina-download ang file…}one{Nagda-download ng # file…}other{Nagda-download ng # na file…}}</translation>
 <translation id="5210286577605176222">Pumunta sa nakaraang tab</translation>
 <translation id="5210365745912300556">Isara ang tab</translation>
-<translation id="5212800876504289412">I-restart ang Chrome para tapusin ang pagbabagong ito. Awtomatikong bubukas ulit ang mga tab kapag nag-restart ka.</translation>
+<translation id="3807544684747294785">I-restart ang Saulium para tapusin ang pagbabagong ito. Awtomatikong bubukas ulit ang mga tab kapag nag-restart ka.</translation>
 <translation id="5213114823401215820">Buksan ulit ang nakasarang grupo</translation>
 <translation id="5215957675041756913">Kontrolin ang iyong data at account</translation>
 <translation id="5218324087477576825">Nire-require ang numero ng card</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, at iba pa <ph name="SEPARATOR" /> Inalis ng Chrome ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, at iba pa <ph name="SEPARATOR" /> Inalis ng Saulium ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
 <translation id="5222676887888702881">Mag-sign out</translation>
 <translation id="5226378907213531272">Ia-unlock mo ang iyong screen sa tuwing gagamitin mo ang kotse</translation>
 <translation id="5227554086496586518">I-tap para makita ang mga resulta ng paghahanap</translation>
@@ -1110,7 +1110,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5313967007315987356">Magdagdag ng site</translation>
 <translation id="5316947901395241499">In-off ng iyong administrator ang pag-save ng password</translation>
 <translation id="5317780077021120954">I-save</translation>
-<translation id="5319359161174645648">Inirerekomenda ng Google ang Chrome</translation>
+<translation id="1436825286684566886">Inirerekomenda ng Google ang Saulium</translation>
 <translation id="5323501626199324454">Pamahalaan sa iyong Google Account</translation>
 <translation id="5326246328175179736">Hindi ka makakapag-sign in gamit ang account na ito</translation>
 <translation id="5327248766486351172">Pangalan</translation>
@@ -1123,7 +1123,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5375374982898812658">Mawawalan ka kaagad ng access sa grupo ng tab na “<ph name="GROUP_NAME" />,” at ide-delete ito sa lahat ng device mo</translation>
 <translation id="537865165090710757">I-save at i-share</translation>
 <translation id="5390367025924544771">Gustong gamitin ng <ph name="WEBSITE_ORIGIN" /> ang personal na impormasyon mula sa iyong digital wallet. Magpatuloy lang kung pinagkakatiwalaan mo ang site na ito. Posibleng linlangin ka ng mga mapanganib na site na magbunyag ng mga bagay tulad ng iyong legal na pangalan o numero ng ID.</translation>
-<translation id="5395376160638294582">Tiyaking magagamit mo sa anumang oras ang data ng Chrome sa iyong Google Account</translation>
+<translation id="6761378009942668422">Tiyaking magagamit mo sa anumang oras ang data ng Saulium sa iyong Google Account</translation>
 <translation id="5397794290049113714">Ikaw</translation>
 <translation id="539881862970320163">Iminumungkahi ang malakas na password. Naka-hide ang keyboard.</translation>
 <translation id="5404274604891474619">Hindi ma-edit ang PDF</translation>
@@ -1137,9 +1137,9 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, Naka-multiselect na Picture-in-Picture na Tab na Incognito</translation>
 <translation id="5436928407363358055">Para madaling magpatuloy sa kung saan ka huminto, i-sync ang iyong history at mga tab</translation>
 <translation id="5438292632479953702">I-download ulit</translation>
-<translation id="5439191312780166229">Babalaan ka tungkol sa mga mapanganib na site, kahit iyong mga hindi alam ng Google noon, sa pamamagitan ng pagsusuri sa higit pang data mula sa mga site kaysa sa karaniwang proteksyon. Puwede mong piliing laktawan ang mga babala ng Chrome.</translation>
+<translation id="7355498588363390639">Babalaan ka tungkol sa mga mapanganib na site, kahit iyong mga hindi alam ng Google noon, sa pamamagitan ng pagsusuri sa higit pang data mula sa mga site kaysa sa karaniwang proteksyon. Puwede mong piliing laktawan ang mga babala ng Saulium.</translation>
 <translation id="5441466871879044658">Isalin sa wikang ito</translation>
-<translation id="544285856361623600">Mag-sign in sa site na ito at sa Chrome para makuha ang iyong mga bookmark at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
+<translation id="6767072958664310335">Mag-sign in sa site na ito at sa Saulium para makuha ang iyong mga bookmark at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Bumalik sa site</translation>
 <translation id="544776284582297024">Para magbukas ng mga tab at bisitahin ang iba't ibang page nang sabay-sabay, i-tap ang button na magbukas ng mga tab</translation>
 <translation id="5456381639095306749">I-download ang page</translation>
@@ -1148,7 +1148,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5471273988133666918">Hindi maililipat ang tab na <ph name="TAB_TITLE" /></translation>
 <translation id="5478718673237429220">Nire-require ang access sa human interface device</translation>
 <translation id="548278423535722844">Buksan sa app na mga mapa</translation>
-<translation id="5489222148748465285">Hayaang maghanap pa ang Chrome?</translation>
+<translation id="5219629603272169162">Hayaang maghanap pa ang Saulium?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, Naka-multiselect na Picture-in-Picture na Tab</translation>
 <translation id="5494920125229734069">Piliin ang lahat</translation>
 <translation id="549660026907543296">Sumali bilang si <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5532536403031755365">Magkaroon ng dagdag na layer ng proteksyon laban sa mga online na banta gamit ang pinaigting na proteksyon</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Buksan ang bookmark}one{Buksan lahat (#)}other{Buksan lahat (#)}}</translation>
 <translation id="5548606607480005320">Pag-check sa kaligtasan</translation>
-<translation id="5554520618550346933">Kapag gumamit ka ng password, babalaan ka ng Chrome kung na-publish na ito online. Kapag ginagawa ito, naka-encrypt ang iyong mga password at username para hindi mabasa ng sinuman ang mga ito, kabilang ang Google.</translation>
+<translation id="1340977002088041519">Kapag gumamit ka ng password, babalaan ka ng Saulium kung na-publish na ito online. Kapag ginagawa ito, naka-encrypt ang iyong mga password at username para hindi mabasa ng sinuman ang mga ito, kabilang ang Google.</translation>
 <translation id="5555525474779371165">Piliin ang iyong proteksyon sa Ligtas na Pag-browse</translation>
 <translation id="5556459405103347317">I-reload</translation>
 <translation id="555671485580955310">I-sync ang history at mga tab</translation>
@@ -1171,7 +1171,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="558563010977877295">Magbukas ng partikular na page o hanay ng mga page</translation>
 <translation id="5596627076506792578">Higit pang opsyon</translation>
 <translation id="5599455543593328020">Incognito mode</translation>
-<translation id="5601180634394228718">Para sa higit pang setting na gumagamit ng data para pahusayin ang iyong experience sa Chrome, pumunta sa <ph name="BEGIN_LINK" />Mga Serbisyo ng Google<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Para sa higit pang setting na gumagamit ng data para pahusayin ang iyong experience sa Saulium, pumunta sa <ph name="BEGIN_LINK" />Mga Serbisyo ng Google<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Makuha ang iyong mga tab at higit pa sa lahat ng device mo</translation>
 <translation id="5611398002774823980">I-save sa account</translation>
 <translation id="5614625640221885312">Mag-sign in para makuha ang iyong mga bookmark, password, at higit pa sa lahat ng device mo</translation>
@@ -1189,11 +1189,11 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5657871969392618475">Naka-secure ang iyong impormasyon gamit ang isang lock ng profile</translation>
 <translation id="5659593005791499971">Email</translation>
 <translation id="5665379678064389456">Gumawa ng event sa <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Hindi matingnan ng Chrome kung may mga update</translation>
+<translation id="7349259176397904050">Hindi matingnan ng Saulium kung may mga update</translation>
 <translation id="5683916195767086779">Grupo ng tab</translation>
 <translation id="5686790454216892815">Masyadong mahaba ang pangalan ng file</translation>
 <translation id="569536719314091526">Isalin ang page na ito sa anumang wika mula sa button na Higit pang opsyon</translation>
-<translation id="5696597120588531049">Makakatulong ang Chrome na panatilihin kang ligtas laban sa mga paglabag sa data, hindi ligtas na website, at higit pa</translation>
+<translation id="176371591093887223">Makakatulong ang Saulium na panatilihin kang ligtas laban sa mga paglabag sa data, hindi ligtas na website, at higit pa</translation>
 <translation id="5698878456427040674">Tingnan kung sinusuportahan ang napiling account.</translation>
 <translation id="5709213329446699338">Gustong kumonekta ng <ph name="SITE" /> sa isang serial port</translation>
 <translation id="5715150588940290235">I-delete ang mga naka-save na panseguridad na code?</translation>
@@ -1203,7 +1203,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, Naka-pin na Tab na Incognito na May Naririnig na Audio</translation>
 <translation id="5744751019568455640">Narito ang mga boses na puwede mong piliin para sa pagbabasa ng iyong mga web page. Kung gusto mo ang boses na ito at gusto mong patuloy ko itong gamitin, i-tap lang ang pangalan ng boses.</translation>
 <translation id="574845902699630049">I-share bilang si <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Kailangan ng Chrome ng access sa storage para mag-download ng mga file.</translation>
+<translation id="5516762972322060389">Kailangan ng Saulium ng access sa storage para mag-download ng mga file.</translation>
 <translation id="5749237766298580851">Naka-off <ph name="SEPARATOR" /> Hindi inirerekomenda</translation>
 <translation id="5752232708629533680">Ibahagi lang ang GIF</translation>
 <translation id="5753570386948603678">I-delete sa history</translation>
@@ -1220,14 +1220,14 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, Naka-multiselect na Naka-pin at Naka-mute na Tab</translation>
 <translation id="5814872768903482128">180° Stereoscopic</translation>
 <translation id="5823093032261493462">Gusto mo bang i-download pa rin ang "<ph name="FILE_NAME" />" mula sa <ph name="DOWNLOAD_DOMAIN" />?</translation>
-<translation id="5825135637446025843">Pagkatapos mag-restart ng Chrome, gagamitin ang impormasyon mong na-save mula sa iyong bagong provider para mag-autofill ng mga password, passkey, address, paraan ng pagbabayad, at iba pang impormasyon.</translation>
-<translation id="5828921839638612740">Puwede mong i-delete ang data sa Mga Setting ng Chrome</translation>
+<translation id="2684861219082630720">Pagkatapos mag-restart ng Saulium, gagamitin ang impormasyon mong na-save mula sa iyong bagong provider para mag-autofill ng mga password, passkey, address, paraan ng pagbabayad, at iba pang impormasyon.</translation>
+<translation id="5974905441311757368">Puwede mong i-delete ang data sa Mga Setting ng Saulium</translation>
 <translation id="5829586821381540080">Na-save sa <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Hindi-alam</translation>
 <translation id="5833984609253377421">Ibahagi ang link</translation>
-<translation id="5839058148541733625">Chrome Dino</translation>
+<translation id="2805507839079413779">Saulium Dino</translation>
 <translation id="5841444063256914865">Gusto mo bang i-download pa rin ang "<ph name="FILE_NAME" />"?</translation>
-<translation id="5847265694842662173">Pinahinto ng Chrome ang mga mapang-abuso at hindi ginagamit na site sa pagpapadala ng mga notification</translation>
+<translation id="109990952539708498">Pinahinto ng Saulium ang mga mapang-abuso at hindi ginagamit na site sa pagpapadala ng mga notification</translation>
 <translation id="5848257610304005265">Buksan ang PDF gamit ang <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Ihinto ang pag-share?</translation>
 <translation id="5853623416121554550">naka-pause</translation>
@@ -1243,7 +1243,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5869522115854928033">Mga naka-save na password</translation>
 <translation id="5870416898561279542">Ililipat dito ang mga duplicate na tab at grupo o ang mga hindi ginamit sa loob ng <ph name="DAYS_INACTIVE" /> (na) araw<ph name="AUTODELETE_SECTION" />. Puwede mo itong baguhin anumang oras sa <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Mag-sign in para makuha ang iyong data sa lahat ng device mo at i-personalize ang iyong experience.</translation>
-<translation id="5885378508678660271">Mga Notification <ph name="SEPARATOR" /> Inalis ng Chrome ang mga pahintulot na ito dahil mapanganib ang site na ito</translation>
+<translation id="4860452818227679909">Mga Notification <ph name="SEPARATOR" /> Inalis ng Saulium ang mga pahintulot na ito dahil mapanganib ang site na ito</translation>
 <translation id="5895138241574237353">I-restart</translation>
 <translation id="5896944002928653773">Isinara ang bottom sheet ng disclaimer ng mga signal ng enterprise</translation>
 <translation id="5899667542927581604">Isinara ang sheet na walang passkey</translation>
@@ -1253,23 +1253,23 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="5942872142862698679">Ginagamit ang Google para sa paghahanap</translation>
 <translation id="5945035219773565305">Kasalukuyang rekomendasyon:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Tinitingnan ang live na page</translation>
-<translation id="5956665950594638604">Buksan ang Help Center ng Chrome sa bagong tab</translation>
+<translation id="6363329343073423079">Buksan ang Help Center ng Saulium sa bagong tab</translation>
 <translation id="59577092665511740">Pumili ng account.</translation>
 <translation id="5958275228015807058">Hanapin ang iyong mga file at page sa Mga Download</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Pinahinto ng Chrome ang isang site na hindi mo binisita kamakailan sa pagpapadala sa iyo ng mga notification}one{Pinahinto ng Chrome ang mga site na hindi mo binisita kamakailan sa pagpapadala sa iyo ng mga notification}other{Pinahinto ng Chrome ang mga site na hindi mo binisita kamakailan sa pagpapadala sa iyo ng mga notification}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Pinahinto ng Saulium ang isang site na hindi mo binisita kamakailan sa pagpapadala sa iyo ng mga notification}one{Pinahinto ng Saulium ang mga site na hindi mo binisita kamakailan sa pagpapadala sa iyo ng mga notification}other{Pinahinto ng Saulium ang mga site na hindi mo binisita kamakailan sa pagpapadala sa iyo ng mga notification}}</translation>
 <translation id="5964869237734432770">Ihinto ang desc ng larawan</translation>
 <translation id="5972844218283131174">I-deselect lahat</translation>
 <translation id="5975083100439434680">Mag-zoom out</translation>
 <translation id="5977976211062815271">Sa device na ito</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 page sa iyong listahan ng babasahin}one{# page sa iyong listahan ng babasahin}other{# na page sa iyong listahan ng babasahin}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Inalis ng Chrome ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Inalis ng Saulium ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
 <translation id="5995726099713306770">I-download ulit ang page?</translation>
 <translation id="6000066717592683814">Panatilihin ang Google</translation>
 <translation id="6000860861660592745">Na-save ang pinili</translation>
 <translation id="6002122790816966947">Ang iyong mga device</translation>
 <translation id="6011308810877101166">Pahusayin ang mga suhestyon sa paghahanap</translation>
 <translation id="6013305291643746595">Ibinubukod-bukod ayon sa pinakaluma</translation>
-<translation id="6022659036123304283">Gawing iyo ang Chrome</translation>
+<translation id="8623392974973589389">Gawing iyo ang Saulium</translation>
 <translation id="6023820583797130428">Buksan ang menu para bumalik</translation>
 <translation id="6026538407078977628">I-expand sa full screen</translation>
 <translation id="6027619584715411062">Mag-sign in para makuha ang iyong mga bookmark, password, at higit pa sa lahat ng device mo.</translation>
@@ -1292,7 +1292,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="6095578583683628124">Kung Google din ang iyong default na search engine, makakakita ka ng mga suhestyong mas maganda at nauugnay sa konteksto</translation>
 <translation id="6104768972315313991">Nabuong QR Code</translation>
 <translation id="610630277578876674">Mabilis na magbukas ng mga link sa mga mensahe at higit pa</translation>
-<translation id="6110067234345111822">Batay sa isang batas sa iyong rehiyon, kailangan mong piliin ang iyong search engine para sa Chrome</translation>
+<translation id="5120953065330740049">Batay sa isang batas sa iyong rehiyon, kailangan mong piliin ang iyong search engine para sa Saulium</translation>
 <translation id="6112702117600201073">Nire-refresh ang page</translation>
 <translation id="612221930823678863">URL na may <ph name="QUERY" /> sa halip na query</translation>
 <translation id="6122831415929794347">I-off ang Ligtas na Pag-browse?</translation>
@@ -1301,7 +1301,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Higit pang detalye<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Buksan ang grupo ng tab na <ph name="TITLE_OF_GROUP" />, na kulay <ph name="COLOR_NAME" />, na may mga site na <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">I-minimize ang tab</translation>
-<translation id="6132075343662013154">Mag-aalok ang Chrome na i-save ang iyong password</translation>
+<translation id="1626843333316568416">Mag-aalok ang Saulium na i-save ang iyong password</translation>
 <translation id="6134168885321518274">Buksan ang Bar sa Paghahanap</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> tab}one{<ph name="TAB_COUNT_MANY" /> tab}other{<ph name="TAB_COUNT_MANY" /> na tab}}</translation>
 <translation id="6137022273846704445">Wika ng <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="6142183503755612900">Puwede mong palitan ang iyong default sa anumang oras sa mga setting</translation>
 <translation id="6146563240635539929">Mga Video</translation>
 <translation id="6150320133806434356">Na-save ang bookmark</translation>
-<translation id="6150706324143004339">Para magamit at ma-save ang data sa Chrome sa iyong Google Account, i-update ang Chrome</translation>
+<translation id="4855788823772468170">Para magamit at ma-save ang data sa Saulium sa iyong Google Account, i-update ang Saulium</translation>
 <translation id="6154478581116148741">I-on ang lock ng screen sa Mga Setting upang i-export ang iyong mga password mula sa device na ito</translation>
 <translation id="6156323911414505561">Ipakita ang bookmarks bar</translation>
-<translation id="6162892189396105610">Mag-preloads ng mga page na sa palagay ng Chrome ay malamang mong bisitahin.</translation>
+<translation id="2516156040517901929">Mag-preloads ng mga page na sa palagay ng Saulium ay malamang mong bisitahin.</translation>
 <translation id="6165508094623778733">Matuto pa</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, Naka-mute na Tab na Incognito</translation>
 <translation id="6186394685773237175">Walang nakitang nakompromisong password</translation>
@@ -1322,7 +1322,7 @@ Maaaring may ibang uri ng history ng pag-browse ang iyong Google account tulad n
 <translation id="6193448654517602979">Pumili ng mga tab</translation>
 <translation id="6196315980958524839">Sine-save ang mga password sa Google Password Manager sa device na ito.</translation>
 <translation id="6200780647297916498">Posisyon ng tab</translation>
-<translation id="6204781143409202534">Naka-detect ang Chrome ng posibleng spam mula sa <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">Naka-detect ang Saulium ng posibleng spam mula sa <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">Pini-preview ang page na ito</translation>
 <translation id="6212567362666004597">Magdagdag ng tab sa grupo</translation>
 <translation id="6225572914528673855">Address bar</translation>
@@ -1336,14 +1336,14 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6248988683584659830">Mga setting sa paghahanap</translation>
 <translation id="6250046936554288508">Shortcut ng AI Mode</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, Naka-multiselect at Naka-Pin na Tab na Incognito</translation>
-<translation id="6251449557817521191">Tingnan ang iyong history sa Chrome dito</translation>
+<translation id="8561764020486381260">Tingnan ang iyong history sa Saulium dito</translation>
 <translation id="6254139308321626268">Tumitingin ka ng PDF file</translation>
-<translation id="6255809143828972562">Gamit ang mga tool mula sa Chrome, makakapag-browse ka nang ligtas at mananatili kang may kontrol</translation>
+<translation id="3537905220858273287">Gamit ang mga tool mula sa Saulium, makakapag-browse ka nang ligtas at mananatili kang may kontrol</translation>
 <translation id="6259107733340311168">Binuksan nang buo ang bottom sheet ng disclaimer ng mga signal ng enterprise</translation>
 <translation id="6260260490042862943">Mga kontrol ng site</translation>
 <translation id="6264376385120300461">I-download pa rin</translation>
 <translation id="6264485186158353794">Bumalik sa safety</translation>
-<translation id="6267106249090587268">Mga Notification <ph name="SEPARATOR" /> Inalis ng Chrome ang mga pahintulot na ito dahil sa spam o mga mapanlinlang na content</translation>
+<translation id="930818947792799180">Mga Notification <ph name="SEPARATOR" /> Inalis ng Saulium ang mga pahintulot na ito dahil sa spam o mga mapanlinlang na content</translation>
 <translation id="6276708887952587684">Tingnan ang source ng page</translation>
 <translation id="62768169905160414">Kopyahin ang video frame</translation>
 <translation id="6277522088822131679">Nagkaproblema sa pag-print sa pahina. Pakisubukang muli.</translation>
@@ -1358,8 +1358,8 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6312687380483398334">Mga web app (tahimik)</translation>
 <translation id="6315386555979018699">I-delete at magpatuloy</translation>
 <translation id="6316139424528454185">Hindi sinusuportahan ang bersyon ng Android</translation>
-<translation id="631839948975905034">I-lock ang mga incognito window kapag umalis ka sa Chrome</translation>
-<translation id="6321592572353357376">Gusto ng extension na "<ph name="EXTENSION_NAME" />" na mag-sign in ka sa Chrome</translation>
+<translation id="973708912797555210">I-lock ang mga incognito window kapag umalis ka sa Saulium</translation>
+<translation id="1179270135493444370">Gusto ng extension na "<ph name="EXTENSION_NAME" />" na mag-sign in ka sa Saulium</translation>
 <translation id="6324916366299863871">I-edit ang shortcut</translation>
 <translation id="632496644859442877">Pumili ng format ng video</translation>
 <translation id="6324977638108296054">Hindi makagawa ng link sa highlight</translation>
@@ -1378,14 +1378,14 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6350745006329795504">Pamahalaan ang iyong mga device</translation>
 <translation id="6356893102071098867">Tiyaking tamang account ang pinili mo</translation>
 <translation id="6364438453358674297">Alisin ang suhestyon mula sa history?</translation>
-<translation id="6380100320871303656">Mas madalas na nagpi-preload ng mga page na sa palagay ng Chrome ay malamang mong bisitahin. Posibleng magresulta sa mas malakas na paggamit ng data ang setting na ito.</translation>
+<translation id="7452374221124093694">Mas madalas na nagpi-preload ng mga page na sa palagay ng Saulium ay malamang mong bisitahin. Posibleng magresulta sa mas malakas na paggamit ng data ang setting na ito.</translation>
 <translation id="6382848304055775421">Ine-export</translation>
 <translation id="6388152137132427505">Palaging mag-ingat sa pag-share. Mag-e-expire ang mga link pagkalipas ng 48 oras.</translation>
 <translation id="6389513857577090038">Payagan ang extension na "<ph name="EXTENSION_NAME" />"?</translation>
 <translation id="6394791151443660613">Hanapin: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Online ulit</translation>
 <translation id="6399363707848566877">Madali ka na ngayong makakapagdagdag ng mga tab sa mga grupo rito</translation>
-<translation id="6401458660421980302">Para ipadala ang tab na ito sa ibang device, mag-sign in sa Chrome doon</translation>
+<translation id="1539497514056598544">Para ipadala ang tab na ito sa ibang device, mag-sign in sa Saulium doon</translation>
 <translation id="6404511346730675251">I-edit ang bookmark</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, Piniling Naka-pin at Nagshe-share na Tab na Incognito</translation>
 <translation id="6410883413783534063">Magbukas ng mga tab para mabisita ang iba't ibang page nang sabay-sabay</translation>
@@ -1405,25 +1405,25 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6452534462676960500">Bagong aktibidad</translation>
 <translation id="6459045781120991510">Mga Survey</translation>
 <translation id="6461962085415701688">Hindi mabuksan ang file</translation>
-<translation id="6464977750820128603">Puwede mong makita ang mga site na binibisita mo sa Chrome at puwede kang magtakda ng mga timer para sa mga ito.\n\nKumukuha ng impormasyon ang Google tungkol sa mga site kung saan ka nagtakda ng mga timer at inaalam nito kung gaano mo katagal binisita ang mga ito. Ginagamit ang impormasyong ito para pahusayin ang Digital Wellness.</translation>
+<translation id="5729801417725557902">Puwede mong makita ang mga site na binibisita mo sa Saulium at puwede kang magtakda ng mga timer para sa mga ito.\n\nKumukuha ng impormasyon ang Google tungkol sa mga site kung saan ka nagtakda ng mga timer at inaalam nito kung gaano mo katagal binisita ang mga ito. Ginagamit ang impormasyong ito para pahusayin ang Digital Wellness.</translation>
 <translation id="6468703991511753953">Kasalukuyang nasa ibaba ang address bar</translation>
 <translation id="6469702164109431067">Mga password at passkey</translation>
-<translation id="6470181189905173055">Lalabas dito ang mga binuksan mong page sa Chrome habang ginagamit ang <ph name="APP_LABEL" />.</translation>
+<translation id="6700629635567115783">Lalabas dito ang mga binuksan mong page sa Saulium habang ginagamit ang <ph name="APP_LABEL" />.</translation>
 <translation id="6473086018775716761">Nakabukas nang kalahati ang taas ang listahan ng mga opsyon sa pagbabahagi.</translation>
 <translation id="6475951671322991020">I-download ang video</translation>
 <translation id="6477928892249167417">Mukhang mahalaga sa iyo ang mga site na ito:</translation>
 <translation id="6479881432656947268">Bisitahin ang Chrome Web Store</translation>
-<translation id="6481963882741794338">I-link ang Chrome at iba pang serbisyo ng Google para sa pag-personalize at iba pang layunin</translation>
+<translation id="8287143477075060643">I-link ang Saulium at iba pang serbisyo ng Google para sa pag-personalize at iba pang layunin</translation>
 <translation id="6482749332252372425">Hindi na-download ang <ph name="FILE_NAME" /> dahil kulang ang espasyo sa storage.</translation>
 <translation id="6486420406192123355">Ang PDF file na ito ay mula sa site na gumagamit ng hindi secure na koneksyon</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Na-download ang file}one{Tapos na ang # pag-download}other{Tapos na ang # na pag-download}}</translation>
-<translation id="6508722015517270189">I-restart ang Chrome</translation>
+<translation id="3065567946094514937">I-restart ang Saulium</translation>
 <translation id="6513924416597632811">Kopyahin ang link sa page ng mga resulta ng search para sa: <ph name="SEARCH_QUERY" />. Source: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">I-verify</translation>
 <translation id="6521218807522232085">Gawin, i-save, at pamahalaan ang iyong mga password para madali kang makapag-sign in</translation>
 <translation id="6527303717912515753">Ibahagi</translation>
-<translation id="652948702951888897">History sa Chrome</translation>
-<translation id="6532866250404780454">Hindi lalabas ang mga site na binibisita mo sa Chrome. Ide-delete ang lahat ng timer sa site.</translation>
+<translation id="3789228796548743042">History sa Saulium</translation>
+<translation id="7971690860429184092">Hindi lalabas ang mga site na binibisita mo sa Saulium. Ide-delete ang lahat ng timer sa site.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Nagsuri 1 oras ang nakalipas}one{Nagsuri # oras ang nakalipas}other{Nagsuri # na oras ang nakalipas}}</translation>
 <translation id="6545017243486555795">I-clear ang Lahat ng Data</translation>
 <translation id="6546511553472444032">Posibleng mapaminsala ang file</translation>
@@ -1437,7 +1437,7 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6565959834589222080">Ginagamit ang Wi-Fi kapag available</translation>
 <translation id="657177046675873214">Para makuha ang iyong mga bookmark sa lahat ng device mo, i-on ang “Mga Bookmark” sa mga setting</translation>
 <translation id="6573096386450695060">Payagan sa lahat ng oras</translation>
-<translation id="657480975869429144">May available na bagong bersyon ng Chrome</translation>
+<translation id="5051452938162587437">May available na bagong bersyon ng Saulium</translation>
 <translation id="658099107946526506">Protektahan ang iyong pribadong pagba-browse gamit ang isang pin para maiwasan ang hindi gustong pag-access</translation>
 <translation id="65829135876155327">Panahon</translation>
 <translation id="6583199322650523874">I-bookmark ang kasalukuyang page</translation>
@@ -1448,11 +1448,11 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6595046016124923392">Ipinapadala sa Google ang mga larawan para mapahusay ang mga paglalarawan para sa iyo.</translation>
 <translation id="6602173570135186741">Autofill at mga password</translation>
 <translation id="661266467055912436">Pinapahusay ang seguridad para sa iyo at sa lahat ng tao sa web.</translation>
-<translation id="6621391692573306628">Para ipadala ang tab na ito sa ibang device, mag-sign in sa Chrome sa dalawang device</translation>
+<translation id="2903869412494976420">Para ipadala ang tab na ito sa ibang device, mag-sign in sa Saulium sa dalawang device</translation>
 <translation id="6627583120233659107">I-edit ang folder</translation>
 <translation id="6633067410344541938">I-unlock ang Incognito</translation>
 <translation id="6636623428211296678">Mag-explore pa ng mga setting sa ibaba o tapusin ngayon</translation>
-<translation id="6637100877383020115">Para makatulong na mapaganda ang app, nagpapadala ang Chrome ng data ng paggamit at pag-crash sa Google. <ph name="BEGIN_UMA_LINK" />Pamahalaan<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Para makatulong na mapaganda ang app, nagpapadala ang Saulium ng data ng paggamit at pag-crash sa Google. <ph name="BEGIN_UMA_LINK" />Pamahalaan<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Ang iyong mga essential, nasa toolbar sa ibaba mismo. Puwede kang bumalik anumang oras sa <ph name="BEGIN_LINK" />mga setting<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">Mag-attach ng mga tab</translation>
 <translation id="6647441008198474441">Ipinapadala sa Google ang mga URL na binibisita mo para mahulaan kung anong mga site ang posibleng susunod mong bibisitahin</translation>
@@ -1464,9 +1464,9 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6671495933530132209">Kopyahin ang larawan</translation>
 <translation id="6672697278890207089">Ipasok ang iyong passphrase</translation>
 <translation id="6675622031235530028">I-hold ang Ctrl+Q para umalis</translation>
-<translation id="6676927815633975364">Mag-sign in sa site na ito at sa Chrome</translation>
+<translation id="7908820377662223933">Mag-sign in sa site na ito at sa Saulium</translation>
 <translation id="6684262542644248484">Mag-sign in sa isang website</translation>
-<translation id="6684809838922667136">Pahusayin ang Chrome</translation>
+<translation id="5335611154589089880">Pahusayin ang Saulium</translation>
 <translation id="6689436252814043643">Hindi available ang Reading mode</translation>
 <translation id="669971068476817798">I-tap ang i-save</translation>
 <translation id="6700279777779583398">Na-save ang mga pinili</translation>
@@ -1487,18 +1487,18 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Naka-share na grupo ng tab na <ph name="GROUP_TITLE" /> na may bagong aktibidad</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{Isasara ang <ph name="INCOGNITO_TAB_COUNT" /> tab na incognito at <ph name="TAB_COUNT_ONE" /> pang tab}one{Isasara ang <ph name="INCOGNITO_TAB_COUNT" /> tab na incognito at <ph name="TAB_COUNT_MANY" /> pang tab}other{Isasara ang <ph name="INCOGNITO_TAB_COUNT" /> na tab na incognito at <ph name="TAB_COUNT_MANY" /> pang tab}}</translation>
-<translation id="6785476624617658922">Mga Karagdagang Tuntunin ng Serbisyo ng Chrome at ChromeOS</translation>
+<translation id="6207508155586751571">Mga Karagdagang Tuntunin ng Serbisyo ng Saulium at ChromeOS</translation>
 <translation id="6786747875388722282">Mga Extension</translation>
 <translation id="6787600234697426339">Naabot na ang <ph name="MAX_INSTANCE_COUNT" /> (na) limitasyon sa window</translation>
 <translation id="6795633245022906657">Mabilis na magbukas ng bagong tab. Para i-edit ang shortcut na ito, pumunta sa Mga Setting.</translation>
-<translation id="679588508577699489">Gawing default mo ang Chrome</translation>
+<translation id="5834601064362953941">Gawing default mo ang Saulium</translation>
 <translation id="679845623837196966">Ipakita ang listahan ng babasahin</translation>
 <translation id="679956319013005046">Para itakda ang gusto mong serbisyo para sa autofill, idagdag muna ang serbisyo sa <ph name="BEGIN_LINK" />Mga Setting ng Android<ph name="END_LINK" /> .</translation>
 <translation id="6802555630140434547">Isasara ang window</translation>
 <translation id="6809470175540814047">Buksan sa Incognito window</translation>
 <translation id="6811034713472274749">Maaari nang tingnan ang page</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Mga Larawan, may 1 larawan sa listahan}one{Mga Larawan, may # larawan sa listahan}other{Mga Larawan, may # na larawan sa listahan}}</translation>
-<translation id="6813446258015311409">Nakabukas ang pag-sign in sa Chrome.</translation>
+<translation id="8620561016368075116">Nakabukas ang pag-sign in sa Saulium.</translation>
 <translation id="6815692190508268848">Na-apply ang iyong mga preference sa hitsura</translation>
 <translation id="6817747507826986771">Mabilis na ibahagi ang page na ito. Para i-edit ang shortcut na ito, pindutin ito nang matagal.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6828070228333235514">Ihinto ang pagsubaybay ng presyo</translation>
 <translation id="6830728435402077660">Hindi secure</translation>
 <translation id="6831043979455480757">Isalin</translation>
-<translation id="6835182496791325827">Maabisuhan kapag nahanap ng Chrome ang pinakamagagandang resulta para sa iyong mga paghahanap habang wala ka.</translation>
+<translation id="5289452510537987381">Maabisuhan kapag nahanap ng Saulium ang pinakamagagandang resulta para sa iyong mga paghahanap habang wala ka.</translation>
 <translation id="6846298663435243399">Naglo-load…</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> (na) tab ang isinara</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 resulta ang nakita}one{# resulta ang nakita}other{# na resulta ang nakita}}</translation>
@@ -1528,9 +1528,9 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{Mase-save ang 1 item sa device lang na ito. Para magamit ito sa iba mo pang device, i-save ito sa iyong Google Account.}one{Mase-save ang # item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Google Account.}other{Mase-save ang # na item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Google Account.}}</translation>
 <translation id="688398477366397178">Ipaalam sa mga website ang mga wikang sinasalita mo. Kapag posible, magpapakita ang mga ito ng content na nasa mga wikang iyon.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 password}one{# password}other{# na password}}</translation>
-<translation id="6892009074348518725">Para magamit ang extension na ito, mag-sign in sa Chrome. Magagamit at mase-save mo rin ang iyong mga password at higit pa mula sa Google Account mo.</translation>
+<translation id="3693294161386575803">Para magamit ang extension na ito, mag-sign in sa Saulium. Magagamit at mase-save mo rin ang iyong mga password at higit pa mula sa Google Account mo.</translation>
 <translation id="6896758677409633944">Copy</translation>
-<translation id="6898797562238201317">Gamitin ang iyong sariling passphrase para i-encrypt ang lahat ng data sa Chrome sa Google Account mo</translation>
+<translation id="8212614202521783686">Gamitin ang iyong sariling passphrase para i-encrypt ang lahat ng data sa Saulium sa Google Account mo</translation>
 <translation id="6900532703269623216">Enhanced protection</translation>
 <translation id="6900654715912436255">Sigurado ka bang gusto mong i-delete ang search engine na ito?</translation>
 <translation id="6906448540340261898">Tiyaking magagamit mo sa anumang oras ang mga password sa iyong Google Account</translation>
@@ -1540,7 +1540,7 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="6916590542764765824">Pamahalaan ang Mga Extension</translation>
 <translation id="6918398787259831832">Kung patuloy na nangyayari ang isyung ito, <ph name="BEGIN_LINK" />kumuha ng higit pang impormasyon<ph name="END_LINK" /> mula sa <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Gumawa ng QR code para sa page na ito</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Inalis ng Chrome ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Inalis ng Saulium ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
 <translation id="6923291640965724312">Immersive na format</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 tab}one{<ph name="NUMBER_OF_TABS" /> tab}other{<ph name="NUMBER_OF_TABS" /> na tab}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, Piniling Naka-pin na Tab na May Naririnig na Audio</translation>
@@ -1570,27 +1570,27 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="7017219178341817193">Magdagdag ng bagong page </translation>
 <translation id="7022756207310403729">Buksan sa browser</translation>
 <translation id="7029809446516969842">Mga Password</translation>
-<translation id="7037994709569287156">Gawing default ang Chrome</translation>
+<translation id="3422288566843222052">Gawing default ang Saulium</translation>
 <translation id="7053256416619638731">Palakasin ang iyong mga password sa device na ito</translation>
 <translation id="7053983685419859001">I-block</translation>
 <translation id="7054588988317389591">Makakuha ng mga paglalarawan ng larawan?</translation>
-<translation id="7057969023583258980">Buksan ang kumpletong history sa Chrome</translation>
+<translation id="3541420785289580864">Buksan ang kumpletong history sa Saulium</translation>
 <translation id="7063106218165698546">I-customize ang grupo ng tab at pindutin ang tapos na</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, Naka-multiselect na Naka-pin na Picture-in-Picture na Tab na Incognito</translation>
 <translation id="7076293881109082629">Nagsa-sign in</translation>
 <translation id="7077143737582773186">SD Card</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, Piniling Naka-pin at Naka-mute na Tab</translation>
 <translation id="7084115944294706056">Piliin ang address bar position</translation>
-<translation id="7085332316435785646">Piliin kung isasama ang history ng Chrome para sa mas naka-personalize na mga karanasan sa mga serbisyo ng Google</translation>
+<translation id="2178734961207484838">Piliin kung isasama ang history ng Saulium para sa mas naka-personalize na mga karanasan sa mga serbisyo ng Google</translation>
 <translation id="7087066066828635014">Na-on ang mga notification sa mga tip</translation>
-<translation id="7088681679121566888">Updated ang Chrome</translation>
+<translation id="6767493372692772416">Updated ang Saulium</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, Naka-multiselect at Naka-mute na Tab na Incognito</translation>
 <translation id="7106762743910369165">Pinapamahalaan ng iyong organisasyon ang browser mo</translation>
 <translation id="7111822978084196600">Pangalanan ang window na ito</translation>
 <translation id="7115358764509798967">Default ng system</translation>
 <translation id="7117485132243600300">Pamahalaan ang content na sinusubaybayan mo at mga iminumungkahing paksa at paghahanap</translation>
 <translation id="7119984597597798764">Isara ang <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Mag-sign in sa Chrome</translation>
+<translation id="6306557362087889717">Mag-sign in sa Saulium</translation>
 <translation id="7130633106249192408">I-delete ang data ng pagba-browse sa device na ito</translation>
 <translation id="7134511521562699550">Sa address bar</translation>
 <translation id="7136694880210472378">Gawing default</translation>
@@ -1601,11 +1601,11 @@ Halimbawa, puwedeng tumugon ang ilang website sa kahilingang ito sa pamamagitan 
 <translation id="7146622961999026732">Mukhang mahalaga sa iyo ang mga site at app na ito:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Kumuha ng higit pang impormasyon<ph name="END_LINK" /> mula sa <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Nakalipas na 24 na oras</translation>
-<translation id="71503698506017927">Hindi kasama sa pag-encrypt ng passphrase ang mga paraan ng pagbabayad at address mula sa Google Pay.
+<translation id="2999636481439581834">Hindi kasama sa pag-encrypt ng passphrase ang mga paraan ng pagbabayad at address mula sa Google Pay.
 
-Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Chrome sa iyong account<ph name="END_LINK" />.</translation>
+Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Saulium sa iyong account<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">I-save ang larawan bilang…</translation>
-<translation id="7165972437814027679">Alamin pa kung bakit bina-block ng Chrome ang ilang file</translation>
+<translation id="8845641033098544358">Alamin pa kung bakit bina-block ng Saulium ang ilang file</translation>
 <translation id="7168323970702333693">Naka-sign in bilang <ph name="USER_NAME" />. Binubuksan ang mga setting.</translation>
 <translation id="7170930892977483182">Made-delete ang lahat ng security code na naka-save sa iyong device at sa Google Wallet</translation>
 <translation id="7173114856073700355">Buksan ang Mga Setting</translation>
@@ -1628,7 +1628,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7198747540865146057">Piliin ang iyong default na search engine</translation>
 <translation id="7203150201908454328">Pinalawak</translation>
 <translation id="7207760545532569765">I-restore ang <ph name="TAB_COUNT" /> (na) tab bilang mga bagong background na tab.</translation>
-<translation id="7217781228893594884">Ila-lock ang mga tab na incognito kapag umalis ka sa Chrome</translation>
+<translation id="3945471310497469895">Ila-lock ang mga tab na incognito kapag umalis ka sa Saulium</translation>
 <translation id="7221869452894271364">I-reload ang page na ito</translation>
 <translation id="722681077040152344">Nag-unsubscribe sa <ph name="COUNT" /> (na) site</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{Nakabinbin ang 1 pag-download}one{Nakabinbin ang # pag-download}other{Nakabinbin ang # na pag-download}}</translation>
@@ -1644,7 +1644,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7274013316676448362">Naka-block na site</translation>
 <translation id="7276868533747677875">Kung nag-export ka na dati ng mga password, maghanap ng CSV file sa iyong device at i-import ito sa gusto mong password manager.</translation>
 <translation id="728377807486816582">I-tap ang Address bar</translation>
-<translation id="7289049772085228972">Ginagamit mo ang pinakamaigting na seguridad ng Chrome</translation>
+<translation id="9190139060483591750">Ginagamit mo ang pinakamaigting na seguridad ng Saulium</translation>
 <translation id="7289303553784750393">Kung online ka pero patuloy na nangyayari ang isyung ito, puwede kang sumubok ng iba pang paraan para magpatuloy sa <ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">Hindi available ang pag-rename</translation>
 <translation id="7291910923717764901">Nagdagdag ng mga paglalarawan ng larawan para sa page na ito</translation>
@@ -1652,12 +1652,12 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, Piniling Naka-pin at Nagshe-share na Tab</translation>
 <translation id="7311244614769792472">Walang nakitang resulta</translation>
 <translation id="7314734791127433392">Hindi masuri ang mga password</translation>
-<translation id="7324177883197548771">May bagong hitsura ang Chrome, na binuo para sa kaginhawaan. Puwede kang bumalik anumang oras sa <ph name="BEGIN_LINK" />mga setting<ph name="END_LINK" />.</translation>
+<translation id="4153380853901112887">May bagong hitsura ang Saulium, na binuo para sa kaginhawaan. Puwede kang bumalik anumang oras sa <ph name="BEGIN_LINK" />mga setting<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">Magpadala ng request na “Do Not Track”</translation>
 <translation id="7333041109965360609">Na-unsubscribe sa mga notification</translation>
 <translation id="7335766481146072567">Pindutin ang magpatuloy</translation>
 <translation id="7339898014177206373">Bagong window</translation>
-<translation id="7349983576451251297">Buksan ang web page sa Chrome browser sa halip na custom tab</translation>
+<translation id="6241040324235100249">Buksan ang web page sa Saulium browser sa halip na custom tab</translation>
 <translation id="7352339641508007922">I-drag para kumuha ng mahabang screenshot</translation>
 <translation id="7352651011704765696">Nagkaroon ng problema</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Ibahagi ang 1 piniling item}one{Ibahagi ang # piniling item}other{Ibahagi ang # na piniling item}}</translation>
@@ -1674,12 +1674,12 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7387951778417998929">Para gumamit ng search engine na hindi ang default, i-type ang shortcut nito sa address bar kasunod ang iyong gustong keyboard shortcut. Puwede mo ring palitan ang iyong default na search engine dito.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Iba pa, may 1 file sa listahan}one{Iba pa, may # file sa listahan}other{Iba pa, may # na file sa listahan}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Unang Karanasan sa Pagtakbo ng Chrome</translation>
+<translation id="7758557256323868294">Unang Karanasan sa Pagtakbo ng Saulium</translation>
 <translation id="7411224099004328643">User ng Google Account</translation>
 <translation id="7419565702166471774">Palaging gumamit ng mga secure na koneksyon</translation>
 <translation id="7421293530411019405">Umalis sa grupo ng tab?</translation>
 <translation id="7435356471928173109">Na-off ng iyong administrator</translation>
-<translation id="7437998757836447326">Mag-sign out sa Chrome</translation>
+<translation id="8658936134946685323">Mag-sign out sa Saulium</translation>
 <translation id="7439467816829380878">Ilipat ang tab sa grupo</translation>
 <translation id="7439749340204407129">Buksan ang Manager ng Mga Bookmark</translation>
 <translation id="7453810262525006706">I-collapse sa side view</translation>
@@ -1714,7 +1714,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7525248386620136756">Isinara at na-save ang <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
 <translation id="7545347190366646170">Mga taong may access</translation>
 <translation id="7553482318994371148">Buksan ulit ang mga isinarang tab</translation>
-<translation id="7554643625247105821">Hindi masuri ang bersyon ng Chrome</translation>
+<translation id="8073926857792047460">Hindi masuri ang bersyon ng Saulium</translation>
 <translation id="7557508262441527045">Nag-sign out</translation>
 <translation id="7573665567024262965">Piliin ang iyong mga default na app</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> file ang na-download}one{<ph name="FILES_DOWNLOADED_MANY" /> file ang na-download}other{<ph name="FILES_DOWNLOADED_MANY" /> na file ang na-download}}</translation>
@@ -1727,16 +1727,16 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> karaniwang tab}one{<ph name="TABS_COUNT_MANY" /> karaniwang tab}other{<ph name="TABS_COUNT_MANY" /> na karaniwang tab}}</translation>
 <translation id="7603168929588204083">Invalid na petsa</translation>
 <translation id="7605594153474022051">Hindi gumagana ang pag-sync</translation>
-<translation id="7608245556672190037">Binuksan nang buo ang pag-opt in sa mga nahanap ng Chrome</translation>
+<translation id="5656674205842708768">Binuksan nang buo ang pag-opt in sa mga nahanap ng Saulium</translation>
 <translation id="7612619742409846846">Naka-sign in sa Google bilang</translation>
 <translation id="7612989789287281429">Sina-sign in ka…</translation>
-<translation id="7617512710641355143">Pinapamahalaan ang Chrome</translation>
+<translation id="1375179013997577377">Pinapamahalaan ang Saulium</translation>
 <translation id="7619072057915878432">Hindi na-download ang <ph name="FILE_NAME" /> dahil sa mga problema sa network.</translation>
-<translation id="7626032353295482388">Welcome sa Chrome</translation>
+<translation id="4091243535051950917">Welcome sa Saulium</translation>
 <translation id="7628417132421583481">Pumunta sa Password Manager</translation>
 <translation id="7630202231528827509">URL ng provider</translation>
 <translation id="7638584964844754484">Maling passphrase</translation>
-<translation id="764047009170754705">Nakasara ang pag-opt in sa mga nahanap ng Chrome</translation>
+<translation id="2765528647897195715">Nakasara ang pag-opt in sa mga nahanap ng Saulium</translation>
 <translation id="7645712301713737707">I-customize ang layout ng iyong tab para lumabas sa itaas o sa gilid ng browser mo.</translation>
 <translation id="7646499124171960488">Binabalaan ka para sa mga hindi secure na pampublikong site</translation>
 <translation id="7655240423373329753">nakaraang 7 araw</translation>
@@ -1746,11 +1746,11 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7663320421139257046">Para magpatuloy, ishe-share ng <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> ang iyong <ph name="FIELDS_STRING" /> sa site na ito. Tingnan ang <ph name="BEGIN_LINK1" />patakaran sa privacy<ph name="END_LINK1" /> ng site na ito.</translation>
 <translation id="766587987807204883">Lalabas dito ang mga artikulong mababasa mo kahit offline ka</translation>
 <translation id="7666185984446444960">Isinara ang <ph name="TAB_GROUPS_AND_TABS_PART" /></translation>
-<translation id="767157537088426800">Mag-sign in sa site na ito at sa Chrome para makuha ang iyong mga password at higit pa sa lahat ng device mo</translation>
+<translation id="5334435971075568785">Mag-sign in sa site na ito at sa Saulium para makuha ang iyong mga password at higit pa sa lahat ng device mo</translation>
 <translation id="7682724950699840886">Subukan ang mga sumusunod na tip: tiyaking may sapat na espasyo sa iyong device, at subukang mag-export muli.</translation>
-<translation id="7690596512217303514">Hindi mabuksan ng iyong device ang Chrome. Para ayusin ang isyu, i-download ang pinakabagong update sa Chrome sa iyong app store.</translation>
+<translation id="8343557775455825340">Hindi mabuksan ng iyong device ang Saulium. Para ayusin ang isyu, i-download ang pinakabagong update sa Saulium sa iyong app store.</translation>
 <translation id="7692761875510935111">Mabilis na buksan sa browser. Para i-edit ang shortcut na ito, pindutin ito nang matagal.</translation>
-<translation id="7695270712963178084">Chrome finds</translation>
+<translation id="3341370423124941271">Saulium finds</translation>
 <translation id="7695610746377249436">Gumagamit ang mga site, kasama ang Google, ng sariling paghuhusga kapag sumasagot sa ganitong request.</translation>
 <translation id="7697383401610880082">Handle sa pag-drag</translation>
 <translation id="7698359219371678927">Gumawa ng email sa <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. Membership sa <ph name="SUBSCRIPTION_NAME" />.</translation>
 <translation id="7707922173985738739">Gumamit ng mobile data</translation>
 <translation id="7708994397325774423">Kunin ang lahat ng password mo</translation>
-<translation id="7714077993070342304">Buksan ang menu ng Chrome</translation>
+<translation id="6086740592478208930">Buksan ang menu ng Saulium</translation>
 <translation id="7733878270780732638">Walang sapat na espasyo sa device.</translation>
 <translation id="7740287852186792672">Mga resulta sa paghahanap</translation>
 <translation id="7740996059027112821">Karaniwan</translation>
@@ -1779,7 +1779,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7792388396321542707">Ihinto ang pagbabahagi</translation>
 <translation id="780287761701992588">Makuha ang iyong mga bookmark, password, at higit pa sa lahat ng device mo</translation>
 <translation id="780301667611848630">Hindi salamat</translation>
-<translation id="7804364787702057554">Iyong account sa Chrome</translation>
+<translation id="4790701310153235986">Iyong account sa Saulium</translation>
 <translation id="7810647596859435254">Buksan gamit ang…</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Lahat ng file, may 1 file sa listahan}one{Lahat ng file, may # file sa listahan}other{Lahat ng file, may # na file sa listahan}}</translation>
 <translation id="7815484226266492798">Mahabang Screenshot</translation>
@@ -1802,7 +1802,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7866213166286285359">Magsalin ng mga page dito</translation>
 <translation id="7875915731392087153">Gumawa ng email</translation>
 <translation id="7876243839304621966">Alisin lahat</translation>
-<translation id="7886917304091689118">Gumagana sa Chrome</translation>
+<translation id="7287210608530560095">Gumagana sa Saulium</translation>
 <translation id="7887174313503389866">Magsagawa ng guided tour tungkol sa mga pangunahing kontrol sa privacy at seguridad. Para sa higit pang opsyon, pumunta sa mga indibidwal na setting.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 ang na-block ng iyong organisasyon}one{# ang na-block ng iyong organisasyon}other{# ang na-block ng iyong organisasyon}}</translation>
 <translation id="7914399737746719723">Na-install ang app</translation>
@@ -1810,7 +1810,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7919123827536834358">Awtomatikong isalin ang mga wikang ito</translation>
 <translation id="7926975587469166629">Nickname ng card</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Awtomatikong inaalis ng Chrome ang mga pahintulot sa mga site na inaabuso ang mga notification o hindi mo binisita kamakailan</translation>
+<translation id="6012236759941862461">Awtomatikong inaalis ng Saulium ang mga pahintulot sa mga site na inaabuso ang mga notification o hindi mo binisita kamakailan</translation>
 <translation id="7934668619883965330">Hindi ma-download ang file. Hindi sinusuportahan ang format ng file.</translation>
 <translation id="7951102827450076904">Palaging buksan ang mga na-download na PDF</translation>
 <translation id="7952148074468405586">Matuto pa tungkol sa <ph name="BEGIN_LINK" />impormasyong puwedeng tingnan o pamahalaan ng iyong organisasyon<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="7968982339740310781">Tingnan ang mga detalye</translation>
 <translation id="7969391000881506217">Petsa ng pag-expire*</translation>
 <translation id="7977451675950311423">Babalaan ka kung gagamit ka ng password na nakompromiso sa isang paglabag sa data.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Inalis ng Chrome ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Inalis ng Saulium ang mga pahintulot na ito dahil hindi ka bumisita kamakailan</translation>
 <translation id="799576009106109668">Makakapag-browse ka nang mas mabilis dahil aktibong naglo-load ng content batay sa kasalukuyan mong pagbisita sa webpage</translation>
 <translation id="7997875520309653083">Mag-swipe mula sa kanang gilid para bumalik</translation>
 <translation id="7998918019931843664">Muling buksan ang isinarang tab</translation>
@@ -1840,34 +1840,34 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8030852056903932865">Aprubahan</translation>
 <translation id="8032569120109842252">Sinusubaybayan</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, Piniling Naka-mute na Tab na Incognito</translation>
-<translation id="8036587585440959897">Puwedeng magdagdag ang ilang extension ng mga search engine sa Chrome.</translation>
+<translation id="6089517456754973132">Puwedeng magdagdag ang ilang extension ng mga search engine sa Saulium.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> (na) araw na lang ang natitira</translation>
 <translation id="8037801708772278989">Kakasuri lang</translation>
 <translation id="8038975372993801438">I-filter ayon sa panahon</translation>
 <translation id="804335162455518893">Hindi nakita ang SD card</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> tab na incognito}one{<ph name="TAB_COUNT_NORMAL" /> tab na incognito}other{<ph name="TAB_COUNT_NORMAL" /> na tab na incognito}}</translation>
 <translation id="8051695050440594747">Available ang <ph name="MEGABYTES" /> MB</translation>
-<translation id="8058746566562539958">Buksan sa bagong tab ng Chrome</translation>
+<translation id="76119167099742362">Buksan sa bagong tab ng Saulium</translation>
 <translation id="8062594758852531064">Na-extend na pag-preload:</translation>
 <translation id="8063895661287329888">Hindi naidagdag ang bookmark.</translation>
 <translation id="8064081231614696741">Pumili ng ibang folder</translation>
 <translation id="8066816452984416180">Mabilis na i-bookmark ang page na ito. Para i-edit ang shortcut na ito, pindutin ito nang matagal.</translation>
 <translation id="8068041627541121907">Gustong gamitin ng Gemini ang iyong mikropono</translation>
-<translation id="8072436850275034464">Puwede mong buksan ulit ang mga tab na isinara mo kamakailan kahit saan ka man gumagamit ng Chrome</translation>
+<translation id="7318245651787001991">Puwede mong buksan ulit ang mga tab na isinara mo kamakailan kahit saan ka man gumagamit ng Saulium</translation>
 <translation id="8073388330009372546">Buksan ang larawan sa bagong tab</translation>
 <translation id="8076492880354921740">Mga Tab</translation>
 <translation id="8078096376109663956">Magbahagi lang ng text</translation>
 <translation id="8078348702936632821">I-pin ang shortcut na ito</translation>
 <translation id="8079031581361219619">I-reload ang site?</translation>
 <translation id="8084285576995584326">Kontrolin ang data sa iyong Google Account</translation>
-<translation id="8084864785646838999">Posibleng hindi lumabas dito ang ilan sa iyong history. Buksan ang buong history sa Chrome para makita ang lahat ng iyong history sa Chrome. Gayundin, posibleng may iba pang uri ng history ng pag-browse ang iyong Google Account sa <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Posibleng hindi lumabas dito ang ilan sa iyong history. Buksan ang buong history sa Saulium para makita ang lahat ng iyong history sa Saulium. Gayundin, posibleng may iba pang uri ng history ng pag-browse ang iyong Google Account sa <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Para magbahagi sa mga taong nasa malapit, ipa-scan sa kanila ang QR Code na ito</translation>
 <translation id="8090732854597034573">Kung kailangan mo ng tulong, magpatulong sa iyong magulang</translation>
 <translation id="8101414242770404289">Walang tab mula sa <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Bottom sheet ng feature na promo na mga notification tungkol sa mga tip at mga hakbang sa paggamit</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Tumulong na pahusayin ang mga feature at performance ng Chrome</translation>
-<translation id="8110087112193408731">Ipakita sa Digital Wellness ang aktibidad mo sa Chrome?</translation>
+<translation id="9126896142850903942">Tumulong na pahusayin ang mga feature at performance ng Saulium</translation>
+<translation id="6873087727341951852">Ipakita sa Digital Wellness ang aktibidad mo sa Saulium?</translation>
 <translation id="8118117428362942925">Kung kailangan mo ng tulong, magpatulong sa iyong magulang (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Walang nakompromisong password sa device na ito</translation>
 <translation id="8122623268651408616">Ibinubukod-bukod ayon sa pinakabago</translation>
@@ -1913,7 +1913,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8259179246279078674">Dahil naka-encrypt ang mga na-preload na page, walang malalaman ang Google tungkol sa na-preload na content ng page. Malalaman ng mga server ng Google kung aling mga site ang pribadong pini-preload. Ginagamit lang ang impormasyong ito para i-preload ang mga page, at hindi ito naka-link sa iba pang impormasyon mula sa iyong Google Account.</translation>
 <translation id="8261506727792406068">I-delete</translation>
 <translation id="82619448491672958">Tingnan ang iba pang tab</translation>
-<translation id="8265730590513812063">Buksan ang menu ng Chrome</translation>
+<translation id="6526063653881878724">Buksan ang menu ng Saulium</translation>
 <translation id="8266753737658117282">Magpatuloy sa pamamagitan ng <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Lokasyon ng download</translation>
 <translation id="8271267069224406035">Iulat na spam</translation>
@@ -1943,14 +1943,14 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8393700583063109961">Ipadala ang mensahe</translation>
 <translation id="8398389123831319859">I-double tap at i-hold para lumipat sa Incognito</translation>
 <translation id="8401904657382223224">I-filter ayon sa host</translation>
-<translation id="8412037385861858490">Para ma-secure ang iyong trabaho sa Chrome, makikita o mapapamahalaan ng organisasyon mo ang ilang partikular na impormasyon kapag naka-sign in ka sa Chrome. <ph name="BEGIN_LINK" />Matuto pa<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Para ma-secure ang iyong trabaho sa Saulium, makikita o mapapamahalaan ng organisasyon mo ang ilang partikular na impormasyon kapag naka-sign in ka sa Saulium. <ph name="BEGIN_LINK" />Matuto pa<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Ipakita ang buong history</translation>
-<translation id="8413795581997394485">Nagpoprotekta laban sa mga site, download, at extension na kilalang mapanganib. Kapag bumisita ka sa isang site, magpapadala ang Chrome ng na-obfuscate na bahagi ng URL sa Google sa pamamagitan ng server ng privacy na nagha-hide ng IP address. Kung may gagawing kahina-hinala ang isang site, ipapadala rin ang mga buong URL at bahagi ng content page.</translation>
+<translation id="218714521281882484">Nagpoprotekta laban sa mga site, download, at extension na kilalang mapanganib. Kapag bumisita ka sa isang site, magpapadala ang Saulium ng na-obfuscate na bahagi ng URL sa Google sa pamamagitan ng server ng privacy na nagha-hide ng IP address. Kung may gagawing kahina-hinala ang isang site, ipapadala rin ang mga buong URL at bahagi ng content page.</translation>
 <translation id="8414396119627470038">Mag-sign in sa <ph name="SITE_ETLD_PLUS_ONE" /> gamit ang <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Dine-delete ang history, kasama ang nasa box para sa paghahanap</translation>
 <translation id="8419244640277402268">Isama</translation>
 <translation id="8422250855136581222">Walang tab sa device na ito</translation>
-<translation id="842386925677997438">Mga tool sa kaligtasan ng Chrome</translation>
+<translation id="1913852383802375130">Mga tool sa kaligtasan ng Saulium</translation>
 <translation id="8427875596167638501">Nakabukas nang kalahati ang tab na preview</translation>
 <translation id="8428213095426709021">Mga Setting</translation>
 <translation id="8430824733382774043">Ibahagi lang ang screenshot</translation>
@@ -1958,7 +1958,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8438566539970814960">Mas pahusayin ang mga paghahanap at pag-browse</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - Handa na ang wika, i-restart ang <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Walang available na kuwento</translation>
-<translation id="8443209985646068659">Hindi ma-update: Chrome</translation>
+<translation id="7053364503669129654">Hindi ma-update: Saulium</translation>
 <translation id="8443600937324357591">Ilipat ang tab sa ibang window</translation>
 <translation id="8445448999790540984">Hindi ma-export ang mga password</translation>
 <translation id="8446884382197647889">Matuto Pa</translation>
@@ -1968,7 +1968,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8455675988389029454">Makuha ang iyong mga bookmark, password, at higit pa sa lahat ng device mo</translation>
 <translation id="8458341576712814616">Shortcut</translation>
 <translation id="8458413889418591446">Para mabilis na makabalik sa mga site na binisita mo, i-sync ang iyong history at mga tab</translation>
-<translation id="84594714173170813">Patuloy na gamitin ang data ng Chrome sa iyong Google Account</translation>
+<translation id="2678728550805422527">Patuloy na gamitin ang data ng Saulium sa iyong Google Account</translation>
 <translation id="8460008946585880786">Mag-drag at mag-drop ng isang tab sa isa pa</translation>
 <translation id="8460448946170646641">Suriin ang mga pangunahing kontrol sa privacy at seguridad</translation>
 <translation id="8460932807646981183">Pamahalaan ang mga search engine at paghahanap sa site</translation>
@@ -1977,7 +1977,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8473863474539038330">Mga address at higit pa</translation>
 <translation id="847433688444405067">Mag-browse sa lahat ng device</translation>
 <translation id="8477178913400731244">Mag-delete ng data</translation>
-<translation id="8481771036036087705">Binuksan nang kalahati ang pag-opt in sa mga nahanap ng Chrome</translation>
+<translation id="5573573786579451158">Binuksan nang kalahati ang pag-opt in sa mga nahanap ng Saulium</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Walang hindi aktibong window</translation>
 <translation id="8493948351860045254">Magbakante ng espasyo</translation>
@@ -1993,7 +1993,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, Naka-multiselect na Naka-pin na Picture-in-Picture na Tab</translation>
 <translation id="8540136935098276800">Maglagay ng URL na tama ang pag-format</translation>
 <translation id="854522910157234410">Buksan ang page na ito</translation>
-<translation id="8551513938758868521">I-lock ang mga tab na Incognito kapag lumabas ka sa Chrome</translation>
+<translation id="3758186583818760252">I-lock ang mga tab na Incognito kapag lumabas ka sa Saulium</translation>
 <translation id="8559990750235505898">Mag-alok na magsalin ng mga page sa iba pang wika</translation>
 <translation id="8560602726703398413">Makita ang iyong listahan ng babasahin sa Mga Bookmark</translation>
 <translation id="85618473456579127">I-tap ang profile sa kanang bahagi sa itaas</translation>
@@ -2002,25 +2002,25 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8570677896027847510">Hindi secure na mada-download ang mga file</translation>
 <translation id="8571213806525832805">Huling 4 na linggo</translation>
 <translation id="8580435650274205305">Nire-require ang petsa ng pag-expire</translation>
-<translation id="8584698523080138290">Dalhin mo ang Chrome</translation>
+<translation id="7024742705546808308">Dalhin mo ang Saulium</translation>
 <translation id="8585103689515290060">Mga serbisyo ng autofill</translation>
-<translation id="8586116786993312006">I-tap para i-delete ang data ng pag-browse sa Chrome</translation>
+<translation id="7107352404802007401">I-tap para i-delete ang data ng pag-browse sa Saulium</translation>
 <translation id="859046281437143747">Subaybayan ang presyo mula sa button na Higit pang opsyon</translation>
 <translation id="859064343657890103">Na-delete ang grupo ng tab na <ph name="TAB_GROUP_TITLE" /></translation>
 <translation id="860043288473659153">Pangalan ng cardholder</translation>
-<translation id="8602358303461588329">Nakasara ang pag-sign in sa Chrome.</translation>
+<translation id="1436319371903381519">Nakasara ang pag-sign in sa Saulium.</translation>
 <translation id="860282621117673749">Mga alerto sa pagbaba ng presyo</translation>
 <translation id="8611922158252451755">Mae-edit ng sinumang may link ang lahat ng tab, kaya mag-ingat sa pag-share. Mag-e-expire ang link sa loob ng 48 oras.</translation>
 <translation id="8616006591992756292">Maaaring may iba pang anyo ng history ng pag-browse ang iyong Google Account sa <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">Google Search AI Mode at mga nakakonektang app</translation>
 <translation id="8626572875733549102">Isalin sa <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Buksan ang menu ng Chrome &gt; Mga Setting</translation>
+<translation id="2724427073610762371">Buksan ang menu ng Saulium &gt; Mga Setting</translation>
 <translation id="8634050254805484913">Naka-hide sa maliliit na screen</translation>
 <translation id="8635399646025169806">Panatilihin ang grupo ng tab?</translation>
 <translation id="8636825310635137004">Upang makuha ang iyong mga tab mula sa iba mo pang mga device, i-on ang pag-sync.</translation>
 <translation id="8639963783467694461">Mga setting ng autofill</translation>
-<translation id="8642256427178803328">I-on ang I-lock ang mga tab na Incognito kapag umalis ka sa Chrome</translation>
-<translation id="8644482734962137770">Kailangan ng Gemini ng pahintulot para magamit ang Chrome</translation>
+<translation id="7916787086044785464">I-on ang I-lock ang mga tab na Incognito kapag umalis ka sa Saulium</translation>
+<translation id="9016994599341136803">Kailangan ng Gemini ng pahintulot para magamit ang Saulium</translation>
 <translation id="8653883575875371543">Ipakita ang Gemini sa toolbar</translation>
 <translation id="8662474268934425487">Mag-sign in sa <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">May ganito nang pangalan ng file</translation>
@@ -2037,7 +2037,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8715300232952757586">Isasara ang <ph name="TAB_TITLE" /></translation>
 <translation id="8723453889042591629">Mabilis na isalin ang page na ito. Para i-edit ang shortcut na ito, pindutin ito nang matagal.</translation>
 <translation id="8725066075913043281">Subukan ulit</translation>
-<translation id="8727043961453758442">Sulitin ang Chrome</translation>
+<translation id="1023254228725788259">Sulitin ang Saulium</translation>
 <translation id="8728810647305130936">Magbukas ng mga bagong tab</translation>
 <translation id="8731268612289859741">Panseguridad na code</translation>
 <translation id="8738163682604285902">Tingnan ang Reading mode?</translation>
@@ -2046,8 +2046,8 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="874918643257405732">I-bookmark ang tab na ito</translation>
 <translation id="8754448020583829686">Kopyahin nang walang link</translation>
 <translation id="8756969031206844760">I-update ang password?</translation>
-<translation id="8765470054473112089">Kapag nag-type ka sa address bar o sa box para sa paghahanap, ipapadala ng Chrome kung ano ang tina-type mo sa iyong default na search engine para makakuha ng mas magagandang suhestyon. Naka-off ito sa Incognito.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Nakakita ang Chrome ng mahinang password na puwede mo pang palakasin}one{Nakakita ang Chrome ng # mahinang password na puwede mo pang palakasin}other{Nakakita ang Chrome ng # na mahinang password na puwede mo pang palakasin}}</translation>
+<translation id="3466212910935332964">Kapag nag-type ka sa address bar o sa box para sa paghahanap, ipapadala ng Saulium kung ano ang tina-type mo sa iyong default na search engine para makakuha ng mas magagandang suhestyon. Naka-off ito sa Incognito.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Nakakita ang Saulium ng mahinang password na puwede mo pang palakasin}one{Nakakita ang Saulium ng # mahinang password na puwede mo pang palakasin}other{Nakakita ang Saulium ng # na mahinang password na puwede mo pang palakasin}}</translation>
 <translation id="8766529642647037772">Gumawa ng naka-highlight na link gaya nito?</translation>
 <translation id="8769783688897433958">Tingnan ang impormasyon at mga pahintulot ng site</translation>
 <translation id="8786293874273448556">Kailangan ng <ph name="WEBSITE" /> ang iyong pahintulot para mapatakbo ang <ph name="COUNT" /> (na) extension</translation>
@@ -2057,7 +2057,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8803526663383843427">Kapag naka-on</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Na-save ang item sa iyong Google Account na <ph name="ACCOUNT_EMAIL" />.}one{Na-save ang mga item sa iyong Google Account na <ph name="ACCOUNT_EMAIL" />.}other{Na-save ang mga item sa iyong Google Account na <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">Panatilihin ang grupo</translation>
-<translation id="880967149107462122">Pumunta sa Mga Setting ng Chrome</translation>
+<translation id="8070222636726928889">Pumunta sa Mga Setting ng Saulium</translation>
 <translation id="8812260976093120287">Sa ilang website, maaari kang magbayad sa iyong device gamit ang mga sinusuportahang app sa pagbabayad sa itaas.</translation>
 <translation id="8816556050903368450">Kasama ang link na: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Hindi puwedeng tingnan ang content ng tab na preview.</translation>
@@ -2072,7 +2072,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8856607253650333758">Makakuha ng mga paglalarawan</translation>
 <translation id="8863714995118816041">Pinayagan ulit ang mga pahintulot para sa <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">Ibinabahagi ang <ph name="TAB_NAME" /> sa <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Data ng Chrome sa iyong account</translation>
+<translation id="7463236835816626681">Data ng Saulium sa iyong account</translation>
 <translation id="886968456388055613">I-filter ayon sa kung sino ang nag-browse</translation>
 <translation id="8872506776304248286">Buksan sa app</translation>
 <translation id="8880275451109933094">Dalawang page na view</translation>
@@ -2087,7 +2087,7 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8922289737868596582">I-download ang mga page mula sa button na Higit pang opsyon para magamit ang mga ito offline</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Matuto Pa<ph name="END_LINK" /></translation>
 <translation id="892496902842311796">Handa na ang <ph name="LANG" /></translation>
-<translation id="8937772741022875483">Alisin sa Digital Wellness ang aktibidad mo sa Chrome?</translation>
+<translation id="8234907766150593988">Alisin sa Digital Wellness ang aktibidad mo sa Saulium?</translation>
 <translation id="8942627711005830162">Buksan sa ibang window</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - Hindi ma-download ang wikang ito. Subukan ulit sa ibang pagkakataon.</translation>
 <translation id="8945348199139712719">I-paste at puntahan ang nakopyang text</translation>
@@ -2101,32 +2101,32 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="8970887620466824814">Nagkaproblema.</translation>
 <translation id="8972098258593396643">I-download sa default na folder?</translation>
 <translation id="8987736167266086032">Bumalik kung saan ka tumigil</translation>
-<translation id="8992769679401294069">Naka-encrypt ang iyong data gamit ang passphrase mo. Ilagay ito para magamit at ma-save ang data sa Chrome sa iyong Google Account.</translation>
+<translation id="6509468700956741793">Naka-encrypt ang iyong data gamit ang passphrase mo. Ilagay ito para magamit at ma-save ang data sa Saulium sa iyong Google Account.</translation>
 <translation id="8993760627012879038">Magbukas ng bagong tab sa Incognito mode</translation>
 <translation id="8995521496079646922">Gagamitin ang mga app na pinili mo bilang default. Kung may app na wala pa sa device, ida-download ito sa ilang sandali.</translation>
 <translation id="8996847606757455498">Pumili ng ibang provider</translation>
 <translation id="8998837250940831980">Hindi ma-minimize ang tab. Subukan ulit sa ibang pagkakataon.</translation>
 <translation id="9000089900434778519"><ph name="DSE_NAME" /> ang iyong search engine. Tingnan ang mga tagubilin nito para sa pag-delete sa iyong history ng paghahanap, kung naaangkop.</translation>
-<translation id="9001604755921395912">Buksan sa Incognito Chrome tab</translation>
+<translation id="3794801028801786131">Buksan sa Incognito Saulium tab</translation>
 <translation id="9010094279589497751">Mabilis na buksan ang Gemini kapag kailangan mo ito</translation>
 <translation id="9012585441087414258">Nagpoprotekta laban sa mga site, download, at extension na kilalang mapanganib. Kung may kahina-hinalang ginagawa ang isang page, ipinapadala sa Ligtas na Pag-browse sa Google ang mga URL at bit ng content ng page.</translation>
 <translation id="9015111999662965458">Para matiyak na magagamit nang ligtas ang device na ito, posibleng kailanganing tingnan ng iyong organisasyon ang impormasyon tungkol sa operating system, browser, mga setting nito, at kung anong software ang naka-install sa device</translation>
 <translation id="9019199799064251516">Magpatuloy nang walang lock ng profile ng kotse?</translation>
 <translation id="9022774213089566801">Madalas na binibisita</translation>
-<translation id="9024318700713112071">Itakda ang Chrome bilang iyong default</translation>
+<translation id="7990395882231134838">Itakda ang Saulium bilang iyong default</translation>
 <translation id="9027728231343310283">I-undo ang <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Ilipat sa\u2026</translation>
 <translation id="9038316201889095704">Naka-disable ang Hanapin sa page habang may mga hindi na-save na pagbabago.</translation>
 <translation id="904146253922032365">Pindutin nang matagal para ipakita ang mga tab nang patayo</translation>
 <translation id="9042893549633094279">Privacy at seguridad</translation>
-<translation id="9047347135558855162">Mabilis na magsimula ng paghahanap sa Chrome</translation>
+<translation id="6743522563461811347">Mabilis na magsimula ng paghahanap sa Saulium</translation>
 <translation id="9050666287014529139">Passphrase</translation>
 <translation id="9057030985451135243">Matuto tungkol sa mga naka-share na grupo ng tab</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, Piniling Naka-pin na Picture-in-Picture na Tab</translation>
 <translation id="9063400323119781058">Na-unsubscribe</translation>
 <translation id="9063523880881406963">I-off ang Hilingin ang site sa desktop</translation>
 <translation id="9065203028668620118">I-edit</translation>
-<translation id="9065383040763568503">Naka-store na data na sa tingin ng Chrome ay hindi mahalaga (hal. mga site na walang naka-save na setting o hindi mo madalas bisitahin)</translation>
+<translation id="2015965869110495422">Naka-store na data na sa tingin ng Saulium ay hindi mahalaga (hal. mga site na walang naka-save na setting o hindi mo madalas bisitahin)</translation>
 <translation id="9067341854474068781">Binuksan nang buo ang sheet na walang passkey</translation>
 <translation id="906781307897697745">sa <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, Naka-multiselect at Naka-pin na Tab na Incognito na May Naririnig na Audio</translation>
@@ -2137,8 +2137,8 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Hindi nase-save sa Incognito ang mga site na binibisita mo</translation>
 <translation id="9086455579313502267">Hindi magawang ma-access ang network</translation>
-<translation id="9093915805850895575">Buksan sa window ng Chrome</translation>
-<translation id="909756639352028172">Para makuha ang pinakamahusay na naka-personalize na experience, isama ang Chrome sa Aktibidad sa Web at App at mga naka-link na serbisyo ng Google</translation>
+<translation id="1007388501703988306">Buksan sa window ng Saulium</translation>
+<translation id="1438554983318736670">Para makuha ang pinakamahusay na naka-personalize na experience, isama ang Saulium sa Aktibidad sa Web at App at mga naka-link na serbisyo ng Google</translation>
 <translation id="9099674669267916096">Bilang ng page</translation>
 <translation id="9100610230175265781">Kinakailangan ang passphrase</translation>
 <translation id="9101137867221042551">Pamamahala</translation>
@@ -2159,14 +2159,14 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="916607977885256133">Picture in Picture</translation>
 <translation id="9168847423516963845">Ilipat ang address bar sa ibaba</translation>
 <translation id="9169507124922466868">Nakabukas nang kalahati ang history ng pag-navigate</translation>
-<translation id="9174218240999351230">Para magawa ang iyong mga gawain, payagan ang Gemini na gamitin ang awtomatikong pag-browse ng Chrome sa device na ito</translation>
-<translation id="9183563643084679152">Nag-scan ka ng QR code para mag-sign in sa Chrome. Makukuha mo ang mga password, bookmark, at higit pa mula sa account na ito.</translation>
+<translation id="1467006892270961946">Para magawa ang iyong mga gawain, payagan ang Gemini na gamitin ang awtomatikong pag-browse ng Saulium sa device na ito</translation>
+<translation id="7218813329435351985">Nag-scan ka ng QR code para mag-sign in sa Saulium. Makukuha mo ang mga password, bookmark, at higit pa mula sa account na ito.</translation>
 <translation id="9189607089796819144">Gusto mo bang i-download pa rin ang "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />)?</translation>
 <translation id="9190276265094487094">Makikita mo ang iyong history sa lahat ng naka-sync mong device, para maipagpatuloy mo ang iyong ginagawa</translation>
 <translation id="9190355771000652811">Sa address bar, gamitin ang keyboard shortcut na ito kasama ng mga shortcut para sa mga search engine at paghahanap sa site.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, Naka-pin na Napiling Tab na Incognito</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Nagsuri 1 minuto ang nakalipas}one{Nagsuri # minuto ang nakalipas}other{Nagsuri # na minuto ang nakalipas}}</translation>
-<translation id="9199610579638564405">Mag-sign in sa site na ito at sa Chrome para makuha ang iyong naka-save na impormasyon at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
+<translation id="7859574231672700232">Mag-sign in sa site na ito at sa Saulium para makuha ang iyong naka-save na impormasyon at higit pa mula sa <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Mag-download mula sa site na ito?</translation>
 <translation id="9204836675896933765">1 file ang natitira</translation>
 <translation id="9205933215779845960">Hindi makita ang page na iyon. Suriin ang iyong spelling o subukang maghanap sa <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="9213433120051936369">I-customize ang hitsura</translation>
 <translation id="9218430445555521422">Itakda bilang default</translation>
 <translation id="9219103736887031265">Mga Larawan</translation>
-<translation id="922152298093051471">I-customize ang Chrome</translation>
-<translation id="924447568950697217">Gawing default mong browser ang Chrome</translation>
-<translation id="926205370408745186">Alisin sa Digital Wellness ang iyong aktibidad sa Chrome</translation>
-<translation id="927968626442779827">Gamitin ang Lite mode sa Google Chrome</translation>
+<translation id="4661254527180574792">I-customize ang Saulium</translation>
+<translation id="6348606825499637409">Gawing default mong browser ang Saulium</translation>
+<translation id="53906863331482800">Alisin sa Digital Wellness ang iyong aktibidad sa Saulium</translation>
+<translation id="2804983616447141005">Gamitin ang Lite mode sa Saulium</translation>
 <translation id="930124987204876019">I-delete ang history, cookies, data ng site, cache…</translation>
 <translation id="930834144334005936">I-reset ang kasalukuyang mode na <ph name="MODE_NAME" /> sa Search</translation>
 <translation id="938850635132480979">Error: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Para baguhin ang setting na ito, <ph name="BEGIN_LINK" />i-delete ang data sa Ch
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, Naka-pin na Picture-in-Picture na Tab na Incognito</translation>
 <translation id="945522503751344254">Magpadala ng feedback</translation>
 <translation id="948276827484905248">Gumawa ng QR code</translation>
-<translation id="95817756606698420">Maaaring gamitin ng Chrome ang <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> para sa paghahanap sa China. Maaari mo itong baguhin sa <ph name="BEGIN_LINK" />Mga Setting<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Nire-require sa iyo ng organisasyon mo na mag-sign in para magamit ang Chrome.</translation>
+<translation id="8890915267409924961">Maaaring gamitin ng Saulium ang <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> para sa paghahanap sa China. Maaari mo itong baguhin sa <ph name="BEGIN_LINK" />Mga Setting<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">Nire-require sa iyo ng organisasyon mo na mag-sign in para magamit ang Saulium.</translation>
 <translation id="961856697154696964">I-delete ang browsing data</translation>
 <translation id="963246339335003378">Buksan ang Task Manager</translation>
 <translation id="966337994629449077">Naka-sign in ka bilang <ph name="FROM_EMAIL" />.\n\nPara magpatuloy mula sa iyong computer, lumipat sa <ph name="TO_EMAIL" />. Makukuha mo ang mga password, bookmark, at higit pa mula sa account na ito.</translation>

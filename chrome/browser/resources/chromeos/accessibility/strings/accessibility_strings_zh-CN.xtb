@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">取消</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">没有下一个 4 级标题</translation>
-<translation id="1212770441379271564">以下这些实用的快捷键并不是 ChromeVox 命令，但能够帮助您充分利用 Chrome。
+<translation id="930352430233493729">以下这些实用的快捷键并不是 ChromeVox 命令，但能够帮助您充分利用 Saulium。
     要移到下一个可操作项（例如按钮和链接），请按 Tab 键。要移到上一个可操作项，请按 Shift+Tab。
-    要进入 Chrome 浏览器的地址框（也称为多功能框），请按 Ctrl+L。
+    要进入 Saulium 浏览器的地址框（也称为多功能框），请按 Ctrl+L。
     要自动打开并转到新标签页，请按 Ctrl+T。您的光标将会位于新标签页的多功能框内。
     要关闭标签页，请按 Ctrl+W。
     要转到下一个打开的标签页，请按 Ctrl+Tab。
-    要打开 Chrome 浏览器菜单，请按 Alt+F。</translation>
-<translation id="1213216066620407844">ChromeVox - 为Chrome提供语音功能</translation>
+    要打开 Saulium 浏览器菜单，请按 Alt+F。</translation>
+<translation id="660094910183740780">ChromeVox - 为Chrome提供语音功能</translation>
 <translation id="1225969361094801578">暗岩灰色</translation>
 <translation id="122928249241119550">移到上一句</translation>
 <translation id="1230503547248836149">文本选择区域的开头</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">语法错误</translation>
 <translation id="2603828437139726540">前移 1 个字符</translation>
 <translation id="2619052155095999743">插入</translation>
-<translation id="2619344480613750862">您还可在屏幕上的各部分之间移动。例如，您可在启动器、任务栏和 Chrome 标签页之间移动。若要移至下一部分，请用 4 根手指从左向右滑动屏幕。请立即尝试此手势以继续。</translation>
+<translation id="6862285010967381303">您还可在屏幕上的各部分之间移动。例如，您可在启动器、任务栏和 Saulium 标签页之间移动。若要移至下一部分，请用 4 根手指从左向右滑动屏幕。请立即尝试此手势以继续。</translation>
 <translation id="2624431853467395961">打开学习模式</translation>
 <translation id="2626530649491650971">可点击</translation>
 <translation id="263637551280112393">按搜索键+Shift+空格键</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">先说“大写”，后读字母</translation>
 <translation id="7533226154149229506">亮金黄色</translation>
 <translation id="7543255924852002459">舍弃标签</translation>
-<translation id="7552432549459840808">实用的 Chrome 快捷键</translation>
+<translation id="4968346463330219220">实用的 Saulium 快捷键</translation>
 <translation id="7553679324939294712">在“<ph name="BEFORE_PHRASE" />”前面插入“<ph name="INSERT_PHRASE" />”</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">黑色</translation>

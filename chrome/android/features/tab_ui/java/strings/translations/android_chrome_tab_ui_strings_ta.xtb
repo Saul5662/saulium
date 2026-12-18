@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> வாரத்திற்கு முன் உருவாக்கப்பட்டது}other{<ph name="NUM_WEEKS_MANY" /> வாரங்களுக்கு முன் உருவாக்கப்பட்டது}}</translation>
 <translation id="1063300264396686489">பிற சாதனங்களில் உருவாக்கப்பட்டிருக்கும் பக்கக் குழுக்களைத் தானாகத் திற</translation>
 <translation id="1075622780330595106">உங்கள் <ph name="NUMBER_OF_TABS" /> தாவல்கள் சமீபத்தில் பயன்படுத்தவில்லை. அவற்றை மூடவா?</translation>
-<translation id="1089791933924803646">பிற ஆப்ஸில் Chrome பரிந்துரைகளைக் காட்டு</translation>
+<translation id="3809566496325030709">பிற ஆப்ஸில் Saulium பரிந்துரைகளைக் காட்டு</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> ஆண்டிற்கு முன் உருவாக்கப்பட்டது}other{<ph name="NUM_YEARS_MANY" /> ஆண்டுகளுக்கு முன் உருவாக்கப்பட்டது}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{செயலில் இல்லாத பக்கங்களும் குழுக்களும் 1 மாதத்திற்குப் பிறகு நீக்கப்படும்}other{செயலில் இல்லாத பக்கங்களும் குழுக்களும் <ph name="MONTH_COUNT_MANY" /> மாதங்களுக்குப் பிறகு நீக்கப்படும்}}</translation>
 <translation id="1173894706177603556">பெயர் மாற்று</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">முழுத்திரை கட்டத்தை மூடு</translation>
 <translation id="5076161749301278626">ஸ்டோருக்குக் கிடைத்த கருத்துகளைப் பார்க்க வேண்டுமா?</translation>
 <translation id="5161254044473106830">தலைப்பு அவசியம்</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{செயலில் இல்லாத பக்கங்களையும் பக்கக் குழுக்களையும் <ph name="AUTO_DELETE_DELAY_ONE" /> மாதத்திற்குப் பிறகு Chrome தானாகவே மூடும். இதை நீங்கள் அமைப்புகளில் மாற்றலாம்.}other{செயலில் இல்லாத பக்கங்களையும் பக்கக் குழுக்களையும் <ph name="AUTO_DELETE_DELAY_MANY" /> மாதங்களுக்குப் பிறகு Chrome தானாகவே மூடும். இதை நீங்கள் அமைப்புகளில் மாற்றலாம்.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{செயலில் இல்லாத பக்கங்களையும் பக்கக் குழுக்களையும் <ph name="AUTO_DELETE_DELAY_ONE" /> மாதத்திற்குப் பிறகு Saulium தானாகவே மூடும். இதை நீங்கள் அமைப்புகளில் மாற்றலாம்.}other{செயலில் இல்லாத பக்கங்களையும் பக்கக் குழுக்களையும் <ph name="AUTO_DELETE_DELAY_MANY" /> மாதங்களுக்குப் பிறகு Saulium தானாகவே மூடும். இதை நீங்கள் அமைப்புகளில் மாற்றலாம்.}}</translation>
 <translation id="5254233580564156835">நினைவக உபயோகம்: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">உங்கள் கடைசிப் பக்கம்</translation>
 <translation id="5380159289133845234">நகல் பக்கங்களைக் காப்பிடு</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{<ph name="COLOR_NAME" /> வண்ணத்தில் <ph name="TABS_COUNT_ONE" /> பக்கத்துடன் உள்ள பக்கக் குழுவை மூடும்.}other{<ph name="COLOR_NAME" /> வண்ணத்தில் <ph name="TABS_COUNT_MANY" /> பக்கங்களுடன் உள்ள பக்கக் குழுவை மூடும்.}}</translation>
 <translation id="5556417849629758491">ஸ்டோர் தகவலைப் பார்ப்பதற்கான விருப்பம் திரையின் மேற்பகுதிக்கு அருகில் உள்ளது</translation>
 <translation id="5627941783489838464">பக்க மாற்றங்கள் இல்லை</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chrome இணைப்பு: <ph name="TABS_COUNT_ONE" />}other{Chrome இணைப்புகள்: <ph name="TABS_COUNT_MANY" />}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Saulium இணைப்பு: <ph name="TABS_COUNT_ONE" />}other{Saulium இணைப்புகள்: <ph name="TABS_COUNT_MANY" />}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{பக்கத்தை இடதுபுறம் நகர்த்து}other{பக்கங்களை இடதுபுறம் நகர்த்து}}</translation>
 <translation id="5746204836956568669">விரைவாக வேலைசெய்ய <ph name="NUMBER_OF_TABS" /> பக்கங்களைக் குழுவாக்க வேண்டுமா?</translation>
 <translation id="5773295109010386583">செயலில் இல்லாதவற்றைத் தானாக மூடு</translation>

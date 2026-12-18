@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Δημιουργήθηκε πριν από <ph name="NUM_WEEKS_ONE" /> εβδομάδα}other{Δημιουργήθηκε πριν από <ph name="NUM_WEEKS_MANY" /> εβδομάδες}}</translation>
 <translation id="1063300264396686489">Αυτόματο άνοιγμα ομάδων καρτελών από άλλες συσκευές</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> από τις καρτέλες σας δεν έχουν χρησιμοποιηθεί πρόσφατα. Κλείσιμο αυτών των καρτελών;</translation>
-<translation id="1089791933924803646">Λήψη προτάσεων Chrome σε άλλες εφαρμογές</translation>
+<translation id="3809566496325030709">Λήψη προτάσεων Saulium σε άλλες εφαρμογές</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Δημιουργήθηκε πριν από <ph name="NUM_YEARS_ONE" /> έτος}other{Δημιουργήθηκε πριν από <ph name="NUM_YEARS_MANY" /> έτη}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Οι ανενεργές καρτέλες και ομάδες θα κλείσουν μετά από 1 μήνα}other{Οι ανενεργές καρτέλες και ομάδες θα κλείσουν μετά από <ph name="MONTH_COUNT_MANY" /> μήνες}}</translation>
 <translation id="1173894706177603556">Μετονομασία</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Απόκρυψη πλέγματος πλήρους οθόνης</translation>
 <translation id="5076161749301278626">Εμφάνιση αξιολογήσεων καταστήματος;</translation>
 <translation id="5161254044473106830">Απαιτείται τίτλος</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Το Chrome κλείνει αυτόματα τις ανενεργές καρτέλες και τις ομάδες καρτελών μετά από <ph name="AUTO_DELETE_DELAY_ONE" /> μήνα. Μπορείτε να αλλάξετε αυτή την επιλογή στις ρυθμίσεις.}other{Το Chrome κλείνει αυτόματα τις ανενεργές καρτέλες και τις ομάδες καρτελών μετά από <ph name="AUTO_DELETE_DELAY_MANY" /> μήνες. Μπορείτε να αλλάξετε αυτή την επιλογή στις ρυθμίσεις.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Το Saulium κλείνει αυτόματα τις ανενεργές καρτέλες και τις ομάδες καρτελών μετά από <ph name="AUTO_DELETE_DELAY_ONE" /> μήνα. Μπορείτε να αλλάξετε αυτή την επιλογή στις ρυθμίσεις.}other{Το Saulium κλείνει αυτόματα τις ανενεργές καρτέλες και τις ομάδες καρτελών μετά από <ph name="AUTO_DELETE_DELAY_MANY" /> μήνες. Μπορείτε να αλλάξετε αυτή την επιλογή στις ρυθμίσεις.}}</translation>
 <translation id="5254233580564156835">Χρήση μνήμης: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Η τελευταία καρτέλα σας</translation>
 <translation id="5380159289133845234">Αρχειοθέτηση διπλότυπων καρτελών</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Κλείσιμο ομάδας καρτελών με <ph name="TABS_COUNT_ONE" /> καρτέλα, χρώμα <ph name="COLOR_NAME" />.}other{Κλείσιμο ομάδας καρτελών με <ph name="TABS_COUNT_MANY" /> καρτέλες, χρώμα <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Δείτε πληροφορίες καταστήματος, η επιλογή είναι διαθέσιμη στο επάνω μέρος της οθόνης</translation>
 <translation id="5627941783489838464">Δεν υπάρχουν ενημερώσεις καρτελών</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> σύνδεσμος από το Chrome}other{<ph name="TABS_COUNT_MANY" /> σύνδεσμοι από το Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> σύνδεσμος από το Saulium}other{<ph name="TABS_COUNT_MANY" /> σύνδεσμοι από το Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Μετακίνηση καρτέλας προς τα αριστερά}other{Μετακίνηση καρτελών προς τα αριστερά}}</translation>
 <translation id="5746204836956568669">Να ομαδοποιηθούν <ph name="NUMBER_OF_TABS" /> καρτέλες για ταχύτερη εργασία;</translation>
 <translation id="5773295109010386583">Αυτόματο κλείσιμο ανενεργών στοιχείων</translation>

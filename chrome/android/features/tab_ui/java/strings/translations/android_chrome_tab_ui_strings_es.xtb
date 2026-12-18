@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Creado hace <ph name="NUM_WEEKS_ONE" /> semana}other{Creado hace <ph name="NUM_WEEKS_MANY" /> semanas}}</translation>
 <translation id="1063300264396686489">Abrir automáticamente grupos de pestañas de otros dispositivos</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> de las pestañas no se han usado recientemente. ¿Quieres cerrarlas?</translation>
-<translation id="1089791933924803646">Recibe sugerencias de Chrome en otras aplicaciones</translation>
+<translation id="3809566496325030709">Recibe sugerencias de Saulium en otras aplicaciones</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Creado hace <ph name="NUM_YEARS_ONE" /> año}other{Creado hace <ph name="NUM_YEARS_MANY" /> años}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Las pestañas y los grupos inactivos se cerrarán al cabo de 1 mes.}other{Las pestañas y los grupos inactivos se cerrarán al cabo de <ph name="MONTH_COUNT_MANY" /> meses.}}</translation>
 <translation id="1173894706177603556">Cambiar nombre</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Ocultar la cuadrícula en pantalla completa</translation>
 <translation id="5076161749301278626">¿Ver reseñas sobre la tienda?</translation>
 <translation id="5161254044473106830">Título obligatorio</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome cierra automáticamente las pestañas y los grupos de pestañas inactivos después de <ph name="AUTO_DELETE_DELAY_ONE" /> mes. Puedes cambiar esta opción en la configuración.}other{Chrome cierra automáticamente las pestañas y los grupos de pestañas inactivos después de <ph name="AUTO_DELETE_DELAY_MANY" /> meses. Puedes cambiar esta opción en la configuración.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium cierra automáticamente las pestañas y los grupos de pestañas inactivos después de <ph name="AUTO_DELETE_DELAY_ONE" /> mes. Puedes cambiar esta opción en la configuración.}other{Saulium cierra automáticamente las pestañas y los grupos de pestañas inactivos después de <ph name="AUTO_DELETE_DELAY_MANY" /> meses. Puedes cambiar esta opción en la configuración.}}</translation>
 <translation id="5254233580564156835">Uso de memoria: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Tu última pestaña</translation>
 <translation id="5380159289133845234">Archivar pestañas duplicadas</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Cerrar el grupo de pestañas con <ph name="TABS_COUNT_ONE" /> pestaña de color <ph name="COLOR_NAME" />.}other{Cerrar el grupo de pestañas con <ph name="TABS_COUNT_MANY" /> pestañas de color <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Ver información de la tienda, opción disponible cerca de la parte superior de la pantalla</translation>
 <translation id="5627941783489838464">No hay actualizaciones de pestañas</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> enlace de Chrome}other{<ph name="TABS_COUNT_MANY" /> enlaces de Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> enlace de Saulium}other{<ph name="TABS_COUNT_MANY" /> enlaces de Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Mover pestaña a la izquierda}other{Mover pestañas a la izquierda}}</translation>
 <translation id="5746204836956568669">¿Agrupar <ph name="NUMBER_OF_TABS" /> pestañas para trabajar más rápido?</translation>
 <translation id="5773295109010386583">Cerrar automáticamente los elementos inactivos</translation>

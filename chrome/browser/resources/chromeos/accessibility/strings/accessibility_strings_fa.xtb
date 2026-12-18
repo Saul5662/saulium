@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">لغو</translation>
 <translation id="1206619573307042055">محتوای متحرک</translation>
 <translation id="1207086294218137981">عنوان سطح ۴ بعدی وجود ندارد</translation>
-<translation id="1212770441379271564">‏چند میان‌بر بعدی در میان فرمان‌های ChromeVox نیستند، اما برای استفاده بهتر از Chrome خیلی مفید هستند.
+<translation id="930352430233493729">‏چند میان‌بر بعدی در میان فرمان‌های ChromeVox نیستند، اما برای استفاده بهتر از Saulium خیلی مفید هستند.
 برای پیمایش رو به‌جلو در بین موارد کنش‌دار مثل دکمه‌ها و پیوندها، کلید Tab را فشار دهید. برای پیمایش رو به‌عقب، Shift+Tab را فشار دهید.
-برای وارد شدن به کادر نشانی مرورگر Chrome (که omnibox هم گفته می‌شود)، Control + L را فشار دهید.
+برای وارد شدن به کادر نشانی مرورگر Saulium (که omnibox هم گفته می‌شود)، Control + L را فشار دهید.
 برای باز کردن و رفتن به برگه جدید به‌طور خودکار، Control+T را فشار دهید. مکان‌نما در omnibox قرار خواهد گرفت. 
 برای بستن برگه، Control+W را فشار دهید. 
 برای حرکت رو به‌جلو میان برگه‌های باز، از Control+Tab استفاده کنید. 
-برای باز کردن منو مرورگر Chrome، کلیدهای Alt+F را فشار دهید.</translation>
-<translation id="1213216066620407844">‏ChromeVox - ارائه صدا به Chrome</translation>
+برای باز کردن منو مرورگر Saulium، کلیدهای Alt+F را فشار دهید.</translation>
+<translation id="660094910183740780">‏ChromeVox - ارائه صدا به Saulium</translation>
 <translation id="1225969361094801578">سربی تیره</translation>
 <translation id="122928249241119550">به جمله قبلی برو</translation>
 <translation id="1230503547248836149">شروع بخش انتخاب‌شده</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">خطای دستور زبانی</translation>
 <translation id="2603828437139726540">یک نویسه به جلو بروید</translation>
 <translation id="2619052155095999743">درج</translation>
-<translation id="2619344480613750862">‏همچنین می‌توانید بین بخش‌های صفحه جابه‌جا شوید. برای مثال، می‌توانید بین راه‌انداز، قفسه، و برگه‌های Chrome جابه‌جا شوید. برای اینکه به بخش بعدی بروید، با چهار انگشت تند از چپ به راست بکشید. برای ادامه، اکنون آن را امتحان کنید.</translation>
+<translation id="6862285010967381303">‏همچنین می‌توانید بین بخش‌های صفحه جابه‌جا شوید. برای مثال، می‌توانید بین راه‌انداز، قفسه، و برگه‌های Saulium جابه‌جا شوید. برای اینکه به بخش بعدی بروید، با چهار انگشت تند از چپ به راست بکشید. برای ادامه، اکنون آن را امتحان کنید.</translation>
 <translation id="2624431853467395961">باز کردن حالت یادگیری</translation>
 <translation id="2626530649491650971">کلیک‌کردنی</translation>
 <translation id="263637551280112393">‏کلید Search+Shift+Space را فشار دهید</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">‏گفتن «cap» (حرف بزرگ) قبل از حرف</translation>
 <translation id="7533226154149229506">لیمویی روشن</translation>
 <translation id="7543255924852002459">برچسب صرف‌نظر کردن</translation>
-<translation id="7552432549459840808">‏میان‌برهای مفید Chrome</translation>
+<translation id="4968346463330219220">‏میان‌برهای مفید Saulium</translation>
 <translation id="7553679324939294712"><ph name="INSERT_PHRASE" /> را قبل‌از <ph name="BEFORE_PHRASE" /> وارد کن</translation>
 <translation id="7564773684901619629">‏.input {$$COUNT :number} .match $$COUNT 1{{آپاستروف}} *{{{$$COUNT} آپاستروف}}</translation>
 <translation id="7569983096843329377">سیاه</translation>

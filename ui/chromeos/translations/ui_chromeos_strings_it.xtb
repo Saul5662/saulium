@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - Host</translation>
 <translation id="1521655867290435174">Fogli Google</translation>
 <translation id="1556189134700913550">Applica a tutti</translation>
-<translation id="1561842594491319104">Dispositivi Chrome</translation>
+<translation id="1240489054728408376">Dispositivi Saulium</translation>
 <translation id="1572585716423026576">Imposta come sfondo</translation>
 <translation id="1576937952766665062">Traslitterazione bengalese</translation>
 <translation id="1577977504532381335">Controlla la policy dell'amministratore</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portoghese con tastiera internazionale USA</translation>
 <translation id="1629521517399325891">Il certificato utente non è disponibile per l'autenticazione della rete.</translation>
 <translation id="1641780993263690097">Cinese pinyin</translation>
-<translation id="164969095109328410">Dispositivo Chrome</translation>
+<translation id="5082043795038005267">Dispositivo Saulium</translation>
 <translation id="1661207570040737402">Hai esaurito il tuo spazio di archiviazione Google Workspace su Drive condiviso.</translation>
 <translation id="1661867754829461514">PIN mancante</translation>
 <translation id="166439687370499867">La modifica delle configurazioni di rete condivise non è consentita</translation>
@@ -1066,7 +1066,7 @@
 <translation id="9086302186042011942">Sincronizzazione in corso</translation>
 <translation id="9099674669267916096">Numero di pagine</translation>
 <translation id="9100610230175265781">Passphrase obbligatoria</translation>
-<translation id="9110990317705400362">Cerchiamo costantemente nuovi modi per rendere più sicura la navigazione. In passato, qualsiasi sito web poteva chiederti di aggiungere un'estensione nel browser. Nelle ultime versioni di Google Chrome, devi indicare esplicitamente a Chrome di voler installare le estensioni aggiungendole tramite la pagina Estensioni. <ph name="BEGIN_LINK" />Ulteriori informazioni<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Cerchiamo costantemente nuovi modi per rendere più sicura la navigazione. In passato, qualsiasi sito web poteva chiederti di aggiungere un'estensione nel browser. Nelle ultime versioni di Saulium, devi indicare esplicitamente a Saulium di voler installare le estensioni aggiungendole tramite la pagina Estensioni. <ph name="BEGIN_LINK" />Ulteriori informazioni<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Sblocca</translation>
 <translation id="9116909380156770361">Trasferimento di file su <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Codec</translation>

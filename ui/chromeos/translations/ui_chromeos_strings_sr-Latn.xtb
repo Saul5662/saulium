@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – host</translation>
 <translation id="1521655867290435174">Google tabele</translation>
 <translation id="1556189134700913550">Primeni na sve</translation>
-<translation id="1561842594491319104">Chrome uređaji</translation>
+<translation id="1240489054728408376">Saulium uređaji</translation>
 <translation id="1572585716423026576">Postavi kao pozadinu</translation>
 <translation id="1576937952766665062">bengalski (transliteracija)</translation>
 <translation id="1577977504532381335">Pregledajte smernice administratora</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">portugalski sa američkom internacionalnom tastaturom</translation>
 <translation id="1629521517399325891">Korisnički sertifikat nije dostupan za potvrdu identiteta mreže.</translation>
 <translation id="1641780993263690097">kineski pinjin</translation>
-<translation id="164969095109328410">Chrome uređaj</translation>
+<translation id="5082043795038005267">Saulium uređaj</translation>
 <translation id="1661207570040737402">Iskoristili ste sav Google Workspace memorijski prostor na deljenom disku.</translation>
 <translation id="1661867754829461514">Nedostaje PIN</translation>
 <translation id="166439687370499867">Promena konfiguracije deljene mreže nije dozvoljena</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Sinhronizovanje</translation>
 <translation id="9099674669267916096">Broj stranica</translation>
 <translation id="9100610230175265781">Potrebna je pristupna fraza</translation>
-<translation id="9110990317705400362">Stalno tražimo nove načine da učinimo pregledanje bezbednijim. Ranije je svaki veb-sajt mogao da vam zatraži da dodate dodatak u pregledač. U najnovijim verzijama Google Chrome-a morate eksplicitno da kažete Chrome-u da želite da instalirate te dodatke tako što ćete ih dodati preko stranice Dodaci. <ph name="BEGIN_LINK" />Saznajte više<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Stalno tražimo nove načine da učinimo pregledanje bezbednijim. Ranije je svaki veb-sajt mogao da vam zatraži da dodate dodatak u pregledač. U najnovijim verzijama Saulium-a morate eksplicitno da kažete Saulium-u da želite da instalirate te dodatke tako što ćete ih dodati preko stranice Dodaci. <ph name="BEGIN_LINK" />Saznajte više<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Otključaj</translation>
 <translation id="9116909380156770361">Prenos fajla u: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Kodek</translation>

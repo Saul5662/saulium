@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Pemberitahuan petua promosi ditutup</translation>
 <translation id="1036348656032585052">Matikan</translation>
 <translation id="1045899828449635435">Kosongkan data?</translation>
-<translation id="1049461303780085993">Cuba Gemini dalam Chrome untuk mendapatkan jawapan, kesimpulan utama dan pelbagai lagi</translation>
+<translation id="8119206694965469671">Cuba Gemini dalam Saulium untuk mendapatkan jawapan, kesimpulan utama dan pelbagai lagi</translation>
 <translation id="1049743911850919806">Inkognito</translation>
 <translation id="1052842760770519282">Sesetengah kata laluan anda tidak dapat diakses</translation>
 <translation id="1057623954802068161">Tatal kepada bahagian atas halaman</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Semakan selesai!</translation>
 <translation id="1094555143448724771">Untuk melihat tab daripada peranti anda yang lain, segerakkan tab dan sejarah anda</translation>
 <translation id="1100066534610197918">Buka dlm tab baru dlm kumpulan</translation>
-<translation id="1103142993930332957">Bantu kami menambah baik Chrome?</translation>
+<translation id="3428961195587153831">Bantu kami menambah baik Saulium?</translation>
 <translation id="1105960400813249514">Tangkapan Skrin</translation>
 <translation id="1108214977745280468">Lihat cerapan halaman</translation>
 <translation id="1108938384783527433">Penyegerakan sejarah</translation>
-<translation id="1109663842695712985">Sesetengah data Chrome anda belum disimpan dalam Google Account anda. Tunggu beberapa minit sebelum log keluar. Jika anda log keluar sekarang, data yang tidak disimpan akan dipadamkan.</translation>
+<translation id="6701273731449413440">Sesetengah data Saulium anda belum disimpan dalam Google Account anda. Tunggu beberapa minit sebelum log keluar. Jika anda log keluar sekarang, data yang tidak disimpan akan dipadamkan.</translation>
 <translation id="1111673857033749125">Penanda halaman yang disimpan pada peranti anda yang lain akan dipaparkan di sini.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, Tab Gambar dalam Gambar</translation>
 <translation id="1126696498560056882">Urus akaun pada peranti ini</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Jangan tawarkan untuk menterjemahkan tapak ini</translation>
 <translation id="1143193470214071120">Tutup tetingkap atau urus tetingkap</translation>
 <translation id="1143486892058798649">Simpan pautan sebagai…</translation>
-<translation id="1149644372535087155">Simpan kata laluan dalam Chrome</translation>
+<translation id="936720583185190515">Simpan kata laluan dalam Saulium</translation>
 <translation id="1149725087019908252">Mengimbas <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> akan dibuka dalam Chrome. Dengan meneruskan penggunaan, anda bersetuju menerima <ph name="BEGIN_LINK1" />Syarat Perkhidmatan Google<ph name="END_LINK1" /> dan <ph name="BEGIN_LINK2" />Syarat Perkhidmatan Tambahan Google Chrome dan Chrome OS<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> akan dibuka dalam Saulium. Dengan meneruskan penggunaan, anda bersetuju menerima <ph name="BEGIN_LINK1" />Syarat Perkhidmatan Google<ph name="END_LINK1" /> dan <ph name="BEGIN_LINK2" />Syarat Perkhidmatan Tambahan Saulium dan Chrome OS<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Anda tiada kata laluan yang disimpan dalam Google Password Manager.</translation>
 <translation id="115483310321669804">Gunakan kata laluan <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini dalam Chrome</translation>
+<translation id="3521477654515924782">Gemini dalam Saulium</translation>
 <translation id="1161065531352634524">Segerakkan tab dan sejarah</translation>
 <translation id="1165109137568919258">Ambil foto atau tambahkan imej daripada galeri foto anda untuk membuat carian</translation>
 <translation id="1173894706177603556">Namakan semula</translation>
-<translation id="1174479719160874822">Chrome akan meminta laman mudah alih apabila skrin sempit</translation>
-<translation id="1174759280027683968">Akses Chrome</translation>
-<translation id="1175241315203286684">Pentadbir anda boleh membuat perubahan pada profil dan penyemak imbas anda dari jauh, menganalisis maklumat tentang penyemak imbas melalui pelaporan dan melaksanakan tugas penting yang lain. Aktiviti pada peranti ini mungkin turut diurus di luar Chrome.</translation>
+<translation id="917248996050131670">Saulium akan meminta laman mudah alih apabila skrin sempit</translation>
+<translation id="40232736700656918">Akses Saulium</translation>
+<translation id="9184218862345754074">Pentadbir anda boleh membuat perubahan pada profil dan penyemak imbas anda dari jauh, menganalisis maklumat tentang penyemak imbas melalui pelaporan dan melaksanakan tugas penting yang lain. Aktiviti pada peranti ini mungkin turut diurus di luar Saulium.</translation>
 <translation id="1177863135347784049">Tersuai</translation>
 <translation id="1181037720776840403">Alih keluar</translation>
 <translation id="1183189057400844278">Untuk memastikan anda dapat menggunakan kata laluan pada bila-bila masa dalam Google Account anda, sahkan identiti anda</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Himpunkan tab.</translation>
 <translation id="1318262688555255786">Kongsi pautan kepada halaman web <ph name="PAGE_TITLE" />. Sumber: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Sejarah navigasi dibuka</translation>
-<translation id="1331212799747679585">Chrome tidak dapat dikemas kini. Lagi pilihan</translation>
-<translation id="1332501820983677155">Pintasan ciri Google Chrome</translation>
+<translation id="6306517178789550515">Saulium tidak dapat dikemas kini. Lagi pilihan</translation>
+<translation id="3568855777792054177">Pintasan ciri Saulium</translation>
 <translation id="1333491156693005331">Telah disemak baru-baru ini</translation>
 <translation id="1340839264183302272">Tinggalkan kumpulan</translation>
 <translation id="1342886103232377846">Untuk menyemak kata laluan yang terjejas, akses Google Password Manager</translation>
-<translation id="1343830902827845050">Log masuk ke Chrome</translation>
+<translation id="529208785204159023">Log masuk ke Saulium</translation>
 <translation id="1344653310988386453">Sertakan pautan kepada serlahan</translation>
 <translation id="1355088659320425659">Sejarah dan tab</translation>
 <translation id="1363028406613469049">Penjejakan</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Untuk memastikan anda selamat, kebenaran dialih keluar daripada beberapa laman</translation>
 <translation id="1383876407941801731">Carian</translation>
 <translation id="1384568202352682721">Simpan sebagai…</translation>
-<translation id="1390418506739274310">Anda mungkin melihat sejarah daripada apl lain yang membuka pautan dalam Chrome. Google Account anda mungkin mengandungi sejarah penyemakan imbas dalam bentuk lain pada <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Anda mungkin melihat sejarah daripada apl lain yang membuka pautan dalam Saulium. Google Account anda mungkin mengandungi sejarah penyemakan imbas dalam bentuk lain pada <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Helaian bawah cerapan harga dibuka pada ketinggian penuh</translation>
 <translation id="1397811292916898096">Cari dengan <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Anda boleh <ph name="BEGIN_LINK1" />mengurus data Chrome yang disimpan<ph name="END_LINK1" /> dalam Google Account anda.
+<translation id="3900865506475238880">Anda boleh <ph name="BEGIN_LINK1" />mengurus data Saulium yang disimpan<ph name="END_LINK1" /> dalam Google Account anda.
 
-Untuk mendapatkan lebih banyak tetapan yang menggunakan data untuk meningkatkan pengalaman Chrome anda, akses <ph name="BEGIN_LINK2" />Perkhidmatan Google<ph name="END_LINK2" />.</translation>
+Untuk mendapatkan lebih banyak tetapan yang menggunakan data untuk meningkatkan pengalaman Saulium anda, akses <ph name="BEGIN_LINK2" />Perkhidmatan Google<ph name="END_LINK2" />.</translation>
 <translation id="1407069428457324124">Tema gelap</translation>
 <translation id="1407135791313364759">Buka semua</translation>
 <translation id="1409879593029778104">Muat turun <ph name="FILE_NAME" /> dihalang kerana fail ini sudah wujud.</translation>
@@ -128,11 +128,11 @@ Untuk mendapatkan lebih banyak tetapan yang menggunakan data untuk meningkatkan 
 <translation id="1455845192930279203">Adakah anda masih mahu memuat turun "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) daripada <ph name="DOWNLOAD_DOMAIN" />?</translation>
 <translation id="1460751212339734034">Jimatkan masa, kurangkan menaip</translation>
 <translation id="146522654774760805">Kata laluan dan autolengkap</translation>
-<translation id="1466383950273130737">Pilih bahasa Chrome</translation>
+<translation id="3834921421977260690">Pilih bahasa Saulium</translation>
 <translation id="1473344277210704336">Gemini dan item penting anda pada bar alat bawah yang baharu</translation>
 <translation id="1477626028522505441">Muat turun <ph name="FILE_NAME" /> gagal disebabkan oleh masalah pelayan.</translation>
 <translation id="147982357559798527">Diubah</translation>
-<translation id="1480287803138246127">Sesetengah sejarah anda mungkin tidak dipaparkan di sini. Untuk melihat semua sejarah Chrome anda, buka sejarah Chrome penuh.</translation>
+<translation id="5620855190243665221">Sesetengah sejarah anda mungkin tidak dipaparkan di sini. Untuk melihat semua sejarah Saulium anda, buka sejarah Saulium penuh.</translation>
 <translation id="1483493594462132177">Hantar</translation>
 <translation id="1485343711570311792">Buka dalam <ph name="NATIVE_APP_NAME" /> • Daripada <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Kembali ke tab</translation>
@@ -144,17 +144,17 @@ Untuk mendapatkan lebih banyak tetapan yang menggunakan data untuk meningkatkan 
 <translation id="1515901671075971249">Pintasan navigasi tab</translation>
 <translation id="1516966594427080024">Buka tetingkap baharu dalam mod Inkognito</translation>
 <translation id="152204906462707884">Padamkan sejarah penyemakan imbas anda dengan pantas dan kawal privasi anda dengan lebih baik</translation>
-<translation id="153446405401665083">Versi baharu Chrome tersedia</translation>
+<translation id="3264930940333532086">Versi baharu Saulium tersedia</translation>
 <translation id="1537160738459068682">Buka Elemen Alatan Pembangun</translation>
 <translation id="1540012742443808215">Bar alamat terletak pada bahagian atas pada masa ini</translation>
 <translation id="1543035591122163372">Log masuk untuk mendapatkan kata laluan anda dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
-<translation id="1544084554881119930">Kaedah pembayaran dan alamat tidak akan disulitkan. Sejarah penyemakan imbas daripada Chrome tidak akan disegerakkan.
-Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda yang disulitkan. Ungkapan laluan tidak dihantar kepada atau disimpan oleh Google. Jika anda terlupa ungkapan laluan anda atau mahu menukar tetapan ini, <ph name="BEGIN_LINK" />kosongkan data Chrome dalam akaun anda<ph name="END_LINK" />.</translation>
+<translation id="5711164346322532304">Kaedah pembayaran dan alamat tidak akan disulitkan. Sejarah penyemakan imbas daripada Saulium tidak akan disegerakkan.
+Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda yang disulitkan. Ungkapan laluan tidak dihantar kepada atau disimpan oleh Google. Jika anda terlupa ungkapan laluan anda atau mahu menukar tetapan ini, <ph name="BEGIN_LINK" />kosongkan data Saulium dalam akaun anda<ph name="END_LINK" />.</translation>
 <translation id="1544826120773021464">Untuk mengurus Google Account anda, ketik butang "Urus akaun"</translation>
 <translation id="1549000191223877751">Alihkan ke tetingkap lain</translation>
-<translation id="1553358976309200471">Kemas Kini Chrome</translation>
+<translation id="8367308539558782651">Kemas Kini Saulium</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> untuk "<ph name="SEARCH_TERMS" />"</translation>
-<translation id="1554532453982918912">Membantu jadikan Chrome lebih baik untuk orang yang menggunakannya seperti yang anda lakukan</translation>
+<translation id="6136814146464881238">Membantu jadikan Saulium lebih baik untuk orang yang menggunakannya seperti yang anda lakukan</translation>
 <translation id="1557806604681757705">komputer anda</translation>
 <translation id="1568636008098739136">Dengar halaman ini. Untuk mengedit pintasan ini, sentuh dan tahan butang.</translation>
 <translation id="1571041387761170095">Tiada kata laluan lemah atau digunakan semula</translation>
@@ -167,7 +167,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, Tab Perkongsian</translation>
 <translation id="1601378265092360672">Data semakan imbas termasuk sejarah penyemakan imbas, kuki dan data laman lain, imej dan fail dicache serta tab terbuka anda</translation>
 <translation id="160275202205869636">Apabila dihidupkan, gunakan dan simpan data dalam Google Account anda. Apabila dimatikan, data disimpan pada peranti ini sahaja.</translation>
-<translation id="160403827062749147">Selamat datang ke Google Chrome, penyemak imbas paling selamat di dunia</translation>
+<translation id="4304143205065004662">Selamat datang ke Saulium, penyemak imbas paling selamat di dunia</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Alih keluar 1 item yang dipilih}other{Alih keluar # item yang dipilih}}</translation>
 <translation id="1639239467298939599">Memuatkan</translation>
 <translation id="1641113438599504367">Penyemakan Imbas Selamat</translation>
@@ -184,16 +184,16 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="1702907158640575240">Penyemak imbas terurus</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, Tab Inkognito Tersemat</translation>
 <translation id="1718835860248848330">Jam terakhir</translation>
-<translation id="1726477445370128854">Anda boleh menyemak imbas dan mencari dengan lebih pantas apabila Chrome mempramuat halaman yang diramal akan anda lawati</translation>
+<translation id="1324979408765226679">Anda boleh menyemak imbas dan mencari dengan lebih pantas apabila Saulium mempramuat halaman yang diramal akan anda lawati</translation>
 <translation id="1728803206919861584">Simpan kunci laluan luar Inkognito?</translation>
 <translation id="1732514748744806741">Jika kata laluan anda terjejas, kami akan memberitahu anda</translation>
-<translation id="1737694586321018892">Keselamatan Chrome paling kukuh</translation>
+<translation id="6110345643148240019">Keselamatan Saulium paling kukuh</translation>
 <translation id="1749561566933687563">Segerakkan penanda halaman anda</translation>
 <translation id="1750238553597293878">Kekal menggunakan kata laluan dalam Google Account anda</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Pulihkan tetingkap <ph name="TITLE_OF_WINDOW" />.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Halaman, 1 halaman dalam senarai}other{Halaman, # halaman dalam senarai}}</translation>
-<translation id="1771929606532798550">Maklumat tentang penggunaan Chrome anda dihantar kepada Google tetapi maklumat itu tidak terikat dengan anda\n\nJika berlaku ranap sistem pada Chrome, butiran tentang ranap sistem mungkin menyertakan beberapa maklumat peribadi\n\nJika anda menyegerakkan sejarah kepada Google Account anda, metrik juga mungkin menyertakan maklumat tentang URL yang anda lawati</translation>
+<translation id="2539559354489985902">Maklumat tentang penggunaan Saulium anda dihantar kepada Google tetapi maklumat itu tidak terikat dengan anda\n\nJika berlaku ranap sistem pada Saulium, butiran tentang ranap sistem mungkin menyertakan beberapa maklumat peribadi\n\nJika anda menyegerakkan sejarah kepada Google Account anda, metrik juga mungkin menyertakan maklumat tentang URL yang anda lawati</translation>
 <translation id="1778457539567749232">Tandai sebagai belum dibaca</translation>
 <translation id="1779766957982586368">Tutup tetingkap</translation>
 <translation id="1780023393214832643">Kata laluan disimpan pada <ph name="USERNAME" /></translation>
@@ -201,7 +201,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="1791662854739702043">Dipasang</translation>
 <translation id="1792959175193046959">Tukar lokasi muat turun lalai pada bila-bila masa</translation>
 <translation id="1796666869097395659">Minimumkan tab untuk kembali kepada tab tersebut kemudian</translation>
-<translation id="1799920918471566157">Petua Chrome</translation>
+<translation id="8218175829896021979">Petua Saulium</translation>
 <translation id="1803799720926799756">Saiz fail</translation>
 <translation id="1807246157184219062">Cahaya</translation>
 <translation id="1807709131360304325">Buka tetingkap baharu</translation>
@@ -213,12 +213,12 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="1824902652744048041">Ketik Padamkan data semakan imbas</translation>
 <translation id="1829244130665387512">Cari dalam halaman</translation>
 <translation id="1832459821645506983">Ya, saya setuju</translation>
-<translation id="1845958458910716240">Untuk melindungi data anda, benarkan Chrome mengalih keluar kebenaran daripada laman yang belum anda lawati baru-baru ini</translation>
+<translation id="1923826226069171030">Untuk melindungi data anda, benarkan Saulium mengalih keluar kebenaran daripada laman yang belum anda lawati baru-baru ini</translation>
 <translation id="1851551847729706116">Berkongsi <ph name="TAB_NAME" /> pada tab ini</translation>
 <translation id="1855268219431673036">Halaman <ph name="CURRENT_PAGE" /> daripada <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Kata laluan yang lebih selamat, log masuk yang lebih pantas</translation>
-<translation id="1871098866036088250">Buka dalam penyemak imbas Chrome</translation>
-<translation id="1877026089748256423">Chrome sudah usang</translation>
+<translation id="7796102400629703370">Buka dalam penyemak imbas Saulium</translation>
+<translation id="3823646747582353721">Saulium sudah usang</translation>
 <translation id="1877073879466606884">Profil yang anda log masuk ialah profil terurus. Pentadbir anda boleh membuat perubahan pada tetapan profil anda dari jauh, menganalisis maklumat tentang penyemak imbas melalui pelaporan dan melaksanakan tugas penting yang lain.</translation>
 <translation id="1879904908408734349">Helaian bawah log masuk ditutup</translation>
 <translation id="1883903952484604915">Fail Saya</translation>
@@ -231,7 +231,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="1912367671208932516">Buka menu sambungan</translation>
 <translation id="191726024256261717">Semak kebenaran</translation>
 <translation id="1917766536967060661">Anda akan kehilangan akses kepada kumpulan tab “<ph name="GROUP_NAME" />” dengan serta-merta dan <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) tidak akan dapat berinteraksi dengan anda lagi merentas perkhidmatan Google.</translation>
-<translation id="1919130412786645364">Benarkan log masuk Chrome</translation>
+<translation id="3392524557677446766">Benarkan log masuk Saulium</translation>
 <translation id="1922362554271624559">Bahasa yang dicadangkan</translation>
 <translation id="1924255092154549435">Tab dikembangkan</translation>
 <translation id="1925021887439448749">Masukkan alamat web tersuai</translation>
@@ -241,10 +241,10 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="1943398124995840148">Kini tab terbuka anda dengan rupa yang dibaharui dalam XR</translation>
 <translation id="1944535645109964458">Tiada kunci laluan tersedia</translation>
 <translation id="1957557050935255529">Memuatkan PDF…</translation>
-<translation id="1960290143419248813">Kemas kini Chrome tidak disokong untuk versi Android ini lagi</translation>
+<translation id="534552750951051838">Kemas kini Saulium tidak disokong untuk versi Android ini lagi</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, Tab Boleh Dengar Dengan Berbilang Pilihan</translation>
 <translation id="1963976881984600709">Perlindungan standard</translation>
-<translation id="1969037871259811890">Tindakan memadamkan data semakan imbas anda tidak membuat anda log keluar dari Google Account anda. Untuk berbuat demikian, <ph name="BEGIN_LINK1" />log keluar dari Chrome<ph name="END_LINK1" />.</translation>
+<translation id="8941625273735315733">Tindakan memadamkan data semakan imbas anda tidak membuat anda log keluar dari Google Account anda. Untuk berbuat demikian, <ph name="BEGIN_LINK1" />log keluar dari Saulium<ph name="END_LINK1" />.</translation>
 <translation id="197288927597451399">Simpan</translation>
 <translation id="1973912524893600642">Kekalkan Data</translation>
 <translation id="1974060860693918893">Lanjutan</translation>
@@ -259,11 +259,11 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="200114059308480249">Sertakan teks sekitar dalam carian Google?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, Tab Inkognito Tersemat Yang Diredamkan</translation>
 <translation id="2021896219286479412">Kawalan tapak skrin penuh</translation>
-<translation id="2022369817198611683">Manfaatkan Gemini daripada bar alat Chrome anda. Tekan lama untuk membuat penyesuaian.</translation>
+<translation id="1404012651854088266">Manfaatkan Gemini daripada bar alat Saulium anda. Tekan lama untuk membuat penyesuaian.</translation>
 <translation id="2024195579772565064">Padamkan enjin carian</translation>
 <translation id="2029669011553795746">Pemberitahuan petua ikut serta dibuka pada ketinggian separuh</translation>
 <translation id="2038563949887743358">Hidupkan Minta tapak desktop</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> juga mempunyai data dalam Chrome</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> juga mempunyai data dalam Saulium</translation>
 <translation id="2047378580182589770">Sentuh dan tahan untuk keluar daripada Inkognito</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Jika boleh, gunakan HTTPS dan dapatkan amaran sebelum memuatkan laman yang tidak menyokong tetapan ini. Anda tidak boleh menukar tetapan ini kerana anda telah mendayakan Perlindungan Lanjutan.</translation>
@@ -286,11 +286,11 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2138283760993967204">Urus ikon</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, Tab Rakaman Yang Dipilih</translation>
 <translation id="2141396931810938595">Berdasarkan penggunaan anda</translation>
-<translation id="2145315049852051678">Chrome sentiasa menyemak untuk memastikan penyemak imbas anda menawarkan tetapan paling selamat. Kami akan memaklumi anda jika terdapat apa-apa yang memerlukan semakan.</translation>
+<translation id="3004172059860029595">Saulium sentiasa menyemak untuk memastikan penyemak imbas anda menawarkan tetapan paling selamat. Kami akan memaklumi anda jika terdapat apa-apa yang memerlukan semakan.</translation>
 <translation id="2149968176347646218">Sambungan tidak selamat</translation>
 <translation id="2149973817440762519">Edit Penanda Halaman</translation>
 <translation id="2158475082070321257">Salin pautan kepada serlahan</translation>
-<translation id="2163089732491971196">Untuk menggunakan dan menyimpan data Chrome dalam Google Account anda, masukkan ungkapan laluan anda</translation>
+<translation id="8950787998820185833">Untuk menggunakan dan menyimpan data Saulium dalam Google Account anda, masukkan ungkapan laluan anda</translation>
 <translation id="2164015935042801524">Klik kanan di sini untuk menunjukkan tab secara menegak</translation>
 <translation id="2166228530126694506">Versi <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Perihalan imej dimatikan</translation>
@@ -304,12 +304,12 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2190355936436201913">(kosong)</translation>
 <translation id="219283042927675668">Tab dalam kumpulan</translation>
 <translation id="2194856509914051091">Perkara yang perlu dipertimbangkan</translation>
-<translation id="2195339740518523951">Dapatkan keselamatan Chrome yang paling kukuh</translation>
+<translation id="1897235140598212200">Dapatkan keselamatan Saulium yang paling kukuh</translation>
 <translation id="2196695604589508993">Buka sejarah</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, Tab Perkongsian Yang Tersemat</translation>
 <translation id="22091350895006575">Tambahkan nama pengguna</translation>
 <translation id="2211043920024403606">Maklumat profil</translation>
-<translation id="221494669172414749">Tindakan membuka Chrome tanpa kunci profil akan mengalih keluar kata laluan dan kaedah pembayaran anda yang disimpan daripada kereta. Penggunaan kunci profil memastikan data ini selamat.</translation>
+<translation id="1434275112160210775">Tindakan membuka Saulium tanpa kunci profil akan mengalih keluar kata laluan dan kaedah pembayaran anda yang disimpan daripada kereta. Penggunaan kunci profil memastikan data ini selamat.</translation>
 <translation id="2220529011494928058">Laporkan isu</translation>
 <translation id="2226826835915474236">Pintasan tidak aktif</translation>
 <translation id="2227179592712503583">Alih keluar cadangan</translation>
@@ -344,10 +344,10 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2330243730505117832">"Pilih peranti" ditutup.</translation>
 <translation id="2332515770639153015">Penyemakan Imbas Selamat Dipertingkat dihidupkan</translation>
 <translation id="233375395665273385">Padamkan dan log keluar</translation>
-<translation id="2334275697832662087">Keselamatan Chrome yang dikuasakan AI melindungi anda daripada ancaman dalam talian serta memberi anda keyakinan semasa anda menyemak imbas</translation>
+<translation id="5542586461621125664">Keselamatan Saulium yang dikuasakan AI melindungi anda daripada ancaman dalam talian serta memberi anda keyakinan semasa anda menyemak imbas</translation>
 <translation id="2335758110242123814">Buka kumpulan</translation>
 <translation id="2341410551640223969">Tidak dapat memasang <ph name="WEBAPK_NAME" />.</translation>
-<translation id="2349710944427398404">Jumlah data yang digunakan oleh Chrome, termasuk akaun, penanda halaman dan tetapan yang disimpan</translation>
+<translation id="536705026755000902">Jumlah data yang digunakan oleh Saulium, termasuk akaun, penanda halaman dan tetapan yang disimpan</translation>
 <translation id="2354001756790975382">Penanda halaman lain</translation>
 <translation id="235789365079050412">Dasar Privasi Google</translation>
 <translation id="2359808026110333948">Teruskan</translation>
@@ -370,7 +370,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2415037988255164008">Pulihkan tetingkap?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Video, 1 video dalam senarai}other{Video, # video dalam senarai}}</translation>
 <translation id="2433507940547922241">Tampilan</translation>
-<translation id="2449931042095204989">Apabila laman atau apl Google meminta pramuat pautan secara peribadi pada halaman mereka, Chrome menyulitkan dan mempramuatkan halaman melalui pelayan Google tanpa kuki. Tindakan ini akan menyembunyikan identiti anda daripada laman yang dipramuatkan.</translation>
+<translation id="9088890809327633838">Apabila laman atau apl Google meminta pramuat pautan secara peribadi pada halaman mereka, Saulium menyulitkan dan mempramuatkan halaman melalui pelayan Google tanpa kuki. Tindakan ini akan menyembunyikan identiti anda daripada laman yang dipramuatkan.</translation>
 <translation id="2450019289047528273">Kaedah pembayaran dan maklumat lain daripada Google Wallet</translation>
 <translation id="2450083983707403292">Adakah anda mahu mula memuat turun <ph name="FILE_NAME" /> sekali lagi?</translation>
 <translation id="2451607499823206582">Penjejakan</translation>
@@ -379,19 +379,19 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, Tab Yang Diredamkan Dengan Berbilang Pilihan</translation>
 <translation id="2468444275314013497">Penyemak imbas anda dalam keadaan yang baik</translation>
 <translation id="2471632347767899461">Cuba cari dalam pusat bantuan</translation>
-<translation id="2472163211318554013">Log masuk untuk memanfaatkan Chrome sepenuhnya</translation>
+<translation id="4316384094331904010">Log masuk untuk memanfaatkan Saulium sepenuhnya</translation>
 <translation id="247737702124049222">Perihalan imej dihidupkan</translation>
 <translation id="2479148705183875116">Pergi ke Tetapan</translation>
 <translation id="2482878487686419369">Pemberitahuan</translation>
 <translation id="2496180316473517155">Sejarah penyemakan imbas</translation>
-<translation id="250020030759455918">Anda akan melihat status log masuk <ph name="SITE_NAME" />, data semakan imbas dan data tapak anda dalam Chrome</translation>
+<translation id="9035329485042201547">Anda akan melihat status log masuk <ph name="SITE_NAME" />, data semakan imbas dan data tapak anda dalam Saulium</translation>
 <translation id="2501278716633472235">Kembali</translation>
 <translation id="2510106555128151389">Memasang <ph name="WEBAPK_NAME" />...</translation>
 <translation id="2512234228327349533">Cari pilihan pembelian</translation>
 <translation id="2513403576141822879">Untuk mendapatkan lebih banyak tetapan yang berkaitan dengan privasi, keselamatan dan pengumpulan data, lihat <ph name="BEGIN_LINK" />Penyegerakan dan perkhidmatan Google<ph name="END_LINK" /></translation>
 <translation id="2517113738956581680">Helaian saiz penuh</translation>
 <translation id="2523184218357549926">Menghantar URL halaman yang anda lawati kepada Google</translation>
-<translation id="2523492931736391680">Kerja anda dilindungi pada Chrome</translation>
+<translation id="1954351283295960783">Kerja anda dilindungi pada Saulium</translation>
 <translation id="2524132927880411790">Akses Carian Suara Apl Google</translation>
 <translation id="2527209463677295330">Dengan menyertakan lebih banyak teks halaman, anda mungkin melihat hasil yang lebih baik</translation>
 <translation id="2527779675047087889">Sembunyikan kandungan papan keratan</translation>
@@ -411,9 +411,9 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="257088987046510401">Tema</translation>
 <translation id="2571711316400087311">Tawarkan untuk menghantar halaman dalam bahasa lain kepada Google Translate</translation>
 <translation id="2571834852878229351">Buat kata laluan sendiri</translation>
-<translation id="2574249610672786438">Untuk melihat tab anda daripada mana-mana tempat anda menggunakan Chrome, log masuk ke semua peranti anda</translation>
+<translation id="8548744870982686650">Untuk melihat tab anda daripada mana-mana tempat anda menggunakan Saulium, log masuk ke semua peranti anda</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) akan kehilangan akses kepada kumpulan tab “<ph name="GROUP_NAME" />” dengan serta-merta dan tidak akan dapat berinteraksi dengan anda lagi merentas perkhidmatan Google.</translation>
-<translation id="2581165646603367611">Tindakan ini akan menghapuskan kuki, cache dan data tapak yang lain yang Chrome anggap tidak penting.</translation>
+<translation id="3867380593265735237">Tindakan ini akan menghapuskan kuki, cache dan data tapak yang lain yang Saulium anggap tidak penting.</translation>
 <translation id="2587052924345400782">Versi lebih baharu tersedia</translation>
 <translation id="2593272815202181319">Monospace</translation>
 <translation id="2604138917550693049">Cari imej dengan Google Lens</translation>
@@ -453,8 +453,8 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2779651927720337254">gagal</translation>
 <translation id="2781151931089541271">1 saat lagi</translation>
 <translation id="2789486458103222910">Okey</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome menemukan kata laluan yang digunakan semula yang boleh anda tingkatkan}other{Chrome menemukan # kata laluan yang digunakan semula yang boleh anda tingkatkan}}</translation>
-<translation id="2794551654724114396">Hidupkan pemberitahuan untuk mendapatkan petua berguna yang membantu anda memanfaatkan Chrome sepenuhnya</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium menemukan kata laluan yang digunakan semula yang boleh anda tingkatkan}other{Saulium menemukan # kata laluan yang digunakan semula yang boleh anda tingkatkan}}</translation>
+<translation id="5750172115350771481">Hidupkan pemberitahuan untuk mendapatkan petua berguna yang membantu anda memanfaatkan Saulium sepenuhnya</translation>
 <translation id="2798977804328097977">Teruskan dengan lancar pada mana-mana peranti</translation>
 <translation id="2805210243313393104">Dapatkan penanda halaman dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="2820047235535485532">Anda boleh memilih data yang disimpan pada Google Account anda, <ph name="ACCOUNT_EMAIL" />.\nAnda juga boleh melihat dan mengurus item ini dalam penanda halaman, senarai bacaan atau pengurus kata laluan anda.</translation>
@@ -475,11 +475,11 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2871733351037274014">Halaman pramuat</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> mahu anda meluluskan laman web ini:</translation>
 <translation id="2876556152483133018">Carian laman</translation>
-<translation id="2876628302275096482">Ketahui lebih lanjut tentang <ph name="BEGIN_LINK" />cara Chrome mengekalkan data anda peribadi<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Ketahui lebih lanjut tentang <ph name="BEGIN_LINK" />cara Saulium mengekalkan data anda peribadi<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Minta Gemini tentang apa-apa sahaja pada halaman anda</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, Tab Inkognito Perkongsian Dengan Berbilang Pilihan</translation>
 <translation id="2885355868600171871">Langkau kepada bar alamat</translation>
-<translation id="2888126860611144412">Perihal Chrome</translation>
+<translation id="4514658115898214366">Perihal Saulium</translation>
 <translation id="2891154217021530873">Hentikan pemuatan halaman</translation>
 <translation id="2893168226686371498">Penyemak imbas lalai</translation>
 <translation id="2894821468041866720">Tidak memperlahankan penyemak imbas atau peranti dengan ketara.</translation>
@@ -497,7 +497,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2932150158123903946">Storan Google <ph name="APP_NAME" /></translation>
 <translation id="2932222164150889403">Papan kekunci anda tidak akan berubah</translation>
 <translation id="2936830831577265247">Mod Inkognito dikunci</translation>
-<translation id="2936980480904111527">Pemberitahuan Chrome memudahkan segalanya</translation>
+<translation id="8850755240212194165">Pemberitahuan Saulium memudahkan segalanya</translation>
 <translation id="2939908794993783865">Laman tidak aktif tambahan</translation>
 <translation id="2940075786175545812">Pilihan untuk meluluskan atau tidak meluluskan laman web</translation>
 <translation id="2942036813789421260">Tab pratonton ditutup</translation>
@@ -514,7 +514,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="2984978667043170458">Sertakan teks sekitar dalam carian Google</translation>
 <translation id="2988638966064514052">Kukuhkan kata laluan anda</translation>
 <translation id="2989523299700148168">Dilawati baru-baru ini</translation>
-<translation id="2991167882679440829">Kata laluan anda dan data Chrome lain yang anda simpan dalam Google Account anda akan dialih keluar daripada peranti ini. Untuk menggunakan maklumat itu semula dalam Chrome, log masuk semula.</translation>
+<translation id="1109885757124788320">Kata laluan anda dan data Saulium lain yang anda simpan dalam Google Account anda akan dialih keluar daripada peranti ini. Untuk menggunakan maklumat itu semula dalam Saulium, log masuk semula.</translation>
 <translation id="2992473221983447149">Perihalan imej</translation>
 <translation id="2996291259634659425">Buat ungkapan laluan</translation>
 <translation id="2996682533106928201">Ketik untuk mengetepikan</translation>
@@ -529,16 +529,16 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, Tab Perkongsian Yang Dipilih</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Dapatkan bantuan<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Menjejaki harga</translation>
-<translation id="3037517125981011456">Memaparkan gesaan untuk log masuk ke Chrome</translation>
+<translation id="8467267280129702209">Memaparkan gesaan untuk log masuk ke Saulium</translation>
 <translation id="3044436568790455247">"Pilih peranti" dibuka pada ketinggian penuh.</translation>
 <translation id="3057938290530993634">Ketik dan tahan untuk menyematkan laman web yang paling kerap anda lawati untuk akses mudah pada masa hadapan</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> penanda halaman}other{<ph name="BOOKMARKS_COUNT_MANY" /> penanda halaman}}</translation>
-<translation id="3062802207422175757">Artikel tentang minat anda di Chrome</translation>
+<translation id="7273443357539971501">Artikel tentang minat anda di Saulium</translation>
 <translation id="3066107845790462226">Muat turun bingkai video</translation>
 <translation id="3066573403916685335">Alihkan Ke Bawah</translation>
 <translation id="3067505415088964188">Harga rendah</translation>
 <translation id="3070005020161560471">Terjemah secara automatik</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> akan dibuka dalam Chrome. Dengan meneruskan penggunaan, anda bersetuju menerima <ph name="BEGIN_LINK1" />Syarat Perkhidmatan Google<ph name="END_LINK1" /> dan <ph name="BEGIN_LINK2" />Syarat Perkhidmatan Tambahan Google Chrome dan Chrome OS<ph name="END_LINK2" />. <ph name="BEGIN_LINK3" />Dasar Privasi<ph name="END_LINK3" /> juga dikenakan.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> akan dibuka dalam Saulium. Dengan meneruskan penggunaan, anda bersetuju menerima <ph name="BEGIN_LINK1" />Syarat Perkhidmatan Google<ph name="END_LINK1" /> dan <ph name="BEGIN_LINK2" />Syarat Perkhidmatan Tambahan Saulium dan Chrome OS<ph name="END_LINK2" />. <ph name="BEGIN_LINK3" />Dasar Privasi<ph name="END_LINK3" /> juga dikenakan.</translation>
 <translation id="3075397426753215787">Pilih peranti.</translation>
 <translation id="3080375898390966733">Cari tab dengan Google Lens</translation>
 <translation id="3080525922482950719">Anda boleh menyimpan halaman untuk dibaca kemudian atau secara luar talian</translation>
@@ -553,7 +553,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3132267803114336523">Untuk menutup semua tetingkap Inkognito, ketik penunjuk Inkognito</translation>
 <translation id="3134385238404760368">Tiada tab terbaharu</translation>
 <translation id="3135655388926735587">Ketik Tab terbaharu</translation>
-<translation id="314939179385989105">Halaman utama Chrome</translation>
+<translation id="6062199966429406995">Halaman utama Saulium</translation>
 <translation id="3158667104057012316">Mengisih mengikut tertib manual</translation>
 <translation id="3159335509547415276">Ketahui akaun yang disekat</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, dibuka dalam tab baharu</translation>
@@ -575,7 +575,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3237087289225714896">Pramuat standard:</translation>
 <translation id="3243650379537999343">Lukis</translation>
 <translation id="3244271242291266297">BB</translation>
-<translation id="3245429137663807393">Jika anda turut berkongsi laporan penggunaan Chrome, laporan tersebut menyertakan URL yang anda lawati</translation>
+<translation id="314783311130061389">Jika anda turut berkongsi laporan penggunaan Saulium, laporan tersebut menyertakan URL yang anda lawati</translation>
 <translation id="3250563604907490871">Perihalan imej akan disambung semula apabila peranti anda disambungkan kepada Wi-Fi</translation>
 <translation id="3254409185687681395">Tanda halaman ini</translation>
 <translation id="3265093782546847662">Semua halaman <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3384347053049321195">Kongsi imej</translation>
 <translation id="3385749568468586663">Gemini tidak tersedia dalam Mod inkognito</translation>
 <translation id="3387650086002190359">Muat turun <ph name="FILE_NAME" /> gagal disebabkan oleh ralat sistem fail.</translation>
-<translation id="3391311825344469964">Anda boleh mengurus tetingkap anda dalam Pengurus Tetingkap Chrome</translation>
+<translation id="2487274515519639156">Anda boleh mengurus tetingkap anda dalam Pengurus Tetingkap Saulium</translation>
 <translation id="3410151451624226773">Urus dalam Google Password Manager</translation>
 <translation id="3417835166382867856">Cari tab</translation>
 <translation id="3430670036890315772">Tindakan mematikan kunci profil anda akan mengalih keluar maklumat anda yang disimpan</translation>
@@ -616,18 +616,18 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3439276997620616816">Anda boleh menemukan tab terbaharu anda di sini</translation>
 <translation id="3443221991560634068">Muat semula halaman semasa</translation>
 <translation id="3444179773590444986">Kongsikan maklum balas tentang tema gelap untuk laman?</translation>
-<translation id="3452832259067974318">Untuk melindungi privasi anda, Chrome tidak akan mengisi kata laluan anda ke dalam medan ini secara automatik.</translation>
+<translation id="2041574068175645445">Untuk melindungi privasi anda, Saulium tidak akan mengisi kata laluan anda ke dalam medan ini secara automatik.</translation>
 <translation id="3474624961160222204">Teruskan sebagai <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Anda boleh memilih enjin carian anda</translation>
 <translation id="3479552764303398839">Bukan sekarang</translation>
 <translation id="3482805106082349287">Buat carian menggunakan papan kekunci, suara, Inkognito atau kamera</translation>
-<translation id="3487903178221457900">Fail yang dieksport mungkin boleh diakses oleh orang lain, termasuk apl. Setelah anda mengeksport kata laluan anda, kata laluan tersebut akan dipadamkan daripada Chrome.</translation>
+<translation id="4062962454725217387">Fail yang dieksport mungkin boleh diakses oleh orang lain, termasuk apl. Setelah anda mengeksport kata laluan anda, kata laluan tersebut akan dipadamkan daripada Saulium.</translation>
 <translation id="3488199663160411179">nama</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Ketahui lebih lanjut<ph name="END_LINK" /> tentang kandungan yang disyorkan</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Isih mengikut yang paling lama</translation>
 <translation id="3507132249039706973">Perlindungan Standard dihidupkan</translation>
-<translation id="3509330069915219067">Luar talian. Chrome tidak dapat menyemak kemas kini.</translation>
+<translation id="29776898140742171">Luar talian. Saulium tidak dapat menyemak kemas kini.</translation>
 <translation id="3513019849832307207">Sertai dan buka</translation>
 <translation id="3513704683820682405">Realiti Tambahan</translation>
 <translation id="3516053221628030540">Akses Google Play</translation>
@@ -662,13 +662,13 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 laman}other{+ # laman}}</translation>
 <translation id="3625870480639975468">Tetapkan semula zum</translation>
 <translation id="3631987586758005671">Berkongsi ke <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome boleh menyemak kata laluan anda apabila anda menyimpan kata laluan tersebut</translation>
+<translation id="965704357790893607">Saulium boleh menyemak kata laluan anda apabila anda menyimpan kata laluan tersebut</translation>
 <translation id="3636940436873918441">Bahasa pilihan</translation>
-<translation id="3637744895182738742">Jika anda terlupa ungkapan laluan anda atau mahu menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam akaun anda<ph name="END_LINK" />.</translation>
+<translation id="8608894227095729320">Jika anda terlupa ungkapan laluan anda atau mahu menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Saulium dalam akaun anda<ph name="END_LINK" />.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> - <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Keluar daripada main balik benaman</translation>
-<translation id="3662595332590803433">Sentiasa buka tab tersuai dalam Chrome</translation>
+<translation id="2747597515842648792">Sentiasa buka tab tersuai dalam Saulium</translation>
 <translation id="3674208116086565128">Akses Laman Utama Apl Google</translation>
 <translation id="368329460027487650">Dilog keluar. Membuka pilihan untuk log masuk.</translation>
 <translation id="3684540848053703310">Helaian bawah cerapan harga ditutup</translation>
@@ -684,7 +684,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3710501561113687889">Untuk meneruskan pendaftaran, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> akan berkongsi <ph name="FIELDS_STRING" /> anda dengan laman ini.</translation>
 <translation id="3710560693796335511">Kerjasama</translation>
 <translation id="3714430408451673233">Helaian Bawah Tab pada ketinggian separuh.</translation>
-<translation id="3718765429352682176">Anda mungkin melihat sejarah daripada apl lain yang membuka pautan dalam Chrome.</translation>
+<translation id="3573560966752445320">Anda mungkin melihat sejarah daripada apl lain yang membuka pautan dalam Saulium.</translation>
 <translation id="3721119614952978349">Anda dan Google</translation>
 <translation id="3727000368239390918">Log masuk untuk mendapatkan tab dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="3731865955999508196">Stereoskopik</translation>
@@ -739,14 +739,14 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">4 minggu yang lalu</translation>
 <translation id="393697183122708255">Tiada carian suara yg didayakan tersedia</translation>
-<translation id="3941718885865495207">Helaian bawah ikut serta Chrome Finds</translation>
+<translation id="981417190596659925">Helaian bawah ikut serta Saulium Finds</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, Tab Gambar dalam Gambar yang Disematkan</translation>
 <translation id="3950820424414687140">Log masuk</translation>
 <translation id="395377504920307820">Gunakan tanpa akaun</translation>
 <translation id="3955353672249727801">Halaman ditambahkan pada senarai bacaan</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> telah dinyahpasang</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome akan memuatkan halaman anda apabila sudah sedia}other{Chrome akan memuatkan halaman anda apabila sudah sedia}}</translation>
-<translation id="3969142555815019568">Chrome tidak dapat menyemak kata laluan anda</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium akan memuatkan halaman anda apabila sudah sedia}other{Saulium akan memuatkan halaman anda apabila sudah sedia}}</translation>
+<translation id="5566320338211875716">Saulium tidak dapat menyemak kata laluan anda</translation>
 <translation id="3969863827134279083">Alihkan ke Atas</translation>
 <translation id="397105322502079400">Mengira...</translation>
 <translation id="3976396876660209797">Alih keluar dan buat semula pintasan ini</translation>
@@ -756,7 +756,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="3994236846568425219">Hidupkan tema gelap apabila tema gelap peranti anda dihidupkan</translation>
 <translation id="399788104667917863">Semat pada bar alat</translation>
 <translation id="4000212216660919741">Rumah Luar Talian</translation>
-<translation id="4000670338830950598">Sesuaikan dan kawal Google Chrome dengan item yang diserlahkan</translation>
+<translation id="4729974017648501300">Sesuaikan dan kawal Saulium dengan item yang diserlahkan</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 kata laluan yang terjejas dalam Google Account anda}other{# kata laluan yang terjejas dalam Google Account anda}}</translation>
 <translation id="4024768890073681126">Penyemak imbas anda diurus oleh ibu/bapa anda</translation>
 <translation id="4027569221211770437">Folder <ph name="FOLDER_TITLE" /></translation>
@@ -778,7 +778,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="4092709865241032354">Untuk membantu Google Password Manager menyimpan maklumat log masuk anda, tambahkan nama pengguna anda untuk laman ini</translation>
 <translation id="4095146165863963773">Padam data apl?</translation>
 <translation id="4095483462103784441">Buat kumpulan tab baharu</translation>
-<translation id="4098552968111329864">Untuk melindungi kerja anda pada Chrome, organisasi anda akan dapat melihat atau mengurus maklumat tertentu apabila anda log masuk ke Chrome</translation>
+<translation id="6913500736815063403">Untuk melindungi kerja anda pada Saulium, organisasi anda akan dapat melihat atau mengurus maklumat tertentu apabila anda log masuk ke Saulium</translation>
 <translation id="4105527135143631701">Kemaskinian Google Password Manager dibuka</translation>
 <translation id="4107207375883769436">Organisasi anda mungkin perlu melihat dan mengurus data penyemakan imbas dalam profil kerja anda, seperti sejarah penyemakan imbas dan kata laluan anda</translation>
 <translation id="4112868928070921050">Persetujuan untuk menyambungkan Google Workspace kepada perkhidmatan Search</translation>
@@ -791,28 +791,28 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="4137746084635924146">Bahasa peranti semasa</translation>
 <translation id="414128724510021958">Laman desktop diminta secara lalai</translation>
 <translation id="4150837143272125910">Kemaskinian telah dimuat turun</translation>
-<translation id="4150903149492129817">Pratonton rupa baharu Chrome, yang dibina untuk kemudahan</translation>
+<translation id="4251497198079730810">Pratonton rupa baharu Saulium, yang dibina untuk kemudahan</translation>
 <translation id="4162867837470729563">Senarai pilihan perkongsian pada ketinggian penuh.</translation>
 <translation id="4164642020717536140">Penyemakan imbas web yang pantas dan selamat</translation>
 <translation id="4165077084524712774">Lagi alatan</translation>
 <translation id="4169156312706405526">Lampirkan fail daripada Drive</translation>
 <translation id="4170577491341606575">Mendapatkan data anda\u2026</translation>
 <translation id="4172051516777682613">Sentiasa paparkan</translation>
-<translation id="4176838562184310003">Chrome tidak dimatikan dengan betul dan boleh cuba memulihkan tetingkap dan tab anda yang hilang. Sesetengah tetingkap mungkin diminimumkan apabila dipulihkan.</translation>
+<translation id="7449842454840909643">Saulium tidak dimatikan dengan betul dan boleh cuba memulihkan tetingkap dan tab anda yang hilang. Sesetengah tetingkap mungkin diminimumkan apabila dipulihkan.</translation>
 <translation id="4177222230309051052">Dapatkan semua penanda halaman anda</translation>
 <translation id="417865198503699526">Cari tetapan</translation>
 <translation id="4180726336228139707">Hanya pada peranti ini</translation>
 <translation id="4181841719683918333">Bahasa</translation>
 <translation id="4188221736490993796">Isih mengikut Z hingga A</translation>
 <translation id="4188638484665452040">Gemini dinyahsematkan</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome menghentikan laman ini daripada menghantar pemberitahuan disebabkan oleh spam atau kandungan berbentuk penipuan}other{Chrome menghentikan laman ini daripada menghantar pemberitahuan disebabkan oleh spam atau kandungan berbentuk penipuan}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium menghentikan laman ini daripada menghantar pemberitahuan disebabkan oleh spam atau kandungan berbentuk penipuan}other{Saulium menghentikan laman ini daripada menghantar pemberitahuan disebabkan oleh spam atau kandungan berbentuk penipuan}}</translation>
 <translation id="4195643157523330669">Buka dalam tab baharu</translation>
 <translation id="4195814663415092787">Sambung semula dari tempat anda berhenti</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 tab pada peranti ini}other{# tab pada peranti ini}}</translation>
 <translation id="4198268995694216131">Laman tambahan</translation>
 <translation id="4198423547019359126">Tiada lokasi muat turun tersedia</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Anda gunakan pada laman ini</translation>
-<translation id="4214315110991671325">Jika anda membenarkan kuki, Chrome boleh menggunakan kuki itu untuk mempramuat.</translation>
+<translation id="4907783446290245936">Jika anda membenarkan kuki, Saulium boleh menggunakan kuki itu untuk mempramuat.</translation>
 <translation id="421517251707893998">Ketik sematkan pintasan ini</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> - <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Dengar halaman ini</translation>
@@ -820,7 +820,7 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="421881184879612737">Anda boleh menyesuaikan Halaman utama anda dalam <ph name="BEGIN_LINK" />tetapan<ph name="END_LINK" />. Ditetapkan kepada halaman Tab Baharu secara lalai jika tiada halaman utama ditetapkan.</translation>
 <translation id="4225895483398857530">Pintasan bar alat</translation>
 <translation id="4242533952199664413">Buka tetapan</translation>
-<translation id="424864128008805179">Log keluar daripada Chrome?</translation>
+<translation id="3890238469148065067">Log keluar daripada Saulium?</translation>
 <translation id="425582637250725228">Perubahan yang anda buat mungkin tidak disimpan.</translation>
 <translation id="4255841059940367080">Perlindungan masa nyata yang dikuasakan AI terhadap laman, muat turun dan sambungan berbahaya yang berdasarkan data semakan imbas anda yang dihantar kepada Google</translation>
 <translation id="4256782883801055595">Lesen sumber terbuka</translation>
@@ -828,11 +828,11 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="4269820728363426813">Salin alamat pautan</translation>
 <translation id="4277529130885813215">Gunakan peranti lain</translation>
 <translation id="427987768447457592">Kumpulan tab baharu</translation>
-<translation id="4282440837784183472">Organisasi anda, <ph name="MANAGED_DOMAIN" />, mengurus akaun yang anda log masuk dan cara Chrome boleh digunakan. Pentadbir anda boleh menyediakan atau mengehadkan ciri tertentu.</translation>
+<translation id="2352593856356348556">Organisasi anda, <ph name="MANAGED_DOMAIN" />, mengurus akaun yang anda log masuk dan cara Saulium boleh digunakan. Pentadbir anda boleh menyediakan atau mengehadkan ciri tertentu.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, Tab Inkognito Gambar dalam Gambar</translation>
 <translation id="4285498937028063278">Menyahpin</translation>
 <translation id="4285846616383034558">Kuki, cache dan data laman lain</translation>
-<translation id="429016203314124112">Enjin carian yang anda pilih akan digunakan secara lalai dalam Chrome</translation>
+<translation id="4755454138011010995">Enjin carian yang anda pilih akan digunakan secara lalai dalam Saulium</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Hidupkan kunci skrin dalam tetapan Android<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">telefon anda</translation>
 <translation id="4295640788982898778">Sambungan anda disimpan dalam Google Account anda tetapi sebarang data yang disimpan pada peranti ini sahaja mungkin dipadamkan</translation>
@@ -846,18 +846,18 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="4307992518367153382">Asas</translation>
 <translation id="4311652497846705514">Buka PDF?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Kemungkinan spam}other{Kemungkinan spam (#)}}</translation>
-<translation id="4315292299997584267">Log masuk ke laman ini dan Chrome untuk mendapatkan kata laluan anda dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
+<translation id="1612375471326509333">Log masuk ke laman ini dan Saulium untuk mendapatkan kata laluan anda dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
 <translation id="4320177379694898372">Tiada sambungan Internet</translation>
-<translation id="4326079409704643112">Untuk menggunakan dan menyimpan data Chrome dalam Google Account anda, sahkan identiti anda</translation>
+<translation id="209501953825840496">Untuk menggunakan dan menyimpan data Saulium dalam Google Account anda, sahkan identiti anda</translation>
 <translation id="4335835283689002019">Penyemakan Imbas Selamat dimatikan</translation>
-<translation id="4343250402091037179">Untuk mencari laman atau bahagian tertentu Chrome, taip pintasan carian dalam bar alamat, diikuti dengan pintasan papan kekunci pilihan anda.</translation>
+<translation id="949296631450212083">Untuk mencari laman atau bahagian tertentu Saulium, taip pintasan carian dalam bar alamat, diikuti dengan pintasan papan kekunci pilihan anda.</translation>
 <translation id="4351244548802238354">Tutup dialog</translation>
 <translation id="4352287748243729941">Gunakan kata laluan <ph name="PROVIDER" /> anda?</translation>
 <translation id="4355272626458588338">Anda boleh kembali pada halaman yang penting bagi anda dengan menambah penanda halaman</translation>
 <translation id="4356503491090073318">Nombor kad*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Buka Google Lens</translation>
-<translation id="435863252455918214">Urus sambungan anda dalam menu utama Chrome</translation>
+<translation id="2516742182159387117">Urus sambungan anda dalam menu utama Saulium</translation>
 <translation id="4359809482106103048">Sekilas pandang tentang keselamatan</translation>
 <translation id="4374192654218566997">\n\nAnda juga boleh mengalih keluar data ini daripada peranti ini:</translation>
 <translation id="4378154925671717803">Telefon</translation>
@@ -891,13 +891,13 @@ Orang yang mengetahui ungkapan laluan anda sahaja yang dapat membaca data anda y
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 penanda halaman}other{# penanda halaman}}</translation>
 <translation id="4464892890754749268">Padamkan sejarah penyemakan imbas anda dengan satu ketikan</translation>
 <translation id="4478161224666880173">Anda boleh menggunakan akaun <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> pada laman ini. Untuk meneruskan proses ini, log masuk ke <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
-<translation id="4479972344484327217">Memasang <ph name="MODULE" /> untuk Chrome…</translation>
-<translation id="4487967297491345095">Semua data apl Chrome akan dipadamkan selama-lamanya. Ini termasuk semua fail, tetapan, akaun, pangkalan data dan sebagainya.</translation>
+<translation id="2150157781291686719">Memasang <ph name="MODULE" /> untuk Saulium…</translation>
+<translation id="4046160347500436573">Semua data apl Saulium akan dipadamkan selama-lamanya. Ini termasuk semua fail, tetapan, akaun, pangkalan data dan sebagainya.</translation>
 <translation id="4494806687727322324">Penyimpanan kata laluan dihidupkan oleh pentadbir anda</translation>
 <translation id="4508528996305412043">Menu kad suapan dibuka</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# hari yang lalu}other{# hari yang lalu}}</translation>
 <translation id="451872707440238414">Cari penanda halaman anda</translation>
-<translation id="4521489764227272523">Data yang dipilih telah dialih keluar daripada Chrome dan peranti anda yang disegerakkan.
+<translation id="6093538438581445583">Data yang dipilih telah dialih keluar daripada Saulium dan peranti anda yang disegerakkan.
 
 Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain seperti carian dan aktiviti daripada perkhidmatan Google yang lain di <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Urus sambungan anda dalam bar alat</translation>
@@ -916,7 +916,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4585751637295612750">Buka tab baharu untuk menambahkan imej pada soalan anda</translation>
 <translation id="4585793705637313973">Edit halaman</translation>
 <translation id="4587589328781138893">Tapak</translation>
-<translation id="4587590257937792551">Chrome mengandungi bar alat bawah baharu, yang dibina untuk kemudahan. Anda boleh bertukar kembali pada bila-bila masa dalam <ph name="BEGIN_LINK" />tetapan<ph name="END_LINK" />.</translation>
+<translation id="69071458695016548">Saulium mengandungi bar alat bawah baharu, yang dibina untuk kemudahan. Anda boleh bertukar kembali pada bila-bila masa dalam <ph name="BEGIN_LINK" />tetapan<ph name="END_LINK" />.</translation>
 <translation id="4592634244097223647">Tanya Google tentang imej ini</translation>
 <translation id="4594952190837476234">Halaman luar talian ini dari <ph name="CREATION_TIME" /> dan mungkin berbeza daripada versi dalam talian.</translation>
 <translation id="4595237294768457124">Buka halaman Tab baharu</translation>
@@ -924,17 +924,17 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4595805675102978678">Ralat Google Account</translation>
 <translation id="4599585406846903742">Paparan halaman tunggal</translation>
 <translation id="4601095002996233687">Imbasan secara mendalam untuk muat turun yang mencurigakan.</translation>
-<translation id="4604434672720336227">Keluar daripada Chrome</translation>
-<translation id="4606559747793337066">Apabila laman atau apl meminta pramuat pautan secara peribadi pada halaman mereka, Chrome menyulitkan dan mempramuatkan halaman melalui pelayan Google tanpa kuki. Tindakan ini akan menyembunyikan identiti anda daripada laman yang dipramuatkan.</translation>
+<translation id="2890167969024365327">Keluar daripada Saulium</translation>
+<translation id="5650741794777883732">Apabila laman atau apl meminta pramuat pautan secara peribadi pada halaman mereka, Saulium menyulitkan dan mempramuatkan halaman melalui pelayan Google tanpa kuki. Tindakan ini akan menyembunyikan identiti anda daripada laman yang dipramuatkan.</translation>
 <translation id="4619615317237390068">Tab daripada peranti lain</translation>
-<translation id="4624065194742029982">Inkognito Chrome</translation>
+<translation id="3211942040275754922">Inkognito Saulium</translation>
 <translation id="4628972300801601502">Stereoskopik 360°</translation>
 <translation id="4634124774493850572">Gunakan kata laluan</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 kata laluan dan item lain disimpan pada peranti ini sahaja. Untuk menggunakan item ini pada peranti anda yang lain, simpan item dalam Google Account anda.}other{# kata laluan dan item lain disimpan pada peranti ini sahaja. Untuk menggunakan item ini pada peranti anda yang lain, simpan item dalam Google Account anda.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 kata laluan yang terjejas}other{# kata laluan yang terjejas}}</translation>
 <translation id="4641919525231168205">Akses halaman seterusnya</translation>
 <translation id="4642472735733036929">Penjejakan harga dihentikan</translation>
-<translation id="4643661539340338954">Pemberitahuan penemuan Chrome dihidupkan</translation>
+<translation id="3877376342004272504">Pemberitahuan penemuan Saulium dihidupkan</translation>
 <translation id="4649493483932335039">Lihat tab terbaharu</translation>
 <translation id="465657074423018424">Penyemakan Imbas Selamat melindungi anda daripada laman web yang bersifat penipuan. Jika anda mematikan ciri ini, berhati-hati semasa menyemak imbas, terutamanya sebelum memasukkan kata laluan.</translation>
 <translation id="4662373422909645029">Nama panggilan tidak boleh mengandungi nombor</translation>
@@ -943,7 +943,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4668347365065281350">Semua data yang disimpan oleh tapak, termasuk kuki dan data lain yang disimpan setempat</translation>
 <translation id="4673702426794876519">Tetingkap inkognito</translation>
 <translation id="4675298276894277358">Laman ini tidak akan dipaparkan lagi</translation>
-<translation id="4678082183394354975">Tema gelap untuk laman dihidupkan dalam Chrome</translation>
+<translation id="275687751149194565">Tema gelap untuk laman dihidupkan dalam Saulium</translation>
 <translation id="4685741273709472646">Pilih daripada senarai lungsur</translation>
 <translation id="468924408576231679">Salin pautan kepada halaman web <ph name="PAGE_TITLE" />. Sumber: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Enjin carian</translation>
@@ -961,7 +961,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4738836084190194332">Kali terakhir disegerakkan: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Tapis mengikut apl</translation>
 <translation id="4741753828624614066">Anda akan mendapat cadangan yang dipertingkatkan dalam bar alamat</translation>
-<translation id="4742795653798179840">Data Chrome yang dipadamkan</translation>
+<translation id="6426444390338591679">Data Saulium yang dipadamkan</translation>
 <translation id="4742970037960872810">Alih keluar serlahan</translation>
 <translation id="4749960740855309258">Buka tab baharu</translation>
 <translation id="4753600213727157212">Log masuk sebagai <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Ralat Google Account. Membuka tetapan.</translation>
@@ -979,23 +979,23 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> ialah enjin carian lalai anda</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> mahu menggunakan maklumat peribadi daripada dompet digital anda.</translation>
 <translation id="4787736314074622408">Mahu padamkan <ph name="ITEM_TITLE" />?</translation>
-<translation id="4793679854893018356">Ketahui cara Chrome memastikan anda selamat</translation>
+<translation id="4361997229083557274">Ketahui cara Saulium memastikan anda selamat</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Nama pada kad</translation>
-<translation id="4807700370495020449">Log masuk ke laman ini dan Chrome untuk mendapatkan maklumat anda yang disimpan dan pelbagai lagi pada semua peranti anda</translation>
+<translation id="17376709319856721">Log masuk ke laman ini dan Saulium untuk mendapatkan maklumat anda yang disimpan dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="480990236307250886">Buka halaman utama</translation>
 <translation id="4812684235631257312">Hos</translation>
 <translation id="4816492930507672669">Muat halaman</translation>
 <translation id="4819558594335204796">Buka Halaman utama</translation>
 <translation id="4822710610088666676"><ph name="TAB_GROUP_TITLE" /> kumpulan tab ditutup dan disimpan</translation>
-<translation id="4835385943915508971">Chrome tidak boleh mengakses sumber yang diminta.</translation>
+<translation id="3243541125059256103">Saulium tidak boleh mengakses sumber yang diminta.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Pulihkan kumpulan tab <ph name="TAB_COUNT_ONE" /> tab, warna <ph name="COLOR_NAME" />, sebagai kumpulan tab latar baharu.}other{Pulihkan kumpulan tab <ph name="TAB_COUNT_MANY" /> tab, warna <ph name="COLOR_NAME" />, sebagai kumpulan tab latar baharu.}}</translation>
 <translation id="48431900345921167">Sesetengah perkhidmatan tidak tersedia untuk <ph name="ACCOUNT_EMAIL" /></translation>
 <translation id="4849731766219625109">Gunakan akaun <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> anda</translation>
 <translation id="4850886885716139402">Lihat</translation>
 <translation id="4860895144060829044">Hubungi</translation>
 <translation id="4864369630010738180">Sedang log masuk...</translation>
-<translation id="4866368707455379617">Tidak dapat memasang <ph name="MODULE" /> untuk Chrome</translation>
+<translation id="349708750565215022">Tidak dapat memasang <ph name="MODULE" /> untuk Saulium</translation>
 <translation id="4875775213178255010">Cadangan Kandungan</translation>
 <translation id="4876880121961092787">Sembunyikan bar penanda</translation>
 <translation id="4877678010818027629">Masuk ke mod Inkognito</translation>
@@ -1004,7 +1004,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4880827082731008257">Sejarah carian</translation>
 <translation id="4881695831933465202">Buka</translation>
 <translation id="488187801263602086">Namakan semula fail</translation>
-<translation id="4885273946141277891">Bilangan kejadian Chrome tidak disokong.</translation>
+<translation id="2313511332211022876">Bilangan kejadian Saulium tidak disokong.</translation>
 <translation id="4890973535105146893">Tiada kata laluan yang disimpan dalam Google Account anda</translation>
 <translation id="490375751687810070">Menegak</translation>
 <translation id="4910889077668685004">Apl pembayaran</translation>
@@ -1020,10 +1020,10 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="4957722034734105353">Ketahui lebih lanjut...</translation>
 <translation id="4959115606310463263">Helaian bawah log masuk dibuka pada ketinggian separuh</translation>
 <translation id="4961107849584082341">Terjemahkan halaman ini ke sebarang bahasa</translation>
-<translation id="4964614743143953889">Chrome memberi anda amaran tentang laman dan muat turun yang tidak selamat</translation>
+<translation id="6253723753958371716">Saulium memberi anda amaran tentang laman dan muat turun yang tidak selamat</translation>
 <translation id="496607651705915226">Untuk menyimpan dan menggunakan kata laluan baharu dalam Google Account anda, kemas kinikan perkhidmatan Google Play</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> - <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Cuba cari perkara lain atau buka sejarah penuh Chrome untuk melihat lebih banyak hasil carian.</translation>
+<translation id="4205643224908410676">Cuba cari perkara lain atau buka sejarah penuh Saulium untuk melihat lebih banyak hasil carian.</translation>
 <translation id="497421865427891073">Ke hadapan</translation>
 <translation id="497983151715419057">Semak tab dan kumpulan anda yang tidak aktif di sini</translation>
 <translation id="498624032394115435">Sesiapa sahaja yang mempunyai pautan boleh mengedit semua tab.</translation>
@@ -1052,7 +1052,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5065494736868031814">Dalam bar alat</translation>
 <translation id="5075939510584558547">Simpan tanpa penyulitan</translation>
 <translation id="5078638979202084724">Tanda halaman semua tab</translation>
-<translation id="5085038751173179818">Log masuk ke laman ini dan Chrome untuk mendapatkan penanda halaman anda dan pelbagai lagi pada semua peranti anda</translation>
+<translation id="1982307680854019627">Log masuk ke laman ini dan Saulium untuk mendapatkan penanda halaman anda dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="509429900233858213">Ralat telah berlaku.</translation>
 <translation id="5096775069898886423">Untuk laman yang tidak menyokong sambungan selamat, dapatkan amaran sebelum melawat laman tersebut</translation>
 <translation id="510275257476243843">1 jam lagi</translation>
@@ -1060,7 +1060,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5111326646107464148">Buka kumpulan dalam tetingkap baharu</translation>
 <translation id="5114895953710637392">Helaian penapis apl ditutup.</translation>
 <translation id="5115811374190515607">ke <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Anda boleh menggunakan Chrome pada bila-bila masa anda mengetik pautan dalam mesej, dokumen dan apl lain</translation>
+<translation id="3179544851539351400">Anda boleh menggunakan Saulium pada bila-bila masa anda mengetik pautan dalam mesej, dokumen dan apl lain</translation>
 <translation id="5118713593561876160">Minat</translation>
 <translation id="5122378528687922675">Jika anda memerlukan bantuan, minta daripada ibu/bapa anda (<ph name="PARENT_NAME_1" /> atau <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">Tab Inkognito</translation>
@@ -1084,11 +1084,11 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Memuat turun fail…}other{Memuat turun # fail…}}</translation>
 <translation id="5210286577605176222">Lompat ke halaman sebelumnya</translation>
 <translation id="5210365745912300556">Tutup tab</translation>
-<translation id="5212800876504289412">Mulakan semula Chrome untuk menamatkan perubahan ini. Tab akan dibuka semula secara automatik apabila anda memulakan semula.</translation>
+<translation id="3807544684747294785">Mulakan semula Saulium untuk menamatkan perubahan ini. Tab akan dibuka semula secara automatik apabila anda memulakan semula.</translation>
 <translation id="5213114823401215820">Buka semula kumpulan yang ditutup</translation>
 <translation id="5215957675041756913">Kawal data &amp; akaun anda</translation>
 <translation id="5218324087477576825">Nombor kad, diperlukan</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> dan pelbagai lagi <ph name="SEPARATOR" /> Chrome telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> dan pelbagai lagi <ph name="SEPARATOR" /> Saulium telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
 <translation id="5222676887888702881">Log keluar</translation>
 <translation id="5226378907213531272">Anda akan membuka kunci skrin anda setiap kali anda menggunakan kereta</translation>
 <translation id="5227554086496586518">Ketik untuk melihat hasil carian</translation>
@@ -1110,7 +1110,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5313967007315987356">Tambahkan tapak</translation>
 <translation id="5316947901395241499">Penyimpanan kata laluan dimatikan oleh pentadbir anda</translation>
 <translation id="5317780077021120954">Simpan</translation>
-<translation id="5319359161174645648">Google mengesyorkan Chrome</translation>
+<translation id="1436825286684566886">Google mengesyorkan Saulium</translation>
 <translation id="5323501626199324454">Urus dalam Google Account anda</translation>
 <translation id="5326246328175179736">Anda tidak dapat log masuk menggunakan akaun ini</translation>
 <translation id="5327248766486351172">Nama</translation>
@@ -1123,7 +1123,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5375374982898812658">Anda akan kehilangan akses kepada kumpulan tab “<ph name="GROUP_NAME" />” dengan serta-merta dan kumpulan tab ini akan dipadamkan daripada semua peranti anda</translation>
 <translation id="537865165090710757">Simpan dan kongsi</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> mahu menggunakan maklumat peribadi daripada dompet digital anda. Teruskan hanya jika anda mempercayai laman ini. Laman berbahaya mungkin memperdaya anda untuk mendedahkan maklumat seperti nama sah atau nombor ID anda.</translation>
-<translation id="5395376160638294582">Pastikan anda dapat menggunakan data Chrome pada bila-bila masa dalam Google Account anda</translation>
+<translation id="6761378009942668422">Pastikan anda dapat menggunakan data Saulium pada bila-bila masa dalam Google Account anda</translation>
 <translation id="5397794290049113714">Anda</translation>
 <translation id="539881862970320163">Kata laluan kukuh dicadangkan. Papan kekunci tersembunyi.</translation>
 <translation id="5404274604891474619">Tidak dapat mengedit PDF</translation>
@@ -1137,9 +1137,9 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, Tab Inkognito Gambar dalam Gambar dengan Berbilang Pilihan</translation>
 <translation id="5436928407363358055">Untuk menyambung dengan mudah dari tempat anda berhenti, segerakkan sejarah dan tab anda</translation>
 <translation id="5438292632479953702">Muat turun sekali lagi</translation>
-<translation id="5439191312780166229">Memberikan amaran kepada anda tentang laman berbahaya, termasuk laman yang tidak diketahui oleh Google sebelum ini, dengan menganalisis lebih banyak data daripada laman berbanding perlindungan standard. Anda boleh memilih untuk melangkau amaran Chrome.</translation>
+<translation id="7355498588363390639">Memberikan amaran kepada anda tentang laman berbahaya, termasuk laman yang tidak diketahui oleh Google sebelum ini, dengan menganalisis lebih banyak data daripada laman berbanding perlindungan standard. Anda boleh memilih untuk melangkau amaran Saulium.</translation>
 <translation id="5441466871879044658">Terjemah kepada bahasa ini</translation>
-<translation id="544285856361623600">Log masuk ke laman ini dan Chrome untuk mendapatkan penanda halaman anda dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
+<translation id="6767072958664310335">Log masuk ke laman ini dan Saulium untuk mendapatkan penanda halaman anda dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
 <translation id="5444999712122199445">Kembali ke laman</translation>
 <translation id="544776284582297024">Untuk membuka tab dan melawat halaman yang berlainan pada masa yang sama, ketik butang buka tab</translation>
 <translation id="5456381639095306749">Muat turun halaman</translation>
@@ -1148,7 +1148,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5471273988133666918">Tab <ph name="TAB_TITLE" /> tidak dapat dialihkan</translation>
 <translation id="5478718673237429220">Akses peranti antara muka manusia diperlukan</translation>
 <translation id="548278423535722844">Buka dalam apl peta</translation>
-<translation id="5489222148748465285">Benarkan Chrome terus mencari?</translation>
+<translation id="5219629603272169162">Benarkan Saulium terus mencari?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, Tab Gambar dalam Gambar dengan Berbilang Pilihan</translation>
 <translation id="5494920125229734069">Pilih semua</translation>
 <translation id="549660026907543296">Sertai sebagai <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5532536403031755365">Tambahkan lapisan perlindungan tambahan terhadap ancaman dalam talian dengan perlindungan yang dipertingkatkan</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Buka penanda halaman}other{Buka semua (#)}}</translation>
 <translation id="5548606607480005320">Semakan keselamatan</translation>
-<translation id="5554520618550346933">Apabila anda menggunakan kata laluan, Chrome akan memberi anda amaran jika kata laluan tersebut telah diterbitkan dalam talian. Apabila melakukan tindakan ini, kata laluan dan nama pengguna anda akan disulitkan supaya data ini tidak dapat dibaca oleh sesiapa termasuk Google.</translation>
+<translation id="1340977002088041519">Apabila anda menggunakan kata laluan, Saulium akan memberi anda amaran jika kata laluan tersebut telah diterbitkan dalam talian. Apabila melakukan tindakan ini, kata laluan dan nama pengguna anda akan disulitkan supaya data ini tidak dapat dibaca oleh sesiapa termasuk Google.</translation>
 <translation id="5555525474779371165">Pilih perlindungan Penyemakan Imbas Selamat anda</translation>
 <translation id="5556459405103347317">Muat Semula</translation>
 <translation id="555671485580955310">Segerakkan sejarah dan tab</translation>
@@ -1171,7 +1171,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="558563010977877295">Buka halaman tertentu atau satu set halaman.</translation>
 <translation id="5596627076506792578">Lagi pilihan</translation>
 <translation id="5599455543593328020">Mod inkognito</translation>
-<translation id="5601180634394228718">Untuk mendapatkan lebih banyak tetapan yang menggunakan data untuk meningkatkan pengalaman Chrome anda, akses <ph name="BEGIN_LINK" />Perkhidmatan Google<ph name="END_LINK" />.</translation>
+<translation id="8004163385613927412">Untuk mendapatkan lebih banyak tetapan yang menggunakan data untuk meningkatkan pengalaman Saulium anda, akses <ph name="BEGIN_LINK" />Perkhidmatan Google<ph name="END_LINK" />.</translation>
 <translation id="5601924940067278327">Dapatkan tab anda dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="5611398002774823980">Simpan dalam akaun</translation>
 <translation id="5614625640221885312">Log masuk untuk mendapatkan penanda halaman, kata laluan dan pelbagai lagi pada semua peranti anda</translation>
@@ -1189,11 +1189,11 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5657871969392618475">Maklumat anda dilindungi dengan kunci profil</translation>
 <translation id="5659593005791499971">E-mel</translation>
 <translation id="5665379678064389456">Buat acara dalam <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome tidak dapat menyemak kemas kini</translation>
+<translation id="7349259176397904050">Saulium tidak dapat menyemak kemas kini</translation>
 <translation id="5683916195767086779">Kumpulan tab</translation>
 <translation id="5686790454216892815">Nama fail terlalu panjang</translation>
 <translation id="569536719314091526">Terjemahkan halaman ini ke dalam sebarang bahasa lain daripada butang Lagi pilihan</translation>
-<translation id="5696597120588531049">Chrome dapat membantu untuk memastikan anda selamat daripada pelanggaran data, laman web yang tidak selamat dan pelbagai lagi</translation>
+<translation id="176371591093887223">Saulium dapat membantu untuk memastikan anda selamat daripada pelanggaran data, laman web yang tidak selamat dan pelbagai lagi</translation>
 <translation id="5698878456427040674">Semak sama ada akaun yang dipilih disokong atau tidak.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> mahu menyambung kepada port siri</translation>
 <translation id="5715150588940290235">Padamkan kod keselamatan yang disimpan?</translation>
@@ -1203,7 +1203,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, Tab Inkognito Boleh Dengar Yang Tersemat</translation>
 <translation id="5744751019568455640">Yang berikut ialah suara yang boleh anda pilih untuk membacakan halaman web anda. Jika anda suka suara ini dan mahu saya terus menggunakan suara itu, ketik nama suara tersebut.</translation>
 <translation id="574845902699630049">Kongsi sebagai <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome memerlukan akses storan untuk memuat turun fail.</translation>
+<translation id="5516762972322060389">Saulium memerlukan akses storan untuk memuat turun fail.</translation>
 <translation id="5749237766298580851">Dimatikan <ph name="SEPARATOR" /> Tidak disyorkan</translation>
 <translation id="5752232708629533680">Kongsi GIF sahaja</translation>
 <translation id="5753570386948603678">Padam daripada sejarah</translation>
@@ -1220,14 +1220,14 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, Tab Diredamkan Yang Tersemat Dengan Berbilang Pilihan</translation>
 <translation id="5814872768903482128">Stereoskopik 180°</translation>
 <translation id="5823093032261493462">Adakah anda masih mahu memuat turun "<ph name="FILE_NAME" />" daripada <ph name="DOWNLOAD_DOMAIN" />?</translation>
-<translation id="5825135637446025843">Selepas Chrome dimulakan semula, maklumat anda yang disimpan daripada penyedia baharu akan digunakan untuk membuat autolengkap kata laluan, kunci laluan, alamat, kaedah pembayaran dan maklumat lain.</translation>
-<translation id="5828921839638612740">Anda boleh memadamkan data dalam Tetapan Chrome</translation>
+<translation id="2684861219082630720">Selepas Saulium dimulakan semula, maklumat anda yang disimpan daripada penyedia baharu akan digunakan untuk membuat autolengkap kata laluan, kunci laluan, alamat, kaedah pembayaran dan maklumat lain.</translation>
+<translation id="5974905441311757368">Anda boleh memadamkan data dalam Tetapan Saulium</translation>
 <translation id="5829586821381540080">Disimpan dalam <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Tidak diketahui</translation>
 <translation id="5833984609253377421">Kongsi pautan</translation>
-<translation id="5839058148541733625">Dino Chrome</translation>
+<translation id="2805507839079413779">Dino Saulium</translation>
 <translation id="5841444063256914865">Adakah anda masih mahu memuat turun "<ph name="FILE_NAME" />"?</translation>
-<translation id="5847265694842662173">Chrome menghentikan laman yang mengandungi penyalahgunaan dan tidak digunakan daripada menghantar pemberitahuan</translation>
+<translation id="109990952539708498">Saulium menghentikan laman yang mengandungi penyalahgunaan dan tidak digunakan daripada menghantar pemberitahuan</translation>
 <translation id="5848257610304005265">Buka PDF dengan <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Hentikan perkongsian?</translation>
 <translation id="5853623416121554550">dijeda</translation>
@@ -1243,7 +1243,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5869522115854928033">Kata laluan disimpan</translation>
 <translation id="5870416898561279542">Tab dan kumpulan pendua atau tab dan kumpulan yang tidak digunakan selama <ph name="DAYS_INACTIVE" /> hari dialihkan ke sini<ph name="AUTODELETE_SECTION" />. Anda boleh menukar pilihan ini pada bila-bila masa dalam <ph name="DECLUTTER_SETTINGS_TITLE" />.</translation>
 <translation id="5882488054564514114">Log masuk untuk mendapatkan data anda merentas peranti anda dan memeribadikan pengalaman anda.</translation>
-<translation id="5885378508678660271">Pemberitahuan <ph name="SEPARATOR" /> Chrome telah mengalih keluar kebenaran ini kerana laman ini berbahaya</translation>
+<translation id="4860452818227679909">Pemberitahuan <ph name="SEPARATOR" /> Saulium telah mengalih keluar kebenaran ini kerana laman ini berbahaya</translation>
 <translation id="5895138241574237353">Mulakan Semula</translation>
 <translation id="5896944002928653773">Helaian bawah penafian isyarat perusahaan ditutup</translation>
 <translation id="5899667542927581604">Tiada helaian kunci laluan yang ditutup</translation>
@@ -1253,23 +1253,23 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="5942872142862698679">Menggunakan Google untuk carian</translation>
 <translation id="5945035219773565305">Syor semasa:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Melihat halaman langsung</translation>
-<translation id="5956665950594638604">Buka Pusat Bantuan Chrome dalam tab baharu</translation>
+<translation id="6363329343073423079">Buka Pusat Bantuan Saulium dalam tab baharu</translation>
 <translation id="59577092665511740">Pilih akaun.</translation>
 <translation id="5958275228015807058">Cari fail dan halaman anda dalam Muat Turun</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome menghentikan laman yang tidak anda lawati baru-baru ini daripada menghantar pemberitahuan kepada anda}other{Chrome menghentikan laman yang tidak anda lawati baru-baru ini daripada menghantar pemberitahuan kepada anda}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium menghentikan laman yang tidak anda lawati baru-baru ini daripada menghantar pemberitahuan kepada anda}other{Saulium menghentikan laman yang tidak anda lawati baru-baru ini daripada menghantar pemberitahuan kepada anda}}</translation>
 <translation id="5964869237734432770">Hentikan perihalan imej</translation>
 <translation id="5972844218283131174">Nyahpilih semua</translation>
 <translation id="5975083100439434680">Zum keluar</translation>
 <translation id="5977976211062815271">Pada peranti ini</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 halaman pada senarai bacaan anda}other{# halaman pada senarai bacaan anda}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
 <translation id="5995726099713306770">Muat turun halaman sekali lagi?</translation>
 <translation id="6000066717592683814">Kekalkan Google</translation>
 <translation id="6000860861660592745">Pilihan disimpan</translation>
 <translation id="6002122790816966947">Peranti anda</translation>
 <translation id="6011308810877101166">Tingkatkan cadangan carian</translation>
 <translation id="6013305291643746595">Mengisih mengikut tertib paling lama</translation>
-<translation id="6022659036123304283">Peribadikan Chrome anda</translation>
+<translation id="8623392974973589389">Peribadikan Saulium anda</translation>
 <translation id="6023820583797130428">Buka menu untuk kembali</translation>
 <translation id="6026538407078977628">Kembangkan kepada skrin penuh</translation>
 <translation id="6027619584715411062">Log masuk untuk mendapatkan penanda halaman, kata laluan dan pelbagai lagi pada semua peranti anda.</translation>
@@ -1292,7 +1292,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="6095578583683628124">Jika Google juga merupakan enjin carian lalai anda, anda dapat melihat cadangan yang lebih baik dan berkaitan secara kontekstual</translation>
 <translation id="6104768972315313991">Kod QR dijana</translation>
 <translation id="610630277578876674">Buka pautan dengan pantas dalam mesej dan pelbagai lagi</translation>
-<translation id="6110067234345111822">Berdasarkan undang-undang di rantau anda, anda perlu memilih enjin carian anda untuk Chrome</translation>
+<translation id="5120953065330740049">Berdasarkan undang-undang di rantau anda, anda perlu memilih enjin carian anda untuk Saulium</translation>
 <translation id="6112702117600201073">Memuat semula halaman</translation>
 <translation id="612221930823678863">URL dengan <ph name="QUERY" /> sebagai ganti pertanyaan</translation>
 <translation id="6122831415929794347">Matikan Penyemakan Imbas Selamat?</translation>
@@ -1301,7 +1301,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Lagi butiran<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Buka kumpulan tab <ph name="TITLE_OF_GROUP" />, warna <ph name="COLOR_NAME" />, dengan laman <ph name="URL_LIST" />.</translation>
 <translation id="6130303040046284160">Minimumkan tab</translation>
-<translation id="6132075343662013154">Chrome akan menawarkan untuk menyimpan kata laluan anda</translation>
+<translation id="1626843333316568416">Saulium akan menawarkan untuk menyimpan kata laluan anda</translation>
 <translation id="6134168885321518274">Buka Bar Cari</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> tab}other{<ph name="TAB_COUNT_MANY" /> tab}}</translation>
 <translation id="6137022273846704445">Bahasa <ph name="APP_NAME" /></translation>
@@ -1311,10 +1311,10 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="6142183503755612900">Anda boleh menukar enjin carian lalai anda pada bila-bila masa dalam tetapan</translation>
 <translation id="6146563240635539929">Video</translation>
 <translation id="6150320133806434356">Penanda halaman disimpan</translation>
-<translation id="6150706324143004339">Untuk menggunakan dan menyimpan data Chrome dalam Google Account anda, kemas kinikan Chrome</translation>
+<translation id="4855788823772468170">Untuk menggunakan dan menyimpan data Saulium dalam Google Account anda, kemas kinikan Saulium</translation>
 <translation id="6154478581116148741">Hidupkan kunci skrin dalam Tetapan untuk mengeksport kata laluan anda daripada peranti ini</translation>
 <translation id="6156323911414505561">Tunjukkan bar penanda halaman</translation>
-<translation id="6162892189396105610">Mempramuat halaman yang diramal oleh Chrome akan anda lawati.</translation>
+<translation id="2516156040517901929">Mempramuat halaman yang diramal oleh Saulium akan anda lawati.</translation>
 <translation id="6165508094623778733">Ketahui lebih lanjut</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, Tab Inkognito Yang Diredamkan</translation>
 <translation id="6186394685773237175">Tiada kata laluan yang terjejas ditemukan</translation>
@@ -1322,7 +1322,7 @@ Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain
 <translation id="6193448654517602979">Pilih tab</translation>
 <translation id="6196315980958524839">Kata laluan disimpan pada Google Password Manager pada peranti ini</translation>
 <translation id="6200780647297916498">Kedudukan tab</translation>
-<translation id="6204781143409202534">Chrome mengesan kemungkinan spam daripada <ph name="DOMAIN" />.</translation>
+<translation id="5972772525836896890">Saulium mengesan kemungkinan spam daripada <ph name="DOMAIN" />.</translation>
 <translation id="6211386937064921208">Memaparkan pratonton halaman ini</translation>
 <translation id="6212567362666004597">Tambahkan tab pada kumpulan</translation>
 <translation id="6225572914528673855">Bar alamat</translation>
@@ -1336,14 +1336,14 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6248988683584659830">Tetapan carian</translation>
 <translation id="6250046936554288508">Pintasan AI Mode</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, Tab Inkognito Tersemat Berbilang Pilihan</translation>
-<translation id="6251449557817521191">Lihat sejarah Chrome anda di sini</translation>
+<translation id="8561764020486381260">Lihat sejarah Saulium anda di sini</translation>
 <translation id="6254139308321626268">Anda sedang melihat fail PDF</translation>
-<translation id="6255809143828972562">Dengan alatan daripada Chrome, anda boleh menyemak imbas dengan selamat dan mengekalkan kawalan anda</translation>
+<translation id="3537905220858273287">Dengan alatan daripada Saulium, anda boleh menyemak imbas dengan selamat dan mengekalkan kawalan anda</translation>
 <translation id="6259107733340311168">Helaian bawah penafian isyarat perusahaan dibuka pada ketinggian penuh</translation>
 <translation id="6260260490042862943">Kawalan laman</translation>
 <translation id="6264376385120300461">Muat turun juga</translation>
 <translation id="6264485186158353794">Kembali ke keselamatan</translation>
-<translation id="6267106249090587268">Pemberitahuan <ph name="SEPARATOR" /> Chrome telah mengalih keluar kebenaran ini disebabkan oleh kandungan spam atau penipuan</translation>
+<translation id="930818947792799180">Pemberitahuan <ph name="SEPARATOR" /> Saulium telah mengalih keluar kebenaran ini disebabkan oleh kandungan spam atau penipuan</translation>
 <translation id="6276708887952587684">Lihat sumber halaman</translation>
 <translation id="62768169905160414">Salin bingkai video</translation>
 <translation id="6277522088822131679">Terdapat masalah semasa mencetak halaman. Sila cuba sekali lagi.</translation>
@@ -1358,8 +1358,8 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6312687380483398334">Apl web (senyap)</translation>
 <translation id="6315386555979018699">Padam &amp; teruskan</translation>
 <translation id="6316139424528454185">Versi Android tidak disokong</translation>
-<translation id="631839948975905034">Kunci tetingkap Inkognito apabila anda meninggalkan Chrome</translation>
-<translation id="6321592572353357376">Sambungan "<ph name="EXTENSION_NAME" />" mahu anda log masuk ke Chrome</translation>
+<translation id="973708912797555210">Kunci tetingkap Inkognito apabila anda meninggalkan Saulium</translation>
+<translation id="1179270135493444370">Sambungan "<ph name="EXTENSION_NAME" />" mahu anda log masuk ke Saulium</translation>
 <translation id="6324916366299863871">Edit pintasan</translation>
 <translation id="632496644859442877">Pilih format video</translation>
 <translation id="6324977638108296054">Tidak dapat membuat pautan kepada serlahan</translation>
@@ -1378,14 +1378,14 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6350745006329795504">Urus peranti anda</translation>
 <translation id="6356893102071098867">Pastikan anda memilih akaun yang betul</translation>
 <translation id="6364438453358674297">Alih keluar cadangan daripada sejarah?</translation>
-<translation id="6380100320871303656">Lebih kerap mempramuat halaman yang diramal oleh Chrome akan anda lawati. Tetapan ini boleh menyebabkan penggunaan data meningkat.</translation>
+<translation id="7452374221124093694">Lebih kerap mempramuat halaman yang diramal oleh Saulium akan anda lawati. Tetapan ini boleh menyebabkan penggunaan data meningkat.</translation>
 <translation id="6382848304055775421">Mengeksport</translation>
 <translation id="6388152137132427505">Sentiasa buat perkongsian dengan bijak. Pautan akan tamat tempoh selepas 48 jam.</translation>
 <translation id="6389513857577090038">Benarkan sambungan "<ph name="EXTENSION_NAME" />"?</translation>
 <translation id="6394791151443660613">Carian: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Kembali dalam talian</translation>
 <translation id="6399363707848566877">Kini anda boleh menambahkan tab kepada kumpulan di sini dengan mudah</translation>
-<translation id="6401458660421980302">Untuk menghantar tab ini ke peranti lain, log masuk ke Chrome pada peranti tersebut</translation>
+<translation id="1539497514056598544">Untuk menghantar tab ini ke peranti lain, log masuk ke Saulium pada peranti tersebut</translation>
 <translation id="6404511346730675251">Edit penanda halaman</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, Tab Inkognito Perkongsian Yang Tersemat Dan Dipilih</translation>
 <translation id="6410883413783534063">Buka tab untuk melawati halaman yang berlainan pada masa yang sama</translation>
@@ -1405,25 +1405,25 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6452534462676960500">Aktiviti baharu</translation>
 <translation id="6459045781120991510">Tinjauan</translation>
 <translation id="6461962085415701688">Tidak dapat membuka fail</translation>
-<translation id="6464977750820128603">Anda dapat melihat tapak yang anda lawati dalam Chrome dan menetapkan pemasa untuk tapak tersebut.\n\nGoogle menerima maklumat tentang tapak yang pemasanya telah anda tetapkan dan tempoh anda berada di tapak itu. Maklumat ini digunakan untuk menambah baik Kesejahteraan Digital.</translation>
+<translation id="5729801417725557902">Anda dapat melihat tapak yang anda lawati dalam Saulium dan menetapkan pemasa untuk tapak tersebut.\n\nGoogle menerima maklumat tentang tapak yang pemasanya telah anda tetapkan dan tempoh anda berada di tapak itu. Maklumat ini digunakan untuk menambah baik Kesejahteraan Digital.</translation>
 <translation id="6468703991511753953">Bar alamat terletak pada bahagian bawah</translation>
 <translation id="6469702164109431067">Kata laluan dan kunci laluan</translation>
-<translation id="6470181189905173055">Halaman yang telah anda buka dalam Chrome semasa menggunakan <ph name="APP_LABEL" /> akan dipaparkan di sini.</translation>
+<translation id="6700629635567115783">Halaman yang telah anda buka dalam Saulium semasa menggunakan <ph name="APP_LABEL" /> akan dipaparkan di sini.</translation>
 <translation id="6473086018775716761">Senarai pilihan perkongsian dibuka pada ketinggian separuh.</translation>
 <translation id="6475951671322991020">Muat turun video</translation>
 <translation id="6477928892249167417">Tapak ini nampaknya penting kepada anda:</translation>
 <translation id="6479881432656947268">Lawati Gedung Web Chrome</translation>
-<translation id="6481963882741794338">Pautkan Chrome dan perkhidmatan Google lain untuk pemeribadian dan tujuan lain</translation>
+<translation id="8287143477075060643">Pautkan Saulium dan perkhidmatan Google lain untuk pemeribadian dan tujuan lain</translation>
 <translation id="6482749332252372425">Muat turun <ph name="FILE_NAME" /> gagal kerana ruang storan tidak mencukupi.</translation>
 <translation id="6486420406192123355">Fail PDF ini berasal daripada laman yang menggunakan sambungan tidak selamat</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Fail dimuat turun}other{# muat turun selesai}}</translation>
-<translation id="6508722015517270189">Mulakan semula Chrome</translation>
+<translation id="3065567946094514937">Mulakan semula Saulium</translation>
 <translation id="6513924416597632811">Salin pautan kepada halaman hasil carian untuk: <ph name="SEARCH_QUERY" />. Sumber: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Sahkan</translation>
 <translation id="6521218807522232085">Buat, simpan dan urus kata laluan anda supaya anda dapat log masuk dengan mudah</translation>
 <translation id="6527303717912515753">Kongsi</translation>
-<translation id="652948702951888897">Sejarah Chrome</translation>
-<translation id="6532866250404780454">Tapak yang anda lawati dalam Chrome tidak akan dipaparkan. Semua pemasa tapak akan dipadamkan.</translation>
+<translation id="3789228796548743042">Sejarah Saulium</translation>
+<translation id="7971690860429184092">Tapak yang anda lawati dalam Saulium tidak akan dipaparkan. Semua pemasa tapak akan dipadamkan.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Disemak 1 jam yang lalu}other{Disemak # yang lalu}}</translation>
 <translation id="6545017243486555795">Hapuskan Semua Data</translation>
 <translation id="6546511553472444032">Fail mungkin berbahaya</translation>
@@ -1437,7 +1437,7 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6565959834589222080">Wi-Fi akan digunakan apabila tersedia</translation>
 <translation id="657177046675873214">Hidupkan “Penanda halaman” dalam tetapan untuk mendapatkan penanda halaman pada semua peranti anda</translation>
 <translation id="6573096386450695060">Sentiasa benarkan</translation>
-<translation id="657480975869429144">Versi baharu Chrome tersedia</translation>
+<translation id="5051452938162587437">Versi baharu Saulium tersedia</translation>
 <translation id="658099107946526506">Lindungi penyemakan imbas peribadi anda dengan PIN untuk mengelakkan akses yang tidak diingini</translation>
 <translation id="65829135876155327">Tempoh masa</translation>
 <translation id="6583199322650523874">Tandai halaman semasa</translation>
@@ -1448,11 +1448,11 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6595046016124923392">Imej dihantar kepada Google untuk meningkatkan perihalan untuk anda.</translation>
 <translation id="6602173570135186741">Autolengkap dan kata laluan</translation>
 <translation id="661266467055912436">Meningkatkan keselamatan untuk anda dan semua orang yang melayari web.</translation>
-<translation id="6621391692573306628">Untuk menghantar tab ini ke peranti lain, log masuk ke Chrome pada kedua-dua peranti</translation>
+<translation id="2903869412494976420">Untuk menghantar tab ini ke peranti lain, log masuk ke Saulium pada kedua-dua peranti</translation>
 <translation id="6627583120233659107">Edit folder</translation>
 <translation id="6633067410344541938">Buka kunci Inkognito</translation>
 <translation id="6636623428211296678">Terokai lebih banyak tetapan di bawah atau selesaikan sekarang</translation>
-<translation id="6637100877383020115">Untuk membantu dalam usaha meningkatkan apl, Chrome menghantar data penggunaan dan ranap sistem kepada Google. <ph name="BEGIN_UMA_LINK" />Urus<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Untuk membantu dalam usaha meningkatkan apl, Saulium menghantar data penggunaan dan ranap sistem kepada Google. <ph name="BEGIN_UMA_LINK" />Urus<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Item penting anda, terus pada bar alat bawah. Anda boleh bertukar kembali pada bila-bila masa dalam <ph name="BEGIN_LINK" />tetapan<ph name="END_LINK" />.</translation>
 <translation id="6642299196749785472">Lampirkan tab</translation>
 <translation id="6647441008198474441">URL yang anda lawati dihantar kepada Google untuk meramal laman yang mungkin anda lawati seterusnya</translation>
@@ -1464,9 +1464,9 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6671495933530132209">Salin imej</translation>
 <translation id="6672697278890207089">Masukkan ungkapan laluan anda</translation>
 <translation id="6675622031235530028">Tahan Ctrl+Q untuk keluar</translation>
-<translation id="6676927815633975364">Log masuk ke laman ini dan Chrome</translation>
+<translation id="7908820377662223933">Log masuk ke laman ini dan Saulium</translation>
 <translation id="6684262542644248484">Log masuk ke laman web</translation>
-<translation id="6684809838922667136">Jadikan Chrome lebih baik</translation>
+<translation id="5335611154589089880">Jadikan Saulium lebih baik</translation>
 <translation id="6689436252814043643">Mod membaca tidak tersedia</translation>
 <translation id="669971068476817798">Ketik simpan</translation>
 <translation id="6700279777779583398">Pilihan disimpan</translation>
@@ -1487,18 +1487,18 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Kumpulan tab <ph name="GROUP_TITLE" /> dikongsi dengan aktiviti baharu</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> inkognito dan <ph name="TAB_COUNT_ONE" /> tab lain akan ditutup}other{<ph name="INCOGNITO_TAB_COUNT" /> inkognito dan <ph name="TAB_COUNT_MANY" /> tab lain akan ditutup}}</translation>
-<translation id="6785476624617658922">Syarat Perkhidmatan Tambahan Chrome &amp; Chrome OS</translation>
+<translation id="6207508155586751571">Syarat Perkhidmatan Tambahan Saulium &amp; Chrome OS</translation>
 <translation id="6786747875388722282">Pelanjutan</translation>
 <translation id="6787600234697426339">Had <ph name="MAX_INSTANCE_COUNT" /> tetingkap dicapai</translation>
 <translation id="6795633245022906657">Buka tab baharu dengan pantas. Untuk mengedit pintasan ini, pergi ke Tetapan.</translation>
-<translation id="679588508577699489">Jadikan Chrome sebagai penyemak imbas lalai anda</translation>
+<translation id="5834601064362953941">Jadikan Saulium sebagai penyemak imbas lalai anda</translation>
 <translation id="679845623837196966">Paparkan senarai bacaan</translation>
 <translation id="679956319013005046">Untuk menetapkan autolengkap bagi perkhidmatan pilihan anda, tambahkan perkhidmatan tersebut dalam <ph name="BEGIN_LINK" />Tetapan Android<ph name="END_LINK" /> dahulu.</translation>
 <translation id="6802555630140434547">Tetingkap akan ditutup</translation>
 <translation id="6809470175540814047">Buka dalam tetingkap Inkognito</translation>
 <translation id="6811034713472274749">Halaman sedia untuk dipaparkan</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Imej, 1 imej dalam senarai}other{Imej, # imej dalam senarai}}</translation>
-<translation id="6813446258015311409">Log masuk ke Chrome, dibuka.</translation>
+<translation id="8620561016368075116">Log masuk ke Saulium, dibuka.</translation>
 <translation id="6815692190508268848">Pilihan penampilan anda telah digunakan</translation>
 <translation id="6817747507826986771">Kongsi halaman ini dengan pantas. Untuk mengedit pintasan ini, sentuh dan tahan.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6828070228333235514">Berhenti menjejaki harga</translation>
 <translation id="6830728435402077660">Tidak selamat</translation>
 <translation id="6831043979455480757">Terjemah</translation>
-<translation id="6835182496791325827">Dapatkan pemberitahuan apabila Chrome menemukan hasil carian terbaik untuk carian anda semasa anda tiada.</translation>
+<translation id="5289452510537987381">Dapatkan pemberitahuan apabila Saulium menemukan hasil carian terbaik untuk carian anda semasa anda tiada.</translation>
 <translation id="6846298663435243399">Memuatkan…</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> tab telah ditutup</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 hasil carian ditemukan}other{# hasil carian ditemukan}}</translation>
@@ -1528,9 +1528,9 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 item disimpan pada peranti ini sahaja. Untuk menggunakan kata laluan ini pada peranti anda yang lain, simpan kata laluan dalam Google Account anda.}other{# item disimpan pada peranti ini sahaja. Untuk menggunakan item ini pada peranti anda yang lain, simpan item dalam Google Account anda.}}</translation>
 <translation id="688398477366397178">Benarkan laman web mengetahui bahasa tuturan anda. Laman web ini akan menunjukkan kandungan dalam bahasa tersebut, jika boleh.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 Kata laluan}other{# kata laluan}}</translation>
-<translation id="6892009074348518725">Untuk menggunakan sambungan ini, log masuk ke Chrome. Anda juga akan dapat menggunakan dan menyimpan kata laluan anda dan pelbagai lagi daripada Google Account anda.</translation>
+<translation id="3693294161386575803">Untuk menggunakan sambungan ini, log masuk ke Saulium. Anda juga akan dapat menggunakan dan menyimpan kata laluan anda dan pelbagai lagi daripada Google Account anda.</translation>
 <translation id="6896758677409633944">Salin</translation>
-<translation id="6898797562238201317">Gunakan ungkapan laluan anda sendiri untuk menyulitkan data Chrome dalam Google Account anda</translation>
+<translation id="8212614202521783686">Gunakan ungkapan laluan anda sendiri untuk menyulitkan data Saulium dalam Google Account anda</translation>
 <translation id="6900532703269623216">Perlindungan dipertingkat</translation>
 <translation id="6900654715912436255">Adakah anda pasti mahu memadamkan enjin carian ini?</translation>
 <translation id="6906448540340261898">Pastikan anda dapat menggunakan kata laluan pada bila-bila masa dalam Google Account anda</translation>
@@ -1540,7 +1540,7 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="6916590542764765824">Urus Sambungan</translation>
 <translation id="6918398787259831832">Jika masalah ini tetap berlaku, <ph name="BEGIN_LINK" />dapatkan lebih banyak maklumat<ph name="END_LINK" /> daripada <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="6920262510368602827">Buat kod QR untuk halaman ini</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
 <translation id="6923291640965724312">Format benaman</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 tab}other{<ph name="NUMBER_OF_TABS" /> tab}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, Tab Boleh Dengar Yang Tersemat Dan Dipilih</translation>
@@ -1570,27 +1570,27 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="7017219178341817193">Tambah halaman baharu</translation>
 <translation id="7022756207310403729">Buka dalam penyemak imbas</translation>
 <translation id="7029809446516969842">Kata laluan</translation>
-<translation id="7037994709569287156">Jadikan Chrome sebagai lalai</translation>
+<translation id="3422288566843222052">Jadikan Saulium sebagai lalai</translation>
 <translation id="7053256416619638731">Kukuhkan kata laluan anda pada peranti ini</translation>
 <translation id="7053983685419859001">Sekat</translation>
 <translation id="7054588988317389591">Dapatkan perihalan imej?</translation>
-<translation id="7057969023583258980">Buka sejarah penuh Chrome</translation>
+<translation id="3541420785289580864">Buka sejarah penuh Saulium</translation>
 <translation id="7063106218165698546">Sesuaikan kumpulan tab dan tekan selesai</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, Tab Inkognito Gambar dalam Gambar yang Disematkan dengan Berbilang Pilihan</translation>
 <translation id="7076293881109082629">Melog masuk</translation>
 <translation id="7077143737582773186">Kad SD</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, Tab Diredamkan Yang Tersemat Dan Dipilih</translation>
 <translation id="7084115944294706056">Pilih kedudukan bar alamat</translation>
-<translation id="7085332316435785646">Pilih sama ada untuk memasukkan sejarah Chrome untuk mendapatkan pengalaman yang lebih diperibadikan dalam Perkhidmatan Google</translation>
+<translation id="2178734961207484838">Pilih sama ada untuk memasukkan sejarah Saulium untuk mendapatkan pengalaman yang lebih diperibadikan dalam Perkhidmatan Google</translation>
 <translation id="7087066066828635014">Pemberitahuan petua dihidupkan</translation>
-<translation id="7088681679121566888">Chrome sudah dikemas kini</translation>
+<translation id="6767493372692772416">Saulium sudah dikemas kini</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, Tab Inkognito Yang Diredamkan Dengan Berbilang Pilihan</translation>
 <translation id="7106762743910369165">Penyemak imbas anda diurus oleh organisasi anda</translation>
 <translation id="7111822978084196600">Namakan tetingkap ini</translation>
 <translation id="7115358764509798967">Ciri lalai sistem</translation>
 <translation id="7117485132243600300">Urus kandungan yang anda ikuti serta topik dan carian yang dicadangkan</translation>
 <translation id="7119984597597798764">Tutup <ph name="INSTANCE_TITLE" /></translation>
-<translation id="7121179479711575744">Log masuk ke Chrome</translation>
+<translation id="6306557362087889717">Log masuk ke Saulium</translation>
 <translation id="7130633106249192408">Padamkan data semakan imbas daripada peranti ini</translation>
 <translation id="7134511521562699550">Dalam bar alamat</translation>
 <translation id="7136694880210472378">Jadikan lalai</translation>
@@ -1601,11 +1601,11 @@ Sebagai contoh, sesetengah laman web mungkin memberi respons kepada permintaan i
 <translation id="7146622961999026732">Tapak dan apl ini nampaknya penting kepada anda:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Dapatkan lebih banyak maklumat<ph name="END_LINK" /> daripada <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">24 jam yang lalu</translation>
-<translation id="71503698506017927">Penyulitan ungkapan laluan tidak termasuk kaedah pembayaran dan alamat daripada Google Pay.
+<translation id="2999636481439581834">Penyulitan ungkapan laluan tidak termasuk kaedah pembayaran dan alamat daripada Google Pay.
 
-Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam akaun anda<ph name="END_LINK" />.</translation>
+Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Saulium dalam akaun anda<ph name="END_LINK" />.</translation>
 <translation id="7159399361248977424">Simpan imej sebagai…</translation>
-<translation id="7165972437814027679">Ketahui sebab Chrome menyekat sesetengah fail dengan lebih lanjut</translation>
+<translation id="8845641033098544358">Ketahui sebab Saulium menyekat sesetengah fail dengan lebih lanjut</translation>
 <translation id="7168323970702333693">Log masuk sebagai <ph name="USER_NAME" />. Membuka tetapan.</translation>
 <translation id="7170930892977483182">Semua kod keselamatan yang disimpan pada peranti anda dan dalam Google Wallet akan dipadamkan</translation>
 <translation id="7173114856073700355">Buka Tetapan</translation>
@@ -1628,7 +1628,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7198747540865146057">Pilih enjin carian lalai anda</translation>
 <translation id="7203150201908454328">Diperluas</translation>
 <translation id="7207760545532569765">Pulihkan <ph name="TAB_COUNT" /> tab sebagai tab latar baharu.</translation>
-<translation id="7217781228893594884">Tab inkognito akan dikunci apabila anda meninggalkan Chrome</translation>
+<translation id="3945471310497469895">Tab inkognito akan dikunci apabila anda meninggalkan Saulium</translation>
 <translation id="7221869452894271364">Muatkan semula halaman ini</translation>
 <translation id="722681077040152344">Telah menyahlanggan daripada <ph name="COUNT" /> laman</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 muat turun belum selesai}other{# muat turun belum selesai}}</translation>
@@ -1644,7 +1644,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7274013316676448362">Tapak yang disekat</translation>
 <translation id="7276868533747677875">Jika anda mengeksport kata laluan sebelum ini, cari fail CSV pada peranti anda dan import fail tersebut kepada pengurus kata laluan pilihan anda.</translation>
 <translation id="728377807486816582">Ketik Bar alamat</translation>
-<translation id="7289049772085228972">Anda mempunyai keselamatan paling kukuh Chrome</translation>
+<translation id="9190139060483591750">Anda mempunyai keselamatan paling kukuh Saulium</translation>
 <translation id="7289303553784750393">Jika anda dalam talian tetapi masalah ini tetap berlaku, anda boleh mencuba cara lain untuk meneruskan pada <ph name="SITE_ETLD_PLUS_ONE" />.</translation>
 <translation id="7290209999329137901">Penamaan semula tidak tersedia</translation>
 <translation id="7291910923717764901">Perihalan imej ditambah untuk halaman ini</translation>
@@ -1652,12 +1652,12 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, Tab Perkongsian Yang Tersemat Dan Dipilih</translation>
 <translation id="7311244614769792472">Tiada hasil ditemukan</translation>
 <translation id="7314734791127433392">Tidak dapat menyemak kata laluan</translation>
-<translation id="7324177883197548771">Chrome berpenampilan baharu, yang dibina untuk kemudahan. Anda boleh bertukar kembali pada bila-bila masa dalam <ph name="BEGIN_LINK" />tetapan<ph name="END_LINK" />.</translation>
+<translation id="4153380853901112887">Saulium berpenampilan baharu, yang dibina untuk kemudahan. Anda boleh bertukar kembali pada bila-bila masa dalam <ph name="BEGIN_LINK" />tetapan<ph name="END_LINK" />.</translation>
 <translation id="7324354302972299151">Hantar permintaan "Do Not Track"</translation>
 <translation id="7333041109965360609">Nyahlanggan daripada pemberitahuan</translation>
 <translation id="7335766481146072567">Tekan teruskan</translation>
 <translation id="7339898014177206373">Tetingkap baharu</translation>
-<translation id="7349983576451251297">Buka halaman web dalam penyemak imbas Chrome</translation>
+<translation id="6241040324235100249">Buka halaman web dalam penyemak imbas Saulium</translation>
 <translation id="7352339641508007922">Seret untuk mengambil tangkapan skrin panjang</translation>
 <translation id="7352651011704765696">Kesilapan telah berlaku</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Kongsi 1 item yang dipilih}other{Kongsi # item yang dipilih}}</translation>
@@ -1674,12 +1674,12 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7387951778417998929">Untuk menggunakan enjin carian lain selain yang lalai, taip pintasan enjin carian tersebut dalam bar alamat diikuti dengan pintasan papan kekunci pilihan anda. Anda juga boleh menukar enjin carian lalai anda di sini.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{1 fail lain dalam senarai}other{# fail lain dalam senarai}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Pengalaman First Run Chrome</translation>
+<translation id="7758557256323868294">Pengalaman First Run Saulium</translation>
 <translation id="7411224099004328643">Pengguna Google Account</translation>
 <translation id="7419565702166471774">Sentiasa gunakan sambungan selamat</translation>
 <translation id="7421293530411019405">Tinggalkan kumpulan tab?</translation>
 <translation id="7435356471928173109">Dimatikan oleh pentadbir anda</translation>
-<translation id="7437998757836447326">Log keluar dari Chrome</translation>
+<translation id="8658936134946685323">Log keluar dari Saulium</translation>
 <translation id="7439467816829380878">Alihkan tab kepada kumpulan</translation>
 <translation id="7439749340204407129">Buka Pengurus Penanda Halaman</translation>
 <translation id="7453810262525006706">Kuncupkan kepada pandangan sisi</translation>
@@ -1714,7 +1714,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> ditutup dan disimpan</translation>
 <translation id="7545347190366646170">Orang yang mempunyai akses</translation>
 <translation id="7553482318994371148">Buka semula tab yang ditutup</translation>
-<translation id="7554643625247105821">Tidak dapat menyemak versi Chrome</translation>
+<translation id="8073926857792047460">Tidak dapat menyemak versi Saulium</translation>
 <translation id="7557508262441527045">Dilog keluar</translation>
 <translation id="7573665567024262965">Pilih apl lalai anda</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> fail dimuat turun}other{<ph name="FILES_DOWNLOADED_MANY" /> fail dimuat turun}}</translation>
@@ -1727,16 +1727,16 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> tab standard}other{<ph name="TABS_COUNT_MANY" /> tab standard}}</translation>
 <translation id="7603168929588204083">Tarikh tidak sah</translation>
 <translation id="7605594153474022051">Penyegerakan tidak berfungsi</translation>
-<translation id="7608245556672190037">Ikut serta Chrome Finds dibuka pada ketinggian penuh</translation>
+<translation id="5656674205842708768">Ikut serta Saulium Finds dibuka pada ketinggian penuh</translation>
 <translation id="7612619742409846846">Dilog masuk ke Google sebagai</translation>
 <translation id="7612989789287281429">Anda sedang log masuk…</translation>
-<translation id="7617512710641355143">Chrome diurus</translation>
+<translation id="1375179013997577377">Saulium diurus</translation>
 <translation id="7619072057915878432">Muat turun <ph name="FILE_NAME" /> gagal kerana kegagalan rangkaian.</translation>
-<translation id="7626032353295482388">Selamat Datang ke Chrome</translation>
+<translation id="4091243535051950917">Selamat Datang ke Saulium</translation>
 <translation id="7628417132421583481">Akses Password Manager</translation>
 <translation id="7630202231528827509">URL penyedia</translation>
 <translation id="7638584964844754484">Frasa laluan tidak betul</translation>
-<translation id="764047009170754705">Ikut serta Chrome Finds ditutup</translation>
+<translation id="2765528647897195715">Ikut serta Saulium Finds ditutup</translation>
 <translation id="7645712301713737707">Sesuaikan reka letak tab anda untuk dipaparkan pada bahagian atas atau di sepanjang sisi penyemak imbas anda.</translation>
 <translation id="7646499124171960488">Memberi anda amaran untuk laman awam yang tidak selamat</translation>
 <translation id="7655240423373329753">7 hari yang lalu</translation>
@@ -1746,11 +1746,11 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7663320421139257046">Untuk meneruskan pendaftaran, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> akan berkongsi <ph name="FIELDS_STRING" /> anda dengan laman ini. Lihat <ph name="BEGIN_LINK1" />dasar privasi<ph name="END_LINK1" /> laman ini.</translation>
 <translation id="766587987807204883">Artikel dipaparkan di sini, yang boleh anda baca walaupun semasa anda luar talian</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> ditutup</translation>
-<translation id="767157537088426800">Log masuk ke laman ini dan Chrome untuk mendapatkan kata laluan anda dan pelbagai lagi pada semua peranti anda</translation>
+<translation id="5334435971075568785">Log masuk ke laman ini dan Saulium untuk mendapatkan kata laluan anda dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="7682724950699840886">Cuba petua berikut: pastikan ruang pada peranti anda mencukupi, cuba eksport sekali lagi.</translation>
-<translation id="7690596512217303514">Peranti anda tidak dapat membuka Chrome. Untuk menyelesaikan masalah ini, muat turun kemaskinian Chrome terkini daripada gedung apl anda.</translation>
+<translation id="8343557775455825340">Peranti anda tidak dapat membuka Saulium. Untuk menyelesaikan masalah ini, muat turun kemaskinian Saulium terkini daripada gedung apl anda.</translation>
 <translation id="7692761875510935111">Buka penyemak imbas dengan pantas. Untuk mengedit pintasan ini, sentuh dan tahan butang.</translation>
-<translation id="7695270712963178084">Penemuan Chrome</translation>
+<translation id="3341370423124941271">Penemuan Saulium</translation>
 <translation id="7695610746377249436">Laman, termasuk Google, menggunakan budi bicara apabila memberikan balasan kepada permintaan ini.</translation>
 <translation id="7697383401610880082">Pemegang seret</translation>
 <translation id="7698359219371678927">Buat e-mel dalam <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. Keahlian <ph name="SUBSCRIPTION_NAME" />.</translation>
 <translation id="7707922173985738739">Gunakan data mudah alih</translation>
 <translation id="7708994397325774423">Dapatkan akses kepada semua kata laluan anda</translation>
-<translation id="7714077993070342304">Buka Menu Chrome</translation>
+<translation id="6086740592478208930">Buka Menu Saulium</translation>
 <translation id="7733878270780732638">Ruang pada peranti tidak mencukupi.</translation>
 <translation id="7740287852186792672">Hasil carian</translation>
 <translation id="7740996059027112821">Standard</translation>
@@ -1779,7 +1779,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7792388396321542707">Berhenti berkongsi</translation>
 <translation id="780287761701992588">Dapatkan penanda halaman, kata laluan dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="780301667611848630">Tidak, terima kasih</translation>
-<translation id="7804364787702057554">Akaun anda dalam Chrome</translation>
+<translation id="4790701310153235986">Akaun anda dalam Saulium</translation>
 <translation id="7810647596859435254">Buka dengan...</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Semua fail, 1 fail dalam senarai}other{Semua fail, # fail dalam senarai}}</translation>
 <translation id="7815484226266492798">Tangkapan Skrin Panjang</translation>
@@ -1802,7 +1802,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7866213166286285359">Terjemah halaman di sini</translation>
 <translation id="7875915731392087153">Buat e-mel</translation>
 <translation id="7876243839304621966">Buangkan semua</translation>
-<translation id="7886917304091689118">Sedang berjalan dalam Chrome</translation>
+<translation id="7287210608530560095">Sedang berjalan dalam Saulium</translation>
 <translation id="7887174313503389866">Ikuti lawatan berpandu privasi dan kawalan keselamatan utama. Untuk mendapatkan lagi pilihan, pergi ke tetapan individu.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 muat turun disekat oleh organisasi anda}other{# muat turun disekat oleh organisasi anda}}</translation>
 <translation id="7914399737746719723">Apl dipasang</translation>
@@ -1810,7 +1810,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7919123827536834358">Terjemahkan bahasa ini secara automatik</translation>
 <translation id="7926975587469166629">Nama panggilan kad</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome mengalih keluar kebenaran daripada laman yang menyalahgunakan pemberitahuan atau laman yang tidak anda lawati baru-baru ini secara automatik</translation>
+<translation id="6012236759941862461">Saulium mengalih keluar kebenaran daripada laman yang menyalahgunakan pemberitahuan atau laman yang tidak anda lawati baru-baru ini secara automatik</translation>
 <translation id="7934668619883965330">Tidak boleh memuat turun fail. Format fail tidak disokong.</translation>
 <translation id="7951102827450076904">Sentiasa buka PDF yang dimuat turun</translation>
 <translation id="7952148074468405586">Ketahui perihal <ph name="BEGIN_LINK" />maklumat yang boleh dilihat atau diurus oleh organisasi anda<ph name="END_LINK" /> dengan lebih lanjut</translation>
@@ -1825,7 +1825,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="7968982339740310781">Lihat butiran</translation>
 <translation id="7969391000881506217">Tarikh tamat tempoh*</translation>
 <translation id="7977451675950311423">Memberikan amaran kepada anda jika anda menggunakan kata laluan yang telah terjejas dalam pelanggaran data.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium telah mengalih keluar kebenaran ini kerana anda belum melawati laman web ini baru-baru ini</translation>
 <translation id="799576009106109668">Anda akan menyemak imbas dengan lebih pantas kerana kandungan dimuatkan secara proaktif berdasarkan lawatan halaman web semasa anda</translation>
 <translation id="7997875520309653083">Leret dari tepi sebelah kanan untuk kembali</translation>
 <translation id="7998918019931843664">Buka semula tab yang ditutup</translation>
@@ -1840,34 +1840,34 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8030852056903932865">Luluskan</translation>
 <translation id="8032569120109842252">Mengikut</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, Tab Inkognito Yang Diredamkan Dan Dipilih</translation>
-<translation id="8036587585440959897">Sesetengah sambungan boleh menambahkan enjin carian pada Chrome.</translation>
+<translation id="6089517456754973132">Sesetengah sambungan boleh menambahkan enjin carian pada Saulium.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> hari lagi</translation>
 <translation id="8037801708772278989">Disemak sebentar tadi</translation>
 <translation id="8038975372993801438">Tapis mengikut tempoh masa</translation>
 <translation id="804335162455518893">Kad SD tidak ditemui</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> tab inkognito}other{<ph name="TAB_COUNT_NORMAL" /> tab inkognito}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB tersedia</translation>
-<translation id="8058746566562539958">Buka dalam tab Chrome baharu</translation>
+<translation id="76119167099742362">Buka dalam tab Saulium baharu</translation>
 <translation id="8062594758852531064">Pramuat lanjutan:</translation>
 <translation id="8063895661287329888">Gagal menambah penanda halaman.</translation>
 <translation id="8064081231614696741">Pilih folder lain</translation>
 <translation id="8066816452984416180">Tandai halaman ini dengan cepat. Untuk mengedit pintasan ini, sentuh dan tahan butang.</translation>
 <translation id="8068041627541121907">Gemini mahu menggunakan mikrofon anda</translation>
-<translation id="8072436850275034464">Anda boleh membuka semula tab yang telah anda tutup baru-baru ini dari mana-mana sahaja anda menggunakan Chrome</translation>
+<translation id="7318245651787001991">Anda boleh membuka semula tab yang telah anda tutup baru-baru ini dari mana-mana sahaja anda menggunakan Saulium</translation>
 <translation id="8073388330009372546">Buka imej dalam tab baharu</translation>
 <translation id="8076492880354921740">Tab</translation>
 <translation id="8078096376109663956">Kongsi teks sahaja</translation>
 <translation id="8078348702936632821">Sematkan pintasan ini</translation>
 <translation id="8079031581361219619">Muatkan semula tapak?</translation>
 <translation id="8084285576995584326">Kawal data Google Account anda</translation>
-<translation id="8084864785646838999">Sesetengah sejarah anda mungkin tidak dipaparkan di sini. Untuk melihat semua sejarah Chrome anda, buka sejarah Chrome penuh. Google Account anda mungkin mengandungi bentuk sejarah penyemakan imbas yang lain pada <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Sesetengah sejarah anda mungkin tidak dipaparkan di sini. Untuk melihat semua sejarah Saulium anda, buka sejarah Saulium penuh. Google Account anda mungkin mengandungi bentuk sejarah penyemakan imbas yang lain pada <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Benarkan orang berdekatan mengimbas Kod QR ini untuk berkongsi dengan mereka</translation>
 <translation id="8090732854597034573">Jika anda memerlukan bantuan, minta daripada ibu/bapa anda</translation>
 <translation id="8101414242770404289">Tiada tab sejak <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Pemberitahuan petua menampilkan helaian bawah promosi dan langkah penggunaan</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Bantu kami memperbaik ciri dan prestasi Chrome</translation>
-<translation id="8110087112193408731">Tunjukkan aktiviti Chrome anda dalam Kesejahteraan Digital?</translation>
+<translation id="9126896142850903942">Bantu kami memperbaik ciri dan prestasi Saulium</translation>
+<translation id="6873087727341951852">Tunjukkan aktiviti Saulium anda dalam Kesejahteraan Digital?</translation>
 <translation id="8118117428362942925">Jika anda memerlukan bantuan, minta daripada ibu/bapa anda (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">Tiada kata laluan yang terjejas pada peranti ini</translation>
 <translation id="8122623268651408616">Mengisih mengikut tertib paling baharu</translation>
@@ -1913,7 +1913,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8259179246279078674">Oleh sebab halaman pramuat disulitkan, Google tidak akan mempelajari apa-apa tentang kandungan halaman yang dipramuat. Pelayan Google akan mengetahui laman yang dipramuat secara peribadi. Maklumat ini hanya digunakan untuk pramuat halaman dan tidak dipautkan kepada maklumat lain daripada Google Account anda.</translation>
 <translation id="8261506727792406068">Padam</translation>
 <translation id="82619448491672958">Lihat tab lain</translation>
-<translation id="8265730590513812063">Buka menu Chrome</translation>
+<translation id="6526063653881878724">Buka menu Saulium</translation>
 <translation id="8266753737658117282">Teruskan dengan <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Lokasi muat turun</translation>
 <translation id="8271267069224406035">Laporkan spam</translation>
@@ -1943,14 +1943,14 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8393700583063109961">Hantar mesej</translation>
 <translation id="8398389123831319859">Ketik dua kali dan tahan untuk bertukar kepada Inkognito</translation>
 <translation id="8401904657382223224">Tapis mengikut hos</translation>
-<translation id="8412037385861858490">Untuk melindungi kerja anda pada Chrome, organisasi anda akan dapat melihat atau mengurus maklumat tertentu apabila anda log masuk ke Chrome. <ph name="BEGIN_LINK" />Ketahui lebih lanjut<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Untuk melindungi kerja anda pada Saulium, organisasi anda akan dapat melihat atau mengurus maklumat tertentu apabila anda log masuk ke Saulium. <ph name="BEGIN_LINK" />Ketahui lebih lanjut<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Paparkan sejarah penuh</translation>
-<translation id="8413795581997394485">Melindungi daripada laman, muat turun dan sambungan yang diketahui berbahaya. Apabila anda melawat laman, Chrome menghantar bahagian pengeliruan URL kepada Google melalui pelayan privasi yang menyembunyikan alamat IP anda. Jika laman melakukan sesuatu yang mencurigakan, URL penuh dan sedikit kandungan halaman turut dihantar.</translation>
+<translation id="218714521281882484">Melindungi daripada laman, muat turun dan sambungan yang diketahui berbahaya. Apabila anda melawat laman, Saulium menghantar bahagian pengeliruan URL kepada Google melalui pelayan privasi yang menyembunyikan alamat IP anda. Jika laman melakukan sesuatu yang mencurigakan, URL penuh dan sedikit kandungan halaman turut dihantar.</translation>
 <translation id="8414396119627470038">Log masuk ke <ph name="SITE_ETLD_PLUS_ONE" /> menggunakan <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Memadamkan sejarah, termasuk item dalam kotak carian</translation>
 <translation id="8419244640277402268">Sertakan</translation>
 <translation id="8422250855136581222">Tiada tab pada peranti ini</translation>
-<translation id="842386925677997438">Alatan keselamatan Chrome</translation>
+<translation id="1913852383802375130">Alatan keselamatan Saulium</translation>
 <translation id="8427875596167638501">Tab pratonton separa terbuka</translation>
 <translation id="8428213095426709021">Tetapan</translation>
 <translation id="8430824733382774043">Kongsi tangkapan skrin sahaja</translation>
@@ -1958,7 +1958,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8438566539970814960">Mempertingkatkan carian dan penyemakan imbas</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - Bahasa sudah sedia, mulakan semula <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Tiada cerita tersedia</translation>
-<translation id="8443209985646068659">Gagal kemas kini Chrome</translation>
+<translation id="7053364503669129654">Gagal kemas kini Saulium</translation>
 <translation id="8443600937324357591">Alihkan tab kepada tetingkap lain</translation>
 <translation id="8445448999790540984">Tidak dapat mengeskport kata laluan</translation>
 <translation id="8446884382197647889">Ketahui Lebih Lanjut</translation>
@@ -1968,7 +1968,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8455675988389029454">Dapatkan penanda halaman, kata laluan dan pelbagai lagi pada semua peranti anda</translation>
 <translation id="8458341576712814616">Pintasan</translation>
 <translation id="8458413889418591446">Untuk segera kembali kepada laman yang telah anda lawati, segerakkan sejarah dan tab anda</translation>
-<translation id="84594714173170813">Kekal menggunakan data Chrome dalam Google Account anda</translation>
+<translation id="2678728550805422527">Kekal menggunakan data Saulium dalam Google Account anda</translation>
 <translation id="8460008946585880786">Seret dan lepaskan satu tab ke atas tab yang lain</translation>
 <translation id="8460448946170646641">Semak privasi dan kawalan keselamatan utama</translation>
 <translation id="8460932807646981183">Urus enjin carian dan carian laman</translation>
@@ -1977,7 +1977,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8473863474539038330">Alamat dan pelbagai lagi</translation>
 <translation id="847433688444405067">Semak imbas merentas peranti</translation>
 <translation id="8477178913400731244">Padamkan data</translation>
-<translation id="8481771036036087705">Ikut serta Chrome Finds dibuka pada ketinggian separuh</translation>
+<translation id="5573573786579451158">Ikut serta Saulium Finds dibuka pada ketinggian separuh</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Tiada tetingkap tidak aktif</translation>
 <translation id="8493948351860045254">Kosongkan ruang</translation>
@@ -1993,7 +1993,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, Tab Gambar dalam Gambar yang Disematkan dengan Berbilang Pilihan</translation>
 <translation id="8540136935098276800">Masukkan URL yang diformatkan dengan betul</translation>
 <translation id="854522910157234410">Buka halaman ini</translation>
-<translation id="8551513938758868521">Kunci tab Inkognito apabila anda meninggalkan Chrome</translation>
+<translation id="3758186583818760252">Kunci tab Inkognito apabila anda meninggalkan Saulium</translation>
 <translation id="8559990750235505898">Tawaran untuk menterjemah halaman dalam bahasa lain</translation>
 <translation id="8560602726703398413">Cari senarai bacaan anda dalam Penanda Halaman</translation>
 <translation id="85618473456579127">Ketik profil pada bahagian atas sebelah kanan</translation>
@@ -2002,25 +2002,25 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8570677896027847510">Fail tidak dapat dimuat turun dengan selamat</translation>
 <translation id="8571213806525832805">4 minggu terakhir</translation>
 <translation id="8580435650274205305">Tarikh tamat tempoh, diperlukan</translation>
-<translation id="8584698523080138290">Bawa Chrome bersama anda</translation>
+<translation id="7024742705546808308">Bawa Saulium bersama anda</translation>
 <translation id="8585103689515290060">Perkhidmatan autolengkap</translation>
-<translation id="8586116786993312006">Ketik untuk memadamkan data semakan imbas dalam Chrome</translation>
+<translation id="7107352404802007401">Ketik untuk memadamkan data semakan imbas dalam Saulium</translation>
 <translation id="859046281437143747">Jejaki harga daripada butang Lagi pilihan</translation>
 <translation id="859064343657890103"><ph name="TAB_GROUP_TITLE" /> kumpulan tab dipadamkan</translation>
 <translation id="860043288473659153">Nama pemegang kad</translation>
-<translation id="8602358303461588329">Log masuk ke Chrome, ditutup.</translation>
+<translation id="1436319371903381519">Log masuk ke Saulium, ditutup.</translation>
 <translation id="860282621117673749">Makluman penurunan harga</translation>
 <translation id="8611922158252451755">Sesiapa sahaja yang mempunyai pautan boleh mengedit semua tab, maka berkongsilah dengan bijak. Pautan akan tamat tempoh selepas 48 jam.</translation>
 <translation id="8616006591992756292">Google Account anda mungkin mempunyai sejarah penyemakan imbas dalam bentuk lain di <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8622145666696249878">AI Mode Google Search dan apl yang disambungkan</translation>
 <translation id="8626572875733549102">Terjemah kepada <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Buka menu Chrome &gt; Tetapan</translation>
+<translation id="2724427073610762371">Buka menu Saulium &gt; Tetapan</translation>
 <translation id="8634050254805484913">Tersembunyi pada skrin sempit</translation>
 <translation id="8635399646025169806">Simpan kumpulan tab?</translation>
 <translation id="8636825310635137004">Hidupkan penyegerakan untuk mendapatkan tab daripada peranti anda yang lain.</translation>
 <translation id="8639963783467694461">Tetapan auto isi</translation>
-<translation id="8642256427178803328">Togol kepada hidupkan Kunci tab Inkognito apabila anda meninggalkan Chrome</translation>
-<translation id="8644482734962137770">Gemini memerlukan kebenaran untuk menggunakan Chrome</translation>
+<translation id="7916787086044785464">Togol kepada hidupkan Kunci tab Inkognito apabila anda meninggalkan Saulium</translation>
+<translation id="9016994599341136803">Gemini memerlukan kebenaran untuk menggunakan Saulium</translation>
 <translation id="8653883575875371543">Tunjukkan Gemini dalam bar alat</translation>
 <translation id="8662474268934425487">Log masuk ke <ph name="SITE_ETLD_PLUS_ONE" /></translation>
 <translation id="8664979001105139458">Nama fail sudah wujud</translation>
@@ -2037,7 +2037,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> akan ditutup</translation>
 <translation id="8723453889042591629">Terjemahkan halaman ini dengan pantas. Untuk mengedit pintasan ini, sentuh dan tahan.</translation>
 <translation id="8725066075913043281">Cuba lagi</translation>
-<translation id="8727043961453758442">Manfaatkan Chrome sepenuhnya</translation>
+<translation id="1023254228725788259">Manfaatkan Saulium sepenuhnya</translation>
 <translation id="8728810647305130936">Buka tab baharu</translation>
 <translation id="8731268612289859741">Kod keselamatan</translation>
 <translation id="8738163682604285902">Lihat Mod membaca?</translation>
@@ -2046,8 +2046,8 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="874918643257405732">Tanda tab ini</translation>
 <translation id="8754448020583829686">Salin tanpa pautan</translation>
 <translation id="8756969031206844760">Kemas kini kata laluan?</translation>
-<translation id="8765470054473112089">Apabila anda menaip dalam bar alamat atau kotak carian, Chrome menghantar perkara yang anda taip ke enjin carian lalai anda untuk mendapatkan cadangan yang lebih baik. Tetapan ini dimatikan dalam Inkognito.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome menemukan kata laluan lemah yang boleh anda tingkatkan}other{Chrome menemukan # kata laluan lemah yang boleh anda tingkatkan}}</translation>
+<translation id="3466212910935332964">Apabila anda menaip dalam bar alamat atau kotak carian, Saulium menghantar perkara yang anda taip ke enjin carian lalai anda untuk mendapatkan cadangan yang lebih baik. Tetapan ini dimatikan dalam Inkognito.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium menemukan kata laluan lemah yang boleh anda tingkatkan}other{Saulium menemukan # kata laluan lemah yang boleh anda tingkatkan}}</translation>
 <translation id="8766529642647037772">Buat pautan yang diserlahkan seperti ini?</translation>
 <translation id="8769783688897433958">Lihat maklumat dan kebenaran laman</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> memerlukan kebenaran anda untuk menjalankan <ph name="COUNT" /> sambungan</translation>
@@ -2057,7 +2057,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8803526663383843427">Apabila dihidupkan</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Item yang disimpan dalam Google Account anda, <ph name="ACCOUNT_EMAIL" />.}other{Item yang disimpan dalam Google Account anda, <ph name="ACCOUNT_EMAIL" />.}}</translation>
 <translation id="8804742093141782941">Simpan kumpulan</translation>
-<translation id="880967149107462122">Akses Tetapan Chrome</translation>
+<translation id="8070222636726928889">Akses Tetapan Saulium</translation>
 <translation id="8812260976093120287">Pada sesetengah laman web, anda boleh membayar menggunakan apl pembayaran yang disokong di atas pada peranti anda.</translation>
 <translation id="8816556050903368450">Termasuk pautan: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Kandungan tab pratonton tidak boleh dilihat.</translation>
@@ -2072,7 +2072,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8856607253650333758">Dapatkan perihalan</translation>
 <translation id="8863714995118816041">Kebenaran dibenarkan sekali lagi untuk <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">Berkongsi <ph name="TAB_NAME" /> ke <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Data Chrome dalam akaun anda</translation>
+<translation id="7463236835816626681">Data Saulium dalam akaun anda</translation>
 <translation id="886968456388055613">Tapis mengikut penyemak imbas</translation>
 <translation id="8872506776304248286">Buka dalam apl</translation>
 <translation id="8880275451109933094">Paparan dua halaman</translation>
@@ -2087,7 +2087,7 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8922289737868596582">Muat turun halaman daripada butang Lagi pilihan untuk digunakan di luar talian</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Ketahui Lebih Lanjut<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> sudah sedia</translation>
-<translation id="8937772741022875483">Alih keluar aktiviti Chrome anda daripada Kesejahteraan Digital?</translation>
+<translation id="8234907766150593988">Alih keluar aktiviti Saulium anda daripada Kesejahteraan Digital?</translation>
 <translation id="8942627711005830162">Buka dalam tetingkap lain</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - Bahasa ini tidak dapat dimuat turun. Cuba lagi nanti.</translation>
 <translation id="8945348199139712719">Tampal dan akses teks yang disalin</translation>
@@ -2101,32 +2101,32 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="8970887620466824814">Kesilapan telah berlaku.</translation>
 <translation id="8972098258593396643">Muat turun ke folder lalai?</translation>
 <translation id="8987736167266086032">Sambung semula dari tempat anda berhenti</translation>
-<translation id="8992769679401294069">Data anda telah disulitkan dengan ungkapan laluan anda. Masukkan ungkapan laluan tersebut untuk menggunakan dan menyimpan data Chrome dalam Google Account anda.</translation>
+<translation id="6509468700956741793">Data anda telah disulitkan dengan ungkapan laluan anda. Masukkan ungkapan laluan tersebut untuk menggunakan dan menyimpan data Saulium dalam Google Account anda.</translation>
 <translation id="8993760627012879038">Buka tetingkap baharu dalam mod Inkognito</translation>
 <translation id="8995521496079646922">Apl yang anda pilih akan digunakan sebagai lalai. Jika apl belum dipasang pada peranti ini, apl tersebut akan dimuat turun sebentar lagi.</translation>
 <translation id="8996847606757455498">Pilih penyedia lain</translation>
 <translation id="8998837250940831980">Tidak dapat meminimumkan tab. Cuba sebentar lagi.</translation>
 <translation id="9000089900434778519">Enjin carian anda ialah <ph name="DSE_NAME" />. Lihat arahan enjin carian itu untuk memadamkan sejarah carian anda, jika berkenaan.</translation>
-<translation id="9001604755921395912">Buka dalam tab Chrome Inkognito</translation>
+<translation id="3794801028801786131">Buka dalam tab Saulium Inkognito</translation>
 <translation id="9010094279589497751">Buka Gemini dengan pantas apabila anda memerlukan Gemini</translation>
 <translation id="9012585441087414258">Melindungi daripada laman, muat turun dan sambungan yang diketahui berbahaya. Jika terdapat tindakan halaman yang mencurigakan, URL dan bit kandungan halaman tersebut akan dihantar kepada Penyemakan Imbas Selamat Google.</translation>
 <translation id="9015111999662965458">Untuk memastikan peranti ini boleh digunakan dengan selamat, organisasi anda mungkin perlu meneliti maklumat tentang sistem pengendalian, penyemak imbas, tetapan dan perisian yang dipasang pada peranti tersebut</translation>
 <translation id="9019199799064251516">Teruskan tanpa kunci profil kereta?</translation>
 <translation id="9022774213089566801">Kerap dilawat</translation>
-<translation id="9024318700713112071">Tetapkan Chrome sebagai lalai anda</translation>
+<translation id="7990395882231134838">Tetapkan Saulium sebagai lalai anda</translation>
 <translation id="9027728231343310283">Buat asal <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Alihkan ke\u2026</translation>
 <translation id="9038316201889095704">Cari dalam halaman dilumpuhkan semasa terdapat perubahan yang tidak disimpan.</translation>
 <translation id="904146253922032365">Sentuh dan tahan untuk menunjukkan tab secara menegak</translation>
 <translation id="9042893549633094279">Privasi dan keselamatan</translation>
-<translation id="9047347135558855162">Mulakan carian dalam Chrome dengan pantas</translation>
+<translation id="6743522563461811347">Mulakan carian dalam Saulium dengan pantas</translation>
 <translation id="9050666287014529139">Frasa laluan</translation>
 <translation id="9057030985451135243">Ketahui tentang kumpulan tab dikongsi</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, Tab Gambar dalam Gambar yang Disematkan dan Dipilih</translation>
 <translation id="9063400323119781058">Telah menyahlanggan</translation>
 <translation id="9063523880881406963">Matikan Minta tapak desktop</translation>
 <translation id="9065203028668620118">Edit</translation>
-<translation id="9065383040763568503">Data tersimpan yang Chrome anggap tidak penting (misalnya tapak yang tiada tetapan yang disimpan atau yang jarang anda lawati)</translation>
+<translation id="2015965869110495422">Data tersimpan yang Saulium anggap tidak penting (misalnya tapak yang tiada tetapan yang disimpan atau yang jarang anda lawati)</translation>
 <translation id="9067341854474068781">Tiada helaian kunci laluan dibuka pada ketinggian penuh</translation>
 <translation id="906781307897697745">di <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, Tab Inkognito Boleh Dengar Yang Tersemat Dengan Berbilang Pilihan</translation>
@@ -2137,8 +2137,8 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Laman yang anda lawati tidak disimpan dalam Inkognito</translation>
 <translation id="9086455579313502267">Tidak dapat mengakses rangkaian</translation>
-<translation id="9093915805850895575">Buka dalam tetingkap Chrome</translation>
-<translation id="909756639352028172">Untuk mendapatkan pengalaman yang paling diperibadikan, sertakan Chrome dalam Aktiviti Web &amp; Apl dan perkhidmatan Google terpaut</translation>
+<translation id="1007388501703988306">Buka dalam tetingkap Saulium</translation>
+<translation id="1438554983318736670">Untuk mendapatkan pengalaman yang paling diperibadikan, sertakan Saulium dalam Aktiviti Web &amp; Apl dan perkhidmatan Google terpaut</translation>
 <translation id="9099674669267916096">Kiraan halaman</translation>
 <translation id="9100610230175265781">Frasa laluan diperlukan</translation>
 <translation id="9101137867221042551">Pengurusan</translation>
@@ -2159,14 +2159,14 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="916607977885256133">Gambar dalam Gambar</translation>
 <translation id="9168847423516963845">Alihkan bar alamat kepada bahagian bawah</translation>
 <translation id="9169507124922466868">Sejarah navigasi separa terbuka</translation>
-<translation id="9174218240999351230">Untuk menyelesaikan tugasan anda, benarkan Gemini menggunakan semak imbas automatik Chrome pada peranti ini</translation>
-<translation id="9183563643084679152">Anda telah mengimbas kod QR untuk log masuk ke Chrome. Anda akan mendapat kata laluan, penanda halaman dan pelbagai lagi daripada akaun ini.</translation>
+<translation id="1467006892270961946">Untuk menyelesaikan tugasan anda, benarkan Gemini menggunakan semak imbas automatik Saulium pada peranti ini</translation>
+<translation id="7218813329435351985">Anda telah mengimbas kod QR untuk log masuk ke Saulium. Anda akan mendapat kata laluan, penanda halaman dan pelbagai lagi daripada akaun ini.</translation>
 <translation id="9189607089796819144">Adakah anda masih mahu memuat turun "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />)?</translation>
 <translation id="9190276265094487094">Sejarah anda boleh didapati pada semua peranti tersegerak anda supaya anda boleh meneruskan perkara yang sedang anda lakukan</translation>
 <translation id="9190355771000652811">Dalam bar alamat, gunakan pintasan papan kekunci ini dengan pintasan untuk enjin carian dan carian laman.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, Tab Inkognito Tersemat Yang Dipilih</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{Disemak 1 minit yang lalu}other{Disemak # minit yang lalu}}</translation>
-<translation id="9199610579638564405">Log masuk ke laman ini dan Chrome untuk mendapatkan maklumat anda yang disimpan dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
+<translation id="7859574231672700232">Log masuk ke laman ini dan Saulium untuk mendapatkan maklumat anda yang disimpan dan pelbagai lagi daripada <ph name="DEVICE_TYPE" /></translation>
 <translation id="9202894533863490414">Muat turun fail daripada laman ini?</translation>
 <translation id="9204836675896933765">1 fail lagi</translation>
 <translation id="9205933215779845960">Tidak menemukan halaman itu. Semak ejaan anda atau cuba cari pada <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="9213433120051936369">Sesuaikan rupa</translation>
 <translation id="9218430445555521422">Tetapkan sebagai lalai</translation>
 <translation id="9219103736887031265">Imej</translation>
-<translation id="922152298093051471">Sesuaikan Chrome</translation>
-<translation id="924447568950697217">Jadikan Chrome penyemak imbas lalai anda</translation>
-<translation id="926205370408745186">Alih keluar aktiviti Chrome anda daripada Kesejahteraan Digital</translation>
-<translation id="927968626442779827">Gunakan mod Ringkas pada Google Chrome</translation>
+<translation id="4661254527180574792">Sesuaikan Saulium</translation>
+<translation id="6348606825499637409">Jadikan Saulium penyemak imbas lalai anda</translation>
+<translation id="53906863331482800">Alih keluar aktiviti Saulium anda daripada Kesejahteraan Digital</translation>
+<translation id="2804983616447141005">Gunakan mod Ringkas pada Saulium</translation>
 <translation id="930124987204876019">Padamkan sejarah, kuki, data laman, cache…</translation>
 <translation id="930834144334005936">Tetapkan semula mod <ph name="MODE_NAME" /> semasa kepada Carian</translation>
 <translation id="938850635132480979">Ralat: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Untuk menukar tetapan ini, <ph name="BEGIN_LINK" />padamkan data Chrome dalam ak
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, Tab Inkognito Gambar dalam Gambar yang Disematkan</translation>
 <translation id="945522503751344254">Hantar maklum balas</translation>
 <translation id="948276827484905248">Buat kod QR</translation>
-<translation id="95817756606698420">Chrome boleh menggunakan <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> untuk melakukan carian di China. Anda boleh menukarnya dalam <ph name="BEGIN_LINK" />Tetapan<ph name="END_LINK" />.</translation>
-<translation id="959544960061022767">Organisasi anda menghendaki anda log masuk untuk menggunakan Chrome</translation>
+<translation id="8890915267409924961">Saulium boleh menggunakan <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> untuk melakukan carian di China. Anda boleh menukarnya dalam <ph name="BEGIN_LINK" />Tetapan<ph name="END_LINK" />.</translation>
+<translation id="6155036928801981173">Organisasi anda menghendaki anda log masuk untuk menggunakan Saulium</translation>
 <translation id="961856697154696964">Padamkan data semakan imbas</translation>
 <translation id="963246339335003378">Buka Pengurus Tugas</translation>
 <translation id="966337994629449077">Anda telah log masuk sebagai <ph name="FROM_EMAIL" />.\n\nUntuk meneruskan proses daripada komputer anda, beralih kepada <ph name="TO_EMAIL" />. Anda akan mendapat kata laluan, penanda halaman dan pelbagai lagi daripada akaun ini.</translation>

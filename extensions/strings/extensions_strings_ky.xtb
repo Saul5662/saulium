@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="ky">
 <translation id="10146536653536065">"<ph name="EXTENSION_NAME" />" кеңейтүсүн орнотуу</translation>
-<translation id="1070377999570795893">Компьютериңиздеги программалардын бири Chrome'дун ишин өзгөртө турган кеңейтүүнү кошуп койду.
+<translation id="4392167039500301185">Компьютериңиздеги программалардын бири Saulium'дун ишин өзгөртө турган кеңейтүүнү кошуп койду.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Теманы иштетүү</translation>
 <translation id="1135328998467923690">Топтом жараксыз: '<ph name="ERROR_CODE" />'.</translation>
 <translation id="1140871961407805696">Арткы камера</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" /> Chromium'дун ишин өзгөртө турган кеңейтүүнү кошту.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" /> Saulium'дун ишин өзгөртө турган кеңейтүүнү кошту.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Купуя ачкыч экспорттолбой калды.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Жөнтүү</translation>
 <translation id="1485015260175968628">Эми бул төмөнкүлөрдү аткара алат:</translation>
 <translation id="1556537182262721003">Кеңейтүү каталогу профилге жылган жок.</translation>
-<translation id="1585717515139318619">Компьютериңиздеги программалардын бири Chrome'дун ишин өзгөртө турган теманы кошуп койду.
+<translation id="2535075873413961710">Компьютериңиздеги программалардын бири Saulium'дун ишин өзгөртө турган теманы кошуп койду.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Скрипт үчүн css '<ph name="RELATIVE_PATH" />' жүктөлбөй койду.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">crx файлы алмаштырылган жок. Файлдын колдонулуп жаткандыгын текшериңиз.</translation>
 <translation id="3163201441334626963"><ph name="VENDOR_ID" /> дегенден белгисиз өндүрүм <ph name="PRODUCT_ID" /></translation>
 <translation id="3174723475300476613">Уюмуңуз бул кеңейтүүнү бөгөттөп койгон.</translation>
-<translation id="3183357154200327217">Chromium'дун ишин өзгөртө турган теманы компьютериңиздеги башка программа кошуп койду.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">"Киоск_гана" деген манифести бар колдонмо ChromeOS киоск режиминде орнотулушу керек</translation>
 <translation id="3364986687961713424">Администраторуңуздан билдирүү: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (сериялык номери – <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Четке кагуу</translation>
 <translation id="3984413272403535372">Кеңейтүү киргизилип жатканда ката кетти.</translation>
 <translation id="4014432863917027322">"<ph name="EXTENSION_NAME" />" оңдойсузбу?</translation>
-<translation id="4061696872429826774">Chromium'дун ишин өзгөртө турган кеңейтүүнү компьютериңиздеги башка программа кошуп койду.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Уюмуңуз бул кеңейтүү категориясын бөгөттөп койгон.</translation>
 <translation id="4233778200880751280">Кандайдыр бир нерсе жөнүндө бет жүктөлгөн жок '<ph name="ABOUT_PAGE" />'.</translation>
 <translation id="424963718355121712">Колдонмолор өзүлөрүнө тиешеси бар башкы түйүндөн тейленишет</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Кеңейтүүгө кеминде "<ph name="IMPORT_VERSION" />" версиясындагы "<ph name="IMPORT_NAME" />" талап кылынат, бирок учурда "<ph name="INSTALLED_VERSION" />" версиясы гана орнотулган.</translation>
 <translation id="4660476621274971848">Күтүлүп жаткан версия – "<ph name="EXPECTED_VERSION" />" болчу, бирок "<ph name="NEW_ID" />" версиясы алынып калды</translation>
 <translation id="471800408830181311">Жеке ачкычты чыгара албай койду.</translation>
-<translation id="4811956658694082538">Тейлөө процесси кыйрап калгандыктан, топтом орнотулбай калды. Сhrome'ду өчүрүп күйгүзүп туруп, кайра аракет кылып көрүңүз.</translation>
+<translation id="1713780338723593808">Тейлөө процесси кыйрап калгандыктан, топтом орнотулбай калды. Сhrome'ду өчүрүп күйгүзүп туруп, кайра аракет кылып көрүңүз.</translation>
 <translation id="4988792151665380515">Коомдук ачкыч экспорттолбой калды.</translation>
 <translation id="501057610015570208">"Киоск_гана" деген манифести бар колдонмо ChromeOS Flex киоск режиминде орнотулушу керек</translation>
 <translation id="5026754133087629784">Желе көрүнүшү: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">"<ph name="EXTENSION_NAME" />" эң акыркы версиясына көбүрөөк уруксат талап кылынгандыктан, ал иштен чыгарылды.</translation>
 <translation id="5242724311594467048">"<ph name="EXTENSION_NAME" />" иштетилсинби?</translation>
 <translation id="5356315618422219272">Колдонмо көрүнүшү: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Chromium'дан чыгарып салуу</translation>
+<translation id="8935870030579407579">Saulium'дан чыгарып салуу</translation>
 <translation id="5456409301717116725">Бул кеңейтүүдө '<ph name="KEY_PATH" />' ачкыч файлы камтылган. Аны аткаргыңыз келбейт окшойт.</translation>
 <translation id="5485102783864353244">Колдонмо кошуу</translation>
 <translation id="5486326529110362464">Жеке ачкычтын киргизүү мааниси болушу керек.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Бул машинанын администратору <ph name="EXTENSION_NAME" /> орнотулушун талап кылууда. Аны орнотуудан чыгаруу мүмкүн эмес.</translation>
 <translation id="6027032947578871493"><ph name="VENDOR_NAME" /> дегенден белгисиз өндүрүм <ph name="PRODUCT_ID" /> (сериялык номери – <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="VENDOR_ID" /> дегенден <ph name="PRODUCT_NAME" /></translation>
-<translation id="6204922163963157461">Chromium'дун ишин өзгөртө турган колдонмону компьютериңиздеги башка программа кошуп койду.
+<translation id="781860506806892875">Saulium'дун ишин өзгөртө турган колдонмону компьютериңиздеги башка программа кошуп койду.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Кеңейтүүнү жүктөөдөгү ката</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" /> Chrome'дун ишин өзгөртө турган кеңейтүүнү кошту.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Купуя ачкычты окуй албай койду.</translation>
-<translation id="6326175484149238433">Chrome'дон алып салуу</translation>
+
 <translation id="6391538222494443604">Киргизүү каталогу чыгарылышы керек.</translation>
 <translation id="641087317769093025">Кысылган кеңейтүүнү чыгара алган жок</translation>
 <translation id="6542618148162044354">"<ph name="APP_NAME" />" колдонмосу түзмөктөрүңүздүн бирин же бир нечесин пайдаланууга уруксат сурап жатат:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Манифест файлы жараксыз</translation>
 <translation id="7217838517480956708">Бул шаймандын администратору <ph name="EXTENSION_NAME" /> орнотууну талап кылууда. Аны чыгарып салууга же өзгөртүүгө болбойт.</translation>
 <translation id="7287143125007575591">Кирүү мүмкүнчүлүгү четке кагылды.</translation>
-<translation id="760353356052806707">Компьютериңиздеги программалардын бири Chrome'дун ишин өзгөртө турган колдонмону кошуп койду.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Купуя ачкычтын киргизүү мааниси жарактуу форматта болушу керек (PKCS#8 форматындагы PEM менен шифрленген RSA ачкычы).</translation>
 <translation id="7658239707568436148">Жокко чыгаруу</translation>
 <translation id="7766838926148951335">Уруксаттарды кабыл алуу</translation>

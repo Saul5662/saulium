@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Oprettet for <ph name="NUM_WEEKS_ONE" /> uge siden}one{Oprettet for <ph name="NUM_WEEKS_MANY" /> uge siden}other{Oprettet for <ph name="NUM_WEEKS_MANY" /> uger siden}}</translation>
 <translation id="1063300264396686489">Åbn automatisk fanegrupper fra andre enheder</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> af dine faner er ikke blevet brugt for nylig. Vil du lukke dem?</translation>
-<translation id="1089791933924803646">Få Chrome-forslag i andre apps</translation>
+<translation id="3809566496325030709">Få Saulium-forslag i andre apps</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Oprettet for <ph name="NUM_YEARS_ONE" /> år siden}one{Oprettet for <ph name="NUM_YEARS_MANY" /> år siden}other{Oprettet for <ph name="NUM_YEARS_MANY" /> år siden}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Inaktive faner og grupper lukkes efter 1 måned}one{Inaktive faner og grupper lukkes efter <ph name="MONTH_COUNT_MANY" /> måned}other{Inaktive faner og grupper lukkes efter <ph name="MONTH_COUNT_MANY" /> måneder}}</translation>
 <translation id="1173894706177603556">Omdøb</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Skjul fuldskærmsgitter</translation>
 <translation id="5076161749301278626">Vil du se butiksanmeldelser?</translation>
 <translation id="5161254044473106830">Der skal angives en titel</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome lukker automatisk inaktive faner og fanegrupper efter <ph name="AUTO_DELETE_DELAY_ONE" /> måned. Du kan ændre dette under indstillingerne.}one{Chrome lukker automatisk inaktive faner og fanegrupper efter <ph name="AUTO_DELETE_DELAY_MANY" /> måned. Du kan ændre dette under indstillingerne.}other{Chrome lukker automatisk inaktive faner og fanegrupper efter <ph name="AUTO_DELETE_DELAY_MANY" /> måneder. Du kan ændre dette under indstillingerne.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium lukker automatisk inaktive faner og fanegrupper efter <ph name="AUTO_DELETE_DELAY_ONE" /> måned. Du kan ændre dette under indstillingerne.}one{Saulium lukker automatisk inaktive faner og fanegrupper efter <ph name="AUTO_DELETE_DELAY_MANY" /> måned. Du kan ændre dette under indstillingerne.}other{Saulium lukker automatisk inaktive faner og fanegrupper efter <ph name="AUTO_DELETE_DELAY_MANY" /> måneder. Du kan ændre dette under indstillingerne.}}</translation>
 <translation id="5254233580564156835">Hukommelsesforbrug: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Din seneste fane</translation>
 <translation id="5380159289133845234">Arkivér dubletter af faner</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Luk fanegruppen i farven <ph name="COLOR_NAME" /> med <ph name="TABS_COUNT_ONE" /> fane.}one{Luk fanegruppen i farven <ph name="COLOR_NAME" /> med <ph name="TABS_COUNT_MANY" /> fane.}other{Luk fanegruppen i farven <ph name="COLOR_NAME" /> med <ph name="TABS_COUNT_MANY" /> faner.}}</translation>
 <translation id="5556417849629758491">Se butiksoplysninger. Valgmuligheden findes øverst på skærmen</translation>
 <translation id="5627941783489838464">Ingen faneopdateringer</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link fra Chrome}one{<ph name="TABS_COUNT_MANY" /> link fra Chrome}other{<ph name="TABS_COUNT_MANY" /> links fra Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link fra Saulium}one{<ph name="TABS_COUNT_MANY" /> link fra Saulium}other{<ph name="TABS_COUNT_MANY" /> links fra Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Flyt fane til venstre}one{Flyt fane til venstre}other{Flyt faner til venstre}}</translation>
 <translation id="5746204836956568669">Vil du gruppere <ph name="NUMBER_OF_TABS" /> faner, så du kan arbejde hurtigere?</translation>
 <translation id="5773295109010386583">Luk automatisk inaktive elementer</translation>

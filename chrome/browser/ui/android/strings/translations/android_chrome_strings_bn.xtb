@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">পরামর্শ বিজ্ঞপ্তি প্রোমো বন্ধ করা হয়েছে</translation>
 <translation id="1036348656032585052">বন্ধ করুন</translation>
 <translation id="1045899828449635435">এই সাইটগুলির ডেটাও কি মুছে ফলতে চান?</translation>
-<translation id="1049461303780085993">উত্তর, মূল বিষয় ও আরও অনেক কিছু পেতে, Chrome-এ Gemini ব্যবহার করে দেখুন।</translation>
+<translation id="8119206694965469671">উত্তর, মূল বিষয় ও আরও অনেক কিছু পেতে, Saulium-এ Gemini ব্যবহার করে দেখুন।</translation>
 <translation id="1049743911850919806">ছদ্মবেশী</translation>
 <translation id="1052842760770519282">আপনার কিছু পাসওয়ার্ড অ্যাক্সেস করা যাচ্ছে না</translation>
 <translation id="1057623954802068161">স্ক্রল করে পৃষ্ঠার একদম উপরে যান</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">রিভিউ সম্পূর্ণ হয়েছে!</translation>
 <translation id="1094555143448724771">আপনার অন্যান্য ডিভাইস থেকে ট্যাব দেখতে, আপনার ট্যাব ও ইতিহাস সিঙ্ক করুন</translation>
 <translation id="1100066534610197918">গ্রুপে একটি নতুন ট্যাব খুলুন</translation>
-<translation id="1103142993930332957">Chrome উন্নত করতে সাহায্য করবেন?</translation>
+<translation id="3428961195587153831">Saulium উন্নত করতে সাহায্য করবেন?</translation>
 <translation id="1105960400813249514">স্ক্রিন ক্যাপচার</translation>
 <translation id="1108214977745280468">পৃষ্ঠার ইনসাইট দেখুন</translation>
 <translation id="1108938384783527433">ইতিহাস সিঙ্ক করুন</translation>
-<translation id="1109663842695712985">আপনার Chrome ডেটার কিছুটা অংশ এখনও Google অ্যাকাউন্টে সেভ হয়নি। সাইন-আউট করার আগে কয়েক মিনিট অপেক্ষা করে দেখুন। আপনি এখন সাইন-আউট করলে, সেভ না করা ডেটা মুছে যাবে।</translation>
+<translation id="6701273731449413440">আপনার Saulium ডেটার কিছুটা অংশ এখনও Google অ্যাকাউন্টে সেভ হয়নি। সাইন-আউট করার আগে কয়েক মিনিট অপেক্ষা করে দেখুন। আপনি এখন সাইন-আউট করলে, সেভ না করা ডেটা মুছে যাবে।</translation>
 <translation id="1111673857033749125">আপনার অন্যান্য ডিভাইসে সেভ করা বুকমার্কগুলি এখানে দেখা যাবে।</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, ছবির-মধ্যে-ছবি ট্যাব</translation>
 <translation id="1126696498560056882">এই ডিভাইসে থাকা অ্যাকাউন্ট ম্যানেজ করুন</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">এইসব সাইট অনুবাদ হবে না</translation>
 <translation id="1143193470214071120">কোনও একটি উইন্ডো বন্ধ করুন অথবা উইন্ডো ম্যানেজ করুন</translation>
 <translation id="1143486892058798649">এইভাবে লিঙ্ক সেভ করুন…</translation>
-<translation id="1149644372535087155">Chrome-এ পাসওয়ার্ড সেভ করুন</translation>
+<translation id="936720583185190515">Saulium-এ পাসওয়ার্ড সেভ করুন</translation>
 <translation id="1149725087019908252"><ph name="FILE_NAME" /> স্ক্যান করা হচ্ছে</translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> Chrome-এ খুলবে। চালিয়ে যাওয়ার মাধ্যমে, আপনি <ph name="BEGIN_LINK1" />Google-এর পরিষেবার শর্তাবলী<ph name="END_LINK1" /> এবং <ph name="BEGIN_LINK2" />Google Chrome ও ChromeOS-এর পরিষেবার অতিরিক্ত শর্তাবলী<ph name="END_LINK2" /> মেনে নিচ্ছেন।</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> Saulium-এ খুলবে। চালিয়ে যাওয়ার মাধ্যমে, আপনি <ph name="BEGIN_LINK1" />Google-এর পরিষেবার শর্তাবলী<ph name="END_LINK1" /> এবং <ph name="BEGIN_LINK2" />Saulium ও ChromeOS-এর পরিষেবার অতিরিক্ত শর্তাবলী<ph name="END_LINK2" /> মেনে নিচ্ছেন।</translation>
 <translation id="1154555449933432029">Google Password Manager-এ আপনার সেভ করা পাসওয়ার্ড নেই।</translation>
 <translation id="115483310321669804">পাসওয়ার্ড <ph name="PASSWORD" /> ব্যবহার করুন</translation>
-<translation id="1158134713295836892">Chrome-এ Gemini</translation>
+<translation id="3521477654515924782">Saulium-এ Gemini</translation>
 <translation id="1161065531352634524">ট্যাব ও ইতিহাস সিঙ্ক করুন</translation>
 <translation id="1165109137568919258">সার্চ করতে ফটো তুলুন অথবা আপনার ফটো গ্যালারি থেকে ছবি যোগ করুন</translation>
 <translation id="1173894706177603556">পুনঃনামকরণ</translation>
-<translation id="1174479719160874822">সরু ও লম্বা স্ক্রিন শনাক্ত করলে Chrome মোবাইল সাইট দেখানোর অনুরোধ পাঠাবে</translation>
-<translation id="1174759280027683968">Chrome এ যান</translation>
-<translation id="1175241315203286684">আপনার অ্যাডমিনিস্ট্রেটর রিমোট লোকেশন থেকে আপনার প্রোফাইলে পরিবর্তন, রিপোর্টিংয়ের সাহায্যে ব্রাউজার সম্পর্কিত তথ্য বিশ্লেষণ এবং অন্যান্য প্রয়োজনীয় কাজ করতে পারবে। Chrome-এর বাইরে থেকেও এই ডিভাইসের অ্যাক্টিভিটি ম্যানেজ করা যেতে পারে।</translation>
+<translation id="917248996050131670">সরু ও লম্বা স্ক্রিন শনাক্ত করলে Saulium মোবাইল সাইট দেখানোর অনুরোধ পাঠাবে</translation>
+<translation id="40232736700656918">Saulium এ যান</translation>
+<translation id="9184218862345754074">আপনার অ্যাডমিনিস্ট্রেটর রিমোট লোকেশন থেকে আপনার প্রোফাইলে পরিবর্তন, রিপোর্টিংয়ের সাহায্যে ব্রাউজার সম্পর্কিত তথ্য বিশ্লেষণ এবং অন্যান্য প্রয়োজনীয় কাজ করতে পারবে। Saulium-এর বাইরে থেকেও এই ডিভাইসের অ্যাক্টিভিটি ম্যানেজ করা যেতে পারে।</translation>
 <translation id="1177863135347784049">কাস্টম</translation>
 <translation id="1181037720776840403">সরান</translation>
 <translation id="1183189057400844278">আপনার Google অ্যাকাউন্টে সবসময় পাসওয়ার্ড যাতে ব্যবহার করতে পারেন তা কনফার্ম করার জন্য, নিজের পরিচয় যাচাই করুন</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">ট্যাবগুলি গ্রুপ করুন</translation>
 <translation id="1318262688555255786"><ph name="PAGE_TITLE" /> ওয়েবপেজে লিঙ্ক শেয়ার করুন। সোর্স: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">নেভিগেশনের ইতিহাস খোলা হয়েছে</translation>
-<translation id="1331212799747679585">Chrome আপডেট হচ্ছে না। আরও বিকল্প</translation>
-<translation id="1332501820983677155">Google Chrome এর বাছাই করা শর্টকাটগুলি</translation>
+<translation id="6306517178789550515">Saulium আপডেট হচ্ছে না। আরও বিকল্প</translation>
+<translation id="3568855777792054177">Saulium এর বাছাই করা শর্টকাটগুলি</translation>
 <translation id="1333491156693005331">সম্প্রতি চেক করা হয়েছে</translation>
 <translation id="1340839264183302272">গ্রুপ থেকে বেরিয়ে আসুন</translation>
 <translation id="1342886103232377846">চুরি হয়ে যাওয়া পাসওয়ার্ড চেক করতে, Google Password Manager-এ যান</translation>
-<translation id="1343830902827845050">Chrome-এ সাইন-ইন করুন</translation>
+<translation id="529208785204159023">Saulium-এ সাইন-ইন করুন</translation>
 <translation id="1344653310988386453">হাইলাইট করা টেক্সটের লিঙ্ক যোগ করুন</translation>
 <translation id="1355088659320425659">ইতিহাস ও ট্যাব</translation>
 <translation id="1363028406613469049">ট্র্যাক</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">আপনাকে সুরক্ষিত রাখতে, কিছু সাইট থেকে অনুমতি সরানো হয়েছে</translation>
 <translation id="1383876407941801731">খুঁজুন</translation>
 <translation id="1384568202352682721">এই হিসেবে সেভ করুন…</translation>
-<translation id="1390418506739274310">Chrome-এ লিঙ্ক খোলে, এমন অন্যান্য অ্যাপ থেকে আপনি ইতিহাস দেখতে পেতে পারেন। <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> লিঙ্কে আপনার Google অ্যাকাউন্টের অন্যান্য ধরনের ব্রাউজিং ইতিহাস থাকতে পারে।</translation>
+<translation id="8338601823661569879">Saulium-এ লিঙ্ক খোলে, এমন অন্যান্য অ্যাপ থেকে আপনি ইতিহাস দেখতে পেতে পারেন। <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> লিঙ্কে আপনার Google অ্যাকাউন্টের অন্যান্য ধরনের ব্রাউজিং ইতিহাস থাকতে পারে।</translation>
 <translation id="139752016751285248">স্ক্রিনের নিচে অ্যাটাচ করা শিটে প্রাইস ইনসাইট সম্পূর্ণ স্ক্রিনে খুলেছে</translation>
 <translation id="1397811292916898096"><ph name="PRODUCT_NAME" /> এর সাহায্যে খুঁজুন</translation>
-<translation id="1398057416966591719">আপনার Google অ্যাকাউন্টে <ph name="BEGIN_LINK1" />Chrome-এর কোন ডেটা সেভ করা হবে তা ম্যানেজ<ph name="END_LINK1" /> করতে পারবেন।
+<translation id="3900865506475238880">আপনার Google অ্যাকাউন্টে <ph name="BEGIN_LINK1" />Saulium-এর কোন ডেটা সেভ করা হবে তা ম্যানেজ<ph name="END_LINK1" /> করতে পারবেন।
 
-আপনার Chrome ব্যবহার করার অভিজ্ঞতা উন্নত করতে, ডেটা ব্যবহার করে এমন আরও সেটিংসের জন্য <ph name="BEGIN_LINK2" />Google পরিষেবা<ph name="END_LINK2" /> লিঙ্কে যান।</translation>
+আপনার Saulium ব্যবহার করার অভিজ্ঞতা উন্নত করতে, ডেটা ব্যবহার করে এমন আরও সেটিংসের জন্য <ph name="BEGIN_LINK2" />Google পরিষেবা<ph name="END_LINK2" /> লিঙ্কে যান।</translation>
 <translation id="1407069428457324124">ডার্ক থিম</translation>
 <translation id="1407135791313364759">সব খুলুন</translation>
 <translation id="1409879593029778104">ফাইল ইতিমধ্যেই থাকায় <ph name="FILE_NAME" /> ডাউনলোড আটকানো হয়েছে।</translation>
@@ -128,11 +128,11 @@
 <translation id="1455845192930279203">আপনি কি তবুও <ph name="DOWNLOAD_DOMAIN" /> থেকে "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) ডাউনলোড করতে চান?</translation>
 <translation id="1460751212339734034">সময় বাঁচান, কম টাইপ করুন</translation>
 <translation id="146522654774760805">পাসওয়ার্ড ও অটোফিল</translation>
-<translation id="1466383950273130737">Chrome-এর ভাষা বেছে নিন</translation>
+<translation id="3834921421977260690">Saulium-এর ভাষা বেছে নিন</translation>
 <translation id="1473344277210704336">একেবারে নিচে থাকা নতুন টুলবারে Gemini ও আপনার প্রয়োজনীয় জিনিস রয়েছে</translation>
 <translation id="1477626028522505441">সার্ভার সমস্যার কারণে <ph name="FILE_NAME" /> ডাউনলোড করা যায়নি।</translation>
 <translation id="147982357559798527">পরিবর্তন করা হয়েছে</translation>
-<translation id="1480287803138246127">আপনার কিছু ইতিহাস এখানে নাও দেখা যেতে পারে। আপনার সব Chrome ইতিহাস দেখতে, সম্পূর্ণ Chrome ইতিহাস খুলুন।</translation>
+<translation id="5620855190243665221">আপনার কিছু ইতিহাস এখানে নাও দেখা যেতে পারে। আপনার সব Saulium ইতিহাস দেখতে, সম্পূর্ণ Saulium ইতিহাস খুলুন।</translation>
 <translation id="1483493594462132177">পাঠান</translation>
 <translation id="1485343711570311792"><ph name="NATIVE_APP_NAME" />-এ খুলুন • <ph name="DEVICE_NAME" /> থেকে</translation>
 <translation id="1495677929897281669">ট্যাবে ফিরে যান</translation>
@@ -144,17 +144,17 @@
 <translation id="1515901671075971249">ট্যাব নেভিগেশনের শর্টকাট</translation>
 <translation id="1516966594427080024">ছদ্মবেশী মোডে একটি নতুন উইন্ডো খুলুন</translation>
 <translation id="152204906462707884">আপনার ব্রাউজিং ইতিহাস দ্রুত মুছে দিন এবং আপনার গোপনীয়তা নিয়ন্ত্রণ করুন</translation>
-<translation id="153446405401665083">Chrome-এর নতুন ভার্সন উপলভ্য আছে</translation>
+<translation id="3264930940333532086">Saulium-এর নতুন ভার্সন উপলভ্য আছে</translation>
 <translation id="1537160738459068682">ডেভেলপার টুল এলিমেন্ট খুলুন</translation>
 <translation id="1540012742443808215">অ্যাড্রেস বার বর্তমানে একবারে উপরে রয়েছে</translation>
 <translation id="1543035591122163372"><ph name="DEVICE_TYPE" /> থেকে আপনার সব পাসওয়ার্ড ও আরও অনেক কিছু পেতে সাইন-ইন করুন</translation>
-<translation id="1544084554881119930">পেমেন্ট পদ্ধতি ও ঠিকানা এনক্রিপ্ট করা হবে না। Chrome-এর ব্রাউজিং ইতিহাস সিঙ্ক হবে না।
-কোনও ব্যক্তি যার কাছে আপনার পাসফ্রেজ রয়েছে, শুধুমাত্র তিনিই আপনার এনক্রিপটেড ডেটা পড়তে পারবেন। পাসফ্রেজ Google-এ পাঠানো বা তার মাধ্যমে সেভ করা হয় না। আপনি নিজের পাসফ্রেজ ভুলে গেলে অথবা এই সেটিং পরিবর্তন করতে চাইলে, <ph name="BEGIN_LINK" />আপনার অ্যাকাউন্টে থাকা Chrome ডেটা মুছে দিন<ph name="END_LINK" />।</translation>
+<translation id="5711164346322532304">পেমেন্ট পদ্ধতি ও ঠিকানা এনক্রিপ্ট করা হবে না। Saulium-এর ব্রাউজিং ইতিহাস সিঙ্ক হবে না।
+কোনও ব্যক্তি যার কাছে আপনার পাসফ্রেজ রয়েছে, শুধুমাত্র তিনিই আপনার এনক্রিপটেড ডেটা পড়তে পারবেন। পাসফ্রেজ Google-এ পাঠানো বা তার মাধ্যমে সেভ করা হয় না। আপনি নিজের পাসফ্রেজ ভুলে গেলে অথবা এই সেটিং পরিবর্তন করতে চাইলে, <ph name="BEGIN_LINK" />আপনার অ্যাকাউন্টে থাকা Saulium ডেটা মুছে দিন<ph name="END_LINK" />।</translation>
 <translation id="1544826120773021464">আপনার Google অ্যাকাউন্ট ম্যানেজ করতে, "অ্যাকাউন্ট ম্যানেজ করুন" বোতামে ট্যাপ করুন</translation>
 <translation id="1549000191223877751">অন্য উইন্ডোতে সরান</translation>
-<translation id="1553358976309200471">Chrome আপডেট করুন</translation>
+<translation id="8367308539558782651">Saulium আপডেট করুন</translation>
 <translation id="1554352084785952638">"<ph name="SEARCH_TERMS" />"-এর জন্য <ph name="SEARCH_ENGINE" /></translation>
-<translation id="1554532453982918912">আপনি যেভাবে ব্যবহার করেন অন্যেরাও যাতে সেভাবে ব্যবহার করতে পারে তার জন্য Chrome-কে উন্নত করতে সাহায্য করুন</translation>
+<translation id="6136814146464881238">আপনি যেভাবে ব্যবহার করেন অন্যেরাও যাতে সেভাবে ব্যবহার করতে পারে তার জন্য Saulium-কে উন্নত করতে সাহায্য করুন</translation>
 <translation id="1557806604681757705">আপনার কম্পিউটার</translation>
 <translation id="1568636008098739136">এই পৃষ্ঠার কন্টেন্ট শুনুন। এই শর্টকার্ট এডিট করতে, টাচ করে ধরে রাখুন।</translation>
 <translation id="1571041387761170095">দুর্বল বা একই পাসওয়ার্ড আবার ব্যবহার করা যাবে না</translation>
@@ -167,7 +167,7 @@
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, শেয়ারিং ট্যাব</translation>
 <translation id="1601378265092360672">ব্রাউজ করা ডেটার মধ্যে অন্তর্ভুক্ত হল, আপনার ব্রাউজিং ইতিহাস, কুকি ও অন্যান্য সাইট ডেটা, ক্যাশে সেভ করা ছবি ও ফাইল এবং খোলা ট্যাব</translation>
 <translation id="160275202205869636">এটি চালু হলে, আপনার Google অ্যাকাউন্টে ডেটা ব্যবহার করে সেভ করুন। বন্ধ থাকলে, শুধুমাত্র এই ডিভাইসে ডেটা সেভ হয়।</translation>
-<translation id="160403827062749147">Google Chrome-এ স্বাগত, বিশ্বের সবচেয়ে নিরাপদ ব্রাউজার</translation>
+<translation id="4304143205065004662">Saulium-এ স্বাগত, বিশ্বের সবচেয়ে নিরাপদ ব্রাউজার</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{১ টি নির্বাচিত আইটেম সরান}one{#টি নির্বাচিত আইটেম সরান}other{#টি নির্বাচিত আইটেম সরান}}</translation>
 <translation id="1639239467298939599">লোড হচ্ছে</translation>
 <translation id="1641113438599504367">নিরাপদ ব্রাউজিং</translation>
@@ -184,16 +184,16 @@
 <translation id="1702907158640575240">ম্যানেজ করা ব্রাউজার</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, পিন করা ছদ্মবেশী ট্যাব</translation>
 <translation id="1718835860248848330">শেষ ঘণ্টা</translation>
-<translation id="1726477445370128854">Chrome-এর মতে আপনি দেখতে পারেন এমন পৃষ্ঠা প্রিলোড করা হলে আরও দ্রুত ব্রাউজ ও সার্চ করতে পারবেন</translation>
+<translation id="1324979408765226679">Saulium-এর মতে আপনি দেখতে পারেন এমন পৃষ্ঠা প্রিলোড করা হলে আরও দ্রুত ব্রাউজ ও সার্চ করতে পারবেন</translation>
 <translation id="1728803206919861584">ছদ্মবেশী মোডের বাইরে পাসকী সেভ করতে চান?</translation>
 <translation id="1732514748744806741">আপনার পাসওয়ার্ড যদি চুরি হয়ে যায়, আপনাকে তা জানানো হবে</translation>
-<translation id="1737694586321018892">Chrome-এর সবথেকে শক্তিশালী সুরক্ষা পান</translation>
+<translation id="6110345643148240019">Saulium-এর সবথেকে শক্তিশালী সুরক্ষা পান</translation>
 <translation id="1749561566933687563">আপনার বুকমার্কগুলি সিঙ্ক করুন</translation>
 <translation id="1750238553597293878">আপনার Google অ্যাকাউন্টে পাসওয়ার্ড ব্যবহার করতে থাকুন</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315"><ph name="TITLE_OF_WINDOW" /> উইন্ডো ফিরিয়ে আনুন।</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{পৃষ্ঠা, তালিকাতে ১টি পৃষ্ঠা আছে}one{পৃষ্ঠা, তালিকাতে #টি পৃষ্ঠা আছে}other{পৃষ্ঠা, তালিকাতে #টি পৃষ্ঠা আছে}}</translation>
-<translation id="1771929606532798550">Chrome-এর ব্যবহার সম্পর্কিত আপনার তথ্য Google-কে পাঠানো হয় কিন্তু আপনার সাথে সম্পর্কিত তথ্য পাঠানো হয়নি\n\nChrome ক্র্যাশ হলে, ক্র্যাশ সম্পর্কিত বিবরণে আপনার ব্যক্তিগত তথ্য অন্তর্ভুক্ত থাকতে পারে\n\nআপনার Google অ্যাকাউন্টের সাথে ইতিহাস সিঙ্ক করলে, আপনার ভিজিট করা URL সম্পর্কিত তথ্য, মেট্রিকেও অন্তর্ভুক্ত থাকতে পারে</translation>
+<translation id="2539559354489985902">Saulium-এর ব্যবহার সম্পর্কিত আপনার তথ্য Google-কে পাঠানো হয় কিন্তু আপনার সাথে সম্পর্কিত তথ্য পাঠানো হয়নি\n\nChrome ক্র্যাশ হলে, ক্র্যাশ সম্পর্কিত বিবরণে আপনার ব্যক্তিগত তথ্য অন্তর্ভুক্ত থাকতে পারে\n\nআপনার Google অ্যাকাউন্টের সাথে ইতিহাস সিঙ্ক করলে, আপনার ভিজিট করা URL সম্পর্কিত তথ্য, মেট্রিকেও অন্তর্ভুক্ত থাকতে পারে</translation>
 <translation id="1778457539567749232">'পড়া হয়নি' হিসেবে চিহ্নিত করুন</translation>
 <translation id="1779766957982586368">উইন্ডো বন্ধ করুন</translation>
 <translation id="1780023393214832643">পাসওয়ার্ড <ph name="USERNAME" /> আইডিতে সেভ করা হয়েছে</translation>
@@ -201,7 +201,7 @@
 <translation id="1791662854739702043">ইনস্টল হয়েছে</translation>
 <translation id="1792959175193046959">যেকোনও সময় ডাউনলোডের ডিফল্ট লোকেশন পরিবর্তন করুন</translation>
 <translation id="1796666869097395659">পরে আবার এখানে ফিরে আসতে ট্যাব মিনিমাইজ করে রাখুন</translation>
-<translation id="1799920918471566157">Chrome সংক্রান্ত পরামর্শ</translation>
+<translation id="8218175829896021979">Saulium সংক্রান্ত পরামর্শ</translation>
 <translation id="1803799720926799756">ফাইলের সাইজ</translation>
 <translation id="1807246157184219062">আলো</translation>
 <translation id="1807709131360304325">একটি নতুন উইন্ডো খুলুন</translation>
@@ -213,12 +213,12 @@
 <translation id="1824902652744048041">'ব্রাউজিং ডেটা মুছে দিন' বিকল্পে ট্যাপ করুন।</translation>
 <translation id="1829244130665387512">পৃষ্ঠাতে খুঁজুন</translation>
 <translation id="1832459821645506983">হ্যাঁ, আমি রাজি</translation>
-<translation id="1845958458910716240">আপনার ডেটা সুরক্ষিত রাখতে, আপনি সম্প্রতি দেখেননি এমন সাইট থেকে Chrome-কে অনুমতি সরাতে দিন</translation>
+<translation id="1923826226069171030">আপনার ডেটা সুরক্ষিত রাখতে, আপনি সম্প্রতি দেখেননি এমন সাইট থেকে Saulium-কে অনুমতি সরাতে দিন</translation>
 <translation id="1851551847729706116">ট্যাবের সাথে <ph name="TAB_NAME" /> শেয়ার করা হচ্ছে</translation>
 <translation id="1855268219431673036"><ph name="TOTAL_PAGE_COUNT" />টির মধ্যে <ph name="CURRENT_PAGE" /> নম্বর পৃষ্ঠা</translation>
 <translation id="1869691326892615940">আরও নিরাপদ পাসওয়ার্ড, আরও দ্রুত সাইন-ইন</translation>
-<translation id="1871098866036088250">Chrome ব্রাউজারে খুলুন</translation>
-<translation id="1877026089748256423">Chrome পুরানো হয়ে গেছে</translation>
+<translation id="7796102400629703370">Saulium ব্রাউজারে খুলুন</translation>
+<translation id="3823646747582353721">Saulium পুরানো হয়ে গেছে</translation>
 <translation id="1877073879466606884">আপনি ম্যানেজ করা প্রোফাইলে সাইন-ইন করেছেন। আপনার অ্যাডমিনিস্ট্রেটর রিমোট লোকেশন থেকে আপনার প্রোফাইল সেটিংসে পরিবর্তন, রিপোর্টিংয়ের সাহায্যে ব্রাউজার সম্পর্কিত তথ্য বিশ্লেষণ এবং অন্যান্য প্রয়োজনীয় কাজ করতে পারবে।</translation>
 <translation id="1879904908408734349">সাইন-ইন করার জন্য স্ক্রিনের নিচে অ্যাটাচ করা শিট বন্ধ করা হয়েছে</translation>
 <translation id="1883903952484604915">আমার ফাইল</translation>
@@ -231,7 +231,7 @@
 <translation id="1912367671208932516">এক্সটেনশন মেনু খুলুন</translation>
 <translation id="191726024256261717">অনুমতি পর্যালোচনা করুন</translation>
 <translation id="1917766536967060661">আপনি অবিলম্বে "<ph name="GROUP_NAME" />" ট্যাব গ্রুপের অ্যাক্সেস হারাবেন এবং Google পরিষেবা জুড়ে, <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />)  আপনার সাথে আর ইন্টার‍্যাক্ট করতে পারবেন না।</translation>
-<translation id="1919130412786645364">Chrome-এ সাইন-ইন করতে দিন</translation>
+<translation id="3392524557677446766">Saulium-এ সাইন-ইন করতে দিন</translation>
 <translation id="1922362554271624559">সাজেস্ট করা ভাষা</translation>
 <translation id="1924255092154549435">ট্যাব বড় করে দেখানো হয়েছে</translation>
 <translation id="1925021887439448749">কাস্টম ওয়েব ঠিকানা লিখুন</translation>
@@ -241,10 +241,10 @@
 <translation id="1943398124995840148">XR-এ আপনার খোলা ট্যাবের এখন আপডেট করা একটি লুক রয়েছে</translation>
 <translation id="1944535645109964458">কোনও 'পাসকী' উপলভ্য নেই</translation>
 <translation id="1957557050935255529">পিডিএফ লোড করা হচ্ছে…</translation>
-<translation id="1960290143419248813">Android-এর এই ভার্সনে Chrome আপডেট করা আর সম্ভব নয়</translation>
+<translation id="534552750951051838">Android-এর এই ভার্সনে Saulium আপডেট করা আর সম্ভব নয়</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া অডিবল ট্যাব</translation>
 <translation id="1963976881984600709">স্ট্যান্ডার্ড সুরক্ষা</translation>
-<translation id="1969037871259811890">ব্রাউজ করা ডেটা মুছে দিলে, Google অ্যাকাউন্ট থেকে সাইন-আউট হয়ে যাবেন না। এটি করতে, <ph name="BEGIN_LINK1" />Chrome থেকে সাইন-আউট করুন<ph name="END_LINK1" />।</translation>
+<translation id="8941625273735315733">ব্রাউজ করা ডেটা মুছে দিলে, Google অ্যাকাউন্ট থেকে সাইন-আউট হয়ে যাবেন না। এটি করতে, <ph name="BEGIN_LINK1" />Saulium থেকে সাইন-আউট করুন<ph name="END_LINK1" />।</translation>
 <translation id="197288927597451399">Keep</translation>
 <translation id="1973912524893600642">ডেটা রাখুন</translation>
 <translation id="1974060860693918893">উন্নত</translation>
@@ -259,11 +259,11 @@
 <translation id="200114059308480249">Google searches-এ কোনও কিছু সার্চ করার সময় সার্চের সাথে মেলে এমন টেক্সট অন্তর্ভুক্ত করবেন?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, পিন করা মিউট করা ছদ্মবেশী ট্যাব</translation>
 <translation id="2021896219286479412">পূর্ণ স্ক্রিন সাইট নিয়ন্ত্রণ</translation>
-<translation id="2022369817198611683">আপনার Chrome টুলবার থেকে Gemini-র সেরা সুবিধা পান। কাস্টমাইজ করতে বেশিক্ষণ প্রেস করে থাকুন।</translation>
+<translation id="1404012651854088266">আপনার Saulium টুলবার থেকে Gemini-র সেরা সুবিধা পান। কাস্টমাইজ করতে বেশিক্ষণ প্রেস করে থাকুন।</translation>
 <translation id="2024195579772565064">সার্চ ইঞ্জিন মুছে ফেলুন</translation>
 <translation id="2029669011553795746">স্ক্রিনের নিচে অ্যাটাচ করা শিট অর্ধেক খোলা অবস্থায়, সেখানে দেখানো পরামর্শের বিজ্ঞপ্তি অপ্ট-ইন করার স্ক্রিন</translation>
 <translation id="2038563949887743358">ডেস্কটপ সাইটের অনুরোধ চালু করুন</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> অ্যাপের ডেটা Chrome ব্রাউজারেও আছে</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> অ্যাপের ডেটা Saulium ব্রাউজারেও আছে</translation>
 <translation id="2047378580182589770">ছদ্মবেশী মোড থেকে বেরিয়ে আসতে স্পর্শ করে ধরে রাখুন</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">যখনই সম্ভব, তখনই HTTPS ব্যবহার করুন এবং এখানে কাজ করে না এমন সাইট লোড করার আগে সতর্কতা পান। 'উন্নত সুরক্ষা' চালু করা আছে বলে আপনি এই সেটিং পরিবর্তন করতে পারবেন না।</translation>
@@ -286,11 +286,11 @@
 <translation id="2138283760993967204">আইকন ম্যানেজ করুন</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, বেছে নেওয়া রেকর্ডিং ট্যাব</translation>
 <translation id="2141396931810938595">আপনার ব্যবহারের উপর ভিত্তি করে</translation>
-<translation id="2145315049852051678">আপনার ব্রাউজারে সবচেয়ে নিরাপদ সেটিংস নিশ্চিত করতে Chrome তা নিয়মিত চেক করে। কোনও কিছু পর্যালোচনা করতে হবে কিনা তা আমরা আপনাকে জানাব।</translation>
+<translation id="3004172059860029595">আপনার ব্রাউজারে সবচেয়ে নিরাপদ সেটিংস নিশ্চিত করতে Saulium তা নিয়মিত চেক করে। কোনও কিছু পর্যালোচনা করতে হবে কিনা তা আমরা আপনাকে জানাব।</translation>
 <translation id="2149968176347646218">কানেকশন সুরক্ষিত নয়</translation>
 <translation id="2149973817440762519">বুকমার্ক সম্পাদনা করুন</translation>
 <translation id="2158475082070321257">হাইলাইট করা টেক্সটের লিঙ্ক কপি করুন</translation>
-<translation id="2163089732491971196">আপনার Google অ্যাকাউন্টের Chrome ডেটা সেভ ও ব্যবহার করতে, আপনার পাসফ্রেজ লিখুন</translation>
+<translation id="8950787998820185833">আপনার Google অ্যাকাউন্টের Saulium ডেটা সেভ ও ব্যবহার করতে, আপনার পাসফ্রেজ লিখুন</translation>
 <translation id="2164015935042801524">ট্যাব ভার্টিক্যালি দেখতে এখানে ডানদিকের বোতামে ক্লিক করুন</translation>
 <translation id="2166228530126694506">ভার্সন <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">ছবির বিবরণ বন্ধ করা আছে</translation>
@@ -304,12 +304,12 @@
 <translation id="2190355936436201913">(খালি)</translation>
 <translation id="219283042927675668">গ্রুপে থাকা ট্যাব</translation>
 <translation id="2194856509914051091">যা যা দেখে নেওয়া প্রয়োজন</translation>
-<translation id="2195339740518523951">Chrome-এ সবচেয়ে বেশি সুরক্ষা পান</translation>
+<translation id="1897235140598212200">Saulium-এ সবচেয়ে বেশি সুরক্ষা পান</translation>
 <translation id="2196695604589508993">ইতিহাস খুলুন</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, পিন করা শেয়ারিং ট্যাব</translation>
 <translation id="22091350895006575">ইউজারনেম যোগ করুন</translation>
 <translation id="2211043920024403606">প্রোফাইলের তথ্য</translation>
-<translation id="221494669172414749">প্রোফাইল লক ছাড়া Chrome খুললে, আপনার সেভ করা পাসওয়ার্ড ও পেমেন্ট পদ্ধতি গাড়ি থেকে মুছে ফেলা হবে। প্রোফাইল লক ব্যবহার করা হলে এই ডেটা সুরক্ষিত থাকবে।</translation>
+<translation id="1434275112160210775">প্রোফাইল লক ছাড়া Saulium খুললে, আপনার সেভ করা পাসওয়ার্ড ও পেমেন্ট পদ্ধতি গাড়ি থেকে মুছে ফেলা হবে। প্রোফাইল লক ব্যবহার করা হলে এই ডেটা সুরক্ষিত থাকবে।</translation>
 <translation id="2220529011494928058">কোনো সমস্যার অভিযোগ করুন</translation>
 <translation id="2226826835915474236">শর্টকাট অ্যাক্টিভ নয়</translation>
 <translation id="2227179592712503583">সাজেশন সরিয়ে দিন</translation>
@@ -344,10 +344,10 @@
 <translation id="2330243730505117832">"ডিভাইস বেছে নিন" বিকল্প বন্ধ করা হয়েছে।</translation>
 <translation id="2332515770639153015">উন্নত Safe Browsing চালু আছে</translation>
 <translation id="233375395665273385">মুছুন ও সাইন-আউট করুন</translation>
-<translation id="2334275697832662087">Chrome-এর AI দ্বারা পরিচালিত নিরাপত্তা আপনাকে অনলাইন ঝুঁকি থেকে সুরক্ষিত থাকতে সাহায্য করে এবং ব্রাউজ করার সময় আপনাকে আত্মবিশ্বাস দেয়</translation>
+<translation id="5542586461621125664">Saulium-এর AI দ্বারা পরিচালিত নিরাপত্তা আপনাকে অনলাইন ঝুঁকি থেকে সুরক্ষিত থাকতে সাহায্য করে এবং ব্রাউজ করার সময় আপনাকে আত্মবিশ্বাস দেয়</translation>
 <translation id="2335758110242123814">গ্রুপ খুলুন</translation>
 <translation id="2341410551640223969"><ph name="WEBAPK_NAME" /> ইনস্টল করা যায়নি।</translation>
-<translation id="2349710944427398404">অ্যাকাউন্ট, ​​বুকমার্ক এবং স্টোর করা সেটিংসসহ Chrome-এর ব্যবহার করা মোট ডেটা</translation>
+<translation id="536705026755000902">অ্যাকাউন্ট, ​​বুকমার্ক এবং স্টোর করা সেটিংসসহ Saulium-এর ব্যবহার করা মোট ডেটা</translation>
 <translation id="2354001756790975382">অন্য বুকমার্ক</translation>
 <translation id="235789365079050412">Google-এর গোপনীয়তা নীতি</translation>
 <translation id="2359808026110333948">চালিয়ে যান</translation>
@@ -370,7 +370,7 @@
 <translation id="2415037988255164008">উইন্ডো ফিরিয়ে আনতে চান?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{ভিডিও, তালিকাতে ১টি ভিডিও আছে}one{ভিডিও, তালিকাতে #টি ভিডিও আছে}other{ভিডিও, তালিকাতে #টি ভিডিও আছে}}</translation>
 <translation id="2433507940547922241">উপস্থিতি</translation>
-<translation id="2449931042095204989">কোনও Google সাইট বা অ্যাপ তার পৃষ্ঠার লিঙ্ক ব্যক্তিগতভাবে প্রিলোড করা হোক বলে নির্দেশ দিলে, কুকি ছাড়াই Google সার্ভারের মাধ্যমে Chrome, সেইসব পৃষ্ঠা এনক্রিপ্ট ও প্রিলোড করে। এর ফলে প্রিলোড করা সাইট আপনার পরিচয় দেখতে পায় না।</translation>
+<translation id="9088890809327633838">কোনও Google সাইট বা অ্যাপ তার পৃষ্ঠার লিঙ্ক ব্যক্তিগতভাবে প্রিলোড করা হোক বলে নির্দেশ দিলে, কুকি ছাড়াই Google সার্ভারের মাধ্যমে Saulium, সেইসব পৃষ্ঠা এনক্রিপ্ট ও প্রিলোড করে। এর ফলে প্রিলোড করা সাইট আপনার পরিচয় দেখতে পায় না।</translation>
 <translation id="2450019289047528273">Google Wallet থেকে পেমেন্ট পদ্ধতি ও অন্যান্য তথ্য</translation>
 <translation id="2450083983707403292">আপনি কি আবার <ph name="FILE_NAME" /> ডাউনলোড করা শুরু করতে চান?</translation>
 <translation id="2451607499823206582">ট্র্যাক করা হচ্ছে</translation>
@@ -379,19 +379,19 @@
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া মিউট করা ট্যাব</translation>
 <translation id="2468444275314013497">আপনার ব্রাউজার সঠিক বলে মনে হচ্ছে</translation>
 <translation id="2471632347767899461">সহায়তা কেন্দ্রে সার্চ করে দেখুন</translation>
-<translation id="2472163211318554013">Chrome থেকে সবচেয়ে বেশি সুবিধা পেতে সাইন-ইন করুন</translation>
+<translation id="4316384094331904010">Saulium থেকে সবচেয়ে বেশি সুবিধা পেতে সাইন-ইন করুন</translation>
 <translation id="247737702124049222">ছবির বিবরণ চালু করা আছে</translation>
 <translation id="2479148705183875116">সেটিংসে যান</translation>
 <translation id="2482878487686419369">বিজ্ঞপ্তিগুলি</translation>
 <translation id="2496180316473517155">ব্রাউজিং ইতিহাস</translation>
-<translation id="250020030759455918">আপনি Chrome-এ <ph name="SITE_NAME" /> সাইটে নিজের সাইন-ইন স্ট্যাটাস, ব্রাউজিং ডেটা ও সাইট ডেটা দেখতে পাবেন</translation>
+<translation id="9035329485042201547">আপনি Saulium-এ <ph name="SITE_NAME" /> সাইটে নিজের সাইন-ইন স্ট্যাটাস, ব্রাউজিং ডেটা ও সাইট ডেটা দেখতে পাবেন</translation>
 <translation id="2501278716633472235">ফিরে যান</translation>
 <translation id="2510106555128151389"><ph name="WEBAPK_NAME" /> ইনস্টল করা হচ্ছে…</translation>
 <translation id="2512234228327349533">কেনার বিকল্প খুঁজুন</translation>
 <translation id="2513403576141822879">আপনার গোপনীয়তা, নিরাপত্তা এবং ডেটা সংগ্রহের সাথে সম্পর্কযুক্ত আরও সেটিংসের জন্য <ph name="BEGIN_LINK" />সিঙ্ক এবং Google পরিষেবাগুলি<ph name="END_LINK" /> দেখুন</translation>
 <translation id="2517113738956581680">ফুল-সাইজ শিট</translation>
 <translation id="2523184218357549926">আপনার দেখা পৃষ্ঠাগুলির ইউআরএল Google-এ পাঠায়</translation>
-<translation id="2523492931736391680">Chrome-এ আপনার কাজ সুরক্ষিত</translation>
+<translation id="1954351283295960783">Saulium-এ আপনার কাজ সুরক্ষিত</translation>
 <translation id="2524132927880411790">Google অ্যাপের ভয়েস সার্চ ফিচারে যান</translation>
 <translation id="2527209463677295330">কোনও পৃষ্ঠার টেক্সটে আরও শব্দ যোগ করলে, আপনি হয়ত আরও ভাল ফলাফল দেখতে পারবেন</translation>
 <translation id="2527779675047087889">ক্লিপবোর্ডের কন্টেন্ট লুকান</translation>
@@ -411,9 +411,9 @@
 <translation id="257088987046510401">থিমসমূহ</translation>
 <translation id="2571711316400087311">Google Translate-এ অন্য ভাষায় পৃষ্ঠা অনুবাদ করার সাজেশন দিন</translation>
 <translation id="2571834852878229351">আপনার নিজস্ব পাসওয়ার্ড তৈরি করুন</translation>
-<translation id="2574249610672786438">আপনার সমস্ত ডিভাইসে সাইন-ইন করে থাকুন, যাতে আপনি যেখান থেকেই Chrome ব্যবহার করুন না কেন, সেখানেই আপনি নিজের ট্যাবগুলি দেখতে পারেন</translation>
+<translation id="8548744870982686650">আপনার সমস্ত ডিভাইসে সাইন-ইন করে থাকুন, যাতে আপনি যেখান থেকেই Saulium ব্যবহার করুন না কেন, সেখানেই আপনি নিজের ট্যাবগুলি দেখতে পারেন</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) অবিলম্বে "<ph name="GROUP_NAME" />" ট্যাব গ্রুপের অ্যাক্সেস হারাবেন এবং Google পরিষেবা জুড়ে আপনার সাথে আর ইন্টার‍্যাক্ট করতে পারবেন না।</translation>
-<translation id="2581165646603367611">এটা কুকিজ, ক্যাশে, এবং সাইটের সেই সব ডেটা যা Chrome গুরুত্বপূর্ণ মনে করে না সেগুলিকে সাফ করবে।</translation>
+<translation id="3867380593265735237">এটা কুকিজ, ক্যাশে, এবং সাইটের সেই সব ডেটা যা Saulium গুরুত্বপূর্ণ মনে করে না সেগুলিকে সাফ করবে।</translation>
 <translation id="2587052924345400782">নতুন ভার্সন উপলভ্য</translation>
 <translation id="2593272815202181319">মোনোস্পেস</translation>
 <translation id="2604138917550693049">Google Lens ব্যবহার করে ছবি সার্চ করুন</translation>
@@ -453,8 +453,8 @@
 <translation id="2779651927720337254">করা যায়নি</translation>
 <translation id="2781151931089541271">১ সেকেন্ড বাকি আছে</translation>
 <translation id="2789486458103222910">ঠিক আছে</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome, একই পাসওয়ার্ড যা আবার ব্যবহার করা হয়েছে এমন একটি পাসওয়ার্ড খুঁজে পেয়েছে, যা আপনি শক্তিশালী করতে পারবেন}one{Chrome, একই পাসওয়ার্ড যা আবার ব্যবহার করা হয়েছে এমন #টি পাসওয়ার্ড খুঁজে পেয়েছে, যা আপনি শক্তিশালী করতে পারবেন}other{Chrome, একই পাসওয়ার্ড যা আবার ব্যবহার করা হয়েছে এমন #টি পাসওয়ার্ড খুঁজে পেয়েছে, যা আপনি শক্তিশালী করতে পারবেন}}</translation>
-<translation id="2794551654724114396">Chrome থেকে সেরা অভিজ্ঞতা পেতে সহায়ক পরামর্শ পাওয়ার জন্য বিজ্ঞপ্তি চালু করুন</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium, একই পাসওয়ার্ড যা আবার ব্যবহার করা হয়েছে এমন একটি পাসওয়ার্ড খুঁজে পেয়েছে, যা আপনি শক্তিশালী করতে পারবেন}one{Saulium, একই পাসওয়ার্ড যা আবার ব্যবহার করা হয়েছে এমন #টি পাসওয়ার্ড খুঁজে পেয়েছে, যা আপনি শক্তিশালী করতে পারবেন}other{Saulium, একই পাসওয়ার্ড যা আবার ব্যবহার করা হয়েছে এমন #টি পাসওয়ার্ড খুঁজে পেয়েছে, যা আপনি শক্তিশালী করতে পারবেন}}</translation>
+<translation id="5750172115350771481">Saulium থেকে সেরা অভিজ্ঞতা পেতে সহায়ক পরামর্শ পাওয়ার জন্য বিজ্ঞপ্তি চালু করুন</translation>
 <translation id="2798977804328097977">যেকোনও ডিভাইসে নির্বিঘ্নে চালিয়ে যান</translation>
 <translation id="2805210243313393104">আপনার সবকটি ডিভাইসে বুকমার্ক ও আরও অনেক কিছু পান</translation>
 <translation id="2820047235535485532">আপনার Google অ্যাকাউন্ট <ph name="ACCOUNT_EMAIL" />-এ কোন কোন ডেটা সেভ করা হবে তা আপনি বেছে নিতে পারেন।\nআপনার বুকমার্ক, পড়ার তালিকা অথবা পাসওয়ার্ড ম্যানেজারেও এইসব আইটেম দেখতে এবং ম্যানেজ করতে পারবেন।</translation>
@@ -475,11 +475,11 @@
 <translation id="2871733351037274014">পৃষ্ঠা প্রিলোড করা</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> চায় যে আপনি এই ওয়েবসাইট অনুমোদন করুন:</translation>
 <translation id="2876556152483133018">সাইট সার্চ</translation>
-<translation id="2876628302275096482"><ph name="BEGIN_LINK" />Chrome কীভাবে আপনার ডেটা ব্যক্তিগত রাখে<ph name="END_LINK" /> সেই সম্পর্কে আরও জানুন</translation>
+<translation id="1060696648579134891"><ph name="BEGIN_LINK" />Saulium কীভাবে আপনার ডেটা ব্যক্তিগত রাখে<ph name="END_LINK" /> সেই সম্পর্কে আরও জানুন</translation>
 <translation id="2877922074420892347">আপনার পৃষ্ঠায় থাকা যেকোনও কিছু সম্পর্কে Gemini-কে জিজ্ঞাসা করুন</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া শেয়ারিং ছদ্মবেশী ট্যাব</translation>
 <translation id="2885355868600171871">সরাসরি অ্যাড্রেস বারে যান</translation>
-<translation id="2888126860611144412">Chrome সম্বন্ধে</translation>
+<translation id="4514658115898214366">Saulium সম্বন্ধে</translation>
 <translation id="2891154217021530873">পৃষ্ঠা লোড করা বন্ধ করুন</translation>
 <translation id="2893168226686371498">ডিফল্ট ব্রাউজার</translation>
 <translation id="2894821468041866720">উল্লেখযোগ্যভাবে আপনার ব্রাউজার বা ডিভাইসের পারফর্ম্যান্স ধীর গতির করে দেয় না।</translation>
@@ -497,7 +497,7 @@
 <translation id="2932150158123903946">Google <ph name="APP_NAME" /> স্টোরেজ</translation>
 <translation id="2932222164150889403">আপনার কীবোর্ড পরিবর্তন হবে না</translation>
 <translation id="2936830831577265247">লক করা ছদ্মবেশী মোড</translation>
-<translation id="2936980480904111527">Chrome-এর বিজ্ঞপ্তিগুলি জিনিসকে আরও সহজ করে তোলে</translation>
+<translation id="8850755240212194165">Saulium-এর বিজ্ঞপ্তিগুলি জিনিসকে আরও সহজ করে তোলে</translation>
 <translation id="2939908794993783865">বন্ধ থাকা অতিরিক্ত সাইট</translation>
 <translation id="2940075786175545812">একটি ওয়েবসাইটে অনুমোদন দেওয়ার বা না দেওয়ার বিকল্প</translation>
 <translation id="2942036813789421260">প্রিভিউ ট্যাব বন্ধ করা আছে</translation>
@@ -514,7 +514,7 @@
 <translation id="2984978667043170458">Google searches-এ কোনও কিছু সার্চ করার সময় সার্চের সাথে মেলে এমন টেক্সট অন্তর্ভুক্ত করুন</translation>
 <translation id="2988638966064514052">আপনার পাসওয়ার্ড শক্তিশালী করুন</translation>
 <translation id="2989523299700148168">সাম্প্রতিক দেখা হয়েছে</translation>
-<translation id="2991167882679440829">আপনার Google অ্যাকাউন্টে সেভ করেছেন এমন পাসওয়ার্ড ও Chrome-এর অন্যান্য ডেটা এই ডিভাইস থেকে সরানো হবে। Chrome-এ সেগুলি পুনরায় ব্যবহার করতে, আবার সাইন-ইন করুন।</translation>
+<translation id="1109885757124788320">আপনার Google অ্যাকাউন্টে সেভ করেছেন এমন পাসওয়ার্ড ও Saulium-এর অন্যান্য ডেটা এই ডিভাইস থেকে সরানো হবে। Saulium-এ সেগুলি পুনরায় ব্যবহার করতে, আবার সাইন-ইন করুন।</translation>
 <translation id="2992473221983447149">ছবির বিবরণ</translation>
 <translation id="2996291259634659425">পাসফ্রেজ তৈরি করুন</translation>
 <translation id="2996682533106928201">বাতিল করতে ট্যাপ করুন</translation>
@@ -529,16 +529,16 @@
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, বেছে নেওয়া শেয়ারিং ট্যাব</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />সহায়তা পান<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">দাম ট্র্যাক করা হচ্ছে</translation>
-<translation id="3037517125981011456">Chrome-এ সাইন-ইন করার প্রম্পট দেখাবে</translation>
+<translation id="8467267280129702209">Saulium-এ সাইন-ইন করার প্রম্পট দেখাবে</translation>
 <translation id="3044436568790455247">"ডিভাইস বেছে নিন" বিকল্প সম্পূর্ণ স্ক্রিন জুড়ে খোলা হয়েছে।</translation>
 <translation id="3057938290530993634">পরেরবার সহজে অ্যাক্সেস করার জন্য আপনার সবচেয়ে বেশি দেখা ওয়েবসাইট পিন করতে, ট্যাপ করে ধরে থাকুন</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" />টি বুকমার্ক}one{<ph name="BOOKMARKS_COUNT_MANY" />টি বুকমার্ক}other{<ph name="BOOKMARKS_COUNT_MANY" />টি বুকমার্ক}}</translation>
-<translation id="3062802207422175757">Chrome-এ আপনি যেসব নিবন্ধগুলি পড়তে পছন্দ করেন</translation>
+<translation id="7273443357539971501">Saulium-এ আপনি যেসব নিবন্ধগুলি পড়তে পছন্দ করেন</translation>
 <translation id="3066107845790462226">ভিডিও ফ্রেম ডাউনলোড করুন</translation>
 <translation id="3066573403916685335">নিচে যান</translation>
 <translation id="3067505415088964188">দাম কম</translation>
 <translation id="3070005020161560471">অটোমেটিক অনুবাদ</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> Chrome-এ খুলবে। চালিয়ে যাওয়ার মাধ্যমে, আপনি <ph name="BEGIN_LINK1" />Google-এর পরিষেবার শর্তাবলী<ph name="END_LINK1" /> এবং <ph name="BEGIN_LINK2" />Google Chrome ও ChromeOS-এর পরিষেবার অতিরিক্ত শর্তাবলী<ph name="END_LINK2" /> মেনে নিচ্ছেন। এছাড়াও <ph name="BEGIN_LINK3" />গোপনীয়তা নীতি<ph name="END_LINK3" /> প্রযোজ্য।</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> Saulium-এ খুলবে। চালিয়ে যাওয়ার মাধ্যমে, আপনি <ph name="BEGIN_LINK1" />Google-এর পরিষেবার শর্তাবলী<ph name="END_LINK1" /> এবং <ph name="BEGIN_LINK2" />Saulium ও ChromeOS-এর পরিষেবার অতিরিক্ত শর্তাবলী<ph name="END_LINK2" /> মেনে নিচ্ছেন। এছাড়াও <ph name="BEGIN_LINK3" />গোপনীয়তা নীতি<ph name="END_LINK3" /> প্রযোজ্য।</translation>
 <translation id="3075397426753215787">ডিভাইস বেছে নিন।</translation>
 <translation id="3080375898390966733">Google Lens দিয়ে ট্যাব সার্চ করুন</translation>
 <translation id="3080525922482950719">পরে বা অফলাইনে পড়ার জন্য আপনি পৃষ্ঠা সেভ করে রাখতে পারেন</translation>
@@ -553,7 +553,7 @@
 <translation id="3132267803114336523">সব ছদ্মবেশী উইন্ডো বন্ধ করতে, ছদ্মবেশী ইন্ডিকেটরে ট্যাপ করুন</translation>
 <translation id="3134385238404760368">কোনও সাম্প্রতিক ট্যাব নেই</translation>
 <translation id="3135655388926735587">সাম্প্রতিক ট্যাবে ট্যাপ করুন</translation>
-<translation id="314939179385989105">Chrome-এর হোমপেজ</translation>
+<translation id="6062199966429406995">Saulium-এর হোমপেজ</translation>
 <translation id="3158667104057012316">ম্যানুয়াল অর্ডার অনুযায়ী সাজানো হচ্ছে</translation>
 <translation id="3159335509547415276">ব্লক করা অ্যাকাউন্ট সম্পর্কে জানুন</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" /> নতুন ট্যাবে খোলে</translation>
@@ -575,7 +575,7 @@
 <translation id="3237087289225714896">স্ট্যান্ডার্ড প্রিলোডিং:</translation>
 <translation id="3243650379537999343">ড্র করুন</translation>
 <translation id="3244271242291266297">মিমি</translation>
-<translation id="3245429137663807393">আপনি Chrome ব্যবহারের রিপোর্ট শেয়ার করলেও, আপনার দেখা URL তার মধ্যে অন্তর্ভুক্ত থাকে</translation>
+<translation id="314783311130061389">আপনি Saulium ব্যবহারের রিপোর্ট শেয়ার করলেও, আপনার দেখা URL তার মধ্যে অন্তর্ভুক্ত থাকে</translation>
 <translation id="3250563604907490871">আপনি ওয়াই-ফাইতে কানেক্ট করলে, ছবির বিবরণ আবার দেখা যাবে</translation>
 <translation id="3254409185687681395">এই পৃষ্ঠাটি বুকমার্ক করুন</translation>
 <translation id="3265093782546847662"><ph name="DOMAIN" />-এর সব পৃষ্ঠা</translation>
@@ -606,7 +606,7 @@
 <translation id="3384347053049321195">ছবি শেয়ার করুন</translation>
 <translation id="3385749568468586663">ছদ্মবেশী মোডে Gemini উপলভ্য নেই</translation>
 <translation id="3387650086002190359">ফাইল সিস্টেম ত্রুটির কারণে <ph name="FILE_NAME" /> ডাউনলোড করা যায়নি।</translation>
-<translation id="3391311825344469964">আপনি Chrome-এর উইন্ডো ম্যানেজার থেকে আপনার উইন্ডো ম্যানেজ করতে পারবেন</translation>
+<translation id="2487274515519639156">আপনি Saulium-এর উইন্ডো ম্যানেজার থেকে আপনার উইন্ডো ম্যানেজ করতে পারবেন</translation>
 <translation id="3410151451624226773">Google Password Manager-এ ম্যানেজ করুন</translation>
 <translation id="3417835166382867856">ট্যাব সার্চ করুন</translation>
 <translation id="3430670036890315772">প্রোফাইল লক বন্ধ করে দিলে সেভ করা তথ্য মুছে যাবে</translation>
@@ -616,18 +616,18 @@
 <translation id="3439276997620616816">আপনি নিজের সাম্প্রতিক ট্যাব এখানে খুঁজে পাবেন</translation>
 <translation id="3443221991560634068">বর্তমান পৃষ্ঠাটি রিলোড করুন</translation>
 <translation id="3444179773590444986">সাইটের জন্য ডার্ক থিম সম্পর্কিত মতামত শেয়ার করতে চান?</translation>
-<translation id="3452832259067974318">আপনার গোপনীয়তা রক্ষার জন্য, Chrome এই ক্ষেত্রে আপনার পাসওয়ার্ডটি আপনা-আপনি পূরণ করবে না।</translation>
+<translation id="2041574068175645445">আপনার গোপনীয়তা রক্ষার জন্য, Saulium এই ক্ষেত্রে আপনার পাসওয়ার্ডটি আপনা-আপনি পূরণ করবে না।</translation>
 <translation id="3474624961160222204"><ph name="NAME" /> হিসাবে চালিয়ে যান</translation>
 <translation id="3478363558367712427">আপনার সার্চ ইঞ্জিন বেছে নিতে পারেন</translation>
 <translation id="3479552764303398839">এখনই নয়</translation>
 <translation id="3482805106082349287">কীবোর্ড, ভয়েস, ছদ্মবেশী বা ক্যামেরা ব্যবহার করে সার্চ করুন</translation>
-<translation id="3487903178221457900">অ্যাপ সহ, এক্সপোর্ট করা ফাইল, অন্যরা হয়ত অ্যাক্সেস করতে পারবেন। একবার আপনি এক্সপোর্ট করলে, Chrome থেকে আপনার পাসওয়ার্ড মুছে দেওয়া হবে।</translation>
+<translation id="4062962454725217387">অ্যাপ সহ, এক্সপোর্ট করা ফাইল, অন্যরা হয়ত অ্যাক্সেস করতে পারবেন। একবার আপনি এক্সপোর্ট করলে, Saulium থেকে আপনার পাসওয়ার্ড মুছে দেওয়া হবে।</translation>
 <translation id="3488199663160411179">নাম</translation>
 <translation id="3493531032208478708">প্রস্তাবিত কন্টেন্ট সম্পর্কে <ph name="BEGIN_LINK" />আরও জানুন<ph name="END_LINK" /></translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">পুরনো অনুযায়ী সাজান</translation>
 <translation id="3507132249039706973">"স্ট্যান্ডার্ড সুরক্ষা" ফিচারটি চালু করা আছে</translation>
-<translation id="3509330069915219067">অফলাইন। কোনও আপডেট আছে কিনা, Chrome তা চেক করতে পারছে না।</translation>
+<translation id="29776898140742171">অফলাইন। কোনও আপডেট আছে কিনা, Saulium তা চেক করতে পারছে না।</translation>
 <translation id="3513019849832307207">যোগ দিন ও খুলুন</translation>
 <translation id="3513704683820682405">অগমেন্টেড রিয়েলিটি</translation>
 <translation id="3516053221628030540">Google Play অ্যাপে যান</translation>
@@ -662,13 +662,13 @@
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ ১টি সাইট}one{+ #টি সাইট}other{+ #টি সাইট}}</translation>
 <translation id="3625870480639975468">জুম রিসেট করুন</translation>
 <translation id="3631987586758005671"><ph name="DEVICE_NAME" />-এর সাথে শেয়ার করা হচ্ছে</translation>
-<translation id="3635073343384702370">আপনি পাসওয়ার্ড সেভ করলে Chrome তা চেক করতে পারবে</translation>
+<translation id="965704357790893607">আপনি পাসওয়ার্ড সেভ করলে Saulium তা চেক করতে পারবে</translation>
 <translation id="3636940436873918441">পছন্দের ভাষা</translation>
-<translation id="3637744895182738742">আপনি নিজের পাসফ্রেজ ভুলে গেলে অথবা এই সেটিং পরিবর্তন করতে চাইলে, <ph name="BEGIN_LINK" />আপনার অ্যাকাউন্টে থাকা Chrome ডেটা মুছে দিন<ph name="END_LINK" />।</translation>
+<translation id="8608894227095729320">আপনি নিজের পাসফ্রেজ ভুলে গেলে অথবা এই সেটিং পরিবর্তন করতে চাইলে, <ph name="BEGIN_LINK" />আপনার অ্যাকাউন্টে থাকা Saulium ডেটা মুছে দিন<ph name="END_LINK" />।</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" /> - <ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">ইমারসিভ প্লেব্যাক থেকে বেরিয়ে আসুন</translation>
-<translation id="3662595332590803433">Chrome-এ সবসময় কাস্টম ট্যাব খুলুন</translation>
+<translation id="2747597515842648792">Saulium-এ সবসময় কাস্টম ট্যাব খুলুন</translation>
 <translation id="3674208116086565128">Google অ্যাপের হোম ট্যাবে যান</translation>
 <translation id="368329460027487650">সাইন-আউট হয়ে গেছেন। সাইন-ইন করার জন্য বিকল্প খোলে।</translation>
 <translation id="3684540848053703310">স্ক্রিনের নিচে অ্যাটাচ করা প্রাইস ইনসাইট শিট বন্ধ করা হয়েছে</translation>
@@ -684,7 +684,7 @@
 <translation id="3710501561113687889">চালিয়ে যেতে, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> এই সাইটের সাথে আপনার <ph name="FIELDS_STRING" /> শেয়ার করবে।</translation>
 <translation id="3710560693796335511">কোলাবরেশন</translation>
 <translation id="3714430408451673233">ট্যাব বটম শিট অর্ধেক উচ্চতায় খোলা আছে।</translation>
-<translation id="3718765429352682176">Chrome-এ লিঙ্ক খোলে এমন অন্যান্য অ্যাপের ইতিহাস হয়ত দেখতে পারেন।</translation>
+<translation id="3573560966752445320">Saulium-এ লিঙ্ক খোলে এমন অন্যান্য অ্যাপের ইতিহাস হয়ত দেখতে পারেন।</translation>
 <translation id="3721119614952978349">আপনি এবং Google</translation>
 <translation id="3727000368239390918">ব্যবহার করছেন এমন সব ট্যাব ও আরও অনেক কিছু আপনার সব ডিভাইসে পেতে সাইন-ইন করুন</translation>
 <translation id="3731865955999508196">স্টিরিওস্কোপিক</translation>
@@ -739,14 +739,14 @@
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">গত ৪ সপ্তাহ</translation>
 <translation id="393697183122708255">কোনো সক্ষম ভয়েস সার্চ উপলব্ধ নেই</translation>
-<translation id="3941718885865495207">Chrome Finds অপ্ট-ইন করার জন্য স্ক্রিনের নিচে অ্যাটাচ করা শিট</translation>
+<translation id="981417190596659925">Saulium Finds অপ্ট-ইন করার জন্য স্ক্রিনের নিচে অ্যাটাচ করা শিট</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, পিন করা ছবির-মধ্যে-ছবি ট্যাব</translation>
 <translation id="3950820424414687140">সাইন-ইন করুন</translation>
 <translation id="395377504920307820">কোনও অ্যাকাউন্টে লগ-ইন না করেই ব্যবহার করুন</translation>
 <translation id="3955353672249727801">পড়ার তালিকায় পৃষ্ঠাগুলি যোগ করা হয়েছে</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> আনইনস্টল করা হয়েছে</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{রেডি হলেই Chrome আপনার পৃষ্ঠা লোড করবে}one{রেডি হলেই Chrome আপনার পৃষ্ঠা লোড করবে}other{রেডি হলেই Chrome আপনার পৃষ্ঠা লোড করবে}}</translation>
-<translation id="3969142555815019568">Chrome আপনার পাসওয়ার্ড চেক করতে পারছে না</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{রেডি হলেই Saulium আপনার পৃষ্ঠা লোড করবে}one{রেডি হলেই Saulium আপনার পৃষ্ঠা লোড করবে}other{রেডি হলেই Saulium আপনার পৃষ্ঠা লোড করবে}}</translation>
+<translation id="5566320338211875716">Saulium আপনার পাসওয়ার্ড চেক করতে পারছে না</translation>
 <translation id="3969863827134279083">উপরে যান</translation>
 <translation id="397105322502079400">গণনা করা হচ্ছে...</translation>
 <translation id="3976396876660209797">এই শর্টকাটটি সরিয়ে নতুন করে তৈরি করুন</translation>
@@ -756,7 +756,7 @@
 <translation id="3994236846568425219">আপনার ডিভাইসের ডার্ক থিম চালু থাকলে ডার্ক থিম চালু করুন</translation>
 <translation id="399788104667917863">টুলবারে পিন করুন</translation>
 <translation id="4000212216660919741">অফলাইন হোম</translation>
-<translation id="4000670338830950598">হাইলাইট করা আইটেমের সাহায্যে Google Chrome কাস্টমাইজ এবং নিয়ন্ত্রণ করুন</translation>
+<translation id="4729974017648501300">হাইলাইট করা আইটেমের সাহায্যে Saulium কাস্টমাইজ এবং নিয়ন্ত্রণ করুন</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{আপনার Google অ্যাকাউন্টের চুরি হয়ে যাওয়া ১টি পাসওয়ার্ড}one{আপনার Google অ্যাকাউন্টের চুরি হয়ে যাওয়া #টি পাসওয়ার্ড}other{আপনার Google অ্যাকাউন্টের চুরি হয়ে যাওয়া #টি পাসওয়ার্ড}}</translation>
 <translation id="4024768890073681126">আপনার অভিভাবক ব্রাউজার ম্যানেজ করছেন</translation>
 <translation id="4027569221211770437"><ph name="FOLDER_TITLE" /> ফোল্ডার</translation>
@@ -778,7 +778,7 @@
 <translation id="4092709865241032354">এই সাইটের জন্য আপনার ব্যবহারকারীর নাম যোগ করুন, যাতে Google Password Manager আপনার সাইন-ইন সংক্রান্ত তথ্য সেভ করতে পারে</translation>
 <translation id="4095146165863963773">অ্যাপ্লিকেশান ডেটা মুছবেন?</translation>
 <translation id="4095483462103784441">নতুন ট্যাব গ্রুপ তৈরি করুন</translation>
-<translation id="4098552968111329864">Chrome-এ আপনার কাজ সুরক্ষিত রাখতে, আপনি Chrome-এ সাইন-ইন করলে আপনার সংস্থা নির্দিষ্ট কিছু তথ্য দেখতে বা ম্যানেজ করতে পারবে</translation>
+<translation id="6913500736815063403">Saulium-এ আপনার কাজ সুরক্ষিত রাখতে, আপনি Saulium-এ সাইন-ইন করলে আপনার সংস্থা নির্দিষ্ট কিছু তথ্য দেখতে বা ম্যানেজ করতে পারবে</translation>
 <translation id="4105527135143631701">Google Password Manager আপডেট খোলা হয়েছে</translation>
 <translation id="4107207375883769436">আপনার সংস্থার, আপনার অফিস প্রোফাইলে ব্রাউজিং ইতিহাস ও পাসওয়ার্ডের মতো ব্রাউজিং ডেটা দেখার এবং ম্যানেজ করার প্রয়োজন হতে পারে</translation>
 <translation id="4112868928070921050">Search পরিষেবার সাথে Google Workspace কানেক্ট করার সম্মতি</translation>
@@ -791,28 +791,28 @@
 <translation id="4137746084635924146">ডিভাইসের বর্তমান ভাষা</translation>
 <translation id="414128724510021958">সাধারণত ডেস্কটপ সাইটগুলি অনুরোধ করা হয়েছে</translation>
 <translation id="4150837143272125910">একটি আপডেট ডাউনলোড করা হয়েছে</translation>
-<translation id="4150903149492129817">আপনার সুবিধার্থে তৈরি করা Chrome-এর নতুন লুকের প্রিভিউ দেখুন</translation>
+<translation id="4251497198079730810">আপনার সুবিধার্থে তৈরি করা Saulium-এর নতুন লুকের প্রিভিউ দেখুন</translation>
 <translation id="4162867837470729563">শেয়ার করার বিকল্পের তালিকা স্ক্রিন জুড়ে আছে।</translation>
 <translation id="4164642020717536140">দ্রুত ও সুরক্ষিত ওয়েব ব্রাউজিং</translation>
 <translation id="4165077084524712774">আরও টুল</translation>
 <translation id="4169156312706405526">Drive থেকে ফাইল অ্যাটাচ করুন</translation>
 <translation id="4170577491341606575">আপনার সাইন-ইন করার প্রসেস চলছে\u2026</translation>
 <translation id="4172051516777682613">সর্বদা দেখান</translation>
-<translation id="4176838562184310003">Chrome সঠিকভাবে বন্ধ করা হয়নি এবং আপনার হারিয়ে যাওয়া উইন্ডো ও ট্যাব ফিরিয়ে আনার চেষ্টা করতে পারে। ফেরানোর সময় কিছু উইন্ডো ছোট করা হতে পারে।</translation>
+<translation id="7449842454840909643">Saulium সঠিকভাবে বন্ধ করা হয়নি এবং আপনার হারিয়ে যাওয়া উইন্ডো ও ট্যাব ফিরিয়ে আনার চেষ্টা করতে পারে। ফেরানোর সময় কিছু উইন্ডো ছোট করা হতে পারে।</translation>
 <translation id="4177222230309051052">আপনার সমস্ত বুকমার্ক পান</translation>
 <translation id="417865198503699526">সেটিং খুঁজুন</translation>
 <translation id="4180726336228139707">শুধু এই ডিভাইসে</translation>
 <translation id="4181841719683918333">ভাষাসমূহ</translation>
 <translation id="4188221736490993796">Z থেকে A অনুসারে সাজান</translation>
 <translation id="4188638484665452040">Gemini আনপিন করা হয়েছে</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{স্প্যাম বা বিভ্রান্তিকর কন্টেন্ট থাকার কারণে Chrome এই সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}one{স্প্যাম বা বিভ্রান্তিকর কন্টেন্ট থাকার কারণে Chrome এইসব সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}other{স্প্যাম বা বিভ্রান্তিকর কন্টেন্ট থাকার কারণে Chrome এইসব সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{স্প্যাম বা বিভ্রান্তিকর কন্টেন্ট থাকার কারণে Saulium এই সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}one{স্প্যাম বা বিভ্রান্তিকর কন্টেন্ট থাকার কারণে Saulium এইসব সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}other{স্প্যাম বা বিভ্রান্তিকর কন্টেন্ট থাকার কারণে Saulium এইসব সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}}</translation>
 <translation id="4195643157523330669">নতুন ট্যাবে খুলুন</translation>
 <translation id="4195814663415092787">আপনি যেখানে ছেডেছেন সেখান থেকে চালিয়ে যান</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{এই ডিভাইসে ১টি ট্যাব}one{এই ডিভাইসে #টি ডিভাইস}other{এই ডিভাইসে #টি ডিভাইস}}</translation>
 <translation id="4198268995694216131">অতিরিক্ত সাইট</translation>
 <translation id="4198423547019359126">ডাউনলোড করার জন্য লোকেশন উপলভ্য নেই</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • এই সাইটে আপনি ব্যবহার করেছেন</translation>
-<translation id="4214315110991671325">আপনি কুকি ব্যবহার করার অনুমতি দিলে, প্রিলোড করার জন্য Chrome সেটি ব্যবহার করতে পারে।</translation>
+<translation id="4907783446290245936">আপনি কুকি ব্যবহার করার অনুমতি দিলে, প্রিলোড করার জন্য Saulium সেটি ব্যবহার করতে পারে।</translation>
 <translation id="421517251707893998">'এই শর্টকাট পিন করুন' বিকল্পে ট্যাপ করুন</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> - <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">এই পৃষ্ঠার কন্টেন্ট শুনুন</translation>
@@ -820,7 +820,7 @@
 <translation id="421881184879612737">আপনি <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে আপনার হোমপেজ কাস্টমাইজ করতে পারবেন। কোনওটি সেট করা না থাকলে ডিফল্ট হিসেবে নতুন ট্যাব পৃষ্ঠা খোলে।</translation>
 <translation id="4225895483398857530">টুলবারের শর্টকার্ট</translation>
 <translation id="4242533952199664413">সেটিংস খুলুন</translation>
-<translation id="424864128008805179">Chrome থেকে সাইন-আউট করবেন?</translation>
+<translation id="3890238469148065067">Saulium থেকে সাইন-আউট করবেন?</translation>
 <translation id="425582637250725228">আপনার করা পরিবর্তনগুলি সংরক্ষণ নাও করা হতে পারে।</translation>
 <translation id="4255841059940367080">Google-কে পাঠানো আপনার ব্রাউজিং ডেটার উপর নির্ভর করে বিপজ্জনক সাইট, ডাউনলোড এবং এক্সটেনশন থেকে রিয়েল-টাইম AI পরিচালিত সুরক্ষা পাওয়া</translation>
 <translation id="4256782883801055595">ওপেন সোর্স লাইসেন্স</translation>
@@ -828,11 +828,11 @@
 <translation id="4269820728363426813">লিঙ্ক অ্যাড্রেস কপি করুন</translation>
 <translation id="4277529130885813215">অন্য ডিভাইস ব্যবহার করুন</translation>
 <translation id="427987768447457592">নতুন ট্যাব গ্রুপ</translation>
-<translation id="4282440837784183472">আপনার সাইন-ইন করা অ্যাকাউন্ট এবং Chrome কীভাবে ব্যবহার করা হয় তা আপনার প্রতিষ্ঠান, <ph name="MANAGED_DOMAIN" /> ম্যানেজ করে। আপনার অ্যাডমিনিস্ট্রেটর নির্দিষ্ট ফিচার সেট-আপ বা সীমিত করতে পারেন।</translation>
+<translation id="2352593856356348556">আপনার সাইন-ইন করা অ্যাকাউন্ট এবং Saulium কীভাবে ব্যবহার করা হয় তা আপনার প্রতিষ্ঠান, <ph name="MANAGED_DOMAIN" /> ম্যানেজ করে। আপনার অ্যাডমিনিস্ট্রেটর নির্দিষ্ট ফিচার সেট-আপ বা সীমিত করতে পারেন।</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, ছবির-মধ্যে-ছবি ছদ্মবেশী ট্যাব</translation>
 <translation id="4285498937028063278">আনপিন</translation>
 <translation id="4285846616383034558">কুকি, ক্যাশে ও অন্যান্য সাইট ডেটা</translation>
-<translation id="429016203314124112">আপনার বেছে নেওয়া সার্চ ইঞ্জিন Chrome-এ ডিফল্ট হিসেবে ব্যবহার করা হবে</translation>
+<translation id="4755454138011010995">আপনার বেছে নেওয়া সার্চ ইঞ্জিন Saulium-এ ডিফল্ট হিসেবে ব্যবহার করা হবে</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Android সেটিংসে স্ক্রিন লক চালু করুন<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">আপনার ফোন</translation>
 <translation id="4295640788982898778">আপনার Google অ্যাকাউন্টে এক্সটেনশন সেভ করা আছে, তবে শুধুমাত্র এই ডিভাইসে সেভ করা কোনও ডেটা মুছে ফেলা হতে পারে</translation>
@@ -846,18 +846,18 @@
 <translation id="4307992518367153382">বুনিয়াদি</translation>
 <translation id="4311652497846705514">পিডিএফ খুলতে চান?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{সম্ভাব্য স্প্যাম}one{সম্ভাব্য স্প্যাম (#)}other{সম্ভাব্য স্প্যাম (#)}}</translation>
-<translation id="4315292299997584267"><ph name="DEVICE_TYPE" /> থেকে আপনার সব পাসওয়ার্ড ও আরও অনেক কিছু পেতে এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="1612375471326509333"><ph name="DEVICE_TYPE" /> থেকে আপনার সব পাসওয়ার্ড ও আরও অনেক কিছু পেতে এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="4320177379694898372">কোনো ইন্টারনেট সংযোগ নেই</translation>
-<translation id="4326079409704643112">আপনার Google অ্যাকাউন্টের Chrome ডেটা সেভ ও ব্যবহার করতে, আপনার পরিচয় যাচাই করুন</translation>
+<translation id="209501953825840496">আপনার Google অ্যাকাউন্টের Saulium ডেটা সেভ ও ব্যবহার করতে, আপনার পরিচয় যাচাই করুন</translation>
 <translation id="4335835283689002019">'নিরাপদ ব্রাউজিং' বন্ধ আছে</translation>
-<translation id="4343250402091037179">কোনও নির্দিষ্ট সাইট বা Chrome-এর কোনও অংশ খুঁজতে, অ্যাড্রেস বারে এটির শর্টকাট টাইপ করে আপনার পছন্দের কীবোর্ড শর্টকাট প্রেস করুন।</translation>
+<translation id="949296631450212083">কোনও নির্দিষ্ট সাইট বা Saulium-এর কোনও অংশ খুঁজতে, অ্যাড্রেস বারে এটির শর্টকাট টাইপ করে আপনার পছন্দের কীবোর্ড শর্টকাট প্রেস করুন।</translation>
 <translation id="4351244548802238354">ডায়ালগ বন্ধ করুন</translation>
 <translation id="4352287748243729941">আপনার <ph name="PROVIDER" /> পাসওয়ার্ড ব্যবহার করবেন?</translation>
 <translation id="4355272626458588338">বুকমার্ক যোগ করলে আপনি গুরুত্বপূর্ণ পৃষ্ঠায় ফিরে যেতে পারবেন</translation>
 <translation id="4356503491090073318">কার্ডের নম্বর*</translation>
 <translation id="4357206670025518404">আরও <ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Google Lens খুলুন</translation>
-<translation id="435863252455918214">Chrome-এর মূল মেনু থেকে আপনার এক্সটেনশন ম্যানেজ করুন</translation>
+<translation id="2516742182159387117">Saulium-এর মূল মেনু থেকে আপনার এক্সটেনশন ম্যানেজ করুন</translation>
 <translation id="4359809482106103048">সুরক্ষা সম্পর্কিত তথ্য এক ঝলকে</translation>
 <translation id="4374192654218566997">\n\nএছাড়াও, আপনি এই ডিভাইস থেকে এই ডেটা সরাতে পারবেন:</translation>
 <translation id="4378154925671717803">ফোন</translation>
@@ -891,13 +891,13 @@
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{১টি বুকমার্ক}one{#টি বুকমার্ক}other{#টি বুকমার্ক}}</translation>
 <translation id="4464892890754749268">একবার ট্যাপ করেই আপনার ব্রাউজিং ইতিহাস মুছে দিন</translation>
 <translation id="4478161224666880173">এই সাইটে আপনার <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> অ্যাকাউন্ট ব্যবহার করতে পারবেন। চালিয়ে যাওয়ার জন্য, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-এ সাইন-ইন করুন।</translation>
-<translation id="4479972344484327217">Chrome-এর জন্য <ph name="MODULE" /> ইনস্টল করা হচ্ছে…</translation>
-<translation id="4487967297491345095">Chrome-এর সকল অ্যাপ ডেটা স্থায়ীভাবে মুছে ফেলা হবে। এর মধ্যে সব ফাইল, সেটিংস, অ্যাকাউন্ট, ডেটাবেস ইত্যাদি অন্তর্ভুক্ত।</translation>
+<translation id="2150157781291686719">Saulium-এর জন্য <ph name="MODULE" /> ইনস্টল করা হচ্ছে…</translation>
+<translation id="4046160347500436573">Saulium-এর সকল অ্যাপ ডেটা স্থায়ীভাবে মুছে ফেলা হবে। এর মধ্যে সব ফাইল, সেটিংস, অ্যাকাউন্ট, ডেটাবেস ইত্যাদি অন্তর্ভুক্ত।</translation>
 <translation id="4494806687727322324">আপনার অ্যাডমিনিস্ট্রেটর পাসওয়ার্ড সেভ করার সুবিধা চালু করেছে</translation>
 <translation id="4508528996305412043">ফিড কার্ডের মেনু খোলা আছে</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# দিন আগে}one{# দিন আগে}other{# দিন আগে}}</translation>
 <translation id="451872707440238414">আপনার বুকমার্কস খুঁজুন</translation>
-<translation id="4521489764227272523">বেছে নেওয়া ডেটা Chrome ও সিঙ্ক করা ডিভাইস থেকে সরিয়ে দেওয়া হয়েছে।
+<translation id="6093538438581445583">বেছে নেওয়া ডেটা Saulium ও সিঙ্ক করা ডিভাইস থেকে সরিয়ে দেওয়া হয়েছে।
 
 আপনার Google অ্যাকাউন্টের সার্চ এবং অন্যান্য Google পরিষেবায় বিভিন্ন অ্যাক্টিভিটির মতো অন্যান্য ধরনের ব্রাউজিং ইতিহাস <ph name="BEGIN_LINK" />history.google.com<ph name="END_LINK" />-এ সেভ করা থাকতে পারে।</translation>
 <translation id="4521637321901000942">টুলবারে আপনার এক্সটেনশন ম্যানেজ করুন</translation>
@@ -916,7 +916,7 @@
 <translation id="4585751637295612750">আপনার প্রশ্নে এটি যোগ করতে নতুন ট্যাব খুলুন</translation>
 <translation id="4585793705637313973">পৃষ্ঠা সম্পাদনা করুন</translation>
 <translation id="4587589328781138893">সাইট</translation>
-<translation id="4587590257937792551">Chrome-এ একেবারে নিচে থাকা নতুন টুলবার আপনার সুবিধার্থে তৈরি করা হয়েছে। আপনি যেকোনও সময় <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে আবার পাল্টাতে পারবেন।</translation>
+<translation id="69071458695016548">Saulium-এ একেবারে নিচে থাকা নতুন টুলবার আপনার সুবিধার্থে তৈরি করা হয়েছে। আপনি যেকোনও সময় <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে আবার পাল্টাতে পারবেন।</translation>
 <translation id="4592634244097223647">Google-কে এই ছবির ব্যাপারে জিজ্ঞাসা করুন</translation>
 <translation id="4594952190837476234">এই অফলাইন পৃষ্ঠাটি <ph name="CREATION_TIME" />-এ তৈরি করা হয়েছিল এবং এটি অনলাইন ভার্সনের থেকে আলাদা হতে পারে।</translation>
 <translation id="4595237294768457124">নতুন ট্যাব পৃষ্ঠা খুলুন</translation>
@@ -924,17 +924,17 @@
 <translation id="4595805675102978678">Google অ্যাকাউন্ট সম্পর্কিত সমস্যা</translation>
 <translation id="4599585406846903742">সিঙ্গল-পেজ ভিউ</translation>
 <translation id="4601095002996233687">এই সুবিধা সন্দেহজনক ডাউনলোড যাচাই করতে ভালভাবে স্ক্যান করে।</translation>
-<translation id="4604434672720336227">Chrome থেকে বেরিয়ে আসুন</translation>
-<translation id="4606559747793337066">কোনও সাইট বা অ্যাপ তার পৃষ্ঠার লিঙ্ক ব্যক্তিগতভাবে প্রিলোড করা হোক বলে নির্দেশ দিলে, কুকি ছাড়াই Google সার্ভারের মাধ্যমে Chrome, সেইসব পৃষ্ঠা এনক্রিপ্ট ও প্রিলোড করে। এর ফলে প্রিলোড করা সাইট আপনার পরিচয় দেখতে পায় না।</translation>
+<translation id="2890167969024365327">Saulium থেকে বেরিয়ে আসুন</translation>
+<translation id="5650741794777883732">কোনও সাইট বা অ্যাপ তার পৃষ্ঠার লিঙ্ক ব্যক্তিগতভাবে প্রিলোড করা হোক বলে নির্দেশ দিলে, কুকি ছাড়াই Google সার্ভারের মাধ্যমে Saulium, সেইসব পৃষ্ঠা এনক্রিপ্ট ও প্রিলোড করে। এর ফলে প্রিলোড করা সাইট আপনার পরিচয় দেখতে পায় না।</translation>
 <translation id="4619615317237390068">অন্যান্য ডিভাইসগুলি থেকে ট্যাব</translation>
-<translation id="4624065194742029982">Chrome-এর 'ছদ্মবেশী' মোড</translation>
+<translation id="3211942040275754922">Saulium-এর 'ছদ্মবেশী' মোড</translation>
 <translation id="4628972300801601502">৩৬০° স্টিরিওস্কোপিক</translation>
 <translation id="4634124774493850572">পাসওয়ার্ড ব্যবহার করুন</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{১টি পাসওয়ার্ড ও অন্যান্য আইটেম শুধু এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Google অ্যাকাউন্টে সেগুলি সেভ করুন।}one{#টি পাসওয়ার্ড ও অন্যান্য আইটেম শুধু এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Google অ্যাকাউন্টে সেগুলি সেভ করুন।}other{#টি পাসওয়ার্ড ও অন্যান্য আইটেম শুধু এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Google অ্যাকাউন্টে সেগুলি সেভ করুন।}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{১টি চুরি হয়ে যাওয়া পাসওয়ার্ড}one{#টি চুরি হয়ে যাওয়া পাসওয়ার্ড}other{#টি চুরি হয়ে যাওয়া পাসওয়ার্ড}}</translation>
 <translation id="4641919525231168205">পরবর্তী পৃষ্ঠায় যান</translation>
 <translation id="4642472735733036929">দাম ট্র্যাকিং বন্ধ আছে</translation>
-<translation id="4643661539340338954">Chrome ফাইন্ডস সংক্রান্ত বিজ্ঞপ্তি চালু করা হয়েছে</translation>
+<translation id="3877376342004272504">Saulium ফাইন্ডস সংক্রান্ত বিজ্ঞপ্তি চালু করা হয়েছে</translation>
 <translation id="4649493483932335039">সাম্প্রতিক ট্যাব দেখুন</translation>
 <translation id="465657074423018424">Safe Browsing প্রতাণামূলক ওয়েবসাইট থেকে আপনাকে নিরাপদে রাখে। এটি বন্ধ করা থাকলে, ব্রাউজ করার সময় (বিশেষ করে পাসওয়ার্ড লেখার আগে) অতিরিক্ত সতর্কতা অবলম্বন করুন।</translation>
 <translation id="4662373422909645029">ডাকনামে সংখ্যা থাকবে না</translation>
@@ -943,7 +943,7 @@
 <translation id="4668347365065281350">কুকি ও স্থানীয়ভাবে সেভ করা ডেটা সহ সাইটের সেভ করা সব ডেটা</translation>
 <translation id="4673702426794876519">ছদ্মবেশী উইন্ডো</translation>
 <translation id="4675298276894277358">এই সাইট আর দেখানো হবে না</translation>
-<translation id="4678082183394354975">Chrome-এ সাইটের জন্য ডার্ক থিম চালু আছে</translation>
+<translation id="275687751149194565">Saulium-এ সাইটের জন্য ডার্ক থিম চালু আছে</translation>
 <translation id="4685741273709472646">ড্রপডাউন তালিকা থেকে বেছে নিন</translation>
 <translation id="468924408576231679"><ph name="PAGE_TITLE" /> ওয়েবপেজে লিঙ্ক কপি করুন। সোর্স: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">সার্চ ইঞ্জিনসমূহ</translation>
@@ -961,7 +961,7 @@
 <translation id="4738836084190194332">সর্বশেষ সিঙ্ক হয়েছে: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">অ্যাপ অনুযায়ী ফিল্টার করুন</translation>
 <translation id="4741753828624614066">অ্যাড্রেস বারে উন্নত সাজেশন পাবেন</translation>
-<translation id="4742795653798179840">Chrome সম্পর্কিত ডেটা মুছে ফেলা হয়েছে</translation>
+<translation id="6426444390338591679">Saulium সম্পর্কিত ডেটা মুছে ফেলা হয়েছে</translation>
 <translation id="4742970037960872810">হাইলাইট সরিয়ে দিন</translation>
 <translation id="4749960740855309258">একটি নতুন ট্যাব খুলুন</translation>
 <translation id="4753600213727157212"><ph name="USER_NAME" /> হিসেবে সাইন-ইন করেছেন। <ph name="USER_EMAIL" />। Google অ্যাকাউন্ট সম্পর্কিত সমস্যা। সেটিংস খোলে।</translation>
@@ -979,23 +979,23 @@
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> হল আপনার ডিফল্ট সার্চ ইঞ্জিন</translation>
 <translation id="4784349455504343791">আপনার ডিজিটাল ওয়ালেট থেকে <ph name="WEBSITE_ORIGIN" /> ব্যক্তিগত তথ্য ব্যবহার করতে চায়।</translation>
 <translation id="4787736314074622408">আপনি <ph name="ITEM_TITLE" /> মুছে ফেলতে চান?</translation>
-<translation id="4793679854893018356">Chrome কীভাবে আপনাকে নিরাপদে রাখে তা জানুন</translation>
+<translation id="4361997229083557274">Saulium কীভাবে আপনাকে নিরাপদে রাখে তা জানুন</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">কার্ডে থাকা নাম</translation>
-<translation id="4807700370495020449">আপনার সব ডিভাইসে সেভ করা তথ্য ও আরও অনেক কিছু পেতে এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="17376709319856721">আপনার সব ডিভাইসে সেভ করা তথ্য ও আরও অনেক কিছু পেতে এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="480990236307250886">হোম পৃষ্ঠাটি খুলুন</translation>
 <translation id="4812684235631257312">হোস্ট</translation>
 <translation id="4816492930507672669">পৃষ্ঠাতে মানানসই</translation>
 <translation id="4819558594335204796">হোমপেজ খুলুন</translation>
 <translation id="4822710610088666676"><ph name="TAB_GROUP_TITLE" /> ট্যাব গ্রুপ বন্ধ ও সেভ করা হয়েছে</translation>
-<translation id="4835385943915508971">অনুরোধকৃত সম্পদে Chrome এর অ্যাক্সেস নেই।</translation>
+<translation id="3243541125059256103">অনুরোধকৃত সম্পদে Saulium এর অ্যাক্সেস নেই।</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{নতুন ব্যাকগ্রাউন্ড ট্যাব গ্রুপ হিসেবে, <ph name="COLOR_NAME" /> কালার সহ <ph name="TAB_COUNT_ONE" />টি ট্যাবের ট্যাব গ্রুপ ফিরিয়ে আনুন।}one{নতুন ব্যাকগ্রাউন্ড ট্যাব গ্রুপ হিসেবে, <ph name="COLOR_NAME" /> কালার সহ <ph name="TAB_COUNT_MANY" />টি ট্যাবের ট্যাব গ্রুপ ফিরিয়ে আনুন।}other{নতুন ব্যাকগ্রাউন্ড ট্যাব গ্রুপ হিসেবে, <ph name="COLOR_NAME" /> কালার সহ <ph name="TAB_COUNT_MANY" />টি ট্যাবের ট্যাব গ্রুপ ফিরিয়ে আনুন।}}</translation>
 <translation id="48431900345921167"><ph name="ACCOUNT_EMAIL" />-এর জন্য কিছু পরিষেবা উপলভ্য নেই</translation>
 <translation id="4849731766219625109">আপনার <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> অ্যাকাউন্ট ব্যবহার করুন</translation>
 <translation id="4850886885716139402">দেখুন</translation>
 <translation id="4860895144060829044">কল করুন</translation>
 <translation id="4864369630010738180">প্রবেশ করা হচ্ছে...</translation>
-<translation id="4866368707455379617">Chrome-এর জন্য <ph name="MODULE" /> ইনস্টল করা যাচ্ছে না</translation>
+<translation id="349708750565215022">Saulium-এর জন্য <ph name="MODULE" /> ইনস্টল করা যাচ্ছে না</translation>
 <translation id="4875775213178255010">কন্টেন্টের প্রস্তাবনা</translation>
 <translation id="4876880121961092787">বুকমার্ক বার লুকান</translation>
 <translation id="4877678010818027629">ছদ্মবেশী মোড চালু করুন</translation>
@@ -1004,7 +1004,7 @@
 <translation id="4880827082731008257">সার্চের ইতিহাস</translation>
 <translation id="4881695831933465202">খুলুন</translation>
 <translation id="488187801263602086">ফাইলটির আবার নাম দিন</translation>
-<translation id="4885273946141277891">অসমর্থিত সংখ্যার Chrome দৃষ্টান্তগুলি</translation>
+<translation id="2313511332211022876">অসমর্থিত সংখ্যার Saulium দৃষ্টান্তগুলি</translation>
 <translation id="4890973535105146893">আপনার Google অ্যাকাউন্ট কোনও সেভ করা পাসওয়ার্ড নেই</translation>
 <translation id="490375751687810070">উল্লম্ব</translation>
 <translation id="4910889077668685004">পেমেন্ট অ্যাপ্লিকেশান</translation>
@@ -1020,10 +1020,10 @@
 <translation id="4957722034734105353">আরও জানুন...</translation>
 <translation id="4959115606310463263">সাইন-ইন করার জন্য স্ক্রিনের নিচে অ্যাটাচ করা শিট অর্ধেক স্ক্রিন জুড়ে খুলেছে</translation>
 <translation id="4961107849584082341">এই পৃষ্ঠাটি যেকোনও ভাষায় অনুবাদ করুন</translation>
-<translation id="4964614743143953889">নিরাপদ নয় এমন সাইট ও ডাউনলোড সম্পর্কে Chrome আপনাকে সতর্ক করে দেয়</translation>
+<translation id="6253723753958371716">নিরাপদ নয় এমন সাইট ও ডাউনলোড সম্পর্কে Saulium আপনাকে সতর্ক করে দেয়</translation>
 <translation id="496607651705915226">আপনার Google অ্যাকাউন্টে নতুন পাসওয়ার্ড সেভ ও ব্যবহার করতে, Google Play পরিষেবা আপডেট করুন</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> - <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">অন্য কিছু সার্চ করে দেখুন বা আরও ফলাফল দেখতে সম্পূর্ণ Chrome ইতিহাস খুলুন।</translation>
+<translation id="4205643224908410676">অন্য কিছু সার্চ করে দেখুন বা আরও ফলাফল দেখতে সম্পূর্ণ Saulium ইতিহাস খুলুন।</translation>
 <translation id="497421865427891073">অগ্রবর্তী করুন</translation>
 <translation id="497983151715419057">এখানে আপনার ইনঅ্যাক্টিভ ট্যাব ও গ্রুপগুলি সম্পর্কে রিভিউ করুন</translation>
 <translation id="498624032394115435">এই লিঙ্ক আছে এমন যেকোনও ব্যক্তি সব ট্যাব এডিট করতে পারবেন।</translation>
@@ -1052,7 +1052,7 @@
 <translation id="5065494736868031814">টুলবারে</translation>
 <translation id="5075939510584558547">এনক্রিপশন না করে সেভ করুন</translation>
 <translation id="5078638979202084724">সকল ট্যাব বুকমার্ক করুন</translation>
-<translation id="5085038751173179818">আপনার ডিভাইসে আপনার বুকমার্ক ও আরও অনেক কিছু পেতে এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="1982307680854019627">আপনার ডিভাইসে আপনার বুকমার্ক ও আরও অনেক কিছু পেতে এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="509429900233858213">একটি ত্রুটি ঘটেছে৷</translation>
 <translation id="5096775069898886423">যেসব সাইটে সুরক্ষিত কানেকশনের সুবিধা কাজ করে না, সেই সব সাইট দেখার আগে সতর্কতা পান</translation>
 <translation id="510275257476243843">১ ঘণ্টা বাকি আছে</translation>
@@ -1060,7 +1060,7 @@
 <translation id="5111326646107464148">নতুন উইন্ডোয় গ্রুপ খুলুন</translation>
 <translation id="5114895953710637392">অ্যাপ ফিল্টার শিট বন্ধ করা হয়েছে।</translation>
 <translation id="5115811374190515607"><ph name="PRODUCT_NAME" />-এ</translation>
-<translation id="5116239826668864748">আপনি মেসেজ, ডকুমেন্ট এবং অন্যান্য অ্যাপে থাকা বিভিন্ন লিঙ্কে ট্যাপ যেকোনও সময় Chrome ব্যবহার করতে পারবেন</translation>
+<translation id="3179544851539351400">আপনি মেসেজ, ডকুমেন্ট এবং অন্যান্য অ্যাপে থাকা বিভিন্ন লিঙ্কে ট্যাপ যেকোনও সময় Saulium ব্যবহার করতে পারবেন</translation>
 <translation id="5118713593561876160">আগ্রহগুলি</translation>
 <translation id="5122378528687922675">সাহায্যের প্রয়োজন হলে, অভিভাবককে জিজ্ঞাসা করো (<ph name="PARENT_NAME_1" /> বা <ph name="PARENT_NAME_2" />)</translation>
 <translation id="5123685120097942451">ছদ্মবেশী ট্যাব</translation>
@@ -1084,11 +1084,11 @@
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{ফাইল ডাউনলোড হচ্ছে…}one{#টি ফাইল ডাউনলোড হচ্ছে…}other{#টি ফাইল ডাউনলোড হচ্ছে…}}</translation>
 <translation id="5210286577605176222">পূর্ববর্তী ট্যাবে চলে যান</translation>
 <translation id="5210365745912300556">ট্যাব বন্ধ করুন</translation>
-<translation id="5212800876504289412">এই পরিবর্তন সম্পূর্ণ করতে Chrome রিস্টার্ট করুন। আপনি রিস্টার্ট করলে ট্যাব অটোমেটিক আবার খুলে যাবে।</translation>
+<translation id="3807544684747294785">এই পরিবর্তন সম্পূর্ণ করতে Saulium রিস্টার্ট করুন। আপনি রিস্টার্ট করলে ট্যাব অটোমেটিক আবার খুলে যাবে।</translation>
 <translation id="5213114823401215820">বন্ধ হওয়া গ্রুপ আবার খুলুন</translation>
 <translation id="5215957675041756913">আপনার ডেটা ও অ্যাকাউন্ট কন্ট্রোল করুন</translation>
 <translation id="5218324087477576825">কার্ডের নম্বর, প্রয়োজন</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> ও আরও <ph name="SEPARATOR" /> Chrome এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> ও আরও <ph name="SEPARATOR" /> Saulium এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
 <translation id="5222676887888702881">সাইন-আউট করুন</translation>
 <translation id="5226378907213531272">গাড়ি ব্যবহার করতে হলে প্রত্যেকবার স্ক্রিন আনলক করতে হবে</translation>
 <translation id="5227554086496586518">সার্চ ফলাফল দেখতে ট্যাপ করুন</translation>
@@ -1110,7 +1110,7 @@
 <translation id="5313967007315987356">সাইট যোগ করুন</translation>
 <translation id="5316947901395241499">আপনার অ্যাডমিনিস্ট্রেটর পাসওয়ার্ড সেভ করার সুবিধা বন্ধ করে দিয়েছে</translation>
 <translation id="5317780077021120954">সেভ করুন</translation>
-<translation id="5319359161174645648">Google Chrome ব্যবহার করার সুপারিশ করে</translation>
+<translation id="1436825286684566886">Saulium ব্যবহার করার সুপারিশ করে</translation>
 <translation id="5323501626199324454">আপনার Google অ্যাকাউন্ট থেকে ম্যানেজ করুন</translation>
 <translation id="5326246328175179736">এই অ্যাকাউন্ট ব্যবহার করে আপনি সাইন-ইন করতে পারবেন না</translation>
 <translation id="5327248766486351172">নাম</translation>
@@ -1123,7 +1123,7 @@
 <translation id="5375374982898812658">আপনি অবিলম্বে “<ph name="GROUP_NAME" />” ট্যাব গ্রুপের অ্যাক্সেস হারাবেন এবং আপনার সব ডিভাইস থেকে এটি মুছে দেওয়া হবে</translation>
 <translation id="537865165090710757">সেভ করে শেয়ার করুন</translation>
 <translation id="5390367025924544771">আপনার ডিজিটাল ওয়ালেট থেকে <ph name="WEBSITE_ORIGIN" /> ব্যক্তিগত তথ্য ব্যবহার করতে চায়। শুধুমাত্র এই সাইটটি বিশ্বাস করলে তবেই চালিয়ে যান। বিপজ্জনক সাইট, প্রতারণার মাধ্যমে আপনাকে দিয়ে আপনার আইনি নাম বা আইডির নম্বরের মতো বিষয় প্রকাশ করিয়ে নিতে পারে।</translation>
-<translation id="5395376160638294582">আপনার Google অ্যাকাউন্টে সবসময় Chrome ডেটা ব্যবহার করতে পারবেন তা কনফার্ম করুন</translation>
+<translation id="6761378009942668422">আপনার Google অ্যাকাউন্টে সবসময় Saulium ডেটা ব্যবহার করতে পারবেন তা কনফার্ম করুন</translation>
 <translation id="5397794290049113714">আপনি</translation>
 <translation id="539881862970320163">শক্তিশালী পাসওয়ার্ড সাজেস্ট করা হয়েছে। কীবোর্ড লুকানো রয়েছে।</translation>
 <translation id="5404274604891474619">পিডিএফ এডিট করা যাচ্ছে না</translation>
@@ -1137,9 +1137,9 @@
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া ছবির-মধ্যে-ছবি ছদ্মবেশী ট্যাব</translation>
 <translation id="5436928407363358055">যেখানে ছেড়েছেন সেখান থেকে সহজেই পিক আপ করতে, আপনার ইতিহাস ও ট্যাব সিঙ্ক করুন</translation>
 <translation id="5438292632479953702">আবার ডাউনলোড করুন</translation>
-<translation id="5439191312780166229">স্ট্যান্ডার্ড সুরক্ষার চেয়ে সাইট থেকে আরও বেশি ডেটা বিশ্লেষণ করার মাধ্যমে Google আপনাকে বিপজ্জনক সাইট সম্পর্কে সতর্ক করে, এমনকি আগে যার সম্পর্কে জানা নেই সেই বিষয়েও সতর্ক করে। আপনি Chrome সম্পর্কিত সতর্কতা এড়িয়ে যাওয়ার বিকল্প বেছে নিতে পারবেন।</translation>
+<translation id="7355498588363390639">স্ট্যান্ডার্ড সুরক্ষার চেয়ে সাইট থেকে আরও বেশি ডেটা বিশ্লেষণ করার মাধ্যমে Google আপনাকে বিপজ্জনক সাইট সম্পর্কে সতর্ক করে, এমনকি আগে যার সম্পর্কে জানা নেই সেই বিষয়েও সতর্ক করে। আপনি Saulium সম্পর্কিত সতর্কতা এড়িয়ে যাওয়ার বিকল্প বেছে নিতে পারবেন।</translation>
 <translation id="5441466871879044658">এই ভাষায় অনুবাদ করুন</translation>
-<translation id="544285856361623600"><ph name="DEVICE_TYPE" /> থেকে আপনার সব বুকমার্ক ও আরও অনেক কিছু পেতে এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="6767072958664310335"><ph name="DEVICE_TYPE" /> থেকে আপনার সব বুকমার্ক ও আরও অনেক কিছু পেতে এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="5444999712122199445">সাইটে ফিরে যান</translation>
 <translation id="544776284582297024">ট্যাব খুলে বিভিন্ন পৃষ্ঠা একইসাথে ব্রাউজ করার জন্য 'ট্যাব খুলুন' বোতাম টিপুন</translation>
 <translation id="5456381639095306749">পৃষ্ঠা ডাউনলোড করুন</translation>
@@ -1148,7 +1148,7 @@
 <translation id="5471273988133666918"><ph name="TAB_TITLE" /> ট্যাব সরানো যাবে না</translation>
 <translation id="5478718673237429220">হিউম্যান ইন্টারফেস ডিভাইস অ্যাক্সেস করার অনুমতি দিতে হবে</translation>
 <translation id="548278423535722844">ম্যাপ অ্যাপ্লিকেশানে খুলুন</translation>
-<translation id="5489222148748465285">Chrome-কে খোঁজা চালিয়ে যেতে দেবেন?</translation>
+<translation id="5219629603272169162">Saulium-কে খোঁজা চালিয়ে যেতে দেবেন?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া ছবির-মধ্যে-ছবি ট্যাব</translation>
 <translation id="5494920125229734069">সকল বেছে নিন</translation>
 <translation id="549660026907543296"><ph name="MEMBER_FULL_NAME" /> হিসেবে যোগ দিন</translation>
@@ -1157,7 +1157,7 @@
 <translation id="5532536403031755365">অনলাইন ঝুঁকির বিরুদ্ধে উন্নত সুরক্ষা সহ অতিরিক্ত সুরক্ষার স্তর যোগ করুন</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{বুকমার্ক খুলুন}one{সবকটি (#) খুলুন}other{সবকটি (#) খুলুন}}</translation>
 <translation id="5548606607480005320">নিরাপত্তা সংক্রান্ত পরীক্ষা</translation>
-<translation id="5554520618550346933">আপনি পাসওয়ার্ড ব্যবহার করার সময়, সেটি অনলাইনে প্রকাশিত হয়েছে কিনা সেই সম্পর্কে Chrome সতর্ক করে। এটি করার সময় আপনার পাসওয়ার্ড ও ইউজারনেম এনক্রিপ্ট করা থাকে, তাই সেগুলি কেউ দেখতে পাবে না, এমনকি Google-ও না।</translation>
+<translation id="1340977002088041519">আপনি পাসওয়ার্ড ব্যবহার করার সময়, সেটি অনলাইনে প্রকাশিত হয়েছে কিনা সেই সম্পর্কে Saulium সতর্ক করে। এটি করার সময় আপনার পাসওয়ার্ড ও ইউজারনেম এনক্রিপ্ট করা থাকে, তাই সেগুলি কেউ দেখতে পাবে না, এমনকি Google-ও না।</translation>
 <translation id="5555525474779371165">আপনার Safe Browsing সুরক্ষা বেছে নিন</translation>
 <translation id="5556459405103347317">রিলোড করুন</translation>
 <translation id="555671485580955310">ইতিহাস ও ট্যাব সিঙ্ক করা</translation>
@@ -1171,7 +1171,7 @@
 <translation id="558563010977877295">একটি সুনির্দিষ্ট পৃষ্ঠা বা পৃষ্ঠাগুলির একটি সেট খুলুন</translation>
 <translation id="5596627076506792578">আরও বিকল্পগুলি</translation>
 <translation id="5599455543593328020">ছদ্মবেশী মোড</translation>
-<translation id="5601180634394228718">আপনার Chrome ব্যবহার করার অভিজ্ঞতা উন্নত করতে ডেটা ব্যবহার করে, এমন আরও বেশি সেটিংসের জন্য <ph name="BEGIN_LINK" />Google পরিষেবা<ph name="END_LINK" /> লিঙ্কে যান।</translation>
+<translation id="8004163385613927412">আপনার Saulium ব্যবহার করার অভিজ্ঞতা উন্নত করতে ডেটা ব্যবহার করে, এমন আরও বেশি সেটিংসের জন্য <ph name="BEGIN_LINK" />Google পরিষেবা<ph name="END_LINK" /> লিঙ্কে যান।</translation>
 <translation id="5601924940067278327">আপনার সব ডিভাইসে ট্যাব ও আরও অনেক কিছু পান</translation>
 <translation id="5611398002774823980">অ্যাকাউন্টে সেভ করুন</translation>
 <translation id="5614625640221885312">আপনার সব ডিভাইসে বুকমার্ক, পাসওয়ার্ড ও আরও অনেক কিছু পেতে সাইন-ইন করুন</translation>
@@ -1189,11 +1189,11 @@
 <translation id="5657871969392618475">প্রোফাইল লকের মাধ্যমে আপনার চ্যানেল সুরক্ষিত আছে</translation>
 <translation id="5659593005791499971">ইমেল আইডি</translation>
 <translation id="5665379678064389456"><ph name="APP_NAME" /> এ ইভেন্ট তৈরি করুন</translation>
-<translation id="5683547024293500885">কোনও আপডেট আছে কিনা, Chrome তা চেক করে দেখতে পারছে না</translation>
+<translation id="7349259176397904050">কোনও আপডেট আছে কিনা, Saulium তা চেক করে দেখতে পারছে না</translation>
 <translation id="5683916195767086779">ট্যাব গ্রুপ</translation>
 <translation id="5686790454216892815">ফাইলের নামটি খুব বড়</translation>
 <translation id="569536719314091526">আরও বিকল্প বোতাম থেকে এই পৃষ্ঠাটিকে যেকোনও ভাষায় অনুবাদ করুন</translation>
-<translation id="5696597120588531049">Chrome আপনাকে ডেটার নিরাপত্তা লঙ্ঘন, ক্ষতিকর ওয়েবসাইট ও আরও অনেক কিছু থেকে সুরক্ষিত থাকতে সাহায্য করে</translation>
+<translation id="176371591093887223">Saulium আপনাকে ডেটার নিরাপত্তা লঙ্ঘন, ক্ষতিকর ওয়েবসাইট ও আরও অনেক কিছু থেকে সুরক্ষিত থাকতে সাহায্য করে</translation>
 <translation id="5698878456427040674">বেছে নেওয়া অ্যাকাউন্ট কাজ করছে কিনা তা চেক করে দেখে নিন।</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> সিরিয়াল পোর্টে কানেক্ট করতে চাইছে</translation>
 <translation id="5715150588940290235">সেভ করা নিরাপত্তা কোড মুছবেন?</translation>
@@ -1203,7 +1203,7 @@
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, পিন করা অডিবল ছদ্মবেশী ট্যাব</translation>
 <translation id="5744751019568455640">আপনার ওয়েব পৃষ্ঠা জোরে পড়ে শোনানোর জন্য এইসব ভয়েস বেছে নিতে পারবেন। এই ভয়েস যদি পছন্দ করেন এবং চান যে এটি ব্যবহার করা চালিয়ে যাই, শুধুমাত্র ভয়েসের নামের উপরে ট্যাপ করুন।</translation>
 <translation id="574845902699630049"><ph name="OWNER_FULL_NAME" /> হিসেবে শেয়ার করুন</translation>
-<translation id="5749068826913805084">ফাইল ডাউনলোড করতে Chrome-এর জন্য স্টোরেজ অ্যাক্সেস প্রয়োজন।</translation>
+<translation id="5516762972322060389">ফাইল ডাউনলোড করতে Saulium-এর জন্য স্টোরেজ অ্যাক্সেস প্রয়োজন।</translation>
 <translation id="5749237766298580851"><ph name="SEPARATOR" /> বন্ধ করার বিষয়টি সাজেস্ট করা হয়নি</translation>
 <translation id="5752232708629533680">শুধুমাত্র GIF শেয়ার করুন</translation>
 <translation id="5753570386948603678">সার্চ ইতিহাস থেকে মুছে ফেলুন</translation>
@@ -1220,14 +1220,14 @@
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া পিন করা ও মিউট করা ট্যাব</translation>
 <translation id="5814872768903482128">১৮০° স্টিরিওস্কোপিক</translation>
 <translation id="5823093032261493462">আপনি কি তবুও <ph name="DOWNLOAD_DOMAIN" /> থেকে "<ph name="FILE_NAME" />" ডাউনলোড করতে চান?</translation>
-<translation id="5825135637446025843">Chrome রিস্টার্ট হওয়ার পরে, আপনার নতুন পরিষেবা প্রদানকারীর থেকে সেভ করা তথ্য পাসওয়ার্ড, পাসকী, ঠিকানা, পেমেন্ট পদ্ধতি ও অন্যান্য তথ্য অটোফিল করার জন্য ব্যবহার করা হবে।</translation>
-<translation id="5828921839638612740">Chrome 'সেটিংস'-এ গিয়ে আপনি ডেটা মুছে ফেলতে পারবেন</translation>
+<translation id="2684861219082630720">Saulium রিস্টার্ট হওয়ার পরে, আপনার নতুন পরিষেবা প্রদানকারীর থেকে সেভ করা তথ্য পাসওয়ার্ড, পাসকী, ঠিকানা, পেমেন্ট পদ্ধতি ও অন্যান্য তথ্য অটোফিল করার জন্য ব্যবহার করা হবে।</translation>
+<translation id="5974905441311757368">Saulium 'সেটিংস'-এ গিয়ে আপনি ডেটা মুছে ফেলতে পারবেন</translation>
 <translation id="5829586821381540080"><ph name="FOLDER_NAME" />-এ সেভ করা হয়েছে</translation>
 <translation id="583281660410589416">অজানা</translation>
 <translation id="5833984609253377421">লিঙ্ক শেয়ার করুন</translation>
-<translation id="5839058148541733625">Chrome ডাইনো গেম</translation>
+<translation id="2805507839079413779">Saulium ডাইনো গেম</translation>
 <translation id="5841444063256914865">আপনি কি তবুও "<ph name="FILE_NAME" />" ডাউনলোড করতে চান?</translation>
-<translation id="5847265694842662173">Chrome অপব্যবহার করা ও অব্যবহৃত সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকায়</translation>
+<translation id="109990952539708498">Saulium অপব্যবহার করা ও অব্যবহৃত সাইটকে বিজ্ঞপ্তি পাঠানো থেকে আটকায়</translation>
 <translation id="5848257610304005265"><ph name="APP_NAME" /> অ্যাপের সাহায্যে পিডিএফ ফাইল খুলতে চান?</translation>
 <translation id="5849288995120328556">শেয়ার করা বন্ধ করতে চান?</translation>
 <translation id="5853623416121554550">পজ করা হয়েছে</translation>
@@ -1243,7 +1243,7 @@
 <translation id="5869522115854928033">সংরক্ষিত পাসওয়ার্ড</translation>
 <translation id="5870416898561279542">ডুপ্লিকেট ট্যাব ও গ্রুপ অথবা <ph name="DAYS_INACTIVE" /> দিন ধরে ব্যবহার করা হয়নি এমন ট্যাব ও গ্রুপ এখানে সরানো হয়েছে<ph name="AUTODELETE_SECTION" />। আপনি যেকোনও সময় <ph name="DECLUTTER_SETTINGS_TITLE" /> থেকে এটি পরিবর্তন করতে পারবেন।</translation>
 <translation id="5882488054564514114">আপনার বিভিন্ন ডিভাইস জুড়ে ডেটা পেতে এবং পছন্দমতো অভিজ্ঞতা পেতে সাইন-ইন করুন।</translation>
-<translation id="5885378508678660271">বিজ্ঞপ্তি <ph name="SEPARATOR" /> Chrome এইসব অনুমতি সরিয়ে দিয়েছে কারণ এই সাইটটি বিপজ্জনক</translation>
+<translation id="4860452818227679909">বিজ্ঞপ্তি <ph name="SEPARATOR" /> Saulium এইসব অনুমতি সরিয়ে দিয়েছে কারণ এই সাইটটি বিপজ্জনক</translation>
 <translation id="5895138241574237353">পুনর্সূচনা</translation>
 <translation id="5896944002928653773">স্ক্রিনের নিচে অ্যাটাচ করা এন্টারপ্রাইজ সিগন্যাল সংক্রান্ত ডিসক্লেমার শিট বন্ধ করা হয়েছে</translation>
 <translation id="5899667542927581604">কোনও পাসকী শিট বন্ধ করা হয়নি</translation>
@@ -1253,23 +1253,23 @@
 <translation id="5942872142862698679">সার্চের জন্য Google কে ব্যবহার করছে</translation>
 <translation id="5945035219773565305">বর্তমান সাজেশন:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">লাইভ পৃষ্ঠা দেখছেন</translation>
-<translation id="5956665950594638604">Chrome সহায়তা কেন্দ্রকে একটি নতুন ট্যাবে খুলুন</translation>
+<translation id="6363329343073423079">Saulium সহায়তা কেন্দ্রকে একটি নতুন ট্যাবে খুলুন</translation>
 <translation id="59577092665511740">একটি অ্যাকাউন্ট বেছে নিন।</translation>
 <translation id="5958275228015807058">ডাউনলোড ফোল্ডার থেকে আপনার সমস্ত ফাইল ও পৃষ্ঠাগুলি খুঁজে নিন</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{আপনি সম্প্রতি ভিজিট করেননি এমন একটি সাইটকে Chrome বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}one{আপনি সম্প্রতি ভিজিট করেননি এমন সাইটকে Chrome বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}other{আপনি সম্প্রতি ভিজিট করেননি এমন সাইটকে Chrome বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{আপনি সম্প্রতি ভিজিট করেননি এমন একটি সাইটকে Saulium বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}one{আপনি সম্প্রতি ভিজিট করেননি এমন সাইটকে Saulium বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}other{আপনি সম্প্রতি ভিজিট করেননি এমন সাইটকে Saulium বিজ্ঞপ্তি পাঠানো থেকে আটকেছে}}</translation>
 <translation id="5964869237734432770">ছবির বিবরণ বন্ধ করুন</translation>
 <translation id="5972844218283131174">সবগুলি অনির্বাচন করুন</translation>
 <translation id="5975083100439434680">ছোট করুন</translation>
 <translation id="5977976211062815271">এই ডিভাইসে</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{আপনার পড়ার তালিকায় ১টি পৃষ্ঠা রয়েছে}one{আপনার পড়ার তালিকায় #টি পৃষ্ঠা রয়েছে}other{আপনার পড়ার তালিকায় #টি পৃষ্ঠা রয়েছে}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
 <translation id="5995726099713306770">পৃষ্ঠাটি আবার ডাউনলোড করবেন?</translation>
 <translation id="6000066717592683814">Google কে রাখুন</translation>
 <translation id="6000860861660592745">পছন্দ সেভ করা হয়েছে</translation>
 <translation id="6002122790816966947">আপনার ডিভাইসগুলি</translation>
 <translation id="6011308810877101166">সার্চ সাজেশন উন্নত করুন</translation>
 <translation id="6013305291643746595">সবচেয়ে পুরনো অনুযায়ী সাজানো হচ্ছে</translation>
-<translation id="6022659036123304283">Chrome-কে আপনার করে নিন</translation>
+<translation id="8623392974973589389">Saulium-কে আপনার করে নিন</translation>
 <translation id="6023820583797130428">ফিরে যেতে মেনু খুলুন</translation>
 <translation id="6026538407078977628">'ফুল-স্ক্রিন' মোডে পরিবর্তন করুন</translation>
 <translation id="6027619584715411062">আপনার সব ডিভাইসে বুকমার্ক, পাসওয়ার্ড ও আরও অনেক কিছু পেতে সাইন-ইন করুন।</translation>
@@ -1292,7 +1292,7 @@
 <translation id="6095578583683628124">তাছাড়া, Google আপনার ডিফল্ট সার্চ ইঞ্জিন হিসেবে সেট করা থাকলে, আপনি আরও ভাল ও প্রাসঙ্গিক সাজেশন দেখতে পাবেন</translation>
 <translation id="6104768972315313991">QR কোড জেনারেট করা হয়েছে</translation>
 <translation id="610630277578876674">মেসেজ ও আরও অনেক কিছুতে দ্রুত লিঙ্ক খুলুন</translation>
-<translation id="6110067234345111822">আপনার অঞ্চলের আইন অনুযায়ী, আপনাকে Chrome-এর জন্য সার্চ ইঞ্জিন বেছে নিতে হবে</translation>
+<translation id="5120953065330740049">আপনার অঞ্চলের আইন অনুযায়ী, আপনাকে Saulium-এর জন্য সার্চ ইঞ্জিন বেছে নিতে হবে</translation>
 <translation id="6112702117600201073">রিফ্রেশ পৃষ্ঠা</translation>
 <translation id="612221930823678863">কোয়েরি ফিল্ডে <ph name="QUERY" /> সহ URL লিখুন</translation>
 <translation id="6122831415929794347">Safe Browsing বন্ধ করতে চান?</translation>
@@ -1301,7 +1301,7 @@
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />আরও বিবরণ<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547"><ph name="URL_LIST" /> সাইটের <ph name="COLOR_NAME" /> রঙের <ph name="TITLE_OF_GROUP" /> ট্যাব গ্রুপ খুলুন।</translation>
 <translation id="6130303040046284160">ট্যাব মিনিমাইজ করুন</translation>
-<translation id="6132075343662013154">Chrome আপনার পাসওয়ার্ড সেভ করার সুবিধা প্রদান করবে</translation>
+<translation id="1626843333316568416">Saulium আপনার পাসওয়ার্ড সেভ করার সুবিধা প্রদান করবে</translation>
 <translation id="6134168885321518274">স্ক্রিনের মধ্যে খোঁজার বার খুলুন</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" />টি ট্যাব}one{<ph name="TAB_COUNT_MANY" />টি ট্যাব}other{<ph name="TAB_COUNT_MANY" />টি ট্যাব}}</translation>
 <translation id="6137022273846704445"><ph name="APP_NAME" /> অ্যাপের ভাষা</translation>
@@ -1311,10 +1311,10 @@
 <translation id="6142183503755612900">আপনি সেটিংস থেকে নিজের ডিফল্ট সার্চ ইঞ্জিন যেকোনও সময়ে পরিবর্তন করতে পারবেন</translation>
 <translation id="6146563240635539929">ভিডিও</translation>
 <translation id="6150320133806434356">বুকমার্ক সেভ করা হয়েছে</translation>
-<translation id="6150706324143004339">আপনার Google অ্যাকাউন্টের Chrome ডেটা সেভ ও ব্যবহার করতে, Chrome আপডেট করুন</translation>
+<translation id="4855788823772468170">আপনার Google অ্যাকাউন্টের Saulium ডেটা সেভ ও ব্যবহার করতে, Saulium আপডেট করুন</translation>
 <translation id="6154478581116148741">এই ডিভাইস থেকে আপনার পাসওয়ার্ড এক্সপোর্ট করতে সেটিংসে স্ক্রিন লক চালু করুন</translation>
 <translation id="6156323911414505561">বুকমার্ক বার দেখান</translation>
-<translation id="6162892189396105610">Chrome-এর মতে আপনি যেসব পৃষ্ঠা দেখতে পারেন সেগুলি প্রিলোড করা হয়।</translation>
+<translation id="2516156040517901929">Saulium-এর মতে আপনি যেসব পৃষ্ঠা দেখতে পারেন সেগুলি প্রিলোড করা হয়।</translation>
 <translation id="6165508094623778733">আরও জানুন</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, মিউট করা ছদ্মবেশী ট্যাব</translation>
 <translation id="6186394685773237175">কোনও চুরি হয়ে যাওয়া পাসওয়ার্ড খুঁজে পাওয়া যায়নি</translation>
@@ -1322,7 +1322,7 @@
 <translation id="6193448654517602979">ট্যাব বেছে নিন</translation>
 <translation id="6196315980958524839">পাসওয়ার্ড এই ডিভাইসের Google পাসওয়ার্ড ম্যানেজার বিকল্পে সেভ করা হয়</translation>
 <translation id="6200780647297916498">ট্যাবের পজিশন</translation>
-<translation id="6204781143409202534">Chrome <ph name="DOMAIN" />-এর থেকে সম্ভাব্য স্প্যাম শনাক্ত করেছে।</translation>
+<translation id="5972772525836896890">Saulium <ph name="DOMAIN" />-এর থেকে সম্ভাব্য স্প্যাম শনাক্ত করেছে।</translation>
 <translation id="6211386937064921208">এই পৃষ্ঠা প্রিভিউ করছেন</translation>
 <translation id="6212567362666004597">গ্রুপে ট্যাব যোগ করুন</translation>
 <translation id="6225572914528673855">অ্যাড্রেস বার</translation>
@@ -1336,14 +1336,14 @@
 <translation id="6248988683584659830">সার্চ সেটিংস</translation>
 <translation id="6250046936554288508">AI মোডের শর্টকাট</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া পিন করা ছদ্মবেশী ট্যাব</translation>
-<translation id="6251449557817521191">এখান থেকে আপনার Chrome ইতিহাস দেখুন</translation>
+<translation id="8561764020486381260">এখান থেকে আপনার Saulium ইতিহাস দেখুন</translation>
 <translation id="6254139308321626268">আপনি কোনও একটি PDF ফাইল দেখছেন</translation>
-<translation id="6255809143828972562">Chrome-এর টুল দিয়ে আপনি নিরাপদে ব্রাউজ ও কন্ট্রোল করতে পারবেন</translation>
+<translation id="3537905220858273287">Saulium-এর টুল দিয়ে আপনি নিরাপদে ব্রাউজ ও কন্ট্রোল করতে পারবেন</translation>
 <translation id="6259107733340311168">স্ক্রিনের নিচে অ্যাটাচ করা এন্টারপ্রাইজ সিগন্যাল সংক্রান্ত ডিসক্লেমার শিট সম্পূর্ণ স্ক্রিন জুড়ে খুলেছে</translation>
 <translation id="6260260490042862943">সাইট কন্ট্রোল</translation>
 <translation id="6264376385120300461">তবুও ডাউনলোড করুন</translation>
 <translation id="6264485186158353794">সুরক্ষাতে ফিরুন</translation>
-<translation id="6267106249090587268">বিজ্ঞপ্তি <ph name="SEPARATOR" /> স্প্যাম বা প্রতারণামূলক কন্টেন্ট থাকায়, Chrome এইসব অনুমতি সরিয়ে দিয়েছে</translation>
+<translation id="930818947792799180">বিজ্ঞপ্তি <ph name="SEPARATOR" /> স্প্যাম বা প্রতারণামূলক কন্টেন্ট থাকায়, Saulium এইসব অনুমতি সরিয়ে দিয়েছে</translation>
 <translation id="6276708887952587684">পৃষ্ঠার সূত্র দেখুন</translation>
 <translation id="62768169905160414">ভিডিও ফ্রেম কপি করুন</translation>
 <translation id="6277522088822131679">পৃষ্ঠাটি প্রিন্ট করার সময় একটি সমস্যা হয়েছিল৷ দয়া করে আবার চেষ্টা করুন৷</translation>
@@ -1358,8 +1358,8 @@
 <translation id="6312687380483398334">ওয়েব অ্যাপ (কোনও রকম আওয়াজ ছাড়া)</translation>
 <translation id="6315386555979018699">মুছুন এবং এগিয়ে যান</translation>
 <translation id="6316139424528454185">এই Android ভার্সন সমর্থিত নয়</translation>
-<translation id="631839948975905034">আপনি Chrome ছেড়ে বেরিয়ে আসার সময়, ছদ্মবেশী উইন্ডো লক করুন</translation>
-<translation id="6321592572353357376">"<ph name="EXTENSION_NAME" />" এক্সটেনশন ব্যবহার করতে Chrome-এ সাইন-ইন করতে হবে</translation>
+<translation id="973708912797555210">আপনি Saulium ছেড়ে বেরিয়ে আসার সময়, ছদ্মবেশী উইন্ডো লক করুন</translation>
+<translation id="1179270135493444370">"<ph name="EXTENSION_NAME" />" এক্সটেনশন ব্যবহার করতে Saulium-এ সাইন-ইন করতে হবে</translation>
 <translation id="6324916366299863871">শর্টকার্ট এডিট করুন</translation>
 <translation id="632496644859442877">ভিডিও ফর্ম্যাট বেছে নিন</translation>
 <translation id="6324977638108296054">হাইলাইট করা টেক্সটের লিঙ্ক কপি করা যাচ্ছে না</translation>
@@ -1378,14 +1378,14 @@
 <translation id="6350745006329795504">আপনার ডিভাইস ম্যানেজ করুন</translation>
 <translation id="6356893102071098867">আপনি সঠিক অ্যাকাউন্ট বেছে নিয়েছেন কিনা তা চেক করে দেখে নিন</translation>
 <translation id="6364438453358674297">ইতিহাস থেকে প্রস্তাবনা সরাবেন?</translation>
-<translation id="6380100320871303656">Chrome-এর মতে আপনি যেসব পৃষ্ঠা দেখতে পারেন সেগুলি আরও ঘনঘন লোড করা হয়। এই সেটিং ব্যবহার করা হলে আরও ডেটা খরচ হওয়ার সম্ভাবনা থাকে।</translation>
+<translation id="7452374221124093694">Saulium-এর মতে আপনি যেসব পৃষ্ঠা দেখতে পারেন সেগুলি আরও ঘনঘন লোড করা হয়। এই সেটিং ব্যবহার করা হলে আরও ডেটা খরচ হওয়ার সম্ভাবনা থাকে।</translation>
 <translation id="6382848304055775421">এক্সপোর্ট করা হচ্ছে</translation>
 <translation id="6388152137132427505">সবসময় ভেবেচিন্তে শেয়ার করুন। ৪৮ ঘণ্টার মধ্যে লিঙ্কের মেয়াদ শেষ হয়ে যাবে।</translation>
 <translation id="6389513857577090038">"<ph name="EXTENSION_NAME" />" এক্সটেনশনকে অনুমতি দিতে চান?</translation>
 <translation id="6394791151443660613">সার্চ করুন: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">আবার অনলাইন হয়েছেন</translation>
 <translation id="6399363707848566877">আপনি এখান থেকে সহজেই গ্রুপে ট্যাব যোগ করতে পারবেন</translation>
-<translation id="6401458660421980302">এই ট্যাবটিকে অন্য ডিভাইসে পাঠাতে, সেখানে Chrome-এ সাইন-ইন করুন</translation>
+<translation id="1539497514056598544">এই ট্যাবটিকে অন্য ডিভাইসে পাঠাতে, সেখানে Saulium-এ সাইন-ইন করুন</translation>
 <translation id="6404511346730675251">বুকমার্ক সম্পাদনা করুন</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, বেছে নেওয়া পিন করা শেয়ারিং ছদ্মবেশী ট্যাব</translation>
 <translation id="6410883413783534063">ট্যাবগুলি খুলে রাখুন যাতে একই সাথে বিভিন্ন পৃষ্ঠাতে যেতে পারেন</translation>
@@ -1405,25 +1405,25 @@
 <translation id="6452534462676960500">নতুন অ্যাক্টিভিটি</translation>
 <translation id="6459045781120991510">সমীক্ষা</translation>
 <translation id="6461962085415701688">ফাইল খোলা যাচ্ছে না</translation>
-<translation id="6464977750820128603">Chrome-এ দেখা সাইটগুলি আপনি দেখতে পাবেন এবং সাইটগুলিতে টাইমার সেট করতে পারবেন।\n\nযে সমস্ত সাইটে টাইমার সেট করেছেন বা কত সময় ধরে সাইটটি দেখেছেন তার সমস্ত তথ্য Google-এর কাছে যায়। ডিজিটাল ওয়েলবিং-কে আরও উন্নত করতে এই তথ্য ব্যবহার করা হয়।</translation>
+<translation id="5729801417725557902">Saulium-এ দেখা সাইটগুলি আপনি দেখতে পাবেন এবং সাইটগুলিতে টাইমার সেট করতে পারবেন।\n\nযে সমস্ত সাইটে টাইমার সেট করেছেন বা কত সময় ধরে সাইটটি দেখেছেন তার সমস্ত তথ্য Google-এর কাছে যায়। ডিজিটাল ওয়েলবিং-কে আরও উন্নত করতে এই তথ্য ব্যবহার করা হয়।</translation>
 <translation id="6468703991511753953">অ্যাড্রেস বার বর্তমানে একবারে নিচে রয়েছে</translation>
 <translation id="6469702164109431067">পাসওয়ার্ড এবং পাসকি</translation>
-<translation id="6470181189905173055"><ph name="APP_LABEL" /> ব্যবহার করে Chrome-এ আপনার খোলা পৃষ্ঠা এখানে দেখা যাবে।</translation>
+<translation id="6700629635567115783"><ph name="APP_LABEL" /> ব্যবহার করে Saulium-এ আপনার খোলা পৃষ্ঠা এখানে দেখা যাবে।</translation>
 <translation id="6473086018775716761">শেয়ার করার বিকল্পের তালিকা স্ক্রিনের অর্ধেক জুড়ে খুলেছে।</translation>
 <translation id="6475951671322991020">ভিডিও ডাউনলোড করুন</translation>
 <translation id="6477928892249167417">মনে হচ্ছে এই সাইট আপনার জন্য গুরুত্বপূর্ণ:</translation>
 <translation id="6479881432656947268">Chrome ওয়েব স্টোরে যান</translation>
-<translation id="6481963882741794338">পছন্দমতো অভিজ্ঞতা এবং অন্যান্য সুবিধা পেতে Google-এর সব পরিষেবাগুলি সাথে Chrome লিঙ্ক করুন</translation>
+<translation id="8287143477075060643">পছন্দমতো অভিজ্ঞতা এবং অন্যান্য সুবিধা পেতে Google-এর সব পরিষেবাগুলি সাথে Saulium লিঙ্ক করুন</translation>
 <translation id="6482749332252372425">স্টোরেজে জায়গার ঘাটতির কারণে <ph name="FILE_NAME" /> ডাউনলোড করা যায়নি।</translation>
 <translation id="6486420406192123355">অসুরক্ষিত কানেকশন ব্যবহার করে এমন কোনও সাইট থেকে এই পিডিএফ ফাইল পাওয়া গেছে</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{ফাইল ডাউনলোড হয়েছে}one{#টি ডাউনলোড হয়ে গেছে}other{#টি ডাউনলোড হয়ে গেছে}}</translation>
-<translation id="6508722015517270189">Chrome পুনরায় চালু করুন</translation>
+<translation id="3065567946094514937">Saulium পুনরায় চালু করুন</translation>
 <translation id="6513924416597632811">এর জন্য সার্চ ফলাফল পৃষ্ঠায় লিঙ্ক কপি করুন: <ph name="SEARCH_QUERY" />. সোর্স: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">যাচাই করুন</translation>
 <translation id="6521218807522232085">সহজেই সাইন-ইন করতে আপনার পাসওয়ার্ড তৈরি, সেভ ও ম্যানেজ করুন</translation>
 <translation id="6527303717912515753">শেয়ার করুন</translation>
-<translation id="652948702951888897">Chrome ইতিহাস</translation>
-<translation id="6532866250404780454">আপনি কোন কোন সাইটে গেছেন তা Chrome-এ দেখা যাবে না। সমস্ত সাইটের টাইমার মুছে দেওয়া হবে।</translation>
+<translation id="3789228796548743042">Saulium ইতিহাস</translation>
+<translation id="7971690860429184092">আপনি কোন কোন সাইটে গেছেন তা Saulium-এ দেখা যাবে না। সমস্ত সাইটের টাইমার মুছে দেওয়া হবে।</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{১ ঘণ্টা আগে চেক করা হয়েছে}one{# ঘণ্টা আগে চেক করা হয়েছে}other{# ঘণ্টা আগে চেক করা হয়েছে}}</translation>
 <translation id="6545017243486555795">সমস্ত ডেটা সাফ করুন</translation>
 <translation id="6546511553472444032">ফাইলটি ক্ষতিকর হতে পারে</translation>
@@ -1437,7 +1437,7 @@
 <translation id="6565959834589222080">ওয়াই-ফাই উপলভ্য হলে ব্যবহার করা হয়</translation>
 <translation id="657177046675873214">আপনার সমস্ত ডিভাইসে নিজের বুকমার্ক পেতে, সেটিংসে গিয়ে “বুকমার্ক” চালু করুন</translation>
 <translation id="6573096386450695060">সর্বদা অনুমতি দিন</translation>
-<translation id="657480975869429144">Chrome-এর একটি নতুন ভার্সন উপলভ্য রয়েছে</translation>
+<translation id="5051452938162587437">Saulium-এর একটি নতুন ভার্সন উপলভ্য রয়েছে</translation>
 <translation id="658099107946526506">অননুমোদিত অ্যাক্সেস আটকাতে পিন ব্যবহার করে আপনার ব্যক্তিগত ব্রাউজিং সুরক্ষিত রাখুন</translation>
 <translation id="65829135876155327">সময়সীমা</translation>
 <translation id="6583199322650523874">বর্তমান পৃষ্ঠাটি বুকমার্ক করুন</translation>
@@ -1448,11 +1448,11 @@
 <translation id="6595046016124923392">আপনার জন্য ছবির বিবরণ আরও উন্নত করতে ছবিগুলি Google-এ পাঠানো হয়।</translation>
 <translation id="6602173570135186741">অটোফিল ও পাসওয়ার্ড</translation>
 <translation id="661266467055912436">ওয়েবে আপনার এবং সকলের জন্য নিরাপত্তা আরও উন্নত করুন।</translation>
-<translation id="6621391692573306628">এই ট্যাবটিকে অন্য ডিভাইসে পাঠাতে, উভয় ডিভাইসেই Chrome-এ সাইন-ইন করুন</translation>
+<translation id="2903869412494976420">এই ট্যাবটিকে অন্য ডিভাইসে পাঠাতে, উভয় ডিভাইসেই Saulium-এ সাইন-ইন করুন</translation>
 <translation id="6627583120233659107">ফোল্ডার সম্পাদনা করুন</translation>
 <translation id="6633067410344541938">'ছদ্মবেশী' মোড আনলক করুন</translation>
 <translation id="6636623428211296678">নিচে দেওয়া আরও সেটিংস দেখুন অথবা এখনই শেষ করুন</translation>
-<translation id="6637100877383020115">অ্যাপ উন্নত করার জন্য সাহায্য করতে, Chrome ব্যবহার সম্পর্কিত ও ক্র্যাশ ডেটা Google-এ পাঠায়। <ph name="BEGIN_UMA_LINK" />ম্যানেজ করুন<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">অ্যাপ উন্নত করার জন্য সাহায্য করতে, Saulium ব্যবহার সম্পর্কিত ও ক্র্যাশ ডেটা Google-এ পাঠায়। <ph name="BEGIN_UMA_LINK" />ম্যানেজ করুন<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">আপনার প্রয়োজনীয় জিনিস একেবারে নিচে থাকা টুলবারে রয়েছে। আপনি যেকোনও সময় <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে আবার পাল্টাতে পারবেন।</translation>
 <translation id="6642299196749785472">ট্যাব অ্যাটাচ করুন</translation>
 <translation id="6647441008198474441">আপনি পরে কোন কোন সাইট ভিজিট করতে পারেন তা অনুমান করার জন্য আপনি যেসব URL দেখেন তা Google-এ পাঠানো হয়</translation>
@@ -1464,9 +1464,9 @@
 <translation id="6671495933530132209">ছবি কপি করুন</translation>
 <translation id="6672697278890207089">আপনার পাসফ্রেজটি প্রবেশ করান</translation>
 <translation id="6675622031235530028">বেরিয়ে আসতে Ctrl+Q প্রেস করে ধরে থাকুন</translation>
-<translation id="6676927815633975364">এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="7908820377662223933">এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="6684262542644248484">ওয়েবসাইটে সাইন-ইন করুন</translation>
-<translation id="6684809838922667136">Chrome-এর ব্যবহার উন্নত করুন</translation>
+<translation id="5335611154589089880">Saulium-এর ব্যবহার উন্নত করুন</translation>
 <translation id="6689436252814043643">রিডিং মোড উপলভ্য নেই</translation>
 <translation id="669971068476817798">সেভ করুন বিকল্পে ট্যাপ করুন।</translation>
 <translation id="6700279777779583398">পছন্দ সেভ করা হয়েছে</translation>
@@ -1487,18 +1487,18 @@
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />।</translation>
 <translation id="6764137532716892442">নতুন অ্যাক্টিভিটির সাথে <ph name="GROUP_TITLE" /> ট্যাব গ্রুপ শেয়ার করা হয়েছে</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" />টি ছদ্মবেশী এবং অন্য <ph name="TAB_COUNT_ONE" />টি ট্যাব বন্ধ হবে}one{<ph name="INCOGNITO_TAB_COUNT" />টি ছদ্মবেশী এবং অন্য <ph name="TAB_COUNT_MANY" />টি ট্যাব বন্ধ হবে}other{<ph name="INCOGNITO_TAB_COUNT" />টি ছদ্মবেশী এবং অন্য <ph name="TAB_COUNT_MANY" />টি ট্যাব বন্ধ হবে}}</translation>
-<translation id="6785476624617658922">Chrome এবং ChromeOS-এর পরিষেবার অতিরিক্ত শর্তাবলী</translation>
+<translation id="6207508155586751571">Saulium এবং ChromeOS-এর পরিষেবার অতিরিক্ত শর্তাবলী</translation>
 <translation id="6786747875388722282">এক্সটেনশানসমূহ</translation>
 <translation id="6787600234697426339"><ph name="MAX_INSTANCE_COUNT" />টি উইন্ডো ব্যবহারের সর্বোচ্চ সীমায় পৌঁছে গেছে</translation>
 <translation id="6795633245022906657">দ্রুত নতুন ট্যাব খুলুন। এই শর্টকাট এডিট করতে, সেটিংসে যান।</translation>
-<translation id="679588508577699489">Chrome-কে আপনার ডিফল্ট ব্রাউজার হিসেবে সেট করুন</translation>
+<translation id="5834601064362953941">Saulium-কে আপনার ডিফল্ট ব্রাউজার হিসেবে সেট করুন</translation>
 <translation id="679845623837196966">পড়ার তালিকা দেখান</translation>
 <translation id="679956319013005046">অটোফিলের জন্য আপনার পছন্দের পরিষেবা সেট করতে, <ph name="BEGIN_LINK" />Android সেটিংস<ph name="END_LINK" />-এ প্রথমে পরিষেবা যোগ করুন।</translation>
 <translation id="6802555630140434547">উইন্ডো বন্ধ করা হবে</translation>
 <translation id="6809470175540814047">ছদ্মবেশী উইন্ডোতে খুলুন</translation>
 <translation id="6811034713472274749">পৃষ্ঠাটি এখন দেখতে পাবেন</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{ছবি, তালিকাতে ১টি ছবি আছে}one{ছবি, তালিকাতে #টি ছবি আছে}other{ছবি, তালিকাতে #টি ছবি আছে}}</translation>
-<translation id="6813446258015311409">Chrome-এ সাইন-ইন করার পৃষ্ঠা খোলা আছে।</translation>
+<translation id="8620561016368075116">Saulium-এ সাইন-ইন করার পৃষ্ঠা খোলা আছে।</translation>
 <translation id="6815692190508268848">কেমন দেখাবে সেই বিষয়ে আপনার পছন্দ প্রয়োগ করা হয়েছে</translation>
 <translation id="6817747507826986771">এই পৃষ্ঠা দ্রুত শেয়ার করুন। এই শর্টকার্ট এডিট করতে, টাচ করে ধরে থাকুন।</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@
 <translation id="6828070228333235514">দাম ট্র্যাক করা বন্ধ করুন</translation>
 <translation id="6830728435402077660">সুরক্ষিত নয়</translation>
 <translation id="6831043979455480757">অনুবাদ</translation>
-<translation id="6835182496791325827">আপনি ইনঅ্যাক্টিভ থাকাকালীন, Chrome আপনার সার্চের জন্য সেরা ফলাফল খুঁজে পেলে বিজ্ঞপ্তি দিয়ে জানাবে।</translation>
+<translation id="5289452510537987381">আপনি ইনঅ্যাক্টিভ থাকাকালীন, Saulium আপনার সার্চের জন্য সেরা ফলাফল খুঁজে পেলে বিজ্ঞপ্তি দিয়ে জানাবে।</translation>
 <translation id="6846298663435243399">লোড হচ্ছে...</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" />টি ট্যাব বন্ধ হয়েছে</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{১টি ফলাফল পাওয়া গেছে}one{#টি ফলাফল পাওয়া গেছে}other{#টি ফলাফল পাওয়া গেছে}}</translation>
@@ -1528,9 +1528,9 @@
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{১টি আইটেম শুধু এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Google অ্যাকাউন্টে সেটি সেভ করুন।}one{#টি আইটেম শুধু এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Google অ্যাকাউন্টে সেগুলি সেভ করুন।}other{#টি আইটেম শুধু এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Google অ্যাকাউন্টে সেগুলি সেভ করুন।}}</translation>
 <translation id="688398477366397178">আপনি যে ভাষায় কথা বলেন Chrome-কে সেই ভাষায় ওয়েবসাইট দেখাতে বলুন। যখন সম্ভব হবে, ওইসব ভাষায় আপনাকে কন্টেন্ট দেখানো হবে।</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{১টি পাসওয়ার্ড}one{#টি পাসওয়ার্ড}other{#টি পাসওয়ার্ড}}</translation>
-<translation id="6892009074348518725">এই এক্সটেনশন ব্যবহার করতে, Chrome-এ সাইন-ইন করুন। এছাড়াও, আপনি Google অ্যাকাউন্ট থেকে পাসওয়ার্ড ব্যবহার ও সেভ এবং আরও অনেক কিছু করতে পারবেন।</translation>
+<translation id="3693294161386575803">এই এক্সটেনশন ব্যবহার করতে, Saulium-এ সাইন-ইন করুন। এছাড়াও, আপনি Google অ্যাকাউন্ট থেকে পাসওয়ার্ড ব্যবহার ও সেভ এবং আরও অনেক কিছু করতে পারবেন।</translation>
 <translation id="6896758677409633944">কপি</translation>
-<translation id="6898797562238201317">আপনার Google অ্যাকাউন্টের সব Chrome ডেটা এনক্রিপ্ট করতে নিজের পাসফ্রেজ ব্যবহার করুন</translation>
+<translation id="8212614202521783686">আপনার Google অ্যাকাউন্টের সব Saulium ডেটা এনক্রিপ্ট করতে নিজের পাসফ্রেজ ব্যবহার করুন</translation>
 <translation id="6900532703269623216">উন্নত সুরক্ষা</translation>
 <translation id="6900654715912436255">আপনি কি সত্যিই এই সার্চ ইঞ্জিন মুছে ফেলতে চান?</translation>
 <translation id="6906448540340261898">আপনার Google অ্যাকাউন্টে সবসময় পাসওয়ার্ড ব্যবহার করতে পারবেন তা কনফার্ম করুন</translation>
@@ -1540,7 +1540,7 @@
 <translation id="6916590542764765824">এক্সটেনশানগুলি পরিচালনা করুন</translation>
 <translation id="6918398787259831832">এই সমস্যা থেকে গেলে, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> থেকে <ph name="BEGIN_LINK" />আরও পরামর্শ পান<ph name="END_LINK" />।</translation>
 <translation id="6920262510368602827">এই পৃষ্ঠার QR কোড তৈরি করুন</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
 <translation id="6923291640965724312">ইমারসিভ ফর্ম্যাট</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{১টি ট্যাব}one{<ph name="NUMBER_OF_TABS" />টি ট্যাব}other{<ph name="NUMBER_OF_TABS" />টি ট্যাব}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, বেছে নেওয়া পিন করা অডিবল ট্যাব</translation>
@@ -1570,27 +1570,27 @@
 <translation id="7017219178341817193">একটি নতুন পৃষ্ঠা যুক্ত করুন</translation>
 <translation id="7022756207310403729">ব্রাউজারে খুলুন</translation>
 <translation id="7029809446516969842">পাসওয়ার্ড</translation>
-<translation id="7037994709569287156">Chrome-কে ডিফল্ট হিসেবে সেট করুন</translation>
+<translation id="3422288566843222052">Saulium-কে ডিফল্ট হিসেবে সেট করুন</translation>
 <translation id="7053256416619638731">এই ডিভাইসে আপনার পাসওয়ার্ড শক্তিশালী করুন</translation>
 <translation id="7053983685419859001">ব্লক করুন</translation>
 <translation id="7054588988317389591">ছবির বিবরণ পেতে চান?</translation>
-<translation id="7057969023583258980">সম্পূর্ণ Chrome ইতিহাস খুলুন</translation>
+<translation id="3541420785289580864">সম্পূর্ণ Saulium ইতিহাস খুলুন</translation>
 <translation id="7063106218165698546">ট্যাব গ্রুপ কাস্টমাইজ করে 'হয়ে গেছে' বিকল্পে ক্লিক করুন</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া পিন করা ছবির-মধ্যে-ছবি ছদ্মবেশী ট্যাব</translation>
 <translation id="7076293881109082629">প্রবেশ করুন হচ্ছে</translation>
 <translation id="7077143737582773186">এসডি কার্ড</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, বেছে নেওয়া পিন করা ও মিউট করা ট্যাব</translation>
 <translation id="7084115944294706056">অ্যাড্রেস বারের পজিশন বেছে নিন</translation>
-<translation id="7085332316435785646">Google পরিষেবাতে আরও পছন্দমতো অভিজ্ঞতার জন্য Chrome ইতিহাস অন্তর্ভুক্ত করবেন কিনা তা বেছে নিন</translation>
+<translation id="2178734961207484838">Google পরিষেবাতে আরও পছন্দমতো অভিজ্ঞতার জন্য Saulium ইতিহাস অন্তর্ভুক্ত করবেন কিনা তা বেছে নিন</translation>
 <translation id="7087066066828635014">পরামর্শ সংক্রান্ত বিজ্ঞপ্তি পাওয়ার সুবিধা চালু করা হয়েছে</translation>
-<translation id="7088681679121566888">Chrome আপ-টু-ডেট আছে</translation>
+<translation id="6767493372692772416">Saulium আপ-টু-ডেট আছে</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া মিউট করা ছদ্মবেশী ট্যাব</translation>
 <translation id="7106762743910369165">আপনার সংস্থা ব্রাউজার ম্যানেজ করছে</translation>
 <translation id="7111822978084196600">এই উইন্ডোর একটি নাম দিন</translation>
 <translation id="7115358764509798967">সিস্টেম ডিফল্ট</translation>
 <translation id="7117485132243600300">আপনার অনুসরণ করা কন্টেন্টের সাথে সাজেস্ট করা বিষয় এবং সার্চ ম্যানেজ করুন</translation>
 <translation id="7119984597597798764"><ph name="INSTANCE_TITLE" /> বন্ধ করুন</translation>
-<translation id="7121179479711575744">Chrome-এ সাইন-ইন করুন</translation>
+<translation id="6306557362087889717">Saulium-এ সাইন-ইন করুন</translation>
 <translation id="7130633106249192408">এই ডিভাইস থেকে ব্রাউজ করা ডেটা মুছুন</translation>
 <translation id="7134511521562699550">অ্যাড্রেস বারে</translation>
 <translation id="7136694880210472378">ডিফল্ট করুন</translation>
@@ -1601,11 +1601,11 @@
 <translation id="7146622961999026732">মনে হচ্ছে এই সাইট ও অ্যাপ আপনার জন্য গুরুত্বপূর্ণ:</translation>
 <translation id="7148400116894863598"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> থেকে <ph name="BEGIN_LINK" />আরও পরামর্শ পান<ph name="END_LINK" />।</translation>
 <translation id="7149893636342594995">গত ২৪ ঘণ্টা</translation>
-<translation id="71503698506017927">পাসফ্রেজ এনক্রিপশনে Google Pay থেকে পাওয়া পেমেন্ট পদ্ধতি ও ঠিকানা অন্তর্ভুক্ত থাকে না।
+<translation id="2999636481439581834">পাসফ্রেজ এনক্রিপশনে Google Pay থেকে পাওয়া পেমেন্ট পদ্ধতি ও ঠিকানা অন্তর্ভুক্ত থাকে না।
 
-এই সেটিং পরিবর্তন করতে, <ph name="BEGIN_LINK" />আপনার অ্যাকাউন্টে থাকা Chrome ডেটা মুছে দিন<ph name="END_LINK" />।</translation>
+এই সেটিং পরিবর্তন করতে, <ph name="BEGIN_LINK" />আপনার অ্যাকাউন্টে থাকা Saulium ডেটা মুছে দিন<ph name="END_LINK" />।</translation>
 <translation id="7159399361248977424">এইভাবে ইমেজ সেভ করুন…</translation>
-<translation id="7165972437814027679">Chrome কিছু ফাইল কেন ব্লক করে, সেই সম্পর্কে জানুন</translation>
+<translation id="8845641033098544358">Saulium কিছু ফাইল কেন ব্লক করে, সেই সম্পর্কে জানুন</translation>
 <translation id="7168323970702333693"><ph name="USER_NAME" /> হিসেবে সাইন-ইন করেছেন। সেটিংস খোলে।</translation>
 <translation id="7170930892977483182">আপনার ডিভাইস ও Google Wallet-এ সেভ করা সব নিরাপত্তা কোড মুছে যাবে</translation>
 <translation id="7173114856073700355">সেটিংস খুলুন</translation>
@@ -1628,7 +1628,7 @@
 <translation id="7198747540865146057">আপনার ডিফল্ট সার্চ ইঞ্জিন বেছে নেওয়া</translation>
 <translation id="7203150201908454328">প্রসারিত</translation>
 <translation id="7207760545532569765">নতুন ব্যাকগ্রাউন্ড ট্যাব হিসেবে <ph name="TAB_COUNT" />টি ট্যাব ফিরিয়ে আনুন।</translation>
-<translation id="7217781228893594884">আপনি Chrome থেকে বেরিয়ে আসলে ছদ্মবেশী ট্যাব লক হয়ে যাবে</translation>
+<translation id="3945471310497469895">আপনি Saulium থেকে বেরিয়ে আসলে ছদ্মবেশী ট্যাব লক হয়ে যাবে</translation>
 <translation id="7221869452894271364">এই পৃষ্ঠাটি রিলোড করুন</translation>
 <translation id="722681077040152344"><ph name="COUNT" />টি সাইট থেকে আনসাবস্ক্রাইব করা হয়েছে</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{১টি ডাউনলোড বাকি আছে}one{#টি ডাউনলোড বাকি আছে}other{#টি ডাউনলোড বাকি আছে}}</translation>
@@ -1644,7 +1644,7 @@
 <translation id="7274013316676448362">অবরুদ্ধ সাইট</translation>
 <translation id="7276868533747677875">আপনি আগে পাসওয়ার্ড এক্সপোর্ট করে থাকলে, আপনার ডিভাইসে CSV ফাইল খুঁজুন এবং আপনার পছন্দের Password Manager-এ ইমপোর্ট করুন।</translation>
 <translation id="728377807486816582">অ্যাড্রেস বারে ট্যাপ করুন</translation>
-<translation id="7289049772085228972">আপনি Chrome-এর সবথেকে শক্তিশালী সুরক্ষা ব্যবস্থা ব্যবহার করছেন</translation>
+<translation id="9190139060483591750">আপনি Saulium-এর সবথেকে শক্তিশালী সুরক্ষা ব্যবস্থা ব্যবহার করছেন</translation>
 <translation id="7289303553784750393">আপনি অনলাইন থাকাকালীনও এই সমস্যা থেকে গেলে, <ph name="SITE_ETLD_PLUS_ONE" />-এ চালিয়ে যেতে অন্য উপায় চেষ্টা করে দেখতে পারেন।</translation>
 <translation id="7290209999329137901">আবার নামকরণের বিকল্পটি উপলভ্য নেই</translation>
 <translation id="7291910923717764901">এই পৃষ্ঠার জন্য ছবির বিবরণ যোগ করা হয়েছে</translation>
@@ -1652,12 +1652,12 @@
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, বেছে নেওয়া পিন করা শেয়ারিং ট্যাব</translation>
 <translation id="7311244614769792472">কোনও ফলাফল পাওয়া যায়নি</translation>
 <translation id="7314734791127433392">পাসওয়ার্ড চেক করা যাচ্ছে না</translation>
-<translation id="7324177883197548771">Chrome-এর নতুন লুক আপনার সুবিধার্থে তৈরি করা হয়েছে। আপনি যেকোনও সময় <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে আবার পাল্টাতে পারবেন।</translation>
+<translation id="4153380853901112887">Saulium-এর নতুন লুক আপনার সুবিধার্থে তৈরি করা হয়েছে। আপনি যেকোনও সময় <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে আবার পাল্টাতে পারবেন।</translation>
 <translation id="7324354302972299151">“Do Not Track” অনুরোধ পাঠান</translation>
 <translation id="7333041109965360609">বিজ্ঞপ্তি থেকে আনসাবস্ক্রাইব করুন</translation>
 <translation id="7335766481146072567">'চালিয়ে যান' বোতাম প্রেস করুন</translation>
 <translation id="7339898014177206373">নতুন উইন্ডো</translation>
-<translation id="7349983576451251297">কাস্টম ট্যাবের পরিবর্তে Chrome ব্রাউজারে ওয়েব পৃষ্ঠা খুলুন</translation>
+<translation id="6241040324235100249">কাস্টম ট্যাবের পরিবর্তে Saulium ব্রাউজারে ওয়েব পৃষ্ঠা খুলুন</translation>
 <translation id="7352339641508007922">দীর্ঘ স্ক্রিনশট নিতে টেনে আনুন</translation>
 <translation id="7352651011704765696">কিছু সমস্যা হয়েছে</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{১টি নির্বাচিত আইটেম শেয়ার করুন}one{#টি নির্বাচিত আইটেম শেয়ার করুন}other{#টি নির্বাচিত আইটেম শেয়ার করুন}}</translation>
@@ -1674,12 +1674,12 @@
 <translation id="7387951778417998929">ডিফল্ট সার্চ ইঞ্জিনের পরিবর্তে অন্য কোনও একটি ব্যবহার করতে, অ্যাড্রেস বারে সেটির শর্টকাট টাইপ করে আপনার পছন্দের কীবোর্ড শর্টকাট প্রেস করুন। এছাড়াও, আপনি এখান থেকে আপনার ডিফল্ট সার্চ ইঞ্জিন পরিবর্তন করতে পারবেন।</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{তালিকাতে অন্য ১টি ফাইল আছে}one{তালিকাতে অন্য #টি ফাইল আছে}other{তালিকাতে অন্য #টি ফাইল আছে}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Chrome প্রথম চালানোর অভিজ্ঞতা</translation>
+<translation id="7758557256323868294">Saulium প্রথম চালানোর অভিজ্ঞতা</translation>
 <translation id="7411224099004328643">Google অ্যাকাউন্ট ব্যবহারকারী</translation>
 <translation id="7419565702166471774">সবসময় সুরক্ষিত কানেকশন ব্যবহার করুন</translation>
 <translation id="7421293530411019405">ট্যাব গ্রুপ থেকে বেরিয়ে যেতে চান?</translation>
 <translation id="7435356471928173109">আপনার অ্যাডমিনিস্ট্রেটর বন্ধ করে দিয়েছে</translation>
-<translation id="7437998757836447326">Chrome থেকে সাইন-আউট করুন</translation>
+<translation id="8658936134946685323">Saulium থেকে সাইন-আউট করুন</translation>
 <translation id="7439467816829380878">গ্রুপে ট্যাব সরান</translation>
 <translation id="7439749340204407129">বুকমার্ক ম্যানেজার খুলুন</translation>
 <translation id="7453810262525006706">সাইড ভিউয়ে আড়াল করুন</translation>
@@ -1714,7 +1714,7 @@
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> মোছা ও সেভ করা হয়েছে</translation>
 <translation id="7545347190366646170">যেসব লোকজনের কাছে অ্যাক্সেস আছে</translation>
 <translation id="7553482318994371148">বন্ধ করা ট্যাব আবার খুলুন</translation>
-<translation id="7554643625247105821">Chrome ভার্সন চেক করা যাচ্ছে না</translation>
+<translation id="8073926857792047460">Saulium ভার্সন চেক করা যাচ্ছে না</translation>
 <translation id="7557508262441527045">সাইন-আউট করুন</translation>
 <translation id="7573665567024262965">আপনার ডিফল্ট অ্যাপ বেছে নিন</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" />টি ফাইল ডাউনলোড হয়েছে}one{<ph name="FILES_DOWNLOADED_MANY" />টি ফাইল ডাউনলোড হয়েছে}other{<ph name="FILES_DOWNLOADED_MANY" />টি ফাইল ডাউনলোড হয়েছে}}</translation>
@@ -1727,16 +1727,16 @@
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" />টি স্ট্যান্ডার্ড ট্যাব}one{<ph name="TABS_COUNT_MANY" />টি স্ট্যান্ডার্ড ট্যাব}other{<ph name="TABS_COUNT_MANY" />টি স্ট্যান্ডার্ড ট্যাব}}</translation>
 <translation id="7603168929588204083">ভুল তারিখ</translation>
 <translation id="7605594153474022051">সিঙ্ক কাজ করছে না</translation>
-<translation id="7608245556672190037">Chrome Finds অপ্ট-ইন সম্পূর্ণ স্ক্রিন জুড়ে খোলা হয়েছে</translation>
+<translation id="5656674205842708768">Saulium Finds অপ্ট-ইন সম্পূর্ণ স্ক্রিন জুড়ে খোলা হয়েছে</translation>
 <translation id="7612619742409846846">এই হিসেবে Google-এ সাইন-ইন করেছেন</translation>
 <translation id="7612989789287281429">আপনাকে সাইন-ইন করানো হচ্ছে…</translation>
-<translation id="7617512710641355143">Chrome ম্যানেজ করা হয়</translation>
+<translation id="1375179013997577377">Saulium ম্যানেজ করা হয়</translation>
 <translation id="7619072057915878432">নেটওয়ার্ক কানেক্ট হয়নি বলে <ph name="FILE_NAME" /> ডাউনলোড করা যায়নি।</translation>
-<translation id="7626032353295482388">Chrome এ স্বাগতম</translation>
+<translation id="4091243535051950917">Saulium এ স্বাগতম</translation>
 <translation id="7628417132421583481">Password Manager-এ যান</translation>
 <translation id="7630202231528827509">পরিষেবা প্রদানকারীর ইউআরএল</translation>
 <translation id="7638584964844754484">ত্রুটিপূর্ণ পাসফ্রেজ</translation>
-<translation id="764047009170754705">Chrome Finds অপ্ট-ইন বন্ধ করা হয়েছে</translation>
+<translation id="2765528647897195715">Saulium Finds অপ্ট-ইন বন্ধ করা হয়েছে</translation>
 <translation id="7645712301713737707">আপনার ব্রাউজারের একেবারে উপরে বা পাশে দেখানোর জন্য আপনার ট্যাব লেআউট কাস্টমাইজ করুন।</translation>
 <translation id="7646499124171960488">এর ফলে আপনি অসুরক্ষিত সাইট সম্পর্কে বিজ্ঞপ্তি পেতে পারেন</translation>
 <translation id="7655240423373329753">গত ৭ দিনে</translation>
@@ -1746,11 +1746,11 @@
 <translation id="7663320421139257046">চালিয়ে যেতে, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> এই সাইটের সাথে আপনার <ph name="FIELDS_STRING" /> শেয়ার করবে। এই সাইটের <ph name="BEGIN_LINK1" />গোপনীয়তা নীতি<ph name="END_LINK1" /> দেখুন।</translation>
 <translation id="766587987807204883">নিবন্ধগুলি এখানে দেখানো হয় এবং আপনি সেগুলি অফলাইনেও পড়তে পারেন</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> বন্ধ রয়েছে</translation>
-<translation id="767157537088426800">আপনার সব ডিভাইসে পাসওয়ার্ড ও আরও অনেক কিছু পেতে এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="5334435971075568785">আপনার সব ডিভাইসে পাসওয়ার্ড ও আরও অনেক কিছু পেতে এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="7682724950699840886">নিম্নলিখিত টিপ্স ব্যবহার করার চেষ্টা করুন: আপনার ডিভাইসে পর্যাপ্ত জায়গা আছে কিনা দেখে নিয়ে আবার এক্সপোর্ট করার চেষ্টা করুন।</translation>
-<translation id="7690596512217303514">আপনার ডিভাইসে Chrome খোলা যায়নি। এই সমস্যার সমাধান করতে, নিজের অ্যাপ স্টোর থেকে লেটেস্ট Chrome আপডেট ডাউনলোড করুন।</translation>
+<translation id="8343557775455825340">আপনার ডিভাইসে Saulium খোলা যায়নি। এই সমস্যার সমাধান করতে, নিজের অ্যাপ স্টোর থেকে লেটেস্ট Saulium আপডেট ডাউনলোড করুন।</translation>
 <translation id="7692761875510935111">ব্রাউজারে দ্রুত খুলুন। এই শর্টকার্ট এডিট করতে, টাচ করে ধরে রাখুন।</translation>
-<translation id="7695270712963178084">Chrome ফাইন্ডস</translation>
+<translation id="3341370423124941271">Saulium ফাইন্ডস</translation>
 <translation id="7695610746377249436">Google-সহ অন্যান্য সাইটগুলি নিজস্ব স্বেচ্ছামতে এই অনুরোধের উত্তর দেয়।</translation>
 <translation id="7697383401610880082">টেনে আনার হ্যান্ডেল</translation>
 <translation id="7698359219371678927"><ph name="APP_NAME" />-এ ইমেল আইডি তৈরি করুন</translation>
@@ -1758,7 +1758,7 @@
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />। <ph name="SUBSCRIPTION_NAME" /> মেম্বারশিপ।</translation>
 <translation id="7707922173985738739">মোবাইল ডেটা ব্যবহার করুন</translation>
 <translation id="7708994397325774423">আপনার সব পাসওয়ার্ড পেয়ে যান</translation>
-<translation id="7714077993070342304">Chrome মেনু খুলুন</translation>
+<translation id="6086740592478208930">Saulium মেনু খুলুন</translation>
 <translation id="7733878270780732638">ডিভাইসে পর্যাপ্ত জায়গা নেই।</translation>
 <translation id="7740287852186792672">সার্চ ফলাফল</translation>
 <translation id="7740996059027112821">মানক</translation>
@@ -1779,7 +1779,7 @@
 <translation id="7792388396321542707">শেয়ার করা বন্ধ করুন</translation>
 <translation id="780287761701992588">আপনার সবকটি ডিভাইসে, বুকমার্ক, পাসওয়ার্ড এবং আরও অনেক কিছু পান</translation>
 <translation id="780301667611848630">না থাক</translation>
-<translation id="7804364787702057554">Chrome-এ আপনার অ্যাকাউন্ট</translation>
+<translation id="4790701310153235986">Saulium-এ আপনার অ্যাকাউন্ট</translation>
 <translation id="7810647596859435254">এর মাধ্যমে খুলুন...</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{সব ফাইল, তালিকাতে ১টি ফাইল আছে}one{সব ফাইল, তালিকাতে #টি ফাইল আছে}other{সব ফাইল, তালিকাতে #টি ফাইল আছে}}</translation>
 <translation id="7815484226266492798">বড় স্ক্রিনশট নেওয়ার বোতাম</translation>
@@ -1802,7 +1802,7 @@
 <translation id="7866213166286285359">এখানে পৃষ্ঠা অনুবাদ করুন</translation>
 <translation id="7875915731392087153">ইমেল আইডি তৈরি করুন</translation>
 <translation id="7876243839304621966">সকল সরান</translation>
-<translation id="7886917304091689118">Chrome এ চালানো হচ্ছে</translation>
+<translation id="7287210608530560095">Saulium এ চালানো হচ্ছে</translation>
 <translation id="7887174313503389866">মূল গোপনীয়তা এবং নিরাপত্তা নিয়ন্ত্রণ সম্পর্কিত প্রোডাক্টটি ঘুরে দেখা বিকল্পে যান আরও বিকল্পের জন্য, আলাদা আলাদা সেটিংসে যান।</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{আপনার সংস্থার মাধ্যমে ১টি ব্লক করা হয়েছে}one{আপনার সংস্থার মাধ্যমে #টি ব্লক করা হয়েছে}other{আপনার সংস্থার মাধ্যমে #টি ব্লক করা হয়েছে}}</translation>
 <translation id="7914399737746719723">অ্যাপ ইনস্টল করা হয়েছে</translation>
@@ -1810,7 +1810,7 @@
 <translation id="7919123827536834358">এই ভাষাগুলি অটোমেটিক অনুবাদ করা হবে</translation>
 <translation id="7926975587469166629">কার্ডের বিশেষ নাম</translation>
 <translation id="7927073875790626822">XR</translation>
-<translation id="7929587383660661825">Chrome এমন সব সাইটের অনুমতি অটোমেটিক সরিয়ে দেয় যেগুলি বিজ্ঞপ্তি পাঠানোর সুবিধার অপব্যবহার করে অথবা যেখানে আপনি সম্প্রতি ভিজিট করেননি</translation>
+<translation id="6012236759941862461">Saulium এমন সব সাইটের অনুমতি অটোমেটিক সরিয়ে দেয় যেগুলি বিজ্ঞপ্তি পাঠানোর সুবিধার অপব্যবহার করে অথবা যেখানে আপনি সম্প্রতি ভিজিট করেননি</translation>
 <translation id="7934668619883965330">ফাইল ডাউনলোড করা যাচ্ছে না। ফাইলের ফর্ম্যাট কাজ করে না।</translation>
 <translation id="7951102827450076904">সবসময় ডাউনলোড করা পিডিএফ খুলুন</translation>
 <translation id="7952148074468405586"><ph name="BEGIN_LINK" />আপনার সংস্থা কোন তথ্য দেখতে বা ম্যানেজ করতে পারে<ph name="END_LINK" /> সেই সম্পর্কে আরও জানুন</translation>
@@ -1825,7 +1825,7 @@
 <translation id="7968982339740310781">বিশদ বিবরণ দেখুন</translation>
 <translation id="7969391000881506217">মেয়াদ সমাপ্তির তারিখ*</translation>
 <translation id="7977451675950311423">আপনি যদি এমন কোনও পাসওয়ার্ড ব্যবহার করেন যা ডেটার নিরাপত্তা লঙ্ঘনের কারণে সুরক্ষিত নয়, সেক্ষেত্রে এটি আপনাকে সতর্ক করে।</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium এইসব অনুমতি সরিয়ে দিয়েছে কারণ আপনি সম্প্রতি দেখেননি</translation>
 <translation id="799576009106109668">আপনি আরও দ্রুত ব্রাউজ করবেন কারণ, আপনার বর্তমান ওয়েবপেজ দেখার উপরে ভিত্তি করে কন্টেন্ট নিজে থেকে লোড হয়</translation>
 <translation id="7997875520309653083">ফিরে যেতে স্ক্রিনের ডানদিকের প্রান্ত থেকে সোয়াইপ করুন</translation>
 <translation id="7998918019931843664">বন্ধ হওয়া ট্যাব আবার খুলুন</translation>
@@ -1840,34 +1840,34 @@
 <translation id="8030852056903932865">অনুমতি দিন</translation>
 <translation id="8032569120109842252">ফলো করছেন</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, বেছে নেওয়া মিউট করা ছদ্মবেশী ট্যাব</translation>
-<translation id="8036587585440959897">কিছু এক্সটেনশন Chrome-এ সার্চ ইঞ্জিন যোগ করতে পারে।</translation>
+<translation id="6089517456754973132">কিছু এক্সটেনশন Saulium-এ সার্চ ইঞ্জিন যোগ করতে পারে।</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> দিন বাকি আছে</translation>
 <translation id="8037801708772278989">এখনই চেক করা হয়েছে</translation>
 <translation id="8038975372993801438">সময়সীমা অনুযায়ী ফিল্টার করুন</translation>
 <translation id="804335162455518893">এসডি কার্ড পাওয়া যায়নি</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" />টি ছদ্মবেশী ট্যাব}one{<ph name="TAB_COUNT_NORMAL" />টি ছদ্মবেশী ট্যাব}other{<ph name="TAB_COUNT_NORMAL" />টি ছদ্মবেশী ট্যাব}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> এমবি উপলভ্য</translation>
-<translation id="8058746566562539958">নতুন Chrome ট্যাবে খুলুন</translation>
+<translation id="76119167099742362">নতুন Saulium ট্যাবে খুলুন</translation>
 <translation id="8062594758852531064">এক্সটেনডেড প্রিলোডিং:</translation>
 <translation id="8063895661287329888">বুকমার্ক যোগ করতে ব্যর্থ হয়েছে।</translation>
 <translation id="8064081231614696741">অন্য ফোল্ডার বেছে নিন</translation>
 <translation id="8066816452984416180">এই পৃষ্ঠা দ্রুত বুকমার্ক করুন। এই শর্টকার্ট এডিট করতে, টাচ করে ধরে রাখুন।</translation>
 <translation id="8068041627541121907">Gemini আপনার মাইক্রোফোন ব্যবহার করতে চায়</translation>
-<translation id="8072436850275034464">আপনি Chrome ব্যবহার করেন এমন যেকোনও জায়গা থেকে সম্প্রতি বন্ধ করা ট্যাব আবার খুলতে পারবেন</translation>
+<translation id="7318245651787001991">আপনি Saulium ব্যবহার করেন এমন যেকোনও জায়গা থেকে সম্প্রতি বন্ধ করা ট্যাব আবার খুলতে পারবেন</translation>
 <translation id="8073388330009372546">নতুন ট্যাবে ছবি খুলুন</translation>
 <translation id="8076492880354921740">ট্যাবগুলি</translation>
 <translation id="8078096376109663956">শুধুমাত্র টেক্সট শেয়ার করুন</translation>
 <translation id="8078348702936632821">এই শর্টকার্ট পিন করুন</translation>
 <translation id="8079031581361219619">সাইটটি রিলোড করবেন?</translation>
 <translation id="8084285576995584326">আপনার Google অ্যাকাউন্টের ডেটা নিয়ন্ত্রণ করুন</translation>
-<translation id="8084864785646838999">আপনার কিছু ইতিহাস এখানে নাও দেখা যেতে পারে। আপনার সব Chrome ইতিহাস দেখতে, সম্পূর্ণ Chrome ইতিহাস খুলুন। এছাড়াও, <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> লিঙ্কে আপনার Google অ্যাকাউন্টের অন্যান্য ধরনের ব্রাউজিং ইতিহাস থাকতে পারে।</translation>
+<translation id="5514568139208178579">আপনার কিছু ইতিহাস এখানে নাও দেখা যেতে পারে। আপনার সব Saulium ইতিহাস দেখতে, সম্পূর্ণ Saulium ইতিহাস খুলুন। এছাড়াও, <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /> লিঙ্কে আপনার Google অ্যাকাউন্টের অন্যান্য ধরনের ব্রাউজিং ইতিহাস থাকতে পারে।</translation>
 <translation id="8088176524274673045">কাছাকাছি আছেন এমন ব্যক্তির সাথে শেয়ার করতে তাকে এই QR কোড স্ক্যান করতে দিন</translation>
 <translation id="8090732854597034573">সাহায্যের প্রয়োজন হলে, অভিভাবককে জিজ্ঞাসা করো</translation>
 <translation id="8101414242770404289"><ph name="TIME_PERIOD" />-এ কোনও ট্যাব নেই</translation>
 <translation id="810433609302852">পরামর্শ বিজ্ঞপ্তি ফিচার প্রোমো ও ব্যবহারের ধাপ নিচে দেওয়া শিট</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Chrome-এর ফিচার ও পারফর্ম্যান্স আরও উন্নত করে তুলতে সাহায্য করুন</translation>
-<translation id="8110087112193408731">ডিজিটাল ওয়েলবিং-এ আপনার Chrome অ্যাক্টিভিটি দেখতে চান?</translation>
+<translation id="9126896142850903942">Saulium-এর ফিচার ও পারফর্ম্যান্স আরও উন্নত করে তুলতে সাহায্য করুন</translation>
+<translation id="6873087727341951852">ডিজিটাল ওয়েলবিং-এ আপনার Saulium অ্যাক্টিভিটি দেখতে চান?</translation>
 <translation id="8118117428362942925">সাহায্যের প্রয়োজন হলে, অভিভাবককে জিজ্ঞাসা করো (<ph name="PARENT_NAME" />)</translation>
 <translation id="8120286190326371840">এই ডিভাইসে চুরি হয়ে যাওয়া পাসওয়ার্ড নেই</translation>
 <translation id="8122623268651408616">সবচেয়ে নতুন অনুযায়ী সাজানো হচ্ছে</translation>
@@ -1913,7 +1913,7 @@
 <translation id="8259179246279078674">প্রিলোড করা পৃষ্ঠা এনক্রিপ্ট করা থাকে বলে সেটির কন্টেন্ট Google জানতে পারে না। কোন সাইট ব্যক্তিগতভাবে প্রিলোড করা হয়েছে সেটি Google সার্ভার জানতে পারে। এই তথ্য শুধু পৃষ্ঠা প্রিলোড করার জন্য ব্যবহার করা হয় এবং আপনার Google অ্যাকাউন্টের অন্য তথ্যের সাথে যুক্ত থাকে না।</translation>
 <translation id="8261506727792406068">মুছুন</translation>
 <translation id="82619448491672958">অন্যান্য ট্যাব দেখুন</translation>
-<translation id="8265730590513812063">Chrome মেনু খুলুন</translation>
+<translation id="6526063653881878724">Saulium মেনু খুলুন</translation>
 <translation id="8266753737658117282"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> ব্যবহার করে চালিয়ে যান</translation>
 <translation id="8266862848225348053">যেখানে ডাউনলোড হবে</translation>
 <translation id="8271267069224406035">স্প্যাম হিসেবে অভিযোগ করুন</translation>
@@ -1943,14 +1943,14 @@
 <translation id="8393700583063109961">বার্তা পাঠান</translation>
 <translation id="8398389123831319859">ছদ্মবেশী মোডে পরিবর্তন করতে ডবল ট্যাপ করে ধরে রাখুন</translation>
 <translation id="8401904657382223224">হোস্ট অনুযায়ী ফিল্টার করুন</translation>
-<translation id="8412037385861858490">Chrome-এ আপনার কাজ সুরক্ষিত রাখতে, আপনি যখন Chrome-এ সাইন-ইন করবেন, তখন আপনার সংস্থা নির্দিষ্ট কিছু তথ্য দেখতে বা ম্যানেজ করতে পারবে। <ph name="BEGIN_LINK" />আরও জানুন<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Saulium-এ আপনার কাজ সুরক্ষিত রাখতে, আপনি যখন Saulium-এ সাইন-ইন করবেন, তখন আপনার সংস্থা নির্দিষ্ট কিছু তথ্য দেখতে বা ম্যানেজ করতে পারবে। <ph name="BEGIN_LINK" />আরও জানুন<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">সম্পূর্ণ ইতিহাস দেখান</translation>
-<translation id="8413795581997394485">এই মোড বিপজ্জনক হতে পারে এমন সাইট, ডাউনলোড ও এক্সটেনশন থেকে সুরক্ষিত রাখে। আপনি কোনও সাইট দেখলে, Chrome সেই সাইটের URL-এর অস্পষ্ট অংশ গোপনীয়তা সার্ভারের মাধ্যমে Google-এ পাঠায়। এই সার্ভার আপনার IP অ্যাড্রেস লুকিয়ে রাখে। সাইটে সন্দেহজনক কিছু পাওয়া গেলে, সম্পূর্ণ URL ও পৃষ্ঠার কন্টেন্টের কিছু অংশও পাঠানো হয়।</translation>
+<translation id="218714521281882484">এই মোড বিপজ্জনক হতে পারে এমন সাইট, ডাউনলোড ও এক্সটেনশন থেকে সুরক্ষিত রাখে। আপনি কোনও সাইট দেখলে, Saulium সেই সাইটের URL-এর অস্পষ্ট অংশ গোপনীয়তা সার্ভারের মাধ্যমে Google-এ পাঠায়। এই সার্ভার আপনার IP অ্যাড্রেস লুকিয়ে রাখে। সাইটে সন্দেহজনক কিছু পাওয়া গেলে, সম্পূর্ণ URL ও পৃষ্ঠার কন্টেন্টের কিছু অংশও পাঠানো হয়।</translation>
 <translation id="8414396119627470038"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-এর মাধ্যমে <ph name="SITE_ETLD_PLUS_ONE" />-এ সাইন-ইন করুন</translation>
 <translation id="8419144699778179708">ইতিহাস মুছে ফেলে, এর মধ্যে সার্চ বক্সও অন্তর্ভুক্ত</translation>
 <translation id="8419244640277402268">অন্তর্ভুক্ত করুন</translation>
 <translation id="8422250855136581222">এই ডিভাইসে কোনও ট্যাব নেই</translation>
-<translation id="842386925677997438">Chrome-এর নিরাপত্তা টুল</translation>
+<translation id="1913852383802375130">Saulium-এর নিরাপত্তা টুল</translation>
 <translation id="8427875596167638501">প্রিভিউ ট্যাব অর্ধেক খোলা আছে</translation>
 <translation id="8428213095426709021">সেটিংস</translation>
 <translation id="8430824733382774043">শুধুমাত্র স্ক্রিনশট শেয়ার করুন</translation>
@@ -1958,7 +1958,7 @@
 <translation id="8438566539970814960">সার্চ এবং ব্রাউজিং অভিজ্ঞতা আরও উন্নত করুন</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> - ভাষা ডাউনলোড করা হয়েছে, <ph name="APP_NAME" /> রিস্টার্ট করুন।</translation>
 <translation id="8442258441309440798">কোনও খবর উপলভ্য নেই</translation>
-<translation id="8443209985646068659">Chrome আপডেট হচ্ছে না</translation>
+<translation id="7053364503669129654">Saulium আপডেট হচ্ছে না</translation>
 <translation id="8443600937324357591">অন্য উইন্ডোতে ট্যাব সরিয়ে নিয়ে যান</translation>
 <translation id="8445448999790540984">পাসওয়ার্ড এক্সপোর্ট করা যাচ্ছে না</translation>
 <translation id="8446884382197647889">আরও জানুন</translation>
@@ -1968,7 +1968,7 @@
 <translation id="8455675988389029454">আপনার সবকটি ডিভাইসে, বুকমার্ক, পাসওয়ার্ড এবং আরও অনেক কিছু পান</translation>
 <translation id="8458341576712814616">শর্টকাট</translation>
 <translation id="8458413889418591446">আপনার দেখা সাইটে দ্রুত ফিরে যেতে, ইতিহাস ও ট্যাব সিঙ্ক করুন</translation>
-<translation id="84594714173170813">আপনার Google অ্যাকাউন্টে Chrome ডেটা ব্যবহার করা চালিয়ে যান</translation>
+<translation id="2678728550805422527">আপনার Google অ্যাকাউন্টে Saulium ডেটা ব্যবহার করা চালিয়ে যান</translation>
 <translation id="8460008946585880786">একটি ট্যাব টেনে এনে অন্যটির উপরে রাখুন</translation>
 <translation id="8460448946170646641">মূল গোপনীয়তা এবং নিরাপত্তা নিয়ন্ত্রণ পর্যালোচনা করুন</translation>
 <translation id="8460932807646981183">সার্চ ইঞ্জিন এবং সাইট সার্চ করা ম্যানেজ করুন</translation>
@@ -1977,7 +1977,7 @@
 <translation id="8473863474539038330">ঠিকানা ও আরও অনেককিছু</translation>
 <translation id="847433688444405067">ডিভাইস জুড়ে ব্রাউজ করা</translation>
 <translation id="8477178913400731244">ডেটা মুছুন</translation>
-<translation id="8481771036036087705">Chrome Finds অপ্ট-ইন অর্ধেক স্ক্রিন জুড়ে খোলা হয়েছে</translation>
+<translation id="5573573786579451158">Saulium Finds অপ্ট-ইন অর্ধেক স্ক্রিন জুড়ে খোলা হয়েছে</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">কোনও ইনঅ্যাক্টিভ উইন্ডো নেই</translation>
 <translation id="8493948351860045254">জায়গা ফাঁকা করুন</translation>
@@ -1993,7 +1993,7 @@
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া পিন করা ছবির-মধ্যে-ছবি ট্যাব</translation>
 <translation id="8540136935098276800">সঠিকভাবে ফর্ম্যাট করা একটি ইউআরএল লিখুন</translation>
 <translation id="854522910157234410">এই পৃষ্ঠাটি খুলুন</translation>
-<translation id="8551513938758868521">আপনি Chrome ছেড়ে বেরিয়ে আসার সময়, 'ছদ্মবেশী' ট্যাব লক করুন</translation>
+<translation id="3758186583818760252">আপনি Saulium ছেড়ে বেরিয়ে আসার সময়, 'ছদ্মবেশী' ট্যাব লক করুন</translation>
 <translation id="8559990750235505898">অন্য ভাষাতে পৃষ্ঠা অনুবাদ করার প্রস্তাব দিন</translation>
 <translation id="8560602726703398413">Bookmarks থেকে আপনার পড়ার তালিকা খুঁজে নিন</translation>
 <translation id="85618473456579127">উপরে ডানদিকে থাকা 'প্রোফাইল' বিকল্পে ট্যাপ করুন</translation>
@@ -2002,25 +2002,25 @@
 <translation id="8570677896027847510">ফাইল নিরাপদে ডাউনলোড করা যাচ্ছে না</translation>
 <translation id="8571213806525832805">গত ৪ সপ্তাহ</translation>
 <translation id="8580435650274205305">মেয়াদ সমাপ্তির তারিখ, প্রয়োজন</translation>
-<translation id="8584698523080138290">আপনার Chrome সাথেই রাখুন</translation>
+<translation id="7024742705546808308">আপনার Saulium সাথেই রাখুন</translation>
 <translation id="8585103689515290060">অটোফিল পরিষেবা</translation>
-<translation id="8586116786993312006">Chrome-এ ব্রাউজ করা ডেটা মুছতে ট্যাপ করুন</translation>
+<translation id="7107352404802007401">Saulium-এ ব্রাউজ করা ডেটা মুছতে ট্যাপ করুন</translation>
 <translation id="859046281437143747">'আরও বিকল্প' বোতাম থেকে দাম ট্র্যাক করুন</translation>
 <translation id="859064343657890103"><ph name="TAB_GROUP_TITLE" /> ট্যাব গ্রুপ মুছে দেওয়া হয়েছে</translation>
 <translation id="860043288473659153">কার্ডধারকের নাম</translation>
-<translation id="8602358303461588329">Chrome-এ সাইন-ইন করার পৃষ্ঠা বন্ধ করা আছে।</translation>
+<translation id="1436319371903381519">Saulium-এ সাইন-ইন করার পৃষ্ঠা বন্ধ করা আছে।</translation>
 <translation id="860282621117673749">দাম কমার বিজ্ঞপ্তি</translation>
 <translation id="8611922158252451755">লিঙ্কটির অ্যাক্সেস আছে এমন যেকোনও ব্যক্তি, সব ট্যাব এডিট করতে পারবেন, তাই ভেবেচিন্তে শেয়ার করুন। ৪৮ ঘণ্টার মধ্যে লিঙ্কের মেয়াদ শেষ হয়ে যাবে।</translation>
 <translation id="8616006591992756292"><ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />-এ আপনার Google অ্যাকাউন্টের অন্যান্য ধরনের ব্রাউজিংয়ের ইতিহাস থাকতে পারে।</translation>
 <translation id="8622145666696249878">Google Search AI মোড ও কানেক্ট করা অ্যাপ</translation>
 <translation id="8626572875733549102"><ph name="LANGUAGE" /> ভাষায় অনুবাদ করুন</translation>
-<translation id="8629093325209491835">'Chrome মেনু &gt; সেটিংস' বিকল্প খুলুন</translation>
+<translation id="2724427073610762371">'Saulium মেনু &gt; সেটিংস' বিকল্প খুলুন</translation>
 <translation id="8634050254805484913">সংকীর্ণ স্ক্রিনে লুকানো থাকে</translation>
 <translation id="8635399646025169806">ট্যাব গ্রুপ রেখে দেবেন?</translation>
 <translation id="8636825310635137004">আপনার অন্য ডিভাইসগুলি থেকে আপনার ট্যাবগুলি পেতে, সিঙ্ক চালু করুন।</translation>
 <translation id="8639963783467694461">স্বতঃপূর্ণ সেটিংস</translation>
-<translation id="8642256427178803328">Chrome থেকে বেরিয়ে আসার সময় ছদ্মবেশী ট্যাব লক করার বিকল্প টগল করুন</translation>
-<translation id="8644482734962137770">Chrome ব্যবহার করার জন্য Gemini-কে অনুমতি দিতে হবে</translation>
+<translation id="7916787086044785464">Saulium থেকে বেরিয়ে আসার সময় ছদ্মবেশী ট্যাব লক করার বিকল্প টগল করুন</translation>
+<translation id="9016994599341136803">Saulium ব্যবহার করার জন্য Gemini-কে অনুমতি দিতে হবে</translation>
 <translation id="8653883575875371543">টুলবারে Gemini দেখুন</translation>
 <translation id="8662474268934425487"><ph name="SITE_ETLD_PLUS_ONE" />-এ সাইন-ইন করুন</translation>
 <translation id="8664979001105139458">ফাইলের নামটি আগে থেকেই আছে</translation>
@@ -2037,7 +2037,7 @@
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> বন্ধ করা হবে</translation>
 <translation id="8723453889042591629">এই পৃষ্ঠাটি দ্রুত অনুবাদ করুন। এই শর্টকার্ট এডিট করতে, টাচ করে ধরে থাকুন।</translation>
 <translation id="8725066075913043281">আবার চেষ্টা করুন</translation>
-<translation id="8727043961453758442">Chrome থেকে সবচেয়ে বেশি সুবিধা পান</translation>
+<translation id="1023254228725788259">Saulium থেকে সবচেয়ে বেশি সুবিধা পান</translation>
 <translation id="8728810647305130936">নতুন ট্যাব খুলুন</translation>
 <translation id="8731268612289859741">সিকিউরিটি কোড</translation>
 <translation id="8738163682604285902">রিডিং মোড খুলতে চান?</translation>
@@ -2046,8 +2046,8 @@
 <translation id="874918643257405732">এই ট্যাব বুকমার্ক করুন</translation>
 <translation id="8754448020583829686">লিঙ্ক ছাড়া কপি করুন</translation>
 <translation id="8756969031206844760">পাসওয়ার্ড আপডেট করবেন?</translation>
-<translation id="8765470054473112089">আপনি যখন অ্যাড্রেস বার বা সার্চ বক্সে টাইপ করেন, তখন আরও ভালো পরামর্শ পেতে Chrome আপনি যা টাইপ করেন তা আপনার ডিফল্ট সার্চ ইঞ্জিনে পাঠায়। এটি ছদ্মবেশী মোডে বন্ধ আছে।</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome একটি দুর্বল পাসওয়ার্ড খুঁজে পেয়েছে যেটি আপনি শক্তিশালী করতে পারবেন}one{Chrome #টি দুর্বল পাসওয়ার্ড খুঁজে পেয়েছে যেটি আপনি শক্তিশালী করতে পারবেন}other{Chrome #টি দুর্বল পাসওয়ার্ড খুঁজে পেয়েছে যেটি আপনি শক্তিশালী করতে পারবেন}}</translation>
+<translation id="3466212910935332964">আপনি যখন অ্যাড্রেস বার বা সার্চ বক্সে টাইপ করেন, তখন আরও ভালো পরামর্শ পেতে Saulium আপনি যা টাইপ করেন তা আপনার ডিফল্ট সার্চ ইঞ্জিনে পাঠায়। এটি ছদ্মবেশী মোডে বন্ধ আছে।</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium একটি দুর্বল পাসওয়ার্ড খুঁজে পেয়েছে যেটি আপনি শক্তিশালী করতে পারবেন}one{Saulium #টি দুর্বল পাসওয়ার্ড খুঁজে পেয়েছে যেটি আপনি শক্তিশালী করতে পারবেন}other{Saulium #টি দুর্বল পাসওয়ার্ড খুঁজে পেয়েছে যেটি আপনি শক্তিশালী করতে পারবেন}}</translation>
 <translation id="8766529642647037772">এই ধরনের হাইলাইট করা লিঙ্ক তৈরি করতে চান?</translation>
 <translation id="8769783688897433958">সাইটের তথ্য ও অনুমতি দেখুন</translation>
 <translation id="8786293874273448556"><ph name="COUNT" />টি এক্সটেনশন রান করানোর জন্য <ph name="WEBSITE" />-এর আপনার অনুমতি প্রয়োজন</translation>
@@ -2057,7 +2057,7 @@
 <translation id="8803526663383843427">যখন চালু থাকে</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{আপনার Google অ্যাকাউন্ট <ph name="ACCOUNT_EMAIL" />-এ আইটেম সেভ করা হয়েছে।}one{আপনার Google অ্যাকাউন্ট <ph name="ACCOUNT_EMAIL" />-এ আইটেম সেভ করা হয়েছে।}other{আপনার Google অ্যাকাউন্ট <ph name="ACCOUNT_EMAIL" />-এ আইটেম সেভ করা হয়েছে।}}</translation>
 <translation id="8804742093141782941">গ্রুপ রেখে দিন</translation>
-<translation id="880967149107462122">Chrome 'সেটিংস'-এ যান</translation>
+<translation id="8070222636726928889">Saulium 'সেটিংস'-এ যান</translation>
 <translation id="8812260976093120287">কিছু ওয়েবসাইটে আপনি উপরের সমর্থিত পেমেন্ট অ্যাপ্লিকেশান দিয়ে অর্থপ্রদান করতে পারেন।</translation>
 <translation id="8816556050903368450">এই লিঙ্কটি সহ: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">ট্যাব কন্টেন্ট প্রিভিউ করার বিকল্প উপলভ্য নেই।</translation>
@@ -2072,7 +2072,7 @@
 <translation id="8856607253650333758">বিবরণ পান</translation>
 <translation id="8863714995118816041"><ph name="SITE_NAME" />-এর জন্য আবার অনুমতি দেওয়া হয়েছে</translation>
 <translation id="8864055848767439877"><ph name="APP_NAME" />-এর সাথে <ph name="TAB_NAME" /> শেয়ার করা হচ্ছে</translation>
-<translation id="8865415417596392024">আপনার অ্যাকাউন্টের Chrome ডেটা</translation>
+<translation id="7463236835816626681">আপনার অ্যাকাউন্টের Saulium ডেটা</translation>
 <translation id="886968456388055613">কে ব্রাউজ করেছেন সেই অনুযায়ী ফিল্টার করুন</translation>
 <translation id="8872506776304248286">অ্যাপ্লিকেশানে খুলুন</translation>
 <translation id="8880275451109933094">টু-পেজ ভিউ</translation>
@@ -2087,7 +2087,7 @@
 <translation id="8922289737868596582">পৃষ্ঠাগুলি অফলাইনে ব্যবহার করতে সেগুলি আরও বিকল্প বোতাম থেকে ডাউনলোড করুন</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />আরও জানুন<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> ভাষা প্রস্তুত</translation>
-<translation id="8937772741022875483">ডিজিটাল ওয়েলবিয়িং থেকে আপনার Chrome অ্যাক্টিভিটি সরিয়ে দিতে চান?</translation>
+<translation id="8234907766150593988">ডিজিটাল ওয়েলবিয়িং থেকে আপনার Saulium অ্যাক্টিভিটি সরিয়ে দিতে চান?</translation>
 <translation id="8942627711005830162">অন্য উইন্ডোতে খুলুন</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> - এই ভাষাটি ডাউনলোড করা যায়নি। পরে আবার চেষ্টা করুন।</translation>
 <translation id="8945348199139712719">কপি করা টেক্সট পেস্ট করুন এবং সেখানে নেভিগেট করুন</translation>
@@ -2101,32 +2101,32 @@
 <translation id="8970887620466824814">কিছু সমস্যা হয়েছে।</translation>
 <translation id="8972098258593396643">ডিফল্ট ফোল্ডারে ডাউনলোড করবেন?</translation>
 <translation id="8987736167266086032">আপনি যেখানে ছেড়ে গিয়েছিলেন সেখান থেকে শুরু করুন</translation>
-<translation id="8992769679401294069">পাসফ্রেজ ব্যবহার করে আপনার ডেটা এনক্রিপ্ট করা হয়েছে। আপনার Google অ্যাকাউন্টে Chrome সম্পর্কিত ডেটা ব্যবহার ও সেভ করতে এটি লিখুন।</translation>
+<translation id="6509468700956741793">পাসফ্রেজ ব্যবহার করে আপনার ডেটা এনক্রিপ্ট করা হয়েছে। আপনার Google অ্যাকাউন্টে Saulium সম্পর্কিত ডেটা ব্যবহার ও সেভ করতে এটি লিখুন।</translation>
 <translation id="8993760627012879038">ছদ্মবেশী মোডে একটি নতুন ট্যাব খুলুন</translation>
 <translation id="8995521496079646922">আপনার বেছে নেওয়া অ্যাপ ডিফল্ট হিসেবে ব্যবহার করা হবে। আপনার বেছে নেওয়া কোনও অ্যাপ আগে থেকে ডিভাইসে না থাকলে, একটু পরেই তা ডাউনলোড করা হবে।</translation>
 <translation id="8996847606757455498">অন্য একটি পরিষেবা প্রদানকারী বেছে নিন</translation>
 <translation id="8998837250940831980">ট্যাব ছোট করা যায়নি। পরে আবার চেষ্টা করুন।</translation>
 <translation id="9000089900434778519"><ph name="DSE_NAME" /> হল আপনার সার্চ ইঞ্জিনের নাম। এক্ষেত্রে প্রযোজ্য হলে, আপনার সার্চ ইতিহাস মোছার জন্য সেটির নির্দেশাবলী দেখুন।</translation>
-<translation id="9001604755921395912">ছদ্মবেশী Chrome ট্যাবে খুলুন</translation>
+<translation id="3794801028801786131">ছদ্মবেশী Saulium ট্যাবে খুলুন</translation>
 <translation id="9010094279589497751">প্রয়োজন হলেই দ্রুত Gemini খুলুন</translation>
 <translation id="9012585441087414258">বিপজ্জনক হতে পারে এমন সাইট, ডাউনলোড ও এক্সটেনশন থেকে সুরক্ষিত রাখে। কোনও পৃষ্ঠাতে সন্দেহজনক কিছু পাওয়া গেলে, URL ও পৃষ্ঠার কন্টেন্টের কিছু অংশ Google Safe Browsing-এ পাঠানো হয়।</translation>
 <translation id="9015111999662965458">এই ডিভাইসের নিরাপদ ব্যবহার সুনিশ্চিত করতে, আপনার প্রতিষ্ঠানকে, ডিভাইসের অপারেটিং সিস্টেম, ব্রাউজার ও সেটিংস এবং এতে কোন কোন সফ্টওয়্যার ইনস্টল করা আছে, সে ব্যাপারে বিভিন্ন তথ্য দেখতে হতে পারে</translation>
 <translation id="9019199799064251516">গাড়ির প্রোফাইল লক ছাড়াই চালিয়ে যেতে চান?</translation>
 <translation id="9022774213089566801">আপনি প্রায়ই দেখেন</translation>
-<translation id="9024318700713112071">আপনার ডিফল্ট ব্রাউজার হিসেবে Chrome সেট করুন</translation>
+<translation id="7990395882231134838">আপনার ডিফল্ট ব্রাউজার হিসেবে Saulium সেট করুন</translation>
 <translation id="9027728231343310283"><ph name="SITE" />-কে দেওয়া অনুমতি প্রত্যাহার করুন</translation>
 <translation id="9035378196785279980">এখানে যান\u2026</translation>
 <translation id="9038316201889095704">সেভ না করা পরিবর্তন থাকলে পৃষ্ঠায় খোঁজার সুবিধা বন্ধ থাকে।</translation>
 <translation id="904146253922032365">ট্যাব ভার্টিক্যালি দেখতে টাচ করে হোল্ড করুন</translation>
 <translation id="9042893549633094279">গোপনীয়তা এবং নিরাপত্তা</translation>
-<translation id="9047347135558855162">Chrome-এ দ্রুত সার্চ করুন</translation>
+<translation id="6743522563461811347">Saulium-এ দ্রুত সার্চ করুন</translation>
 <translation id="9050666287014529139">পাসফ্রেজ</translation>
 <translation id="9057030985451135243">শেয়ার করা ট্যাব গ্রুপ সম্পর্কে আরও জানুন</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, বেছে নেওয়া পিন করা ছবির-মধ্যে-ছবি ট্যাব</translation>
 <translation id="9063400323119781058">আনসাবস্ক্রাইব করা হয়েছে</translation>
 <translation id="9063523880881406963">ডেস্কটপ সাইটের অনুরোধ বন্ধ করুন</translation>
 <translation id="9065203028668620118">সম্পাদনা</translation>
-<translation id="9065383040763568503">Chrome গুরুত্বহীন বলে মনে করে এমন সেভ করা ডেটা (যেমন, সেটিংস সেভ করা নেই এমন সাইট অথবা আপনি ঘনঘন দেখেন না এমন সাইট)</translation>
+<translation id="2015965869110495422">Saulium গুরুত্বহীন বলে মনে করে এমন সেভ করা ডেটা (যেমন, সেটিংস সেভ করা নেই এমন সাইট অথবা আপনি ঘনঘন দেখেন না এমন সাইট)</translation>
 <translation id="9067341854474068781">সম্পূর্ণ স্ক্রিন জুড়ে কোনও পাসকী শিট খোলা নেই</translation>
 <translation id="906781307897697745"><ph name="PRODUCT_NAME" />-এ</translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, একাধিক বেছে নেওয়া পিন করা অডিবল ছদ্মবেশী ট্যাব</translation>
@@ -2137,8 +2137,8 @@
 <translation id="9074739597929991885">ব্লুটুথ</translation>
 <translation id="9081543426177426948">ছদ্মবেশী মোডে যেসব সাইট ঘুরে দেখেন, সেগুলি সেভ হয় না</translation>
 <translation id="9086455579313502267">নেটওয়ার্কটি অ্যাক্সেস করতে অক্ষম</translation>
-<translation id="9093915805850895575">Chrome উইন্ডোতে খুলুন</translation>
-<translation id="909756639352028172">সবচেয়ে বেশি পছন্দমতো অভিজ্ঞতা পেতে, 'ওয়েব ও অ্যাপ অ্যাক্টিভিটি' সেটিং ও লিঙ্ক করা Google পরিষেবায় Chrome অন্তর্ভুক্ত করুন</translation>
+<translation id="1007388501703988306">Saulium উইন্ডোতে খুলুন</translation>
+<translation id="1438554983318736670">সবচেয়ে বেশি পছন্দমতো অভিজ্ঞতা পেতে, 'ওয়েব ও অ্যাপ অ্যাক্টিভিটি' সেটিং ও লিঙ্ক করা Google পরিষেবায় Saulium অন্তর্ভুক্ত করুন</translation>
 <translation id="9099674669267916096">পৃষ্ঠার সংখ্যা</translation>
 <translation id="9100610230175265781">পাসফ্রেজের প্রয়োজন</translation>
 <translation id="9101137867221042551">ম্যানেজমেন্ট</translation>
@@ -2159,14 +2159,14 @@
 <translation id="916607977885256133">ছবির-মধ্যে-ছবি</translation>
 <translation id="9168847423516963845">অ্যাড্রেস বার নিচে সরান</translation>
 <translation id="9169507124922466868">নেভিগেশনের ইতিহাস অর্ধেক খোলা রয়েছে</translation>
-<translation id="9174218240999351230">আপনার টাস্ক সম্পূর্ণ করতে, Gemini-কে এই ডিভাইসে Chrome অটো ব্রাউজ ব্যবহার করতে দিন</translation>
-<translation id="9183563643084679152">Chrome-এ সাইন-ইন করার জন্য আপনি একটি QR কোড স্ক্যান করেছেন। আপনি এই অ্যাকাউন্ট থেকে পাসওয়ার্ড, বুকমার্ক ও আরও অনেক কিছু পাবেন।</translation>
+<translation id="1467006892270961946">আপনার টাস্ক সম্পূর্ণ করতে, Gemini-কে এই ডিভাইসে Saulium অটো ব্রাউজ ব্যবহার করতে দিন</translation>
+<translation id="7218813329435351985">Saulium-এ সাইন-ইন করার জন্য আপনি একটি QR কোড স্ক্যান করেছেন। আপনি এই অ্যাকাউন্ট থেকে পাসওয়ার্ড, বুকমার্ক ও আরও অনেক কিছু পাবেন।</translation>
 <translation id="9189607089796819144">আপনি কি তবুও "<ph name="FILE_NAME" />" (<ph name="FILE_SIZE" />) ডাউনলোড করতে চান?</translation>
 <translation id="9190276265094487094">আপনার সিঙ্ক করা সব ডিভাইসে ইতিহাস সেভ হবে, তাই আপনার আগের করা কাজ চালিয়ে যেতে পারবেন</translation>
 <translation id="9190355771000652811">সার্চ ইঞ্জিন এবং সাইট সার্চের শর্টকাট চালু করতে অ্যাড্রেস বারে এই কীবোর্ড শর্টকাট ব্যবহার করুন।</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, পিন করা বেছে নেওয়া ছদ্মবেশী ট্যাব</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{১ মিনিট আগে চেক করা হয়েছে}one{# মিনিট আগে চেক করা হয়েছে}other{# মিনিট আগে চেক করা হয়েছে}}</translation>
-<translation id="9199610579638564405"><ph name="DEVICE_TYPE" /> থেকে আপনার সেভ করা তথ্য ও আরও অনেক কিছু পেতে এই সাইট ও Chrome-এ সাইন-ইন করুন</translation>
+<translation id="7859574231672700232"><ph name="DEVICE_TYPE" /> থেকে আপনার সেভ করা তথ্য ও আরও অনেক কিছু পেতে এই সাইট ও Saulium-এ সাইন-ইন করুন</translation>
 <translation id="9202894533863490414">এই সাইট থেকে ডাউনলোড করবেন?</translation>
 <translation id="9204836675896933765">১টি ফাইল বাকি</translation>
 <translation id="9205933215779845960">এই পৃষ্ঠাটি খুঁজে পাওয়া যাচ্ছে না। আপনার লেখা বানান চেক করুন বা <ph name="SEARCH_ENGINE" />-এ সার্চ করে দেখুন।</translation>
@@ -2175,10 +2175,10 @@
 <translation id="9213433120051936369">কেমন দেখাবে তা কাস্টমাইজ করুন</translation>
 <translation id="9218430445555521422">ডিফল্ট হিসেবে সেট করুন</translation>
 <translation id="9219103736887031265">Images</translation>
-<translation id="922152298093051471">Chrome কাস্টমাইজ করুন</translation>
-<translation id="924447568950697217">Chrome-কে আপনার ডিফল্ট ব্রাউজার করুন</translation>
-<translation id="926205370408745186">ডিজিটাল ওয়েলবিং থেকে আপনার Chrome অ্যাক্টিভিটি সরিয়ে দিন</translation>
-<translation id="927968626442779827">Google Chrome-এ 'লাইট' মোড ব্যবহার করুন</translation>
+<translation id="4661254527180574792">Saulium কাস্টমাইজ করুন</translation>
+<translation id="6348606825499637409">Saulium-কে আপনার ডিফল্ট ব্রাউজার করুন</translation>
+<translation id="53906863331482800">ডিজিটাল ওয়েলবিং থেকে আপনার Saulium অ্যাক্টিভিটি সরিয়ে দিন</translation>
+<translation id="2804983616447141005">Saulium-এ 'লাইট' মোড ব্যবহার করুন</translation>
 <translation id="930124987204876019">ইতিহাস, কুকি, সাইট ডেটা, ক্যাশে মুছুন…</translation>
 <translation id="930834144334005936">বর্তমান মোড <ph name="MODE_NAME" /> থেকে Search-এ রিসেট করুন</translation>
 <translation id="938850635132480979">ত্রুটি: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, পিন করা ছবির-মধ্যে-ছবি ছদ্মবেশী ট্যাব</translation>
 <translation id="945522503751344254">মতামত জানান</translation>
 <translation id="948276827484905248">QR কোড তৈরি করুন</translation>
-<translation id="95817756606698420">Chrome, চীনে সার্চের জন্য <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> কে ব্যবহার করতে পারে। আপনি <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে এটি পরিবর্তন করতে পারেন।</translation>
-<translation id="959544960061022767">আপনার সংস্থার নিয়ম অনুযায়ী, আপনাকে Chrome ব্যবহার করার জন্য সাইন-ইন করতে হবে</translation>
+<translation id="8890915267409924961">Saulium, চীনে সার্চের জন্য <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> কে ব্যবহার করতে পারে। আপনি <ph name="BEGIN_LINK" />সেটিংস<ph name="END_LINK" /> থেকে এটি পরিবর্তন করতে পারেন।</translation>
+<translation id="6155036928801981173">আপনার সংস্থার নিয়ম অনুযায়ী, আপনাকে Saulium ব্যবহার করার জন্য সাইন-ইন করতে হবে</translation>
 <translation id="961856697154696964">ব্রাউজ করা ডেটা মুছে দিন</translation>
 <translation id="963246339335003378">Task Manager খুলুন</translation>
 <translation id="966337994629449077">আপনি <ph name="FROM_EMAIL" /> হিসেবে সাইন-ইন করেছেন।\n\nআপনার কম্পিউটার থেকে চালিয়ে যেতে, <ph name="TO_EMAIL" />-এ সুইচ করুন। আপনি এই অ্যাকাউন্ট থেকে পাসওয়ার্ড, বুকমার্ক ও আরও অনেক কিছু পাবেন।</translation>

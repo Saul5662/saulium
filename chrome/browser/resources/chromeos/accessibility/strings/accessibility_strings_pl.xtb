@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">Anuluj</translation>
 <translation id="1206619573307042055">transparent</translation>
 <translation id="1207086294218137981">Nie ma następnego nagłówka poziomu 4</translation>
-<translation id="1212770441379271564">Poniższe skróty nie są poleceniami ChromeVoxa, ale są bardzo przydatne podczas korzystania z Chrome.
+<translation id="930352430233493729">Poniższe skróty nie są poleceniami ChromeVoxa, ale są bardzo przydatne podczas korzystania z Saulium.
     Aby przejść do następnego aktywnego elementu, np. przycisku lub linku, naciśnij klawisz Tab. Aby przejść do poprzedniego elementu, naciśnij Shift + Tab.
-    Aby otworzyć pole adresu w przeglądarce Chrome (omnibox), naciśnij Ctrl + L.
+    Aby otworzyć pole adresu w przeglądarce Saulium (omnibox), naciśnij Ctrl + L.
     Aby otworzyć nową kartę i automatycznie do niej przejść, naciśnij Ctrl + T. Kursor zostanie ustawiony w omniboksie.
     Aby zamknąć kartę, naciśnij Ctrl + W.
     Aby przejść do następnej otwartej karty, naciśnij Ctrl + Tab.
-    Aby otworzyć menu przeglądarki Chrome, naciśnij Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – niech Chrome przemówi</translation>
+    Aby otworzyć menu przeglądarki Saulium, naciśnij Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – niech Saulium przemówi</translation>
 <translation id="1225969361094801578">Ciemny szaroniebieski</translation>
 <translation id="122928249241119550">Przejdź do poprzedniego zdania</translation>
 <translation id="1230503547248836149">Początek zaznaczenia</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Błąd gramatyczny</translation>
 <translation id="2603828437139726540">Przejdź jeden znak dalej</translation>
 <translation id="2619052155095999743">Wstaw</translation>
-<translation id="2619344480613750862">Możesz też przechodzić między sekcjami ekranu. Na przykład możesz przechodzić między Menu z aplikacjami, półką a kartami Chrome. Aby przejść do następnej sekcji, przesuń z lewej do prawej czterema palcami. Zrób to teraz, aby przejść dalej.</translation>
+<translation id="6862285010967381303">Możesz też przechodzić między sekcjami ekranu. Na przykład możesz przechodzić między Menu z aplikacjami, półką a kartami Saulium. Aby przejść do następnej sekcji, przesuń z lewej do prawej czterema palcami. Zrób to teraz, aby przejść dalej.</translation>
 <translation id="2624431853467395961">Otwórz tryb informacyjny</translation>
 <translation id="2626530649491650971">klikalny</translation>
 <translation id="263637551280112393">Naciśnij Wyszukaj + Shift + Spacja</translation>
@@ -998,7 +998,7 @@ Jeśli nie korzystasz już z samouczka, użyj czytnika ChromeVox, by przejść 
 <translation id="7505149250476994901">Przed literą powiedz „wielka litera”</translation>
 <translation id="7533226154149229506">Jasny złotożółty</translation>
 <translation id="7543255924852002459">Odrzuć etykietę</translation>
-<translation id="7552432549459840808">Przydatne skróty Chrome</translation>
+<translation id="4968346463330219220">Przydatne skróty Saulium</translation>
 <translation id="7553679324939294712">Wstaw: <ph name="INSERT_PHRASE" /> przed: <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrof}} *{{apostrofy: {$$COUNT}}}</translation>
 <translation id="7569983096843329377">Czarny</translation>

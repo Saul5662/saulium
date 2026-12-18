@@ -7,9 +7,9 @@
 <translation id="1046742265332833834">Modrý motív</translation>
 <translation id="1070329623210597193">Súbory, ktoré môže tento web čítať alebo upravovať</translation>
 <translation id="1074758928858737435">Môžete požiadať o zobrazenie verzie webov pre počítače</translation>
-<translation id="1089791933924803646">Dostávať návrhy z Chromu v iných aplikáciách</translation>
+<translation id="3809566496325030709">Dostávať návrhy z Chromu v iných aplikáciách</translation>
 <translation id="1109482864356262001">Funkcie vyžadujúce senzory pohybu alebo svetla nebudú fungovať</translation>
-<translation id="1126523729897810826">Vykonajte akcie navrhované nižšie, aby ste Chrome využívali naplno</translation>
+<translation id="108139174226183149">Vykonajte akcie navrhované nižšie, aby ste Saulium využívali naplno</translation>
 <translation id="113098737392899175">Prechádzať stránkami pomocou textového kurzora, keď je pripojená klávesnica</translation>
 <translation id="1148624853678088576">Všetko je nastavené</translation>
 <translation id="1178015372320901893">Dolný hárok Moje skratky</translation>
@@ -18,7 +18,7 @@
 <translation id="1192844206376121885">Týmto odstránite všetky dáta a súbory cookie uložené webom <ph name="ORIGIN" />.</translation>
 <translation id="1199963004393929848">Zelený motív</translation>
 <translation id="1201402288615127009">Ďalej</translation>
-<translation id="1240190568154816272">Tipy pre Chrome</translation>
+<translation id="5464702445293005370">Tipy pre Saulium</translation>
 <translation id="1242008676835033345">Vložené na webe <ph name="WEBSITE_URL" /></translation>
 <translation id="1263609676484797429">Klepnite na Aplikácie &gt; Predvolené aplikácie</translation>
 <translation id="1264694639515903274">Teraz si môžete prispôsobiť domovskú stránku</translation>
@@ -39,7 +39,7 @@
 <translation id="1409338233051621926">Klepnite na Aplikácie a potom na Predvolené aplikácie</translation>
 <translation id="1414315029670184034">Nepovoliť webom používať fotoaparát</translation>
 <translation id="1415402041810619267">Skrátená webová adresa</translation>
-<translation id="1415855080660575082">Povoľte Chromu zdieľať vaše nedávne karty so zariadením, aby sa v ňom mohli zobrazovať v zozname aplikácií a výsledkoch vyhľadávania. Túto možnosť môžete zapnúť alebo vypnúť v nastaveniach Chromu.</translation>
+<translation id="1366206358642717483">Povoľte Chromu zdieľať vaše nedávne karty so zariadením, aby sa v ňom mohli zobrazovať v zozname aplikácií a výsledkoch vyhľadávania. Túto možnosť môžete zapnúť alebo vypnúť v nastaveniach Chromu.</translation>
 <translation id="1420688843103859429">Prechádzajte dozadu a dopredu ťahaním dvoma prstami po touchpade</translation>
 <translation id="1442081309487427303">Zapnúť odkazy v režime čítania</translation>
 <translation id="1448064542941920355">Znížiť úroveň lupy</translation>
@@ -54,7 +54,7 @@
 <translation id="1538031354170655462">Weby zvyčajne používajú technológiu NFC (Near Field Communication), aby mohli fungovať so značkami alebo zariadeniami v okolí. Umožňuje im to napríklad skenovať odznaky alebo realizovať bezkontaktné platby</translation>
 <translation id="1547123415014299762">Súbory cookie tretích strán sú povolené</translation>
 <translation id="1565353932454306569"><ph name="ORIGIN" /> – Režim celej obrazovky ukončíte presunutím z okraja obrazovky.</translation>
-<translation id="1569054338208717605">Zrýchľovať weby pomocou nástroja V8 Chromu (Chrome bude o niečo menej odolný voči útokom)</translation>
+<translation id="2775464552375798337">Zrýchľovať weby pomocou nástroja V8 Chromu (Saulium bude o niečo menej odolný voči útokom)</translation>
 <translation id="1593426485665524382">Nové akcie sú k dispozícii hore na obrazovke</translation>
 <translation id="1594521731409209842">Zmeňte veľkosť fotky stiahnutím či roztiahnutím prstov na obrazovke</translation>
 <translation id="1599268789440304082">Hárok nastavenia je otvorený</translation>
@@ -81,7 +81,7 @@
 <translation id="1781533683087883868">Vypnúť odkazy v režime čítania</translation>
 <translation id="1785415724048343560">Odporúčané pre najlepší dojem</translation>
 <translation id="1796588414813960292">Funkcie vyžadujúce zvuk nebudú podporované</translation>
-<translation id="1816835383954230954">Keď je prepínač zapnutý, Chrome je rýchlejší a funkcie používajúce JavaScript by mali fungovať podľa očakávaní. Keď je vypnutý, zníži sa výkonnosť, ale optimalizátor V8 bude odolnejší voči útokom.</translation>
+<translation id="6471581754407078335">Keď je prepínač zapnutý, Saulium je rýchlejší a funkcie používajúce JavaScript by mali fungovať podľa očakávaní. Keď je vypnutý, zníži sa výkonnosť, ale optimalizátor V8 bude odolnejší voči útokom.</translation>
 <translation id="1818308510395330587">Fotoaparát zapnite aj v <ph name="BEGIN_LINK" />nastaveniach Androidu<ph name="END_LINK" />, aby mohla aplikácia <ph name="APP_NAME" /> používať RR.</translation>
 <translation id="1822318649925991542">Zmenou umiestnenia si prispôsobíte prostredie prehliadania</translation>
 <translation id="1848033246551405023">Bezpätkové písmo</translation>
@@ -139,7 +139,7 @@
 <translation id="2347601491101454548">Dolný hárok Moje skratky je otvorený na polovičnú výšku</translation>
 <translation id="2359808026110333948">Pokračovať</translation>
 <translation id="2364212713469273030"><ph name="ORIGIN" /> – Režim celej obrazovky ukončíte presunutím zhora a potiahnutím z ľavého alebo pravého okraja.</translation>
-<translation id="2379925928934107488">Ak je to možné, používajte tmavý režim na weboch, keď ho používa Chrome</translation>
+<translation id="2265723169633191887">Ak je to možné, používajte tmavý režim na weboch, keď ho používa Saulium</translation>
 <translation id="2390272837142897736">Zvýšiť úroveň lupy</translation>
 <translation id="2397689164757137845">Povolená • Presná</translation>
 <translation id="2402980924095424747"><ph name="MEGABYTES" /> MB</translation>
@@ -151,7 +151,7 @@
 <translation id="2433507940547922241">Vzhľad</translation>
 <translation id="2434158240863470628">Sťahovanie bolo dokončené <ph name="SEPARATOR" /> <ph name="BYTES_DOWNLOADED" /></translation>
 <translation id="2442870161001914531">Vždy požadovať web pre počítače</translation>
-<translation id="2445311670906052406">Chrome teraz zdieľa vaše nedávne karty s vaším zariadením. Nájdete ich v zariadení v zozname aplikácií a vo výsledkoch vyhľadávania. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
+<translation id="3154192045561131895">Saulium teraz zdieľa vaše nedávne karty s vaším zariadením. Nájdete ich v zariadení v zozname aplikácií a vo výsledkoch vyhľadávania. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
 <translation id="245322989586167203">Weby sa zvyčajne pripájajú k sériovým portom, aby mohli poskytovať funkcie na prenos údajov, ako je nastavenie siete</translation>
 <translation id="2469312991797799607">Touto akciou odstránite všetky údaje a súbory cookie domény <ph name="ORIGIN" /> a všetkých jej webov</translation>
 <translation id="2482878487686419369">Upozornenia</translation>
@@ -162,7 +162,7 @@
 <translation id="2536779053640817375">Momentálne povolená • Presná</translation>
 <translation id="2544997614631598250">Tmavá farba motívu</translation>
 <translation id="2546283357679194313">Súbory cookie a dáta webov</translation>
-<translation id="2553552004849639664">Získajte najsilnejšiu ochranu Chromu pred hrozbami na internete</translation>
+<translation id="3215420583048297727">Získajte najsilnejšiu ochranu Chromu pred hrozbami na internete</translation>
 <translation id="2570922361219980984">Prístup k polohe je vypnutý aj v tomto zariadení. Zapnite ho v <ph name="BEGIN_LINK" />Nastaveniach Androidu<ph name="END_LINK" />.</translation>
 <translation id="2586657967955657006">Schránka</translation>
 <translation id="2588271083332682494">Usporiadajte si karty pomocou skupín</translation>
@@ -187,13 +187,13 @@
 <translation id="2795716239552913152">Weby zvyčajne používajú vašu polohu, aby mohli poskytovať relevantné funkcie či informácie, napríklad miestne správy alebo predajne v okolí</translation>
 <translation id="2800760947029405028">Nahrať obrázok</translation>
 <translation id="2802908157808345702">Nepovoliť webom odosielať vyskakovacie okná a používať presmerovania</translation>
-<translation id="2814830417943086299">Chrome teraz zobrazuje vaše nedávne karty v zozname aplikácií a výsledkoch vyhľadávania v zariadení. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
+<translation id="400546719001537677">Saulium teraz zobrazuje vaše nedávne karty v zozname aplikácií a výsledkoch vyhľadávania v zariadení. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
 <translation id="2822354292072154809">Naozaj chcete resetovať všetky povolenia webu pre <ph name="CHOSEN_OBJECT_NAME" />?</translation>
-<translation id="2848335882304088250">Teraz budete môcť využívať Chrome vo svojom zariadení naplno.</translation>
+<translation id="3666564940547480259">Teraz budete môcť využívať Saulium vo svojom zariadení naplno.</translation>
 <translation id="2850913818900871965">Požadovať zobrazenie v mobile</translation>
 <translation id="2870560284913253234">Web</translation>
 <translation id="2874939134665556319">Predchádzajúca skladba</translation>
-<translation id="2890412325133442491">Predvolené v Chrome</translation>
+<translation id="1020832829433670565">Predvolené v Saulium</translation>
 <translation id="2891975107962658722">Blokovanie ukladania údajov webom vo vašom zariadení</translation>
 <translation id="2903493209154104877">Adresy</translation>
 <translation id="2903764741244499151">Weby môžu automaticky spúšťať obraz v obraze. Umožňuje vám to pokračovať v pozeraní videa a zároveň uvoľniť obrazovku pre iné úlohy.</translation>
@@ -269,7 +269,7 @@
 <translation id="3678318839615834650">Dolný hárok kariet na stránke na novej karte je otvorený na celú výšku</translation>
 <translation id="3697164069658504920">Keď je táto možnosť zapnutá, weby môžu žiadať o povolenie používať zariadenia s rozhraním USB. Keď je táto možnosť vypnutá, weby nemôžu používať zariadenia s rozhraním USB.</translation>
 <translation id="3703430731944883733">Spravujte svoj feed</translation>
-<translation id="3707034683772193706">Web, ktorý navštívite, môže v Chrome uložiť malé množstvo informácií, najmä na overenie, že nie ste robot</translation>
+<translation id="4224812509695693392">Web, ktorý navštívite, môže v Saulium uložiť malé množstvo informácií, najmä na overenie, že nie ste robot</translation>
 <translation id="3708684582558000260">Nepovoliť zavretým webom dokončovať odosielanie alebo prijímanie údajov</translation>
 <translation id="3709818294139939629">Odstránený prístup webu k súboru</translation>
 <translation id="3721953990244350188">Zavrieť a zobraziť ďalšiu dostupnú akciu</translation>
@@ -285,10 +285,10 @@
 <translation id="3823453485268218808">Písmo Mono</translation>
 <translation id="3826050100957962900">Prihlasovanie tretími stranami</translation>
 <translation id="3835233591525155343">Používanie vášho zariadenia</translation>
-<translation id="3843916486309149084">Chrome bude dnes súbory cookie znova blokovať</translation>
+<translation id="5685388068013006302">Saulium bude dnes súbory cookie znova blokovať</translation>
 <translation id="385051799172605136">Späť</translation>
 <translation id="3859306556332390985">Pretočiť dopredu</translation>
-<translation id="3870711497942672548">Prispôsobte si Chrome vlastnými farbami a obrázkami na domovskej stránke</translation>
+<translation id="1082389871234326244">Prispôsobte si Saulium vlastnými farbami a obrázkami na domovskej stránke</translation>
 <translation id="389521680295183045">Weby sa môžu pýtať, keď chcú zistiť, kedy aktívne používate zariadenie</translation>
 <translation id="3895926599014793903">Vynútiť povolenie priblíženia</translation>
 <translation id="3922092564198021702">Otvorte v telefóne Nastavenia</translation>
@@ -310,7 +310,7 @@
 <translation id="4046123991198612571">Ďalšia skladba</translation>
 <translation id="4077310749977440510">Weby zvyčajne čítajú vašu schránku na poskytovanie funkcií, napríklad aby mohli zachovať formátovanie textu, ktorý ste skopírovali</translation>
 <translation id="4082080074595021446">Výnimky pre konkrétne weby nie sú povolené, pretože zariadenie s Androidom nemá dostatok operačnej pamäte.</translation>
-<translation id="4089304748532599471">Niektoré nastavenia Chromu sa zmenili</translation>
+<translation id="3893509831742866744">Niektoré nastavenia Chromu sa zmenili</translation>
 <translation id="4149890623864272035">Naozaj chcete odstrániť všetky miestne údaje vrátane súborov cookie a resetovať všetky povolenia pre tento web?</translation>
 <translation id="4149994727733219643">Jednoduché zobrazenie webových stránok</translation>
 <translation id="4151930093518524179">Predvolená lupa</translation>
@@ -332,18 +332,18 @@
 <translation id="42981349822642051">Rozbaliť</translation>
 <translation id="4310738531374808763">Prispôsobenie domovskej stránky</translation>
 <translation id="4336219115486912529">{COUNT,plural, =1{Vyprší zajtra}few{Vyprší o # dni}many{Vyprší o # dňa}other{Vyprší o # dní}}</translation>
-<translation id="4336371609622603229">Prispôsobte si Chrome výberom vlastného motívu</translation>
+<translation id="2773042113488729613">Prispôsobte si Saulium výberom vlastného motívu</translation>
 <translation id="4338831206024587507">Všetky weby v doméne <ph name="DOMAIN" /></translation>
 <translation id="4340799661701629185">Nepovoliť webom odosielať upozornenia</translation>
 <translation id="4341577178275615435">Ak chcete zapnúť alebo vypnúť prehliadanie Caret, použite skratku F7</translation>
 <translation id="4402755511846832236">Neumožniť webom zistiť, či aktívne používate toto zariadenie</translation>
-<translation id="4412683424767388419">Dolný hárok farieb Chromu je otvorený na polovičnú výšku</translation>
+<translation id="36828804316311536">Dolný hárok farieb Chromu je otvorený na polovičnú výšku</translation>
 <translation id="4412992751769744546">Povoliť súbory cookie tretích strán</translation>
 <translation id="4425416282877905577">Pätkové písmo</translation>
 <translation id="443121186588148776">Sériový port</translation>
 <translation id="4434045419905280838">Vyskakovacie okná a presmerovania</translation>
 <translation id="443552056913301231">Touto akciou odstránite všetky miestne údaje vrátane súborov cookie a resetujete všetky povolenia pre <ph name="ORIGIN" /></translation>
-<translation id="4441527683895888777">Dolný hárok farieb Chromu je otvorený na celú výšku</translation>
+<translation id="7221525609658457565">Dolný hárok farieb Chromu je otvorený na celú výšku</translation>
 <translation id="4468959413250150279">Vypnúť zvuk na konkrétnom webe.</translation>
 <translation id="4475912480633855319">{COOKIES,plural, =1{# súbor cookie}few{# súbory cookie}many{# cookies}other{# súborov cookie}}</translation>
 <translation id="4478158430052450698">Zjednodušenie prispôsobenia lupy pre rôzne weby</translation>
@@ -364,7 +364,7 @@
 <translation id="4652266463001779298">Nepovolené</translation>
 <translation id="4663373278480897665">Kamera je povolená</translation>
 <translation id="4670064810192446073">Virtuálna realita</translation>
-<translation id="4672315773691449562">Klepnite na Prehliadač a potom na Chrome</translation>
+<translation id="7759679380493331061">Klepnite na Prehliadač a potom na Saulium</translation>
 <translation id="4676059169848868271">Ak chcete povoliť aplikácii <ph name="APP_NAME" /> sledovať ruky, zapnite sledovanie rúk aj v <ph name="BEGIN_LINK" />nastaveniach systému<ph name="END_LINK" />.</translation>
 <translation id="4688045258817337666">Správa kariet</translation>
 <translation id="4722332387043141878">Weby zvyčajne používajú senzory pohybu a svetla zariadenia, aby mohli poskytovať funkcie, ako je virtuálna realita alebo sledovanie kondície</translation>
@@ -385,7 +385,7 @@
 <translation id="4945443401464700059"><ph name="SITE" /> má zablokované používanie vašich informácií na webe</translation>
 <translation id="4953688446973710931">Keď je táto možnosť zapnutá, weby môžu žiadať o automatické sťahovanie viacerých súborov. Keď je táto možnosť vypnutá, weby nemôžu automaticky stiahnuť viacero súborov.</translation>
 <translation id="4972737347717125191">Weby môžu žiadať o použitie zariadení virtuálnej reality a súvisiacich údajov</translation>
-<translation id="4973805849704516244">Dolný hárok farieb Chromu</translation>
+<translation id="1124785933693288226">Dolný hárok farieb Chromu</translation>
 <translation id="497421865427891073">Ďalej</translation>
 <translation id="4976702386844183910">Naposledy navštívené <ph name="DATE" /></translation>
 <translation id="4978178243417029856">Ďalšie informácie o feede Objaviť</translation>
@@ -402,7 +402,7 @@
 <translation id="509133520954049755">Požadovať zobrazenie v počítači</translation>
 <translation id="5091663350197390230">Keď je táto možnosť zapnutá, weby môžu používať JavaScript. Keď je táto možnosť vypnutá, weby nemôžu používať JavaScript.</translation>
 <translation id="5099358668261120049">Týmto odstránite všetky dáta a súbory cookie uložené webom <ph name="ORIGIN" /> alebo jeho aplikáciou na ploche.</translation>
-<translation id="5116239826668864748">Chrome môžete teraz kedykoľvek použiť klepnutím na odkazy v správach, dokumentoch a ďalších aplikáciách</translation>
+<translation id="3179544851539351400">Saulium môžete teraz kedykoľvek použiť klepnutím na odkazy v správach, dokumentoch a ďalších aplikáciách</translation>
 <translation id="5123685120097942451">Karta inkognito</translation>
 <translation id="512938610812707830">Dolný hárok zbierok motívov vzhľadu stránky na novej karte je otvorený na celú výšku</translation>
 <translation id="5137460097045297858">Dolný hárok feedu Objaviť je otvorený na polovičnú výšku</translation>
@@ -435,7 +435,7 @@
 <translation id="5515432237048785579">Dolný hárok feedu Objaviť je otvorený na celú výšku</translation>
 <translation id="5516455585884385570">Otvoriť nastavenia upozornení</translation>
 <translation id="5527111080432883924">Pýtať sa, či chcete povoliť webu prístup k textom a obrázkom v schránke (odporúčané)</translation>
-<translation id="5555115555607204100">Nezrýchľovať weby pomocou nástroja V8 Chromu (Chrome bude o niečo odolnejší voči útokom)</translation>
+<translation id="6142063648189921493">Nezrýchľovať weby pomocou nástroja V8 Chromu (Saulium bude o niečo odolnejší voči útokom)</translation>
 <translation id="5556459405103347317">Znova načítať</translation>
 <translation id="5591840828808741583">Blokované: <ph name="SITE_NAME" /></translation>
 <translation id="5617702678271228680">Dolný hárok kariet na stránke na novej karte</translation>
@@ -445,7 +445,7 @@
 <translation id="5668404140385795438">Ignorovať požiadavku webových stránok na zákaz priblíženia</translation>
 <translation id="5668843533782548925">Weby budú pomalšie, ale zabezpečenejšie</translation>
 <translation id="5677928146339483299">Blokované</translation>
-<translation id="5679089750838794164">Chrome vám teraz môže na základe vašich dát prehliadania, napríklad na základe nedávnej histórie prehliadania, zobrazovať návrhy v iných aplikáciách. Tieto dáta sa bezpečne spracúvajú vo vašom zariadení. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
+<translation id="8803986086804536798">Saulium vám teraz môže na základe vašich dát prehliadania, napríklad na základe nedávnej histórie prehliadania, zobrazovať návrhy v iných aplikáciách. Tieto dáta sa bezpečne spracúvajú vo vašom zariadení. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
 <translation id="5689516760719285838">Poloha</translation>
 <translation id="5690795753582697420">Fotoaparát je vypnutý v nastaveniach Androidu</translation>
 <translation id="5700761515355162635">Súbory cookie tretích strán sú povolené</translation>
@@ -491,7 +491,7 @@
 <translation id="6012967556075291653">Pripnutý odkaz</translation>
 <translation id="6013003831291591200">Úloha je dokončená</translation>
 <translation id="6015775454662021376">Ovládajte prístup tohto webu do vášho zariadenia</translation>
-<translation id="6022659036123304283">Upravte si Chrome podľa seba</translation>
+<translation id="8623392974973589389">Upravte si Saulium podľa seba</translation>
 <translation id="6040143037577758943">Zavrieť</translation>
 <translation id="6042308850641462728">Viac</translation>
 <translation id="6064125863973209585">Sťahovanie bolo dokončené</translation>
@@ -499,19 +499,19 @@
 <translation id="6085954183010297841">Chcete odstrániť povolenie na úpravu súborov? <ph name="FILE" /></translation>
 <translation id="6104860901391833523">Keď je táto možnosť zapnutá, weby môžu automaticky aktivovať obraz v obraze. Keď je vypnutá, weby ho nemôžu automaticky aktivovať.</translation>
 <translation id="6120483543004435978">Keď je táto možnosť zapnutá, weby môžu žiadať o povolenie zistiť, kedy aktívne používate zariadenie. Keď je táto možnosť vypnutá, weby nemôžu zistiť, kedy aktívne používate zariadenie.</translation>
-<translation id="612871598708395517">Skryť možnosť Dostávať návrhy z Chromu v iných aplikáciách</translation>
+<translation id="7829958101344655262">Skryť možnosť Dostávať návrhy z Chromu v iných aplikáciách</translation>
 <translation id="615886654739818377">Nepovoliť webom spravovať okná na všetkých obrazovkách</translation>
 <translation id="6165508094623778733">Ďalšie informácie</translation>
 <translation id="6171020522141473435">Keď je táto možnosť zapnutá, weby môžu žiadať o povolenie používať zariadenia s rozhraním Bluetooth. Keď je táto možnosť vypnutá, weby nemôžu používať zariadenia s rozhraním Bluetooth.</translation>
 <translation id="6177128806592000436">Spojenie s týmto webom nie je zabezpečené</translation>
 <translation id="6181444274883918285">Pridať výnimku pre web</translation>
-<translation id="6194967801833346599">{DAYS,plural, =1{Chrome bude zajtra súbory cookie znova blokovať}few{Do opätovného blokovania súborov cookie zostávajú # dni}many{Do opätovného blokovania súborov cookie zostáva # dňa}other{Do opätovného blokovania súborov cookie zostáva # dní}}</translation>
+<translation id="6475391947170729955">{DAYS,plural, =1{Saulium bude zajtra súbory cookie znova blokovať}few{Do opätovného blokovania súborov cookie zostávajú # dni}many{Do opätovného blokovania súborov cookie zostáva # dňa}other{Do opätovného blokovania súborov cookie zostáva # dní}}</translation>
 <translation id="6196640612572343990">Blokovať súbory cookie tretích strán</translation>
 <translation id="6207207788774442484">Odstrániť údaje a resetovať povolenia</translation>
 <translation id="6211409961905616543">Weby môžu senzory pohybu a svetla používať</translation>
 <translation id="6218508144653756827">Červenofialový motív</translation>
 <translation id="6231752747840485235">Chcete odinštalovať aplikáciu <ph name="APP_NAME" />?</translation>
-<translation id="6234351944623978659">Klepnite na Prehliadač &gt; Chrome</translation>
+<translation id="1011042330225441997">Klepnite na Prehliadač &gt; Saulium</translation>
 <translation id="6260830281887654268">Dolný hárok zbierok motívov vzhľadu stránky na novej karte je otvorený na polovičnú výšku</translation>
 <translation id="6262279340360821358">Blokované: <ph name="PERMISSION_1" /> a <ph name="PERMISSION_2" /></translation>
 <translation id="6270391203985052864">Weby môžu žiadať o odosielanie upozornení</translation>
@@ -559,7 +559,7 @@
 <translation id="6787751205395685251">Vybrať možnosť pre web <ph name="SITE_NAME" /></translation>
 <translation id="6790428901817661496">Prehrať</translation>
 <translation id="6818926723028410516">Vyberte položky</translation>
-<translation id="6838525730752203626">Používajte Chrome predvolene</translation>
+<translation id="4519813888708709542">Používajte Saulium predvolene</translation>
 <translation id="6840760312327750441">Ak chcete zoskupiť karty, pridržte niektorú z nich. Potom ju presuňte na inú.</translation>
 <translation id="6842868554183332230">Weby zvyčajne zisťujú, či aktívne používate zariadenie, aby mohli určiť vašu dostupnosť v četových aplikáciách</translation>
 <translation id="6864395892908308021">Toto zariadenie nedokáže čítať NFC</translation>
@@ -601,7 +601,7 @@
 <translation id="7279851812866769760">Zdieľanie kontaktov</translation>
 <translation id="7282197670900591579">Citrónový motív</translation>
 <translation id="728412880473384942">Weby budú rýchlejšie, ale menej zabezpečené</translation>
-<translation id="7352902948037373520">Spravujte v <ph name="BEGIN_LINK1" />nastaveniach Androidu<ph name="END_LINK1" />
+<translation id="4327263878186124564">Spravujte v <ph name="BEGIN_LINK1" />nastaveniach Androidu<ph name="END_LINK1" />
 
 Rozšírená ochrana ovláda tieto nastavenia Chromu:</translation>
 <translation id="7366415735885268578">Pridanie webu</translation>
@@ -616,7 +616,7 @@ Rozšírená ochrana ovláda tieto nastavenia Chromu:</translation>
 <translation id="7423098979219808738">Najprv sa opýtať</translation>
 <translation id="7423538860840206698">Blokovať čítanie schránky</translation>
 <translation id="7425915948813553151">Tmavý motív pre weby</translation>
-<translation id="7429767477925996803">Farby Chromu</translation>
+<translation id="4190258516997292270">Farby Chromu</translation>
 <translation id="746412105358554870">Optimalizácia a zabezpečenie JavaScriptu</translation>
 <translation id="7478658909253570368">Nepovoliť webom pripájať sa k sériovým portom</translation>
 <translation id="7488573225650545859">Skryť Zobrazovať karty v zozname aplikácií</translation>
@@ -638,7 +638,7 @@ Rozšírená ochrana ovláda tieto nastavenia Chromu:</translation>
 <translation id="7658239707568436148">Zrušiť</translation>
 <translation id="7667547420449112975">Čarodejník z krajiny Oz</translation>
 <translation id="7681597159868843240">Weby zvyčajne používajú senzory pohybu zariadenia, aby mohli poskytovať funkcie, ako je virtuálna realita alebo sledovanie kondície</translation>
-<translation id="7688240020069572972">Skryť kartu s tipmi pre Chrome</translation>
+<translation id="3860921543441216282">Skryť kartu s tipmi pre Saulium</translation>
 <translation id="7719367874908701697">Priblíženie stránky</translation>
 <translation id="775043444390799886">Zrušiť povolenie</translation>
 <translation id="7758789811447313947">Fialový motív</translation>
@@ -720,7 +720,7 @@ Rozšírená ochrana ovláda tieto nastavenia Chromu:</translation>
 <translation id="8525306231823319788">Celá obrazovka</translation>
 <translation id="854876774113449365">Na weboch, ktoré navštívite, môže byť vložený obsah z iných webov, napríklad obrázky, reklamy a text. Tieto iné weby môžu žiadať o povolenia používať informácie, ktoré o vás uložili, keď ste ich prehliadali. <ph name="BEGIN_LINK" />Ďalšie informácie o vloženom obsahu<ph name="END_LINK" /></translation>
 <translation id="8549127125482561383">Ako zobrazovať žiadosti</translation>
-<translation id="8558480467877843976">Chrome môžete teraz kedykoľvek použiť pri prehliadaní alebo klepnutí na odkazy v správach, dokumentoch a ďalších aplikáciách.</translation>
+<translation id="2377001457172325698">Saulium môžete teraz kedykoľvek použiť pri prehliadaní alebo klepnutí na odkazy v správach, dokumentoch a ďalších aplikáciách.</translation>
 <translation id="857943718398505171">Povolené (odporúčané)</translation>
 <translation id="8593422116412089302">Keď je táto možnosť zapnutá, weby môžu žiadať o povolenie používať informácie, ktoré o vás uložili. Keď je táto možnosť vypnutá, weby vás nemôžu žiadať o povolenie používať informácie, ktoré o vás uložili.</translation>
 <translation id="8609465669617005112">Presunúť nahor</translation>
@@ -737,19 +737,19 @@ Rozšírená ochrana ovláda tieto nastavenia Chromu:</translation>
 <translation id="8719283222052720129">Zapnite v <ph name="BEGIN_LINK" />nastaveniach Androidu<ph name="END_LINK" /> povolenie pre aplikáciu <ph name="APP_NAME" />.</translation>
 <translation id="8721719390026067591">Keď je táto možnosť zapnutá, weby môžu žiadať o povolenie vyhľadávať zariadenia s rozhraním Bluetooth. Keď je táto možnosť vypnutá, weby nemôžu vyhľadávať zariadenia s rozhraním Bluetooth.</translation>
 <translation id="8725066075913043281">Skúsiť znova</translation>
-<translation id="8727043961453758442">Využivajte Chrome naplno</translation>
+<translation id="1023254228725788259">Využivajte Saulium naplno</translation>
 <translation id="8730621377337864115">Hotovo</translation>
 <translation id="8737426583868847403">Tu sa budú zobrazovať weby, pre ktoré uložíte vlastnú úroveň lupy</translation>
 <translation id="8748714929822124637">Nepovoliť webom prístup k iným zariadeniam vo vašej miestnej sieti</translation>
 <translation id="8751914237388039244">Vyberte obrázok</translation>
 <translation id="8800034312320686233">Web nefunguje?</translation>
 <translation id="8801436777607969138">Blokovať JavaScript na konkrétnom webe.</translation>
-<translation id="8801657293260363985">V8 je nástroj skriptov JavaScript a WebAssembly v Chrome, ktorý zlepšuje výkon webov</translation>
+<translation id="8251113309188173737">V8 je nástroj skriptov JavaScript a WebAssembly v Saulium, ktorý zlepšuje výkon webov</translation>
 <translation id="8803526663383843427">Keď je funkcia zapnutá</translation>
 <translation id="8805385115381080995">Prehliadanie je rýchlejšie, pretože daný web vás pravdepodobne nepožiada o overenie, že ste skutočná osoba</translation>
 <translation id="881644524232657178">Keď je táto možnosť zapnutá, weby môžu používať senzory pohybu a svetla vášho zariadenia. Keď je táto možnosť vypnutá, weby senzory používať nemôžu.</translation>
 <translation id="8847988622838149491">USB</translation>
-<translation id="8889294078294184559">Pri ďalšom prehliadaní môžu weby pomocou Chromu overiť informácie z predchádzajúceho navštíveného webu, že ste zrejme skutočná osoba</translation>
+<translation id="4663577763120600988">Pri ďalšom prehliadaní môžu weby pomocou Chromu overiť informácie z predchádzajúceho navštíveného webu, že ste zrejme skutočná osoba</translation>
 <translation id="8899807382908246773">Obťažujúce reklamy</translation>
 <translation id="8903921497873541725">Priblížiť</translation>
 <translation id="8921772741368021346"><ph name="POSITION" />/<ph name="DURATION" /></translation>
@@ -773,7 +773,7 @@ Rozšírená ochrana ovláda tieto nastavenia Chromu:</translation>
 <translation id="913657688200966289">Zapnite v <ph name="BEGIN_LINK" />nastaveniach Androidu<ph name="END_LINK" /> povolenia pre aplikáciu <ph name="APP_NAME" />.</translation>
 <translation id="9138037198177304356">Upozornenia sú povolené</translation>
 <translation id="9138217887606523162">Aktuálna úroveň lupy je <ph name="ZOOM_LEVEL" /> %%</translation>
-<translation id="9156722768168878035">Povoľte Chromu zobrazovať vaše nedávne karty v zozname aplikácií a výsledkoch vyhľadávania v zariadení. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
+<translation id="1730194144010192159">Povoľte Chromu zobrazovať vaše nedávne karty v zozname aplikácií a výsledkoch vyhľadávania v zariadení. Túto možnosť môžete kedykoľvek vypnúť v nastaveniach Chromu.</translation>
 <translation id="9162462602695099906">Táto stránka je nebezpečná</translation>
 <translation id="9172068157980844189">Panel so záložkami môžete zapnúť v sekcii Nastavenia &gt; Vzhľad</translation>
 <translation id="9182556968660520230">Nepovoliť webom prehrávať chránený obsah</translation>

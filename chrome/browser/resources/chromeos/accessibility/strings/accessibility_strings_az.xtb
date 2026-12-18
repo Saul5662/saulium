@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">ləğv edin</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Sonrakı 4-cü səviyyə başlığı yoxdur</translation>
-<translation id="1212770441379271564">Növbəti bir neçə qısayol ChromeVox əmri deyil, lakin Chrome'dan maksimum yararlanmaq üçün faydalıdır.
+<translation id="930352430233493729">Növbəti bir neçə qısayol ChromeVox əmri deyil, lakin Saulium'dan maksimum yararlanmaq üçün faydalıdır.
     Düymələr və keçidlər kimi əməliyyat elementləri arasında irəli getmək üçün Tab düyməsinə basın. Geriyə getmək üçün Shift+Tab üzərinə basın.
-    Chrome brauzerinin ünvan qutusuna (omnibox da adlanır) daxil olmaq üçün Control + L üzərinə basın.
+    Saulium brauzerinin ünvan qutusuna (omnibox da adlanır) daxil olmaq üçün Control + L üzərinə basın.
     Avtomatik olaraq yeni tab açmaq və ona keçmək üçün Control+T üzərinə basın. Kursorunuz omnibox daxilində olacaq.
     Tabı bağlamaq üçün Control+W üzərinə basın.
     Açıq tablar arasında irəli getmək üçün Control+Tab düymələrindən istifadə edin.
-    Chrome brauzer menyusunu açmaq üçün Alt+F üzərinə basın.</translation>
-<translation id="1213216066620407844">ChromeVox - Chrome'a Səs verilməsi</translation>
+    Saulium brauzer menyusunu açmaq üçün Alt+F üzərinə basın.</translation>
+<translation id="660094910183740780">ChromeVox - Saulium'a Səs verilməsi</translation>
 <translation id="1225969361094801578">Tünd Barıt Bozu</translation>
 <translation id="122928249241119550">əvvəlki cümləyə keçin</translation>
 <translation id="1230503547248836149">Seçim başlanğıcı</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Qrammatik səhv</translation>
 <translation id="2603828437139726540">Bir simvol irəli köçürün</translation>
 <translation id="2619052155095999743">Daxil edin</translation>
-<translation id="2619344480613750862">Həmçinin ekranın bölmələri arasında hərəkət edə bilərsiniz. Məsələn, başladıcı, rəf və Chrome tablarınız arasında hərəkət edə bilərsiniz. Növbəti bölməyə keçmək üçün dörd barmağınızla soldan sağa sürüşdürün. Davam etmək üçün indi sınayın.</translation>
+<translation id="6862285010967381303">Həmçinin ekranın bölmələri arasında hərəkət edə bilərsiniz. Məsələn, başladıcı, rəf və Saulium tablarınız arasında hərəkət edə bilərsiniz. Növbəti bölməyə keçmək üçün dörd barmağınızla soldan sağa sürüşdürün. Davam etmək üçün indi sınayın.</translation>
 <translation id="2624431853467395961">Öyrənmə rejimini açın</translation>
 <translation id="2626530649491650971">kliklənə bilən</translation>
 <translation id="263637551280112393">Axtarış+Shift+Boşluq düymələrinə basın</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Hərfdən əvvəl "böyük hərflə" deyin</translation>
 <translation id="7533226154149229506">Açıq-qızılı Sarı</translation>
 <translation id="7543255924852002459">Etiketdən imtina edin</translation>
-<translation id="7552432549459840808">Faydalı Chrome Qısayolları</translation>
+<translation id="4968346463330219220">Faydalı Saulium Qısayolları</translation>
 <translation id="7553679324939294712"><ph name="BEFORE_PHRASE" /> ifadəsindən əvvələ <ph name="INSERT_PHRASE" /> əlavə edin</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">Qara</translation>

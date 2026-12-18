@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">kanselleer</translation>
 <translation id="1206619573307042055">markies</translation>
 <translation id="1207086294218137981">Geen volgende vlak 4-opskrif nie</translation>
-<translation id="1212770441379271564">Die volgende paar kortpaaie is nie ChromeVox-bevele nie, maar hulle is steeds baie nuttig om die meeste voordeel uit Chrome te kry.
+<translation id="930352430233493729">Die volgende paar kortpaaie is nie ChromeVox-bevele nie, maar hulle is steeds baie nuttig om die meeste voordeel uit Saulium te kry.
     Druk die Tab-sleutel om vorentoe deur optree-items, soos knoppies en skakels, te navigeer. Druk Shift+Tab om agtertoe te navigeer.
-    Druk Control+L om na die Chrome-blaaieradreskassie, ook die omniboks genoem, te gaan.
+    Druk Control+L om na die Saulium-blaaieradreskassie, ook die omniboks genoem, te gaan.
     Druk Control+T om 'n nuwe oortjie oop te maak en outomaties daarheen te gaan. Jou merker sal in die omniboks wees.
     Druk Control+W om 'n oortjie toe te maak. 
     Gebruik Control+Tab om vorentoe tussen oortjies te beweeg.
-    Druk Alt+F om die Chrome-blaaierkieslys oop te maak.</translation>
-<translation id="1213216066620407844">ChromeVox – Gee Chrome 'n stem</translation>
+    Druk Alt+F om die Saulium-blaaierkieslys oop te maak.</translation>
+<translation id="660094910183740780">ChromeVox – Gee Saulium 'n stem</translation>
 <translation id="1225969361094801578">Donker leigrys</translation>
 <translation id="122928249241119550">gaan na vorige sin</translation>
 <translation id="1230503547248836149">Begin van seleksie</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Grammatikafout</translation>
 <translation id="2603828437139726540">Beweeg een karakter vorentoe</translation>
 <translation id="2619052155095999743">Invoeg</translation>
-<translation id="2619344480613750862">Jy kan ook tussen die afdelings van die skerm beweeg. Jy kan byvoorbeeld tussen die lanseerder, die rak en jou Chrome-oortjies beweeg. Swiep van links na regs met vier vingers om na die volgende afdeling te beweeg. Probeer dit nou om voort te gaan.</translation>
+<translation id="6862285010967381303">Jy kan ook tussen die afdelings van die skerm beweeg. Jy kan byvoorbeeld tussen die lanseerder, die rak en jou Saulium-oortjies beweeg. Swiep van links na regs met vier vingers om na die volgende afdeling te beweeg. Probeer dit nou om voort te gaan.</translation>
 <translation id="2624431853467395961">Maak leermodus oop</translation>
 <translation id="2626530649491650971">klikbare</translation>
 <translation id="263637551280112393">Druk Search+Shift+spasie</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Sê "cap" (hoofletter) voor letter</translation>
 <translation id="7533226154149229506">Ligte ougoud</translation>
 <translation id="7543255924852002459">Gooi etiket weg</translation>
-<translation id="7552432549459840808">Nuttige Chrome-kortpaaie</translation>
+<translation id="4968346463330219220">Nuttige Saulium-kortpaaie</translation>
 <translation id="7553679324939294712">voeg <ph name="INSERT_PHRASE" /> voor <ph name="BEFORE_PHRASE" /> in</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{afkappingsteken}} *{{{$$COUNT} afkappingstekens}}</translation>
 <translation id="7569983096843329377">Swart</translation>

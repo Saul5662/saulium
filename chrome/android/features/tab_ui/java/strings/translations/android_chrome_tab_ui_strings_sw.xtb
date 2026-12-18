@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Kiliundwa wiki <ph name="NUM_WEEKS_ONE" /> iliyopita}other{Kiliundwa wiki <ph name="NUM_WEEKS_MANY" /> zilizopita}}</translation>
 <translation id="1063300264396686489">Fungua kiotomatiki vichupo vya vikundi kwenye vifaa vingine</translation>
 <translation id="1075622780330595106">Hujatumia vichupo vyako <ph name="NUMBER_OF_TABS" /> hivi karibuni. Je, tuvifunge?</translation>
-<translation id="1089791933924803646">Pata mapendekezo ya Chrome kwenye programu nyingine</translation>
+<translation id="3809566496325030709">Pata mapendekezo ya Saulium kwenye programu nyingine</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Kiliundwa mwaka <ph name="NUM_YEARS_ONE" /> uliopita}other{Kiliundwa miaka <ph name="NUM_YEARS_MANY" /> iliyopita}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Vichupo na vikundi vya vichupo visivyotumika vitafungwa baada ya mwezi 1}other{Vichupo na vikundi vya vichupo visivyotumika vitafungwa baada ya miezi <ph name="MONTH_COUNT_MANY" />}}</translation>
 <translation id="1173894706177603556">Ipe jina jipya</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Ficha gridi ya skrini nzima</translation>
 <translation id="5076161749301278626">Je, unaona maoni kuhusu duka?</translation>
 <translation id="5161254044473106830">Kichwa kinahitajika</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome hufunga kiotomatiki vichupo na vikundi vya vichupo visivyotumika baada ya mwezi <ph name="AUTO_DELETE_DELAY_ONE" />. Unaweza kubadilisha hali hii katika mipangilio.}other{Chrome hufunga kiotomatiki vichupo na vikundi vya vichupo visivyotumika baada ya miezi <ph name="AUTO_DELETE_DELAY_MANY" />. Unaweza kubadilisha hali hii katika mipangilio.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium hufunga kiotomatiki vichupo na vikundi vya vichupo visivyotumika baada ya mwezi <ph name="AUTO_DELETE_DELAY_ONE" />. Unaweza kubadilisha hali hii katika mipangilio.}other{Saulium hufunga kiotomatiki vichupo na vikundi vya vichupo visivyotumika baada ya miezi <ph name="AUTO_DELETE_DELAY_MANY" />. Unaweza kubadilisha hali hii katika mipangilio.}}</translation>
 <translation id="5254233580564156835">Matumizi ya hifadhi: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Kichupo chako cha mwisho</translation>
 <translation id="5380159289133845234">Hifadhi vichupo vinavyojirudia kwenye kumbukumbu</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Funga kikundi cha vichupo chenye kichupo <ph name="TABS_COUNT_ONE" />, cha rangi ya <ph name="COLOR_NAME" />.}other{Funga kikundi cha vichupo chenye vichupo <ph name="TABS_COUNT_MANY" />, vya rangi ya <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Angalia maelezo ya duka, chaguo hili linapatikana karibu na sehemu ya juu ya skrini</translation>
 <translation id="5627941783489838464">Hakuna masasisho ya vichupo</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Kiungo <ph name="TABS_COUNT_ONE" /> kutoka Chrome}other{Viungo <ph name="TABS_COUNT_MANY" /> kutoka Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Kiungo <ph name="TABS_COUNT_ONE" /> kutoka Saulium}other{Viungo <ph name="TABS_COUNT_MANY" /> kutoka Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Sogeza kichupo kushoto}other{Sogeza vichupo kushoto}}</translation>
 <translation id="5746204836956568669">Ungependa kupanga vichupo <ph name="NUMBER_OF_TABS" /> katika vikundi ili vifanye kazi haraka?</translation>
 <translation id="5773295109010386583">Funga kiotomatiki vipengee visivyotumika</translation>

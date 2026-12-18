@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <!DOCTYPE translationbundle>
 <translationbundle lang="sk">
-<translation id="1184166532603925201">V režime inkognito blokuje Chrome webom možnosť používať súbory cookie tretích strán</translation>
+<translation id="2448116146866719686">V režime inkognito blokuje Saulium webom možnosť používať súbory cookie tretích strán</translation>
 <translation id="1365023215312302966">Weby môžu pomocou súborov cookie tretích strán prispôsobovať obsah a reklamy a získavať informácie o akciách, ktoré vykonávate na iných weboch</translation>
 <translation id="1569440020357229235">Keď máte aktivovaný režim inkognito, weby nemôžu používať súbory cookie tretích strán. Ak web, ktorý využíva tieto súbory cookie, nefunguje, môžete <ph name="BEGIN_LINK" />mu skúsiť udeliť dočasný prístup k súborom cookie tretích strán<ph name="END_LINK" />.</translation>
 <translation id="2004697686368036666">Funkcie na niektorých weboch nemusia fungovať</translation>
@@ -25,5 +25,5 @@
 <translation id="7538480403395139206">Ďalšie informácie o možnosti Povoliť súbory cookie tretích strán</translation>
 <translation id="8200078544056087897">Funkcie webov, ktoré využívajú súbory cookie tretích strán, by mali fungovať podľa očakávaní</translation>
 <translation id="839994149685752920">Weby môžu pomocou súborov cookie tretích strán prispôsobovať obsah a reklamy</translation>
-<translation id="9039924186462989565">V režime inkognito blokuje Chromium webom možnosť používať súbory cookie tretích strán</translation>
+
 </translationbundle>

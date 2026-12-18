@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">cancel</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">אין עוד כותרות מרמה 4</translation>
-<translation id="1212770441379271564">‏מקשי הקיצור הבאים אינם פקודות ChromeVox, אבל הם עדיין שימושיים מאוד אם רוצים לנצל את כל היתרונות של Chrome.
+<translation id="930352430233493729">‏מקשי הקיצור הבאים אינם פקודות ChromeVox, אבל הם עדיין שימושיים מאוד אם רוצים לנצל את כל היתרונות של Saulium.
     כדי לנווט קדימה בין פריטים שמאפשרים לבצע פעולה, כמו כפתורים וקישורים, מקישים על המקש Tab. כדי לנווט אחורה, מקישים על Shift+Tab.
-    כדי לעבור אל תיבת הכתובות בדפדפן Chrome, שנקראת גם סרגל הכתובות, מקישים על Control+L.
+    כדי לעבור אל תיבת הכתובות בדפדפן Saulium, שנקראת גם סרגל הכתובות, מקישים על Control+L.
     כדי לפתוח באופן אוטומטי כרטיסייה חדשה ולעבור אליה, מקישים על Control+T. הסמן יופיע בסרגל הכתובות.
     כדי לסגור כרטיסייה, מקישים על Control+W.
     כדי לדפדף קדימה בין כרטיסיות פתוחות, מקישים על Control+Tab.
-    כדי לפתוח את התפריט של דפדפן Chrome, מקישים על Alt+F.</translation>
-<translation id="1213216066620407844">‏ChromeVox - מתן קול ל-Chrome</translation>
+    כדי לפתוח את התפריט של דפדפן Saulium, מקישים על Alt+F.</translation>
+<translation id="660094910183740780">‏ChromeVox - מתן קול ל-Saulium</translation>
 <translation id="1225969361094801578">אפור תכלת כהה</translation>
 <translation id="122928249241119550">move to the previous sentence</translation>
 <translation id="1230503547248836149">התחלת בחירה</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">שגיאת דקדוק</translation>
 <translation id="2603828437139726540">העברת הסמן לתו הבא</translation>
 <translation id="2619052155095999743">הוסף</translation>
-<translation id="2619344480613750862">‏אפשר גם לעבור בין קטעים שונים במסך. למשל, ניתן לעבור בין מרכז האפליקציות למדף ולכרטיסיות Chrome. כדי לעבור לקטע הבא, מחליקים מימין לשמאל בעזרת ארבע אצבעות. כדי להמשיך, יש לנסות זאת עכשיו.</translation>
+<translation id="6862285010967381303">‏אפשר גם לעבור בין קטעים שונים במסך. למשל, ניתן לעבור בין מרכז האפליקציות למדף ולכרטיסיות Saulium. כדי לעבור לקטע הבא, מחליקים מימין לשמאל בעזרת ארבע אצבעות. כדי להמשיך, יש לנסות זאת עכשיו.</translation>
 <translation id="2624431853467395961">פתיחת מצב למידה</translation>
 <translation id="2626530649491650971">לחיץ</translation>
 <translation id="263637551280112393">‏צריך להקיש על מקש החיפוש + Shift + מקש הרווח</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">יש לומר "גדולה" אחרי האות</translation>
 <translation id="7533226154149229506">צהוב מטה-זהב בהיר</translation>
 <translation id="7543255924852002459">מחיקת תווית</translation>
-<translation id="7552432549459840808">‏מקשי קיצור מועילים ב-Chrome</translation>
+<translation id="4968346463330219220">‏מקשי קיצור מועילים ב-Saulium</translation>
 <translation id="7553679324939294712">insert <ph name="INSERT_PHRASE" /> before <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">שחור</translation>

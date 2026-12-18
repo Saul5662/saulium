@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">cancelar</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">No hay encabezados de nivel 4 siguientes</translation>
-<translation id="1212770441379271564">Los siguientes accesos directos no son comandos de ChromeVox, pero resultan muy útiles para aprovechar al máximo Chrome.
+<translation id="930352430233493729">Los siguientes accesos directos no son comandos de ChromeVox, pero resultan muy útiles para aprovechar al máximo Saulium.
     Para navegar hacia adelante entre elementos de acción, como botones o vínculos, presiona Tab; para navegar hacia atrás, presiona Mayúscula + Tab.
-    Para ingresar al cuadro de direcciones del navegador Chrome, también llamado cuadro multifunción, presiona Ctrl + L.
+    Para ingresar al cuadro de direcciones del navegador Saulium, también llamado cuadro multifunción, presiona Ctrl + L.
     Para abrir una nueva pestaña de forma automática e ir a ella, presiona Ctrl + T. El cursor aparecerá en el cuadro multifunción.
     Para cerrar una pestaña, presiona Ctrl + W.
     Para moverte hacia adelante entre pestañas abiertas, usa Ctrl + Tab.
-    Para abrir el menú del navegador Chrome, presiona Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox, la voz de Chrome</translation>
+    Para abrir el menú del navegador Saulium, presiona Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox, la voz de Saulium</translation>
 <translation id="1225969361094801578">Gris pizarra oscuro</translation>
 <translation id="122928249241119550">ir a la oración anterior</translation>
 <translation id="1230503547248836149">Inicio de la selección</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Error gramatical</translation>
 <translation id="2603828437139726540">Avanzar un carácter</translation>
 <translation id="2619052155095999743">Insertar</translation>
-<translation id="2619344480613750862">También puedes moverte entre secciones de la pantalla. Por ejemplo, puedes alternar entre el selector, la barra y las pestañas de Chrome. Para moverte a la próxima sección, desliza cuatro dedos de izquierda a derecha. Pruébalo ahora para continuar.</translation>
+<translation id="6862285010967381303">También puedes moverte entre secciones de la pantalla. Por ejemplo, puedes alternar entre el selector, la barra y las pestañas de Saulium. Para moverte a la próxima sección, desliza cuatro dedos de izquierda a derecha. Pruébalo ahora para continuar.</translation>
 <translation id="2624431853467395961">Abrir el modo de aprendizaje</translation>
 <translation id="2626530649491650971">elemento en el que se puede hacer clic</translation>
 <translation id="263637551280112393">Presiona la tecla de búsqueda + Mayúsculas + barra espaciadora</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Decir "mayúscula" antes de la letra</translation>
 <translation id="7533226154149229506">Amarillo oro claro</translation>
 <translation id="7543255924852002459">Etiqueta Descartar</translation>
-<translation id="7552432549459840808">Accesos directos útiles de Chrome</translation>
+<translation id="4968346463330219220">Accesos directos útiles de Saulium</translation>
 <translation id="7553679324939294712">insertar <ph name="INSERT_PHRASE" /> antes de <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apóstrofe}} *{{{$$COUNT} apóstrofes}}</translation>
 <translation id="7569983096843329377">Negro</translation>

@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - 호스트</translation>
 <translation id="1521655867290435174">Google Sheets</translation>
 <translation id="1556189134700913550">모두 적용</translation>
-<translation id="1561842594491319104">Chrome 기기</translation>
+<translation id="1240489054728408376">Saulium 기기</translation>
 <translation id="1572585716423026576">배경화면으로 설정</translation>
 <translation id="1576937952766665062">벵골어(음역)</translation>
 <translation id="1577977504532381335">관리자 정책 검토</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">포르투갈어(미국 국제 키보드)</translation>
 <translation id="1629521517399325891">사용자 인증서를 네트워크 인증에 사용할 수 없습니다.</translation>
 <translation id="1641780993263690097">중국어(병음)</translation>
-<translation id="164969095109328410">Chrome 기기</translation>
+<translation id="5082043795038005267">Saulium 기기</translation>
 <translation id="1661207570040737402">공유 드라이브의 Google Workspace 스토리지를 모두 사용했습니다.</translation>
 <translation id="1661867754829461514">PIN이 없습니다.</translation>
 <translation id="166439687370499867">공유 네트워크 설정 변경은 허용되지 않습니다</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">동기화 중</translation>
 <translation id="9099674669267916096">페이지 수</translation>
 <translation id="9100610230175265781">암호를 입력해야 합니다.</translation>
-<translation id="9110990317705400362">Google은 더 안전한 인터넷 사용 방법을 끊임없이 모색하고 있습니다. 이전에는 브라우저에 확장 프로그램을 추가하라는 메시지가 어느 웹사이트에서나 표시되었습니다. 하지만 Chrome의 최신 버전에서는 확장 프로그램 페이지를 통해 확장 프로그램을 추가함으로써 설치를 원한다는 사실을 Chrome에 명시적으로 알려야 합니다. <ph name="BEGIN_LINK" />자세히 알아보기<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Google은 더 안전한 인터넷 사용 방법을 끊임없이 모색하고 있습니다. 이전에는 브라우저에 확장 프로그램을 추가하라는 메시지가 어느 웹사이트에서나 표시되었습니다. 하지만 Chrome의 최신 버전에서는 확장 프로그램 페이지를 통해 확장 프로그램을 추가함으로써 설치를 원한다는 사실을 Chrome에 명시적으로 알려야 합니다. <ph name="BEGIN_LINK" />자세히 알아보기<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">잠금 해제</translation>
 <translation id="9116909380156770361">파일 전송 대상: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">코덱</translation>

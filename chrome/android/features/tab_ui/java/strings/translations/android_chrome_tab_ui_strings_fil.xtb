@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Ginawa <ph name="NUM_WEEKS_ONE" /> linggo ang nakalipas}one{Ginawa <ph name="NUM_WEEKS_MANY" /> linggo ang nakalipas}other{Ginawa <ph name="NUM_WEEKS_MANY" /> na linggo ang nakalipas}}</translation>
 <translation id="1063300264396686489">Awtomatikong buksan ang mga grupo ng tab mula sa iba pang device</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> sa iyong mga tab ang hindi nagamit nitong nakaraan. Isara ang mga ito?</translation>
-<translation id="1089791933924803646">Makakuha ng mga suhestyon sa Chrome sa iba pang app</translation>
+<translation id="3809566496325030709">Makakuha ng mga suhestyon sa Saulium sa iba pang app</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Ginawa <ph name="NUM_YEARS_ONE" /> taon ang nakalipas}one{Ginawa <ph name="NUM_YEARS_MANY" /> taon ang nakalipas}other{Ginawa <ph name="NUM_YEARS_MANY" /> na taon ang nakalipas}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Isasara ang mga hindi aktibong tab at grupo pagkalipas ng 1 buwan}one{Isasara ang mga hindi aktibong tab at grupo pagkalipas ng <ph name="MONTH_COUNT_MANY" /> buwan}other{Isasara ang mga hindi aktibong tab at grupo pagkalipas ng <ph name="MONTH_COUNT_MANY" /> na buwan}}</translation>
 <translation id="1173894706177603556">Pangalanang muli</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Itago ang fullscreen grid</translation>
 <translation id="5076161749301278626">Tingnan ang mga review ng store?</translation>
 <translation id="5161254044473106830">Kailangan ng pamagat</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Awtomatikong isinasara ng Chrome ang mga hindi aktibong tab at grupo ng tab pagkalipas ng <ph name="AUTO_DELETE_DELAY_ONE" /> buwan. Mababago mo ito sa mga setting.}one{Awtomatikong isinasara ng Chrome ang mga hindi aktibong tab at grupo ng tab pagkalipas ng <ph name="AUTO_DELETE_DELAY_MANY" /> buwan. Mababago mo ito sa mga setting.}other{Awtomatikong isinasara ng Chrome ang mga hindi aktibong tab at grupo ng tab pagkalipas ng <ph name="AUTO_DELETE_DELAY_MANY" /> na buwan. Mababago mo ito sa mga setting.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Awtomatikong isinasara ng Saulium ang mga hindi aktibong tab at grupo ng tab pagkalipas ng <ph name="AUTO_DELETE_DELAY_ONE" /> buwan. Mababago mo ito sa mga setting.}one{Awtomatikong isinasara ng Saulium ang mga hindi aktibong tab at grupo ng tab pagkalipas ng <ph name="AUTO_DELETE_DELAY_MANY" /> buwan. Mababago mo ito sa mga setting.}other{Awtomatikong isinasara ng Saulium ang mga hindi aktibong tab at grupo ng tab pagkalipas ng <ph name="AUTO_DELETE_DELAY_MANY" /> na buwan. Mababago mo ito sa mga setting.}}</translation>
 <translation id="5254233580564156835">Paggamit ng memory: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Ang iyong huling tab</translation>
 <translation id="5380159289133845234">Mag-archive ng mga duplicate na tab</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Isara ang grupo ng tab na may <ph name="TABS_COUNT_ONE" /> tab, na may kulay na <ph name="COLOR_NAME" />.}one{Isara ang grupo ng tab na may <ph name="TABS_COUNT_MANY" /> tab, na may kulay na <ph name="COLOR_NAME" />.}other{Isara ang grupo ng tab na may <ph name="TABS_COUNT_MANY" /> na tab, na may kulay na <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Tingnan ang impormasyon ng store, available ang opsyon malapit sa itaas ng screen</translation>
 <translation id="5627941783489838464">Walang update sa tab</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link mula sa Chrome}one{<ph name="TABS_COUNT_MANY" /> link mula sa Chrome}other{<ph name="TABS_COUNT_MANY" /> na link mula sa Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link mula sa Saulium}one{<ph name="TABS_COUNT_MANY" /> link mula sa Saulium}other{<ph name="TABS_COUNT_MANY" /> na link mula sa Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Ilipat ang tab sa kaliwa}one{Ilipat ang mga tab sa kaliwa}other{Ilipat ang mga tab sa kaliwa}}</translation>
 <translation id="5746204836956568669">Igrupo ang <ph name="NUMBER_OF_TABS" /> (na) tab para makapagtrabaho nang mas mabilis?</translation>
 <translation id="5773295109010386583">Awtomatikong isara ang mga hindi aktibong item</translation>

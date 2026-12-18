@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> апта бұрын жасалды.}other{<ph name="NUM_WEEKS_MANY" /> апта бұрын жасалды.}}</translation>
 <translation id="1063300264396686489">Қойындылар топтарын басқа құрылғылардан автоматты түрде ашу</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> қойынды біраздан бері пайдаланылмады. Олар жабылсын ба?</translation>
-<translation id="1089791933924803646">Басқа қолданбаларда Chrome ұсыныстарын алу</translation>
+<translation id="3809566496325030709">Басқа қолданбаларда Saulium ұсыныстарын алу</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> жыл бұрын жасалды.}other{<ph name="NUM_YEARS_MANY" /> жыл бұрын жасалды.}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Әрекетсіз қойындылар мен топтар 1 айдан кейін жабылады}other{Әрекетсіз қойындылар мен топтар <ph name="MONTH_COUNT_MANY" /> айдан кейін жабылады}}</translation>
 <translation id="1173894706177603556">Атын өзгерту</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Толық экрандық торды жасыру</translation>
 <translation id="5076161749301278626">Дүкен туралы пікірлерді көресіз бе?</translation>
 <translation id="5161254044473106830">Тақырып қою қажет</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome <ph name="AUTO_DELETE_DELAY_ONE" /> ай өткеннен кейін әрекетсіз қойындылар мен қойындылар топтарын автоматты түрде жабады. Мұны "Параметрлер" бөлімінен өзгертуіңізге болады.}other{Chrome <ph name="AUTO_DELETE_DELAY_MANY" /> ай өткеннен кейін әрекетсіз қойындылар мен қойындылар топтарын автоматты түрде жабады. Мұны "Параметрлер" бөлімінен өзгертуіңізге болады.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium <ph name="AUTO_DELETE_DELAY_ONE" /> ай өткеннен кейін әрекетсіз қойындылар мен қойындылар топтарын автоматты түрде жабады. Мұны "Параметрлер" бөлімінен өзгертуіңізге болады.}other{Saulium <ph name="AUTO_DELETE_DELAY_MANY" /> ай өткеннен кейін әрекетсіз қойындылар мен қойындылар топтарын автоматты түрде жабады. Мұны "Параметрлер" бөлімінен өзгертуіңізге болады.}}</translation>
 <translation id="5254233580564156835">Жадтың пайдаланылуы: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Соңғы қойындыңыз</translation>
 <translation id="5380159289133845234">Қайталанатын қойындыларды мұрағаттау</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> қойындысы бар <ph name="COLOR_NAME" /> түсті қойындылар тобын жабу.}other{<ph name="TABS_COUNT_MANY" /> қойындысы бар <ph name="COLOR_NAME" /> түсті қойындылар тобын жабу.}}</translation>
 <translation id="5556417849629758491">Дүкен туралы ақпаратты көру (опция экранның жоғарғы жағында орналасқан)</translation>
 <translation id="5627941783489838464">Қойындыларда өзгеріс жоқ.</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chrome-нан <ph name="TABS_COUNT_ONE" /> сілтеме}other{Chrome-нан <ph name="TABS_COUNT_MANY" /> сілтеме}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Saulium-нан <ph name="TABS_COUNT_ONE" /> сілтеме}other{Saulium-нан <ph name="TABS_COUNT_MANY" /> сілтеме}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Қойындыны солға жылжыту}other{Қойындыларды солға жылжыту}}</translation>
 <translation id="5746204836956568669">Жылдамырақ жұмыс істеу үшін <ph name="NUMBER_OF_TABS" /> қойындыны топтау қажет пе?</translation>
 <translation id="5773295109010386583">Әрекетсіз элементтерді автоматты түрде жабу</translation>

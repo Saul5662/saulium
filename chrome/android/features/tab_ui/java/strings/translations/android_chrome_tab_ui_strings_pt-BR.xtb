@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Criado há <ph name="NUM_WEEKS_ONE" /> semana}one{Criado há <ph name="NUM_WEEKS_MANY" /> semana}other{Criado há <ph name="NUM_WEEKS_MANY" /> semanas}}</translation>
 <translation id="1063300264396686489">Abrir automaticamente grupos de guias de outros dispositivos</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> das suas guias não foram usadas recentemente. Fechar todas elas?</translation>
-<translation id="1089791933924803646">Receber sugestões do Chrome em outros apps</translation>
+<translation id="3809566496325030709">Receber sugestões do Saulium em outros apps</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Criado há <ph name="NUM_YEARS_ONE" /> ano}one{Criado há <ph name="NUM_YEARS_MANY" /> ano}other{Criado há <ph name="NUM_YEARS_MANY" /> anos}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{As guias e os grupos inativos serão fechados após um mês.}one{As guias e os grupos inativos serão fechados após <ph name="MONTH_COUNT_MANY" /> mês.}other{As guias e os grupos inativos serão fechados após <ph name="MONTH_COUNT_MANY" /> meses.}}</translation>
 <translation id="1173894706177603556">Renomear</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Ocultar grade de tela cheia</translation>
 <translation id="5076161749301278626">Ver avaliações da loja?</translation>
 <translation id="5161254044473106830">O título é obrigatório</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{O Chrome fecha automaticamente as guias e os grupos de guias inativos após <ph name="AUTO_DELETE_DELAY_ONE" /> mês. Você pode mudar isso nas configurações.}one{O Chrome fecha automaticamente as guias e os grupos de guias inativos após <ph name="AUTO_DELETE_DELAY_MANY" /> mês. Você pode mudar isso nas configurações.}other{O Chrome fecha automaticamente as guias e os grupos de guias inativos após <ph name="AUTO_DELETE_DELAY_MANY" /> meses. Você pode mudar isso nas configurações.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{O Saulium fecha automaticamente as guias e os grupos de guias inativos após <ph name="AUTO_DELETE_DELAY_ONE" /> mês. Você pode mudar isso nas configurações.}one{O Saulium fecha automaticamente as guias e os grupos de guias inativos após <ph name="AUTO_DELETE_DELAY_MANY" /> mês. Você pode mudar isso nas configurações.}other{O Saulium fecha automaticamente as guias e os grupos de guias inativos após <ph name="AUTO_DELETE_DELAY_MANY" /> meses. Você pode mudar isso nas configurações.}}</translation>
 <translation id="5254233580564156835">Uso da memória: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Sua última guia</translation>
 <translation id="5380159289133845234">Arquivar guias duplicadas</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Fechar o grupo de guias com <ph name="TABS_COUNT_ONE" /> guia na cor <ph name="COLOR_NAME" />.}one{Fechar o grupo de guias com <ph name="TABS_COUNT_MANY" /> guia na cor <ph name="COLOR_NAME" />.}other{Fechar o grupo de guias com <ph name="TABS_COUNT_MANY" /> guias na cor <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Ver informações da loja, opção disponível perto da parte superior da tela</translation>
 <translation id="5627941783489838464">Nenhuma atualização de guias</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link do Chrome}one{<ph name="TABS_COUNT_MANY" /> link do Chrome}other{<ph name="TABS_COUNT_MANY" /> links do Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> link do Saulium}one{<ph name="TABS_COUNT_MANY" /> link do Saulium}other{<ph name="TABS_COUNT_MANY" /> links do Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Mover guia para a esquerda}one{Mover guia para a esquerda}other{Mover guias para a esquerda}}</translation>
 <translation id="5746204836956568669">Agrupar <ph name="NUMBER_OF_TABS" /> guias para trabalhar mais rápido?</translation>
 <translation id="5773295109010386583">Fechar itens inativos automaticamente</translation>

@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">abbrechen</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Keine nächste Überschrift der Ebene 4</translation>
-<translation id="1212770441379271564">Bei den nächsten Tastaturbefehlen handelt es sich zwar nicht um ChromeVox-Befehle, aber sie sind für die optimale Bedienung von Chrome dennoch sehr hilfreich.
+<translation id="930352430233493729">Bei den nächsten Tastaturbefehlen handelt es sich zwar nicht um ChromeVox-Befehle, aber sie sind für die optimale Bedienung von Saulium dennoch sehr hilfreich.
     Wenn du durch ausführbare Elemente, z. B. Buttons und Links, vorwärtsgehen möchtest, drücke die Tabulatortaste. Rückwärts gelangst du mit Umschalttaste + Tab.
-    Wenn du auf die Adressleiste des Chrome-Browsers, auch als Omnibox bezeichnet, zugreifen möchtest, drücke Strg + L.
+    Wenn du auf die Adressleiste des Saulium-Browsers, auch als Omnibox bezeichnet, zugreifen möchtest, drücke Strg + L.
     Um einen neuen Tab zu öffnen und automatisch dorthin zu wechseln, drücke Strg + T. Dein Cursor befindet sich dann in der Omnibox.
     Wenn du einen Tab schließen möchtest, drücke Strg + W.
     Um zwischen offenen Tabs vorwärtszugehen, verwende Strg + Tab.
-    Um das Chrome-Browsermenü zu öffnen, drücke Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – eine Stimme für Chrome</translation>
+    Um das Saulium-Browsermenü zu öffnen, drücke Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – eine Stimme für Saulium</translation>
 <translation id="1225969361094801578">Dunkles Schiefergrau</translation>
 <translation id="122928249241119550">zum vorherigen Satz wechseln</translation>
 <translation id="1230503547248836149">Beginn der Auswahl</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Grammatikfehler</translation>
 <translation id="2603828437139726540">Ein Zeichen weiter</translation>
 <translation id="2619052155095999743">Einfügen</translation>
-<translation id="2619344480613750862">Außerdem kannst du zwischen den Bildschirmbereichen wechseln. So kannst du beispielsweise zwischen dem Launcher, der Ablage und deinen Chrome-Tabs wechseln. Wische mit vier Fingern von links nach rechts, um zum nächsten Abschnitt zu gelangen. Verwende diese Touchgeste, um mit dem nächsten Schritt fortzufahren.</translation>
+<translation id="6862285010967381303">Außerdem kannst du zwischen den Bildschirmbereichen wechseln. So kannst du beispielsweise zwischen dem Launcher, der Ablage und deinen Saulium-Tabs wechseln. Wische mit vier Fingern von links nach rechts, um zum nächsten Abschnitt zu gelangen. Verwende diese Touchgeste, um mit dem nächsten Schritt fortzufahren.</translation>
 <translation id="2624431853467395961">Lernmodus öffnen</translation>
 <translation id="2626530649491650971">anklickbar</translation>
 <translation id="263637551280112393">Gleichzeitig Suchtaste + Umschalttaste + Leertaste drücken</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Vor dem Buchstaben "Großes" ansagen</translation>
 <translation id="7533226154149229506">Helles Goldrutengelb</translation>
 <translation id="7543255924852002459">Label "Verwerfen"</translation>
-<translation id="7552432549459840808">Nützliche Tastenkombinationen in Chrome</translation>
+<translation id="4968346463330219220">Nützliche Tastenkombinationen in Saulium</translation>
 <translation id="7553679324939294712"><ph name="INSERT_PHRASE" /> vor <ph name="BEFORE_PHRASE" /> einfügen</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{Apostroph}} *{{{$$COUNT} Apostrophe}}</translation>
 <translation id="7569983096843329377">Schwarz</translation>

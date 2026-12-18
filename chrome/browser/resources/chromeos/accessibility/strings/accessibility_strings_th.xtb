@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">ยกเลิก</translation>
 <translation id="1206619573307042055">ตัวอักษรวิ่ง</translation>
 <translation id="1207086294218137981">ไม่มีส่วนหัวระดับ 4 ถัดไป</translation>
-<translation id="1212770441379271564">แป้นพิมพ์ลัดต่อไปนี้ไม่ใช่คำสั่ง ChromeVox แต่มีประโยชน์มากเพื่อให้ได้รับประโยชน์สูงสุดจาก Chrome
+<translation id="930352430233493729">แป้นพิมพ์ลัดต่อไปนี้ไม่ใช่คำสั่ง ChromeVox แต่มีประโยชน์มากเพื่อให้ได้รับประโยชน์สูงสุดจาก Saulium
 หากต้องการนำทางไปข้างหน้าผ่านรายการที่ดำเนินการได้ เช่น ปุ่มและลิงก์ ให้กดแป้น Tab หากต้องการนำทางย้อนกลับ ให้กด Shift+Tab
-หากต้องการป้อนข้อมูลในช่องที่อยู่ของเบราว์เซอร์ Chrome หรือที่เรียกอีกอย่างว่าแถบอเนกประสงค์ ให้กด Control+L
+หากต้องการป้อนข้อมูลในช่องที่อยู่ของเบราว์เซอร์ Saulium หรือที่เรียกอีกอย่างว่าแถบอเนกประสงค์ ให้กด Control+L
 หากต้องการเปิดและไปที่แท็บใหม่โดยอัตโนมัติ ให้กด Control+T เคอร์เซอร์จะอยู่ในแถบอเนกประสงค์
 หากต้องการปิดแท็บ ให้กด Control+W
 หากต้องการเลื่อนไปข้างหน้าระหว่างแท็บที่เปิดอยู่ ให้ใช้ Control+Tab
-หากต้องการเปิดเมนูเบราว์เซอร์ Chrome ให้กด Alt+F</translation>
-<translation id="1213216066620407844">ChromeVox - ทำให้ Chrome สามารถพูดได้</translation>
+หากต้องการเปิดเมนูเบราว์เซอร์ Saulium ให้กด Alt+F</translation>
+<translation id="660094910183740780">ChromeVox - ทำให้ Saulium สามารถพูดได้</translation>
 <translation id="1225969361094801578">สีเทาอมฟ้าเข้ม</translation>
 <translation id="122928249241119550">ย้ายไปที่ประโยคก่อนหน้า</translation>
 <translation id="1230503547248836149">เริ่มส่วนที่เลือก</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">ข้อผิดพลาดด้านไวยากรณ์</translation>
 <translation id="2603828437139726540">เลื่อนไปข้างหน้า 1 อักขระ</translation>
 <translation id="2619052155095999743">แทรก</translation>
-<translation id="2619344480613750862">คุณไปยังส่วนต่างๆ ของหน้าได้ด้วย ตัวอย่างเช่น คุณอาจเลื่อนไปมาระหว่าง Launcher, แถบ และแท็บใน Chrome หากต้องการไปยังส่วนถัดไป ให้ใช้ 4 นิ้วปัดจากซ้ายไปขวา ลองทำเลยเพื่อไปต่อ</translation>
+<translation id="6862285010967381303">คุณไปยังส่วนต่างๆ ของหน้าได้ด้วย ตัวอย่างเช่น คุณอาจเลื่อนไปมาระหว่าง Launcher, แถบ และแท็บใน Saulium หากต้องการไปยังส่วนถัดไป ให้ใช้ 4 นิ้วปัดจากซ้ายไปขวา ลองทำเลยเพื่อไปต่อ</translation>
 <translation id="2624431853467395961">เปิดโหมดการเรียนรู้</translation>
 <translation id="2626530649491650971">คลิกได้</translation>
 <translation id="263637551280112393">กดค้นหา + Shift + เว้นวรรค</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">พูด "ตัวพิมพ์ใหญ่" ต่อจากตัวอักษร</translation>
 <translation id="7533226154149229506">สีเหลืองโกลเด้นร็อดอ่อน</translation>
 <translation id="7543255924852002459">ทิ้งป้ายกำกับ</translation>
-<translation id="7552432549459840808">แป้นพิมพ์ลัดของ Chrome ที่มีประโยชน์</translation>
+<translation id="4968346463330219220">แป้นพิมพ์ลัดของ Saulium ที่มีประโยชน์</translation>
 <translation id="7553679324939294712">แทรก <ph name="INSERT_PHRASE" /> ก่อน <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrophe}} *{{{$$COUNT} apostrophes}}</translation>
 <translation id="7569983096843329377">สีดำ</translation>

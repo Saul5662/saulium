@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">utzi</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Ez dago laugarren mailako beste goibururik honen ondoren</translation>
-<translation id="1212770441379271564">Ondoren aipatzen diren lasterbideak ez dira ChromeVox-eko aginduak, baina oso erabilgarriak dira Chrome-ri etekinik handiena ateratzeko.
+<translation id="930352430233493729">Ondoren aipatzen diren lasterbideak ez dira ChromeVox-eko aginduak, baina oso erabilgarriak dira Saulium-ri etekinik handiena ateratzeko.
 Saka daitekeen hurrengo elementura joateko (besteak beste, botoiak eta estekak), sakatu tabuladorea; aurrekora joateko, berriz, sakatu Maius eta tabuladorea.
-Chrome arakatzailearen helbide-barran sartzeko (arakatzaileko barra ere esaten zaio), sakatu Ktrl tekla eta L.
+Saulium arakatzailearen helbide-barran sartzeko (arakatzaileko barra ere esaten zaio), sakatu Ktrl tekla eta L.
 Fitxa berriak irekitzeko eta haietara automatikoki joateko, sakatu Ktrl tekla eta T. Kurtsorea arakatzaileko barran egongo da.
 Fitxak ixteko, sakatu Ktrl tekla eta W.
 Irekitako hurrengo fitxara joateko, erabili Ktrl tekla eta tabuladorea.
-Chrome arakatzaileko menua irekitzeko, sakatu Alt tekla eta F.</translation>
-<translation id="1213216066620407844">ChromeVox - Chrome-ri ahotsa ematen</translation>
+Saulium arakatzaileko menua irekitzeko, sakatu Alt tekla eta F.</translation>
+<translation id="660094910183740780">ChromeVox - Saulium-ri ahotsa ematen</translation>
 <translation id="1225969361094801578">Arbel-gris iluna</translation>
 <translation id="122928249241119550">joan aurreko esaldira</translation>
 <translation id="1230503547248836149">Hautapenaren hasiera</translation>
@@ -255,7 +255,7 @@ Chrome arakatzaileko menua irekitzeko, sakatu Alt tekla eta F.</translation>
 <translation id="2598495320872286378">Gramatika-akatsa</translation>
 <translation id="2603828437139726540">Aurreratu karaktere bat</translation>
 <translation id="2619052155095999743">Txertatu</translation>
-<translation id="2619344480613750862">Pantailako atalen artean ere mugi zaitezke. Adibidez, abiarazlearen, apalaren eta Chrome-ko fitxen artean mugi zaitezke. Hurrengo atalera joateko, pasatu lau hatz ezkerretik eskuinera. Proba ezazu aurrera egiteko.</translation>
+<translation id="6862285010967381303">Pantailako atalen artean ere mugi zaitezke. Adibidez, abiarazlearen, apalaren eta Saulium-ko fitxen artean mugi zaitezke. Hurrengo atalera joateko, pasatu lau hatz ezkerretik eskuinera. Proba ezazu aurrera egiteko.</translation>
 <translation id="2624431853467395961">Ireki ikasteko modua</translation>
 <translation id="2626530649491650971">klikagarria</translation>
 <translation id="263637551280112393">Sakatu Bilaketa + Maius + zuriune-barra</translation>
@@ -998,7 +998,7 @@ Chrome arakatzaileko menua irekitzeko, sakatu Alt tekla eta F.</translation>
 <translation id="7505149250476994901">Esan "maiuskula" hizkia baino lehen</translation>
 <translation id="7533226154149229506">Urre-kolore horixka argikoa</translation>
 <translation id="7543255924852002459">Baztertu etiketa</translation>
-<translation id="7552432549459840808">Chrome lasterbide erabilgarriak</translation>
+<translation id="4968346463330219220">Saulium lasterbide erabilgarriak</translation>
 <translation id="7553679324939294712">txertatu <ph name="INSERT_PHRASE" /> <ph name="BEFORE_PHRASE" /> baino lehen</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrofo}} *{{{$$COUNT} apostrofo}}</translation>
 <translation id="7569983096843329377">Beltza</translation>

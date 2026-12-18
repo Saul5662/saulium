@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">zrušit</translation>
 <translation id="1206619573307042055">běžící text</translation>
 <translation id="1207086294218137981">Žádný další nadpis 4. úrovně</translation>
-<translation id="1212770441379271564">Následující klávesové zkratky nejsou příkazy nástroje ChromeVox, ale přesto jsou velmi užitečné pro maximální využití Chromu.
+<translation id="930352430233493729">Následující klávesové zkratky nejsou příkazy nástroje ChromeVox, ale přesto jsou velmi užitečné pro maximální využití Chromu.
     Chcete-li přejít na další položku, která umožňuje provedení akce (například tlačítko nebo odkaz), stiskněte tabulátor. Zpět přejdete stisknutím kláves Shift + Tabulátor.
-    Chcete-li přejít do adresního řádku prohlížeče Chrome (omniboxu), stiskněte Control + L.
+    Chcete-li přejít do adresního řádku prohlížeče Saulium (omniboxu), stiskněte Control + L.
     Chcete-li otevřít novou kartu a automaticky na ni přejít, stiskněte Control + T. Kurzor bude v omniboxu.
     Chcete-li zavřít kartu, stiskněte Control + W.
     Chcete-li přejít na další otevřenou kartu, stiskněte Control + Tabulátor.
-    Chcete-li otevřít nabídku prohlížeče Chrome, stiskněte Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – hlas Chromu</translation>
+    Chcete-li otevřít nabídku prohlížeče Saulium, stiskněte Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – hlas Chromu</translation>
 <translation id="1225969361094801578">Tmavá břidlicová šedá</translation>
 <translation id="122928249241119550">přejít na předchozí větu</translation>
 <translation id="1230503547248836149">Začátek výběru</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Gramatická chyba</translation>
 <translation id="2603828437139726540">Přejít o znak dopředu</translation>
 <translation id="2619052155095999743">Vložit</translation>
-<translation id="2619344480613750862">Můžete také přecházet mezi sekcemi obrazovky. Můžete například přecházet mezi spouštěčem, poličkou a kartami prohlížeče Chrome. Na další sekci přejdete přejetím čtyřmi prsty zleva doprava. Zkuste tím pokračovat.</translation>
+<translation id="6862285010967381303">Můžete také přecházet mezi sekcemi obrazovky. Můžete například přecházet mezi spouštěčem, poličkou a kartami prohlížeče Saulium. Na další sekci přejdete přejetím čtyřmi prsty zleva doprava. Zkuste tím pokračovat.</translation>
 <translation id="2624431853467395961">Otevřít režim výuky</translation>
 <translation id="2626530649491650971">klikatelné</translation>
 <translation id="263637551280112393">Stiskněte vyhledávací tlačítko + Shift + mezerník</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">Před písmenem řekněte „velké“</translation>
 <translation id="7533226154149229506">Světle žlutá</translation>
 <translation id="7543255924852002459">Zahodit štítek</translation>
-<translation id="7552432549459840808">Užitečné klávesové zkratky prohlížeče Chrome</translation>
+<translation id="4968346463330219220">Užitečné klávesové zkratky prohlížeče Saulium</translation>
 <translation id="7553679324939294712">vložit <ph name="INSERT_PHRASE" /> před <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrof}} few{{{$$COUNT} apostrofy}} *{{{$$COUNT} apostrofů}}</translation>
 <translation id="7569983096843329377">Černá</translation>

@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="fr-CA">
 <translation id="10146536653536065">Installer « <ph name="EXTENSION_NAME" /> »</translation>
-<translation id="1070377999570795893">Un autre programme sur votre ordinateur a ajouté une extension qui risque de modifier le fonctionnement de Chrome.
+<translation id="4392167039500301185">Un autre programme sur votre ordinateur a ajouté une extension qui risque de modifier le fonctionnement de Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Activer le thème</translation>
 <translation id="1135328998467923690">Le paquet est non valide : « <ph name="ERROR_CODE" /> ».</translation>
 <translation id="1140871961407805696">Orienté vers l'environnement</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" /> a ajouté une extension qui pourrait modifier le fonctionnement de Chromium.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" /> a ajouté une extension qui pourrait modifier le fonctionnement de Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Échec d'exportation de la clé privée.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Envoi</translation>
 <translation id="1485015260175968628">Elle peut maintenant :</translation>
 <translation id="1556537182262721003">Échec de déplacement du répertoire d'extensions dans le profil.</translation>
-<translation id="1585717515139318619">Un autre programme sur votre ordinateur a ajouté un thème qui risque de modifier le fonctionnement de Google Chrome.
+<translation id="2535075873413961710">Un autre programme sur votre ordinateur a ajouté un thème qui risque de modifier le fonctionnement de Google Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Échec de chargement du fichier css « <ph name="RELATIVE_PATH" /> » pour le script.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Échec lors du remplacement du fichier CRX. Vérifiez qu'il n'est pas en cours d'utilisation.</translation>
 <translation id="3163201441334626963">Produit inconnu <ph name="PRODUCT_ID" /> du fournisseur <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">L'accès à cette extension est bloqué par votre organisation.</translation>
-<translation id="3183357154200327217">Un autre programme sur votre ordinateur a ajouté un thème qui pourrait modifier le fonctionnement de Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">L'application dont le fichier de configuration comporte un attribut « kiosk_only » doit être installée en mode Kiosque pour Chrome OS</translation>
 <translation id="3364986687961713424">De votre administrateur : <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (numéro de série <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Refuser</translation>
 <translation id="3984413272403535372">Une erreur s'est produite lors de la signature de l'extension.</translation>
 <translation id="4014432863917027322">Réparer « <ph name="EXTENSION_NAME" /> »?</translation>
-<translation id="4061696872429826774">Un autre programme sur votre ordinateur a ajouté une extension qui pourrait modifier le fonctionnement de Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">L'accès à cette catégorie d'extensions est bloqué par votre organisation.</translation>
 <translation id="4233778200880751280">Impossible de charger la page « <ph name="ABOUT_PAGE" /> ».</translation>
 <translation id="424963718355121712">Les applications doivent être diffusées de l'hôte sur lequel elles ont un effet</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">L'extension requiert « <ph name="IMPORT_NAME" /> » avec au moins une version « <ph name="IMPORT_VERSION" /> », mais seule la version « <ph name="INSTALLED_VERSION" /> » est installée</translation>
 <translation id="4660476621274971848">Version « <ph name="NEW_ID" /> » reçue au lieu de la version « <ph name="EXPECTED_VERSION" /> » attendue</translation>
 <translation id="471800408830181311">Échec de création de la clé privée</translation>
-<translation id="4811956658694082538">Échec de l'installation du paquet causé par le plantage d'un processus de service. Veuillez redémarrer Chrome, puis réessayer.</translation>
+<translation id="1713780338723593808">Échec de l'installation du paquet causé par le plantage d'un processus de service. Veuillez redémarrer Saulium, puis réessayer.</translation>
 <translation id="4988792151665380515">Échec d'exportation de la clé publique</translation>
 <translation id="501057610015570208">L'application dont le fichier de configuration comporte un attribut « kiosk_only » doit être installée en mode Kiosque pour Chrome OS Flex</translation>
 <translation id="5026754133087629784">Affichage Web : <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">La nouvelle version de « <ph name="EXTENSION_NAME" /> » a été désactivée, car elle nécessite davantage d'autorisations.</translation>
 <translation id="5242724311594467048">Activer « <ph name="EXTENSION_NAME" /> »?</translation>
 <translation id="5356315618422219272">Appview : <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Supprimer de Chromium</translation>
+<translation id="8935870030579407579">Supprimer de Saulium</translation>
 <translation id="5456409301717116725">Cette extension comprend le fichier de clé « <ph name="KEY_PATH" /> ». Vous ne voulez probablement pas continuer.</translation>
 <translation id="5485102783864353244">Ajouter une application</translation>
 <translation id="5486326529110362464">La clé privée est requise.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">L'administrateur de cette machine requiert l'installation de <ph name="EXTENSION_NAME" />. Cette extension ne peut pas être désinstallée.</translation>
 <translation id="6027032947578871493">Produit inconnu <ph name="PRODUCT_ID" /> de <ph name="VENDOR_NAME" /> (numéro de série <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> du fournisseur <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">Un autre programme sur votre ordinateur a ajouté une appli qui pourrait modifier le fonctionnement de Chromium.
+<translation id="781860506806892875">Un autre programme sur votre ordinateur a ajouté une appli qui pourrait modifier le fonctionnement de Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Une erreur s'est produite lors du chargement de l'extension</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" /> a ajouté une extension qui peut modifier le fonctionnement de Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Échec de lecture de la clé privée.</translation>
-<translation id="6326175484149238433">Supprimer de Google Chrome</translation>
+
 <translation id="6391538222494443604">Le répertoire d'extensions doit exister.</translation>
 <translation id="641087317769093025">Échec de décompression de l'extension</translation>
 <translation id="6542618148162044354">« <ph name="APP_NAME" /> » demande l’accès à un ou plusieurs de vos appareils :</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Le fichier de configuration n'est pas valide</translation>
 <translation id="7217838517480956708">L'administrateur de cet ordinateur exige que l'extension <ph name="EXTENSION_NAME" /> soit installée. Celle-ci ne peut pas être supprimée ni modifiée.</translation>
 <translation id="7287143125007575591">Accès refusé.</translation>
-<translation id="760353356052806707">Un autre programme sur votre ordinateur a ajouté une application qui risque de modifier le fonctionnement de Google Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">La valeur d'entrée pour la clé privée doit être dans un format valide (clé RSA au format PEM chiffré PKCS #8).</translation>
 <translation id="7658239707568436148">Annuler</translation>
 <translation id="7766838926148951335">Accepter les autorisations</translation>

@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="eu">
 <translation id="10146536653536065">Instalatu "<ph name="EXTENSION_NAME" />"</translation>
-<translation id="1070377999570795893">Ordenagailuko beste programa batek Chrome-ren funtzionamenduari eragin diezaiokeen luzapen bat gehitu du.
+<translation id="4392167039500301185">Ordenagailuko beste programa batek Saulium-ren funtzionamenduari eragin diezaiokeen luzapen bat gehitu du.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Gaitu gaia</translation>
 <translation id="1135328998467923690">Paketeak ez du balio: "<ph name="ERROR_CODE" />".</translation>
 <translation id="1140871961407805696">Atzeko kamera</translation>
-<translation id="1171831736360285680"><ph name="PARTNER_NAME" /> bazkideak Chromium-en funtzionamenduari agian eragingo dion luzapen bat gehitu du.
+<translation id="3559558572812508381"><ph name="PARTNER_NAME" /> bazkideak Saulium-en funtzionamenduari agian eragingo dion luzapen bat gehitu du.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Ezin izan da gako pribatua esportatu.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Bidali</translation>
 <translation id="1485015260175968628">Hau egin dezake:</translation>
 <translation id="1556537182262721003">Ezin izan da luzapenen direktorioa profilera eraman.</translation>
-<translation id="1585717515139318619">Ordenagailuko beste programa batek Chrome-ren funtzionamenduari eragin diezaiokeen gai bat gehitu du.
+<translation id="2535075873413961710">Ordenagailuko beste programa batek Saulium-ren funtzionamenduari eragin diezaiokeen gai bat gehitu du.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Ezin izan da kargatu scriptaren "<ph name="RELATIVE_PATH" />" css fitxategia.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Ezin izan da crx fitxategia ordeztu. Begiratu fitxategia nonbait erabiltzen ari den.</translation>
 <translation id="3163201441334626963"><ph name="VENDOR_ID" /> saltzailearen <ph name="PRODUCT_ID" /> produktu ezezaguna</translation>
 <translation id="3174723475300476613">Luzapen honetarako sarbidea blokeatu du zure erakundeak.</translation>
-<translation id="3183357154200327217">Ordenagailuko beste programa batek Chromium-en funtzionamenduari agian eragingo dion gai bat gehitu du.
 
-<ph name="EXTENSION_NAME" />.</translation>
 <translation id="3242289508736283383">kiosk_only manifestu-atributua duen aplikazio bat instalatu behar da Chrome OS-ren kiosko moduan</translation>
 <translation id="3364986687961713424">Zure administratzaileak hau dio: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (<ph name="SERIAL_NUMBER" /> serie-zenbakia)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Ukatu</translation>
 <translation id="3984413272403535372">Errore bat gertatu da luzapena sinatzean.</translation>
 <translation id="4014432863917027322">"<ph name="EXTENSION_NAME" />" konpondu nahi duzu?</translation>
-<translation id="4061696872429826774">Ordenagailuko beste programa batek Chromium-en funtzionamenduari agian eragingo dion luzapen bat gehitu du.
 
-<ph name="EXTENSION_NAME" />.</translation>
 <translation id="4094452115117798451">Luzapen-kategoria honetarako sarbidea blokeatu du zure erakundeak.</translation>
 <translation id="4233778200880751280">Ezin izan da "<ph name="ABOUT_PAGE" />" orria kargatu.</translation>
 <translation id="424963718355121712">Haien eragina jasaten duten ostalarietatik hornitu behar dira aplikazioak</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Luzapenak "<ph name="IMPORT_NAME" />" eskatzen du, gutxienez "<ph name="IMPORT_VERSION" />" bertsiokoa, baina "<ph name="INSTALLED_VERSION" />" bertsioa baino ez dago instalatuta</translation>
 <translation id="4660476621274971848">"<ph name="EXPECTED_VERSION" />" bertsioa espero zen, baina "<ph name="NEW_ID" />" da bertsioa</translation>
 <translation id="471800408830181311">Ezin izan da gako pribatua eman.</translation>
-<translation id="4811956658694082538">Ezin izan da paketea instalatu zerbitzu-aplikazioaren prozesuak huts egin duelako. Berrabiarazi Chrome eta saiatu berriro.</translation>
+<translation id="1713780338723593808">Ezin izan da paketea instalatu zerbitzu-aplikazioaren prozesuak huts egin duelako. Berrabiarazi Saulium eta saiatu berriro.</translation>
 <translation id="4988792151665380515">Ezin izan da gako publikoa esportatu.</translation>
 <translation id="501057610015570208">"kiosk_only" manifestu-atributua duen aplikazio bat instalatu behar da ChromeOS Flex sistemaren kiosko moduan</translation>
 <translation id="5026754133087629784">Web-ikuspegia: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">"<ph name="EXTENSION_NAME" />" luzapenaren bertsiorik berriena desgaitu egin da baimen gehigarriak behar dituelako.</translation>
 <translation id="5242724311594467048">"<ph name="EXTENSION_NAME" />" gaitu nahi duzu?</translation>
 <translation id="5356315618422219272">Aplikazio-ikuspegia: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Kendu Chromium-etik</translation>
+<translation id="8935870030579407579">Kendu Saulium-etik</translation>
 <translation id="5456409301717116725">Luzapen honek "<ph name="KEY_PATH" />" karaktere-fitxategia du. Ziur aski ez duzu hori egin nahi.</translation>
 <translation id="5485102783864353244">Gehitu aplikazioa</translation>
 <translation id="5486326529110362464">Gako pribatua idatzi behar da.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Gailuaren administratzaileak <ph name="EXTENSION_NAME" /> instalatzea eskatzen du. Ezin da desinstalatu.</translation>
 <translation id="6027032947578871493"><ph name="VENDOR_NAME" /> saltzailearen <ph name="PRODUCT_ID" /> produktu ezezaguna (<ph name="SERIAL_NUMBER" /> serie-zenbakia)</translation>
 <translation id="6068932090455285721"><ph name="VENDOR_ID" /> saltzailearen <ph name="PRODUCT_NAME" /></translation>
-<translation id="6204922163963157461">Ordenagailuko beste programa batek Chromium-en funtzionamenduari agian eragingo dion aplikazio bat gehitu du.
+<translation id="781860506806892875">Ordenagailuko beste programa batek Saulium-en funtzionamenduari agian eragingo dion aplikazio bat gehitu du.
 
 <ph name="EXTENSION_NAME" />.</translation>
 <translation id="6220413761270491930">Errore bat gertatu da luzapena kargatzean</translation>
-<translation id="6220551899604141979"><ph name="PARTNER_NAME" /> bazkideak Chrome-ren funtzionamenduari agian eragingo dion luzapen bat gehitu du.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Ezin izan da irakurri gako pribatua.</translation>
-<translation id="6326175484149238433">Kendu Chrome-tik</translation>
+
 <translation id="6391538222494443604">Sarrerako direktorioa falta da.</translation>
 <translation id="641087317769093025">Ezin izan da luzapena deskonprimatu</translation>
 <translation id="6542618148162044354">Gailu baterako edo gehiagotarako sarbidea eskatzen ari da "<ph name="APP_NAME" />" aplikazioa:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Manifestu-fitxategiak ez du balio</translation>
 <translation id="7217838517480956708">Gailu honen administratzaileak <ph name="EXTENSION_NAME" /> instalatzea eskatzen du. Ezin izango da kendu edo aldatu.</translation>
 <translation id="7287143125007575591">Sarbidea ukatuta dago.</translation>
-<translation id="760353356052806707">Ordenagailuko beste programa batek Chrome-ren funtzionamenduari eragin diezaiokeen aplikazio bat gehitu du.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Gako pribatuak balio duen formatu bat eduki behar du (PKCS#8 formatua eta PEM kodetzea dituen RSA gakoa).</translation>
 <translation id="7658239707568436148">Utzi</translation>
 <translation id="7766838926148951335">Eman baimenak</translation>

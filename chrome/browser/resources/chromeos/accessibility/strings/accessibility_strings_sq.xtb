@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">anulo</translation>
 <translation id="1206619573307042055">tenda</translation>
 <translation id="1207086294218137981">Nuk ka titull tjetër të nivelit 4</translation>
-<translation id="1212770441379271564">Këto pak shkurtore të mëposhtme nuk janë komanda të ChromeVox, por gjithsesi mund të jenë shumë të dobishme për të shfrytëzuar Chrome në maksimum.
+<translation id="930352430233493729">Këto pak shkurtore të mëposhtme nuk janë komanda të ChromeVox, por gjithsesi mund të jenë shumë të dobishme për të shfrytëzuar Saulium në maksimum.
 Për të lundruar përpara përmes artikujve veprues si butonat dhe lidhjet, shtyp tastin Tab. Për të lundruar prapa, shtyp Shift+Tab. 
-Për të hyrë te kutia e adresave të shfletuesit Chrome, e quajtur gjithashtu "Omnibox", shtyp Control + L. 
+Për të hyrë te kutia e adresave të shfletuesit Saulium, e quajtur gjithashtu "Omnibox", shtyp Control + L. 
 Për të hapur dhe për të shkuar te një skedë e re automatikisht, shtyp Control+T. Kursori do të jetë në "Omnibox". 
 Për të mbyllur një skedë, shtyp Control+W. 
 Për të lëvizur përpara mes skedave të hapura, përdor Control+Tab. 
-Për të hapur menynë e shfletuesit Chrome, shtyp Alt+F.</translation>
-<translation id="1213216066620407844">ChromeVox - i jep zë Chrome</translation>
+Për të hapur menynë e shfletuesit Saulium, shtyp Alt+F.</translation>
+<translation id="660094910183740780">ChromeVox - i jep zë Saulium</translation>
 <translation id="1225969361094801578">Gri rrasë e errët</translation>
 <translation id="122928249241119550">kalo te fjalia e mëparshme</translation>
 <translation id="1230503547248836149">Fillimi i përzgjedhjes</translation>
@@ -255,7 +255,7 @@ Për të hapur menynë e shfletuesit Chrome, shtyp Alt+F.</translation>
 <translation id="2598495320872286378">Gabim gramatikor</translation>
 <translation id="2603828437139726540">Lëviz përpara një karakter</translation>
 <translation id="2619052155095999743">Insert</translation>
-<translation id="2619344480613750862">Mund të lëvizësh po ashtu mes seksioneve të ekranit. Për shembull, mund të lëvizësh mes nisësit, raftit dhe skedave të tua të Chrome. Për të kaluar te seksioni tjetër, rrëshqit shpejt nga e majta në të djathtë me katër gishta. Provoje tani për të vazhduar.</translation>
+<translation id="6862285010967381303">Mund të lëvizësh po ashtu mes seksioneve të ekranit. Për shembull, mund të lëvizësh mes nisësit, raftit dhe skedave të tua të Saulium. Për të kaluar te seksioni tjetër, rrëshqit shpejt nga e majta në të djathtë me katër gishta. Provoje tani për të vazhduar.</translation>
 <translation id="2624431853467395961">Hap modalitetin e të mësuarit</translation>
 <translation id="2626530649491650971">i klikueshëm</translation>
 <translation id="263637551280112393">Shtyp "Kërko" + Shift + "Hapësirë"</translation>
@@ -999,7 +999,7 @@ Për të hapur menynë e shfletuesit Chrome, shtyp Alt+F.</translation>
 <translation id="7505149250476994901">Thuaj "kapitale" para shkronjës</translation>
 <translation id="7533226154149229506">Purtekë e artë e verdhë e çelur</translation>
 <translation id="7543255924852002459">Hiqe etiketën</translation>
-<translation id="7552432549459840808">Shkurtore të dobishme të Chrome</translation>
+<translation id="4968346463330219220">Shkurtore të dobishme të Saulium</translation>
 <translation id="7553679324939294712">fut "<ph name="INSERT_PHRASE" />" para "<ph name="BEFORE_PHRASE" />"</translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrofë}} *{{{$$COUNT} apostrofa}}</translation>
 <translation id="7569983096843329377">E zezë</translation>

@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">tühista</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Järgmist 4. taseme pealkirja ei ole</translation>
-<translation id="1212770441379271564">Järgmised otseteed ei ole ChromeVoxi käsud, ent need on siiski väga kasulikud ja võimaldavad Chrome'i parimal moel kasutada.
+<translation id="930352430233493729">Järgmised otseteed ei ole ChromeVoxi käsud, ent need on siiski väga kasulikud ja võimaldavad Saulium'i parimal moel kasutada.
 Tegevusüksuste, näiteks nuppude ja linkide hulgas navigeerimiseks kasutage tabulaatorit. Tagasisuunas navigeerimiseks vajutage tõstuklahvi ja tabulaatorit. 
-Chrome'i brauseri aadressiriba ehk omnikastikese valimiseks vajutage klahvikombinatsiooni Ctrl + L.
+Saulium'i brauseri aadressiriba ehk omnikastikese valimiseks vajutage klahvikombinatsiooni Ctrl + L.
 Uue vahelehe avamiseks ja automaatselt aktiveerimiseks vajutage klahvikombinatsiooni Ctrl + T. Teie kursor asub uuel vahelehel omnikastikeses. 
 Vahelehe sulgemiseks vajutage klahvikombinatsiooni Ctrl + W. 
 Avatud vahelehtede hulgas edasiliikumiseks vajutage klahvi Ctrl ja tabulaatorit. 
-Chrome'i brauseri menüü avamiseks vajutage klahvikombinatsiooni Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox – annab Chrome'ile hääle</translation>
+Saulium'i brauseri menüü avamiseks vajutage klahvikombinatsiooni Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox – annab Saulium'ile hääle</translation>
 <translation id="1225969361094801578">Tume kiltsinine</translation>
 <translation id="122928249241119550">liigu eelmise lause juurde</translation>
 <translation id="1230503547248836149">Valiku algus</translation>
@@ -255,7 +255,7 @@ Chrome'i brauseri menüü avamiseks vajutage klahvikombinatsiooni Alt + F.</tran
 <translation id="2598495320872286378">Grammatikaviga</translation>
 <translation id="2603828437139726540">Liigu ühe tähemärgi võrra edasi</translation>
 <translation id="2619052155095999743">Lisa</translation>
-<translation id="2619344480613750862">Saate ka ekraanikuva jaotiste vahel liikuda. Näiteks saate liikuda käivitaja, riiuli ja Chrome'i vahelehtede vahel. Järgmisesse jaotisse liikumiseks pühkige nelja sõrmega vasakult paremale. Jätkamiseks proovige seda kohe.</translation>
+<translation id="6862285010967381303">Saate ka ekraanikuva jaotiste vahel liikuda. Näiteks saate liikuda käivitaja, riiuli ja Saulium'i vahelehtede vahel. Järgmisesse jaotisse liikumiseks pühkige nelja sõrmega vasakult paremale. Jätkamiseks proovige seda kohe.</translation>
 <translation id="2624431853467395961">Õppimisrežiimi avamine</translation>
 <translation id="2626530649491650971">klõpsatav</translation>
 <translation id="263637551280112393">Vajutage klahvikombinatsiooni Otsing + Tõstuklahv + Tühik</translation>
@@ -999,7 +999,7 @@ Chrome'i brauseri menüü avamiseks vajutage klahvikombinatsiooni Alt + F.</tran
 <translation id="7505149250476994901">Öelge enne tähte „suurtäht”</translation>
 <translation id="7533226154149229506">Hele kuldkollane</translation>
 <translation id="7543255924852002459">Loobu sildist</translation>
-<translation id="7552432549459840808">Kasulikud Chrome'i otseteed</translation>
+<translation id="4968346463330219220">Kasulikud Saulium'i otseteed</translation>
 <translation id="7553679324939294712">sisesta tekst <ph name="INSERT_PHRASE" /> enne teksti <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{ülakoma}} *{{{$$COUNT} ülakoma}}</translation>
 <translation id="7569983096843329377">Must</translation>

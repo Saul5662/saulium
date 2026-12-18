@@ -11,7 +11,7 @@
 <translation id="1035113036584565771">Wenkekennisgewingspromosie toegemaak</translation>
 <translation id="1036348656032585052">Skakel af</translation>
 <translation id="1045899828449635435">Vee ook dié data uit?</translation>
-<translation id="1049461303780085993">Probeer Gemini in Chrome om antwoorde, kernnotas en meer te kry</translation>
+<translation id="8119206694965469671">Probeer Gemini in Saulium om antwoorde, kernnotas en meer te kry</translation>
 <translation id="1049743911850919806">Incognito</translation>
 <translation id="1052842760770519282">Sommige van jou wagwoorde is nie toeganklik nie</translation>
 <translation id="1057623954802068161">Rollees na bokant van bladsy</translation>
@@ -27,11 +27,11 @@
 <translation id="1089606299949659462">Kontrolering is afgehandel!</translation>
 <translation id="1094555143448724771">Sinkroniseer jou oortjies en geskiedenis om oortjies van jou ander toestelle af te sien</translation>
 <translation id="1100066534610197918">Open in nuwe oortjie in groep</translation>
-<translation id="1103142993930332957">Help om Chrome te verbeter?</translation>
+<translation id="3428961195587153831">Help om Saulium te verbeter?</translation>
 <translation id="1105960400813249514">Skermskoot</translation>
 <translation id="1108214977745280468">Bekyk bladinsigte</translation>
 <translation id="1108938384783527433">Geskiedenissinkronisering</translation>
-<translation id="1109663842695712985">Sommige van jou Chrome-data is nog nie in jou Google-rekening gestoor nie. Probeer om ’n paar minute te wag voordat jy afmeld. As jy nou afmeld, sal die ongestoorde data uitgevee word.</translation>
+<translation id="6701273731449413440">Sommige van jou Saulium-data is nog nie in jou Google-rekening gestoor nie. Probeer om ’n paar minute te wag voordat jy afmeld. As jy nou afmeld, sal die ongestoorde data uitgevee word.</translation>
 <translation id="1111673857033749125">Boekmerke wat op jou ander toestelle gestoor is, sal hier verskyn.</translation>
 <translation id="1123537484474186311"><ph name="TAB_TITLE" />, prent-in-prent-oortjie</translation>
 <translation id="1126696498560056882">Bestuur rekeninge op hierdie toestel</translation>
@@ -41,18 +41,18 @@
 <translation id="1142732900304639782">Moenie aanbied om hierdie werwe te vertaal nie</translation>
 <translation id="1143193470214071120">Maak ’n venster toe of bestuur vensters</translation>
 <translation id="1143486892058798649">Stoor skakel as …</translation>
-<translation id="1149644372535087155">Stoor wagwoorde in Chrome</translation>
+<translation id="936720583185190515">Stoor wagwoorde in Saulium</translation>
 <translation id="1149725087019908252">Skandeer tans <ph name="FILE_NAME" /></translation>
-<translation id="1150263420752757504"><ph name="APP_NAME" /> sal in Chrome oopmaak. Deur voort te gaan, stem jy in tot <ph name="BEGIN_LINK1" />Google se diensbepalings<ph name="END_LINK1" /> en <ph name="BEGIN_LINK2" />Google Chrome en Chrome-bedryfstelsel se bykomende diensbepalings<ph name="END_LINK2" />.</translation>
+<translation id="2131057794783424735"><ph name="APP_NAME" /> sal in Saulium oopmaak. Deur voort te gaan, stem jy in tot <ph name="BEGIN_LINK1" />Google se diensbepalings<ph name="END_LINK1" /> en <ph name="BEGIN_LINK2" />Saulium en Saulium-bedryfstelsel se bykomende diensbepalings<ph name="END_LINK2" />.</translation>
 <translation id="1154555449933432029">Jy het nie wagwoorde wat in Google Wagwoordbestuurder gestoor is nie.</translation>
 <translation id="115483310321669804">Gebruik wagwoord <ph name="PASSWORD" /></translation>
-<translation id="1158134713295836892">Gemini in Chrome</translation>
+<translation id="3521477654515924782">Gemini in Saulium</translation>
 <translation id="1161065531352634524">Sinkroniseer oortjies en geskiedenis</translation>
 <translation id="1165109137568919258">Neem ’n foto of voeg ’n prent uit jou fotogalery by om te soek</translation>
 <translation id="1173894706177603556">Hernoem</translation>
-<translation id="1174479719160874822">Chrome sal die mobiele werf versoek wanneer die skerm smal is</translation>
-<translation id="1174759280027683968">Gaan na Chrome</translation>
-<translation id="1175241315203286684">Jou administrateur kan oor ’n afstand veranderinge aan jou profiel en blaaier maak, inligting oor die blaaier ontleed deur middel van verslagdoening, en ander nodige take uitvoer. Aktiwiteit op hierdie toestel kan ook buite Chrome bestuur word.</translation>
+<translation id="917248996050131670">Saulium sal die mobiele werf versoek wanneer die skerm smal is</translation>
+<translation id="40232736700656918">Gaan na Saulium</translation>
+<translation id="9184218862345754074">Jou administrateur kan oor ’n afstand veranderinge aan jou profiel en blaaier maak, inligting oor die blaaier ontleed deur middel van verslagdoening, en ander nodige take uitvoer. Aktiwiteit op hierdie toestel kan ook buite Saulium bestuur word.</translation>
 <translation id="1177863135347784049">Gepasmaak</translation>
 <translation id="1181037720776840403">Verwyder</translation>
 <translation id="1183189057400844278">Verifieer dis jy om seker te maak dat jy altyd die wagwoorde in jou Google-rekening kan gebruik</translation>
@@ -90,12 +90,12 @@
 <translation id="1310482092992808703">Groepeer oortjies</translation>
 <translation id="1318262688555255786">Deel skakel na webbladsy <ph name="PAGE_TITLE" />. Bron: <ph name="PAGE_URL" /></translation>
 <translation id="1327257854815634930">Navigasiegeskiedenis is oopgemaak</translation>
-<translation id="1331212799747679585">Chrome kan nie opdateer nie. Meer opsies</translation>
-<translation id="1332501820983677155">Google Chrome-kenmerkkortpaaie</translation>
+<translation id="6306517178789550515">Saulium kan nie opdateer nie. Meer opsies</translation>
+<translation id="3568855777792054177">Saulium-kenmerkkortpaaie</translation>
 <translation id="1333491156693005331">Onlangs gekontroleer</translation>
 <translation id="1340839264183302272">Verlaat groep</translation>
 <translation id="1342886103232377846">Gaan na Google Wagwoordbestuurder om gekompromitteerde wagwoorde na te gaan</translation>
-<translation id="1343830902827845050">Meld aan by Chrome</translation>
+<translation id="529208785204159023">Meld aan by Saulium</translation>
 <translation id="1344653310988386453">Sluit skakel na hoogtepunt in</translation>
 <translation id="1355088659320425659">Geskiedenis en oortjies</translation>
 <translation id="1363028406613469049">Snit</translation>
@@ -107,12 +107,12 @@
 <translation id="1381838868249179644">Toestemmings is van sommige werwe verwyder om jou veilig te hou</translation>
 <translation id="1383876407941801731">Soek</translation>
 <translation id="1384568202352682721">Stoor as …</translation>
-<translation id="1390418506739274310">Jy kan moontlik die geskiedenis sien van ander apps wat skakels in Chrome oopmaak. Jou Google-rekening kan dalk ander vorme van blaaigeskiedenis hê by <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="8338601823661569879">Jy kan moontlik die geskiedenis sien van ander apps wat skakels in Saulium oopmaak. Jou Google-rekening kan dalk ander vorme van blaaigeskiedenis hê by <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="139752016751285248">Prysinsigte se onderste blad het teen volle hoogte oopgemaak</translation>
 <translation id="1397811292916898096">Soek met <ph name="PRODUCT_NAME" /></translation>
-<translation id="1398057416966591719">Jy kan <ph name="BEGIN_LINK1" />bestuur watter Chrome-data gestoor word<ph name="END_LINK1" /> in jou Google-rekening.
+<translation id="3900865506475238880">Jy kan <ph name="BEGIN_LINK1" />bestuur watter Saulium-data gestoor word<ph name="END_LINK1" /> in jou Google-rekening.
 
-Gaan na <ph name="BEGIN_LINK2" />Google-dienste<ph name="END_LINK2" /> vir meer instellings wat data gebruik om jou Chrome-ervaring te verbeter.</translation>
+Gaan na <ph name="BEGIN_LINK2" />Google-dienste<ph name="END_LINK2" /> vir meer instellings wat data gebruik om jou Saulium-ervaring te verbeter.</translation>
 <translation id="1407069428457324124">Donkertema</translation>
 <translation id="1407135791313364759">Maak alles oop</translation>
 <translation id="1409879593029778104">Aflaai van <ph name="FILE_NAME" /> is verhinder omdat die lêer reeds bestaan.</translation>
@@ -128,11 +128,11 @@ Gaan na <ph name="BEGIN_LINK2" />Google-dienste<ph name="END_LINK2" /> vir meer 
 <translation id="1455845192930279203">Wil jy in elk geval “<ph name="FILE_NAME" />” (<ph name="FILE_SIZE" />) van <ph name="DOWNLOAD_DOMAIN" /> aflaai?</translation>
 <translation id="1460751212339734034">Spaar tyd, tik minder</translation>
 <translation id="146522654774760805">Wagwoorde en outovul</translation>
-<translation id="1466383950273130737">Kies Chrome se taal</translation>
+<translation id="3834921421977260690">Kies Saulium se taal</translation>
 <translation id="1473344277210704336">Gemini en jou noodsaaklikhede op die nuwe onderste nutsbalk</translation>
 <translation id="1477626028522505441">Kon <ph name="FILE_NAME" /> weens bedienerkwessies nie aflaai nie.</translation>
 <translation id="147982357559798527">Het verander</translation>
-<translation id="1480287803138246127">Sommige van jou geskiedenis sal dalk nie hier verskyn nie. Maak die volle Chrome-geskiedenis oop om al jou Chrome-geskiedenis te sien.</translation>
+<translation id="5620855190243665221">Sommige van jou geskiedenis sal dalk nie hier verskyn nie. Maak die volle Saulium-geskiedenis oop om al jou Saulium-geskiedenis te sien.</translation>
 <translation id="1483493594462132177">Stuur</translation>
 <translation id="1485343711570311792">Maak oop in <ph name="NATIVE_APP_NAME" /> • Vanaf <ph name="DEVICE_NAME" /></translation>
 <translation id="1495677929897281669">Terug na oortjie</translation>
@@ -144,17 +144,17 @@ Gaan na <ph name="BEGIN_LINK2" />Google-dienste<ph name="END_LINK2" /> vir meer 
 <translation id="1515901671075971249">Kortpaaie vir oortjienavigasie</translation>
 <translation id="1516966594427080024">Maak 'n nuwe venster in Incognitomodus oop</translation>
 <translation id="152204906462707884">Vee jou blaaigeskiedenis vinnig uit en neem meer beheer oor jou privaatheid</translation>
-<translation id="153446405401665083">Nuwe weergawe van Chrome is beskikbaar</translation>
+<translation id="3264930940333532086">Nuwe weergawe van Saulium is beskikbaar</translation>
 <translation id="1537160738459068682">Maak die elemente vir Ontwikkelaarnutsgoed oop</translation>
 <translation id="1540012742443808215">Adresbalk is tans bo</translation>
 <translation id="1543035591122163372">Meld aan om jou wagwoorde en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
-<translation id="1544084554881119930">Betaalmetodes en adresse sal nie geënkripteer word nie. Blaaigeskiedenis van Chrome af sal nie sinkroniseer nie.
-Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word nie na Google toe gestuur of deur Google geberg nie. <ph name="BEGIN_LINK" />Vee die Chrome-data in jou rekening uit<ph name="END_LINK" /> indien jy jou wagfrase vergeet of hierdie instelling wil verander.</translation>
+<translation id="5711164346322532304">Betaalmetodes en adresse sal nie geënkripteer word nie. Blaaigeskiedenis van Saulium af sal nie sinkroniseer nie.
+Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word nie na Google toe gestuur of deur Google geberg nie. <ph name="BEGIN_LINK" />Vee die Saulium-data in jou rekening uit<ph name="END_LINK" /> indien jy jou wagfrase vergeet of hierdie instelling wil verander.</translation>
 <translation id="1544826120773021464">Tik op die "Bestuur rekening"-knoppie om jou Google-rekening te bestuur</translation>
 <translation id="1549000191223877751">Beweeg na 'n ander venster</translation>
-<translation id="1553358976309200471">Dateer Chrome op</translation>
+<translation id="8367308539558782651">Dateer Saulium op</translation>
 <translation id="1554352084785952638"><ph name="SEARCH_ENGINE" /> vir “<ph name="SEARCH_TERMS" />”</translation>
-<translation id="1554532453982918912">Help om Chrome beter te maak vir mense wat dit op dieselfde manier as jy gebruik</translation>
+<translation id="6136814146464881238">Help om Saulium beter te maak vir mense wat dit op dieselfde manier as jy gebruik</translation>
 <translation id="1557806604681757705">jou rekenaar</translation>
 <translation id="1568636008098739136">Luister na hierdie bladsy. Raak en hou om hierdie kortpad te wysig.</translation>
 <translation id="1571041387761170095">Geen swak of hergebruikte wagwoorde nie</translation>
@@ -167,7 +167,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="1600756129506222718"><ph name="TAB_TITLE" />, oortjie wat gedeel word</translation>
 <translation id="1601378265092360672">Blaaierdata sluit jou blaaigeskiedenis, webkoekies en ander werfdata, gekaste prente en lêers, en oop oortjies in</translation>
 <translation id="160275202205869636">Gebruik en stoor data in jou Google-rekening wanneer dit aan is. Data word slegs op hierdie toestel gestoor wanneer dit af is.</translation>
-<translation id="160403827062749147">Welkom by Google Chrome, die wêreld se veiligste blaaier</translation>
+<translation id="4304143205065004662">Welkom by Saulium, die wêreld se veiligste blaaier</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Verwyder 1 gekose item}other{Verwyder # gekose items}}</translation>
 <translation id="1639239467298939599">Laai tans</translation>
 <translation id="1641113438599504367">Veiligblaai</translation>
@@ -184,16 +184,16 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="1702907158640575240">Bestuurde blaaier</translation>
 <translation id="170478069042229393"><ph name="TAB_TITLE" />, vasgespelde Incognito-oortjie</translation>
 <translation id="1718835860248848330">Afgelope uur</translation>
-<translation id="1726477445370128854">Jy kan vinniger blaai en soek wanneer Chrome bladsye vooraf laai wat dit dink jy dalk gaan besoek</translation>
+<translation id="1324979408765226679">Jy kan vinniger blaai en soek wanneer Saulium bladsye vooraf laai wat dit dink jy dalk gaan besoek</translation>
 <translation id="1728803206919861584">Stoor toegangsleutel buite Incognito?</translation>
 <translation id="1732514748744806741">Ons sal jou laat weet as jou wagwoorde gekompromitteer is</translation>
-<translation id="1737694586321018892">Kry Chrome se sterkste beskerming</translation>
+<translation id="6110345643148240019">Kry Saulium se sterkste beskerming</translation>
 <translation id="1749561566933687563">Sinkroniseer jou boekmerke</translation>
 <translation id="1750238553597293878">Hou aan om die wagwoorde in jou Google-rekening te gebruik</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760139219747062315">Stel venster <ph name="TITLE_OF_WINDOW" /> terug.</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Bladsye, 1 bladsy in lys}other{Bladsye, # bladsye in lys}}</translation>
-<translation id="1771929606532798550">Inligting oor jou Chrome-gebruik word na Google toe gestuur, maar dit word nie met jou verbind nie\n\nAs Chrome omval, kan besonderhede oor die omval sekere persoonlike inligting insluit\n\nAs jy jou geskiedenis met jou Google-rekening sinkroniseer, kan maatstawwe ook inligting insluit oor URL'e wat jy besoek</translation>
+<translation id="2539559354489985902">Inligting oor jou Saulium-gebruik word na Google toe gestuur, maar dit word nie met jou verbind nie\n\nAs Saulium omval, kan besonderhede oor die omval sekere persoonlike inligting insluit\n\nAs jy jou geskiedenis met jou Google-rekening sinkroniseer, kan maatstawwe ook inligting insluit oor URL'e wat jy besoek</translation>
 <translation id="1778457539567749232">Merk as ongelees</translation>
 <translation id="1779766957982586368">Maak venster toe</translation>
 <translation id="1780023393214832643">Wagwoorde is na <ph name="USERNAME" /> gestoor</translation>
@@ -201,7 +201,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="1791662854739702043">Geïnstalleer</translation>
 <translation id="1792959175193046959">Verander enige tyd die verstekaflaailigging</translation>
 <translation id="1796666869097395659">Maak oortjie klein om later daarna terug te keer</translation>
-<translation id="1799920918471566157">Chrome-wenke</translation>
+<translation id="8218175829896021979">Saulium-wenke</translation>
 <translation id="1803799720926799756">Lêergrootte</translation>
 <translation id="1807246157184219062">Lig</translation>
 <translation id="1807709131360304325">Maak ’n nuwe venster oop</translation>
@@ -213,12 +213,12 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="1824902652744048041">Tik op Vee blaaierdata uit</translation>
 <translation id="1829244130665387512">Vind op bladsy</translation>
 <translation id="1832459821645506983">Ja, ek is in</translation>
-<translation id="1845958458910716240">Chrome het toestemmings verwyder, van werwe wat jy nie onlangs besoek het nie, om jou data te beskerm</translation>
+<translation id="1923826226069171030">Saulium het toestemmings verwyder, van werwe wat jy nie onlangs besoek het nie, om jou data te beskerm</translation>
 <translation id="1851551847729706116">Deel tans <ph name="TAB_NAME" /> na hierdie oortjie</translation>
 <translation id="1855268219431673036">Bladsy <ph name="CURRENT_PAGE" /> van <ph name="TOTAL_PAGE_COUNT" /></translation>
 <translation id="1869691326892615940">Veiliger wagwoorde, vinniger aanmelding</translation>
-<translation id="1871098866036088250">Maak in Chrome-blaaier oop</translation>
-<translation id="1877026089748256423">Chrome is verouderd</translation>
+<translation id="7796102400629703370">Maak in Saulium-blaaier oop</translation>
+<translation id="3823646747582353721">Saulium is verouderd</translation>
 <translation id="1877073879466606884">Die profiel waarmee jy aangemeld is, is ’n bestuurde profiel. Jou administrateur kan oor ’n afstand veranderinge aan jou profielinstellings maak, inligting oor die blaaier ontleed deur middel van verslagdoening, en ander nodige take uitvoer.</translation>
 <translation id="1879904908408734349">Aanmelding se onderste blad is toegemaak</translation>
 <translation id="1883903952484604915">My lêers</translation>
@@ -231,7 +231,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="1912367671208932516">Maak uitbreidingkieslys oop</translation>
 <translation id="191726024256261717">Gaan toestemmings na</translation>
 <translation id="1917766536967060661">Jy sal onmiddellik toegang tot die “<ph name="GROUP_NAME" />”-oortjiegroep verloor, en <ph name="BLOCKED_MEMBER_FULL_NAME" /> (<ph name="BLOCKED_MEMBER_EMAIL" />) sal nie meer met jou oor Google-dienste kan kommunikeer nie.</translation>
-<translation id="1919130412786645364">Laat Chrome-aanmelding toe</translation>
+<translation id="3392524557677446766">Laat Saulium-aanmelding toe</translation>
 <translation id="1922362554271624559">Voorgestelde tale</translation>
 <translation id="1924255092154549435">Oortjie is uitgevou</translation>
 <translation id="1925021887439448749">Voer gepasmaakte webadres in</translation>
@@ -241,10 +241,10 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="1943398124995840148">Jou oop oortjies het nou ’n opgedateerde voorkoms in UR</translation>
 <translation id="1944535645109964458">Geen toegangsleutels beskikbaar nie</translation>
 <translation id="1957557050935255529">Laai tans PDF …</translation>
-<translation id="1960290143419248813">Chrome-opdaterings word nie meer vir hierdie weergawe van Android gesteun nie</translation>
+<translation id="534552750951051838">Saulium-opdaterings word nie meer vir hierdie weergawe van Android gesteun nie</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE" />, multigekose hoorbare oortjie</translation>
 <translation id="1963976881984600709">Standaardbeskerming</translation>
-<translation id="1969037871259811890">Jy word nie by jou Google-rekening afgemeld wanneer jy blaaierdata uitvee nie. <ph name="BEGIN_LINK1" />Meld by Chrome af<ph name="END_LINK1" /> om dit te doen.</translation>
+<translation id="8941625273735315733">Jy word nie by jou Google-rekening afgemeld wanneer jy blaaierdata uitvee nie. <ph name="BEGIN_LINK1" />Meld by Saulium af<ph name="END_LINK1" /> om dit te doen.</translation>
 <translation id="197288927597451399">Behou</translation>
 <translation id="1973912524893600642">Hou data</translation>
 <translation id="1974060860693918893">Gevorderd</translation>
@@ -259,11 +259,11 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="200114059308480249">Sluit omringende teks by Google-soektogte in?</translation>
 <translation id="2004096469149679223"><ph name="TAB_TITLE" />, vasgespelde gedempte Incognito-oortjie</translation>
 <translation id="2021896219286479412">Volskermwerfkontroles</translation>
-<translation id="2022369817198611683">Benut Gemini ten beste vanaf jou Chrome-nutsbalk. Langdruk om te pasmaak.</translation>
+<translation id="1404012651854088266">Benut Gemini ten beste vanaf jou Saulium-nutsbalk. Langdruk om te pasmaak.</translation>
 <translation id="2024195579772565064">Vee soekenjin uit</translation>
 <translation id="2029669011553795746">Intekening vir Wenke-kennisgewings is teen halwe hoogte oopgemaak</translation>
 <translation id="2038563949887743358">Skakel Versoek rekenaarwerf aan</translation>
-<translation id="204321170514947529"><ph name="APP_NAME" /> het ook data in Chrome</translation>
+<translation id="5776127760307217316"><ph name="APP_NAME" /> het ook data in Saulium</translation>
 <translation id="2047378580182589770">Raak en hou om uit Incognito te skakel</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="2051669996101374349">Gebruik HTTPS waar moontlik en word gewaarsku voordat werwe laai wat dit nie steun nie. Jy kan nie hierdie instelling verander nie omdat Gevorderde Beskerming geaktiveer is.</translation>
@@ -286,11 +286,11 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2138283760993967204">Bestuur ikoon</translation>
 <translation id="2138632817776076519"><ph name="TAB_TITLE" />, gekose oortjie wat gedeel word</translation>
 <translation id="2141396931810938595">Gegrond op jou gebruik</translation>
-<translation id="2145315049852051678">Chrome kontroleer gereeld om seker te maak dat jou blaaier die veiligste instellings het. Ons sal jou laat weet as enigiets nagegaan moet word.</translation>
+<translation id="3004172059860029595">Saulium kontroleer gereeld om seker te maak dat jou blaaier die veiligste instellings het. Ons sal jou laat weet as enigiets nagegaan moet word.</translation>
 <translation id="2149968176347646218">Verbinding is nie veilig nie</translation>
 <translation id="2149973817440762519">Wysig boekmerk</translation>
 <translation id="2158475082070321257">Kopieer skakel na hoogtepunt</translation>
-<translation id="2163089732491971196">Voer jou wagfrase in om Chrome-data in jou Google-rekening te gebruik en te stoor</translation>
+<translation id="8950787998820185833">Voer jou wagfrase in om Saulium-data in jou Google-rekening te gebruik en te stoor</translation>
 <translation id="2164015935042801524">Regsklik hier om oortjies vertikaal te wys</translation>
 <translation id="2166228530126694506">Weergawe <ph name="VERSION_NUMBER" /></translation>
 <translation id="2172688499998841696">Prentbeskrywings is af</translation>
@@ -304,12 +304,12 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2190355936436201913">(leeg)</translation>
 <translation id="219283042927675668">Oortjies in groep</translation>
 <translation id="2194856509914051091">Dinge om in ag te neem</translation>
-<translation id="2195339740518523951">Kry Chrome se sterkste beskerming</translation>
+<translation id="1897235140598212200">Kry Saulium se sterkste beskerming</translation>
 <translation id="2196695604589508993">Maak geskiedenis oop</translation>
 <translation id="2205701497928406883"><ph name="TAB_TITLE" />, vasgespelde oortjie wat gedeel word</translation>
 <translation id="22091350895006575">Voeg gebruikernaam by</translation>
 <translation id="2211043920024403606">Profielinligting</translation>
-<translation id="221494669172414749">As jy Chrome sonder ’n profielsluit oopmaak, sal jou gestoorde wagwoorde en betaalmetodes uit die motor verwyder word. Die gebruik van ’n profielsluit hou hierdie data veilig.</translation>
+<translation id="1434275112160210775">As jy Saulium sonder ’n profielsluit oopmaak, sal jou gestoorde wagwoorde en betaalmetodes uit die motor verwyder word. Die gebruik van ’n profielsluit hou hierdie data veilig.</translation>
 <translation id="2220529011494928058">Gee 'n kwessie aan</translation>
 <translation id="2226826835915474236">Onaktiewe kortpaaie</translation>
 <translation id="2227179592712503583">Verwyder voorstel</translation>
@@ -344,10 +344,10 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2330243730505117832">“Kies ’n toestel” is toegemaak.</translation>
 <translation id="2332515770639153015">Verbeterde Veiligblaai is aan</translation>
 <translation id="233375395665273385">Vee uit en meld af</translation>
-<translation id="2334275697832662087">Chrome se KI-aangedrewe sekuriteit help om jou teen aanlyn bedreigings te beskerm sodat jy met selfvertroue kan blaai</translation>
+<translation id="5542586461621125664">Saulium se KI-aangedrewe sekuriteit help om jou teen aanlyn bedreigings te beskerm sodat jy met selfvertroue kan blaai</translation>
 <translation id="2335758110242123814">Maak groep oop</translation>
 <translation id="2341410551640223969">Kon nie <ph name="WEBAPK_NAME" /> installeer nie.</translation>
-<translation id="2349710944427398404">Alle data deur Chrome gebruik, insluitend rekeninge, boekmerke en gestoorde instellings</translation>
+<translation id="536705026755000902">Alle data deur Saulium gebruik, insluitend rekeninge, boekmerke en gestoorde instellings</translation>
 <translation id="2354001756790975382">Ander boekmerke</translation>
 <translation id="235789365079050412">Google-privaatheidsbeleid</translation>
 <translation id="2359808026110333948">Gaan voort</translation>
@@ -370,7 +370,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2415037988255164008">Stel vensters terug?</translation>
 <translation id="2427025860753516072">{FILE_COUNT,plural, =1{Video’s, 1 video in lys}other{Video’s, # video’s in lys}}</translation>
 <translation id="2433507940547922241">Voorkoms</translation>
-<translation id="2449931042095204989">Chrome enkripteer en laai bladsye vooraf deur Google-bedieners sonder webkoekies wanneer ’n Google-werf of -app vra om skakels op hul bladsy privaat vooraf te laai. Dit versteek jou identiteit vir die voorafgelaaide werf.</translation>
+<translation id="9088890809327633838">Saulium enkripteer en laai bladsye vooraf deur Google-bedieners sonder webkoekies wanneer ’n Google-werf of -app vra om skakels op hul bladsy privaat vooraf te laai. Dit versteek jou identiteit vir die voorafgelaaide werf.</translation>
 <translation id="2450019289047528273">Betaalmetodes en ander inligting van Google Wallet af</translation>
 <translation id="2450083983707403292">Wil jy <ph name="FILE_NAME" /> weer begin aflaai?</translation>
 <translation id="2451607499823206582">Spoor tans na</translation>
@@ -379,19 +379,19 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2466378451804467735"><ph name="TAB_TITLE" />, multigekose gedempte oortjie</translation>
 <translation id="2468444275314013497">Jou blaaier lyk goed</translation>
 <translation id="2471632347767899461">Deursoek die Hulpsentrum</translation>
-<translation id="2472163211318554013">Meld aan om Chrome ten beste te benut</translation>
+<translation id="4316384094331904010">Meld aan om Saulium ten beste te benut</translation>
 <translation id="247737702124049222">Prentbeskrywings is aan</translation>
 <translation id="2479148705183875116">Gaan na Instellings</translation>
 <translation id="2482878487686419369">Kennisgewings</translation>
 <translation id="2496180316473517155">Blaaigeskiedenis</translation>
-<translation id="250020030759455918">Jy sal jou <ph name="SITE_NAME" />-aanmeldingstatus, -blaaierdata en -werfdata in Chrome sien</translation>
+<translation id="9035329485042201547">Jy sal jou <ph name="SITE_NAME" />-aanmeldingstatus, -blaaierdata en -werfdata in Saulium sien</translation>
 <translation id="2501278716633472235">Gaan terug</translation>
 <translation id="2510106555128151389">Installeer tans <ph name="WEBAPK_NAME" /> …</translation>
 <translation id="2512234228327349533">Soek koopopsies</translation>
 <translation id="2513403576141822879">Sien <ph name="BEGIN_LINK" />Sinkornisering en Google-dienste<ph name="END_LINK" /> vir meer instellings wat verband hou met privaatheid, sekuriteit en data-insameling</translation>
 <translation id="2517113738956581680">Volgrootteblad</translation>
 <translation id="2523184218357549926">Stuur URL'e van bladsye wat jy besoek na Google toe</translation>
-<translation id="2523492931736391680">Jou werk is veilig op Chrome</translation>
+<translation id="1954351283295960783">Jou werk is veilig op Saulium</translation>
 <translation id="2524132927880411790">Gaan na stemsoektog van Google-app</translation>
 <translation id="2527209463677295330">As jy meer van 'n bladsy se teks insluit, sal jy dalk beter resultate sien</translation>
 <translation id="2527779675047087889">Versteek knipbordinhoud</translation>
@@ -411,9 +411,9 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="257088987046510401">Temas</translation>
 <translation id="2571711316400087311">Bied aan om bladsye in ander tale na Google Vertaal te stuur</translation>
 <translation id="2571834852878229351">Skep my eie</translation>
-<translation id="2574249610672786438">Meld op al jou toestelle aan om jou oortjies te sien van waar ook al jy Chrome gebruik</translation>
+<translation id="8548744870982686650">Meld op al jou toestelle aan om jou oortjies te sien van waar ook al jy Saulium gebruik</translation>
 <translation id="2577981599306533385"><ph name="MEMBER_FULL_NAME" /> (<ph name="EMAIL" />) sal onmiddellik toegang tot die “<ph name="GROUP_NAME" />”-oortjiegroep verloor en sal nie meer met jou in Google-dienste kan kommunikeer nie.</translation>
-<translation id="2581165646603367611">Dit sal koekies, kas en ander data uitvee van werwe wat Chrome nie dink belangrik is nie.</translation>
+<translation id="3867380593265735237">Dit sal koekies, kas en ander data uitvee van werwe wat Saulium nie dink belangrik is nie.</translation>
 <translation id="2587052924345400782">Nuwer weergawe is beskikbaar</translation>
 <translation id="2593272815202181319">Enkelspasie</translation>
 <translation id="2604138917550693049">Soek prent met Google Lens</translation>
@@ -453,8 +453,8 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2779651927720337254">misluk</translation>
 <translation id="2781151931089541271">1 sekonde oor</translation>
 <translation id="2789486458103222910">OK</translation>
-<translation id="2791129728587938169">{NUM_PASSWORDS,plural, =1{Chrome het ’n hergebruikte wagwoord gevind wat jy kan verbeter}other{Chrome het # hergebruikte wagwoorde gevind wat jy kan verbeter}}</translation>
-<translation id="2794551654724114396">Skakel kennisgewings aan vir nuttige wenke om jou te help om die beste uit Chrome te kry</translation>
+<translation id="1302113251299917335">{NUM_PASSWORDS,plural, =1{Saulium het ’n hergebruikte wagwoord gevind wat jy kan verbeter}other{Saulium het # hergebruikte wagwoorde gevind wat jy kan verbeter}}</translation>
+<translation id="5750172115350771481">Skakel kennisgewings aan vir nuttige wenke om jou te help om die beste uit Saulium te kry</translation>
 <translation id="2798977804328097977">Gaan sonder moeite op enige toestel voort</translation>
 <translation id="2805210243313393104">Kry jou boekmerke en meer op al jou toestelle</translation>
 <translation id="2820047235535485532">Jy kan kies watter data om in jou Google-rekening, <ph name="ACCOUNT_EMAIL" />, te stoor.\nJy kan ook hierdie items in jou boekmerke, leeslys of wagwoordbestuurder bekyk en bestuur.</translation>
@@ -475,11 +475,11 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2871733351037274014">Laai bladsye vooraf</translation>
 <translation id="2876136027428473467"><ph name="CHILD_NAME" /> wil hê jy moet hierdie webwerf goedkeur:</translation>
 <translation id="2876556152483133018">Werfsoektog</translation>
-<translation id="2876628302275096482">Kom meer te wete oor <ph name="BEGIN_LINK" />hoe Chrome jou data privaat hou<ph name="END_LINK" /></translation>
+<translation id="1060696648579134891">Kom meer te wete oor <ph name="BEGIN_LINK" />hoe Saulium jou data privaat hou<ph name="END_LINK" /></translation>
 <translation id="2877922074420892347">Vra Gemini oor enigiets op jou bladsy</translation>
 <translation id="2878607776582720720"><ph name="TAB_TITLE" />, multigekose Incognito-oortjie wat gedeel word</translation>
 <translation id="2885355868600171871">Spring na adresbalk</translation>
-<translation id="2888126860611144412">Meer oor Chrome</translation>
+<translation id="4514658115898214366">Meer oor Saulium</translation>
 <translation id="2891154217021530873">Stop bladsylaai</translation>
 <translation id="2893168226686371498">Verstekblaaier</translation>
 <translation id="2894821468041866720">Veroorsaak nie dat jou blaaier of toestel merkbaar stadiger is nie.</translation>
@@ -497,7 +497,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2932150158123903946">Google <ph name="APP_NAME" />-berging</translation>
 <translation id="2932222164150889403">Jou sleutelbord sal nie verander nie</translation>
 <translation id="2936830831577265247">Geslote Incognitomodus</translation>
-<translation id="2936980480904111527">Chrome-kennisgewings maak dinge makliker</translation>
+<translation id="8850755240212194165">Saulium-kennisgewings maak dinge makliker</translation>
 <translation id="2939908794993783865">Bykomende onaktiewe werwe</translation>
 <translation id="2940075786175545812">Opsie om ’n webwerf goed te keur of nie goed te keur nie</translation>
 <translation id="2942036813789421260">Voorskou-oortjie is toegemaak</translation>
@@ -514,7 +514,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="2984978667043170458">Sluit omringende teks by Google-soektogte in</translation>
 <translation id="2988638966064514052">Versterk tans jou wagwoorde</translation>
 <translation id="2989523299700148168">Onlangs besoek</translation>
-<translation id="2991167882679440829">Jou wagwoorde en ander Chrome-data wat jy in jou Google-rekening gestoor het, sal van hierdie toestel verwyder word. Meld weer aan as jy hulle weer in Chrome wil gebruik.</translation>
+<translation id="1109885757124788320">Jou wagwoorde en ander Saulium-data wat jy in jou Google-rekening gestoor het, sal van hierdie toestel verwyder word. Meld weer aan as jy hulle weer in Saulium wil gebruik.</translation>
 <translation id="2992473221983447149">Prentbeskrywings</translation>
 <translation id="2996291259634659425">Skep wagfrase</translation>
 <translation id="2996682533106928201">Tik om toe te maak.</translation>
@@ -529,16 +529,16 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3035527385626181784"><ph name="TAB_TITLE" />, gekose oortjie wat gedeel word</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK" />Kry hulp<ph name="END_LINK" /></translation>
 <translation id="3037177537145227281">Spoor tans prys na</translation>
-<translation id="3037517125981011456">Wys porboodskappe om by Chrome aan te meld.</translation>
+<translation id="8467267280129702209">Wys porboodskappe om by Saulium aan te meld.</translation>
 <translation id="3044436568790455247">“Kies ’n toestel” is teen volle hoogte oopgemaak.</translation>
 <translation id="3057938290530993634">Tik en hou om jou mees besoekte webwerwe vas te speld vir maklike toegang volgende keer</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE" /> boekmerk}other{<ph name="BOOKMARKS_COUNT_MANY" /> boekmerke}}</translation>
-<translation id="3062802207422175757">Artikels oor jou belangstellings op Chrome</translation>
+<translation id="7273443357539971501">Artikels oor jou belangstellings op Saulium</translation>
 <translation id="3066107845790462226">Laai videoraam af</translation>
 <translation id="3066573403916685335">Beweeg Af</translation>
 <translation id="3067505415088964188">Prys is laag</translation>
 <translation id="3070005020161560471">Vertaal outomaties</translation>
-<translation id="3072980200212375806"><ph name="APP_NAME" /> sal in Chrome oopmaak. Deur voort te gaan, stem jy in tot <ph name="BEGIN_LINK1" />Google se diensbepalings<ph name="END_LINK1" /> en <ph name="BEGIN_LINK2" />Google Chrome en Chrome-bedryfstelsel se bykomende diensbepalings<ph name="END_LINK2" />. Die <ph name="BEGIN_LINK3" />privaatheidsbeleid<ph name="END_LINK3" /> geld ook.</translation>
+<translation id="474387317436187632"><ph name="APP_NAME" /> sal in Saulium oopmaak. Deur voort te gaan, stem jy in tot <ph name="BEGIN_LINK1" />Google se diensbepalings<ph name="END_LINK1" /> en <ph name="BEGIN_LINK2" />Saulium en Saulium-bedryfstelsel se bykomende diensbepalings<ph name="END_LINK2" />. Die <ph name="BEGIN_LINK3" />privaatheidsbeleid<ph name="END_LINK3" /> geld ook.</translation>
 <translation id="3075397426753215787">Kies ’n toestel.</translation>
 <translation id="3080375898390966733">Deursoek oortjie met Google Lens</translation>
 <translation id="3080525922482950719">Jy kan bladsye stoor om later of vanlyn te lees</translation>
@@ -553,7 +553,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3132267803114336523">Tik op die Incognito-aanduier om alle Incognito-vensters toe te maak</translation>
 <translation id="3134385238404760368">Geen onlangse oortjies nie</translation>
 <translation id="3135655388926735587">Tik op onlangse oortjies</translation>
-<translation id="314939179385989105">Chrome se tuisblad</translation>
+<translation id="6062199966429406995">Saulium se tuisblad</translation>
 <translation id="3158667104057012316">Sorteer tans orde handmatig</translation>
 <translation id="3159335509547415276">Kry meer inligting oor geblokkeerde rekeninge</translation>
 <translation id="3161699713309727585"><ph name="BUTTON_TEXT" />, maak in ’n nuwe oortjie oop</translation>
@@ -575,7 +575,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3237087289225714896">Standaardvooraflaai:</translation>
 <translation id="3243650379537999343">Teken</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="3245429137663807393">As jy ook Chrome-gebruiksverslae deel, sluit daardie verslae die URL'e in wat jy besoek</translation>
+<translation id="314783311130061389">As jy ook Saulium-gebruiksverslae deel, sluit daardie verslae die URL'e in wat jy besoek</translation>
 <translation id="3250563604907490871">Prentbeskrywings sal hervat wanneer jy aan wi-fi koppel</translation>
 <translation id="3254409185687681395">Boekmerk hierdie bladsy</translation>
 <translation id="3265093782546847662">Alle bladsye van <ph name="DOMAIN" /></translation>
@@ -606,7 +606,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3384347053049321195">Deel prent</translation>
 <translation id="3385749568468586663">Gemini is nie in Incognitomodus beskikbaar nie</translation>
 <translation id="3387650086002190359">Kon <ph name="FILE_NAME" /> weens lêerstelselfoute nie aflaai nie.</translation>
-<translation id="3391311825344469964">Jy kan jou vensters in Chrome se Vensterbestuurder bestuur</translation>
+<translation id="2487274515519639156">Jy kan jou vensters in Saulium se Vensterbestuurder bestuur</translation>
 <translation id="3410151451624226773">Bestuur in Google Wagwoordbestuurder</translation>
 <translation id="3417835166382867856">Soek oortjies</translation>
 <translation id="3430670036890315772">Jou gestoorde inligting sal verwyder word as jy jou profielslot afskakel</translation>
@@ -616,18 +616,18 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3439276997620616816">Jy sal jou onlangse oortjies hier kry</translation>
 <translation id="3443221991560634068">Herlaai die huidige bladsy</translation>
 <translation id="3444179773590444986">Deel terugvoer oor donkertema vir werwe?</translation>
-<translation id="3452832259067974318">Om jou privaatheid te beskerm, sal Chrome nie outomaties jou wagwoord in hierdie veld invul nie.</translation>
+<translation id="2041574068175645445">Om jou privaatheid te beskerm, sal Saulium nie outomaties jou wagwoord in hierdie veld invul nie.</translation>
 <translation id="3474624961160222204">Gaan voort as <ph name="NAME" /></translation>
 <translation id="3478363558367712427">Jy kan jou soekenjin kies</translation>
 <translation id="3479552764303398839">Nie nou nie</translation>
 <translation id="3482805106082349287">Soek met behulp van sleutelbord, stem, Incognito of kamera</translation>
-<translation id="3487903178221457900">Die uitgevoerde lêer kan toeganklik wees vir ander, insluitend apps. Sodra jy uitvoer, sal jou wagwoorde van Chrome af uitgevee word.</translation>
+<translation id="4062962454725217387">Die uitgevoerde lêer kan toeganklik wees vir ander, insluitend apps. Sodra jy uitvoer, sal jou wagwoorde van Saulium af uitgevee word.</translation>
 <translation id="3488199663160411179">naam</translation>
 <translation id="3493531032208478708"><ph name="BEGIN_LINK" />Kom meer te wete<ph name="END_LINK" /> oor voorgestelde inhoud</translation>
 <translation id="3499246418971111862">chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS" /></translation>
 <translation id="350276055892098337">Rangskik volgens oudste</translation>
 <translation id="3507132249039706973">Standaardbeskerming is aan</translation>
-<translation id="3509330069915219067">Vanlyn. Chrome kan nie nagaan of daar opdaterings is nie.</translation>
+<translation id="29776898140742171">Vanlyn. Saulium kan nie nagaan of daar opdaterings is nie.</translation>
 <translation id="3513019849832307207">Sluit aan en maak oop</translation>
 <translation id="3513704683820682405">Aangevulde realiteit</translation>
 <translation id="3516053221628030540">Gaan na Google Play</translation>
@@ -662,13 +662,13 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 werf}other{+ # werwe}}</translation>
 <translation id="3625870480639975468">Stel zoem terug</translation>
 <translation id="3631987586758005671">Deel tans na <ph name="DEVICE_NAME" /></translation>
-<translation id="3635073343384702370">Chrome kan jou wagwoorde nagaan wanneer jy hulle stoor</translation>
+<translation id="965704357790893607">Saulium kan jou wagwoorde nagaan wanneer jy hulle stoor</translation>
 <translation id="3636940436873918441">Voorkeurtale</translation>
-<translation id="3637744895182738742"><ph name="BEGIN_LINK" />Vee die Chrome-data in jou rekening uit<ph name="END_LINK" /> indien jy jou wagfrase vergeet het of hierdie instelling wil verander.</translation>
+<translation id="8608894227095729320"><ph name="BEGIN_LINK" />Vee die Saulium-data in jou rekening uit<ph name="END_LINK" /> indien jy jou wagfrase vergeet het of hierdie instelling wil verander.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE" />-<ph name="TAB_COUNT" /></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE" />: <ph name="WEBSITE_URL" /></translation>
 <translation id="3662363748131724714">Verlaat meesleurende terugspeel</translation>
-<translation id="3662595332590803433">Maak altyd gepasmaakte oortjies in Chrome oop</translation>
+<translation id="2747597515842648792">Maak altyd gepasmaakte oortjies in Saulium oop</translation>
 <translation id="3674208116086565128">Gaan na tuisblad van Google-app</translation>
 <translation id="368329460027487650">Afgemeld. Maak opsies oop om aan te meld.</translation>
 <translation id="3684540848053703310">Prysinsigte se onderste blad is toegemaak</translation>
@@ -684,7 +684,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3710501561113687889">Om voort te gaan, sal <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> jou <ph name="FIELDS_STRING" /> met hierdie werf deel.</translation>
 <translation id="3710560693796335511">Samewerking</translation>
 <translation id="3714430408451673233">Oortjie se onderste blad teen halwe hoogte.</translation>
-<translation id="3718765429352682176">Jy kan moontlik die geskiedenis sien van ander apps wat skakels in Chrome oopmaak.</translation>
+<translation id="3573560966752445320">Jy kan moontlik die geskiedenis sien van ander apps wat skakels in Saulium oopmaak.</translation>
 <translation id="3721119614952978349">Jy en Google</translation>
 <translation id="3727000368239390918">Meld aan om jou oortjies en meer op al jou toestelle te kry</translation>
 <translation id="3731865955999508196">Stereoskopies</translation>
@@ -739,14 +739,14 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3927692899758076493">Sans Serif</translation>
 <translation id="3931947361983910192">afgelope 4 weke</translation>
 <translation id="393697183122708255">Geaktiveerde stemsoektog is onbeskikbaar</translation>
-<translation id="3941718885865495207">Onderste blad vir Chrome Finds-intekening</translation>
+<translation id="981417190596659925">Onderste blad vir Saulium Finds-intekening</translation>
 <translation id="3943322906274039960"><ph name="TAB_TITLE" />, vasgespelde prent-in-prent-oortjie</translation>
 <translation id="3950820424414687140">Meld aan</translation>
 <translation id="395377504920307820">Gebruik sonder 'n rekening</translation>
 <translation id="3955353672249727801">Bladsye is by leeslys gevoeg</translation>
 <translation id="3958283758104508528"><ph name="APP_NAME" /> is gedeïnstalleer</translation>
-<translation id="396192773038029076">{NUM_IN_PROGRESS,plural, =1{Chrome sal jou bladsy laai wanneer dit gereed is}other{Chrome sal jou bladsye laai wanneer dit gereed is}}</translation>
-<translation id="3969142555815019568">Chrome kan nie jou wagwoorde nagaan nie</translation>
+<translation id="1265646953570413652">{NUM_IN_PROGRESS,plural, =1{Saulium sal jou bladsy laai wanneer dit gereed is}other{Saulium sal jou bladsye laai wanneer dit gereed is}}</translation>
+<translation id="5566320338211875716">Saulium kan nie jou wagwoorde nagaan nie</translation>
 <translation id="3969863827134279083">Beweeg op</translation>
 <translation id="397105322502079400">Bereken tans …</translation>
 <translation id="3976396876660209797">Verwyder hierdie kortpad en skep dit weer</translation>
@@ -756,7 +756,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="3994236846568425219">Skakel donkertema aan wanneer jou toestel se donkertema aan is</translation>
 <translation id="399788104667917863">Spel aan nutsbalk vas</translation>
 <translation id="4000212216660919741">Vanlyn tuisblad</translation>
-<translation id="4000670338830950598">Pasmaak en beheer Google Chrome met ’n gemerkte item</translation>
+<translation id="4729974017648501300">Pasmaak en beheer Saulium met ’n gemerkte item</translation>
 <translation id="4015643064997321279">{NUM_PASSWORDS,plural, =1{1 gekompromitteerde wagwoord in jou Google-rekening}other{# gekompromitteerde wagwoorde in jou Google-rekening}}</translation>
 <translation id="4024768890073681126">Jou ouer bestuur jou blaaier</translation>
 <translation id="4027569221211770437"><ph name="FOLDER_TITLE" />-vouer</translation>
@@ -778,7 +778,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="4092709865241032354">Voeg jou gebruikernaam vir hierdie werf by om Google Wagwoordbestuurder te help om jou aanmeldinligting te stoor</translation>
 <translation id="4095146165863963773">Vee appdata uit?</translation>
 <translation id="4095483462103784441">Skep nuwe oortjiegroep</translation>
-<translation id="4098552968111329864">Jou organisasie sal sekere inligting kan bekyk of bestuur om jou werk op Chrome te beveilig wanneer jy by Chrome aangemeld is</translation>
+<translation id="6913500736815063403">Jou organisasie sal sekere inligting kan bekyk of bestuur om jou werk op Saulium te beveilig wanneer jy by Saulium aangemeld is</translation>
 <translation id="4105527135143631701">Google Wagwoordbestuurder se opdatering is oopgemaak</translation>
 <translation id="4107207375883769436">Dit kan nodig wees dat jou organisasie blaaierdata in jou werkprofiel moet sien en bestuur, soos jou blaaigeskiedenis en wagwoorde</translation>
 <translation id="4112868928070921050">Toestemming om Google Workspace aan Search-dienste te koppel</translation>
@@ -791,28 +791,28 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="4137746084635924146">Huidige toesteltaal</translation>
 <translation id="414128724510021958">Rekenaarwerwe wat by verstek versoek is</translation>
 <translation id="4150837143272125910">’n Opdatering is afgelaai</translation>
-<translation id="4150903149492129817">Voorbeskou Chrome se nuwe voorkoms, gebou vir gerief</translation>
+<translation id="4251497198079730810">Voorbeskou Saulium se nuwe voorkoms, gebou vir gerief</translation>
 <translation id="4162867837470729563">Lys deelopsies teen volle hoogte.</translation>
 <translation id="4164642020717536140">Vinnige en veilige webblaai</translation>
 <translation id="4165077084524712774">Meer nutsgoed</translation>
 <translation id="4169156312706405526">Heg lêers vanaf Drive aan</translation>
 <translation id="4170577491341606575">Kry tans jou goed \u2026</translation>
 <translation id="4172051516777682613">Wys altyd</translation>
-<translation id="4176838562184310003">Chrome het nie reg afgeskakel nie en kan probeer om jou verlore vensters en oortjies terug te stel. Sommige vensters kan geminimeer word wanneer hulle teruggestel word.</translation>
+<translation id="7449842454840909643">Saulium het nie reg afgeskakel nie en kan probeer om jou verlore vensters en oortjies terug te stel. Sommige vensters kan geminimeer word wanneer hulle teruggestel word.</translation>
 <translation id="4177222230309051052">Kry al jou boekmerke</translation>
 <translation id="417865198503699526">Soek na ’n instelling</translation>
 <translation id="4180726336228139707">Net op hierdie toestel</translation>
 <translation id="4181841719683918333">Tale</translation>
 <translation id="4188221736490993796">Rangskik volgens Z na A</translation>
 <translation id="4188638484665452040">Gemini is ontspeld</translation>
-<translation id="4189344235004694858">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome het weens strooipos of misleidende inhoud hierdie werf gekeer om kennisgewings te stuur}other{Chrome het weens strooipos of misleidende inhoud hierdie werwe gekeer om kennisgewings te stuur}}</translation>
+<translation id="140267756543606403">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium het weens strooipos of misleidende inhoud hierdie werf gekeer om kennisgewings te stuur}other{Saulium het weens strooipos of misleidende inhoud hierdie werwe gekeer om kennisgewings te stuur}}</translation>
 <translation id="4195643157523330669">Maak in nuwe oortjie oop</translation>
 <translation id="4195814663415092787">Gaan voort waar jy opgehou het</translation>
 <translation id="4197828496439691735">{NUM_TABS,plural, =1{1 oortjie op hierdie toestel}other{# oortjies op hierdie toestel}}</translation>
 <translation id="4198268995694216131">Bykomende werwe</translation>
 <translation id="4198423547019359126">Geen beskikbare aflaailiggings nie</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> • Jy het op hierdie werf gebruik</translation>
-<translation id="4214315110991671325">As jy webkoekies toelaat, kan Chrome hulle vir vooraflaai gebruik.</translation>
+<translation id="4907783446290245936">As jy webkoekies toelaat, kan Saulium hulle vir vooraflaai gebruik.</translation>
 <translation id="421517251707893998">Tik op Speld Hierdie Kortpad Vas</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION" /> – <ph name="COLLAPSED_STATE" /></translation>
 <translation id="4216511743389425832">Luister na hierdie bladsy</translation>
@@ -820,7 +820,7 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="421881184879612737">Jy kan jou tuisblad in <ph name="BEGIN_LINK" />instellings<ph name="END_LINK" /> pasmaak. Gebruik by verstek die Nuwe Oortjie-bladsy as niks gestel is nie.</translation>
 <translation id="4225895483398857530">Nutsbalkkortpad</translation>
 <translation id="4242533952199664413">Maak instellings oop</translation>
-<translation id="424864128008805179">Meld af uit Chrome?</translation>
+<translation id="3890238469148065067">Meld af uit Saulium?</translation>
 <translation id="425582637250725228">Veranderinge wat jy aangebring het, sal dalk nie gestoor word nie.</translation>
 <translation id="4255841059940367080">Intydse, KI-aangedrewe beskerming teen gevaarlike werwe, aflaaie en uitbreidings wat gegrond is op blaaierdata wat na Google toe gestuur word</translation>
 <translation id="4256782883801055595">Oopbronlisensies</translation>
@@ -828,11 +828,11 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="4269820728363426813">Kopieer skakeladres</translation>
 <translation id="4277529130885813215">Gebruik ’n ander toestel</translation>
 <translation id="427987768447457592">Nuwe oortjiegroep</translation>
-<translation id="4282440837784183472">Jou organisasie, <ph name="MANAGED_DOMAIN" />, bestuur die rekening waarby jy aanmeld en hoe Chrome gebruik kan word. Jou administrateur kan sekere kenmerke opstel of beperk.</translation>
+<translation id="2352593856356348556">Jou organisasie, <ph name="MANAGED_DOMAIN" />, bestuur die rekening waarby jy aanmeld en hoe Saulium gebruik kan word. Jou administrateur kan sekere kenmerke opstel of beperk.</translation>
 <translation id="4283234489712362947"><ph name="TAB_TITLE" />, Incognito-oortjie in prent-in-prent</translation>
 <translation id="4285498937028063278">Ontspeld</translation>
 <translation id="4285846616383034558">Webkoekies, kasgeheue en ander werfdata</translation>
-<translation id="429016203314124112">Die soekenjin wat jy gekies het, sal by verstek in Chrome gebruik word</translation>
+<translation id="4755454138011010995">Die soekenjin wat jy gekies het, sal by verstek in Saulium gebruik word</translation>
 <translation id="4291407919474070700"><ph name="BEGIN_LINK" />Skakel skermslot in Android-instellings aan<ph name="END_LINK" /></translation>
 <translation id="4293154608148215505">jou foon</translation>
 <translation id="4295640788982898778">Jou uitbreidings is in jou Google-rekening gestoor, maar enige data wat hulle net op hierdie toestel gestoor het, kan uitgevee word</translation>
@@ -846,18 +846,18 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="4307992518367153382">Basies</translation>
 <translation id="4311652497846705514">Maak PDF oop?</translation>
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Moontlike strooipos}other{Moontlike strooipos (#)}}</translation>
-<translation id="4315292299997584267">Meld aan by hierdie werf en Chrome om jou wagwoorde en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
+<translation id="1612375471326509333">Meld aan by hierdie werf en Saulium om jou wagwoorde en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
 <translation id="4320177379694898372">Geen internetverbinding nie</translation>
-<translation id="4326079409704643112">Verifieer dis jy om Chrome-data in jou Google-rekening te gebruik en te stoor</translation>
+<translation id="209501953825840496">Verifieer dis jy om Saulium-data in jou Google-rekening te gebruik en te stoor</translation>
 <translation id="4335835283689002019">Veiligblaai is af</translation>
-<translation id="4343250402091037179">Om 'n spesifieke werf of deel van Chrome te deursoek, moet jy sy kortpad by die adresbalk intik gevolg deur jou voorkeurkortpadsleutel.</translation>
+<translation id="949296631450212083">Om 'n spesifieke werf of deel van Saulium te deursoek, moet jy sy kortpad by die adresbalk intik gevolg deur jou voorkeurkortpadsleutel.</translation>
 <translation id="4351244548802238354">Maak dialoog toe</translation>
 <translation id="4352287748243729941">Gebruik jou <ph name="PROVIDER" />-wagwoord?</translation>
 <translation id="4355272626458588338">Jy kan ’n boekmerk byvoeg om terug te gaan na ’n bladsy wat vir jou belangrik is</translation>
 <translation id="4356503491090073318">Kaartnommer*</translation>
 <translation id="4357206670025518404">+<ph name="COUNT_NUMBER" /></translation>
 <translation id="4358630185957185589">Maak Google Lens oop</translation>
-<translation id="435863252455918214">Bestuur jou uitbreidings in Chrome se hoofkieslys</translation>
+<translation id="2516742182159387117">Bestuur jou uitbreidings in Saulium se hoofkieslys</translation>
 <translation id="4359809482106103048">Oorsig van veiligheid</translation>
 <translation id="4374192654218566997">\n\nJy kan ook hierdie data van hierdie toestel verwyder:</translation>
 <translation id="4378154925671717803">Foon</translation>
@@ -891,13 +891,13 @@ Net iemand met jou wagfrase kan jou geënkripteerde data lees. Die wagfrase word
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{1 boekmerk}other{# boekmerke}}</translation>
 <translation id="4464892890754749268">Vee jou blaaigeskiedenis met een tik uit</translation>
 <translation id="4478161224666880173">Jy kan jou <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-rekening op hierdie werf gebruik. Meld aan by <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> om voort te gaan.</translation>
-<translation id="4479972344484327217">Installeer tans <ph name="MODULE" /> vir Chrome …</translation>
-<translation id="4487967297491345095">Al Chrome se programdata sal permanent uitgevee word. Dit sluit in alle lêers, instellings, rekeninge, databasisse, ens.</translation>
+<translation id="2150157781291686719">Installeer tans <ph name="MODULE" /> vir Saulium …</translation>
+<translation id="4046160347500436573">Al Saulium se programdata sal permanent uitgevee word. Dit sluit in alle lêers, instellings, rekeninge, databasisse, ens.</translation>
 <translation id="4494806687727322324">Die stoor van wagwoorde is deur jou administrateur aangeskakel</translation>
 <translation id="4508528996305412043">Stroomkaartkieslys is oop</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# dag gelede}other{# dae gelede}}</translation>
 <translation id="451872707440238414">Deursoek jou boekmerke</translation>
-<translation id="4521489764227272523">Die gekose data is van Chrome en jou gesinkroniseerde toestelle verwyder.
+<translation id="6093538438581445583">Die gekose data is van Saulium en jou gesinkroniseerde toestelle verwyder.
 
 Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en aktiwiteit van ander Google-dienste af, by <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="4521637321901000942">Bestuur jou uitbreidings in die nutsbalk</translation>
@@ -916,7 +916,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4585751637295612750">Maak ’n nuwe oortjie oop om dit by jou vraag te voeg</translation>
 <translation id="4585793705637313973">Wysig bladsy</translation>
 <translation id="4587589328781138893">Werwe</translation>
-<translation id="4587590257937792551">Chrome het ’n nuwe onderste nutsbalk wat vir gerief gebou is. Jy kan enige tyd in <ph name="BEGIN_LINK" />instellings<ph name="END_LINK" /> terugskakel.</translation>
+<translation id="69071458695016548">Saulium het ’n nuwe onderste nutsbalk wat vir gerief gebou is. Jy kan enige tyd in <ph name="BEGIN_LINK" />instellings<ph name="END_LINK" /> terugskakel.</translation>
 <translation id="4592634244097223647">Vra Google oor hierdie prent</translation>
 <translation id="4594952190837476234">Hierdie vanlyn bladsy is van <ph name="CREATION_TIME" /> af en kan van die aanlyn weergawe verskil.</translation>
 <translation id="4595237294768457124">Maak ’n Nuwe oortjie-bladsy oop</translation>
@@ -924,17 +924,17 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4595805675102978678">Fout met Google-rekening</translation>
 <translation id="4599585406846903742">Enkelbladsyaansig</translation>
 <translation id="4601095002996233687">Omvattende skanderings vir verdagte aflaaie.</translation>
-<translation id="4604434672720336227">Verlaat Chrome</translation>
-<translation id="4606559747793337066">Chrome enkripteer en laai bladsye vooraf deur Google-bedieners sonder webkoekies wanneer ’n werf of app vra om skakels op hul bladsy privaat vooraf te laai. Dit versteek jou identiteit vir die voorafgelaaide werf.</translation>
+<translation id="2890167969024365327">Verlaat Saulium</translation>
+<translation id="5650741794777883732">Saulium enkripteer en laai bladsye vooraf deur Google-bedieners sonder webkoekies wanneer ’n werf of app vra om skakels op hul bladsy privaat vooraf te laai. Dit versteek jou identiteit vir die voorafgelaaide werf.</translation>
 <translation id="4619615317237390068">Oortjies van ander toestelle af</translation>
-<translation id="4624065194742029982">Chrome Incognito</translation>
+<translation id="3211942040275754922">Saulium Incognito</translation>
 <translation id="4628972300801601502">360° stereoskopies</translation>
 <translation id="4634124774493850572">Gebruik wagwoord</translation>
 <translation id="463471994228293091">{PASSWORDS_COUNT,plural, =1{1 wagwoord en ander items word net op hierdie toestel gestoor. Stoor hulle in jou Google-rekening om hulle op jou ander toestelle te gebruik.}other{# wagwoorde en ander items word net op hierdie toestel gestoor. Stoor hulle in jou Google-rekening om hulle op jou ander toestelle te gebruik.}}</translation>
 <translation id="4640331037679501949">{NUM_PASSWORDS,plural, =1{1 gekompromitteerde wagwoord}other{# gekompromitteerde wagwoorde}}</translation>
 <translation id="4641919525231168205">Gaan na volgende bladsy</translation>
 <translation id="4642472735733036929">Prysnasporing is gestop</translation>
-<translation id="4643661539340338954">Kennisgewings vir Chrome-vondste is aangeskakel</translation>
+<translation id="3877376342004272504">Kennisgewings vir Saulium-vondste is aangeskakel</translation>
 <translation id="4649493483932335039">Bekyk onlangse oortjies</translation>
 <translation id="465657074423018424">Veiligblaai beskerm jou teen misleidende werwe. As jy dit afskakel, moet jy baie versigtig wees wanneer jy blaai – veral voordat jy wagwoorde invoer.</translation>
 <translation id="4662373422909645029">Laat syfers uit bynaam</translation>
@@ -943,7 +943,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4668347365065281350">Alle data wat deur werwe geberg is, insluitend webkoekies en ander data wat plaaslik gestoor is</translation>
 <translation id="4673702426794876519">Incognito-venster</translation>
 <translation id="4675298276894277358">Hierdie werf sal nie weer gewys word nie</translation>
-<translation id="4678082183394354975">Donkertema vir werwe is aan in Chrome</translation>
+<translation id="275687751149194565">Donkertema vir werwe is aan in Saulium</translation>
 <translation id="4685741273709472646">Kies op die aftreklys</translation>
 <translation id="468924408576231679">Kopieer skakel na webbladsy <ph name="PAGE_TITLE" />. Bron: <ph name="PAGE_URL" /></translation>
 <translation id="4692623383562244444">Soekenjins</translation>
@@ -961,7 +961,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4738836084190194332">Laas gesinkroniseer: <ph name="WHEN" /></translation>
 <translation id="474121291218385686">Filtreer volgens app</translation>
 <translation id="4741753828624614066">Jy sal verbeterde voorstelle in die adresbalk kry</translation>
-<translation id="4742795653798179840">Chrome-data is uitgevee</translation>
+<translation id="6426444390338591679">Saulium-data is uitgevee</translation>
 <translation id="4742970037960872810">Verwyder kleurmerk</translation>
 <translation id="4749960740855309258">Maak 'n nuwe oortjie oop</translation>
 <translation id="4753600213727157212">Aangemeld as <ph name="USER_NAME" />. <ph name="USER_EMAIL" />. Fout met Google-rekening. Maak instellings oop.</translation>
@@ -979,23 +979,23 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4782929588435725897"><ph name="SEARCH_ENGINE" /> is jou versteksoekenjin</translation>
 <translation id="4784349455504343791"><ph name="WEBSITE_ORIGIN" /> wil persoonlike inligting gebruik wat in jou digitale beursie is.</translation>
 <translation id="4787736314074622408">Wil jy <ph name="ITEM_TITLE" /> uitvee?</translation>
-<translation id="4793679854893018356">Vinnd uit hoe Chrome jou veilig hou</translation>
+<translation id="4361997229083557274">Vinnd uit hoe Saulium jou veilig hou</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES" />) <ph name="URL" /></translation>
 <translation id="4807098396393229769">Naam op kaart</translation>
-<translation id="4807700370495020449">Meld by hierdie werf en Chrome aan om jou gestoorde inligting en meer op al jou toestelle te kry</translation>
+<translation id="17376709319856721">Meld by hierdie werf en Saulium aan om jou gestoorde inligting en meer op al jou toestelle te kry</translation>
 <translation id="480990236307250886">Maak die tuisblad oop</translation>
 <translation id="4812684235631257312">Gasheer</translation>
 <translation id="4816492930507672669">Pas op bladsy</translation>
 <translation id="4819558594335204796">Maak die tuisblad oop</translation>
 <translation id="4822710610088666676"><ph name="TAB_GROUP_TITLE" />-oortjiegroep is toegemaak en gestoor</translation>
-<translation id="4835385943915508971">Chrome het nie toegang tot die hulpbron wat versoek is nie.</translation>
+<translation id="3243541125059256103">Saulium het nie toegang tot die hulpbron wat versoek is nie.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Stel oortjiegroep van <ph name="TAB_COUNT_ONE" /> oortjie, kleur <ph name="COLOR_NAME" />, terug as ’n nuwe agtergrondoortjiegroep.}other{Stel oortjiegroep van <ph name="TAB_COUNT_MANY" /> oortjies, kleur <ph name="COLOR_NAME" />, terug as ’n nuwe agtergrondoortjiegroep.}}</translation>
 <translation id="48431900345921167">Sekere dienste is nie vir <ph name="ACCOUNT_EMAIL" /> beskikbaar nie</translation>
 <translation id="4849731766219625109">Gebruik jou <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />-rekening</translation>
 <translation id="4850886885716139402">Bekyk</translation>
 <translation id="4860895144060829044">Bel</translation>
 <translation id="4864369630010738180">Meld tans aan …</translation>
-<translation id="4866368707455379617">Kan nie <ph name="MODULE" /> vir Chrome installeer nie</translation>
+<translation id="349708750565215022">Kan nie <ph name="MODULE" /> vir Saulium installeer nie</translation>
 <translation id="4875775213178255010">Inhoudvoorstelle</translation>
 <translation id="4876880121961092787">Versteek boekmerkbalk</translation>
 <translation id="4877678010818027629">Gebruik Incognitomodus</translation>
@@ -1004,7 +1004,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4880827082731008257">Soekgeskiedenis</translation>
 <translation id="4881695831933465202">Maak oop</translation>
 <translation id="488187801263602086">Hernoem lêer</translation>
-<translation id="4885273946141277891">Ongesteunde aantal Chrome-gevalle.</translation>
+<translation id="2313511332211022876">Ongesteunde aantal Saulium-gevalle.</translation>
 <translation id="4890973535105146893">Geen gestoorde wagwoorde in jou Google-rekening nie</translation>
 <translation id="490375751687810070">Vertikaal</translation>
 <translation id="4910889077668685004">Betalingprogramme</translation>
@@ -1020,10 +1020,10 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="4957722034734105353">Kom meer te wete …</translation>
 <translation id="4959115606310463263">Aanmelding se onderste blad is teen halwe hoogte oopgemaak</translation>
 <translation id="4961107849584082341">Vertaal hierdie bladsy in enige taal</translation>
-<translation id="4964614743143953889">Chrome waarsku jou oor onveilige werwe en aflaaie</translation>
+<translation id="6253723753958371716">Saulium waarsku jou oor onveilige werwe en aflaaie</translation>
 <translation id="496607651705915226">Dateer Google Play-dienste op om nuwe wagwoorde in jou Google-rekening te stoor en te gebruik</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION" /> – <ph name="TABS_DESCRIPTION" /></translation>
-<translation id="4971753085054504448">Probeer om vir iets anders te soek of maak die volle Chrome-geskiedenis oop om meer resultate te sien.</translation>
+<translation id="4205643224908410676">Probeer om vir iets anders te soek of maak die volle Saulium-geskiedenis oop om meer resultate te sien.</translation>
 <translation id="497421865427891073">Gaan vorentoe</translation>
 <translation id="497983151715419057">Gaan jou onaktiewe oortjies en groepe hier na</translation>
 <translation id="498624032394115435">Enigiemand met die skakel kan alle oortjies wysig.</translation>
@@ -1052,7 +1052,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5065494736868031814">In nutsbalk</translation>
 <translation id="5075939510584558547">Stoor sonder enkripsie</translation>
 <translation id="5078638979202084724">Boekmerk alle oortjies</translation>
-<translation id="5085038751173179818">Meld by hierdie werf en Chrome aan om jou boekmerke en meer op al jou toestelle te kry</translation>
+<translation id="1982307680854019627">Meld by hierdie werf en Saulium aan om jou boekmerke en meer op al jou toestelle te kry</translation>
 <translation id="509429900233858213">'n Fout het voorgekom.</translation>
 <translation id="5096775069898886423">Kry waarskuwings oor werwe wat nie veilige verbindings steun nie, voordat jy die werf besoek</translation>
 <translation id="510275257476243843">1 uur oor</translation>
@@ -1060,7 +1060,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5111326646107464148">Maak groep in nuwe venster oop</translation>
 <translation id="5114895953710637392">Appfilterblad is toe.</translation>
 <translation id="5115811374190515607">na <ph name="PRODUCT_NAME" /></translation>
-<translation id="5116239826668864748">Jy kan Chrome enige tyd gebruik wanneer jy tik op skakels in boodskappe, dokumente en ander apps.</translation>
+<translation id="3179544851539351400">Jy kan Saulium enige tyd gebruik wanneer jy tik op skakels in boodskappe, dokumente en ander apps.</translation>
 <translation id="5118713593561876160">Belangstellings</translation>
 <translation id="5122378528687922675">Vra jou ouer (<ph name="PARENT_NAME_1" /> of <ph name="PARENT_NAME_2" />) as jy hulp benodig</translation>
 <translation id="5123685120097942451">Incognito-oortjie</translation>
@@ -1084,11 +1084,11 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5206168361184759344">{FILE_COUNT,plural, =1{Laai tans lêer af …}other{Laai tans # lêers af …}}</translation>
 <translation id="5210286577605176222">Spring na die vorige oortjie</translation>
 <translation id="5210365745912300556">Maak oortjie toe</translation>
-<translation id="5212800876504289412">Herbegin Chrome om hierdie verandering te voltooi. Oortjies maak outomaties weer oop wanneer jy herbegin.</translation>
+<translation id="3807544684747294785">Herbegin Saulium om hierdie verandering te voltooi. Oortjies maak outomaties weer oop wanneer jy herbegin.</translation>
 <translation id="5213114823401215820">Heropen groep wat toegemaak is</translation>
 <translation id="5215957675041756913">Beheer jou data en rekening</translation>
 <translation id="5218324087477576825">Kaartnommer word vereis</translation>
-<translation id="5221437554987713282"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en meer <ph name="SEPARATOR" /> Chrome het hierdie toestemmings verwyder want jy het nie onlangs die werf besoek nie</translation>
+<translation id="3374122490646550405"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> en meer <ph name="SEPARATOR" /> Saulium het hierdie toestemmings verwyder want jy het nie onlangs die werf besoek nie</translation>
 <translation id="5222676887888702881">Meld af</translation>
 <translation id="5226378907213531272">Jy sal elke keer as jy die motor gebruik jou skerm ontsluit</translation>
 <translation id="5227554086496586518">Tik om soekresultate te sien</translation>
@@ -1110,7 +1110,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5313967007315987356">Voeg werf by</translation>
 <translation id="5316947901395241499">Die stoor van wagwoorde is deur jou administrateur afgeskakel</translation>
 <translation id="5317780077021120954">Berg</translation>
-<translation id="5319359161174645648">Google beveel Chrome aan</translation>
+<translation id="1436825286684566886">Google beveel Saulium aan</translation>
 <translation id="5323501626199324454">Bestuur in jou Google-rekening</translation>
 <translation id="5326246328175179736">Jy kan nie met hierdie rekening aanmeld nie</translation>
 <translation id="5327248766486351172">Naam</translation>
@@ -1123,7 +1123,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5375374982898812658">Jy sal onmiddellik toegang tot die “<ph name="GROUP_NAME" />”-oortjiegroep verloor, en dit sal van al jou toestelle af uitgevee word</translation>
 <translation id="537865165090710757">Stoor en deel</translation>
 <translation id="5390367025924544771"><ph name="WEBSITE_ORIGIN" /> wil persoonlike inligting gebruik wat in jou digitale beursie is. Gaan net voort as jy hierdie werf vertrou. Gevaarlike werwe kan jou dalk mislei om dinge soos jou wetlike naam of ID-nommer bekend te maak.</translation>
-<translation id="5395376160638294582">Maak seker dat jy altyd die Chrome-data in jou Google-rekening kan gebruik</translation>
+<translation id="6761378009942668422">Maak seker dat jy altyd die Saulium-data in jou Google-rekening kan gebruik</translation>
 <translation id="5397794290049113714">Jy</translation>
 <translation id="539881862970320163">Sterk wagwoord word voorgestel. Sleutelbord is versteek.</translation>
 <translation id="5404274604891474619">Kan nie PDF wysig nie</translation>
@@ -1137,9 +1137,9 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="543271133149552180"><ph name="TAB_TITLE" />, multigekose Incognito-oortjie met prent-in-prent</translation>
 <translation id="5436928407363358055">Sinkroniseer jou geskiedenis en oortjies om maklik aan te gaan waar jy opgehou het</translation>
 <translation id="5438292632479953702">Laai weer af</translation>
-<translation id="5439191312780166229">Waarsku jou oor gevaarlike werwe – selfs werwe waarvan Google nie voorheen geweet het nie – deur meer data van werwe te ontleed as standaardbeskerming. Jy kan kies om Chrome-waarskuwings oor te slaan.</translation>
+<translation id="7355498588363390639">Waarsku jou oor gevaarlike werwe – selfs werwe waarvan Google nie voorheen geweet het nie – deur meer data van werwe te ontleed as standaardbeskerming. Jy kan kies om Saulium-waarskuwings oor te slaan.</translation>
 <translation id="5441466871879044658">Vertaal in hierdie taal</translation>
-<translation id="544285856361623600">Meld by hierdie werf en Chrome aan om jou boekmerke en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
+<translation id="6767072958664310335">Meld by hierdie werf en Saulium aan om jou boekmerke en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
 <translation id="5444999712122199445">Gaan terug na werf</translation>
 <translation id="544776284582297024">Tik op die Maak Oortjies Oop-knoppie om oortjies oop te maak en verskillende bladsye op dieselfde tyd te besoek</translation>
 <translation id="5456381639095306749">Laai bladsy af</translation>
@@ -1148,7 +1148,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5471273988133666918"><ph name="TAB_TITLE" />-oortjie kan nie geskuif word nie</translation>
 <translation id="5478718673237429220">Toegang tot menskoppelvlaktoestel word vereis</translation>
 <translation id="548278423535722844">Maak in kaarteprogram oop</translation>
-<translation id="5489222148748465285">Laat Chrome aanhou soek?</translation>
+<translation id="5219629603272169162">Laat Saulium aanhou soek?</translation>
 <translation id="5490848366863949315"><ph name="TAB_TITLE" />, multigekose prent-in-prent-oortjie</translation>
 <translation id="5494920125229734069">Kies almal</translation>
 <translation id="549660026907543296">Sluit aan as <ph name="MEMBER_FULL_NAME" /></translation>
@@ -1157,7 +1157,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5532536403031755365">Voeg ’n ekstra laag beskerming teen aanlyn bedreigings by met verbeterde beskerming</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Maak boekmerk oop}other{Maak almal oop (#)}}</translation>
 <translation id="5548606607480005320">Veiligheidskontrole</translation>
-<translation id="5554520618550346933">Wanneer jy ’n wagwoord gebruik, waarsku Chrome jou as dit aanlyn gepubliseer is. Wanneer dit gedoen word, word jou wagwoorde en gebruikername geënkripteer sodat niemand, insluitend Google, hulle kan lees nie.</translation>
+<translation id="1340977002088041519">Wanneer jy ’n wagwoord gebruik, waarsku Saulium jou as dit aanlyn gepubliseer is. Wanneer dit gedoen word, word jou wagwoorde en gebruikername geënkripteer sodat niemand, insluitend Google, hulle kan lees nie.</translation>
 <translation id="5555525474779371165">Kies jou Veiligblaai-beskerming</translation>
 <translation id="5556459405103347317">Herlaai</translation>
 <translation id="555671485580955310">Sinkroniseer geskiedenis en oortjies</translation>
@@ -1171,7 +1171,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="558563010977877295">Maak 'n spesifieke bladsy of 'n stel bladsye oop</translation>
 <translation id="5596627076506792578">Meer opsies</translation>
 <translation id="5599455543593328020">Incognitomodus</translation>
-<translation id="5601180634394228718">Gaan na <ph name="BEGIN_LINK" />Google-dienste<ph name="END_LINK" /> vir meer instellings wat data gebruik om jou Chrome-ervaring te verbeter.</translation>
+<translation id="8004163385613927412">Gaan na <ph name="BEGIN_LINK" />Google-dienste<ph name="END_LINK" /> vir meer instellings wat data gebruik om jou Saulium-ervaring te verbeter.</translation>
 <translation id="5601924940067278327">Kry jou wagwoorde en meer op al jou toestelle</translation>
 <translation id="5611398002774823980">Stoor in rekening</translation>
 <translation id="5614625640221885312">Meld aan om jou boekmerke, wagwoorde en meer op al jou toestelle te kry</translation>
@@ -1189,11 +1189,11 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5657871969392618475">Jou inligting word deur ’n profielslot beskerm</translation>
 <translation id="5659593005791499971">E-pos</translation>
 <translation id="5665379678064389456">Skep geleentheid in <ph name="APP_NAME" /></translation>
-<translation id="5683547024293500885">Chrome kan nie nagaan of daar opdaterings is nie</translation>
+<translation id="7349259176397904050">Saulium kan nie nagaan of daar opdaterings is nie</translation>
 <translation id="5683916195767086779">Oortjiegroep</translation>
 <translation id="5686790454216892815">Lêernaam is te lank</translation>
 <translation id="569536719314091526">Vertaal hierdie bladsy in enige taal vanaf die Meer Opsies-knoppie</translation>
-<translation id="5696597120588531049">Chrome kan help om jou teen dataskendings, onveilige webwerwe, en meer te beskerm</translation>
+<translation id="176371591093887223">Saulium kan help om jou teen dataskendings, onveilige webwerwe, en meer te beskerm</translation>
 <translation id="5698878456427040674">Kyk of die gekose rekening gesteun word.</translation>
 <translation id="5709213329446699338"><ph name="SITE" /> wil aan 'n seriepoort koppel</translation>
 <translation id="5715150588940290235">Vee gestoorde sekuriteitskodes uit?</translation>
@@ -1203,7 +1203,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5734658507307260911"><ph name="TAB_TITLE" />, vasgespelde hoorbare Incognito-oortjie</translation>
 <translation id="5744751019568455640">Hier is die stemme wat jy kan kies om jou webblaaie te lees. As jy van hierdie stem hou en wil hê ek moet dit aanhou gebruik, tik net op die stemnaam.</translation>
 <translation id="574845902699630049">Deel as <ph name="OWNER_FULL_NAME" /></translation>
-<translation id="5749068826913805084">Chrome het bergingtoegang nodig om lêers af te laai.</translation>
+<translation id="5516762972322060389">Saulium het bergingtoegang nodig om lêers af te laai.</translation>
 <translation id="5749237766298580851">Af <ph name="SEPARATOR" /> Nie aanbeveel nie</translation>
 <translation id="5752232708629533680">Deel net GIF</translation>
 <translation id="5753570386948603678">Vee uit in geskiedenis</translation>
@@ -1220,14 +1220,14 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5811144606237321538"><ph name="TAB_TITLE" />, multigekose vasgespelde gedempte oortjie</translation>
 <translation id="5814872768903482128">180° stereoskopies</translation>
 <translation id="5823093032261493462">Wil jy in elk geval “<ph name="FILE_NAME" />” van <ph name="DOWNLOAD_DOMAIN" /> aflaai?</translation>
-<translation id="5825135637446025843">Nadat Chrome herbegin het, sal jou inligting wat van jou nuwe verskaffer gestoor is, gebruik word om wagwoorde, toegangsleutels, adresse, betaalmetodes en ander inligting outomaties in te vul.</translation>
-<translation id="5828921839638612740">Jy kan die data in Chrome-instellings uitvee</translation>
+<translation id="2684861219082630720">Nadat Saulium herbegin het, sal jou inligting wat van jou nuwe verskaffer gestoor is, gebruik word om wagwoorde, toegangsleutels, adresse, betaalmetodes en ander inligting outomaties in te vul.</translation>
+<translation id="5974905441311757368">Jy kan die data in Saulium-instellings uitvee</translation>
 <translation id="5829586821381540080">Gestoor in <ph name="FOLDER_NAME" /></translation>
 <translation id="583281660410589416">Onbekend</translation>
 <translation id="5833984609253377421">Deel skakel</translation>
-<translation id="5839058148541733625">Chrome-dinosourusspeletjie</translation>
+<translation id="2805507839079413779">Saulium-dinosourusspeletjie</translation>
 <translation id="5841444063256914865">Wil jy in elk geval “<ph name="FILE_NAME" />” aflaai?</translation>
-<translation id="5847265694842662173">Chrome het misbruikende en ongebruikte werwe gekeer om kennisgewings te stuur</translation>
+<translation id="109990952539708498">Saulium het misbruikende en ongebruikte werwe gekeer om kennisgewings te stuur</translation>
 <translation id="5848257610304005265">Maak PDF oop met <ph name="APP_NAME" />?</translation>
 <translation id="5849288995120328556">Hou op deel?</translation>
 <translation id="5853623416121554550">laat wag</translation>
@@ -1243,7 +1243,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5869522115854928033">Gestoorde wagwoorde</translation>
 <translation id="5870416898561279542">Duplikaatoortjies en -groepe of dié wat vir <ph name="DAYS_INACTIVE" /> dae nie gebruik is nie, word hierheen geskuif<ph name="AUTODELETE_SECTION" />. Jy kan dit enige tyd in <ph name="DECLUTTER_SETTINGS_TITLE" /> verander.</translation>
 <translation id="5882488054564514114">Meld aan om jou data op al jou toestelle te kry en jou ervaring te personaliseer.</translation>
-<translation id="5885378508678660271">Kennisgewings <ph name="SEPARATOR" /> Chrome het hierdie toestemmings verwyder want die werf is gevaarlik</translation>
+<translation id="4860452818227679909">Kennisgewings <ph name="SEPARATOR" /> Saulium het hierdie toestemmings verwyder want die werf is gevaarlik</translation>
 <translation id="5895138241574237353">Herbegin</translation>
 <translation id="5896944002928653773">Enterprise-seinevrywaring se onderste blad is toegemaak</translation>
 <translation id="5899667542927581604">Geen toegangsleutelblad is toegemaak nie</translation>
@@ -1253,23 +1253,23 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="5942872142862698679">Gebruik Google om te soek</translation>
 <translation id="5945035219773565305">Huidige aanbeveling:  <ph name="RECOMMENDATION" /></translation>
 <translation id="5951119116059277034">Bekyk tans regstreekse bladsy</translation>
-<translation id="5956665950594638604">Maak die Chrome-hulpsentrum in 'n nuwe oortjie oop</translation>
+<translation id="6363329343073423079">Maak die Saulium-hulpsentrum in 'n nuwe oortjie oop</translation>
 <translation id="59577092665511740">Kies ’n rekening.</translation>
 <translation id="5958275228015807058">Kry jou lêers en bladsye in Aflaaie</translation>
-<translation id="5962499136121615854">{NUM_REVOKED_PERMISSIONS,plural, =1{Chrome het ’n werf wat jy nie onlangs besoek het nie gekeer om vir jou kennisgewings te stuur}other{Chrome het werwe wat jy nie onlangs besoek het nie gekeer om vir jou kennisgewings te stuur}}</translation>
+<translation id="1298347233144952129">{NUM_REVOKED_PERMISSIONS,plural, =1{Saulium het ’n werf wat jy nie onlangs besoek het nie gekeer om vir jou kennisgewings te stuur}other{Saulium het werwe wat jy nie onlangs besoek het nie gekeer om vir jou kennisgewings te stuur}}</translation>
 <translation id="5964869237734432770">Stop prentbeskrywings</translation>
 <translation id="5972844218283131174">Ontkies alles</translation>
 <translation id="5975083100439434680">Zoem uit</translation>
 <translation id="5977976211062815271">Op hierdie toestel</translation>
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{1 bladsy op jou leeslys}other{# bladsye op jou leeslys}}</translation>
-<translation id="5992182727984874868"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Chrome het hierdie toestemmings verwyder want jy het nie onlangs die werf besoek nie</translation>
+<translation id="8807180238530429485"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" /> <ph name="SEPARATOR" /> Saulium het hierdie toestemmings verwyder want jy het nie onlangs die werf besoek nie</translation>
 <translation id="5995726099713306770">Laai bladsy weer af?</translation>
 <translation id="6000066717592683814">Hou Google</translation>
 <translation id="6000860861660592745">Keuse is gestoor</translation>
 <translation id="6002122790816966947">Jou toestelle</translation>
 <translation id="6011308810877101166">Verbeter soekvoorstelle</translation>
 <translation id="6013305291643746595">Sorteer volgens oudste</translation>
-<translation id="6022659036123304283">Maak Chrome jou eie</translation>
+<translation id="8623392974973589389">Maak Saulium jou eie</translation>
 <translation id="6023820583797130428">Maak die kieslys oop om terug te gaan</translation>
 <translation id="6026538407078977628">Vou uit na volskerm</translation>
 <translation id="6027619584715411062">Meld aan om jou boekmerke, wagwoorde en meer op al jou toestelle te kry.</translation>
@@ -1292,7 +1292,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="6095578583683628124">As Google ook jou versteksoekenjin is, sal jy beter, kontekstueel relevante voorstelle sien</translation>
 <translation id="6104768972315313991">Gegenereerde QR-kode</translation>
 <translation id="610630277578876674">Maak vinnig skakels in boodskappe oop en meer</translation>
-<translation id="6110067234345111822">Op grond van ’n wet in jou streek, moet jy jou soekenjin vir Chrome kies</translation>
+<translation id="5120953065330740049">Op grond van ’n wet in jou streek, moet jy jou soekenjin vir Saulium kies</translation>
 <translation id="6112702117600201073">Herlaai tans bladsy</translation>
 <translation id="612221930823678863">URL met <ph name="QUERY" /> in die plek van ’n navraag</translation>
 <translation id="6122831415929794347">Skakel Veiligblaai af?</translation>
@@ -1301,7 +1301,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="6125864963080902918"><ph name="BEGIN_LINK" />Meer besonderhede<ph name="END_LINK" /></translation>
 <translation id="6127860394906721547">Maak <ph name="TITLE_OF_GROUP" />-oortjiegroep, kleur <ph name="COLOR_NAME" />, met werwe <ph name="URL_LIST" /> oop.</translation>
 <translation id="6130303040046284160">Maak oortjie klein</translation>
-<translation id="6132075343662013154">Chrome sal aanbied om jou wagwoord te stoor</translation>
+<translation id="1626843333316568416">Saulium sal aanbied om jou wagwoord te stoor</translation>
 <translation id="6134168885321518274">Maak Vindbalk oop</translation>
 <translation id="6135608400322377268">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> oortjie}other{<ph name="TAB_COUNT_MANY" /> oortjies}}</translation>
 <translation id="6137022273846704445"><ph name="APP_NAME" /> se taal</translation>
@@ -1311,10 +1311,10 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="6142183503755612900">Jy kan enige tyd jou verstek in instellings verander</translation>
 <translation id="6146563240635539929">Video's</translation>
 <translation id="6150320133806434356">Boekmerk is gestoor</translation>
-<translation id="6150706324143004339">Dateer Chrome op om Chrome-data in jou Google-rekening te gebruik en te stoor</translation>
+<translation id="4855788823772468170">Dateer Saulium op om Saulium-data in jou Google-rekening te gebruik en te stoor</translation>
 <translation id="6154478581116148741">Skakel skermslot in Instellings aan om jou wagwoorde van hierdie toestel af uit te voer</translation>
 <translation id="6156323911414505561">Wys boekmerkbalk</translation>
-<translation id="6162892189396105610">Laai bladsye vooraf wat Chrome dink jy waarskynlik gaan besoek.</translation>
+<translation id="2516156040517901929">Laai bladsye vooraf wat Saulium dink jy waarskynlik gaan besoek.</translation>
 <translation id="6165508094623778733">Kom meer te wete</translation>
 <translation id="6184972259157699660"><ph name="TAB_TITLE" />, gedempte Incognito-oortjie</translation>
 <translation id="6186394685773237175">Geen gekompromitteerde wagwoorde gekry nie</translation>
@@ -1322,7 +1322,7 @@ Jou Google-rekening het dalk ander vorme van blaaigeskiedenis, soos soektogte en
 <translation id="6193448654517602979">Kies oortjies</translation>
 <translation id="6196315980958524839">Wagwoorde word op hierdie toestel in Google Wagwoordbestuurder gestoor</translation>
 <translation id="6200780647297916498">Oortjieposisie</translation>
-<translation id="6204781143409202534">Chrome het moontlike strooipos van <ph name="DOMAIN" /> af bespeur.</translation>
+<translation id="5972772525836896890">Saulium het moontlike strooipos van <ph name="DOMAIN" /> af bespeur.</translation>
 <translation id="6211386937064921208">Voorbeskou tans hierdie bladsy</translation>
 <translation id="6212567362666004597">Voeg oortjie by groep</translation>
 <translation id="6225572914528673855">Adresbalk</translation>
@@ -1336,14 +1336,14 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6248988683584659830">Soekinstellings</translation>
 <translation id="6250046936554288508">KI-moduskortpad</translation>
 <translation id="6250847299079540062"><ph name="TAB_TITLE" />, multigekose vasgespelde Incognito-oortjie</translation>
-<translation id="6251449557817521191">Bekyk hier jou Chrome-geskiedenis</translation>
+<translation id="8561764020486381260">Bekyk hier jou Saulium-geskiedenis</translation>
 <translation id="6254139308321626268">Jy bekyk ’n PDF-lêer</translation>
-<translation id="6255809143828972562">Met nutsgoed van Chrome af kan jy veilig blaai en in beheer bly</translation>
+<translation id="3537905220858273287">Met nutsgoed van Saulium af kan jy veilig blaai en in beheer bly</translation>
 <translation id="6259107733340311168">Enterprise-seinevrywaring se onderste blad is teen volle hoogte oopgemaak</translation>
 <translation id="6260260490042862943">Werfkontroles</translation>
 <translation id="6264376385120300461">Laai in elk geval af</translation>
 <translation id="6264485186158353794">Terug na veiligheid</translation>
-<translation id="6267106249090587268">Kennisgewings <ph name="SEPARATOR" /> Chrome het hierdie toestemmings verwyder weens strooipos of misleidende inhoud</translation>
+<translation id="930818947792799180">Kennisgewings <ph name="SEPARATOR" /> Saulium het hierdie toestemmings verwyder weens strooipos of misleidende inhoud</translation>
 <translation id="6276708887952587684">Bekyk bladsybron</translation>
 <translation id="62768169905160414">Kopieer videoraam</translation>
 <translation id="6277522088822131679">Kon nie die bladsy uitdruk nie. Probeer asseblief weer.</translation>
@@ -1358,8 +1358,8 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6312687380483398334">Webprogramme (stil)</translation>
 <translation id="6315386555979018699">Vee uit en gaan voort</translation>
 <translation id="6316139424528454185">Steun nie Android-weergawe nie</translation>
-<translation id="631839948975905034">Sluit Incognito-vensters wanneer jy Chrome verlaat</translation>
-<translation id="6321592572353357376">Die uitbreiding “<ph name="EXTENSION_NAME" />” wil hê dat jy by Chrome moet aanmeld</translation>
+<translation id="973708912797555210">Sluit Incognito-vensters wanneer jy Saulium verlaat</translation>
+<translation id="1179270135493444370">Die uitbreiding “<ph name="EXTENSION_NAME" />” wil hê dat jy by Saulium moet aanmeld</translation>
 <translation id="6324916366299863871">Wysig kortpad</translation>
 <translation id="632496644859442877">Kies videoformaat</translation>
 <translation id="6324977638108296054">Kan nie skakel na hoogtepunt skep nie</translation>
@@ -1378,14 +1378,14 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6350745006329795504">Bestuur jou toestelle</translation>
 <translation id="6356893102071098867">Maak seker dat jy die regte rekening gekies het</translation>
 <translation id="6364438453358674297">Verwyder voorstel uit geskiedenis?</translation>
-<translation id="6380100320871303656">Laai meer gereeld bladsye vooraf wat Chrome dink jy waarskynlik gaan besoek. Hierdie instelling kan groter datagebruik tot gevolg hê.</translation>
+<translation id="7452374221124093694">Laai meer gereeld bladsye vooraf wat Saulium dink jy waarskynlik gaan besoek. Hierdie instelling kan groter datagebruik tot gevolg hê.</translation>
 <translation id="6382848304055775421">Voer uit</translation>
 <translation id="6388152137132427505">Deel altyd verstandig. Skakels verval oor 48 uur.</translation>
 <translation id="6389513857577090038">Laat uitbreiding “<ph name="EXTENSION_NAME" />” toe?</translation>
 <translation id="6394791151443660613">Soek vir: <ph name="SEARCH_QUERY" /></translation>
 <translation id="6397616442223433927">Weer aanlyn</translation>
 <translation id="6399363707848566877">Jy kan nou maklik hier oortjies by groepe voeg</translation>
-<translation id="6401458660421980302">Om hierdie oortjie na ’n ander toestel toe te stuur, moet jy daar by Chrome aanmeld</translation>
+<translation id="1539497514056598544">Om hierdie oortjie na ’n ander toestel toe te stuur, moet jy daar by Saulium aanmeld</translation>
 <translation id="6404511346730675251">Wysig boekmerk</translation>
 <translation id="6408370409308816490"><ph name="TAB_TITLE" />, gekose vasgespelde Incognito-oortjie wat gedeel word</translation>
 <translation id="6410883413783534063">Maak oortjies oop om verskillende bladsye op dieselfde tyd te besoek</translation>
@@ -1405,25 +1405,25 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6452534462676960500">Nuwe aktiwiteit</translation>
 <translation id="6459045781120991510">Opnames</translation>
 <translation id="6461962085415701688">Kan nie lêer oopmaak nie</translation>
-<translation id="6464977750820128603">Jy kan werwe sien wat jy in Chrome besoek en tydtellers vir hulle stel.\n\nGoogle kry inligting oor die werwe waarvoor jy tydtellers stel en hoe lank jy hulle besoek. Hierdie inligting word gebruik om Digitale Welstand te verbeter.</translation>
+<translation id="5729801417725557902">Jy kan werwe sien wat jy in Saulium besoek en tydtellers vir hulle stel.\n\nGoogle kry inligting oor die werwe waarvoor jy tydtellers stel en hoe lank jy hulle besoek. Hierdie inligting word gebruik om Digitale Welstand te verbeter.</translation>
 <translation id="6468703991511753953">Adresbalk is tans onder</translation>
 <translation id="6469702164109431067">Wagwoorde en toegangsleutels</translation>
-<translation id="6470181189905173055">Die bladsye wat jy in Chrome oopgemaak het terwyl jy <ph name="APP_LABEL" /> gebruik het, sal hier verskyn.</translation>
+<translation id="6700629635567115783">Die bladsye wat jy in Saulium oopgemaak het terwyl jy <ph name="APP_LABEL" /> gebruik het, sal hier verskyn.</translation>
 <translation id="6473086018775716761">Lys deelopsies wat teen halwe hoogte oopgemaak is.</translation>
 <translation id="6475951671322991020">Laai video af</translation>
 <translation id="6477928892249167417">Dit lyk of hierdie werwe vir jou belangrik is:</translation>
 <translation id="6479881432656947268">Besoek Chrome Webwinkel</translation>
-<translation id="6481963882741794338">Koppel Chrome en ander Google-dienste vir personalisering en ander doeleindes</translation>
+<translation id="8287143477075060643">Koppel Saulium en ander Google-dienste vir personalisering en ander doeleindes</translation>
 <translation id="6482749332252372425">Kon <ph name="FILE_NAME" /> weens 'n gebrek aan bergingspasie nie aflaai nie.</translation>
 <translation id="6486420406192123355">Hierdie PDF-lêer is van ’n werf af wat ’n onveilige verbinding gebruik</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Lêer is afgelaai}other{# aflaaie is voltooi}}</translation>
-<translation id="6508722015517270189">Herbegin Chrome</translation>
+<translation id="3065567946094514937">Herbegin Saulium</translation>
 <translation id="6513924416597632811">Kopieer skakel na soekresultaatbladsy vir: <ph name="SEARCH_QUERY" />. Bron: <ph name="PAGE_URL" /></translation>
 <translation id="6518133107902771759">Verifieer</translation>
 <translation id="6521218807522232085">Skep, stoor en bestuur jou wagwoorde sodat jy maklik kan aanmeld</translation>
 <translation id="6527303717912515753">Deel</translation>
-<translation id="652948702951888897">Chrome-geskiedenis</translation>
-<translation id="6532866250404780454">Werwe wat jy in Chrome besoek, sal nie wys nie. Alle werftydtellers sal uitgevee word.</translation>
+<translation id="3789228796548743042">Saulium-geskiedenis</translation>
+<translation id="7971690860429184092">Werwe wat jy in Saulium besoek, sal nie wys nie. Alle werftydtellers sal uitgevee word.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{1 uur gelede nagegaan}other{# uur gelede nagegaan}}</translation>
 <translation id="6545017243486555795">Vee alle data uit</translation>
 <translation id="6546511553472444032">Lêer kan skadelik wees</translation>
@@ -1437,7 +1437,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6565959834589222080">Wi-fi word gebruik wanneer dit beskikbaar is</translation>
 <translation id="657177046675873214">Skakel “Boekmerke” in instellings aan om jou boekmerke op al jou toestelle te kry</translation>
 <translation id="6573096386450695060">Laat altyd toe</translation>
-<translation id="657480975869429144">’n Nuwe weergawe van Chrome is beskikbaar</translation>
+<translation id="5051452938162587437">’n Nuwe weergawe van Saulium is beskikbaar</translation>
 <translation id="658099107946526506">Beskerm jou privaat blaai met ’n PIN om ongewenste toegang te verhoed</translation>
 <translation id="65829135876155327">Tydperk</translation>
 <translation id="6583199322650523874">Boekmerk die huidige bladsy</translation>
@@ -1448,11 +1448,11 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6595046016124923392">Prente word na Google toe gestuur om beskrywings vir jou beter te maak.</translation>
 <translation id="6602173570135186741">Outovul en wagwoorde</translation>
 <translation id="661266467055912436">Verbeter sekuriteit vir jou en almal op die web.</translation>
-<translation id="6621391692573306628">Om hierdie oortjie na ’n ander toestel toe te stuur, moet jy op albei toestelle by Chrome aanmeld</translation>
+<translation id="2903869412494976420">Om hierdie oortjie na ’n ander toestel toe te stuur, moet jy op albei toestelle by Saulium aanmeld</translation>
 <translation id="6627583120233659107">Wysig vouer</translation>
 <translation id="6633067410344541938">Ontsluit Incognito</translation>
 <translation id="6636623428211296678">Verken meer instellings hieronder of maak nou klaar</translation>
-<translation id="6637100877383020115">Chrome stuur gebruik- en omvaldata na Google toe om te help om die app beter te maak. <ph name="BEGIN_UMA_LINK" />Bestuur<ph name="END_UMA_LINK" /></translation>
+<translation id="2262664053776185417">Saulium stuur gebruik- en omvaldata na Google toe om te help om die app beter te maak. <ph name="BEGIN_UMA_LINK" />Bestuur<ph name="END_UMA_LINK" /></translation>
 <translation id="6640259500074236510">Jou noodsaaklikhede, direk op die onderste nutsbalk. Jy kan enige tyd in <ph name="BEGIN_LINK" />instellings<ph name="END_LINK" /> terugskakel.</translation>
 <translation id="6642299196749785472">Heg oortjies aan</translation>
 <translation id="6647441008198474441">URL'e wat jy besoek, word na Google toe gestuur om te voorspel watter werwe jy dalk volgende sal besoek</translation>
@@ -1464,9 +1464,9 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6671495933530132209">Kopieer prent</translation>
 <translation id="6672697278890207089">Voer jou wagfrase in</translation>
 <translation id="6675622031235530028">Hou Ctrl+Q om te verlaat</translation>
-<translation id="6676927815633975364">Meld by hierdie werf en Chrome aan</translation>
+<translation id="7908820377662223933">Meld by hierdie werf en Saulium aan</translation>
 <translation id="6684262542644248484">Meld by ’n webwerf aan</translation>
-<translation id="6684809838922667136">Maak Chrome beter</translation>
+<translation id="5335611154589089880">Maak Saulium beter</translation>
 <translation id="6689436252814043643">Leesmodus is onbeskikbaar</translation>
 <translation id="669971068476817798">Tik op Stoor</translation>
 <translation id="6700279777779583398">Keuses is gestoor</translation>
@@ -1487,18 +1487,18 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6762511428368667596"><ph name="NAME" />, <ph name="EMAIL" />.</translation>
 <translation id="6764137532716892442">Gedeelde <ph name="GROUP_TITLE" /> oortjiegroep met nuwe aktiwiteit</translation>
 <translation id="6783664456110886353">{TAB_COUNT,plural, =1{<ph name="INCOGNITO_TAB_COUNT" /> Incognito en <ph name="TAB_COUNT_ONE" /> ander oortjie sal toegemaak word}other{<ph name="INCOGNITO_TAB_COUNT" /> Incognito en <ph name="TAB_COUNT_MANY" /> ander oortjies sal toegemaak word}}</translation>
-<translation id="6785476624617658922">Chrome en Chrome-bedryfstelsel se bykomende diensbepalings</translation>
+<translation id="6207508155586751571">Saulium en Saulium-bedryfstelsel se bykomende diensbepalings</translation>
 <translation id="6786747875388722282">Uitbreidings</translation>
 <translation id="6787600234697426339">Limiet van <ph name="MAX_INSTANCE_COUNT" /> vensters is bereik</translation>
 <translation id="6795633245022906657">Maak vinnig 'n nuwe oortjie oop. Gaan na Instellings om hierdie kortpad te wysig.</translation>
-<translation id="679588508577699489">Maak Chrome jou verstekblaaier</translation>
+<translation id="5834601064362953941">Maak Saulium jou verstekblaaier</translation>
 <translation id="679845623837196966">Wys leeslys</translation>
 <translation id="679956319013005046">As jy jou voorkeurdiens vir outovul wil stel, moet jy eers die diens in <ph name="BEGIN_LINK" />Android-instellings<ph name="END_LINK" /> byvoeg.</translation>
 <translation id="6802555630140434547">Die venster sal toegemaak word</translation>
 <translation id="6809470175540814047">Maak in Incognito-venster oop</translation>
 <translation id="6811034713472274749">Bladsy is gereed om bekyk te word</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Prente, 1 prent in lys}other{Prente, # prente in lys}}</translation>
-<translation id="6813446258015311409">Meld by Chrome aan; oopgemaak.</translation>
+<translation id="8620561016368075116">Meld by Saulium aan; oopgemaak.</translation>
 <translation id="6815692190508268848">Jou voorkomsvoorkeure is toegepas</translation>
 <translation id="6817747507826986771">Deel hierdie bladsy vinnig. Raak en hou om hierdie kortpad te wysig.</translation>
 <translation id="6820686453637990663">CVC</translation>
@@ -1507,7 +1507,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6828070228333235514">Stop prysnasporing</translation>
 <translation id="6830728435402077660">Nie veilig nie</translation>
 <translation id="6831043979455480757">Vertaal</translation>
-<translation id="6835182496791325827">Word in kennis gestel wanneer Chrome die beste resultate vir jou soektogte kry terwyl jy weg is.</translation>
+<translation id="5289452510537987381">Word in kennis gestel wanneer Saulium die beste resultate vir jou soektogte kry terwyl jy weg is.</translation>
 <translation id="6846298663435243399">Laai tans …</translation>
 <translation id="6850830437481525139"><ph name="TAB_COUNT" /> oortjies is toegemaak</translation>
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{1 resultaat gekry}other{# resultate gekry}}</translation>
@@ -1528,9 +1528,9 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6883264411109586397">{ITEMS_COUNT,plural, =1{1 item word net op hierdie toestel gestoor. Stoor dit in jou Google-rekening om dit op jou ander toestelle te gebruik.}other{# items word net op hierdie toestel gestoor. Stoor hulle in jou Google-rekening om hulle op jou ander toestelle te gebruik.}}</translation>
 <translation id="688398477366397178">Laat webwerwe weet watter tale jy praat. Hulle sal inhoud in daardie tale wys, wanneer moontlik.</translation>
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{1 wagwoord}other{# wagwoorde}}</translation>
-<translation id="6892009074348518725">Meld aan by Chrome om hierdie uitbreiding te gebruik. Jy sal ook jou wagwoorde en meer van jou Google-rekening af kan gebruik en stoor.</translation>
+<translation id="3693294161386575803">Meld aan by Saulium om hierdie uitbreiding te gebruik. Jy sal ook jou wagwoorde en meer van jou Google-rekening af kan gebruik en stoor.</translation>
 <translation id="6896758677409633944">Kopieer</translation>
-<translation id="6898797562238201317">Gebruik jou eie wagwoordfrase om al die Chrome-data in jou Google-rekening te enkripteer</translation>
+<translation id="8212614202521783686">Gebruik jou eie wagwoordfrase om al die Saulium-data in jou Google-rekening te enkripteer</translation>
 <translation id="6900532703269623216">Verbeterde beskerming</translation>
 <translation id="6900654715912436255">Is jy seker jy wil hierdie soekenjin uitvee?</translation>
 <translation id="6906448540340261898">Maak seker dat jy altyd die wagwoorde in jou Google-rekening kan gebruik</translation>
@@ -1540,7 +1540,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="6916590542764765824">Bestuur uitbreidings</translation>
 <translation id="6918398787259831832"><ph name="BEGIN_LINK" />Kry meer inligting<ph name="END_LINK" /> by <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> as hierdie kwessie aanhou voorkom.</translation>
 <translation id="6920262510368602827">Skep QR-kode vir hierdie bladsy</translation>
-<translation id="6922812712751566567"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Chrome het hierdie toestemmings verwyder want jy het nie onlangs die werf besoek nie</translation>
+<translation id="3423550798451584942"><ph name="PERMISSION" /> <ph name="SEPARATOR" /> Saulium het hierdie toestemmings verwyder want jy het nie onlangs die werf besoek nie</translation>
 <translation id="6923291640965724312">Meesleurende formaat</translation>
 <translation id="6927821422725196292">{TABS_COUNT,plural, =1{1 oortjie}other{<ph name="NUMBER_OF_TABS" /> oortjies}}</translation>
 <translation id="6933180670536678127"><ph name="TAB_TITLE" />, gekose vasgespelde hoorbare oortjie</translation>
@@ -1570,27 +1570,27 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7017219178341817193">Voeg 'n nuwe bladsy by</translation>
 <translation id="7022756207310403729">Maak in blaaier oop</translation>
 <translation id="7029809446516969842">Wagwoorde</translation>
-<translation id="7037994709569287156">Maak Chrome die verstekblaaier</translation>
+<translation id="3422288566843222052">Maak Saulium die verstekblaaier</translation>
 <translation id="7053256416619638731">Versterk jou wagwoorde op hierdie toestel</translation>
 <translation id="7053983685419859001">Blokkeer</translation>
 <translation id="7054588988317389591">Kry prentbeskrywings?</translation>
-<translation id="7057969023583258980">Maak volledige Chrome-geskiedenis oop</translation>
+<translation id="3541420785289580864">Maak volledige Saulium-geskiedenis oop</translation>
 <translation id="7063106218165698546">Pasmaak oortjiegroep en tik op Klaar</translation>
 <translation id="7072949719501323344"><ph name="TAB_TITLE" />, multigekose vasgespelde Incognito-oortjie met prent-in-prent</translation>
 <translation id="7076293881109082629">Meld tans aan</translation>
 <translation id="7077143737582773186">SD-kaart</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE" />, gekose vasgespelde gedempte oortjie</translation>
 <translation id="7084115944294706056">Kies adresbalk se posisie</translation>
-<translation id="7085332316435785646">Kies of jy Chrome-geskiedenis wil insluit vir meer gepersonaliseerde ervarings in Google-dienste</translation>
+<translation id="2178734961207484838">Kies of jy Saulium-geskiedenis wil insluit vir meer gepersonaliseerde ervarings in Google-dienste</translation>
 <translation id="7087066066828635014">Wenke-kennisgewings is aangeskakel</translation>
-<translation id="7088681679121566888">Chrome is op datum</translation>
+<translation id="6767493372692772416">Saulium is op datum</translation>
 <translation id="7098100324909062850"><ph name="TAB_TITLE" />, multigekose gedempte Incognito-oortjie</translation>
 <translation id="7106762743910369165">Jou organisasie bestuur jou blaaier</translation>
 <translation id="7111822978084196600">Gee hierdie venster 'n naam</translation>
 <translation id="7115358764509798967">Stelselverstek</translation>
 <translation id="7117485132243600300">Bestuur inhoud wat jy volg en voorgestelde onderwerpe en soektogte</translation>
 <translation id="7119984597597798764">Maak <ph name="INSTANCE_TITLE" /> toe</translation>
-<translation id="7121179479711575744">Meld aan by Chrome</translation>
+<translation id="6306557362087889717">Meld aan by Saulium</translation>
 <translation id="7130633106249192408">Vee blaaierdata op hierdie toestel uit</translation>
 <translation id="7134511521562699550">In adresbalk</translation>
 <translation id="7136694880210472378">Maak verstek</translation>
@@ -1601,11 +1601,11 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7146622961999026732">Dit lyk of hierdie werwe en apps vir jou belangrik is:</translation>
 <translation id="7148400116894863598"><ph name="BEGIN_LINK" />Kry meer inligting<ph name="END_LINK" /> by <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" />.</translation>
 <translation id="7149893636342594995">Afgelope 24 uur</translation>
-<translation id="71503698506017927">Wagfrase-enkripsie sluit nie betaalmetodes en adresse van Google Pay af in nie.
+<translation id="2999636481439581834">Wagfrase-enkripsie sluit nie betaalmetodes en adresse van Google Pay af in nie.
 
-<ph name="BEGIN_LINK" />Vee die Chrome-data in jou rekening uit<ph name="END_LINK" /> om hierdie instelling te verander.</translation>
+<ph name="BEGIN_LINK" />Vee die Saulium-data in jou rekening uit<ph name="END_LINK" /> om hierdie instelling te verander.</translation>
 <translation id="7159399361248977424">Stoor prent as …</translation>
-<translation id="7165972437814027679">Kry meer inligting oor waarom Chrome sekere lêers blokkeer</translation>
+<translation id="8845641033098544358">Kry meer inligting oor waarom Saulium sekere lêers blokkeer</translation>
 <translation id="7168323970702333693">Aangemeld as <ph name="USER_NAME" />. Maak instellings oop.</translation>
 <translation id="7170930892977483182">Alle sekuriteitskodes wat op jou toestel en in Google Wallet gestoor is, sal uitgevee word</translation>
 <translation id="7173114856073700355">Maak Instellings oop</translation>
@@ -1628,7 +1628,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7198747540865146057">Kies jou versteksoekenjin</translation>
 <translation id="7203150201908454328">Uitgevou</translation>
 <translation id="7207760545532569765">Stel <ph name="TAB_COUNT" /> oortjies as nuwe agtergrondoortjies terug.</translation>
-<translation id="7217781228893594884">Incognito-oortjies sal gesluit word wanneer jy Chrome verlaat</translation>
+<translation id="3945471310497469895">Incognito-oortjies sal gesluit word wanneer jy Saulium verlaat</translation>
 <translation id="7221869452894271364">Herlaai hierdie bladsy</translation>
 <translation id="722681077040152344">Uitgeteken van <ph name="COUNT" /> werwe</translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 aflaai hangende}other{# aflaaie hangende}}</translation>
@@ -1644,7 +1644,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7274013316676448362">Geblokkeerde werf</translation>
 <translation id="7276868533747677875">As jy voorheen wagwoorde uitgevoer het, moet jy ’n CSV-lêer op jou toestel soek en dit invoer na jou voorkeurwagwoordbestuurder.</translation>
 <translation id="728377807486816582">Tik op Adresbalk</translation>
-<translation id="7289049772085228972">Jy het Chrome se sterkste sekuriteit</translation>
+<translation id="9190139060483591750">Jy het Saulium se sterkste sekuriteit</translation>
 <translation id="7289303553784750393">Jy kan ander maniere probeer om voort te gaan op <ph name="SITE_ETLD_PLUS_ONE" /> as hierdie kwessie aanhou voorkom al is jy aanlyn.</translation>
 <translation id="7290209999329137901">Hernoeming is nie beskikbaar nie</translation>
 <translation id="7291910923717764901">Prentbeskrywings is vir hierdie bladsy bygevoeg</translation>
@@ -1652,12 +1652,12 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7298319215489933099"><ph name="TAB_TITLE" />, gekose vasgespelde oortjie wat gedeel word</translation>
 <translation id="7311244614769792472">Geen resultate gekry nie</translation>
 <translation id="7314734791127433392">Kan nie wagwoorde kontroleer nie</translation>
-<translation id="7324177883197548771">Chrome het ’n nuwe voorkoms wat vir gerief gebou is. Jy kan enige tyd in <ph name="BEGIN_LINK" />instellings<ph name="END_LINK" /> terugskakel.</translation>
+<translation id="4153380853901112887">Saulium het ’n nuwe voorkoms wat vir gerief gebou is. Jy kan enige tyd in <ph name="BEGIN_LINK" />instellings<ph name="END_LINK" /> terugskakel.</translation>
 <translation id="7324354302972299151">Stuur ’n “Do Not Track”-versoek</translation>
 <translation id="7333041109965360609">Uitgeteken van kennisgewings</translation>
 <translation id="7335766481146072567">Druk gaan voort</translation>
 <translation id="7339898014177206373">Nuwe venster</translation>
-<translation id="7349983576451251297">Maak webbladsye in Chrome-blaaier pleks van gepasmaakte oortjies oop</translation>
+<translation id="6241040324235100249">Maak webbladsye in Saulium-blaaier pleks van gepasmaakte oortjies oop</translation>
 <translation id="7352339641508007922">Sleep om 'n lang skermkiekie te neem</translation>
 <translation id="7352651011704765696">Iets het verkeerd geloop</translation>
 <translation id="7353894246028566792">{NUM_SELECTED,plural, =1{Deel 1 gekose item}other{Deel # gekose items}}</translation>
@@ -1674,12 +1674,12 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7387951778417998929">Om 'n ander soekenjin as die verstek te gebruik, moet jy sy kortpad by die adresbalk intik gevolg deur jou voorkeurkortpadsleutel. Jy kan ook jou versteksoekenjin hier verander.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Ander, 1 lêer in lys}other{Ander, # lêers in lys}}</translation>
 <translation id="7400418766976504921">URL</translation>
-<translation id="7403691278183511381">Chrome se eerste laatloopervaring</translation>
+<translation id="7758557256323868294">Saulium se eerste laatloopervaring</translation>
 <translation id="7411224099004328643">Google-rekeninggebruiker</translation>
 <translation id="7419565702166471774">Gebruik altyd veilige verbindings</translation>
 <translation id="7421293530411019405">Verlaat oortjiegroep?</translation>
 <translation id="7435356471928173109">Afgeskakel deur jou administrateur</translation>
-<translation id="7437998757836447326">Meld af uit Chrome</translation>
+<translation id="8658936134946685323">Meld af uit Saulium</translation>
 <translation id="7439467816829380878">Skuif oortjie na groep toe</translation>
 <translation id="7439749340204407129">Maak Boekmerkbestuurder oop</translation>
 <translation id="7453810262525006706">Vou in na kantaansig</translation>
@@ -1714,7 +1714,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7525248386620136756"><ph name="TAB_GROUPS_AND_TABS_PART" /> is toegemaak en gestoor</translation>
 <translation id="7545347190366646170">Mense met toegang</translation>
 <translation id="7553482318994371148">Maak toegemaakte oortjies weer oop</translation>
-<translation id="7554643625247105821">Kan nie Chrome-weergawe kontroleer nie</translation>
+<translation id="8073926857792047460">Kan nie Saulium-weergawe kontroleer nie</translation>
 <translation id="7557508262441527045">Afgemeld</translation>
 <translation id="7573665567024262965">Kies jou verstekapps</translation>
 <translation id="757855969265046257">{FILES,plural, =1{<ph name="FILES_DOWNLOADED_ONE" /> lêer is afgelaai}other{<ph name="FILES_DOWNLOADED_MANY" /> lêers is afgelaai}}</translation>
@@ -1727,16 +1727,16 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7597601275223325603">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> standaardoortjie}other{<ph name="TABS_COUNT_MANY" /> standaardoortjies}}</translation>
 <translation id="7603168929588204083">Ongeldige datum</translation>
 <translation id="7605594153474022051">Sinkronisering werk nie</translation>
-<translation id="7608245556672190037">Chrome Finds-intekening is teen volle hoogte oopgemaak</translation>
+<translation id="5656674205842708768">Saulium Finds-intekening is teen volle hoogte oopgemaak</translation>
 <translation id="7612619742409846846">By Google aangemeld as</translation>
 <translation id="7612989789287281429">Meld jou tans aan …</translation>
-<translation id="7617512710641355143">Chrome is bestuur</translation>
+<translation id="1375179013997577377">Saulium is bestuur</translation>
 <translation id="7619072057915878432">Kon <ph name="FILE_NAME" /> weens netwerkmislukkings nie aflaai nie.</translation>
-<translation id="7626032353295482388">Welkom by Chrome</translation>
+<translation id="4091243535051950917">Welkom by Saulium</translation>
 <translation id="7628417132421583481">Gaan na Wagwoordbestuurder</translation>
 <translation id="7630202231528827509">Verskaffer-URL</translation>
 <translation id="7638584964844754484">Verkeerde wagwoordfrase</translation>
-<translation id="764047009170754705">Chrome Finds-intekening is toegemaak</translation>
+<translation id="2765528647897195715">Saulium Finds-intekening is toegemaak</translation>
 <translation id="7645712301713737707">Pasmaak jou oortjie-uitleg om bo of aan die kant van jou blaaier te verskyn.</translation>
 <translation id="7646499124171960488">Waarsku jou oor onveilige publieke werwe</translation>
 <translation id="7655240423373329753">afgelope 7 dae</translation>
@@ -1746,11 +1746,11 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7663320421139257046">Om voort te gaan, sal <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /> jou <ph name="FIELDS_STRING" /> met hierdie werf deel. Sien hierdie werf se <ph name="BEGIN_LINK1" />privaatheidsbeleid<ph name="END_LINK1" />.</translation>
 <translation id="766587987807204883">Artikels verskyn hier, wat jy kan lees selfs wanneer jy vanlyn is</translation>
 <translation id="7666185984446444960"><ph name="TAB_GROUPS_AND_TABS_PART" /> is toegemaak</translation>
-<translation id="767157537088426800">Meld by hierdie werf en Chrome aan om jou wagwoorde en meer op al jou toestelle te kry</translation>
+<translation id="5334435971075568785">Meld by hierdie werf en Saulium aan om jou wagwoorde en meer op al jou toestelle te kry</translation>
 <translation id="7682724950699840886">Probeer die volgende wenke: maak seker dat daar genoeg spasie op jou toestel is; probeer om weer uit te voer.</translation>
-<translation id="7690596512217303514">Jou toestel kon nie Chrome oopmaak nie. Laai die jongste Chrome-opdatering uit jou appwinkel af om die kwessie reg te stel.</translation>
+<translation id="8343557775455825340">Jou toestel kon nie Saulium oopmaak nie. Laai die jongste Saulium-opdatering uit jou appwinkel af om die kwessie reg te stel.</translation>
 <translation id="7692761875510935111">Maak vinnig in blaaier oop. Raak en hou om hierdie kortpad te wysig.</translation>
-<translation id="7695270712963178084">Chrome-vondste</translation>
+<translation id="3341370423124941271">Saulium-vondste</translation>
 <translation id="7695610746377249436">Werwe, insluitend Google, gebruik hul vrye oordeel wanneer hulle op hierdie versoek reageer.</translation>
 <translation id="7697383401610880082">Sleephandvatsel</translation>
 <translation id="7698359219371678927">Skep e-pos in <ph name="APP_NAME" /></translation>
@@ -1758,7 +1758,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7706590516064393665"><ph name="USER_NAME_OR_EMAIL" />. <ph name="SUBSCRIPTION_NAME" />-lidmaatskap.</translation>
 <translation id="7707922173985738739">Gebruik mobiele data</translation>
 <translation id="7708994397325774423">Kry al jou wagwoorde</translation>
-<translation id="7714077993070342304">Maak Chrome-kieslys oop</translation>
+<translation id="6086740592478208930">Maak Saulium-kieslys oop</translation>
 <translation id="7733878270780732638">Nie genoeg spasie op toestel nie.</translation>
 <translation id="7740287852186792672">Soekresultate</translation>
 <translation id="7740996059027112821">Standaard</translation>
@@ -1779,7 +1779,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7792388396321542707">Hou op deel</translation>
 <translation id="780287761701992588">Kry jou boekmerke, wagwoorde en meer op al jou toestelle</translation>
 <translation id="780301667611848630">Nee, dankie</translation>
-<translation id="7804364787702057554">Jou rekening in Chrome</translation>
+<translation id="4790701310153235986">Jou rekening in Saulium</translation>
 <translation id="7810647596859435254">Maak oop met …</translation>
 <translation id="7814066895362068701">{FILE_COUNT,plural, =1{Alle lêers, 1 lêer in lys}other{Alle lêers, # lêers in lys}}</translation>
 <translation id="7815484226266492798">Lang skermkiekie</translation>
@@ -1802,7 +1802,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7866213166286285359">Vertaal bladsye hier</translation>
 <translation id="7875915731392087153">Skep e-pos</translation>
 <translation id="7876243839304621966">Verwyder alles</translation>
-<translation id="7886917304091689118">Werk in Chrome</translation>
+<translation id="7287210608530560095">Werk in Saulium</translation>
 <translation id="7887174313503389866">Begin 'n begeleide toer van belangrike privaatheid- en sekuriteitkontroles. Gaan na individuele instellings vir meer opsies.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{1 is deur jou organisasie geblokkeer}other{# is deur jou organisasie geblokkeer}}</translation>
 <translation id="7914399737746719723">App is geïnstalleer</translation>
@@ -1810,7 +1810,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7919123827536834358">Vertaal hierdie tale outomaties</translation>
 <translation id="7926975587469166629">Kaart se bynaam</translation>
 <translation id="7927073875790626822">UR</translation>
-<translation id="7929587383660661825">Chrome verwyder outomaties toestemmings van werwe wat kennisgewings misbruik of wat jy nie onlangs besoek het nie</translation>
+<translation id="6012236759941862461">Saulium verwyder outomaties toestemmings van werwe wat kennisgewings misbruik of wat jy nie onlangs besoek het nie</translation>
 <translation id="7934668619883965330">Kan nie lêer aflaai nie. Lêerformaat word nie gesteun nie.</translation>
 <translation id="7951102827450076904">Maak altyd afgelaaide PDF’s oop</translation>
 <translation id="7952148074468405586">Kry meer inligting oor <ph name="BEGIN_LINK" />inligting wat jou organisasie kan bekyk of bestuur<ph name="END_LINK" /></translation>
@@ -1825,7 +1825,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="7968982339740310781">Bekyk details</translation>
 <translation id="7969391000881506217">Vervaldatum*</translation>
 <translation id="7977451675950311423">Waarsku jou as jy ’n wagwoord gebruik wat in ’n dataskending gekompromitteer is.</translation>
-<translation id="7987499071758862048"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Chrome het hierdie toestemmings verwyder, want jy het nie onlangs die werf besoek nie</translation>
+<translation id="4320003543651125242"><ph name="PERMISSION_1" />, <ph name="PERMISSION_2" />, <ph name="PERMISSION_3" /> <ph name="SEPARATOR" /> Saulium het hierdie toestemmings verwyder, want jy het nie onlangs die werf besoek nie</translation>
 <translation id="799576009106109668">Jy sal vinniger kan blaai omdat inhoud proaktief op grond van jou huidige webbladsybesoek gelaai word</translation>
 <translation id="7997875520309653083">Swiep van die regterkant af om terug te gaan</translation>
 <translation id="7998918019931843664">Heropen toegemaakte oortjie</translation>
@@ -1840,34 +1840,34 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8030852056903932865">Keur goed</translation>
 <translation id="8032569120109842252">Volg tans</translation>
 <translation id="8035522026858423976"><ph name="TAB_TITLE" />, gekose gedempte Incognito-oortjie</translation>
-<translation id="8036587585440959897">Sommige uitbreidings kan soekenjins by Chrome voeg.</translation>
+<translation id="6089517456754973132">Sommige uitbreidings kan soekenjins by Saulium voeg.</translation>
 <translation id="8037750541064988519"><ph name="DAYS" /> dae oor</translation>
 <translation id="8037801708772278989">Sopas nagegaan</translation>
 <translation id="8038975372993801438">Filtreer volgens tydperk</translation>
 <translation id="804335162455518893">Kon nie SD-kaart kry nie</translation>
 <translation id="8048533522416101084">{TAB_COUNT,plural, =1{<ph name="TAB_COUNT_ONE" /> incognito-oortjie}other{<ph name="TAB_COUNT_NORMAL" /> incognito-oortjies}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES" /> MB beskikbaar</translation>
-<translation id="8058746566562539958">Open in nuwe Chrome-oortjie</translation>
+<translation id="76119167099742362">Open in nuwe Saulium-oortjie</translation>
 <translation id="8062594758852531064">Uitgebreide vooraflaai:</translation>
 <translation id="8063895661287329888">Kon nie boekmerk byvoeg nie.</translation>
 <translation id="8064081231614696741">Kies ’n ander vouer</translation>
 <translation id="8066816452984416180">Boekmerk hierdie bladsy vinnig. Raak en hou om hierdie kortpad te wysig.</translation>
 <translation id="8068041627541121907">Gemini wil jou mikrofoon gebruik</translation>
-<translation id="8072436850275034464">Jy kan oortjies wat jy onlangs toegemaak het, weer oopmaak van waar ook al jy Chrome gebruik</translation>
+<translation id="7318245651787001991">Jy kan oortjies wat jy onlangs toegemaak het, weer oopmaak van waar ook al jy Saulium gebruik</translation>
 <translation id="8073388330009372546">Maak prent in nuwe oortjie oop</translation>
 <translation id="8076492880354921740">Oortjies</translation>
 <translation id="8078096376109663956">Deel net teks</translation>
 <translation id="8078348702936632821">Speld hierdie kortpad vas</translation>
 <translation id="8079031581361219619">Herlaai werf?</translation>
 <translation id="8084285576995584326">Beheer jou Google-rekeningdata</translation>
-<translation id="8084864785646838999">Sommige van jou geskiedenis sal dalk nie hier verskyn nie. Maak die volle Chrome-geskiedenis oop om al jou Chrome-geskiedenis te sien. Jou Google-rekening kan dalk ook ander vorme van blaaigeskiedenis hê by <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
+<translation id="5514568139208178579">Sommige van jou geskiedenis sal dalk nie hier verskyn nie. Maak die volle Saulium-geskiedenis oop om al jou Saulium-geskiedenis te sien. Jou Google-rekening kan dalk ook ander vorme van blaaigeskiedenis hê by <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" />.</translation>
 <translation id="8088176524274673045">Om met mense naby te deel, moet hulle hierdie QR-kode skandeer</translation>
 <translation id="8090732854597034573">Vra jou ouer as jy hulp benodig</translation>
 <translation id="8101414242770404289">Geen oortjies vanaf die <ph name="TIME_PERIOD" /></translation>
 <translation id="810433609302852">Wenkekennisgewingskenmerkpromosie en gebruikstappe se onderste blad</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION" /> <ph name="SEPARATOR" /> <ph name="FILE_SIZE" /></translation>
-<translation id="8110024788458304985">Help om Chrome se kenmerke en -werkverrigting beter te maak</translation>
-<translation id="8110087112193408731">Wys jou Chrome-aktiwiteit in Digitale Welstand?</translation>
+<translation id="9126896142850903942">Help om Saulium se kenmerke en -werkverrigting beter te maak</translation>
+<translation id="6873087727341951852">Wys jou Saulium-aktiwiteit in Digitale Welstand?</translation>
 <translation id="8118117428362942925">Vra jou ouer (<ph name="PARENT_NAME" />) as jy hulp benodig</translation>
 <translation id="8120286190326371840">Geen gekompromitteerde wagwoorde op hierdie toestel nie</translation>
 <translation id="8122623268651408616">Sorteer volgens nuutste</translation>
@@ -1913,7 +1913,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8259179246279078674">Google sal niks oor die voorafgelaaide bladsy se inhoud te wete kom nie omdat die voorafgelaaide bladsye geënkripteer word. Google-bedieners sal leer watter werwe privaat vooraf gelaai word. Hierdie inligting word slegs gebruik om die bladsye vooraf te laai en word nie aan ander inligting in jou Google-rekening gekoppel nie.</translation>
 <translation id="8261506727792406068">Vee uit</translation>
 <translation id="82619448491672958">Sien ander oortjies</translation>
-<translation id="8265730590513812063">Maak die Chrome-kieslys oop</translation>
+<translation id="6526063653881878724">Maak die Saulium-kieslys oop</translation>
 <translation id="8266753737658117282">Gaan voort met <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8266862848225348053">Laai ligging af</translation>
 <translation id="8271267069224406035">Gee strooipos aan</translation>
@@ -1943,14 +1943,14 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8393700583063109961">Stuur boodskap</translation>
 <translation id="8398389123831319859">Dubbeltik en hou om na Incognito oor te skakel</translation>
 <translation id="8401904657382223224">Filtreer volgens gasheer</translation>
-<translation id="8412037385861858490">Jou organisasie sal sekere inligting kan bekyk of bestuur om jou werk op Chrome te beveilig wanneer jy by Chrome aangemeld is. <ph name="BEGIN_LINK" />Meer inligting<ph name="END_LINK" /></translation>
+<translation id="7500715366543380098">Jou organisasie sal sekere inligting kan bekyk of bestuur om jou werk op Saulium te beveilig wanneer jy by Saulium aangemeld is. <ph name="BEGIN_LINK" />Meer inligting<ph name="END_LINK" /></translation>
 <translation id="8413126021676339697">Wys volle geskiedenis</translation>
-<translation id="8413795581997394485">Beskerm teen webwerwe, aflaaie en uitbreidings wat bekend is daarvoor dat hulle gevaarlik is. Wanneer jy ’n werf besoek, stuur Chrome ’n verdoeselde gedeelte van die URL na Google deur ’n privaatheidbediener wat jou IP-adres versteek. As ’n webwerf iets verdag doen, word volledige URL’e en stukkies van die bladsyinhoud ook gestuur.</translation>
+<translation id="218714521281882484">Beskerm teen webwerwe, aflaaie en uitbreidings wat bekend is daarvoor dat hulle gevaarlik is. Wanneer jy ’n werf besoek, stuur Saulium ’n verdoeselde gedeelte van die URL na Google deur ’n privaatheidbediener wat jou IP-adres versteek. As ’n webwerf iets verdag doen, word volledige URL’e en stukkies van die bladsyinhoud ook gestuur.</translation>
 <translation id="8414396119627470038">Meld aan by <ph name="SITE_ETLD_PLUS_ONE" /> met <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE" /></translation>
 <translation id="8419144699778179708">Vee geskiedenis uit, ook in die soekkassie</translation>
 <translation id="8419244640277402268">Sluit in</translation>
 <translation id="8422250855136581222">Geen oortjies op hierdie toestel nie</translation>
-<translation id="842386925677997438">Chrome se veiligheidnutsgoed</translation>
+<translation id="1913852383802375130">Saulium se veiligheidnutsgoed</translation>
 <translation id="8427875596167638501">Voorskou-oortjie is half oopgemaak</translation>
 <translation id="8428213095426709021">Instellings</translation>
 <translation id="8430824733382774043">Deel net skermskoot</translation>
@@ -1958,7 +1958,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8438566539970814960">Maak soektogte en blaai-ervaring beter</translation>
 <translation id="8439974325294139057"><ph name="LANG" /> – taal is gereed; herbegin <ph name="APP_NAME" />.</translation>
 <translation id="8442258441309440798">Geen stories beskikbaar nie</translation>
-<translation id="8443209985646068659">Chrome dateer nie op nie</translation>
+<translation id="7053364503669129654">Saulium dateer nie op nie</translation>
 <translation id="8443600937324357591">Skuif oortjie na ’n ander venster toe</translation>
 <translation id="8445448999790540984">Kan nie wagwoorde uitvoer nie</translation>
 <translation id="8446884382197647889">Kom meer te wete</translation>
@@ -1968,7 +1968,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8455675988389029454">Kry jou boekmerke, wagwoorde en meer op al jou toestelle</translation>
 <translation id="8458341576712814616">Kortpad</translation>
 <translation id="8458413889418591446">Sinkroniseer jou geskiedenis en oortjies om vinnig terug te gaan na werwe wat jy besoek het</translation>
-<translation id="84594714173170813">Hou aan om die Chrome-data in jou Google-rekening te gebruik</translation>
+<translation id="2678728550805422527">Hou aan om die Saulium-data in jou Google-rekening te gebruik</translation>
 <translation id="8460008946585880786">Sleep en los een oortjie oor ’n ander</translation>
 <translation id="8460448946170646641">Gaan belangrike privaatheid- en sekuriteitkontroles na</translation>
 <translation id="8460932807646981183">Bestuur soekenjins en werfsoektog</translation>
@@ -1977,7 +1977,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8473863474539038330">Adresse en meer</translation>
 <translation id="847433688444405067">Blaai op verskillende toestelle</translation>
 <translation id="8477178913400731244">Vee data uit</translation>
-<translation id="8481771036036087705">Chrome Finds-intekening is teen halwe hoogte oopgemaak</translation>
+<translation id="5573573786579451158">Saulium Finds-intekening is teen halwe hoogte oopgemaak</translation>
 <translation id="8485434340281759656"><ph name="FILE_SIZE" /> <ph name="SEPARATOR" /> <ph name="DESCRIPTION" /></translation>
 <translation id="8491317241605644838">Geen onaktiewe vensters nie</translation>
 <translation id="8493948351860045254">Maak spasie beskikbaar</translation>
@@ -1993,7 +1993,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8538291624121505885"><ph name="TAB_TITLE" />, multigekose vasgespelde prent-in-prent-oortjie</translation>
 <translation id="8540136935098276800">Voer 'n URL in wat reg geformateer is</translation>
 <translation id="854522910157234410">Maak hierdie bladsy oop</translation>
-<translation id="8551513938758868521">Sluit Incognito-oortjies wanneer jy Chrome verlaat</translation>
+<translation id="3758186583818760252">Sluit Incognito-oortjies wanneer jy Saulium verlaat</translation>
 <translation id="8559990750235505898">Aanbieding om bladsye in ander tale te vertaal</translation>
 <translation id="8560602726703398413">Kry jou leeslys in Boekmerke</translation>
 <translation id="85618473456579127">Tik op profiel regs bo</translation>
@@ -2002,25 +2002,25 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8570677896027847510">Lêer kan nie veilig afgelaai word nie</translation>
 <translation id="8571213806525832805">Afgelope vier weke</translation>
 <translation id="8580435650274205305">Vervaldatum word vereis</translation>
-<translation id="8584698523080138290">Neem Chrome saam met jou</translation>
+<translation id="7024742705546808308">Neem Saulium saam met jou</translation>
 <translation id="8585103689515290060">Outovuldienste</translation>
-<translation id="8586116786993312006">Tik om blaaierdata in Chrome uit te vee</translation>
+<translation id="7107352404802007401">Tik om blaaierdata in Saulium uit te vee</translation>
 <translation id="859046281437143747">Spoor pryse deur die Meer Opsies-knoppie na</translation>
 <translation id="859064343657890103"><ph name="TAB_GROUP_TITLE" />-oortjiegroep is uitgevee</translation>
 <translation id="860043288473659153">Kaarthouernaam</translation>
-<translation id="8602358303461588329">Meld by Chrome aan; toegemaak.</translation>
+<translation id="1436319371903381519">Meld by Saulium aan; toegemaak.</translation>
 <translation id="860282621117673749">Opletberigte oor prysverlagings</translation>
 <translation id="8611922158252451755">Enigiemand met die skakel kan alle oortjies wysig, so deel verstandig. Skakel verval oor 48 uur.</translation>
 <translation id="8616006591992756292">Jou Google-rekening kan dalk ander vorme van blaaigeskiedenis hê by <ph name="BEGIN_LINK" />myactivity.google.com<ph name="END_LINK" /></translation>
 <translation id="8622145666696249878">Google Search KI-modus en gekoppelde apps</translation>
 <translation id="8626572875733549102">Vertaal in <ph name="LANGUAGE" /></translation>
-<translation id="8629093325209491835">Maak Chrome-kieslys &gt; Instellings oop</translation>
+<translation id="2724427073610762371">Maak Saulium-kieslys &gt; Instellings oop</translation>
 <translation id="8634050254805484913">Word versteek op klein skerms</translation>
 <translation id="8635399646025169806">Hou oortjiegroep?</translation>
 <translation id="8636825310635137004">Skakel sinkronisering aan om jou oortjies van jou ander toestelle af te kry.</translation>
 <translation id="8639963783467694461">Outovul-instellings</translation>
-<translation id="8642256427178803328">Wissel Sluit Incognito-oortjies aan wanneer jy Chrome verlaat</translation>
-<translation id="8644482734962137770">Gemini het toestemming nodig om Chrome te gebruik</translation>
+<translation id="7916787086044785464">Wissel Sluit Incognito-oortjies aan wanneer jy Saulium verlaat</translation>
+<translation id="9016994599341136803">Gemini het toestemming nodig om Saulium te gebruik</translation>
 <translation id="8653883575875371543">Wys Gemini in die nutsbalk</translation>
 <translation id="8662474268934425487">Meld op <ph name="SITE_ETLD_PLUS_ONE" /> aan</translation>
 <translation id="8664979001105139458">Lêernaam bestaan reeds</translation>
@@ -2037,7 +2037,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8715300232952757586"><ph name="TAB_TITLE" /> sal toegemaak word</translation>
 <translation id="8723453889042591629">Vertaal hierdie bladsy vinnig. Raak en hou om hierdie kortpad te wysig.</translation>
 <translation id="8725066075913043281">Probeer weer</translation>
-<translation id="8727043961453758442">Benut Chrome ten beste</translation>
+<translation id="1023254228725788259">Benut Saulium ten beste</translation>
 <translation id="8728810647305130936">Maak nuwe oortjies oop</translation>
 <translation id="8731268612289859741">Sekuriteitkode</translation>
 <translation id="8738163682604285902">Bekyk Leesmodus?</translation>
@@ -2046,8 +2046,8 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="874918643257405732">Boekmerk hierdie oortjie</translation>
 <translation id="8754448020583829686">Kopieer sonder skakel</translation>
 <translation id="8756969031206844760">Dateer wagwoord op?</translation>
-<translation id="8765470054473112089">Wanneer jy iets in die adresbalk of soekkassie tik, stuur Chrome wat jy tik na jou versteksoekenjin toe om beter voorstelle te kry. Dit is af in Incognito.</translation>
-<translation id="8765617695893461815">{NUM_PASSWORDS,plural, =1{Chrome het ’n swak wagwoord gevind wat jy kan verbeter}other{Chrome het # swak wagwoorde gevind wat jy kan verbeter}}</translation>
+<translation id="3466212910935332964">Wanneer jy iets in die adresbalk of soekkassie tik, stuur Saulium wat jy tik na jou versteksoekenjin toe om beter voorstelle te kry. Dit is af in Incognito.</translation>
+<translation id="1044919157673672239">{NUM_PASSWORDS,plural, =1{Saulium het ’n swak wagwoord gevind wat jy kan verbeter}other{Saulium het # swak wagwoorde gevind wat jy kan verbeter}}</translation>
 <translation id="8766529642647037772">Skep 'n hoogtepuntskakel soos hierdie een?</translation>
 <translation id="8769783688897433958">Bekyk werfinligting en -toestemmings</translation>
 <translation id="8786293874273448556"><ph name="WEBSITE" /> het jou toestemming nodig om <ph name="COUNT" /> uitbreidings te laat loop</translation>
@@ -2057,7 +2057,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8803526663383843427">As dit aan is</translation>
 <translation id="8803797964927776877">{ITEMS_COUNT,plural, =1{Item is in jou Google-rekening, <ph name="ACCOUNT_EMAIL" />, gestoor.}other{Items is in jou Google-rekening, <ph name="ACCOUNT_EMAIL" />, gestoor.}}</translation>
 <translation id="8804742093141782941">Hou groep</translation>
-<translation id="880967149107462122">Gaan na Chrome-instellings</translation>
+<translation id="8070222636726928889">Gaan na Saulium-instellings</translation>
 <translation id="8812260976093120287">Op sommige webwerwe kan jy met gesteunde betalingprogramme op jou toestel betaal.</translation>
 <translation id="8816556050903368450">Skakel ingesluit: <ph name="ORIGIN" /></translation>
 <translation id="881688628773363275">Voorskou-oortjie se inhoud kan nie bekyk word.</translation>
@@ -2072,7 +2072,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8856607253650333758">Kry beskrywings</translation>
 <translation id="8863714995118816041">Toestemmings word weer toegelaat vir <ph name="SITE_NAME" /></translation>
 <translation id="8864055848767439877">Deel <ph name="TAB_NAME" /> tans na <ph name="APP_NAME" /></translation>
-<translation id="8865415417596392024">Chrome-data in jou rekening</translation>
+<translation id="7463236835816626681">Saulium-data in jou rekening</translation>
 <translation id="886968456388055613">Filtreer volgens wie geblaai het</translation>
 <translation id="8872506776304248286">Maak in app oop</translation>
 <translation id="8880275451109933094">Tweebladsyaansig</translation>
@@ -2087,7 +2087,7 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8922289737868596582">Laai bladsye vanaf die Meer Opsies-knoppie af om hulle vanlyn te gebruik</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK" />Kom meer te wete<ph name="END_LINK" /></translation>
 <translation id="892496902842311796"><ph name="LANG" /> is gereed</translation>
-<translation id="8937772741022875483">Verwyder jou Chrome-aktiwiteit van Digitale Welstand?</translation>
+<translation id="8234907766150593988">Verwyder jou Saulium-aktiwiteit van Digitale Welstand?</translation>
 <translation id="8942627711005830162">Maak in 'n ander venster oop</translation>
 <translation id="8945143127965743188"><ph name="LANG" /> – hierdie taal kon nie afgelaai word nie. Probeer later weer.</translation>
 <translation id="8945348199139712719">Plak en gaan na gekopieerde teks</translation>
@@ -2101,32 +2101,32 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="8970887620466824814">Iets is fout.</translation>
 <translation id="8972098258593396643">Laai af na verstekvouer?</translation>
 <translation id="8987736167266086032">Gaan aan waar jy opgehou het</translation>
-<translation id="8992769679401294069">Jou data is met jou wagfrase geënkripteer. Voer dit in om Chrome-data in jou Google-rekening te gebruik en te stoor.</translation>
+<translation id="6509468700956741793">Jou data is met jou wagfrase geënkripteer. Voer dit in om Saulium-data in jou Google-rekening te gebruik en te stoor.</translation>
 <translation id="8993760627012879038">Maak 'n nuwe oortjie in incognitomodus oop</translation>
 <translation id="8995521496079646922">Die apps wat jy gekies het, sal by verstek gebruik word. As ’n app nie reeds op hierdie toestel is nie, sal dit binnekort afgelaai word.</translation>
 <translation id="8996847606757455498">Kies 'n ander verskaffer</translation>
 <translation id="8998837250940831980">Kon nie oortjie klein maak nie. Probeer later weer.</translation>
 <translation id="9000089900434778519">Jou soekenjin is <ph name="DSE_NAME" />. Sien hulle instruksies om jou soekgeskiedenis uit te vee, indien nodig.</translation>
-<translation id="9001604755921395912">Maak in Incognito Chrome-oortjie oop</translation>
+<translation id="3794801028801786131">Maak in Incognito Saulium-oortjie oop</translation>
 <translation id="9010094279589497751">Maak Gemini vinnig oop wanneer jy dit nodig het</translation>
 <translation id="9012585441087414258">Beskerm teen webwerwe, aflaaie en uitbreidings wat bekend is daarvoor dat hulle gevaarlik is. As ’n bladsy iets verdag doen, word URL’e en stukkies van die bladsyinhoud na Google Veiligblaai toe gestuur.</translation>
 <translation id="9015111999662965458">Om te verseker dat hierdie toestel veilig gebruik kan word, kan dit nodig wees dat jou organisasie inligting moet sien oor sy bedryfstelsel, blaaier en instellings, en watter sagteware op die toestel geïnstalleer is</translation>
 <translation id="9019199799064251516">Gaan voort sonder ’n motorprofielsluitt?</translation>
 <translation id="9022774213089566801">Gereeld besoek</translation>
-<translation id="9024318700713112071">Stel Chrome as jou verstek.</translation>
+<translation id="7990395882231134838">Stel Saulium as jou verstek.</translation>
 <translation id="9027728231343310283">Ontdoen <ph name="SITE" /></translation>
 <translation id="9035378196785279980">Skuif na \u2026</translation>
 <translation id="9038316201889095704">Soek op bladsy is gedeaktiveer terwyl daar ongestoorde veranderinge is.</translation>
 <translation id="904146253922032365">Raak en hou om oortjies vertikaal te wys</translation>
 <translation id="9042893549633094279">Privaatheid en sekuriteit</translation>
-<translation id="9047347135558855162">Begin vinnig ’n soektog in Chrome</translation>
+<translation id="6743522563461811347">Begin vinnig ’n soektog in Saulium</translation>
 <translation id="9050666287014529139">Wagfrase</translation>
 <translation id="9057030985451135243">Kry meer inligting oor gedeelde oortjiegroepe</translation>
 <translation id="905722970894408436"><ph name="TAB_TITLE" />, gekose vasgespelde prent-in-prent-oortjie</translation>
 <translation id="9063400323119781058">Uitgeteken</translation>
 <translation id="9063523880881406963">Skakel Versoek rekenaarwerf af</translation>
 <translation id="9065203028668620118">Wysig</translation>
-<translation id="9065383040763568503">Gebergde data wat Chrome nie dink belangrik is nie (bv. werwe met geen gestoorde instellings nie of wat jy nie dikwels besoek nie)</translation>
+<translation id="2015965869110495422">Gebergde data wat Saulium nie dink belangrik is nie (bv. werwe met geen gestoorde instellings nie of wat jy nie dikwels besoek nie)</translation>
 <translation id="9067341854474068781">Geen toegangsleutelblad is op volle hoogte oopgemaak nie</translation>
 <translation id="906781307897697745">in <ph name="PRODUCT_NAME" /></translation>
 <translation id="9068568736932147490"><ph name="TAB_TITLE" />, multigekose vasgespelde hoorbare Incognito-oortjie</translation>
@@ -2137,8 +2137,8 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="9074739597929991885">Bluetooth</translation>
 <translation id="9081543426177426948">Werwe wat jy besoek word nie in Incognito gestoor nie</translation>
 <translation id="9086455579313502267">Kon nie by netwerk ingaan nie</translation>
-<translation id="9093915805850895575">Maak in Chrome-venster oop</translation>
-<translation id="909756639352028172">Sluit Web- en Appaktiwiteit en gekoppelde Google-dienste by Chrome in om die mees gepersonaliseerde ervaring te kry</translation>
+<translation id="1007388501703988306">Maak in Saulium-venster oop</translation>
+<translation id="1438554983318736670">Sluit Web- en Appaktiwiteit en gekoppelde Google-dienste by Saulium in om die mees gepersonaliseerde ervaring te kry</translation>
 <translation id="9099674669267916096">Aantal bladsye</translation>
 <translation id="9100610230175265781">Wagwoordfrase word vereis</translation>
 <translation id="9101137867221042551">Bestuur</translation>
@@ -2159,14 +2159,14 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="916607977885256133">Beeld-in-beeld</translation>
 <translation id="9168847423516963845">Skuif adresbalk na onder</translation>
 <translation id="9169507124922466868">Navigasiegeskiedenis is half oopgemaak</translation>
-<translation id="9174218240999351230">Laat Gemini toe om Chrome-outonavigeer op hierdie toestel te gebruik om aan jou take te werk</translation>
-<translation id="9183563643084679152">Jy het ’n QR-kode geskandeer om by Chrome aan te meld. Jy sal die wagwoorde, boekmerke en meer van hierdie rekening af kry.</translation>
+<translation id="1467006892270961946">Laat Gemini toe om Saulium-outonavigeer op hierdie toestel te gebruik om aan jou take te werk</translation>
+<translation id="7218813329435351985">Jy het ’n QR-kode geskandeer om by Saulium aan te meld. Jy sal die wagwoorde, boekmerke en meer van hierdie rekening af kry.</translation>
 <translation id="9189607089796819144">Wil jy in elk geval “<ph name="FILE_NAME" />” (<ph name="FILE_SIZE" />) aflaai?</translation>
 <translation id="9190276265094487094">Jy sal jou geskiedenis op al jou gesinkroniseerde toestelle hê sodat jy kan voortgaan met dit waarmee jy besig was</translation>
 <translation id="9190355771000652811">Gebruik in die adresbalk hierdie kortpadsleutel met kortpaaie vir soekenjins en werfsoektogte.</translation>
 <translation id="9197941237799589838"><ph name="TAB_TITLE" />, vasgespelde gekose Incognito-oortjie</translation>
 <translation id="9199368092038462496">{NUM_MINS,plural, =1{1 minuut gelede nagegaan}other{# minute gelede nagegaan}}</translation>
-<translation id="9199610579638564405">Meld by hierdie werf en Chrome aan om jou gestoorde inligting en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
+<translation id="7859574231672700232">Meld by hierdie werf en Saulium aan om jou gestoorde inligting en meer van <ph name="DEVICE_TYPE" /> af te kry</translation>
 <translation id="9202894533863490414">Laai van hierdie werf af?</translation>
 <translation id="9204836675896933765">1 lêer oor</translation>
 <translation id="9205933215779845960">Kan nie daardie bladsy kry nie. Gaan jou spelling na of probeer ’n soektog op <ph name="SEARCH_ENGINE" />.</translation>
@@ -2175,10 +2175,10 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="9213433120051936369">Pasmaak voorkoms</translation>
 <translation id="9218430445555521422">Stel as verstek</translation>
 <translation id="9219103736887031265">Prente</translation>
-<translation id="922152298093051471">Pasmaak Chrome</translation>
-<translation id="924447568950697217">Maak Chrome jou verstekblaaier</translation>
-<translation id="926205370408745186">Verwyder jou Chrome-aktiwiteit van Digitale Welstand</translation>
-<translation id="927968626442779827">Gebruik Ligte Modus op Google Chrome</translation>
+<translation id="4661254527180574792">Pasmaak Saulium</translation>
+<translation id="6348606825499637409">Maak Saulium jou verstekblaaier</translation>
+<translation id="53906863331482800">Verwyder jou Saulium-aktiwiteit van Digitale Welstand</translation>
+<translation id="2804983616447141005">Gebruik Ligte Modus op Saulium</translation>
 <translation id="930124987204876019">Vee geskiedenis, webkoekies, werfdata, kasgeheue uit …</translation>
 <translation id="930834144334005936">Stel huidige modus <ph name="MODE_NAME" /> terug na Search</translation>
 <translation id="938850635132480979">Fout: <ph name="ERROR_CODE" /></translation>
@@ -2187,8 +2187,8 @@ Byvoorbeeld, sommige webwerwe kan op hierdie versoek reageer deur vir jou advert
 <translation id="94161319503679839"><ph name="TAB_TITLE" />, vasgespelde Incognito-oortjie met prent-in-prent</translation>
 <translation id="945522503751344254">Stuur terugvoer</translation>
 <translation id="948276827484905248">Skep QR-kode</translation>
-<translation id="95817756606698420">Chrome kan <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> gebruik om soektogte in China uit te voer. Jy kan dit in <ph name="BEGIN_LINK" />Instellings<ph name="END_LINK" /> verander.</translation>
-<translation id="959544960061022767">Jou organisasie vereis dat jy aanmeld om Chrome te gebruik</translation>
+<translation id="8890915267409924961">Saulium kan <ph name="BEGIN_BOLD" />Sogou<ph name="END_BOLD" /> gebruik om soektogte in China uit te voer. Jy kan dit in <ph name="BEGIN_LINK" />Instellings<ph name="END_LINK" /> verander.</translation>
+<translation id="6155036928801981173">Jou organisasie vereis dat jy aanmeld om Saulium te gebruik</translation>
 <translation id="961856697154696964">Vee blaaierdata uit</translation>
 <translation id="963246339335003378">Maak Taakbestuurder oop</translation>
 <translation id="966337994629449077">Jy is aangemeld as <ph name="FROM_EMAIL" />.\n\nSkakel oor na <ph name="TO_EMAIL" /> toe om van jou rekenaar af voort te gaan. Jy sal die wagwoorde, boekmerke en meer van hierdie rekening kry.</translation>

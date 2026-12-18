@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Búinn til fyrir <ph name="NUM_WEEKS_ONE" /> viku}one{Búinn til fyrir <ph name="NUM_WEEKS_MANY" /> viku}other{Búinn til fyrir <ph name="NUM_WEEKS_MANY" /> vikum}}</translation>
 <translation id="1063300264396686489">Opna flipahópa úr öðrum tækjum sjálfkrafa</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> af flipunum þínum hafa ekki verið notaðir nýlega. Viltu loka þeim?</translation>
-<translation id="1089791933924803646">Fá tillögur Chrome í öðrum forritum</translation>
+<translation id="3809566496325030709">Fá tillögur Saulium í öðrum forritum</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Búinn til fyrir <ph name="NUM_YEARS_ONE" /> ári}one{Búinn til fyrir <ph name="NUM_YEARS_MANY" /> ári}other{Búinn til fyrir <ph name="NUM_YEARS_MANY" /> árum}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Óvirkum flipum og flipahópum verður lokað eftir einn mánuð}one{Óvirkum flipum og flipahópum verður lokað eftir <ph name="MONTH_COUNT_MANY" /> mánuð}other{Óvirkum flipum og flipahópum verður lokað eftir <ph name="MONTH_COUNT_MANY" /> mánuði}}</translation>
 <translation id="1173894706177603556">Endurnefna</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Hætta að sýna á öllum skjánum</translation>
 <translation id="5076161749301278626">Skoða umsagnir um verslun?</translation>
 <translation id="5161254044473106830">Titil vantar</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome lokar óvirkum flipum og flipahópum sjálfkrafa eftir <ph name="AUTO_DELETE_DELAY_ONE" /> mánuð. Þú getur breytt þessu í stillingum.}one{Chrome lokar óvirkum flipum og flipahópum sjálfkrafa eftir <ph name="AUTO_DELETE_DELAY_MANY" /> mánuð. Þú getur breytt þessu í stillingum.}other{Chrome lokar óvirkum flipum og flipahópum sjálfkrafa eftir <ph name="AUTO_DELETE_DELAY_MANY" /> mánuði. Þú getur breytt þessu í stillingum.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium lokar óvirkum flipum og flipahópum sjálfkrafa eftir <ph name="AUTO_DELETE_DELAY_ONE" /> mánuð. Þú getur breytt þessu í stillingum.}one{Saulium lokar óvirkum flipum og flipahópum sjálfkrafa eftir <ph name="AUTO_DELETE_DELAY_MANY" /> mánuð. Þú getur breytt þessu í stillingum.}other{Saulium lokar óvirkum flipum og flipahópum sjálfkrafa eftir <ph name="AUTO_DELETE_DELAY_MANY" /> mánuði. Þú getur breytt þessu í stillingum.}}</translation>
 <translation id="5254233580564156835">Minnisnotkun: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Síðasti flipi</translation>
 <translation id="5380159289133845234">Setja tvítekna flipa í geymslu</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Loka flipahóp í litnum „<ph name="COLOR_NAME" />“ sem inniheldur <ph name="TABS_COUNT_ONE" /> flipa.}one{Loka flipahóp í litnum „<ph name="COLOR_NAME" />“ sem inniheldur <ph name="TABS_COUNT_MANY" /> flipa.}other{Loka flipahóp í litnum „<ph name="COLOR_NAME" />“ sem inniheldur <ph name="TABS_COUNT_MANY" /> flipa.}}</translation>
 <translation id="5556417849629758491">Skoða upplýsingar um verslun, valkostir eru ofarlega á skjánum</translation>
 <translation id="5627941783489838464">Engar uppfærslur á flipum</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> tengill frá Chrome}one{<ph name="TABS_COUNT_MANY" /> tengill frá Chrome}other{<ph name="TABS_COUNT_MANY" /> tenglar frá Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> tengill frá Saulium}one{<ph name="TABS_COUNT_MANY" /> tengill frá Saulium}other{<ph name="TABS_COUNT_MANY" /> tenglar frá Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Færa flipa til vinstri}one{Færa flipa til vinstri}other{Færa flipa til vinstri}}</translation>
 <translation id="5746204836956568669">Skipa <ph name="NUMBER_OF_TABS" /> flipa saman til að vinna hraðar?</translation>
 <translation id="5773295109010386583">Loka óvirkum atriðum sjálfkrafa</translation>

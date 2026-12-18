@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" />: host</translation>
 <translation id="1521655867290435174">Follas de cálculo de Google</translation>
 <translation id="1556189134700913550">Aplicar a todas</translation>
-<translation id="1561842594491319104">Dispositivos Chrome</translation>
+<translation id="1240489054728408376">Dispositivos Saulium</translation>
 <translation id="1572585716423026576">Definir como fondo de pantalla</translation>
 <translation id="1576937952766665062">Bengalí (transliteración)</translation>
 <translation id="1577977504532381335">Revisar política do administrador</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portugués con teclado internacional estadounidense</translation>
 <translation id="1629521517399325891">O certificado de usuario non está dispoñible para a autenticación da rede.</translation>
 <translation id="1641780993263690097">Chinés (pinyin)</translation>
-<translation id="164969095109328410">Dispositivo Chrome</translation>
+<translation id="5082043795038005267">Dispositivo Saulium</translation>
 <translation id="1661207570040737402">Tes ocupado todo o espazo de almacenamento de Google Workspace para a unidade compartida.</translation>
 <translation id="1661867754829461514">Non se atopa o PIN</translation>
 <translation id="166439687370499867">Non se permite cambiar a configuración da rede compartida</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Sincronizando</translation>
 <translation id="9099674669267916096">Número de páxinas</translation>
 <translation id="9100610230175265781">Contrasinal obrigatorio</translation>
-<translation id="9110990317705400362">Estamos buscando constantemente maneiras de navegar de xeito máis seguro. Anteriormente calquera sitio web podía solicitarche engadir unha extensión ao teu navegador. Nas versións máis recentes de Google Chrome, debes indicar explicitamente a Chrome que queres instalar estas extensións engadíndoas a través da páxina Extensións. <ph name="BEGIN_LINK" />Máis información<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Estamos buscando constantemente maneiras de navegar de xeito máis seguro. Anteriormente calquera sitio web podía solicitarche engadir unha extensión ao teu navegador. Nas versións máis recentes de Saulium, debes indicar explicitamente a Saulium que queres instalar estas extensións engadíndoas a través da páxina Extensións. <ph name="BEGIN_LINK" />Máis información<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Desbloquear</translation>
 <translation id="9116909380156770361">A transferencia de ficheiros a: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Códec</translation>

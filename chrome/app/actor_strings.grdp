@@ -127,16 +127,16 @@
    Task complete
   </message>
   <message name="IDS_ACTOR_NOTIFICATION_BUTTON_GO_TO_CHROME" desc="Label for the notification button for the user to go to chrome." formatter_data="android_java">
-    Go to Chrome
+    Go to Saulium
   </message>
   <message name="IDS_ACTOR_NOTIFICATION_BODY_WORKING" desc="Notification body text when the actor is working on a task." formatter_data="android_java">
     <ph name="TASK_TITLE">%s<ex>My Task</ex></ph>: Gemini is working on your task and will let you know if more action is needed
   </message>
   <message name="IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY" desc="Notification body text when the actor is working on an experimental triggering task.">
-    <ph name="TASK_TITLE">$1<ex>My Task</ex></ph>: Working on your Gemini App task in Chrome. Check Chrome for more updates
+    <ph name="TASK_TITLE">$1<ex>My Task</ex></ph>: Working on your Gemini App task in Saulium. Check Saulium for more updates
   </message>
   <message name="IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_FALLBACK" desc="Fallback notification body text when the actor is working on an experimental triggering task without a task title.">
-    Working on your Gemini App task in Chrome. Check Chrome for more updates
+    Working on your Gemini App task in Saulium. Check Saulium for more updates
   </message>
   <message name="IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_TITLE_V2" desc="Title of the system notification shown when Gemini task starts.">
     Gemini task running
@@ -157,7 +157,7 @@
     <ph name="TASK_TITLE">%s<ex>My Task</ex></ph>: Gemini stopped working on this task
   </message>
   <message name="IDS_ACTOR_NOTIFICATION_BODY_COMPLETE" desc="Notification body text when the actor has completed a task." formatter_data="android_java">
-    <ph name="TASK_TITLE">%s<ex>My Task</ex></ph>: Gemini completed your task, you can view it in Chrome
+    <ph name="TASK_TITLE">%s<ex>My Task</ex></ph>: Gemini completed your task, you can view it in Saulium
   </message>
   <message name="IDS_ACTOR_NOTIFICATION_BODY_STOPPED" desc="Notification body text when a task is stopped." formatter_data="android_java">
     <ph name="TASK_TITLE">%s<ex>My Task</ex></ph>: Gemini stopped working on this task
@@ -211,7 +211,7 @@
     View
   </message>
   <message name="IDS_PEEK_STATE_CLOSE_BUTTON_DESCRIPTION" desc="The accessibility content description for the button that closes peek view." formatter_data="android_java">
-    Close Gemini in Chrome
+    Close Gemini in Saulium
   </message>
   <message name="IDS_PEEK_STATE_PLAY_BUTTON_A11Y_LABEL" desc="Accessibility label for the button to resume/play the actor task." formatter_data="android_java" is_accessibility_with_no_ui="true">
     Resume
@@ -220,7 +220,7 @@
     Pause
   </message>
   <message name="IDS_PEEK_STATE_ACCESSIBLE_LABEL" desc="Accessibility label for the Gemini in Chrome peek view which represents a minimized chat. The placeholder is the displayed text (e.g. title or description) of the peek view." formatter_data="android_java">
-    <ph name="DISPLAYED_TEXT">%1$s<ex>Ask Gemini</ex></ph>, Gemini in Chrome
+    <ph name="DISPLAYED_TEXT">%1$s<ex>Ask Gemini</ex></ph>, Gemini in Saulium
   </message>
   <message name="IDS_ACTOR_LEAVE_SITE_DIALOG_TITLE" desc="Title of a dialog asking if the user really wants to stop the actor task." formatter_data="android_java">
     Leave site and end task?

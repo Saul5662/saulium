@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="pl">
 <translation id="10146536653536065">Zainstaluj rozszerzenie „<ph name="EXTENSION_NAME" />”</translation>
-<translation id="1070377999570795893">Inny program na Twoim komputerze dodał rozszerzenie, które może zmieniać sposób działania Chrome.
+<translation id="4392167039500301185">Inny program na Twoim komputerze dodał rozszerzenie, które może zmieniać sposób działania Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1076698951459398590">Włącz motyw</translation>
 <translation id="1135328998467923690">Pakiet jest nieprawidłowy: „<ph name="ERROR_CODE" />”.</translation>
 <translation id="1140871961407805696">Tylny</translation>
-<translation id="1171831736360285680">Rozszerzenie dodane przez: <ph name="PARTNER_NAME" /> może zmieniać sposób działania Chromium.
+<translation id="3559558572812508381">Rozszerzenie dodane przez: <ph name="PARTNER_NAME" /> może zmieniać sposób działania Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1196338895211115272">Nie można wyeksportować klucza prywatnego.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Wyślij</translation>
 <translation id="1485015260175968628">Może teraz:</translation>
 <translation id="1556537182262721003">Nie można przenieść katalogu rozszerzenia do profilu.</translation>
-<translation id="1585717515139318619">Inny program na Twoim komputerze dodał motyw, który może zmieniać sposób działania Chrome.
+<translation id="2535075873413961710">Inny program na Twoim komputerze dodał motyw, który może zmieniać sposób działania Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="1610570795592207282">Nie udało się wczytać pliku css „<ph name="RELATIVE_PATH" />” dla skryptu.</translation>
@@ -51,9 +51,7 @@
 <translation id="3144135466825225871">Nie można zastąpić pliku crx. Sprawdź, czy nie jest on używany.</translation>
 <translation id="3163201441334626963">Nieznany produkt <ph name="PRODUCT_ID" />, którego producent to <ph name="VENDOR_ID" /></translation>
 <translation id="3174723475300476613">Dostęp do tego rozszerzenia został zablokowany przez Twoją organizację.</translation>
-<translation id="3183357154200327217">Inny program na Twoim komputerze dodał motyw, który może zmienić działanie Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="3242289508736283383">Aplikację z atrybutem „kiosk_only” w pliku manifestu należy zainstalować w Chrome OS w trybie kiosku</translation>
 <translation id="3364986687961713424">Od administratora: <ph name="ADMIN_MESSAGE" /></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME" /> (numer seryjny <ph name="SERIAL_NUMBER" />)</translation>
@@ -67,9 +65,7 @@
 <translation id="3927932062596804919">Odmawiaj</translation>
 <translation id="3984413272403535372">Błąd podczas podpisywania rozszerzenia.</translation>
 <translation id="4014432863917027322">Naprawić „<ph name="EXTENSION_NAME" />”?</translation>
-<translation id="4061696872429826774">Inny program na Twoim komputerze dodał rozszerzenie, które może zmieniać sposób działania Chromium.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="4094452115117798451">Dostęp do tej kategorii rozszerzeń został zablokowany przez Twoją organizację.</translation>
 <translation id="4233778200880751280">Nie udało się załadować strony z informacjami: „<ph name="ABOUT_PAGE" />”.</translation>
 <translation id="424963718355121712">Aplikacje muszą być udostępniane z hosta, którego dotyczą</translation>
@@ -79,7 +75,7 @@
 <translation id="4633003931260532286">Rozszerzenie wymaga: „<ph name="IMPORT_NAME" />” przynajmniej w wersji „<ph name="IMPORT_VERSION" />”, ale zainstalowana jest tylko wersja „<ph name="INSTALLED_VERSION" />”</translation>
 <translation id="4660476621274971848">To jest wersja „<ph name="NEW_ID" />”, a oczekiwano wersji „<ph name="EXPECTED_VERSION" />”</translation>
 <translation id="471800408830181311">Nie można przekazać klucza prywatnego.</translation>
-<translation id="4811956658694082538">Nie udało się zainstalować pakietu, ponieważ nastąpiła awaria procesu narzędzia. Uruchom ponownie Chrome i spróbuj jeszcze raz.</translation>
+<translation id="1713780338723593808">Nie udało się zainstalować pakietu, ponieważ nastąpiła awaria procesu narzędzia. Uruchom ponownie Saulium i spróbuj jeszcze raz.</translation>
 <translation id="4988792151665380515">Nie można wyeksportować klucza publicznego.</translation>
 <translation id="501057610015570208">Aplikacja z atrybutem „kiosk_only” w pliku manifestu musi być zainstalowana w trybie kiosku ChromeOS Flex.</translation>
 <translation id="5026754133087629784">Webview: <ph name="WEBVIEW_TAG_NAME" /></translation>
@@ -90,7 +86,7 @@
 <translation id="5185386675596372454">Najnowsza wersja rozszerzenia „<ph name="EXTENSION_NAME" />” została wyłączona, ponieważ wymaga więcej uprawnień.</translation>
 <translation id="5242724311594467048">Włączyć rozszerzenie „<ph name="EXTENSION_NAME" />”?</translation>
 <translation id="5356315618422219272">Tag appview: <ph name="APPVIEW_TAG_NAME" /></translation>
-<translation id="5405650547142096840">Usuń z Chromium</translation>
+<translation id="8935870030579407579">Usuń z Saulium</translation>
 <translation id="5456409301717116725">To rozszerzenie zawiera plik klucza „<ph name="KEY_PATH" />”. Prawdopodobnie nie powinno tak być.</translation>
 <translation id="5485102783864353244">Dodaj aplikację</translation>
 <translation id="5486326529110362464">Wartość wejściowa klucza prywatnego musi istnieć.</translation>
@@ -100,15 +96,13 @@
 <translation id="5972529113578162692">Administrator tego urządzenia wymaga, by było na nim zainstalowane rozszerzenie <ph name="EXTENSION_NAME" />. Nie można go odinstalować.</translation>
 <translation id="6027032947578871493">Nieznany produkt <ph name="PRODUCT_ID" /> firmy <ph name="VENDOR_NAME" /> (numer seryjny <ph name="SERIAL_NUMBER" />)</translation>
 <translation id="6068932090455285721"><ph name="PRODUCT_NAME" /> wyprodukowany przez <ph name="VENDOR_ID" /></translation>
-<translation id="6204922163963157461">Inny program na Twoim komputerze dodał aplikację, która może zmienić działanie Chromium.
+<translation id="781860506806892875">Inny program na Twoim komputerze dodał aplikację, która może zmienić działanie Saulium.
 
 <ph name="EXTENSION_NAME" /></translation>
 <translation id="6220413761270491930">Błąd podczas ładowania rozszerzenia</translation>
-<translation id="6220551899604141979">Rozszerzenie dodane przez: <ph name="PARTNER_NAME" /> może zmienić sposób działania Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="6322279351188361895">Nie można odczytać klucza prywatnego.</translation>
-<translation id="6326175484149238433">Usuń z Chrome</translation>
+
 <translation id="6391538222494443604">Katalog wejściowy musi istnieć.</translation>
 <translation id="641087317769093025">Nie można rozpakować rozszerzenia</translation>
 <translation id="6542618148162044354"><ph name="APP_NAME" /> żąda dostępu do co najmniej jednego Twojego urządzenia:</translation>
@@ -121,9 +115,7 @@
 <translation id="7068383018033524534">Plik manifestu jest nieprawidłowy</translation>
 <translation id="7217838517480956708">Administrator tego komputera wymaga zainstalowanego rozszerzenia <ph name="EXTENSION_NAME" />. Nie można go usunąć ani modyfikować.</translation>
 <translation id="7287143125007575591">Odmowa dostępu.</translation>
-<translation id="760353356052806707">Inny program na Twoim komputerze dodał aplikację, która może zmieniać sposób działania Chrome.
 
-<ph name="EXTENSION_NAME" /></translation>
 <translation id="7612608473764576263">Wartość wejściowa klucza prywatnego musi mieć prawidłowy format (klucz RSA z kodowaniem PEM w formacie PKCS#8).</translation>
 <translation id="7658239707568436148">Anuluj</translation>
 <translation id="7766838926148951335">Zaakceptuj uprawnienia</translation>

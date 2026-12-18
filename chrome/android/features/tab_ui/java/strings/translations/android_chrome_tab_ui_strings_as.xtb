@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> সপ্তাহ পূৰ্বে সৃষ্টি কৰা হৈছে}one{<ph name="NUM_WEEKS_MANY" /> সপ্তাহ পূৰ্বে সৃষ্টি কৰা হৈছে}other{<ph name="NUM_WEEKS_MANY" /> সপ্তাহ পূৰ্বে সৃষ্টি কৰা হৈছে}}</translation>
 <translation id="1063300264396686489">অন্য ডিভাইচসমূহৰ পৰা টেবৰ গোটসমূহ স্বয়ংক্ৰিয়ভাৱে খোলক</translation>
 <translation id="1075622780330595106">শেহতীয়াকৈ আপোনাৰ <ph name="NUMBER_OF_TABS" />টা টেব ব্যৱহাৰ কৰা হোৱা নাই। সেইকেইটা বন্ধ কৰিবনে?</translation>
-<translation id="1089791933924803646">অন্য এপত Chromeৰ পৰামৰ্শ লাভ কৰক</translation>
+<translation id="3809566496325030709">অন্য এপত Chromeৰ পৰামৰ্শ লাভ কৰক</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> বছৰ পূৰ্বে সৃষ্টি কৰা হৈছে}one{<ph name="NUM_YEARS_MANY" /> বছৰ পূৰ্বে সৃষ্টি কৰা হৈছে}other{<ph name="NUM_YEARS_MANY" /> বছৰ পূৰ্বে সৃষ্টি কৰা হৈছে}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{নিষ্ক্ৰিয় টেব আৰু গোটসমূহ ১ মাহৰ পাছত বন্ধ কৰা হ’ব}one{নিষ্ক্ৰিয় টেব আৰু গোটসমূহ <ph name="MONTH_COUNT_MANY" /> মাহৰ পাছত বন্ধ কৰা হ’ব}other{নিষ্ক্ৰিয় টেব আৰু গোটসমূহ <ph name="MONTH_COUNT_MANY" /> মাহৰ পাছত বন্ধ কৰা হ’ব}}</translation>
 <translation id="1173894706177603556">নতুন নাম দিয়ক</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">সম্পূৰ্ণ স্ক্রীণৰ গ্ৰিড লুকুৱাওক</translation>
 <translation id="5076161749301278626">ষ্ট'ৰৰ পর্যালোচনা চাবনে?</translation>
 <translation id="5161254044473106830">শিৰোনাম বাধ্যতামূলক</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chromeএ <ph name="AUTO_DELETE_DELAY_ONE" /> মাহৰ পাছত স্বয়ংক্ৰিয়ভাৱে নিষ্ক্ৰিয় টেবসমূহ আৰু টেবৰ গোটসমূহ বন্ধ কৰে। আপুনি এইটো ছেটিঙত সলনি কৰিব পাৰে।}one{Chromeএ <ph name="AUTO_DELETE_DELAY_MANY" /> মাহৰ পাছত স্বয়ংক্ৰিয়ভাৱে নিষ্ক্ৰিয় টেবসমূহ আৰু টেবৰ গোটসমূহ বন্ধ কৰে। আপুনি এইটো ছেটিঙত সলনি কৰিব পাৰে।}other{Chromeএ <ph name="AUTO_DELETE_DELAY_MANY" /> মাহৰ পাছত স্বয়ংক্ৰিয়ভাৱে নিষ্ক্ৰিয় টেবসমূহ আৰু টেবৰ গোটসমূহ বন্ধ কৰে। আপুনি এইটো ছেটিঙত সলনি কৰিব পাৰে।}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Chromeএ <ph name="AUTO_DELETE_DELAY_ONE" /> মাহৰ পাছত স্বয়ংক্ৰিয়ভাৱে নিষ্ক্ৰিয় টেবসমূহ আৰু টেবৰ গোটসমূহ বন্ধ কৰে। আপুনি এইটো ছেটিঙত সলনি কৰিব পাৰে।}one{Chromeএ <ph name="AUTO_DELETE_DELAY_MANY" /> মাহৰ পাছত স্বয়ংক্ৰিয়ভাৱে নিষ্ক্ৰিয় টেবসমূহ আৰু টেবৰ গোটসমূহ বন্ধ কৰে। আপুনি এইটো ছেটিঙত সলনি কৰিব পাৰে।}other{Chromeএ <ph name="AUTO_DELETE_DELAY_MANY" /> মাহৰ পাছত স্বয়ংক্ৰিয়ভাৱে নিষ্ক্ৰিয় টেবসমূহ আৰু টেবৰ গোটসমূহ বন্ধ কৰে। আপুনি এইটো ছেটিঙত সলনি কৰিব পাৰে।}}</translation>
 <translation id="5254233580564156835">মেম’ৰীৰ ব্যৱহাৰ: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">আপোনাৰ অন্তিম টেব</translation>
 <translation id="5380159289133845234">ডুপ্লিকেট টেব আৰ্কাইভ কৰক</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{টেবৰ গোটটো <ph name="TABS_COUNT_ONE" /> টা টেব, <ph name="COLOR_NAME" /> ৰঙৰ সৈতে বন্ধ কৰক।}one{টেবৰ গোটটো <ph name="TABS_COUNT_MANY" /> টা টেব, <ph name="COLOR_NAME" /> ৰঙৰ সৈতে বন্ধ কৰক।}other{টেবৰ গোটটো <ph name="TABS_COUNT_MANY" /> টা টেব, <ph name="COLOR_NAME" /> ৰঙৰ সৈতে বন্ধ কৰক।}}</translation>
 <translation id="5556417849629758491">ষ্ট’ৰৰ তথ্য চাওক, বিকল্পটো স্ক্ৰীনখনৰ প্ৰায় শীৰ্ষত আছে</translation>
 <translation id="5627941783489838464">টেব সম্পৰ্কীয় কোনো আপডে’ট নাই</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chromeৰ পৰা <ph name="TABS_COUNT_ONE" /> টা লিংক}one{Chromeৰ পৰা <ph name="TABS_COUNT_MANY" /> টা লিংক}other{Chromeৰ পৰা <ph name="TABS_COUNT_MANY" /> টা লিংক}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Chromeৰ পৰা <ph name="TABS_COUNT_ONE" /> টা লিংক}one{Chromeৰ পৰা <ph name="TABS_COUNT_MANY" /> টা লিংক}other{Chromeৰ পৰা <ph name="TABS_COUNT_MANY" /> টা লিংক}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{টেবটো বাওঁফাললৈ নিয়ক}one{টেবসমূহ বাওঁফাললৈ নিয়ক}other{টেবসমূহ বাওঁফাললৈ নিয়ক}}</translation>
 <translation id="5746204836956568669">দ্ৰুতভাৱে কাম কৰিবলৈ <ph name="NUMBER_OF_TABS" /> টা টেব গোটবদ্ধ কৰিবনে?</translation>
 <translation id="5773295109010386583">নিষ্ক্ৰিয় বস্তুসমূহ স্বয়ংক্ৰিয়ভাৱে বন্ধ কৰক</translation>

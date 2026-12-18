@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">annulla</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">Nessuna intestazione di livello 4 successiva</translation>
-<translation id="1212770441379271564">Le scorciatoie riportate di seguito non sono comandi di ChromeVox, ma sono comunque molto utili per usare al meglio Chrome.
+<translation id="930352430233493729">Le scorciatoie riportate di seguito non sono comandi di ChromeVox, ma sono comunque molto utili per usare al meglio Saulium.
     Per avanzare tra gli elementi su cui è possibile eseguire azioni, come pulsanti e link, premi il tasto Tab. Per tornare indietro premi Maiusc + Tab.
-    Per accedere alla casella dell'indirizzo del browser Chrome, chiamata anche omnibox, premi Ctrl + L.
+    Per accedere alla casella dell'indirizzo del browser Saulium, chiamata anche omnibox, premi Ctrl + L.
     Per aprire e accedere automaticamente a una nuova scheda, premi Ctrl + T. Il cursore verrà posizionato nella omnibox.
     Per chiudere una scheda, premi Ctrl + W.
     Per passare alla scheda successiva in una serie di schede aperte, utilizza Ctrl + Tab.
-    Per aprire il menu del browser Chrome premi Alt + F.</translation>
-<translation id="1213216066620407844">ChromeVox - dare voce a Chrome</translation>
+    Per aprire il menu del browser Saulium premi Alt + F.</translation>
+<translation id="660094910183740780">ChromeVox - dare voce a Saulium</translation>
 <translation id="1225969361094801578">Grigio ardesia scuro</translation>
 <translation id="122928249241119550">passa alla frase precedente</translation>
 <translation id="1230503547248836149">Inizio della selezione</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">Errore grammaticale</translation>
 <translation id="2603828437139726540">Sposta in avanti di un carattere</translation>
 <translation id="2619052155095999743">Inserisci</translation>
-<translation id="2619344480613750862">Puoi anche spostarti tra le varie sezioni dello schermo. Ad esempio, puoi spostarti tra Avvio app, la barra delle app e le schede di Chrome. Per passare alla sezione successiva, scorri da sinistra verso destra con quattro dita. Per continuare, prova ora.</translation>
+<translation id="6862285010967381303">Puoi anche spostarti tra le varie sezioni dello schermo. Ad esempio, puoi spostarti tra Avvio app, la barra delle app e le schede di Saulium. Per passare alla sezione successiva, scorri da sinistra verso destra con quattro dita. Per continuare, prova ora.</translation>
 <translation id="2624431853467395961">Apri la modalità di apprendimento</translation>
 <translation id="2626530649491650971">cliccabile</translation>
 <translation id="263637551280112393">Premi il tasto per la ricerca + Maiusc + Barra spaziatrice</translation>
@@ -999,7 +999,7 @@
 <translation id="7505149250476994901">Di' "maiuscola" dopo la lettera</translation>
 <translation id="7533226154149229506">Giallo ocra dorato chiaro</translation>
 <translation id="7543255924852002459">Annulla etichetta</translation>
-<translation id="7552432549459840808">Utili scorciatoie di Chrome</translation>
+<translation id="4968346463330219220">Utili scorciatoie di Saulium</translation>
 <translation id="7553679324939294712">inserisci <ph name="INSERT_PHRASE" /> prima di <ph name="BEFORE_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{apostrofo}} *{{{$$COUNT} apostrofi}}</translation>
 <translation id="7569983096843329377">Nero</translation>

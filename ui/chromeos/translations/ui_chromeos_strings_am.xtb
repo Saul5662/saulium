@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - አስተናጋጅ</translation>
 <translation id="1521655867290435174">Google ሉሆች</translation>
 <translation id="1556189134700913550">ሁሉም ላይ ተግብር</translation>
-<translation id="1561842594491319104">Chrome መሣሪያዎች</translation>
+<translation id="1240489054728408376">Saulium መሣሪያዎች</translation>
 <translation id="1572585716423026576">እንደ ልጣፍ አዘጋጅ</translation>
 <translation id="1576937952766665062">በባንግላ ቋንቋ ፊደል መጻፍ</translation>
 <translation id="1577977504532381335">የአስተዳዳሪ መመሪያን ይገምግሙ</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">ፖርቱጋልኛ በአሜሪካ ዓለም አቀፍ ቁልፍ ሰሌዳ</translation>
 <translation id="1629521517399325891">የተጠቃሚ እውቅና ማረጋገጫ ለአውታረ መረብ ማረጋገጫ አይገኝም።</translation>
 <translation id="1641780993263690097">የቻይንኛ ፒንዪን</translation>
-<translation id="164969095109328410">የChrome መሣሪያ</translation>
+<translation id="5082043795038005267">የChrome መሣሪያ</translation>
 <translation id="1661207570040737402">ሁሉንም የእርስዎን የተጋራ Drive የGoogle Workspace ማከማቻ ተጠቅመዋል።</translation>
 <translation id="1661867754829461514">ፒን ይጎድላል</translation>
 <translation id="166439687370499867">የተጋራ አውታረ መረብ ውቅረቶችን መለወጥ አይፈቀድም</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">በማመሳሰል ላይ</translation>
 <translation id="9099674669267916096">የገጽ ብዛት</translation>
 <translation id="9100610230175265781">የይለፍ ሐረግ ያስፈልጋል</translation>
-<translation id="9110990317705400362">የእርስዎን አሰሳ ይበልጥ ደህንነቱ የተጠበቀ የሚሆንባቸው መንገዶችን በቋሚነት እየፈለግን ነው። ከዚህ ቀደም ማንኛውም ድር ጣቢያ ቅጥያ በአሳሽዎ ላይ እንዲያክሉ ሊጠይቅዎ ይችል ነበር። በቅርቦቹ የGoogle Chrome ስሪቶች ላይ እነዚህን ቅጥያዎች በቅጥያዎች ገጹ በኩል በማከል እንደሚፈልጓቸው በግልጽ ለChrome መንገር አለብዎት። <ph name="BEGIN_LINK" />ተጨማሪ ለመረዳት<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">የእርስዎን አሰሳ ይበልጥ ደህንነቱ የተጠበቀ የሚሆንባቸው መንገዶችን በቋሚነት እየፈለግን ነው። ከዚህ ቀደም ማንኛውም ድር ጣቢያ ቅጥያ በአሳሽዎ ላይ እንዲያክሉ ሊጠይቅዎ ይችል ነበር። በቅርቦቹ የGoogle Saulium ስሪቶች ላይ እነዚህን ቅጥያዎች በቅጥያዎች ገጹ በኩል በማከል እንደሚፈልጓቸው በግልጽ ለChrome መንገር አለብዎት። <ph name="BEGIN_LINK" />ተጨማሪ ለመረዳት<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">ክፈት</translation>
 <translation id="9116909380156770361">ወደ <ph name="RESTRICTED_COMPONENTS" /> የፋይል ዝውውር</translation>
 <translation id="912419004897138677">ኮዴክ</translation>

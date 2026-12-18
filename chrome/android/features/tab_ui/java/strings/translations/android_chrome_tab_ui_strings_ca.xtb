@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{Creat fa <ph name="NUM_WEEKS_ONE" /> setmana}other{Creat fa <ph name="NUM_WEEKS_MANY" /> setmanes}}</translation>
 <translation id="1063300264396686489">Obre automàticament grups de pestanyes d'altres dispositius</translation>
 <translation id="1075622780330595106"><ph name="NUMBER_OF_TABS" /> de les teves pestanyes no s'han utilitzat últimament. Vols tancar-les?</translation>
-<translation id="1089791933924803646">Obtén suggeriments de Chrome en altres aplicacions</translation>
+<translation id="3809566496325030709">Obtén suggeriments de Saulium en altres aplicacions</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{Creat fa <ph name="NUM_YEARS_ONE" /> any}other{Creat fa <ph name="NUM_YEARS_MANY" /> anys}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Les pestanyes i els grups inactius es tancaran al cap d'1 mes}other{Les pestanyes i els grups inactius es tancaran al cap de <ph name="MONTH_COUNT_MANY" /> mesos}}</translation>
 <translation id="1173894706177603556">Canvia el nom</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Amaga la quadrícula en pantalla completa</translation>
 <translation id="5076161749301278626">Vols veure les ressenyes de la botiga?</translation>
 <translation id="5161254044473106830">Cal indicar un títol</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome tanca automàticament les pestanyes i els grups de pestanyes inactius al cap d’<ph name="AUTO_DELETE_DELAY_ONE" /> mes. Pots canviar-ho a Configuració.}other{Chrome tanca automàticament les pestanyes i els grups de pestanyes inactius al cap de <ph name="AUTO_DELETE_DELAY_MANY" /> mesos. Pots canviar-ho a Configuració.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium tanca automàticament les pestanyes i els grups de pestanyes inactius al cap d’<ph name="AUTO_DELETE_DELAY_ONE" /> mes. Pots canviar-ho a Configuració.}other{Saulium tanca automàticament les pestanyes i els grups de pestanyes inactius al cap de <ph name="AUTO_DELETE_DELAY_MANY" /> mesos. Pots canviar-ho a Configuració.}}</translation>
 <translation id="5254233580564156835">Ús de memòria: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">La teva darrera pestanya</translation>
 <translation id="5380159289133845234">Arxiva les pestanyes duplicades</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{Tanca el grup de pestanyes de color <ph name="COLOR_NAME" /> amb <ph name="TABS_COUNT_ONE" /> pestanya.}other{Tanca el grup de pestanyes de color <ph name="COLOR_NAME" /> amb <ph name="TABS_COUNT_MANY" /> pestanyes.}}</translation>
 <translation id="5556417849629758491">Consulta la informació de la botiga, opció disponible a prop de la part superior de la pantalla</translation>
 <translation id="5627941783489838464">Cap actualització de pestanyes</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> enllaç de Chrome}other{<ph name="TABS_COUNT_MANY" /> enllaços de Chrome}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{<ph name="TABS_COUNT_ONE" /> enllaç de Saulium}other{<ph name="TABS_COUNT_MANY" /> enllaços de Saulium}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Mou la pestanya cap a l'esquerra}other{Mou les pestanyes cap a l'esquerra}}</translation>
 <translation id="5746204836956568669">Vols agrupar <ph name="NUMBER_OF_TABS" /> pestanyes per treballar més ràpidament?</translation>
 <translation id="5773295109010386583">Tanca automàticament els elements inactius</translation>

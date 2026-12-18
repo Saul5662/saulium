@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{ပြီးခဲ့သော <ph name="NUM_WEEKS_ONE" /> ပတ်က ပြုလုပ်ထားသည်}other{ပြီးခဲ့သော <ph name="NUM_WEEKS_MANY" /> ပတ်က ပြုလုပ်ထားသည်}}</translation>
 <translation id="1063300264396686489">အခြားစက်များမှ တဘ်အုပ်စုများကို အလိုအလျောက်ဖွင့်ရန်</translation>
 <translation id="1075622780330595106">သင်၏တဘ် <ph name="NUMBER_OF_TABS" /> ခုကို နောက်ပိုင်းတွင် အသုံးပြုမထားပါ။ ၎င်းတို့ကို ပိတ်မလား။</translation>
-<translation id="1089791933924803646">အခြားအက်ပ်များတွင် Chrome အကြံပြုချက်များ ရယူရန်</translation>
+<translation id="3809566496325030709">အခြားအက်ပ်များတွင် Saulium အကြံပြုချက်များ ရယူရန်</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{ပြီးခဲ့သော <ph name="NUM_YEARS_ONE" /> လက ပြုလုပ်ထားသည်}other{ပြီးခဲ့သော <ph name="NUM_YEARS_MANY" /> လက ပြုလုပ်ထားသည်}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{အသုံးမပြုသော တဘ်နှင့် အုပ်စုများကို ၁ လအကြာတွင် ပိတ်ပါမည်}other{အသုံးမပြုသော တဘ်နှင့် အုပ်စုများကို <ph name="MONTH_COUNT_MANY" /> လအကြာတွင် ပိတ်ပါမည်}}</translation>
 <translation id="1173894706177603556">အမည်ပြောင်းရန်</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">မျက်နှာပြင်ပြည့် ဇယားကွက်ကို ဝှက်ရန်</translation>
 <translation id="5076161749301278626">ဆိုင်အကြောင်း သုံးသပ်ချက်များ ကြည့်မလား။</translation>
 <translation id="5161254044473106830">ခေါင်းစီးလိုအပ်သည်</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome သည် အသုံးမပြုသော တဘ်နှင့် တဘ်အုပ်စုများကို <ph name="AUTO_DELETE_DELAY_ONE" /> လအကြာတွင် အလိုအလျောက် ပိတ်သည်။ ၎င်းကို ဆက်တင်များတွင် ပြောင်းနိုင်သည်။}other{Chrome သည် အသုံးမပြုသော တဘ်နှင့် တဘ်အုပ်စုများကို <ph name="AUTO_DELETE_DELAY_MANY" /> လအကြာတွင် အလိုအလျောက် ပိတ်သည်။ ၎င်းကို ဆက်တင်များတွင် ပြောင်းနိုင်သည်။}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium သည် အသုံးမပြုသော တဘ်နှင့် တဘ်အုပ်စုများကို <ph name="AUTO_DELETE_DELAY_ONE" /> လအကြာတွင် အလိုအလျောက် ပိတ်သည်။ ၎င်းကို ဆက်တင်များတွင် ပြောင်းနိုင်သည်။}other{Saulium သည် အသုံးမပြုသော တဘ်နှင့် တဘ်အုပ်စုများကို <ph name="AUTO_DELETE_DELAY_MANY" /> လအကြာတွင် အလိုအလျောက် ပိတ်သည်။ ၎င်းကို ဆက်တင်များတွင် ပြောင်းနိုင်သည်။}}</translation>
 <translation id="5254233580564156835">မှတ်ဉာဏ် အသုံးပြုမှု- <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">သင့်နောက်ဆုံးတဘ်</translation>
 <translation id="5380159289133845234">မိတ္တူပွားတဘ်များ သိမ်းဆည်းခြင်း</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{တဘ် <ph name="TABS_COUNT_ONE" /> ခု၊ <ph name="COLOR_NAME" /> ရောင်ဖြင့် တဘ်အုပ်စုကို ပိတ်ပါ။}other{တဘ် <ph name="TABS_COUNT_MANY" /> ခု၊ <ph name="COLOR_NAME" /> ရောင်ဖြင့် တဘ်အုပ်စုကို ပိတ်ပါ။}}</translation>
 <translation id="5556417849629758491">ဆိုင်အချက်အလက် ကြည့်ရန် ရွေးချယ်စရာကို ဖန်သားပြင်ထိပ်ပိုင်းအနီးတွင် ရနိုင်သည်</translation>
 <translation id="5627941783489838464">တဘ်အပ်ဒိတ် မရှိပါ</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chrome ထံမှ လင့်ခ် <ph name="TABS_COUNT_ONE" /> ခု}other{Chrome ထံမှ လင့်ခ် <ph name="TABS_COUNT_MANY" /> ခု}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Saulium ထံမှ လင့်ခ် <ph name="TABS_COUNT_ONE" /> ခု}other{Saulium ထံမှ လင့်ခ် <ph name="TABS_COUNT_MANY" /> ခု}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{တဘ်ကို ဘယ်သို့ရွှေ့ရန်}other{တဘ်များကို ဘယ်သို့ရွှေ့ရန်}}</translation>
 <translation id="5746204836956568669">ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်ရန် တဘ် <ph name="NUMBER_OF_TABS" /> ခုကို အုပ်စုဖွဲ့မလား။</translation>
 <translation id="5773295109010386583">အသုံးမပြုသော တဘ်များကို အလိုအလျောက်ပိတ်ရန်</translation>

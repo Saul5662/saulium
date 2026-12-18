@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – host</translation>
 <translation id="1521655867290435174">Google Sheets</translation>
 <translation id="1556189134700913550">Apply to all</translation>
-<translation id="1561842594491319104">Chrome devices</translation>
+<translation id="1240489054728408376">Saulium devices</translation>
 <translation id="1572585716423026576">Set as wallpaper</translation>
 <translation id="1576937952766665062">Bangla transliteration</translation>
 <translation id="1577977504532381335">Review admin policy</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portuguese with US International keyboard</translation>
 <translation id="1629521517399325891">User certificate is not available for network authentication.</translation>
 <translation id="1641780993263690097">Chinese Pinyin</translation>
-<translation id="164969095109328410">Chrome device</translation>
+<translation id="5082043795038005267">Saulium device</translation>
 <translation id="1661207570040737402">You’ve used all of your shared drive Google Workspace storage.</translation>
 <translation id="1661867754829461514">PIN missing</translation>
 <translation id="166439687370499867">Changing shared network configurations is not allowed</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Syncing</translation>
 <translation id="9099674669267916096">Page count</translation>
 <translation id="9100610230175265781">Passphrase required</translation>
-<translation id="9110990317705400362">We're constantly looking for ways to make your browsing safer. Previously, any website could prompt you to add an extension into your browser. In the latest versions of Google Chrome, you must explicitly tell Chrome that you want to install these extensions by adding them through the Extensions page. <ph name="BEGIN_LINK" />Learn more<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">We're constantly looking for ways to make your browsing safer. Previously, any website could prompt you to add an extension into your browser. In the latest versions of Saulium, you must explicitly tell Saulium that you want to install these extensions by adding them through the Extensions page. <ph name="BEGIN_LINK" />Learn more<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Unlock</translation>
 <translation id="9116909380156770361">File transfer to <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Codec</translation>

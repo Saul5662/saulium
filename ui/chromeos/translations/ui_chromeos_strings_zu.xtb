@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> - Umsingathi</translation>
 <translation id="1521655867290435174">Amashidi we-Google</translation>
 <translation id="1556189134700913550">Sebenzisa kukho konke</translation>
-<translation id="1561842594491319104">Amadivayisi e-Chrome</translation>
+<translation id="1240489054728408376">Amadivayisi e-Saulium</translation>
 <translation id="1572585716423026576">Setha njengephephadonga</translation>
 <translation id="1576937952766665062">Ukuguqulwa kwamaletha ngesi-Bangla</translation>
 <translation id="1577977504532381335">Buyekeza inqubomgomo yomqondisi</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">Portuguese nge-US International keyboard</translation>
 <translation id="1629521517399325891">Isitifiketi somsebenzisi asitholakali ukufakazela ubuqiniso inethiwekhi.</translation>
 <translation id="1641780993263690097">Chinese Pinyin</translation>
-<translation id="164969095109328410">Idivivayisi ye-Chrome</translation>
+<translation id="5082043795038005267">Idivivayisi ye-Saulium</translation>
 <translation id="1661207570040737402">Usebenzise sonke isitoreji sakho se-Shared Drive ye-Google Workspace.</translation>
 <translation id="1661867754829461514">Iphinikhodi ayikho</translation>
 <translation id="166439687370499867">Ukushintsha ukulungiselelwa kwenethiwekhi okwabiwe akuvunyelwe</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Iyavumelanisa</translation>
 <translation id="9099674669267916096">Ukubalwa kwekhasi</translation>
 <translation id="9100610230175265781">Kudingeka umushwana wokungena</translation>
-<translation id="9110990317705400362">Sibheka izindlela zokwenza ukuphequlula kwakho kuphephe. Ngaphambilini, noma iyiphi iwebhusayithi ingakukhomba ukuthi ungeze isandiso kusiphequluli sakho. Kuzinguqulo zakamuva ze-Google Chrome, kufanele utshele ngokusobala i-Chrome ukuthi ufuna ukufaka lezi zelulo ngokuzingeza ngekhasi lezandiso. <ph name="BEGIN_LINK" />Funda kabanzi<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Sibheka izindlela zokwenza ukuphequlula kwakho kuphephe. Ngaphambilini, noma iyiphi iwebhusayithi ingakukhomba ukuthi ungeze isandiso kusiphequluli sakho. Kuzinguqulo zakamuva ze-Saulium, kufanele utshele ngokusobala i-Saulium ukuthi ufuna ukufaka lezi zelulo ngokuzingeza ngekhasi lezandiso. <ph name="BEGIN_LINK" />Funda kabanzi<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Vula</translation>
 <translation id="9116909380156770361">Ukudlulisela ifayela ku-<ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">I-Codec</translation>

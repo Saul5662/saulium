@@ -4,7 +4,7 @@
 <translation id="1049697408958544531">{NUM_WEEKS,plural, =1{<ph name="NUM_WEEKS_ONE" /> апта мурун түзүлдү}other{<ph name="NUM_WEEKS_MANY" /> апта мурун түзүлдү}}</translation>
 <translation id="1063300264396686489">Башка түзмөктөрдөгү өтмөк топторун автоматтык түрдө ачуу</translation>
 <translation id="1075622780330595106">Өтмөктөрүңүздүн <ph name="NUMBER_OF_TABS" /> акыркы убакта колдонулган жок. Алар жабылсынбы?</translation>
-<translation id="1089791933924803646">Башка колдонмолордо Chrome сунуштарын алыңыз</translation>
+<translation id="3809566496325030709">Башка колдонмолордо Saulium сунуштарын алыңыз</translation>
 <translation id="1092908249939127748">{NUM_MONTHS,plural, =1{<ph name="NUM_YEARS_ONE" /> жыл мурун түзүлдү}other{<ph name="NUM_YEARS_MANY" /> жыл мурун түзүлдү}}</translation>
 <translation id="1137385688780024041">{DAY_COUNT,plural, =1{Жигерсиз өтмөктөр жана өтмөк топтору 1 айдын ичинде жабылат}other{Жигерсиз өтмөктөр жана өтмөк топтору <ph name="MONTH_COUNT_MANY" /> айдын ичинде жабылат}}</translation>
 <translation id="1173894706177603556">Атын өзгөртүү</translation>
@@ -133,7 +133,7 @@
 <translation id="5073204694187207510">Толук экран торчосун жашыруу</translation>
 <translation id="5076161749301278626">Дүкөн жөнүндө жазылган сын-пикирлерди көрөсүзбү?</translation>
 <translation id="5161254044473106830">Аталышы керек</translation>
-<translation id="524477996738997490">{AUTO_DELETE_DELAY,plural, =1{Chrome <ph name="AUTO_DELETE_DELAY_ONE" /> ай өткөндөн кийин иштебей калган өтмөктөр менен өтмөктөрдүн топторун автоматтык түрдө жабат. Муну параметрлерден өзгөртсөңүз болот.}other{Chrome <ph name="AUTO_DELETE_DELAY_MANY" /> ай өткөндөн кийин иштебей калган өтмөктөр менен өтмөктөрдүн топторун автоматтык түрдө жабат. Муну параметрлерден өзгөртсөңүз болот.}}</translation>
+<translation id="977918698266214090">{AUTO_DELETE_DELAY,plural, =1{Saulium <ph name="AUTO_DELETE_DELAY_ONE" /> ай өткөндөн кийин иштебей калган өтмөктөр менен өтмөктөрдүн топторун автоматтык түрдө жабат. Муну параметрлерден өзгөртсөңүз болот.}other{Saulium <ph name="AUTO_DELETE_DELAY_MANY" /> ай өткөндөн кийин иштебей калган өтмөктөр менен өтмөктөрдүн топторун автоматтык түрдө жабат. Муну параметрлерден өзгөртсөңүз болот.}}</translation>
 <translation id="5254233580564156835">Эстутумдун колдонулушу: <ph name="MEMORY_USAGE" /></translation>
 <translation id="5339733443032484186">Акыркы өтмөгүңүз</translation>
 <translation id="5380159289133845234">Кайталанма өтмөктөрдү архивдөө</translation>
@@ -144,7 +144,7 @@
 <translation id="5551694449008560081">{NUMBER_OF_TABS,plural, =1{<ph name="TABS_COUNT_ONE" /> өтмөктөн турган өтмөктөр тобун жабуу, түсү: <ph name="COLOR_NAME" />.}other{<ph name="TABS_COUNT_MANY" /> өтмөктөн турган өтмөктөр тобун жабуу, түсү: <ph name="COLOR_NAME" />.}}</translation>
 <translation id="5556417849629758491">Дүкөн тууралуу маалыматты көрүңүз. Параметр экрандын жогору жагында берилген</translation>
 <translation id="5627941783489838464">Өтмөктөрдө жаңыртуу жок</translation>
-<translation id="5656738671621697952">{TABS_COUNT,plural, =1{Chrome'дон <ph name="TABS_COUNT_ONE" /> шилтеме}other{Chrome'дон <ph name="TABS_COUNT_MANY" /> шилтеме}}</translation>
+<translation id="1062239173468783680">{TABS_COUNT,plural, =1{Saulium'дон <ph name="TABS_COUNT_ONE" /> шилтеме}other{Saulium'дон <ph name="TABS_COUNT_MANY" /> шилтеме}}</translation>
 <translation id="5740354908255726955">{TAB_COUNT,plural, =1{Өтмөктү солго жылдыруу}other{Өтмөктөрдү солго жылдыруу}}</translation>
 <translation id="5746204836956568669">Тезирээк иштөө үчүн <ph name="NUMBER_OF_TABS" /> өтмөктү топтоштурасызбы?</translation>
 <translation id="5773295109010386583">Жигерсиз өтмөктөр автоматтык түрдө жабылсын</translation>

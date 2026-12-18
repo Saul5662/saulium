@@ -67,7 +67,7 @@
 <translation id="1515909359182093592"><ph name="INPUT_LABEL" /> – host</translation>
 <translation id="1521655867290435174">Google'i arvutustabelid</translation>
 <translation id="1556189134700913550">Rakenda kõigil</translation>
-<translation id="1561842594491319104">Chrome'i seadmed</translation>
+<translation id="1240489054728408376">Saulium'i seadmed</translation>
 <translation id="1572585716423026576">Taustapildiks määramine</translation>
 <translation id="1576937952766665062">bengali, transliteratsioon</translation>
 <translation id="1577977504532381335">Vaadake administraatori reegel üle</translation>
@@ -79,7 +79,7 @@
 <translation id="162175252992296058">portugali USA, rahvusvahelise klaviatuuriga</translation>
 <translation id="1629521517399325891">Kasutaja sertifikaat pole võrgu autentimiseks saadaval.</translation>
 <translation id="1641780993263690097">hiina, pinyin</translation>
-<translation id="164969095109328410">Chrome'i seade</translation>
+<translation id="5082043795038005267">Saulium'i seade</translation>
 <translation id="1661207570040737402">Olete kasutanud ära kogu oma jagatud ketta Google Workspace'i salvestusruumi.</translation>
 <translation id="1661867754829461514">PIN-kood puudub</translation>
 <translation id="166439687370499867">Jagatud võrgu seadistuste muutmine ei ole lubatud</translation>
@@ -1067,7 +1067,7 @@
 <translation id="9086302186042011942">Sünkroonimine</translation>
 <translation id="9099674669267916096">Lehtede arv</translation>
 <translation id="9100610230175265781">Parool on vajalik</translation>
-<translation id="9110990317705400362">Otsime alati võimalusi, kuidas muuta sirvimine veelgi turvalisemaks. Varem võis iga veebisait paluda teil lisada brauserisse laiendusi. Google Chrome'i uusimas versioonis peate Chrome'ile selgelt ütlema, et soovite neid laiendusi installida, lisades need lehe Laiendused kaudu. <ph name="BEGIN_LINK" />Lisateave<ph name="END_LINK" /></translation>
+<translation id="4773802865790448273">Otsime alati võimalusi, kuidas muuta sirvimine veelgi turvalisemaks. Varem võis iga veebisait paluda teil lisada brauserisse laiendusi. Saulium'i uusimas versioonis peate Saulium'ile selgelt ütlema, et soovite neid laiendusi installida, lisades need lehe Laiendused kaudu. <ph name="BEGIN_LINK" />Lisateave<ph name="END_LINK" /></translation>
 <translation id="9111102763498581341">Ava lukk</translation>
 <translation id="9116909380156770361">Failide edastamine sihtkohta: <ph name="RESTRICTED_COMPONENTS" /></translation>
 <translation id="912419004897138677">Kodek</translation>

@@ -39,14 +39,14 @@
 <translation id="1202112913213080585">取消</translation>
 <translation id="1206619573307042055">marquee</translation>
 <translation id="1207086294218137981">冇下一個第 4 級標題</translation>
-<translation id="1212770441379271564">以下這些快速鍵並非 ChromeVox 指令，但非常實用，可協助您善用 Chrome。
+<translation id="930352430233493729">以下這些快速鍵並非 ChromeVox 指令，但非常實用，可協助您善用 Saulium。
     如要透過操作項目 (例如按鈕和連結) 向前導覽，請按 Tab 鍵；如要向後導覽，請按 Shift + Tab 鍵。
-    如要進入 Chrome 瀏覽器的網址方塊 (亦稱為網址列)，請按 Control + L 鍵。
+    如要進入 Saulium 瀏覽器的網址方塊 (亦稱為網址列)，請按 Control + L 鍵。
     如要自動開啟並前往新分頁，請按 Control + T 鍵 (游標會移至網址列)。
     如要關閉分頁，請按 Control + W 鍵。
     如要移至下一個開啟的分頁，請使用 Control + Tab 鍵。
-    如要開啟 Chrome 瀏覽器選單，請按 Alt + F 鍵。</translation>
-<translation id="1213216066620407844">ChromeVox：為 Chrome 提供語音朗讀功能</translation>
+    如要開啟 Saulium 瀏覽器選單，請按 Alt + F 鍵。</translation>
+<translation id="660094910183740780">ChromeVox：為 Saulium 提供語音朗讀功能</translation>
 <translation id="1225969361094801578">深岩灰色</translation>
 <translation id="122928249241119550">移去上一句句子</translation>
 <translation id="1230503547248836149">選取範圍的開頭</translation>
@@ -255,7 +255,7 @@
 <translation id="2598495320872286378">文法錯誤</translation>
 <translation id="2603828437139726540">移到下一個字元</translation>
 <translation id="2619052155095999743">插入</translation>
-<translation id="2619344480613750862">您亦可在螢幕畫面的各個部分之間移動，例如在啟動器、捷徑列和 Chrome 分頁之間移動。如要移至下一個部分，請以四指由左至右滑動。立即試試，然後再繼續吧。</translation>
+<translation id="6862285010967381303">您亦可在螢幕畫面的各個部分之間移動，例如在啟動器、捷徑列和 Saulium 分頁之間移動。如要移至下一個部分，請以四指由左至右滑動。立即試試，然後再繼續吧。</translation>
 <translation id="2624431853467395961">開啟學習模式</translation>
 <translation id="2626530649491650971">可按一下</translation>
 <translation id="263637551280112393">㩒一下搜尋鍵 + Shift + 空格鍵</translation>
@@ -998,7 +998,7 @@
 <translation id="7505149250476994901">先說「大寫」再讀出字母</translation>
 <translation id="7533226154149229506">淺金菊黃色</translation>
 <translation id="7543255924852002459">捨棄標籤</translation>
-<translation id="7552432549459840808">實用的 Chrome 快速鍵</translation>
+<translation id="4968346463330219220">實用的 Saulium 快速鍵</translation>
 <translation id="7553679324939294712">喺<ph name="BEFORE_PHRASE" />前面插入<ph name="INSERT_PHRASE" /></translation>
 <translation id="7564773684901619629">.input {$$COUNT :number} .match $$COUNT 1{{個單引號}} *{{{$$COUNT} 個單引號}}</translation>
 <translation id="7569983096843329377">黑色</translation>
