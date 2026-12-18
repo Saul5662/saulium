@@ -1,0 +1,65 @@
+# GN args for a Saulium build. Copy to out/<dir>/args.gn, then `gn gen out/<dir>`.
+# arm64 is for phones; for the x86_64 emulator change target_cpu to "x64".
+#
+# Required for the build to work at all, or for Saulium to be Saulium:
+#   enable_desktop_android_extensions, enable_webui_ntp, enable_guest_view,
+#   enable_platform_apps, proprietary_codecs, ffmpeg_branding.
+# Everything else is local build speed and can be changed freely.
+
+target_os = "android"
+target_cpu = "arm64"
+
+is_debug = false
+is_component_build = false
+incremental_install = false
+
+symbol_level = 0
+blink_symbol_level = 0
+v8_symbol_level = 0
+
+# Off, not "build_server". Even offloaded, chrome_java__errorprone is one javac over
+# the whole target and cannot be parallelised; with the daemon up it merely runs
+# alongside other steps, so when it is the last thing left the build waits for it.
+# Off removes it entirely. Cost: NullAway and errorprone no longer run, so nullability
+# and unused-parameter mistakes reach the device instead of the compiler.
+#
+# To audit a change before shipping it, set this to "on" — NOT "build_server". "on"
+# runs analysis as blocking build steps so the result is in the log you are reading;
+# "build_server" hands it to a daemon and reports success while the job is still
+# queued, which reads as a clean run and is not one. Measured 2026-08-16: chrome_java
+# under "on" takes ~6m30s. Put it back to "off" afterwards.
+android_static_analysis = "off"
+treat_warnings_as_errors = false
+
+enable_desktop_android_extensions = true
+
+# Ultimatum's extensions-on-Android work pulls desktop WebUI targets (the NTP,
+# and lottie through ui/webui/resources) into an Android build. Those targets
+# assert this flag, which otherwise defaults on only for is_desktop_android, so
+# gn fails before compiling anything.
+enable_webui_ntp = true
+enable_guest_view = true
+enable_platform_apps = false
+
+# H.264/AAC/MP4 for <video> and MediaSource. Without these, sites that serve
+# only H.264 (most of them) fail to play; open-source Chromium defaults off.
+# ffmpeg_branding selects ffmpeg's codec configuration, not a display name:
+# third_party/ffmpeg/ffmpeg_options.gni asserts it is "Chromium" or "Chrome",
+# and "Chrome" is the set that includes H.264 and AAC.
+proprietary_codecs = true
+ffmpeg_branding = "Chrome"
+
+cc_wrapper = "ccache"
+
+# Local iteration speed. Measured 2026-08-16 on this tree: android lint took 324s
+# and R8 (proguard) 185s per build, together most of a ~6 minute build. Neither is
+# parallelisable and neither catches anything javac and errorprone do not.
+#
+# is_java_debug is what actually disables R8: chrome_public_apk_tmpl.gni only sets
+# proguard_enabled under !is_java_debug. It also leaves class names unobfuscated,
+# which makes logcat readable, and turns on enable_java_asserts — so an `assert`
+# that upstream expects to be stripped will fire here.
+#
+# Flip both back for a release-shaped build.
+disable_android_lint = true
+is_java_debug = true

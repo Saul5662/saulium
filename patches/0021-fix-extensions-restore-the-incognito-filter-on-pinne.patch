@@ -1,0 +1,88 @@
+From 26e0ef218101f63176f9e7e62449d34e87f60f84 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 16:48:23 +0000
+Subject: [PATCH 21/36] fix(extensions): restore the incognito filter on pinned
+ toolbar actions
+
+The 159 rebase dropped the filter and the bool parameter with it, leaving
+GetPinnedActionIds() returning a span of every pinned id. The Java side still
+declares getPinnedActionIds(self, boolean incognito) with
+@JniType("std::vector<std::string>"), so jni_zero had no matching native
+method and would not have compiled.
+
+Restore the parameter and the filter, keeping 159's new CanShowActionsInToolbar
+guard. An extension the user has not allowed in incognito stays pinned but must
+not appear in an incognito window's toolbar.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../extensions/extensions_toolbar_android.cc    | 17 ++++++++++++++---
+ .../extensions/extensions_toolbar_android.h     |  7 ++++++-
+ 2 files changed, 20 insertions(+), 4 deletions(-)
+
+diff --git a/chrome/browser/ui/android/extensions/extensions_toolbar_android.cc b/chrome/browser/ui/android/extensions/extensions_toolbar_android.cc
+index aca17ff557c61..943d56769a424 100644
+--- a/chrome/browser/ui/android/extensions/extensions_toolbar_android.cc
++++ b/chrome/browser/ui/android/extensions/extensions_toolbar_android.cc
+@@ -22,6 +22,7 @@
+ #include "chrome/browser/ui/toolbar/toolbar_actions_model.h"
+ #include "content/public/browser/web_contents.h"
+ #include "extensions/browser/extension_registry.h"
++#include "extensions/browser/extension_util.h"
+ #include "extensions/browser/permissions_manager.h"
+ #include "third_party/jni_zero/default_conversions.h"
+ #include "third_party/jni_zero/jni_zero.h"
+@@ -266,12 +267,22 @@ ExtensionsToolbarAndroid::GetAllActionIds() {
+   return toolbar_view_model_->GetAllActionIds();
+ }
+ 
+-base::span<const ToolbarActionsModel::ActionId>
+-ExtensionsToolbarAndroid::GetPinnedActionIds() {
++std::vector<ToolbarActionsModel::ActionId>
++ExtensionsToolbarAndroid::GetPinnedActionIds(bool incognito) {
+   if (!ToolbarActionsModel::CanShowActionsInToolbar(*browser_)) {
+     return {};
+   }
+-  return toolbar_view_model_->GetPinnedActionIds();
++  std::vector<ToolbarActionsModel::ActionId> actions;
++  for (const ToolbarActionsModel::ActionId& id :
++       toolbar_view_model_->GetPinnedActionIds()) {
++    // An extension the user has not allowed in incognito must not appear in an
++    // incognito window's toolbar, even though it stays pinned.
++    if (!incognito ||
++        extensions::util::IsIncognitoEnabled(id, browser_->GetProfile())) {
++      actions.push_back(id);
++    }
++  }
++  return actions;
+ }
+ 
+ namespace {
+diff --git a/chrome/browser/ui/android/extensions/extensions_toolbar_android.h b/chrome/browser/ui/android/extensions/extensions_toolbar_android.h
+index e1ecad09b973e..d342a77ec0238 100644
+--- a/chrome/browser/ui/android/extensions/extensions_toolbar_android.h
++++ b/chrome/browser/ui/android/extensions/extensions_toolbar_android.h
+@@ -7,6 +7,8 @@
+ 
+ #include "base/android/jni_android.h"
+ #include "base/android/scoped_java_ref.h"
++#include <vector>
++
+ #include "base/containers/span.h"
+ #include "base/memory/raw_ptr.h"
+ #include "base/scoped_observation.h"
+@@ -80,7 +82,10 @@ class ExtensionsToolbarAndroid : public ExtensionsToolbarViewModel::Delegate,
+                    int canvas_height_dp,
+                    float scale_factor);
+   base::span<const ToolbarActionsModel::ActionId> GetAllActionIds();
+-  base::span<const ToolbarActionsModel::ActionId> GetPinnedActionIds();
++  // Returns a new vector rather than a span: the pinned ids are filtered by
++  // whether the extension is enabled in incognito, so there is no underlying
++  // container to point at.
++  std::vector<ToolbarActionsModel::ActionId> GetPinnedActionIds(bool incognito);
+   jni_zero::ScopedJavaLocalRef<jobject> GetMenuButtonState(
+       JNIEnv* env,
+       content::WebContents* web_contents,
+-- 
+2.56.1
+

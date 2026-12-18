@@ -1,7 +1,7 @@
 From 5f724676ce74ed0e6dc320eaa21e37ba3f1b6697 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 16 Aug 2026 17:50:50 +0100
-Subject: [PATCH 12/19] feat(backup): add SFTP, a destination settings screen,
+Subject: [PATCH 13/36] feat(backup): add SFTP, a destination settings screen,
  and two-factor restore
 
 Backups can now be sent somewhere. Three transports are selectable and testable
@@ -11279,4 +11279,7 @@ B72W^<
 
 literal 0
 HcmV?d00001
+
+-- 
+2.56.1
 

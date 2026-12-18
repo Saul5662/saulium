@@ -1,7 +1,7 @@
 From ad5d9cc6c9692ad657f242b9c6be4b521f9b6d91 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:51:21 +0100
-Subject: [PATCH 04/19] feat(settings): export and import the whole profile as
+Subject: [PATCH 05/36] feat(settings): export and import the whole profile as
  a zip
 
 Google sync is unavailable to third-party Chromium builds, so there was no way
@@ -451,3 +451,6 @@ index 0000000000000..501cbabe9f8ae
 +        PostTask.postTask(TaskTraits.UI_DEFAULT, () -> toast(message));
 +    }
 +}
+-- 
+2.56.1
+

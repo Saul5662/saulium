@@ -1,0 +1,39 @@
+From b545a5668631075c36c7bba6d7d1ad9509f72fa5 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 18:41:10 +0000
+Subject: [PATCH 26/36] fix(search): restore the guarded ThemeServiceObserver
+ include
+
+The fork commented out the '#if !BUILDFLAG(IS_ANDROID)' and the include below
+it but left the '#endif' live, which closed the include guard at line 34 and
+left the header with an unbalanced '#endif without #if'.
+
+The guard upstream already does the right thing: InstantService only derives
+from ThemeServiceObserver on non-Android, and the two AddObserver/RemoveObserver
+calls in the .cc are inside the same guard, so Android never needs the type.
+Restore upstream's form rather than commenting the stray #endif, which also
+keeps a desktop build of this fork working.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ chrome/browser/search/instant_service.h | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/chrome/browser/search/instant_service.h b/chrome/browser/search/instant_service.h
+index 692b558c15afd..8fc0b0390fbdd 100644
+--- a/chrome/browser/search/instant_service.h
++++ b/chrome/browser/search/instant_service.h
+@@ -29,8 +29,8 @@
+ #include "ui/native_theme/native_theme_observer.h"
+ #include "url/gurl.h"
+ 
+-// #if !BUILDFLAG(IS_ANDROID)
+-// #include "chrome/browser/themes/theme_service_observer.h"
++#if !BUILDFLAG(IS_ANDROID)
++#include "chrome/browser/themes/theme_service_observer.h"
+ #endif
+ 
+ class InstantServiceObserver;
+-- 
+2.56.1
+

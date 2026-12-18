@@ -1,0 +1,45 @@
+From c9dd883d5712b9cf7de43b35885466b914920ea6 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 18:28:19 +0000
+Subject: [PATCH 23/36] fix(webrequest): follow 159's rename of the per-profile
+ request id
+
+159 split InProgressRequest's request ids into three members, renaming the
+per-BrowserContext uint64 'request_id_' to 'profile_request_id_' and
+'network_service_request_id_' to 'request_id_for_network_service_'.
+
+The fork's HandleBlockingResponse() still traced the old name, which no longer
+exists. Same type, same meaning - the id the WebRequest API uses to identify a
+request across event callbacks - so this is a rename, not a behaviour change.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../web_request/web_request_proxying_url_loader_factory.cc   | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+diff --git a/extensions/browser/api/web_request/web_request_proxying_url_loader_factory.cc b/extensions/browser/api/web_request/web_request_proxying_url_loader_factory.cc
+index 5f6838427c7bd..f62dcd65376ed 100644
+--- a/extensions/browser/api/web_request/web_request_proxying_url_loader_factory.cc
++++ b/extensions/browser/api/web_request/web_request_proxying_url_loader_factory.cc
+@@ -810,7 +810,7 @@ void WebRequestProxyingURLLoaderFactory::InProgressRequest::
+       "WebRequestProxyingURLLoaderFactory::InProgressRequest::"
+       "HandleResponse",
+       TRACE_ID_WITH_SCOPE(kWebRequestProxyingURLLoaderFactoryScope,
+-                          TRACE_ID_LOCAL(request_id_)),
++                          TRACE_ID_LOCAL(profile_request_id_)),
+       TRACE_EVENT_FLAG_FLOW_IN | TRACE_EVENT_FLAG_FLOW_OUT);
+ 
+ 
+@@ -848,7 +848,8 @@ void WebRequestProxyingURLLoaderFactory::InProgressRequest::
+   target_client_->OnComplete(network::URLLoaderCompletionStatus(net::OK));
+ 
+   // Deletes |this|.
+-  // factory_->RemoveRequest(network_service_request_id_, request_id_);
++  // factory_->RemoveRequest(request_id_for_network_service_,
++  //                         profile_request_id_);
+ }
+ 
+ void WebRequestProxyingURLLoaderFactory::InProgressRequest::
+-- 
+2.56.1
+

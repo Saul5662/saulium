@@ -1,0 +1,33 @@
+From 0af2e2a69de92fa9fe0e0c9fd72b1b37a6e09a5b Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 18:14:32 +0000
+Subject: [PATCH 22/36] fix(build): restore the return in
+ ChromeAndroidTaskTrackerFactory
+
+The port commented the method body out entirely, leaving a non-void method with
+no return statement, which failed javac.
+
+At 151 the fork kept this return live and commented only the conditional around
+it, so the method always returned the impl. 159 ships exactly that unconditional
+return, so taking upstream's body preserves the fork's behaviour.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ .../ui/browser_window/ChromeAndroidTaskTrackerFactory.java      | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/chrome/browser/ui/browser_window/internal/android/java/src/org/chromium/chrome/browser/ui/browser_window/ChromeAndroidTaskTrackerFactory.java b/chrome/browser/ui/browser_window/internal/android/java/src/org/chromium/chrome/browser/ui/browser_window/ChromeAndroidTaskTrackerFactory.java
+index d74fabc323b9e..5742f9ba48634 100644
+--- a/chrome/browser/ui/browser_window/internal/android/java/src/org/chromium/chrome/browser/ui/browser_window/ChromeAndroidTaskTrackerFactory.java
++++ b/chrome/browser/ui/browser_window/internal/android/java/src/org/chromium/chrome/browser/ui/browser_window/ChromeAndroidTaskTrackerFactory.java
+@@ -14,6 +14,6 @@ public final class ChromeAndroidTaskTrackerFactory {
+ 
+     /** Obtains the singleton instance of {@link ChromeAndroidTaskTracker}. */
+     public static ChromeAndroidTaskTracker getInstance() {
+-        // return ChromeAndroidTaskTrackerImpl.getInstance();
++        return ChromeAndroidTaskTrackerImpl.getInstance();
+     }
+ }
+-- 
+2.56.1
+

@@ -1,7 +1,7 @@
 From aa55c28692e13268c1383533e69ca8854a7db1d6 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Fri, 18 Dec 2026 11:10:27 +0000
-Subject: [PATCH 15/19] Make packed snapshots restorable, and seal destination
+Subject: [PATCH 16/36] Make packed snapshots restorable, and seal destination
  credentials
 
 Restoring a packed (manifest v2) snapshot had never been run. It fails:
@@ -2408,3 +2408,6 @@ index 1b891f5b40a44..32e7060212666 100644
          Preference test = findPreference("backup_test_connection");
          if (test != null) test.setVisible(!TYPE_NONE.equals(type));
      }
+-- 
+2.56.1
+

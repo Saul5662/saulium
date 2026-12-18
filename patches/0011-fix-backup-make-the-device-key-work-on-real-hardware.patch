@@ -1,7 +1,7 @@
 From 961dbd7124b53000a8f1ded69a1f8aabcba69f65 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 16 Aug 2026 17:29:04 +0100
-Subject: [PATCH 10/19] fix(backup): make the device key work on real hardware
+Subject: [PATCH 11/36] fix(backup): make the device key work on real hardware
 
 Encrypting a backup worked; unlocking one with a fingerprint never did. Three
 faults, all of which only appear on a device, so none could have been caught by
@@ -270,3 +270,6 @@ index bf326a80012e6..0348df95a1830 100644
              postToast("Import failed: " + e.getMessage());
              return;
          } finally {
+-- 
+2.56.1
+

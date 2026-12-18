@@ -1,0 +1,51 @@
+From 37f159bf9c59e22086eb30f2742146ebd044ca25 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 19:24:02 +0000
+Subject: [PATCH 33/36] feat(extensions): keep Manifest V2 extensions
+ installable
+
+159 hard-codes ManifestV2Handler's ShouldDisableLegacyExtensions() to true, so
+every MV2 extension failed to load with 'Cannot install extension because it
+uses an unsupported manifest version.' The fork's earlier MV2 commit flipped
+feature flags that no longer exist and was dropped during the 151 rebase; this
+is the gate that replaced them.
+
+Both install (ShouldBlockExtensionInstallation) and enable
+(ShouldBlockExtensionEnable) consult this one function, and the MV2 runtime is
+still in the tree behind the testing override, so return false here.
+
+Verified on the x86_64 emulator with tools/mv2test: persistent background page,
+browserAction, blocking webRequest cancelling a request, tabs.executeScript and
+content scripts all work.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ extensions/browser/manifest_v2_handler.cc | 12 ++++++------
+ 1 file changed, 6 insertions(+), 6 deletions(-)
+
+diff --git a/extensions/browser/manifest_v2_handler.cc b/extensions/browser/manifest_v2_handler.cc
+index 5841d3dfbc888..5f0ee08b5957a 100644
+--- a/extensions/browser/manifest_v2_handler.cc
++++ b/extensions/browser/manifest_v2_handler.cc
+@@ -109,12 +109,12 @@ bool ManifestV2HandlerFactory::ServiceIsCreatedWithBrowserContext() const {
+ 
+ // Returns true if legacy extensions should be disabled.
+ bool ShouldDisableLegacyExtensions() {
+-  if (g_allow_mv2_for_testing) {
+-    // We allow legacy MV2 extensions for testing purposes.
+-    return false;
+-  }
+-
+-  return true;
++  // Saulium keeps Manifest V2 extensions working. Upstream hard-codes this to
++  // true (MV2 is past its deprecation), but the MV2 runtime is still in the
++  // tree behind g_allow_mv2_for_testing, and this is the single gate that both
++  // install (ShouldBlockExtensionInstallation) and enable
++  // (ShouldBlockExtensionEnable) consult.
++  return false;
+ }
+ 
+ }  // namespace
+-- 
+2.56.1
+

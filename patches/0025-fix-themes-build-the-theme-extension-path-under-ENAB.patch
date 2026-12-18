@@ -1,0 +1,377 @@
+From 739fdee15710be4e4f611e5afe987519dedea968 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 18:39:09 +0000
+Subject: [PATCH 25/36] fix(themes): build the theme-extension path under
+ ENABLE_EXTENSIONS_CORE
+
+At 151 this fork built browser_theme_pack.cc, theme_local_data_batch_uploader.cc
+and theme_syncable_service.cc unconditionally, and ThemeService::SetTheme had no
+preprocessor guard, so themes worked on Android.
+
+159 wrapped the theme-extension machinery in ENABLE_EXTENSIONS and moved those
+sources into an enable_extensions block, neither of which holds on Android. The
+port kept the fork's unconditional theme_syncable_service.cc, so it was compiled
+against a ThemeService that no longer declared SetTheme.
+
+Widen the guards to ENABLE_EXTENSIONS_CORE, which is defined as
+enable_extensions || enable_desktop_android_extensions and exists for exactly
+this. Dropping theme sync from Android would have built faster but would have
+cost a feature that worked at 151.
+
+Two things stay desktop-only on purpose: ShowThemeInstalledInfoBar, whose
+delegate lives in an enable_extensions-only target and whose call site this fork
+already comments out, and the stale-infobar hide in NotifyThemeChanged.
+
+Known gap, not addressed here: the syncer::THEMES ExtensionDataTypeController in
+chrome_sync_controller_builder.cc sits in a desktop-only block shared with APPS
+and WEB_APPS, so ThemeSyncableService is constructed on Android but no THEMES
+controller is registered and theme sync does not actually run.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ chrome/browser/themes/BUILD.gn                |  9 ++----
+ chrome/browser/themes/theme_helper.cc         |  4 +--
+ chrome/browser/themes/theme_service.cc        | 31 +++++++++++--------
+ chrome/browser/themes/theme_service.h         | 21 +++++++------
+ .../browser/themes/theme_service_factory.cc   |  6 ++--
+ chrome/browser/themes/theme_service_factory.h |  4 +--
+ 6 files changed, 40 insertions(+), 35 deletions(-)
+
+diff --git a/chrome/browser/themes/BUILD.gn b/chrome/browser/themes/BUILD.gn
+index 9f11ef4943f28..3a0975e5823b4 100644
+--- a/chrome/browser/themes/BUILD.gn
++++ b/chrome/browser/themes/BUILD.gn
+@@ -27,11 +27,6 @@ source_set("themes") {
+     "theme_service_factory.cc",
+     "theme_service_utils.cc",
+   ]
+-  # if (!is_android) {
+-    sources += [
+-      "theme_syncable_service.cc",
+-    ]
+-  # }
+ 
+   deps = [
+     "//chrome/browser:browser_process",
+@@ -87,7 +82,9 @@ source_set("themes") {
+     public_deps += [ "//extensions/common" ]
+     deps += [ "//extensions/browser" ]
+   }
+-  if (enable_extensions) {
++  # Ultimatum: the theme-extension machinery (theme packs, theme sync) is
++  # wanted on desktop-android, where only extensions_core is enabled.
++  if (enable_extensions_core) {
+     public += [
+       "browser_theme_pack.h",
+       "theme_local_data_batch_uploader.h",
+diff --git a/chrome/browser/themes/theme_helper.cc b/chrome/browser/themes/theme_helper.cc
+index 393dad03f1ca7..cea07609cd6d7 100644
+--- a/chrome/browser/themes/theme_helper.cc
++++ b/chrome/browser/themes/theme_helper.cc
+@@ -25,7 +25,7 @@
+ #include "ui/base/resource/resource_bundle.h"
+ #endif  // !BUILDFLAG(IS_ANDROID)
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ #include "chrome/browser/themes/browser_theme_pack.h"
+ #endif
+ 
+@@ -86,7 +86,7 @@ bool ThemeHelper::IsCustomTheme(const CustomThemeSupplier* theme_supplier) {
+ // static
+ bool ThemeHelper::HasCustomImage(int id,
+                                  const CustomThemeSupplier* theme_supplier) {
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   return BrowserThemePack::IsPersistentImageID(id) && theme_supplier &&
+          theme_supplier->HasCustomImage(id);
+ #else
+diff --git a/chrome/browser/themes/theme_service.cc b/chrome/browser/themes/theme_service.cc
+index 64d70ab5c1af9..2820f50e8b9d5 100644
+--- a/chrome/browser/themes/theme_service.cc
++++ b/chrome/browser/themes/theme_service.cc
+@@ -72,13 +72,12 @@
+ #include "ui/color/color_provider_manager.h"
+ #include "ui/native_theme/native_theme.h"
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ #include "base/scoped_observation.h"
+ // //chrome/browser/extensions already depends on //chrome/browser/themes, so
+ // these cannot be real deps without introducing a cycle. They are allowed via
+ // that target's allow_circular_includes_from, which is itself conditional.
+ #include "chrome/browser/extensions/extension_service.h"  // nogncheck
+-#include "chrome/browser/extensions/theme_installed_infobar_delegate.h"  // nogncheck
+ #include "chrome/browser/themes/browser_theme_pack.h"
+ #include "chrome/browser/themes/theme_syncable_service.h"
+ #include "extensions/browser/extension_file_task_runner.h"
+@@ -92,6 +91,10 @@
+ #include "extensions/common/extension_set.h"
+ #endif
+ 
++#if BUILDFLAG(ENABLE_EXTENSIONS)
++#include "chrome/browser/extensions/theme_installed_infobar_delegate.h"  // nogncheck
++#endif
++
+ #if BUILDFLAG(IS_LINUX)
+ #include "base/time/time.h"
+ #include "ui/linux/linux_ui.h"
+@@ -107,7 +110,7 @@ BASE_FEATURE(kCacheThemePrefs, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ namespace {
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ // Wait this many seconds after startup to garbage collect unused themes.
+ // Removing unused themes is done after a delay because there is no
+ // reason to do it at startup.
+@@ -405,7 +408,7 @@ void ThemeService::Init() {
+   // ThemeObserver should be constructed before calling
+   // OnExtensionServiceReady. Otherwise, the ThemeObserver won't be
+   // constructed in time to observe the corresponding events.
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   theme_observer_ = std::make_unique<ThemeObserver>(this);
+ 
+   extensions::ExtensionSystem::Get(profile_)->ready().Post(
+@@ -466,7 +469,7 @@ void ThemeService::Init() {
+ }
+ 
+ void ThemeService::Shutdown() {
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   theme_observer_.reset();
+   theme_syncable_service_.reset();
+ #endif
+@@ -494,7 +497,7 @@ bool ThemeService::ShouldUseCustomFrame() const {
+ #endif
+ }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ void ThemeService::SetTheme(const extensions::Extension* extension) {
+   DoSetTheme(extension, true);
+ }
+@@ -632,7 +635,7 @@ bool ThemeService::UsingPolicyTheme() const {
+   return profile_->GetPrefs()->IsManagedPreference(themes::kPolicyThemeColor);
+ }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ void ThemeService::RemoveUnusedThemes() {
+   // We do not want to garbage collect themes on startup (|ready_| is false).
+   // Themes will get garbage collected after |kRemoveUnusedThemesStartupDelay|.
+@@ -736,7 +739,7 @@ void ThemeService::BuildAutogeneratedThemeFromColor(SkColor color,
+   if (theme_supplier_) {
+     if (store_in_prefs) {
+       SetThemePrefsForColor(color);
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+       // Only disable previous extension theme if new theme is saved to prefs,
+       // otherwise there may be issues (ex. when unsetting managed theme).
+       if (previous_theme_id.has_value()) {
+@@ -973,7 +976,7 @@ bool ThemeService::GetIsBaseline() const {
+   return !GetUserColor().has_value() && !UsingAutogeneratedTheme();
+ }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ // static
+ void ThemeService::DisableThemePackForTesting() {
+   g_dont_write_theme_pack_for_testing = true;
+@@ -1064,7 +1067,7 @@ void ThemeService::ClearThemeData(bool reset_all_settings) {
+     NtpCustomBackgroundService::ResetNtpTheme(profile_);
+   }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   // Disable extension after modifying the prefs so that unloading the extension
+   // doesn't trigger |ClearThemeData| again.
+   if (previous_theme_id.has_value()) {
+@@ -1110,7 +1113,7 @@ void ThemeService::InitFromPrefs() {
+     return;
+   }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   PrefService* prefs = profile_->GetPrefs();
+   base::FilePath path = prefs->GetFilePath(prefs::kCurrentThemePackFilename);
+   // If we don't have a file pack, we're updating from an old version.
+@@ -1177,7 +1180,7 @@ void ThemeService::SwapThemeSupplier(
+   }
+ }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ void ThemeService::DoSetTheme(const extensions::Extension* extension,
+                               bool suppress_infobar) {
+   CHECK(extension->is_theme(), base::NotFatalUntil::M163);
+@@ -1318,7 +1321,9 @@ void ThemeService::OnThemeBuiltFromExtension(
+     // }
+   }
+ }
++#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ 
++#if BUILDFLAG(ENABLE_EXTENSIONS)
+ // static
+ void ThemeService::ShowThemeInstalledInfoBar(
+     Profile* profile,
+@@ -1472,7 +1477,7 @@ void ThemeService::SetThemePrefsForColor(SkColor color) {
+                                   kAutogeneratedThemeID);
+ }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ void ThemeService::SetThemePrefsForExtension(
+     const extensions::Extension* extension) {
+   ClearThemePrefs();
+diff --git a/chrome/browser/themes/theme_service.h b/chrome/browser/themes/theme_service.h
+index 295429ddb6565..52734d2ca6311 100644
+--- a/chrome/browser/themes/theme_service.h
++++ b/chrome/browser/themes/theme_service.h
+@@ -29,7 +29,7 @@
+ #include "ui/color/color_provider_key.h"
+ #include "ui/color/system_theme.h"
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ #include "extensions/common/extension_id.h"
+ #endif
+ 
+@@ -41,7 +41,7 @@ class ThemeServiceObserver;
+ class ThemeSyncableService;
+ // #endif
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ namespace extensions {
+ class Extension;
+ }  // namespace extensions
+@@ -244,7 +244,7 @@ class ThemeService : public KeyedService,
+   // extension images) are suppressed.
+   const ui::ThemeProvider& GetDefaultThemeProvider() const;
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   // This class keeps track of the number of existing |ThemeReinstaller|
+   // objects. When that number reaches 0 then unused themes will be deleted.
+   class ThemeReinstaller {
+@@ -261,13 +261,16 @@ class ThemeService : public KeyedService,
+     const raw_ptr<ThemeService> theme_service_;
+   };
+ 
++#if BUILDFLAG(ENABLE_EXTENSIONS)
+   // Displays the theme installed infobar for `profile` on the last active tab
+-  // using the modern centralized infobar framework.
++  // using the modern centralized infobar framework. Desktop only: the infobar
++  // framework it uses is not built on desktop-android.
+   static void ShowThemeInstalledInfoBar(
+       Profile* profile,
+       const std::string& theme_name,
+       const std::string& theme_id,
+       std::unique_ptr<ThemeReinstaller> prev_theme_reinstaller);
++#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
+ 
+   // Set the current theme to the theme defined in |extension|.
+   // |extension| must already be added to this profile's
+@@ -292,7 +295,7 @@ class ThemeService : public KeyedService,
+   static void DisableThemePackForTesting();
+ 
+   void ResetThemeSyncableServiceForTest();
+-#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
++#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ 
+  protected:
+   // Set a custom default theme instead of the normal default theme.
+@@ -416,7 +419,7 @@ class ThemeService : public KeyedService,
+   void ClearThemePrefs();
+   void SetThemePrefsForColor(SkColor color);
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   // virtual for testing.
+   virtual void DoSetTheme(const extensions::Extension* extension,
+                           bool suppress_infobar);
+@@ -442,7 +445,7 @@ class ThemeService : public KeyedService,
+   void SetThemePrefsForExtension(const extensions::Extension* extension);
+ 
+   bool DisableExtension(const std::string& extension_id);
+-#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
++#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ 
+   raw_ptr<Profile> profile_;
+   PrefChangeRegistrar pref_change_registrar_;
+@@ -501,7 +504,7 @@ class ThemeService : public KeyedService,
+   BrowserThemeProvider incognito_theme_provider_;
+   BrowserThemeProvider default_theme_provider_;
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   // Declared after |observers_|, because ThemeSyncableService removes itself
+   // from the |observers_| list on destruction.
+   std::unique_ptr<ThemeSyncableService> theme_syncable_service_;
+@@ -519,7 +522,7 @@ class ThemeService : public KeyedService,
+   // which closes the theme installed infobar, from a change to the current
+   // theme, which keeps it.
+   std::string notified_theme_id_;
+-#endif  // BUILDFLAG(ENABLE_EXTENSIONS)
++#endif  // BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ 
+   raw_ptr<NtpCustomBackgroundService> ntp_custom_background_service_ = nullptr;
+ 
+diff --git a/chrome/browser/themes/theme_service_factory.cc b/chrome/browser/themes/theme_service_factory.cc
+index 9b06b1c45b1d9..3d1c2a597a01c 100644
+--- a/chrome/browser/themes/theme_service_factory.cc
++++ b/chrome/browser/themes/theme_service_factory.cc
+@@ -13,7 +13,7 @@
+ #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
+ #include "extensions/buildflags/buildflags.h"
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ // //chrome/browser/extensions already depends on //chrome/browser/themes, so
+ // this cannot be a real dep without introducing a cycle. It is allowed via
+ // that target's allow_circular_includes_from, which is itself conditional.
+@@ -64,7 +64,7 @@ ThemeService* ThemeServiceFactory::GetForProfileIfExists(Profile* profile) {
+       GetInstance()->GetServiceForBrowserContext(profile, /*create=*/false));
+ }
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ // static
+ const extensions::Extension* ThemeServiceFactory::GetThemeForProfile(
+     Profile* profile) {
+@@ -97,7 +97,7 @@ ThemeServiceFactory::ThemeServiceFactory()
+               // Ash Internals.
+               .WithAshInternals(ProfileSelection::kRedirectedToOriginal)
+               .Build()) {
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   DependsOn(extensions::ExtensionRegistrarFactory::GetInstance());
+   DependsOn(extensions::ExtensionRegistryFactory::GetInstance());
+   DependsOn(extensions::ExtensionPrefsFactory::GetInstance());
+diff --git a/chrome/browser/themes/theme_service_factory.h b/chrome/browser/themes/theme_service_factory.h
+index 91c4e7a5ec29f..514b4e137979f 100644
+--- a/chrome/browser/themes/theme_service_factory.h
++++ b/chrome/browser/themes/theme_service_factory.h
+@@ -12,7 +12,7 @@
+ class Profile;
+ class ThemeService;
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+ namespace extensions {
+ class Extension;
+ }
+@@ -32,7 +32,7 @@ class ThemeServiceFactory : public ProfileKeyedServiceFactory {
+   // already exist.
+   static ThemeService* GetForProfileIfExists(Profile* profile);
+ 
+-#if BUILDFLAG(ENABLE_EXTENSIONS)
++#if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
+   // Returns the Extension that implements the theme associated with
+   // |profile|. Returns NULL if the theme is no longer installed, if there is
+   // no installed theme, or the theme was cleared.
+-- 
+2.56.1
+

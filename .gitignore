@@ -3,6 +3,7 @@ results*.json
 server.log
 __pycache__/
 suite-*.js
+tools/icon/out/
 
 # Session handoff notes (local only)
 .handoff/

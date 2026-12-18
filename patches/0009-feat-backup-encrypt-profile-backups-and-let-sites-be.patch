@@ -1,7 +1,7 @@
 From 8fa2d29621680ad1da7005f089837340ca904d69 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 16 Aug 2026 15:40:58 +0100
-Subject: [PATCH 08/19] feat(backup): encrypt profile backups and let sites be
+Subject: [PATCH 09/36] feat(backup): encrypt profile backups and let sites be
  left out
 
 Profile export produced a plain zip: anyone holding the file held the cookies,
@@ -1728,3 +1728,6 @@ index 0000000000000..f01f45c2e4940
 +}  // namespace android_backup
 +
 +DEFINE_JNI(ArchiveCodec)
+-- 
+2.56.1
+

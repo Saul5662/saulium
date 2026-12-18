@@ -1,7 +1,7 @@
 From 8ef4d995f6262ea7af5216208e5afbd113e70d93 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:25 +0100
-Subject: [PATCH 02/19] feat(extensions): implement the tabs zoom APIs and
+Subject: [PATCH 03/36] feat(extensions): implement the tabs zoom APIs and
  onHighlighted on Android
 
 chrome.tabs.getZoom/setZoom/getZoomSettings/setZoomSettings and the
@@ -59,3 +59,6 @@ index 37d36cce3df14..30be8fc0a74e5 100644
  }
  
  void TabModelObserverJniBridge::WillCloseTabs(
+-- 
+2.56.1
+

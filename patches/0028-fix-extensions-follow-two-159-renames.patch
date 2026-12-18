@@ -1,0 +1,57 @@
+From ae31a85366fd2ee465a1b3e340ba638e0d8d5140 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 19:07:11 +0000
+Subject: [PATCH 28/36] fix(extensions): follow two 159 renames
+
+kTabNotFoundError moved out of ExtensionTabUtil into
+extensions/browser/api/constants.h; the relocated tabs crash fixes still used
+the old qualified name.
+
+IDR_ANDROID_INFOBAR_WARNING became IDR_ANDROID_PERMISSION_WARNING (and its
+drawable infobar_warning became permission_warning) in upstream's 'Remove
+infobar terminology from Permissions & Safety components'. Same icon.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ .../download/android/extension_uninstall_dialog_bridge.cc     | 2 +-
+ chrome/browser/extensions/api/tabs/tabs_api.cc                | 4 ++--
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/chrome/browser/download/android/extension_uninstall_dialog_bridge.cc b/chrome/browser/download/android/extension_uninstall_dialog_bridge.cc
+index e5636b0054499..8b7ee3fc48ad6 100644
+--- a/chrome/browser/download/android/extension_uninstall_dialog_bridge.cc
++++ b/chrome/browser/download/android/extension_uninstall_dialog_bridge.cc
+@@ -64,7 +64,7 @@ void ExtensionUninstallDialogBridge::Show(const extensions::Extension* extension
+       l10n_util::GetStringUTF16(
+                   IDS_EXTENSION_PROMPT_UNINSTALL_BUTTON),
+       l10n_util::GetStringUTF16(IDS_CANCEL),
+-      ResourceMapper::MapToJavaDrawableId(IDR_ANDROID_INFOBAR_WARNING));
++      ResourceMapper::MapToJavaDrawableId(IDR_ANDROID_PERMISSION_WARNING));
+ }
+ 
+ void ExtensionUninstallDialogBridge::Accepted(JNIEnv* env) {
+diff --git a/chrome/browser/extensions/api/tabs/tabs_api.cc b/chrome/browser/extensions/api/tabs/tabs_api.cc
+index 30f399cfcfc2e..0087384731347 100644
+--- a/chrome/browser/extensions/api/tabs/tabs_api.cc
++++ b/chrome/browser/extensions/api/tabs/tabs_api.cc
+@@ -2620,7 +2620,7 @@ ExtensionFunction::ResponseAction TabsGroupFunction::Run() {
+     }
+     if (!tab_handle.Get()) {
+       error = ErrorUtils::FormatErrorMessage(
+-        ExtensionTabUtil::kTabNotFoundError, base::NumberToString(tab_id));
++        kTabNotFoundError, base::NumberToString(tab_id));
+       return RespondNow(Error(std::move(error)));
+     }
+ 
+@@ -2870,7 +2870,7 @@ bool TabsUngroupFunction::UngroupTab(int tab_id, std::string* error) {
+ 
+   if (!found) {
+     *error = extensions::ErrorUtils::FormatErrorMessage(
+-        extensions::ExtensionTabUtil::kTabNotFoundError,
++        extensions::kTabNotFoundError,
+         base::NumberToString(tab_id));
+   }
+ 
+-- 
+2.56.1
+

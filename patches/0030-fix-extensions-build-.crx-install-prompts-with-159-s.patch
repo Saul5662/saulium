@@ -1,0 +1,70 @@
+From 0e35a6affb8c4f8cadd5e1de1c458ea684898b51 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 19:07:12 +0000
+Subject: [PATCH 30/36] fix(extensions): build .crx install prompts with 159's
+ constructor
+
+The developer-mode .crx install and install-from-file both used 151's
+one-argument ExtensionInstallPrompt(WebContents*). 159 requires prompt data as
+well.
+
+Pass InstallPromptData(UNSET_PROMPT_TYPE) and let CrxInstaller choose the
+prompt type, exactly as download_crx_util.cc does for a .crx downloaded from a
+website - which is the behaviour both features were written to match.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ .../api/developer_private/developer_private_functions.cc    | 6 +++++-
+ .../extensions/extension_install_from_file_bridge.cc        | 5 ++++-
+ 2 files changed, 9 insertions(+), 2 deletions(-)
+
+diff --git a/chrome/browser/extensions/api/developer_private/developer_private_functions.cc b/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
+index 0e0b1e74be5f0..2c3ce6bee7538 100644
+--- a/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
++++ b/chrome/browser/extensions/api/developer_private/developer_private_functions.cc
+@@ -60,6 +60,7 @@
+ #include "extensions/browser/disable_reason.h"
+ #include "extensions/browser/extension_file_task_runner.h"
+ #include "extensions/browser/extension_prefs.h"
++#include "extensions/browser/install_prompt_data.h"
+ #include "extensions/browser/extension_registrar.h"
+ #include "extensions/browser/extension_registry.h"
+ #include "extensions/browser/extension_system.h"
+@@ -628,7 +629,10 @@ void DeveloperPrivateLoadCRXFunction::StartCrxInstall(
+   // and the user has to go and enable it by hand. This is also what a .crx
+   // downloaded from a website does.
+   scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
+-      browser_context(), std::make_unique<ExtensionInstallPrompt>(web_contents)));
++      browser_context(),
++      std::make_unique<ExtensionInstallPrompt>(
++          web_contents, std::make_unique<InstallPromptData>(
++                            InstallPromptData::UNSET_PROMPT_TYPE))));
+   installer->set_error_on_unsupported_requirements(true);
+   installer->AddInstallerCallback(
+       base::BindOnce(&DeveloperPrivateLoadCRXFunction::OnCrxInstallComplete,
+diff --git a/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc b/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
+index bca9142ab17ec..4440e239d0888 100644
+--- a/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
++++ b/chrome/browser/ui/android/extensions/extension_install_from_file_bridge.cc
+@@ -19,6 +19,7 @@
+ #include "content/public/browser/web_contents.h"
+ #include "extensions/browser/crx_installer.h"
+ #include "extensions/browser/install/crx_install_error.h"
++#include "extensions/browser/install_prompt_data.h"
+ 
+ // Must come after all headers that specialize FromJniType() / ToJniType().
+ #include "chrome/browser/ui/android/extensions/jni_headers/ExtensionInstallFromFileBridge_jni.h"
+@@ -83,7 +84,9 @@ void InstallCopiedCrx(base::WeakPtr<content::WebContents> web_contents,
+   // increase and the user would have to go and enable it by hand.
+   scoped_refptr<CrxInstaller> installer(CrxInstaller::Create(
+       web_contents->GetBrowserContext(),
+-      std::make_unique<ExtensionInstallPrompt>(web_contents.get())));
++      std::make_unique<ExtensionInstallPrompt>(
++          web_contents.get(), std::make_unique<InstallPromptData>(
++                                  InstallPromptData::UNSET_PROMPT_TYPE))));
+   installer->set_error_on_unsupported_requirements(true);
+   installer->AddInstallerCallback(
+       base::BindOnce(&OnInstallComplete, crx_path->DirName()));
+-- 
+2.56.1
+

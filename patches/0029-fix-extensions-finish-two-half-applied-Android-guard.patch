@@ -1,0 +1,53 @@
+From fa82a3e6795a24194a6d284eb4051c5e5623a71e Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 19:07:12 +0000
+Subject: [PATCH 29/36] fix(extensions): finish two half-applied Android guards
+
+window_controller.cc: the fork commented out GetBrowser()'s signature but not
+its body, leaving 'return nullptr; }' at namespace scope. The declaration in
+the header is already commented, so comment the body to match.
+
+app_tab_helper.cc: browser_init_state.h needs the desktop-only
+BrowserWindowCreateParams::CreationSource. The fork already disabled this
+file's only BrowserInitState use on Android, so guard the include the same way.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/browser/extensions/app_tab_helper.cc    | 4 ++++
+ chrome/browser/extensions/window_controller.cc | 4 ++--
+ 2 files changed, 6 insertions(+), 2 deletions(-)
+
+diff --git a/chrome/browser/extensions/app_tab_helper.cc b/chrome/browser/extensions/app_tab_helper.cc
+index bfbb320b931e3..4cfbbca718b0a 100644
+--- a/chrome/browser/extensions/app_tab_helper.cc
++++ b/chrome/browser/extensions/app_tab_helper.cc
+@@ -14,7 +14,11 @@
+ #include "chrome/browser/sessions/session_tab_helper_factory.h"
+ #include "chrome/browser/shell_integration.h"
+ #include "chrome/browser/ui/browser_commands.h"
++#if !BUILDFLAG(IS_ANDROID)
++// BrowserWindowCreateParams::CreationSource is desktop-only, and this file's
++// only BrowserInitState use is already disabled for Android.
+ #include "chrome/browser/ui/browser_init_state.h"
++#endif
+ #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+ #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
+ #include "chrome/browser/ui/dialogs/browser_dialogs.h"
+diff --git a/chrome/browser/extensions/window_controller.cc b/chrome/browser/extensions/window_controller.cc
+index 16295fe9d469b..da2e7f3ce306d 100644
+--- a/chrome/browser/extensions/window_controller.cc
++++ b/chrome/browser/extensions/window_controller.cc
+@@ -75,8 +75,8 @@ BrowserWindowInterface* WindowController::GetBrowserWindowInterface() {
+ 
+ // #if !BUILDFLAG(IS_ANDROID)
+ // BrowserWindowInterface* WindowController::GetBrowser() const {
+-  return nullptr;
+-}
++//   return nullptr;
++// }
+ // #endif
+ 
+ bool WindowController::MatchesFilter(TypeFilter filter) const {
+-- 
+2.56.1
+

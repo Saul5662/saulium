@@ -1,0 +1,39 @@
+From 2390203d3e87ec14fa948a3514d0469c8a00a828 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 20:01:07 +0000
+Subject: [PATCH 34/36] fix(fre): stop claiming usage and crash data is sent to
+ Google
+
+First run said 'Saulium sends usage and crash data to Google' with a Manage
+toggle. Neither is true here: MetricsServiceAccessor::IsMetricsReportingEnabled()
+disables usage and crash reporting completely in builds that are not
+Google-branded, so the toggle changed nothing. Build the footer as the
+reporting-disabled variant, which keeps only the Terms of Service line.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ .../signin/fullscreen_signin/FullscreenSigninMediator.java  | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+diff --git a/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java b/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java
+index 8e42476954d49..0acc4a3ba56f9 100644
+--- a/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java
++++ b/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java
+@@ -374,9 +374,13 @@ class FullscreenSigninMediator
+                 FullscreenSigninProperties.SUBTITLE_STRING,
+                 getSubtitleText(profile, hasPolicies, accountPreference));
+ 
++        // Always "disabled": this build is not Google-branded, and
++        // MetricsServiceAccessor::IsMetricsReportingEnabled() turns usage and crash
++        // reporting off completely for such builds. Saying it "sends usage and crash
++        // data to Google", with a toggle that does nothing, would be untrue.
+         mModel.set(
+                 FullscreenSigninProperties.FOOTER_STRING,
+-                getFooterString(!mAllowMetricsAndCrashUploading));
++                getFooterString(/* isMetricsReportingDisabled= */ true));
+         mModel.set(FullscreenSigninProperties.SHOW_INITIAL_LOAD_PROGRESS_SPINNER, false);
+ 
+         // Apply supervised account properties
+-- 
+2.56.1
+

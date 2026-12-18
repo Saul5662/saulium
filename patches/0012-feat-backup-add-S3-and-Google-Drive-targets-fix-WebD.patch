@@ -1,7 +1,7 @@
 From 8c329b9d8a7784bebf75dd9c5c31a246e954d275 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 16 Aug 2026 17:29:25 +0100
-Subject: [PATCH 11/19] feat(backup): add S3 and Google Drive targets, fix
+Subject: [PATCH 12/36] feat(backup): add S3 and Google Drive targets, fix
  WebDAV listing
 
 Three transports now exist behind BackupTarget. Nothing calls them yet; the
@@ -996,3 +996,6 @@ index 43883fb2a60fb..8831def6733c0 100644
      private String url(String name) throws IOException {
          return mBaseUrl + "/" + URLEncoder.encode(name, "UTF-8").replace("+", "%20");
      }
+-- 
+2.56.1
+

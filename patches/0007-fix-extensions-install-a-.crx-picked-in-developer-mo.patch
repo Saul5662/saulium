@@ -1,7 +1,7 @@
 From 7811a9934ca4371cf4c38d9ee8b434e31fe4e043 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 26 Jul 2026 00:13:46 +0100
-Subject: [PATCH 06/19] fix(extensions): install a .crx picked in developer
+Subject: [PATCH 07/36] fix(extensions): install a .crx picked in developer
  mode
 
 chrome://extensions in developer mode has always shown a "load .crx" button on
@@ -232,3 +232,6 @@ index 5623d4bd867b2..f340acdb3ba71 100644
    // Called when `file_path` load is completed
    void OnLoadComplete(const Extension* extension,
                        const base::FilePath& file_path,
+-- 
+2.56.1
+

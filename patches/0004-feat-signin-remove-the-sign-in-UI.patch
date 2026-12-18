@@ -1,7 +1,7 @@
 From 2143c0d662d583d84c59359bc901b1016a086720 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:42 +0100
-Subject: [PATCH 03/19] feat(signin): remove the sign-in UI
+Subject: [PATCH 04/36] feat(signin): remove the sign-in UI
 
 Google withdrew account-based services from third-party Chromium builds on
 2021-03-15: the Chrome Sync API can no longer be enabled for new Cloud Console
@@ -80,3 +80,6 @@ index 452f0286b83a0..9f75fb672e7c5 100644
          if (requireUpdatedPlayServices) {
              return ExternalAuthUtils.getInstance().canUseGooglePlayServices();
          }
+-- 
+2.56.1
+

@@ -1,7 +1,7 @@
 From b73594cdc7cf73cdb1d32793d368a1fbbab82e19 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Fri, 18 Dec 2026 14:47:47 +0000
-Subject: [PATCH 17/19] Fix two breakages from the 151 rebase
+Subject: [PATCH 18/36] Fix two breakages from the 151 rebase
 
 Both are merge damage from porting this series onto 151, where upstream had
 moved the surrounding code, and neither is a behaviour change.
@@ -35,3 +35,6 @@ index 9f75fb672e7c5..273a6371df916 100644
  import org.chromium.base.Log;
  import org.chromium.base.ObserverList;
  import org.chromium.base.ThreadUtils;
+-- 
+2.56.1
+

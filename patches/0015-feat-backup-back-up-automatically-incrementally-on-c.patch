@@ -1,7 +1,7 @@
 From e7b4572aeab65cc73195fe3d0a6c46af896514e9 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 16 Aug 2026 21:52:48 +0100
-Subject: [PATCH 14/19] feat(backup): back up automatically, incrementally, on
+Subject: [PATCH 15/36] feat(backup): back up automatically, incrementally, on
  close
 
 Backups so far have been a manual export: the user remembers, or there is no
@@ -3905,3 +3905,6 @@ index b73f051b5768e..5e9869d436aea 100644
  };
  
  }  // namespace background_task
+-- 
+2.56.1
+

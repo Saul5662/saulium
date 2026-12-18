@@ -1,7 +1,7 @@
 From 8d081362c302a12c3e04eb57c01b287167fbcb91 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Fri, 18 Dec 2026 16:15:47 +0000
-Subject: [PATCH 19/19] build: keep desktop browser UI out of the Android graph
+Subject: [PATCH 20/36] build: keep desktop browser UI out of the Android graph
  on 159
 
 159 split the single //chrome/browser/ui library, which this fork widened for
@@ -708,3 +708,6 @@ index 7d32b844e1e54..d7772c1839195 100644
  
  build_webui("build") {
    grd_prefix = "cr_components_cr_lottie"
+-- 
+2.56.1
+

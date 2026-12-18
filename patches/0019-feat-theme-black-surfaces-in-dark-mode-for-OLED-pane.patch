@@ -1,7 +1,7 @@
 From d47d48cbaaca84eac3a2100002f8365e5a9eae4a Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Fri, 18 Dec 2026 14:56:14 +0000
-Subject: [PATCH 18/19] feat(theme): black surfaces in dark mode for OLED
+Subject: [PATCH 19/36] feat(theme): black surfaces in dark mode for OLED
  panels
 
 An OLED panel draws no power for a black pixel, and Chromium's dark theme
@@ -167,3 +167,6 @@ index 24896316cdf62..cf0517c8b8396 100644
      <color name="gm3_baseline_surface_dim_light">#D3DBE5</color>
      <color name="gm3_baseline_surface_dim_dark">@color/gm3_baseline_surface_dark</color>
  
+-- 
+2.56.1
+

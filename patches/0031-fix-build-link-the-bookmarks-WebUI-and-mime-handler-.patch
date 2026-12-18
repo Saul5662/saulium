@@ -1,0 +1,284 @@
+From acc6830c170019231fb7a928d42a49fedb586559 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 19:12:03 +0000
+Subject: [PATCH 31/36] fix(build): link the bookmarks WebUI and mime handler
+ delegate on Android
+
+Three undefined symbols at the libchrome.so link, all sources this fork reached
+at 151 through widenings that 159's restructuring left pointing at nothing.
+
+guest_view: ChromeExtensionsAPIClient constructs ChromeMimeHandlerViewGuestDelegate
+under ENABLE_EXTENSIONS_CORE, but its source sat under enable_extensions. Move it
+into the enable_extensions_core block beside its four sibling delegates.
+
+bookmarks: the fork's bookmarks_android target built bookmarks_ui.cc, which
+constructs BookmarksMessageHandler, but not the handler or bookmark_prefs. 159
+moved those into the !is_android target. Build them in bookmarks_android.
+
+159 also grew the handler with sign-in promos built on BatchUploadService, which
+pulls desktop-only views. This fork has no sign-in UI, so Android registers no
+promo delegates; BookmarkPromoData still builds, the two promo classes do not.
+
+Two port defects in the handler fixed along the way: HandleOnPromoClicked had its
+entire body commented out including its closing brace, which nested the next
+function inside it; and HandleOpenBookmarks, new in 159, used the desktop
+open-all helpers whose include the fork had commented. The fork's Android
+bookmark manager never had multi-open, so that is a logged no-op on Android.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/browser/guest_view/BUILD.gn            |  6 +-
+ chrome/browser/ui/webui/bookmarks/BUILD.gn    | 36 ++++++++++-
+ .../bookmarks/bookmark_promo_delegate.cc      | 14 ++++-
+ .../bookmarks/bookmarks_message_handler.cc    | 59 +++++++++++++------
+ 4 files changed, 92 insertions(+), 23 deletions(-)
+
+diff --git a/chrome/browser/guest_view/BUILD.gn b/chrome/browser/guest_view/BUILD.gn
+index d12d250722251..3c29a537e80f8 100644
+--- a/chrome/browser/guest_view/BUILD.gn
++++ b/chrome/browser/guest_view/BUILD.gn
+@@ -47,12 +47,14 @@ source_set("impl") {
+       "web_view/chrome_web_view_guest_delegate.cc",
+       "web_view/chrome_web_view_permission_helper_delegate.cc",
+       "web_view/context_menu_content_type_web_view.cc",
++
++      # ChromeExtensionsAPIClient constructs this under ENABLE_EXTENSIONS_CORE,
++      # so it must build wherever that does, including desktop-android.
++      "mime_handler_view/chrome_mime_handler_view_guest_delegate.cc",
+     ]
+   }
+ 
+   if (enable_extensions) {
+-    sources +=
+-        [ "mime_handler_view/chrome_mime_handler_view_guest_delegate.cc" ]
+     if (is_chromeos) {
+       sources += [ "app_view/chrome_app_view_guest_delegate.cc" ]
+     }
+diff --git a/chrome/browser/ui/webui/bookmarks/BUILD.gn b/chrome/browser/ui/webui/bookmarks/BUILD.gn
+index 3a55a82be34bc..fc86ea0ed5962 100644
+--- a/chrome/browser/ui/webui/bookmarks/BUILD.gn
++++ b/chrome/browser/ui/webui/bookmarks/BUILD.gn
+@@ -128,15 +128,47 @@ if (!is_android) {
+ 
+ if (is_android) {
+   source_set("bookmarks_android") {
+-    sources = [ 
++    # bookmarks_ui.cc constructs BookmarksMessageHandler and the fork registers
++    # bookmarks_webui prefs on Android, so both need their sources here. At 151
++    # the fork reached them through //chrome/browser/ui; 159 moved them into the
++    # !is_android target above, leaving that widening with nothing to build.
++    sources = [
++      "bookmark_prefs.cc",
++      "bookmark_promo_delegate.cc",
++      "bookmarks_message_handler.cc",
+       "bookmarks_ui.cc",
+       "bookmarks_ui_android.cc",
+     ]
+-    public = [ "bookmarks_ui_android.h" ]
++    public = [
++      "bookmark_prefs.h",
++      "bookmark_promo_delegate.h",
++      "bookmarks_message_handler.h",
++      "bookmarks_ui_android.h",
++    ]
+     deps = [
+       "//base",
++      "//chrome/app:generated_resources",
+       "//chrome/app/theme:theme_resources",
++      "//chrome/browser/bookmarks",
++      "//chrome/browser/prefs",
++      "//chrome/browser/profiles:profile",
++
++      # Not //chrome/browser/profiles/batch_upload: it depends on desktop-only
++      # views, and the promo code that uses it is compiled out on Android.
++      "//chrome/browser/signin",
++      "//chrome/browser/sync",
++      "//components/bookmarks/browser",
++      "//components/bookmarks/common",
++      "//components/bookmarks/managed",
++      "//components/prefs",
++      "//components/signin/core/browser",
++      "//components/signin/public/base",
++      "//components/signin/public/identity_manager",
++      "//components/sync/base",
++      "//components/sync/service",
++      "//content/public/browser",
+       "//ui/base",
++      "//ui/webui",
+     ]
+   }
+ }
+diff --git a/chrome/browser/ui/webui/bookmarks/bookmark_promo_delegate.cc b/chrome/browser/ui/webui/bookmarks/bookmark_promo_delegate.cc
+index 2e746377955e5..2fa0129222016 100644
+--- a/chrome/browser/ui/webui/bookmarks/bookmark_promo_delegate.cc
++++ b/chrome/browser/ui/webui/bookmarks/bookmark_promo_delegate.cc
+@@ -13,12 +13,16 @@
+ #include "base/functional/bind.h"
+ #include "base/strings/utf_string_conversions.h"
+ #include "base/time/time.h"
++#include "build/build_config.h"
++#include "chrome/grit/generated_resources.h"
++
++#if !BUILDFLAG(IS_ANDROID)
+ #include "chrome/browser/profiles/batch_upload/batch_upload_service.h"
+ #include "chrome/browser/signin/signin_ui_util.h"
+ #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+ #include "chrome/browser/ui/signin/account_preview_utils.h"
+ #include "chrome/browser/ui/webui/signin/signin_utils.h"
+-#include "chrome/grit/generated_resources.h"
++#endif  // !BUILDFLAG(IS_ANDROID)
+ #include "components/prefs/pref_service.h"
+ #include "components/signin/core/browser/account_preview_data_service.h"
+ #include "components/signin/public/base/signin_metrics.h"
+@@ -32,6 +36,7 @@
+ #include "components/sync/service/sync_user_settings.h"
+ #include "ui/base/l10n/l10n_util.h"
+ 
++#if !BUILDFLAG(IS_ANDROID)
+ namespace {
+ 
+ constexpr int kBatchUploadBookmarkPromoMaxDismissCount = 3;
+@@ -52,6 +57,7 @@ GaiaId GetPrimaryAccountGaiaId(signin::IdentityManager* identity_manager) {
+ }
+ 
+ }  // namespace
++#endif  // !BUILDFLAG(IS_ANDROID)
+ 
+ BookmarkPromoData::BookmarkPromoData() = default;
+ BookmarkPromoData::~BookmarkPromoData() = default;
+@@ -72,6 +78,11 @@ base::DictValue BookmarkPromoData::ToDict() const {
+   return dict;
+ }
+ 
++// The concrete promos below ask the user to sign in or to upload local data to
++// their account. Android in this fork has no sign-in UI and cannot build
++// BatchUploadService, and BookmarksMessageHandler registers neither promo
++// there, so only BookmarkPromoData above is built for Android.
++#if !BUILDFLAG(IS_ANDROID)
+ BatchUploadPromoDelegate::BatchUploadPromoDelegate(
+     PrefService* pref_service,
+     signin::IdentityManager* identity_manager,
+@@ -337,3 +348,4 @@ void AccountAwareSignInPromoDelegate::OnPromoDismissed() {
+   }
+ }
+ #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
++#endif  // !BUILDFLAG(IS_ANDROID)
+diff --git a/chrome/browser/ui/webui/bookmarks/bookmarks_message_handler.cc b/chrome/browser/ui/webui/bookmarks/bookmarks_message_handler.cc
+index 0c4355b78f98c..1800279068bde 100644
+--- a/chrome/browser/ui/webui/bookmarks/bookmarks_message_handler.cc
++++ b/chrome/browser/ui/webui/bookmarks/bookmarks_message_handler.cc
+@@ -8,19 +8,25 @@
+ 
+ #include "base/check_op.h"
+ #include "base/functional/bind.h"
++#include "base/notimplemented.h"
+ #include "base/strings/string_number_conversions.h"
+ #include "base/uuid.h"
+ #include "base/values.h"
++#include "build/build_config.h"
+ #include "chrome/browser/bookmarks/bookmark_model_factory.h"
+ #include "chrome/browser/bookmarks/managed_bookmark_service_factory.h"
+ #include "chrome/browser/prefs/incognito_mode_prefs.h"
++#if !BUILDFLAG(IS_ANDROID)
+ #include "chrome/browser/profiles/batch_upload/batch_upload_service_factory.h"
++#endif
+ #include "chrome/browser/profiles/profile.h"
+ #include "chrome/browser/signin/account_preview_data_service_factory.h"
+ #include "chrome/browser/signin/identity_manager_factory.h"
+ #include "chrome/browser/signin/signin_util.h"
+ #include "chrome/browser/sync/sync_service_factory.h"
+-// #include "chrome/browser/ui/bookmarks/bookmark_utils_desktop.h"
++#if !BUILDFLAG(IS_ANDROID)
++#include "chrome/browser/ui/bookmarks/bookmark_utils_desktop.h"
++#endif
+ #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+ #include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
+ #include "chrome/browser/ui/views/bookmarks/bookmark_account_storage_move_dialog.h"
+@@ -134,6 +140,10 @@ void BookmarksMessageHandler::EnsurePromoDelegatesInitialized() {
+   // a sequential fallback mechanism (evaluating the next delegate when an
+   // earlier delegate asynchronously resolves `can_show` to false) will be
+   // needed to enforce promo priority.
++#if !BUILDFLAG(IS_ANDROID)
++  // Both promos ask the user to sign in or upload local data to their account.
++  // This fork has no sign-in UI on Android, and BatchUploadService pulls in
++  // desktop-only views, so Android registers no promo delegates.
+   Profile* profile = Profile::FromWebUI(web_ui());
+   PrefService* pref_service = profile->GetPrefs();
+   signin::IdentityManager* identity_manager =
+@@ -150,6 +160,7 @@ void BookmarksMessageHandler::EnsurePromoDelegatesInitialized() {
+   promo_delegates_.push_back(std::make_unique<BatchUploadPromoDelegate>(
+       pref_service, identity_manager, sync_service,
+       BatchUploadServiceFactory::GetForProfile(profile)));
++#endif  // !BUILDFLAG(IS_ANDROID)
+ }
+ 
+ void BookmarksMessageHandler::UpdateActivePromoDelegate() {
+@@ -383,24 +394,29 @@ void BookmarksMessageHandler::HandleOnPromoShown(const base::ListValue& args) {
+ 
+ void BookmarksMessageHandler::HandleOnPromoClicked(
+     const base::ListValue& args) {
+-  // if (!CanEditBookmarks() || !active_promo_delegate_) {
+-    // RequestPromoDataUpdate();
+-    // return;
+-  // }
+-  // auto* tab =
+-      // tabs::TabInterface::MaybeGetFromContents(web_ui()->GetWebContents());
+-  // BrowserWindowInterface* browser_window =
+-      // tab ? tab->GetBrowserWindowInterface()
+-          // : ProfileBrowserCollection::GetForProfile(
+-                // Profile::FromWebUI(web_ui()))
+-                // ->GetLastActiveBrowser();
+-  // if (!browser_window) {
+-    // return;
+-  // }
+-  // active_promo_delegate_->OnPromoClicked(browser_window);
+-// }
++  if (!CanEditBookmarks() || !active_promo_delegate_) {
++    RequestPromoDataUpdate();
++    return;
++  }
++#if !BUILDFLAG(IS_ANDROID)
++  // Android registers no promo delegates (see EnsurePromoDelegatesInitialized),
++  // so the early return above always fires there. The fallback window lookup
++  // uses ProfileBrowserCollection, which is desktop-only.
++  auto* tab =
++      tabs::TabInterface::MaybeGetFromContents(web_ui()->GetWebContents());
++  BrowserWindowInterface* browser_window =
++      tab ? tab->GetBrowserWindowInterface()
++          : ProfileBrowserCollection::GetForProfile(
++                Profile::FromWebUI(web_ui()))
++                ->GetLastActiveBrowser();
++  if (!browser_window) {
++    return;
++  }
++  active_promo_delegate_->OnPromoClicked(browser_window);
++#endif  // !BUILDFLAG(IS_ANDROID)
++}
+ 
+-// void BookmarksMessageHandler::HandleOnPromoDismissed(
++void BookmarksMessageHandler::HandleOnPromoDismissed(
+     const base::ListValue& args) {
+   if (!active_promo_delegate_) {
+     return;
+@@ -525,6 +541,12 @@ void BookmarksMessageHandler::BookmarkNodeAdded(
+ }
+ 
+ void BookmarksMessageHandler::HandleOpenBookmarks(const base::ListValue& args) {
++#if BUILDFLAG(IS_ANDROID)
++  // New in 159 and built on the desktop open-all machinery in
++  // bookmark_utils_desktop, which Android does not compile. The fork's Android
++  // bookmark manager never had multi-open, so this is a no-op there.
++  NOTIMPLEMENTED_LOG_ONCE();
++#else
+   CHECK_GE(args.size(), 3U);
+   const base::ListValue& uuid_list = args[0].GetList();
+   ui::mojom::WindowOpenDisposition disposition =
+@@ -569,4 +591,5 @@ void BookmarksMessageHandler::HandleOpenBookmarks(const base::ListValue& args) {
+   }
+ 
+   bookmarks::OpenAllIfAllowed(browser_window, nodes, disposition, context);
++#endif  // BUILDFLAG(IS_ANDROID)
+ }
+-- 
+2.56.1
+

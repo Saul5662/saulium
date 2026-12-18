@@ -1,7 +1,7 @@
 From 909772050c447cbb823c890e79ed5124cd1dfec2 Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 26 Jul 2026 00:13:28 +0100
-Subject: [PATCH 05/19] fix(extensions): set is_child_account before
+Subject: [PATCH 06/36] fix(extensions): set is_child_account before
  in_developer_mode reads it
 
 CreateProfileInfo() computed in_developer_mode from !info.is_child_account, but
@@ -36,3 +36,6 @@ index 42d6b20224ba5..228f3f488ea6c 100644
    info.can_load_unpacked =
        ExtensionManagementFactory::GetForBrowserContext(profile)
            ->HasAllowlistedExtension();
+-- 
+2.56.1
+

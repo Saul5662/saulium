@@ -1,7 +1,7 @@
 From bd0ff073787597756abd6b9b5702c730f8adf86a Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 16 Aug 2026 18:38:54 +0100
-Subject: [PATCH 13/19] fix(backup): stop the settings dialogs crashing, and
+Subject: [PATCH 14/36] fix(backup): stop the settings dialogs crashing, and
  isolate their resources
 
 Every text field on the backup destination screen took the browser down. Chromium
@@ -218,3 +218,6 @@ index 08d40b382790b..52804ea5e49d5 100644
          }
          EditTextPreference password = findPreference(PREF_PASSWORD);
          if (password != null) {
+-- 
+2.56.1
+

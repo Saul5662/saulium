@@ -1,0 +1,44 @@
+From fb6275ab55fd2bb0a67dc907b02afb8a1075440d Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 18:51:50 +0000
+Subject: [PATCH 27/36] fix(utility): guard the Reading Mode metrics include on
+ Android
+
+The fork moved the profile-importer includes out of the !IS_ANDROID block so
+the importer builds on Android, and carried the Reading Mode metrics header
+along with them. That header pulls in distillation_evaluator.mojom.h, which is
+not generated on Android because //chrome/common/read_anything asserts
+!is_android.
+
+Put just that include back behind the guard. Its only user,
+RunReadingModeMetricsService, and the services.Add() call for it were already
+guarded, so nothing else changes.
+
+Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
+---
+ chrome/utility/services.cc | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+diff --git a/chrome/utility/services.cc b/chrome/utility/services.cc
+index e1f50bfec2876..96c85d209fc65 100644
+--- a/chrome/utility/services.cc
++++ b/chrome/utility/services.cc
+@@ -68,8 +68,14 @@
+ #endif  // BUILDFLAG(IS_LINUX)
+ 
+ #include "chrome/common/importer/profile_import.mojom.h"
+-#include "chrome/services/reading_mode_metrics/reading_mode_metrics_service.h"
+ #include "chrome/utility/importer/profile_import_impl.h"
++
++#if !BUILDFLAG(IS_ANDROID)
++// Reading Mode's mojom is not generated on Android (//chrome/common/read_anything
++// asserts !is_android). Its only user, RunReadingModeMetricsService, is behind
++// the same guard below.
++#include "chrome/services/reading_mode_metrics/reading_mode_metrics_service.h"
++#endif  // !BUILDFLAG(IS_ANDROID)
+ #if !BUILDFLAG(IS_ANDROID)
+ #include "components/mirroring/service/mirroring_service.h"
+ #include "services/proxy_resolver/proxy_resolver_factory_impl.h"  // nogncheck
+-- 
+2.56.1
+

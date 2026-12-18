@@ -1,7 +1,7 @@
 From c33a2e57fd3bff5616ee8f14f979fa6683fde6cb Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sat, 25 Jul 2026 22:13:03 +0100
-Subject: [PATCH 01/19] fix(extensions): stop the tabs/windows APIs crashing or
+Subject: [PATCH 02/36] fix(extensions): stop the tabs/windows APIs crashing or
  hanging the browser
 
 Five defects reachable by any extension, found by an on-device conformance
@@ -425,3 +425,6 @@ index 21119a652892f..6aa4b2f11de08 100644
                          .ToValue());
    }
  
+-- 
+2.56.1
+

@@ -1,11 +1,29 @@
 # Saulium
 
 A fork of [Ultimatum](https://github.com/gonzazoid/Ultimatum) (itself a port of the
-WebExtensions system to Chromium on Android), targeting Chromium 147.0.7727.93.
+WebExtensions system to Chromium on Android), targeting Chromium 159.0.8154.115.
 
 This repository holds the **patch series and tooling**. The Chromium tree itself
-lives at `~/chromium/src` on the `saulium` branch — see *Repository layout* below
-for why the patches are kept separately.
+lives at `~/chromium/src` on the `saulium_android_159.0.8154.115` branch — see
+*Repository layout* below for why the patches are kept separately.
+
+## Building from scratch
+
+Ultimatum publishes no 159 branch, so patch 0001 is our port of Ultimatum's 151
+work to 159, and the series applies to a stock tag:
+
+```bash
+cd ~/chromium/src
+git checkout -b saulium_android_159.0.8154.115 159.0.8154.115 && gclient sync -D
+git am ~/saulium/patches/0*.patch
+python3 ~/saulium/tools/rebrand/rebrand.py ~/chromium/src   # see "Branding"
+(cd third_party/devtools-frontend/src && git am ~/saulium/patches/devtools-0001-selectable-content.patch)
+mkdir -p out/Dev && cp ~/saulium/build/args.gn out/Dev/ && gn gen out/Dev
+autoninja -C out/Dev chrome_public_apk
+```
+
+Verified on 2026-12-18: the 35 patches apply to stock 159.0.8154.115 and, after
+`rebrand.py`, reproduce the working branch exactly.
 
 ## What this fork changes
 
@@ -32,8 +50,8 @@ resolves. Android keeps uninflated and discarded tabs where neither holds.
 - **Zoom** — `getZoom`, `setZoom`, `getZoomSettings`, `setZoomSettings` and
   `tabs.onZoomChange`. All are implemented in terms of `ZoomController`, which
   Android never attached.
-- **`tabs.duplicate`** — the desktop path needs `TabListInterface`, absent on
-  Android; reimplemented over `TabModel`.
+- **`tabs.duplicate`** — upstream implements it natively on Android since 159
+  (`TabListInterface::DuplicateTab`), so our 151-era fallback was dropped.
 - **`tabs.onHighlighted`** — nothing notified `OnHighlightedTabsChanged`.
 - **`tabs.create({active:false})`** — honours `active` instead of always
   foregrounding.
@@ -50,24 +68,70 @@ Google withdrew account-based services from third-party Chromium builds on
 2021-03-15, so sign-in and sync cannot work here regardless of API keys. Every
 entry point ended in an unfixable failure, so they are hidden.
 `SigninManagerImpl.isSigninSupported()` is the single chokepoint; the upstream
-check is preserved as `isSigninSupportedByPlatform()` for easy revert.
+check is preserved as `isSigninSupportedByPlatform()` for easy revert. The
+first-run screen kept its own copy of the check and still offered "Add account to
+device" until 159; it now asks the chokepoint too.
+
+First run also no longer says the browser "sends usage and crash data to
+Google": builds that are not Google-branded turn that reporting off completely
+(`MetricsServiceAccessor::IsMetricsReportingEnabled`), so the claim and its
+toggle were both false.
 
 ### Manifest V2
 
-Upstream disables MV2 via `kExtensionManifestV2Unsupported` and
-`kExtensionManifestV2Disabled`, both defaulting to enabled, which drives
-`ManifestV2ExperimentManager` to `kUnsupported`.
+Up to 151, upstream gated MV2 with the `kExtensionManifestV2Unsupported` and
+`kExtensionManifestV2Disabled` features. Those are gone in 159: it hard-codes
+`ShouldDisableLegacyExtensions()` in `extensions/browser/manifest_v2_handler.cc`
+to `true`, and every MV2 extension failed with *"Cannot install extension because
+it uses an unsupported manifest version."* That function is the single gate that
+both install and enable consult, and the MV2 runtime is still in the tree, so it
+now returns `false`.
 
 **The commented-out `max_manifest_version_` check in `simple_feature.cc` is not
-the gate** — that misleads. The two features are.
+the gate** — that misleads.
+
+`tools/mv2test` checks the real surfaces, not just that names exist: a blocking
+`webRequest` listener cancelling a request, `tabs.executeScript`, a content script
+messaging the persistent background page, `browserAction`. 7/7 pass on 159.
+
+### Media codecs
+
+`build/args.gn` sets `proprietary_codecs = true` and `ffmpeg_branding = "Chrome"`
+so H.264, AAC and MP4 play — most sites serve video only in H.264. Open-source
+Chromium leaves them off. `ffmpeg_branding` picks ffmpeg's codec set, not a name
+shown anywhere; the build only accepts `"Chromium"` or `"Chrome"`. Checked by
+actually playing an H.264/AAC file, not only by `MediaSource.isTypeSupported`.
+
+### Branding
+
+Every user-visible string says Saulium: about 1,500 messages and ~111k
+translations. `tools/rebrand/rebrand.py` does this rather than a patch, because the
+result touches ~1,300 translation files (a 92 MB patch) that would conflict on
+every upgrade. Run it after `git am`, on every new version; it is idempotent.
+
+A grit translation is keyed by a hash of its English text, so editing only the
+English would silently drop every locale back to English; the script moves each
+translation to its new key. It leaves alone names that are not this browser or
+are required attribution: Chrome Web Store, Chrome Enterprise, Chrome Root
+Store/Program, Chrome OS, Chrome Remote Desktop, `chrome://` URLs, and "the
+Chromium open source project" / "The Chromium Authors".
+
+App name, launcher icon (adaptive, round, legacy and Android 13 themed), the
+first-run/About logo, the logo-with-wordmark image (upstream bakes "Chromium"
+into it), the notification icon and the small in-app logos are in patch 0035.
+The art is generated by `tools/icon/`.
 
 ## Repository layout
 
 ```
-patches/     the fork's commits as a patch series
+patches/     the fork's commits as a patch series (0001 = Ultimatum ported to 159)
+build/
+  args.gn    GN args; several are required, see the file
 tools/
   apitest/   on-device WebExtensions conformance suite (144 tests)
-  mv2test/   minimal MV2 extension proving MV2 still loads
+  mv2test/   MV2 extension exercising blocking webRequest, executeScript, content scripts
+  rebrand/   renames the browser in all strings and translations; run after git am
+  icon/      generates the launcher icon and in-app logos
   *.sh, *.py profile export/import, window pruning, result checking
 docs/
 ```
@@ -78,35 +142,23 @@ Ultimatum keeps one branch per Chromium version in a GitHub fork of
 `chromium/src` — `ultimatum_android_147.0.7727.93`,
 `ultimatum_132.0.6834.46`, `ultimatum_129.0.6668.101`, alongside the inherited
 upstream branches (`main`, `master`, `lkgr`, `infra/config`). This fork follows
-the same convention: **`saulium_android_147.0.7727.93`**.
+the same convention: **`saulium_android_159.0.8154.115`**.
 
-Publishing costs almost nothing, because a fork shares objects with its parent.
-Measured against `ultimatum/ultimatum_android_147.0.7727.93`, this branch is:
-
-```
-6 commits, 66 objects, ~1 MB, 12 files changed (+363 -31)
-```
-
-That is the entire push. None of Chromium's history moves — GitHub already has
-it. Do **not** create a standalone repository and push a full tree into it; fork
-`gonzazoid/Ultimatum` in the GitHub UI first, then:
+A fork shares objects with its parent, so a push sends only the delta and none of
+Chromium's history. At 147 that was ~1 MB. The 159 branch is larger: it carries
+the Ultimatum port and the rebrand commit, whose translation-file changes are
+tens of MB. Do **not** create a standalone repository and push a full tree into
+it; fork `gonzazoid/Ultimatum` in the GitHub UI first, then:
 
 ```bash
 cd ~/chromium/src
 git remote add saulium git@github.com:<you>/saulium.git
-git push saulium saulium_android_147.0.7727.93
+git push saulium saulium_android_159.0.8154.115
 ```
 
 Per-version branches make rebasing onto a new Chromium release explicit: branch
-`saulium_android_<new version>` from Ultimatum's matching branch and replay this
-patch series onto it.
-
-This repository stays useful as a compact, portable record that applies to any
-fresh checkout:
-
-```bash
-cd ~/chromium/src && git am ~/saulium/patches/*.patch
-```
+`saulium_android_<new version>` from the new stock tag and replay this patch
+series onto it (see *Building from scratch*), then run `rebrand.py`.
 
 ## Test suite
 
@@ -126,7 +178,20 @@ python3 tools/apitest/build_suite.py          # bundle -> suite-<hash>.js
 python3 tools/check_results.py results.json   # exit 1 on regression
 ```
 
-Current: **144 tests, 139 pass, 0 regressions.**
+Current on 159 (x86_64 emulator, 2026-12-18): **144 tests, 142 pass, 2 known
+gaps, 0 regressions, no leaked tabs, no crashes.** `tabs.discard`,
+`action.openPopup` and `fontSettings.getFontList` started passing on 159 and are
+now expected to pass.
+
+The suite needs a listener on `localhost:8099` (test pages, `POST /results`),
+reached from the device with `adb reverse tcp:8099 tcp:8099`.
+
+A separate web-platform check (28 checks, all pass) runs each feature rather than
+detecting it: WebAssembly, WebGL/WebGL2, crypto.subtle, IndexedDB, Cache Storage,
+service workers, workers, fetch streams, WebRTC, MediaSource with H.264 and VP9,
+real H.264 playback and AAC decoding, WebCodecs, WebAudio, OffscreenCanvas,
+WebAuthn, Notifications, Permissions, Clipboard, Web Share, `:has()`, container
+queries, custom elements and Shadow DOM.
 
 Two traps worth knowing, both of which silently invalidated earlier runs:
 
@@ -144,20 +209,20 @@ Two traps worth knowing, both of which silently invalidated earlier runs:
 | Gap | Why not |
 |---|---|
 | `chrome.sidePanel` | absent; needs impl, schema, permission and an Android side-panel surface |
-| `action.openPopup()` | `NOTIMPLEMENTED` in the Android toolbar |
 | `identity.getAuthToken` | needs OAuth plumbing that cannot work (see sign-in above) |
-| `fontSettings.getFontList` | returns empty on Android |
 | Google sync | blocked by Google for third-party builds; a self-hosted server via `--sync-url` is the only route |
+| Theme sync | `ThemeSyncableService` is built, but the THEMES sync controller sits in a desktop-only block in `chrome_sync_controller_builder.cc`; moot without sync |
+| Document Picture-in-Picture | `documentPictureInPicture.requestWindow()` fails: Android has no desktop window to open. Video PiP is unaffected |
 
 ## DevTools changes live in a submodule
 
 `third_party/devtools-frontend/src` is a **git submodule**, so DevTools edits
-cannot be part of the main patch series. `patches/devtools-*.diff` holds them
+cannot be part of the main patch series. `patches/devtools-*.patch` holds them
 separately; apply with:
 
 ```bash
 cd ~/chromium/src/third_party/devtools-frontend/src
-git apply ~/saulium/patches/devtools-0001-selectable-content.diff
+git am ~/saulium/patches/devtools-0001-selectable-content.patch
 ```
 
 Publishing these properly means forking `devtools-frontend` too and recording

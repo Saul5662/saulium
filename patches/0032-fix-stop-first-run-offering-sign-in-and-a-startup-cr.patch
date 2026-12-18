@@ -1,0 +1,64 @@
+From 5c545de4073d52b5bbb18ab677ba1b2a0f5c7fe3 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 19:16:39 +0000
+Subject: [PATCH 32/36] fix: stop first run offering sign-in, and a startup
+ crash on 159
+
+Two fixes found on the first launch of the 159 build.
+
+browser_prefs.cc: the fork registered ManagementUI and ThemeService prefs in the
+Android branch because at 151 upstream only registered them on desktop. 159
+registers both for every platform, so they ran twice and startup died on
+'Trying to register a previously registered pref: extensions.theme.pack'.
+Drop the fork's now-redundant lines. A sweep of every registration in the file,
+validated against the pre-fix copy, finds no other double registration.
+
+FullscreenSigninMediator: SigninManagerImpl.isSigninSupported() is this fork's
+single sign-in chokepoint, but the first-run screen kept a private copy of the
+checks that never consulted it, so first run still offered 'Add account to
+device'. This was true at 151 as well; the original commit verified the
+settings rows but not first run. Route the gate through the chokepoint.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/browser/prefs/browser_prefs.cc                       | 5 +++--
+ .../signin/fullscreen_signin/FullscreenSigninMediator.java  | 6 +++++-
+ 2 files changed, 8 insertions(+), 3 deletions(-)
+
+diff --git a/chrome/browser/prefs/browser_prefs.cc b/chrome/browser/prefs/browser_prefs.cc
+index 5f22c27efaedd..68e50cfac5c9d 100644
+--- a/chrome/browser/prefs/browser_prefs.cc
++++ b/chrome/browser/prefs/browser_prefs.cc
+@@ -2368,9 +2368,10 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry,
+   variations::VariationsService::RegisterProfilePrefs(registry);
+   webapps::InstallPromptPrefs::RegisterProfilePrefs(registry);
+   bookmarks_webui::RegisterProfilePrefs(registry);
+-  ManagementUI::RegisterProfilePrefs(registry);
+   // settings::SettingsUI::RegisterProfilePrefs(registry);
+-  ThemeService::RegisterProfilePrefs(registry);
++  // ManagementUI and ThemeService prefs are registered for every platform
++  // further down since 159; registering them here too trips the
++  // already-registered DCHECK at startup.
+ #else   // BUILDFLAG(IS_ANDROID)
+   bookmarks_webui::RegisterProfilePrefs(registry);
+   browser_sync::ForeignSessionHandler::RegisterProfilePrefs(registry);
+diff --git a/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java b/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java
+index 91d6315a726fe..8e42476954d49 100644
+--- a/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java
++++ b/chrome/browser/ui/android/signin/java/src/org/chromium/chrome/browser/ui/signin/fullscreen_signin/FullscreenSigninMediator.java
+@@ -442,7 +442,11 @@ class FullscreenSigninMediator
+     }
+ 
+     private boolean isSigninSupported(Profile profile) {
+-        return ExternalAuthUtils.getInstance().canUseGooglePlayServices()
++        // SigninManager.isSigninSupported() is this fork's single sign-in chokepoint
++        // and reports false in this build. This screen kept its own copy of the
++        // checks, so without consulting it first run still offered "Add account".
++        return mSigninManager.isSigninSupported(/* requireUpdatedPlayServices= */ false)
++                && ExternalAuthUtils.getInstance().canUseGooglePlayServices()
+                 && UserPrefs.get(profile).getBoolean(Pref.SIGNIN_ALLOWED)
+                 && !mConfig.shouldDisableSignin;
+     }
+-- 
+2.56.1
+

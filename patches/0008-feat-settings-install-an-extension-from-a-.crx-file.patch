@@ -1,7 +1,7 @@
 From dd28b99c8614f13cd0ff6fcad917360e83e4223e Mon Sep 17 00:00:00 2001
 From: Saul5662 <calumplays666@gmail.com>
 Date: Sun, 26 Jul 2026 00:36:35 +0100
-Subject: [PATCH 07/19] feat(settings): install an extension from a .crx file
+Subject: [PATCH 08/36] feat(settings): install an extension from a .crx file
 
 The web store is not available to this build, and the only other way in is the
 "load .crx" button on chrome://extensions, which appears after turning on
@@ -427,3 +427,6 @@ index 0000000000000..1853c0aae228b
 +                @JniType("Profile*") Profile profile, @JniType("std::string") String contentUri);
 +    }
 +}
+-- 
+2.56.1
+
