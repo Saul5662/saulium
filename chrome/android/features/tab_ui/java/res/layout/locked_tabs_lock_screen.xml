@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Copyright 2026 The Chromium Authors
+Use of this source code is governed by a BSD-style license that can be
+found in the LICENSE file.
+-->
+
+<!-- Saulium: shown in the Locked tabs section of the tab switcher until the user unlocks it. -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="32dp"
+    android:clickable="true"
+    android:focusable="false">
+
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginBottom="24dp"
+        android:importantForAccessibility="no"
+        app:srcCompat="@drawable/ic_lock_24dp"
+        app:tint="@macro/default_icon_color" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:accessibilityHeading="true"
+        android:text="@string/locked_tabs_lock_screen_title"
+        android:textAppearance="@style/TextAppearance.Headline.Primary" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:maxWidth="400dp"
+        android:gravity="center"
+        android:text="@string/locked_tabs_lock_screen_description"
+        android:textAppearance="@style/TextAppearance.TextMedium.Secondary" />
+
+    <org.chromium.ui.widget.ButtonCompat
+        android:id="@+id/locked_tabs_unlock_button"
+        style="@style/FilledButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/locked_tabs_unlock" />
+</LinearLayout>

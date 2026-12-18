@@ -123,7 +123,11 @@ void ServicesDelegateAndroid::CreateTelemetryService(Profile* profile) {
   if (profile->IsOffTheRecord())
     return;
 
-  CHECK(!telemetry_service_, base::NotFatalUntil::M162);
+  // Saulium: only the first regular profile gets the telemetry service; a second one (the
+  // locked profile) gets none.
+  if (telemetry_service_) {
+    return;
+  }
   telemetry_service_ = std::make_unique<AndroidTelemetryService>(profile);
 }
 

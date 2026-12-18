@@ -58,11 +58,11 @@ public class GCMDriver {
      */
     @CalledByNative
     private static GCMDriver create(long nativeGCMDriverAndroid) {
-        if (sInstance != null) {
-            throw new IllegalStateException("Already instantiated");
-        }
-        sInstance = new GCMDriver(nativeGCMDriverAndroid);
-        return sInstance;
+        // Saulium: a second regular profile (the locked profile) has its own driver. Incoming
+        // messages are still dispatched to the first one, the default profile's.
+        GCMDriver driver = new GCMDriver(nativeGCMDriverAndroid);
+        if (sInstance == null) sInstance = driver;
+        return driver;
     }
 
     /**
@@ -71,8 +71,7 @@ public class GCMDriver {
      */
     @CalledByNative
     private void destroy() {
-        assert sInstance == this;
-        sInstance = null;
+        if (sInstance == this) sInstance = null;
         mNativeGCMDriverAndroid = 0;
     }
 

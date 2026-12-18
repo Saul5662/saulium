@@ -16,6 +16,7 @@ public class DefaultPaneOrderController implements PaneOrderController {
         return ImmutableSet.of(
                 PaneId.TAB_SWITCHER,
                 PaneId.INCOGNITO_TAB_SWITCHER,
+                PaneId.LOCKED_TAB_SWITCHER,
                 PaneId.TAB_GROUPS,
                 PaneId.CROSS_DEVICE,
                 PaneId.HISTORY,

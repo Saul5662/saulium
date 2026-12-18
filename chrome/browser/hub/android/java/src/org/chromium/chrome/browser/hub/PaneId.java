@@ -28,6 +28,7 @@ import java.lang.annotation.RetentionPolicy;
     PaneId.TAB_GROUPS,
     PaneId.CROSS_DEVICE,
     PaneId.HISTORY,
+    PaneId.LOCKED_TAB_SWITCHER,
     PaneId.COUNT
 })
 @Retention(RetentionPolicy.SOURCE)
@@ -38,8 +39,10 @@ public @interface PaneId {
     int TAB_GROUPS = 3;
     int CROSS_DEVICE = 4;
     int HISTORY = 5;
+    // Saulium: tabs of the fingerprint-locked profile.
+    int LOCKED_TAB_SWITCHER = 6;
 
     /** Must be last. */
-    int COUNT = 6;
+    int COUNT = 7;
 }
 // LINT.ThenChange(/tools/metrics/histograms/metadata/android/enums.xml:HubPaneId)

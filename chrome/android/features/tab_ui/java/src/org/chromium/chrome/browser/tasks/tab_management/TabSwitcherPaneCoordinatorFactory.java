@@ -189,13 +189,43 @@ public class TabSwitcherPaneCoordinatorFactory {
             MonotonicObservableSupplier<EdgeToEdgeController> edgeToEdgeSupplier,
             Callback<@Nullable View> setOverlayViewCallback,
             SettableNonNullObservableSupplier<Boolean> hubSearchBoxVisibilitySupplier) {
+        return create(
+                parentView,
+                resetHandler,
+                isVisibleSupplier,
+                isAnimatingSupplier,
+                onTabClickCallback,
+                isIncognito,
+                onTabGroupCreation,
+                edgeToEdgeSupplier,
+                setOverlayViewCallback,
+                hubSearchBoxVisibilitySupplier,
+                createTabModelSupplier(isIncognito));
+    }
+
+    /**
+     * Like the other {@code create}, but shows the tabs of {@code tabModelSupplier}'s model
+     * (Saulium's locked model, which {@link TabModelSelector#getModel(boolean)} never returns).
+     */
+    TabSwitcherPaneCoordinator create(
+            ViewGroup parentView,
+            TabSwitcherResetHandler resetHandler,
+            NonNullObservableSupplier<Boolean> isVisibleSupplier,
+            NonNullObservableSupplier<Boolean> isAnimatingSupplier,
+            Callback<Integer> onTabClickCallback,
+            boolean isIncognito,
+            @Nullable Runnable onTabGroupCreation,
+            MonotonicObservableSupplier<EdgeToEdgeController> edgeToEdgeSupplier,
+            Callback<@Nullable View> setOverlayViewCallback,
+            SettableNonNullObservableSupplier<Boolean> hubSearchBoxVisibilitySupplier,
+            MonotonicObservableSupplier<TabModel> tabModelSupplier) {
         int token = mMessageManagerTokenHolder.acquireToken();
         assert mMessageManager != null;
 
         return new TabSwitcherPaneCoordinator(
                 mActivity,
                 assertNonNull(mProfileProviderSupplier.get()),
-                createTabModelSupplier(isIncognito),
+                tabModelSupplier,
                 mTabContentManager,
                 mBrowserControlsStateProvider,
                 mScrimManager,

@@ -302,6 +302,7 @@ import org.chromium.chrome.browser.tab_ui.close_all_tabs.CloseAllTabsDialog;
 import org.chromium.chrome.browser.tab_ui.close_all_tabs.CloseAllTabsHelper;
 import org.chromium.chrome.browser.tab_ui.undo_tab_close_snackbar.TabUndoBarController;
 import org.chromium.chrome.browser.tab_ui.undo_tab_close_snackbar.UndoBarController;
+import org.chromium.chrome.browser.tabbed_mode.LockedTabsController;
 import org.chromium.chrome.browser.tabbed_mode.TabbedAppMenuPropertiesDelegate;
 import org.chromium.chrome.browser.tabbed_mode.TabbedRootUiCoordinator;
 import org.chromium.chrome.browser.tabmodel.AsyncTabParamsManager;
@@ -343,6 +344,7 @@ import org.chromium.chrome.browser.tasks.tab_management.TabGroupsPaneFactory;
 import org.chromium.chrome.browser.tasks.tab_management.TabSearchOverlayCoordinator.TabSearchEntryPoint;
 import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherBackPressHandlerManager;
 import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherPaneBase;
+import org.chromium.chrome.browser.tasks.tab_management.LockedTabsDelegate;
 import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherPaneFactory;
 import org.chromium.chrome.browser.tasks.tab_management.TabUiUtils;
 import org.chromium.chrome.browser.tasks.tab_management.TabsSettings;
@@ -573,6 +575,10 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
             this::createQuickDeleteController;
     private final OneshotSupplierImpl<TabSwitcher> mIncognitoTabSwitcherSupplier =
             new OneshotSupplierImpl<>();
+    // Saulium: the Locked tabs section of the tab switcher.
+    private final OneshotSupplierImpl<TabSwitcher> mLockedTabSwitcherSupplier =
+            new OneshotSupplierImpl<>();
+    private @Nullable LockedTabsController mLockedTabsController;
     private final OneshotSupplierImpl<HubManager> mHubManagerSupplier = new OneshotSupplierImpl<>();
     private final OneshotSupplierImpl<ModuleRegistry> mModuleRegistrySupplier =
             new OneshotSupplierImpl<>();
@@ -1332,6 +1338,12 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
                     PaneId.INCOGNITO_TAB_SWITCHER,
                     LazyOneshotSupplier.fromSupplier(() -> createTabSwitcherPane(true)));
         }
+        if (!IncognitoUtils.shouldOpenIncognitoAsWindow()
+                || mSupportedProfileType == SupportedProfileType.REGULAR) {
+            builder.registerPane(
+                    PaneId.LOCKED_TAB_SWITCHER,
+                    LazyOneshotSupplier.fromSupplier(this::createLockedTabSwitcherPane));
+        }
         if (!defaultToIncognitoPane) {
             if (ChromeFeatureList.sCrossDeviceTabPaneAndroid.isEnabled()) {
                 builder.registerPane(
@@ -1355,6 +1367,34 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
     }
 
     private Pane createTabSwitcherPane(boolean isIncognito) {
+        return createTabSwitcherPane(isIncognito, /* lockedTabsDelegate= */ null);
+    }
+
+    /** Saulium: returns the controller of this window's locked tabs, creating it on first use. */
+    public LockedTabsController getLockedTabsController() {
+        if (mLockedTabsController == null) {
+            mLockedTabsController =
+                    new LockedTabsController(
+                            this,
+                            () ->
+                                    mTabModelSelector instanceof TabModelSelectorImpl impl
+                                            ? impl
+                                            : null,
+                            () -> createTabCreator(false, /* useRedirectTabCreator= */ false),
+                            () -> {
+                                ProfileProvider provider = getProfileProviderSupplier().get();
+                                return provider == null ? null : provider.getOriginalProfile();
+                            });
+        }
+        return mLockedTabsController;
+    }
+
+    private Pane createLockedTabSwitcherPane() {
+        return createTabSwitcherPane(/* isIncognito= */ false, getLockedTabsController());
+    }
+
+    private Pane createTabSwitcherPane(
+            boolean isIncognito, @Nullable LockedTabsDelegate lockedTabsDelegate) {
         var modalDialogManager = assertNonNull(getModalDialogManager());
         var tabCreatorManager = assertNonNull(getTabCreatorManagerSupplier().get());
         var dataSharingTabManager = assertNonNull(mRootUiCoordinator.getDataSharingTabManager());
@@ -1396,11 +1436,14 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
                         getXrSpaceModeObservableSupplier(),
                         mMultiInstanceManager,
                         mDragDropDelegate,
-                        mDragHandlerManager);
+                        mDragHandlerManager,
+                        lockedTabsDelegate);
         if (didFinishNativeInitialization()) {
             result.first.initWithNative();
         }
-        if (isIncognito) {
+        if (lockedTabsDelegate != null) {
+            mLockedTabSwitcherSupplier.set(result.first);
+        } else if (isIncognito) {
             mIncognitoTabSwitcherSupplier.set(result.first);
         } else {
             mTabSwitcherSupplier.set(result.first);
@@ -1744,6 +1787,10 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
             TabSwitcher incognitoSwitcher = mIncognitoTabSwitcherSupplier.get();
             if (incognitoSwitcher != null) {
                 incognitoSwitcher.initWithNative();
+            }
+            TabSwitcher lockedSwitcher = mLockedTabSwitcherSupplier.get();
+            if (lockedSwitcher != null) {
+                lockedSwitcher.initWithNative();
             }
 
             assumeNonNull(mInactivityTrackerSupplier.get())
@@ -5723,6 +5770,7 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
         }
 
         if (mHubProvider != null) mHubProvider.destroy();
+        if (mLockedTabsController != null) mLockedTabsController.destroy();
 
         if (mDseNewTabUrlManager != null) {
             mDseNewTabUrlManager.destroy();

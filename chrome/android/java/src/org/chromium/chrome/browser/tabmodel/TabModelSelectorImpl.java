@@ -217,6 +217,53 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
         onNativeLibraryReadyInternal(tabContentProvider, normalModel, incognitoModel);
     }
 
+    /**
+     * Saulium: creates the locked model, a regular model for the locked profile, and adds it to
+     * this selector. Call once, after {@link #onNativeLibraryReady}, when the locked profile has
+     * been unlocked.
+     *
+     * @param lockedProfile The locked profile.
+     * @param lockedTabCreator A regular tab creator that will create tabs in the locked model.
+     * @return The new, empty locked model.
+     */
+    public TabModel addLockedModel(Profile lockedProfile, ChromeTabCreator lockedTabCreator) {
+        assert mTabContentManager != null : "Locked model added before native init";
+        assert getLockedModel() == null;
+        lockedTabCreator.setFixedProfile(lockedProfile);
+
+        Supplier<@Nullable TabModel> lockedTabModelSupplier = this::getLockedModel;
+        TabRemover lockedTabRemover =
+                mModalDialogManager != null
+                        ? new TabRemoverImpl(mContext, mModalDialogManager, lockedTabModelSupplier)
+                        : new PassthroughTabRemover(lockedTabModelSupplier);
+        TabUngrouper lockedTabUngrouper =
+                mModalDialogManager != null
+                        ? new TabUngrouperImpl(
+                                mContext, mModalDialogManager, lockedTabModelSupplier)
+                        : new PassthroughTabUngrouper(lockedTabModelSupplier);
+        TabModelInternal lockedModel =
+                TabModelFactory.createTabModel(
+                        lockedProfile,
+                        mActivityType,
+                        mCustomTabProfileType,
+                        lockedTabCreator,
+                        getTabCreatorManager().getTabCreator(/* incognito= */ true),
+                        mOrderController,
+                        mTabContentManager,
+                        mNextTabPolicySupplier,
+                        mAsyncTabParamsManager,
+                        this,
+                        lockedTabRemover,
+                        mIsUndoSupported,
+                        mTabModelType,
+                        lockedTabUngrouper,
+                        mSupportedProfileType);
+        lockedTabCreator.setTabModel(lockedModel);
+        lockedTabCreator.setTabModelOrderController(mOrderController);
+        addLockedModel(lockedModel, lockedTabCreator);
+        return lockedModel;
+    }
+
     @EnsuresNonNull("mTabContentManager")
     @VisibleForTesting
     void onNativeLibraryReadyInternal(

@@ -42,6 +42,28 @@ public interface TabModelSelector {
     /** Returns a list for the underlying models */
     List<TabModel> getModels();
 
+    /**
+     * Returns Saulium's locked tab model: a regular (not off-the-record) model whose profile is
+     * the locked profile. Null until the locked profile has been unlocked in this window. Never
+     * returned by {@link #getModel(boolean)}.
+     */
+    default @Nullable TabModel getLockedModel() {
+        return null;
+    }
+
+    /** Returns the tab creator for the locked model, or null if there is no locked model. */
+    default @Nullable TabCreator getLockedTabCreator() {
+        return null;
+    }
+
+    /** Selects the locked model. No-op if there is none. */
+    default void selectLockedModel() {}
+
+    /** Whether the locked model is the current model. */
+    default boolean isLockedModelSelected() {
+        return false;
+    }
+
     /** Returns the current tab model or a stub when real model is uninitialized. */
     TabModel getCurrentModel();
 

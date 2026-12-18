@@ -28,6 +28,7 @@ import org.chromium.chrome.browser.flags.ChromeFeatureList;
 import org.chromium.chrome.browser.incognito.IncognitoUtils;
 import org.chromium.chrome.browser.prefetch.settings.PreloadPagesSettingsBridge;
 import org.chromium.chrome.browser.prefetch.settings.PreloadPagesState;
+import org.chromium.chrome.browser.profiles.LockedProfile;
 import org.chromium.chrome.browser.profiles.Profile;
 import org.chromium.chrome.browser.profiles.ProfileProvider;
 import org.chromium.chrome.browser.tab.RedirectHandlerTabHelper;
@@ -72,6 +73,8 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
     private final WindowAndroid mNativeWindow;
     private final Supplier<TabDelegateFactory> mTabDelegateFactorySupplier;
     private final OneshotSupplier<ProfileProvider> mProfileProviderSupplier;
+    // Saulium: set on the locked model's creator only.
+    private @Nullable Profile mFixedProfile;
     protected final boolean mIncognito;
     protected final AsyncTabParamsManager mAsyncTabParamsManager;
     private final Supplier<@Nullable TabModelSelector> mTabModelSelectorSupplier;
@@ -105,8 +108,32 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
     }
 
     private Profile getProfile() {
+        if (mFixedProfile != null) return mFixedProfile;
         return ProfileProvider.getOrCreateProfile(
                 assertNonNull(mProfileProviderSupplier.get()), mIncognito);
+    }
+
+    /** Saulium: makes this the creator for the locked model, whose tabs use {@code profile}. */
+    public void setFixedProfile(Profile profile) {
+        assert !mIncognito && mFixedProfile == null;
+        mFixedProfile = profile;
+    }
+
+    /**
+     * Saulium: a tab opened from a locked tab (a link, a pop-up) belongs in the locked model, but
+     * most callers pick the creator with {@code getTabCreator(parent.isIncognito())}, which is the
+     * regular one. Returns true if the tab must be handed to the locked creator instead.
+     */
+    private boolean isForLockedModel(@Nullable Tab parent) {
+        return mFixedProfile == null
+                && parent != null
+                && LockedProfile.isLockedProfile(parent.getProfile());
+    }
+
+    private @Nullable ChromeTabCreator getLockedTabCreator() {
+        TabModelSelector selector = mTabModelSelectorSupplier.get();
+        TabCreator creator = selector == null ? null : selector.getLockedTabCreator();
+        return creator instanceof ChromeTabCreator chromeTabCreator ? chromeTabCreator : null;
     }
 
     /**
@@ -323,6 +350,18 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
             int position,
             @Nullable Intent intent,
             boolean copyHistory) {
+        if (isForLockedModel(parent)) {
+            // Never fall back to this creator: that would open a locked page in the regular
+            // profile.
+            ChromeTabCreator lockedCreator = getLockedTabCreator();
+            if (lockedCreator == null || lockedCreator.mTabModel == null) return null;
+            if (position == TabModel.INVALID_TAB_INDEX) {
+                int index = lockedCreator.mTabModel.indexOf(parent);
+                if (index != TabModel.INVALID_TAB_INDEX) position = index + 1;
+            }
+            return lockedCreator.createNewTab(
+                    loadUrlParams, title, type, parent, position, intent, copyHistory);
+        }
         if (mTabModel == null || mTabModel instanceof StubTabModel || mOrderController == null) {
             return null;
         }
@@ -514,6 +553,12 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
             @TabLaunchType int type,
             int suggestedPosition,
             CompletableFuture<Boolean> futureAddTabToModel) {
+        if (isForLockedModel(parent)) {
+            ChromeTabCreator lockedCreator = getLockedTabCreator();
+            if (lockedCreator == null) return null;
+            return lockedCreator.createTabWithWebContents(
+                    parent, shouldPin, webContents, type, suggestedPosition, futureAddTabToModel);
+        }
         if (mTabModel == null || mTabModel instanceof StubTabModel || mOrderController == null) {
             return null;
         }

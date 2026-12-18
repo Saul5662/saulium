@@ -692,6 +692,14 @@ public abstract class TabSwitcherPaneBase extends PaneBase
         return mPaneHubController != null;
     }
 
+    /**
+     * Saulium: the model whose tabs this pane shows, if it is not {@code getModel(isIncognito)}.
+     * Only the locked pane overrides this.
+     */
+    protected @Nullable MonotonicObservableSupplier<TabModel> getTabModelSupplierOverride() {
+        return null;
+    }
+
     /** Returns the PaneHubController if one exists or null otherwise. */
     protected @Nullable PaneHubController getPaneHubController() {
         return mPaneHubController;
@@ -717,18 +725,32 @@ public abstract class TabSwitcherPaneBase extends PaneBase
     void createTabSwitcherPaneCoordinator() {
         TabSwitcherPaneCoordinator coordinator = mTabSwitcherPaneCoordinatorSupplier.get();
         if (coordinator != null) return;
+        MonotonicObservableSupplier<TabModel> tabModelSupplier = getTabModelSupplierOverride();
         coordinator =
-                mFactory.create(
-                        mRootView,
-                        /* resetHandler= */ this,
-                        mIsVisibleSupplier,
-                        mIsAnimatingSupplier,
-                        this::onTabClick,
-                        mIsIncognito,
-                        getOnTabGroupCreationRunnable(),
-                        mEdgeToEdgeSupplier,
-                        mOverlayViewSupplier::set,
-                        mHubSearchBoxVisibilitySupplier);
+                tabModelSupplier == null
+                        ? mFactory.create(
+                                mRootView,
+                                /* resetHandler= */ this,
+                                mIsVisibleSupplier,
+                                mIsAnimatingSupplier,
+                                this::onTabClick,
+                                mIsIncognito,
+                                getOnTabGroupCreationRunnable(),
+                                mEdgeToEdgeSupplier,
+                                mOverlayViewSupplier::set,
+                                mHubSearchBoxVisibilitySupplier)
+                        : mFactory.create(
+                                mRootView,
+                                /* resetHandler= */ this,
+                                mIsVisibleSupplier,
+                                mIsAnimatingSupplier,
+                                this::onTabClick,
+                                mIsIncognito,
+                                getOnTabGroupCreationRunnable(),
+                                mEdgeToEdgeSupplier,
+                                mOverlayViewSupplier::set,
+                                mHubSearchBoxVisibilitySupplier,
+                                tabModelSupplier);
         mTabSwitcherPaneCoordinatorSupplier.set(coordinator);
         mTabSwitcherCustomViewManager.setDelegate(
                 coordinator.getTabSwitcherCustomViewManagerDelegate());

@@ -139,7 +139,9 @@ public class TabSwitcherPaneFactory {
             NonNullObservableSupplier<Boolean> xrSpaceModeObservableSupplier,
             @Nullable MultiInstanceManager multiInstanceManager,
             @Nullable DragAndDropDelegate dragDropDelegate,
-            TabSwitcherBackPressHandlerManager dragHandlerManager) {
+            TabSwitcherBackPressHandlerManager dragHandlerManager,
+            @Nullable LockedTabsDelegate lockedTabsDelegate) {
+        assert lockedTabsDelegate == null || !isIncognito;
         TabGroupCreationUiDelegate tabGroupCreationUiDelegate =
                 new TabGroupCreationUiDelegate(
                         activity,
@@ -199,6 +201,21 @@ public class TabSwitcherPaneFactory {
                 new UserEducationHelper(activity, profileSupplier, handler);
 
         Supplier<TabModel> tabModelSupplier = () -> tabModelSelector.getModel(isIncognito);
+        if (lockedTabsDelegate != null) {
+            TabSwitcherPaneBase lockedPane =
+                    new LockedTabSwitcherPane(
+                            activity,
+                            factory,
+                            lockedTabsDelegate,
+                            newTabButtonOnClickListener,
+                            onToolbarAlphaChange,
+                            userEducationHelper,
+                            edgeToEdgeSupplier,
+                            compositorViewHolderSupplier,
+                            tabGroupCreationUiDelegate,
+                            xrSpaceModeObservableSupplier);
+            return Pair.create(lockedPane, lockedPane);
+        }
         TabSwitcherPaneBase pane =
                 isIncognito
                         ? new IncognitoTabSwitcherPane(

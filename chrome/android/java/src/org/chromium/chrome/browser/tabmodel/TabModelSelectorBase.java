@@ -47,6 +47,10 @@ public abstract class TabModelSelectorBase
 
     private final List<TabModelInternal> mTabModelInternals = new ArrayList<>();
     private @Nullable IncognitoTabModel mIncognitoTabModel;
+    private @Nullable TabModelInternal mLockedTabModel;
+    private @Nullable TabCreator mLockedTabCreator;
+    // Observers added through addObserverToAllModels(), so a model added later gets them too.
+    private final ArrayList<TabModelObserver> mAllModelObservers = new ArrayList<>();
 
     private final SettableMonotonicObservableSupplier<TabModel> mTabModelSupplier =
             ObservableSuppliers.createMonotonic();
@@ -131,9 +135,52 @@ public abstract class TabModelSelectorBase
         }
         int newIndex = getModelIndex(incognito);
         assert newIndex != MODEL_NOT_FOUND;
-        if (mTabModelInternals.get(newIndex) == mTabModelSupplier.get()) return;
+        selectModelInternal(mTabModelInternals.get(newIndex));
+    }
 
-        TabModelInternal newModel = mTabModelInternals.get(newIndex);
+    @Override
+    public @Nullable TabModel getLockedModel() {
+        return mLockedTabModel;
+    }
+
+    @Override
+    public @Nullable TabCreator getLockedTabCreator() {
+        return mLockedTabCreator;
+    }
+
+    @Override
+    public void selectLockedModel() {
+        if (mLockedTabModel == null) return;
+        selectModelInternal(mLockedTabModel);
+    }
+
+    @Override
+    public boolean isLockedModelSelected() {
+        return mLockedTabModel != null && mTabModelSupplier.get() == mLockedTabModel;
+    }
+
+    /**
+     * Adds Saulium's locked model after initialization. It must be empty; tabs are restored into
+     * it after observers have been attached.
+     */
+    public void addLockedModel(TabModelInternal lockedModel, TabCreator lockedTabCreator) {
+        assert !mTabModelInternals.isEmpty() : "Locked model added before initialization";
+        assert mLockedTabModel == null : "Locked model added twice";
+        assert !lockedModel.isOffTheRecord();
+        assert lockedModel.getCount() == 0;
+
+        mLockedTabModel = lockedModel;
+        mLockedTabCreator = lockedTabCreator;
+        mTabModelInternals.add(lockedModel);
+        mTabModels.add(lockedModel);
+        lockedModel.setActive(false);
+        for (TabModelObserver observer : mAllModelObservers) lockedModel.addObserver(observer);
+        for (TabModelSelectorObserver listener : mObservers) listener.onTabModelAdded(lockedModel);
+    }
+
+    private void selectModelInternal(TabModelInternal newModel) {
+        if (newModel == mTabModelSupplier.get()) return;
+
         TabModelInternal previousModel = (TabModelInternal) assumeNonNull(mTabModelSupplier.get());
 
         previousModel.notifyWillActiveStateChange(/* active= */ false);
@@ -365,6 +412,7 @@ public abstract class TabModelSelectorBase
         mTabModelSupplier.removeObserver(mIncognitoReauthDialogDelegateCallback);
 
         mPendingObservers.clear();
+        mAllModelObservers.clear();
 
         if (mIncognitoTabModel != null) {
             mIncognitoTabModel.removeIncognitoObserver(this);
@@ -397,9 +445,14 @@ public abstract class TabModelSelectorBase
     @Override
     public void detachTabForReparenting(Tab tab) {
         assert mReparentingInProgress;
-        int index = getModelIndex(tab.isIncognito());
-        if (index == MODEL_NOT_FOUND) return;
-        mTabModelInternals.get(index).detachTabForReparenting(tab);
+        // By tab, not by isIncognito(): a locked tab is not incognito but is not in the regular
+        // model either.
+        for (TabModelInternal model : mTabModelInternals) {
+            if (model.getTabById(tab.getId()) != null) {
+                model.detachTabForReparenting(tab);
+                return;
+            }
+        }
     }
 
     @Override
@@ -445,6 +498,7 @@ public abstract class TabModelSelectorBase
 
     @Override
     public void addObserverToAllModels(TabModelObserver observer) {
+        mAllModelObservers.add(observer);
         if (mTabModelInternals.isEmpty()) {
             mPendingObservers.add(observer);
             return;
@@ -457,6 +511,7 @@ public abstract class TabModelSelectorBase
 
     @Override
     public void removeObserverFromAllModels(TabModelObserver observer) {
+        mAllModelObservers.remove(observer);
         if (mTabModelInternals.isEmpty() && !mPendingObservers.isEmpty()) {
             mPendingObservers.remove(observer);
             return;

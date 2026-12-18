@@ -22,6 +22,15 @@ public class TabModelSelectorTabModelObserver implements TabModelObserver {
 
     private @Nullable Callback<TabModel> mTabModelSupplierObserver;
 
+    // Attaches to models added after registration (Saulium's locked model).
+    private final TabModelSelectorObserver mSelectorObserver =
+            new TabModelSelectorObserver() {
+                @Override
+                public void onTabModelAdded(TabModel tabModel) {
+                    tabModel.addObserver(TabModelSelectorTabModelObserver.this);
+                }
+            };
+
     /**
      * Constructs an observer that should be notified of changes for all tab models owned by a
      * specified {@link TabModelSelector}.
@@ -54,6 +63,7 @@ public class TabModelSelectorTabModelObserver implements TabModelObserver {
             TabModel tabModel = tabModels.get(i);
             tabModel.addObserver(this);
         }
+        mTabModelSelector.addObserver(mSelectorObserver);
 
         onRegistrationComplete();
     }
@@ -69,6 +79,7 @@ public class TabModelSelectorTabModelObserver implements TabModelObserver {
                     .removeObserver(mTabModelSupplierObserver);
             mTabModelSupplierObserver = null;
         }
+        mTabModelSelector.removeObserver(mSelectorObserver);
 
         List<TabModel> tabModels = mTabModelSelector.getModels();
         for (int i = 0; i < tabModels.size(); i++) {

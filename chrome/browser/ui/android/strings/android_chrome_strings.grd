@@ -2734,6 +2734,24 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the Saulium 
       <message name="IDS_ACCESSIBILITY_TAB_SWITCHER_INCOGNITO_STACK" desc="Content description for the Incognito stack selection 'button'.">
         Incognito tabs
       </message>
+      <message name="IDS_LOCKED_TABS_PANE_TITLE" desc="Saulium: title of the tab switcher section for the fingerprint-locked profile's tabs.">
+        Locked tabs
+      </message>
+      <message name="IDS_LOCKED_TABS_LOCK_SCREEN_TITLE" desc="Saulium: heading of the screen shown in place of the locked tabs before the user unlocks them.">
+        Your locked tabs are hidden
+      </message>
+      <message name="IDS_LOCKED_TABS_LOCK_SCREEN_DESCRIPTION" desc="Saulium: body text of the screen shown in place of the locked tabs before the user unlocks them.">
+        Locked tabs keep their own sign-ins, cookies and history, separate from your other tabs and from Incognito. Unlock once each time you open Saulium.
+      </message>
+      <message name="IDS_LOCKED_TABS_UNLOCK" desc="Saulium: button that asks for the fingerprint or screen lock to show the locked tabs.">
+        Unlock
+      </message>
+      <message name="IDS_LOCKED_TABS_NEW_TAB" desc="Saulium: content description of the button that opens a new locked tab.">
+        New locked tab
+      </message>
+      <message name="IDS_LOCKED_TABS_NEED_SCREEN_LOCK" desc="Saulium: shown when the user tries to unlock the locked tabs on a device without a screen lock.">
+        To use locked tabs, set up a fingerprint or screen lock for this device
+      </message>
       <message name="IDS_ACCESSIBILITY_TAB_SWITCHER_TOOLBAR_BTN_MENU" desc="Content description for the settings menu button in the Tab Switcher Toolbar.">
         Manage open tabs
       </message>

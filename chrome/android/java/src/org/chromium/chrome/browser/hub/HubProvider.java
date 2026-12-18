@@ -116,9 +116,23 @@ public class HubProvider {
 
         mOnPaneFocused =
                 pane -> {
-                    boolean isIncognito = pane.getPaneId() == PaneId.INCOGNITO_TAB_SWITCHER;
                     TabModelSelector selector = tabModelSelectorSupplier.get();
-                    if (selector.isIncognitoSelected() == isIncognito) return;
+                    if (pane.getPaneId() == PaneId.LOCKED_TAB_SWITCHER) {
+                        // Before unlock there is no locked model; the pane shows its lock screen
+                        // and the current model stays selected.
+                        if (selector.getLockedModel() == null
+                                || selector.isLockedModelSelected()) {
+                            return;
+                        }
+                        selector.commitAllTabClosures();
+                        selector.selectLockedModel();
+                        return;
+                    }
+                    boolean isIncognito = pane.getPaneId() == PaneId.INCOGNITO_TAB_SWITCHER;
+                    if (!selector.isLockedModelSelected()
+                            && selector.isIncognitoSelected() == isIncognito) {
+                        return;
+                    }
 
                     selector.commitAllTabClosures();
                     selector.selectModel(isIncognito);

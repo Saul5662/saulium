@@ -17,4 +17,10 @@ public interface TabModelSelectorObserver {
 
     /** Called when the tab model selector is detroyed. */
     default void onDestroyed() {}
+
+    /**
+     * Called when a tab model is added after initialization (Saulium's locked model, which is
+     * created at unlock). The model is empty when this is called.
+     */
+    default void onTabModelAdded(TabModel tabModel) {}
 }

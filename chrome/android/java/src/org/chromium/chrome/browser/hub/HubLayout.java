@@ -352,8 +352,14 @@ public class HubLayout extends Layout implements HubLayoutController, AppHeaderO
                 bitmapPromise.fulfill(null);
             }
 
-            mPaneManager.focusPane(
-                    mHubShowPaneHelper.consumeNextPaneId(mTabModelSelector.isIncognitoSelected()));
+            @PaneId
+            int nextPaneId =
+                    mHubShowPaneHelper.consumeNextPaneId(mTabModelSelector.isIncognitoSelected());
+            // Saulium: coming from a locked tab, open on the locked tabs.
+            if (mTabModelSelector.isLockedModelSelected()) {
+                nextPaneId = PaneId.LOCKED_TAB_SWITCHER;
+            }
+            mPaneManager.focusPane(nextPaneId);
 
             mHubController.onHubLayoutShow();
 
