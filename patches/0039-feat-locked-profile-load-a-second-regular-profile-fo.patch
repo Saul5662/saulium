@@ -1,0 +1,178 @@
+From c3aa44a96951e45dba6add33c67eb47982fc60a3 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 23:00:27 +0000
+Subject: [PATCH 39/42] feat(locked-profile): load a second regular profile for
+ the locked profile
+
+First step of Saulium's locked profile: a persistent profile with its own
+cookies, history and storage in <user data>/Locked, separate from the
+default profile and from Incognito.
+
+Turns on kAndroidMultiprofileStartupData, upstream's support for loading
+more than one regular profile on Android (StartupData's pre-created
+objects go to the startup profile only; other profiles load their own
+prefs). Adds LockedProfile.load() / isLockedProfile() over JNI.
+
+Nothing calls it yet. Checked: fresh install, first run and cold restart
+with tab restore still work with the feature on.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/browser/profiles/BUILD.gn              |  1 +
+ chrome/browser/profiles/android/BUILD.gn      |  2 +
+ .../browser/profiles/LockedProfile.java       | 43 ++++++++++++++++++
+ .../android/locked_profile_android.cc         | 44 +++++++++++++++++++
+ chrome/common/chrome_features.cc              |  3 +-
+ 5 files changed, 92 insertions(+), 1 deletion(-)
+ create mode 100644 chrome/browser/profiles/android/java/src/org/chromium/chrome/browser/profiles/LockedProfile.java
+ create mode 100644 chrome/browser/profiles/android/locked_profile_android.cc
+
+diff --git a/chrome/browser/profiles/BUILD.gn b/chrome/browser/profiles/BUILD.gn
+index b4ba2767a973d..cc8132284bec4 100644
+--- a/chrome/browser/profiles/BUILD.gn
++++ b/chrome/browser/profiles/BUILD.gn
+@@ -162,6 +162,7 @@ source_set("misc") {
+ 
+   if (is_android) {
+     sources += [
++      "android/locked_profile_android.cc",
+       "android/profile_manager_utils.cc",
+       "android/profile_resolver.cc",
+       "android/profile_resolver.h",
+diff --git a/chrome/browser/profiles/android/BUILD.gn b/chrome/browser/profiles/android/BUILD.gn
+index 4436b867da6c5..f7b50d6dac927 100644
+--- a/chrome/browser/profiles/android/BUILD.gn
++++ b/chrome/browser/profiles/android/BUILD.gn
+@@ -21,6 +21,7 @@ android_library("java") {
+ 
+   srcjar_deps = [ ":jni_headers" ]
+   sources = [
++    "java/src/org/chromium/chrome/browser/profiles/LockedProfile.java",
+     "java/src/org/chromium/chrome/browser/profiles/OtrProfileId.java",
+     "java/src/org/chromium/chrome/browser/profiles/Profile.java",
+     "java/src/org/chromium/chrome/browser/profiles/ProfileIntentUtils.java",
+@@ -36,6 +37,7 @@ android_library("java") {
+ 
+ generate_jni("jni_headers") {
+   sources = [
++    "java/src/org/chromium/chrome/browser/profiles/LockedProfile.java",
+     "java/src/org/chromium/chrome/browser/profiles/OtrProfileId.java",
+     "java/src/org/chromium/chrome/browser/profiles/Profile.java",
+     "java/src/org/chromium/chrome/browser/profiles/ProfileKey.java",
+diff --git a/chrome/browser/profiles/android/java/src/org/chromium/chrome/browser/profiles/LockedProfile.java b/chrome/browser/profiles/android/java/src/org/chromium/chrome/browser/profiles/LockedProfile.java
+new file mode 100644
+index 0000000000000..65b35e019bf01
+--- /dev/null
++++ b/chrome/browser/profiles/android/java/src/org/chromium/chrome/browser/profiles/LockedProfile.java
+@@ -0,0 +1,43 @@
++// Copyright 2026 The Chromium Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.profiles;
++
++import org.jni_zero.JniType;
++import org.jni_zero.NativeMethods;
++
++import org.chromium.base.Callback;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++
++/**
++ * Saulium's locked profile: a second regular (persistent, not off-the-record) profile with its
++ * own cookies, history and storage, kept in its own directory next to the default profile.
++ */
++@NullMarked
++public final class LockedProfile {
++    private LockedProfile() {}
++
++    /**
++     * Loads the locked profile, creating its directory on first use. The callback receives null
++     * if loading fails. It may run synchronously when the profile is already loaded.
++     */
++    public static void load(Callback<@Nullable Profile> callback) {
++        LockedProfileJni.get().load(callback);
++    }
++
++    /** Whether {@code profile} (or the profile it is off the record from) is the locked profile. */
++    public static boolean isLockedProfile(@Nullable Profile profile) {
++        return profile != null && LockedProfileJni.get().isLockedProfile(profile);
++    }
++
++    @NativeMethods
++    interface Natives {
++        void load(
++                @JniType("base::OnceCallback<void(Profile*)>")
++                        Callback<@Nullable Profile> callback);
++
++        boolean isLockedProfile(@JniType("Profile*") Profile profile);
++    }
++}
+diff --git a/chrome/browser/profiles/android/locked_profile_android.cc b/chrome/browser/profiles/android/locked_profile_android.cc
+new file mode 100644
+index 0000000000000..3b06ffdd91fed
+--- /dev/null
++++ b/chrome/browser/profiles/android/locked_profile_android.cc
+@@ -0,0 +1,44 @@
++// Copyright 2026 The Chromium Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++#include "base/android/callback_android.h"
++#include "base/files/file_path.h"
++#include "base/functional/callback.h"
++#include "chrome/browser/browser_process.h"
++#include "chrome/browser/profiles/profile.h"
++#include "chrome/browser/profiles/profile_manager.h"
++#include "chrome/browser/profiles/profiles_state.h"
++
++// Must come after all headers that specialize FromJniType() / ToJniType().
++#include "chrome/browser/profiles/android/jni_headers/LockedProfile_jni.h"
++
++namespace {
++
++// Directory of Saulium's locked profile, inside the user data directory.
++constexpr char kLockedProfileDir[] = "Locked";
++
++base::FilePath GetLockedProfilePath() {
++  return g_browser_process->profile_manager()->user_data_dir().AppendASCII(
++      kLockedProfileDir);
++}
++
++}  // namespace
++
++static void JNI_LockedProfile_Load(
++    base::OnceCallback<void(Profile*)> callback) {
++  // A second regular profile on Android needs StartupData to hand its
++  // pre-created objects to the startup profile only.
++  if (!profiles::IsAndroidMultiprofileStartupDataEnabled()) {
++    std::move(callback).Run(nullptr);
++    return;
++  }
++  g_browser_process->profile_manager()->CreateProfileAsync(
++      GetLockedProfilePath(), std::move(callback));
++}
++
++static bool JNI_LockedProfile_IsLockedProfile(Profile* profile) {
++  return profile->GetOriginalProfile()->GetPath() == GetLockedProfilePath();
++}
++
++DEFINE_JNI(LockedProfile)
+diff --git a/chrome/common/chrome_features.cc b/chrome/common/chrome_features.cc
+index cbdfaa225a16b..17c197e7fabda 100644
+--- a/chrome/common/chrome_features.cc
++++ b/chrome/common/chrome_features.cc
+@@ -90,8 +90,9 @@ BASE_FEATURE(kAndroidKeepProfilePartitionDirsInCacheDir,
+ // When enabled, Android profile startup supports more than one profile: only
+ // the profile that StartupData was built for takes over its pre-created
+ // objects, and other profiles load their own prefs.
++// Saulium: on, so the locked profile can load as a second regular profile.
+ BASE_FEATURE(kAndroidMultiprofileStartupData,
+-             base::FEATURE_DISABLED_BY_DEFAULT);
++             base::FEATURE_ENABLED_BY_DEFAULT);
+ 
+ // Blocks navigations to content:// URIs served by Chrome's own
+ // android:exported="false" content providers. Kill switch for
+-- 
+2.56.1
+

@@ -1,0 +1,449 @@
+From e2e13ec39a850f8b2a4290534f0b3332331a83d5 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 23:42:50 +0000
+Subject: [PATCH 42/42] feat(locked-profile): menu entry, and keep locked tabs
+ in the Locked section
+
+- App menu: "New locked tab" under "New Incognito tab" in every menu
+  layout; it unlocks first when needed.
+- No message cards (inactive tabs, promos) in the Locked section.
+- Selecting a tab selects the model that owns it. Models asked the
+  selector for selectModel(isIncognito()), which for a locked tab chose
+  the regular model, so new-tab buttons and the tab switcher then acted
+  on the regular tabs.
+- New-tab buttons (toolbar, adaptive button, tab switcher, current tab
+  creator) open the tab in the Locked section while it is current. The
+  menu's "New tab" still opens a regular tab, as from Incognito.
+- Back press, close-on-minimize, tab detach and the new-tab animation
+  look tabs up in the model that owns them, not getModel(isIncognito).
+- Undo and reopen of closed locked tabs use the locked profile's
+  recently closed list. Locked tabs cannot be moved to other windows,
+  which have no Locked section.
+- ExtensionTabUtil::ForEachTab skips tabs without WebContents. On
+  Android, frozen restored tabs have none; ClearBackForwardCache crashed
+  on them once locked tabs were restored frozen.
+
+Checked on the emulator: the menu entry unlocks and opens a locked tab;
+restored locked tabs open; the toolbar's new-tab button in a locked tab
+adds the tab to the Locked section.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ .../TabSwitcherMessageManager.java            |  7 ++++
+ chrome/android/java/res/values/ids.xml        |  1 +
+ .../chrome/browser/ChromeTabbedActivity.java  | 21 ++++++++++--
+ .../chrome/browser/app/ChromeActivity.java    |  8 +++--
+ .../layouts/phone/NewTabAnimationLayout.java  | 11 ++++--
+ .../TabbedAppMenuPropertiesDelegate.java      | 17 ++++++++++
+ .../browser/tabmodel/ChromeTabCreator.java    | 10 ++++++
+ .../tabmodel/TabCollectionTabModelImpl.java   |  2 +-
+ .../browser/tabmodel/TabModelDelegate.java    |  5 +++
+ .../tabmodel/TabModelSelectorBase.java        |  9 +++++
+ .../tabmodel/TabModelSelectorImpl.java        | 34 +++++++++++++------
+ .../browser/toolbar/ToolbarManager.java       |  9 +++--
+ .../browser/extensions/extension_tab_util.cc  |  5 ++-
+ 13 files changed, 119 insertions(+), 20 deletions(-)
+
+diff --git a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherMessageManager.java b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherMessageManager.java
+index 815f990526f54..db0900b42a822 100644
+--- a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherMessageManager.java
++++ b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherMessageManager.java
+@@ -35,6 +35,7 @@ import org.chromium.chrome.browser.layouts.LayoutStateProvider;
+ import org.chromium.chrome.browser.lifecycle.ActivityLifecycleDispatcher;
+ import org.chromium.chrome.browser.multiwindow.MultiWindowModeStateDispatcher;
+ import org.chromium.chrome.browser.preferences.ChromeSharedPreferences;
++import org.chromium.chrome.browser.profiles.LockedProfile;
+ import org.chromium.chrome.browser.profiles.Profile;
+ import org.chromium.chrome.browser.tab.Tab;
+ import org.chromium.chrome.browser.tab.TabId;
+@@ -534,6 +535,12 @@ public class TabSwitcherMessageManager {
+         TabListCoordinator tabListCoordinator = mTabListCoordinatorSupplier.get();
+         assert tabListCoordinator != null;
+         if (tabListCoordinator.specialItemExists(message.type)) return false;
++        // Saulium: no message cards in the Locked section; they describe the regular tabs
++        // (archived tabs, price tracking, promos).
++        TabModel currentModel = mCurrentTabModelSupplier.get();
++        if (currentModel != null && LockedProfile.isLockedProfile(currentModel.getProfile())) {
++            return false;
++        }
+         PropertyModel messageModel = message.model;
+ 
+         @MessageCardScope
+diff --git a/chrome/android/java/res/values/ids.xml b/chrome/android/java/res/values/ids.xml
+index 75032c3918d81..3c228690ae324 100644
+--- a/chrome/android/java/res/values/ids.xml
++++ b/chrome/android/java/res/values/ids.xml
+@@ -268,6 +268,7 @@ found in the LICENSE file.
+     <item type="id" name="name_window_menu_id" />
+     <item type="id" name="new_incognito_tab_menu_id" />
+     <item type="id" name="new_incognito_window_menu_id" />
++    <item type="id" name="new_locked_tab_menu_id" />
+     <item type="id" name="new_tab_group_menu_id" />
+     <item type="id" name="new_tab_menu_id" />
+     <item type="id" name="new_tab_to_the_right_menu_id" />
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java b/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java
+index 9ef0ac8a14a70..f701912d4d71e 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java
+@@ -4579,9 +4579,17 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+             RecordUserAction.record("MobileNewTabOpened");
+             reportNewTabShortcutUsed(false);
+             if (fromMenu) RecordUserAction.record("MobileMenuNewTab.AppMenu");
++            // Saulium: "New tab" is a regular tab, like from Incognito; "New locked tab" is
++            // separate. Leave the Locked section first, or the tab would open there.
++            if (getTabModelSelector().isLockedModelSelected()) {
++                getTabModelSelector().selectModel(/* incognito= */ false);
++            }
+             TabCreatorUtil.launchNtp(getTabCreator(/* incognito= */ false));
+ 
+             mLocaleManager.showSearchEnginePromoIfNeeded(this, null);
++        } else if (id == R.id.new_locked_tab_menu_id) {
++            getLockedTabsController().openNewLockedTab();
++            return true;
+         } else if (id == R.id.new_incognito_tab_menu_id) {
+             if (!mTabModelSelector.isTabStateInitialized()) {
+                 RecordUserAction.record("MobileMenuNewIncognitoTab.BeforeTabRestore");
+@@ -5395,7 +5403,12 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+         if (!tab.isInitialized() || tab.isClosing() || tab.isDestroyed()) {
+             return false;
+         }
+-        TabModel tabModel = mTabModelSelector.getModel(tab.isIncognitoBranded());
++        // Saulium: owning model, so locked tabs are not looked up in the regular model.
++        TabModel ownerModel = mTabModelSelector.getModelForTabId(tab.getId());
++        TabModel tabModel =
++                ownerModel != null
++                        ? ownerModel
++                        : mTabModelSelector.getModel(tab.isIncognitoBranded());
+         if (!DataSharingTabGroupUtils.getSyncedGroupsDestroyedByTabRemoval(
+                         tabModel, Collections.singletonList(tab))
+                 .collaborationGroupsDestroyed
+@@ -5453,7 +5466,11 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+         }
+ 
+         final TabModel currentModel = mTabModelSelector.getCurrentModel();
+-        final TabModel tabToCloseModel = mTabModelSelector.getModel(tabToClose.isIncognito());
++        final TabModel ownerModel = mTabModelSelector.getModelForTabId(tabToClose.getId());
++        final TabModel tabToCloseModel =
++                ownerModel != null
++                        ? ownerModel
++                        : mTabModelSelector.getModel(tabToClose.isIncognito());
+         if (currentModel != tabToCloseModel) {
+             // This seems improbable; however, crbug.com/40067139 suggests otherwise. If
+             // this happens, remain on the current tab and close the tab in the
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java b/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
+index 9c47f19591f57..b4bba5085d084 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
+@@ -2586,7 +2586,11 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
+      * @return A tab creator for the currently selected {@link TabModel}.
+      */
+     public TabCreator getCurrentTabCreator() {
+-        return getTabCreator(getTabModelSelector().isIncognitoSelected());
++        TabModelSelector selector = getTabModelSelector();
++        // Saulium: the locked model is neither getTabCreator(true) nor getTabCreator(false).
++        TabCreator lockedTabCreator = selector.getLockedTabCreator();
++        if (selector.isLockedModelSelected() && lockedTabCreator != null) return lockedTabCreator;
++        return getTabCreator(selector.isIncognitoSelected());
+     }
+ 
+     /**
+@@ -3335,7 +3339,7 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
+                 if (urlString != null) {
+                     GURL url = new GURL(urlString);
+                     assert url.isValid();
+-                    getTabCreator(getCurrentTabModel().isIncognito())
++                    getCurrentTabCreator()
+                             .createNewTab(
+                                     new LoadUrlParams(url),
+                                     TabLaunchType.FROM_LINK,
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/phone/NewTabAnimationLayout.java b/chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/phone/NewTabAnimationLayout.java
+index 7cba5ee23b3d3..18361b2642809 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/phone/NewTabAnimationLayout.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/phone/NewTabAnimationLayout.java
+@@ -337,7 +337,8 @@ public class NewTabAnimationLayout extends Layout {
+             float originY) {
+         assert mTabModelSelector != null;
+         mTopPadding = 0;
+-        Tab newTab = mTabModelSelector.getModel(newIsIncognito).getTabById(id);
++        // By ID across all models: a locked tab is not incognito but not in getModel(false).
++        Tab newTab = mTabModelSelector.getTabById(id);
+         if (newTab != null
+                 && TabLaunchTypeUtils.shouldKeepCurrentTabOnAnimation(newTab.getLaunchType())) {
+             // Tab selection will no-op for Tab.INVALID_TAB_ID. This operation should not change
+@@ -808,7 +809,13 @@ public class NewTabAnimationLayout extends Layout {
+                                         mAnimationHostView,
+                                         false);
+         assumeNonNull(mTabModelSelector);
+-        int prevTabCount = mTabModelSelector.getModel(isIncognito).getCount() - 1;
++        TabModel animationTabModel = mTabModelSelector.getModelForTabId(animationTab.getId());
++        int prevTabCount =
++                (animationTabModel != null
++                                ? animationTabModel
++                                : mTabModelSelector.getModel(isIncognito))
++                        .getCount()
++                - 1;
+         mOverridableTabCountToken = mOverridableTabCount.setCount(prevTabCount);
+ 
+         Rect tabSwitcherRect = mNewBackgroundTabAnimationData.getTabSwitcherButtonRect();
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java
+index 2cf2bc2fd59cb..f6d6726c5e6d7 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java
+@@ -371,6 +371,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+ 
+         if (!separateIncognitoWindow || isIncognito) {
+             modelList.add(buildNewIncognitoTabItem());
++            modelList.add(buildNewLockedTabItem());
+         }
+ 
+         // Add to Group
+@@ -608,6 +609,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+ 
+         if (!separateIncognitoWindow || isIncognito) {
+             modelList.add(buildNewIncognitoTabItem());
++            modelList.add(buildNewLockedTabItem());
+         }
+ 
+         // Tab groups
+@@ -816,6 +818,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+         }
+         if (!IncognitoUtils.shouldOpenIncognitoAsWindow() || isIncognitoShowing()) {
+             modelList.add(buildNewIncognitoTabItem());
++            modelList.add(buildNewLockedTabItem());
+         }
+         if (shouldShowNewIncognitoWindow()) {
+             modelList.add(buildNewWindowItem(isIncognitoForced));
+@@ -839,6 +842,7 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+             modelList.add(buildNewIncognitoWindowItem());
+         } else {
+             modelList.add(buildNewIncognitoTabItem());
++            modelList.add(buildNewLockedTabItem());
+         }
+         modelList.add(buildSettingsItem());
+         if (shouldShowQuickDeleteItem()) modelList.add(buildQuickDeleteItem());
+@@ -945,6 +949,19 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+         return new ListItem(TabbedAppMenuItemType.NEW_INCOGNITO, model);
+     }
+ 
++    /** Saulium: "New locked tab", which opens a tab in the Locked section, unlocking if needed. */
++    private ListItem buildNewLockedTabItem() {
++        return new ListItem(
++                AppMenuHandler.AppMenuItemType.STANDARD,
++                AppMenuItemUtils.buildModelForStandardMenuItem(
++                        mContext,
++                        getAppMenuItemTheme(),
++                        R.id.new_locked_tab_menu_id,
++                        R.string.locked_tabs_new_tab,
++                        shouldShowIconBeforeItem() ? R.drawable.ic_lock_24dp : Resources.ID_NULL,
++                        isMenuIconAtStart()));
++    }
++
+     private ListItem buildNewWindowItem(boolean isIncognitoForced) {
+         assert shouldShowNewWindow();
+         PropertyModel model =
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java
+index a724d803192b0..4ab6fdf6caa2a 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java
+@@ -104,6 +104,16 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
+ 
+     @Override
+     public void launchNtp(@TabLaunchType int type) {
++        // Saulium: new-tab buttons pick the regular creator by isIncognito(); while the Locked
++        // section is current, the new tab belongs there.
++        if (mFixedProfile == null && !mIncognito) {
++            TabModelSelector selector = mTabModelSelectorSupplier.get();
++            ChromeTabCreator lockedCreator = getLockedTabCreator();
++            if (selector != null && selector.isLockedModelSelected() && lockedCreator != null) {
++                lockedCreator.launchNtp(type);
++                return;
++            }
++        }
+         TabCreatorUtil.launchNtp(this, getProfile(), type);
+     }
+ 
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabCollectionTabModelImpl.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabCollectionTabModelImpl.java
+index 6bd197cc3dda5..be3724b9141bf 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabCollectionTabModelImpl.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabCollectionTabModelImpl.java
+@@ -1979,7 +1979,7 @@ public class TabCollectionTabModelImpl extends TabModelJniBridge {
+         // the same time.
+         try (ScopedServiceBindingBatch scope = ScopedServiceBindingBatch.scoped()) {
+             // When activating a tab in this model it should become the active model.
+-            if (!isActiveModel()) mModelDelegate.selectModel(isIncognito());
++            if (!isActiveModel()) mModelDelegate.selectModel(/* model= */ this);
+ 
+             Tab oldSelectedTab = mCurrentTabSupplier.get();
+             int lastId = (oldSelectedTab == null) ? Tab.INVALID_TAB_ID : oldSelectedTab.getId();
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelDelegate.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelDelegate.java
+index 02760ea5c8e26..66b3cb758ade4 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelDelegate.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelDelegate.java
+@@ -87,6 +87,11 @@ public interface TabModelDelegate {
+ 
+     void selectModel(boolean incognito);
+ 
++    /** Selects {@code model} itself; differs from the boolean form for Saulium's locked model. */
++    default void selectModel(TabModel model) {
++        selectModel(model.isIncognito());
++    }
++
+     /**
+      * Moves a tab to a new window.
+      *
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java
+index 9c7347649ab52..26ac088bcd32e 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java
+@@ -154,6 +154,15 @@ public abstract class TabModelSelectorBase
+         selectModelInternal(mLockedTabModel);
+     }
+ 
++    @Override
++    public void selectModel(TabModel model) {
++        if (model == mLockedTabModel) {
++            selectLockedModel();
++        } else {
++            selectModel(model.isIncognito());
++        }
++    }
++
+     @Override
+     public boolean isLockedModelSelected() {
+         return mLockedTabModel != null && mTabModelSupplier.get() == mLockedTabModel;
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java
+index e6022338abe58..c3242a62a4d82 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java
+@@ -75,6 +75,7 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+ 
+     private @MonotonicNonNull TabContentManager mTabContentManager;
+     private @MonotonicNonNull RecentlyClosedBridge mRecentlyClosedBridge;
++    private @Nullable RecentlyClosedBridge mLockedRecentlyClosedBridge;
+     private @MonotonicNonNull TabModelSelectorTabObserver mTabModelSelectorTabObserver;
+     private @MonotonicNonNull TabModelSelectorTabModelObserver mTabModelSelectorTabModelObserver;
+     private @Nullable Tab mVisibleTab;
+@@ -260,10 +261,22 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+                         mSupportedProfileType);
+         lockedTabCreator.setTabModel(lockedModel);
+         lockedTabCreator.setTabModelOrderController(mOrderController);
++        // Closed locked tabs are recorded by the locked profile's tab restore service.
++        mLockedRecentlyClosedBridge = new RecentlyClosedBridge(lockedProfile, this);
+         addLockedModel(lockedModel, lockedTabCreator);
+         return lockedModel;
+     }
+ 
++    /** Recently closed tabs of the profile that owns {@code tabModel}. */
++    private RecentlyClosedBridge getRecentlyClosedBridge(TabModel tabModel) {
++        if (tabModel == getLockedModel() && mLockedRecentlyClosedBridge != null) {
++            return mLockedRecentlyClosedBridge;
++        }
++        assert tabModel == getModel(false)
++                : "Trying to restore a tab from an off-the-record tab model.";
++        return assumeNonNull(mRecentlyClosedBridge);
++    }
++
+     @EnsuresNonNull("mTabContentManager")
+     @VisibleForTesting
+     void onNativeLibraryReadyInternal(
+@@ -318,7 +331,9 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+                     public void onActivityAttachmentChanged(
+                             Tab tab, @Nullable WindowAndroid window) {
+                         if (window == null && !isReparentingInProgress()) {
+-                            TabModel tabModel = getModel(tab.isIncognito());
++                            TabModel ownerModel = getModelForTabId(tab.getId());
++                            TabModel tabModel =
++                                    ownerModel != null ? ownerModel : getModel(tab.isIncognito());
+ 
+                             // Do not currently support moving grouped tabs.
+                             if (tabModel.isTabInTabGroup(tab)) {
+@@ -345,18 +360,13 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+ 
+     @Override
+     public void openMostRecentlyClosedEntry(TabModel tabModel) {
+-        assert tabModel == getModel(false)
+-                : "Trying to restore a tab from an off-the-record tab model.";
+-        assumeNonNull(mRecentlyClosedBridge);
+-        mRecentlyClosedBridge.openMostRecentlyClosedEntry(tabModel);
++        getRecentlyClosedBridge(tabModel).openMostRecentlyClosedEntry(tabModel);
+     }
+ 
+     @Override
+     public int[] restoreForUndo(
+             TabModel tabModel, @TabRestoreEntryId int entryId, List<ClosedTab> tabs) {
+-        assert tabModel == getModel(/* incognito= */ false)
+-                : "Trying to restore a tab from an off-the-record tab model.";
+-        assumeNonNull(mRecentlyClosedBridge);
++        RecentlyClosedBridge bridge = getRecentlyClosedBridge(tabModel);
+ 
+         int tabCount = tabs.size();
+         int[] tabIds = new int[tabCount];
+@@ -369,7 +379,7 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+             pinned[i] = tab.pinned;
+         }
+         int[] restoredIds =
+-                mRecentlyClosedBridge.restoreForUndo(tabModel, entryId, tabIds, indices, pinned);
++                bridge.restoreForUndo(tabModel, entryId, tabIds, indices, pinned);
+         // An empty result means the entry no longer exists or the service is unavailable.
+         if (restoredIds.length != tabCount) {
+             int[] invalidTabIds = new int[tabCount];
+@@ -391,6 +401,7 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+     @Override
+     public @TabDestroyStatus int destroy() {
+         if (mRecentlyClosedBridge != null) mRecentlyClosedBridge.destroy();
++        if (mLockedRecentlyClosedBridge != null) mLockedRecentlyClosedBridge.destroy();
+         if (mTabModelSelectorTabObserver != null) mTabModelSelectorTabObserver.destroy();
+         if (mTabModelSelectorTabModelObserver != null) mTabModelSelectorTabModelObserver.destroy();
+         return super.destroy();
+@@ -446,7 +457,10 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+ 
+     @Override
+     public void moveTabToWindow(Tab tab, Activity activity, int newIndex) {
+-        if (getModel(tab.isIncognito()).getTabById(tab.getId()) != tab) return;
++        TabModel ownerModel = getModelForTabId(tab.getId());
++        if (ownerModel == null || ownerModel.getTabById(tab.getId()) != tab) return;
++        // Saulium: other windows have no locked section; keep locked tabs in this window.
++        if (ownerModel == getLockedModel()) return;
+ 
+         int destWindowId = TabWindowManagerSingleton.getInstance().getIdForWindow(activity);
+         MultiInstanceOrchestratorFactory.getInstance()
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/toolbar/ToolbarManager.java b/chrome/android/java/src/org/chromium/chrome/browser/toolbar/ToolbarManager.java
+index 12fdb44d8ddb5..f5a67cb233942 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/toolbar/ToolbarManager.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/toolbar/ToolbarManager.java
+@@ -2771,9 +2771,14 @@ public class ToolbarManager
+             newTabModel.set(
+                     ActionProperties.ON_PRESS_CALLBACK,
+                     v -> {
++                        org.chromium.chrome.browser.tabmodel.TabCreator lockedTabCreator =
++                                tabModelSelector.getLockedTabCreator();
+                         TabCreatorUtil.launchNtp(
+-                                mTabCreatorManager.getTabCreator(
+-                                        tabModelSelector.isIncognitoSelected()));
++                                tabModelSelector.isLockedModelSelected()
++                                                && lockedTabCreator != null
++                                        ? lockedTabCreator
++                                        : mTabCreatorManager.getTabCreator(
++                                                tabModelSelector.isIncognitoSelected()));
+                     });
+ 
+             mGlicActionCoordinator =
+diff --git a/chrome/browser/extensions/extension_tab_util.cc b/chrome/browser/extensions/extension_tab_util.cc
+index e3389f56c2e5a..9b67ed6669ef4 100644
+--- a/chrome/browser/extensions/extension_tab_util.cc
++++ b/chrome/browser/extensions/extension_tab_util.cc
+@@ -1277,7 +1277,10 @@ base::expected<GURL, std::string> ExtensionTabUtil::PrepareURLForNavigation(
+ void ExtensionTabUtil::ForEachTab(
+     base::RepeatingCallback<void(WebContents*)> callback) {
+   tabs::ForEachTabInterface([&callback](tabs::TabInterface* tab) {
+-    callback.Run(tab->GetContents());
++    // Android: frozen (not yet loaded) tabs have no WebContents.
++    if (content::WebContents* contents = tab->GetContents()) {
++      callback.Run(contents);
++    }
+     return true;
+   });
+ }
+-- 
+2.56.1
+

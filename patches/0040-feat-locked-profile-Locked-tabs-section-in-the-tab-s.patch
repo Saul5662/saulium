@@ -1,0 +1,1317 @@
+From 7f83dc5107f5baf7e8badb7fa7724cac3c2e8503 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 23:17:36 +0000
+Subject: [PATCH 40/42] feat(locked-profile): Locked tabs section in the tab
+ switcher
+
+A third section of the tab switcher, after Incognito, for tabs of the
+locked profile. It shows a lock screen until the user unlocks it with the
+fingerprint or screen lock (once per app launch); unlocking loads the
+locked profile and adds a third tab model to the window's selector.
+
+Selector: the locked model is a regular model added after initialization
+(addLockedModel / selectLockedModel / getLockedModel). getModel(boolean)
+keeps returning only the regular and Incognito models. Observers added
+to all models, and TabModelSelectorTabModelObserver (which the tab
+registration observers build on), attach to it when it is added
+(TabModelSelectorObserver.onTabModelAdded). detachTabForReparenting
+finds the tab's model by tab, not by isIncognito().
+
+Tab creation: a ChromeTabCreator fixed to the locked profile. Any tab
+whose parent runs in the locked profile (links, pop-ups) is handed to it,
+whichever creator the caller picked; with no locked creator it is not
+opened at all rather than opened in the regular profile.
+
+Hub: PaneId.LOCKED_TAB_SWITCHER; focusing it selects the locked model,
+and opening the Hub from a locked tab lands on it. A pane can supply its
+own model to the tab grid.
+
+Second regular profile fixes found on the way: GCMDriver and Safe
+Browsing's Android telemetry service assumed one regular profile. The
+locked profile gets its own GCM driver (incoming push is still
+dispatched to the default profile's) and no telemetry service.
+
+Checked on the emulator: lock screen, PIN prompt, unlock, new locked tab;
+a visit in a locked tab lands in Locked/History and not Default/History;
+switching sections works. Not yet: persistence across restarts, the
+'inactive items' card shows in the Locked section, menu entry, toolbar
+badge, audits, encryption, backup.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/android/chrome_java_sources.gni        |   1 +
+ chrome/android/features/tab_ui/BUILD.gn       |   1 +
+ .../res/layout/locked_tabs_lock_screen.xml    |  52 ++++++
+ .../tab_management/LockedTabSwitcherPane.java | 175 ++++++++++++++++++
+ .../tab_management/LockedTabsDelegate.java    |  28 +++
+ .../tab_management/TabSwitcherPaneBase.java   |  44 +++--
+ .../TabSwitcherPaneCoordinatorFactory.java    |  32 +++-
+ .../TabSwitcherPaneFactory.java               |  19 +-
+ .../tab_ui/tab_management_java_sources.gni    |   2 +
+ .../chrome/browser/ChromeTabbedActivity.java  |  52 +++++-
+ .../chrome/browser/hub/HubLayout.java         |  10 +-
+ .../chrome/browser/hub/HubProvider.java       |  18 +-
+ .../tabbed_mode/LockedTabsController.java     | 157 ++++++++++++++++
+ .../browser/tabmodel/ChromeTabCreator.java    |  45 +++++
+ .../tabmodel/TabModelSelectorBase.java        |  65 ++++++-
+ .../tabmodel/TabModelSelectorImpl.java        |  47 +++++
+ .../hub/DefaultPaneOrderController.java       |   1 +
+ .../chromium/chrome/browser/hub/PaneId.java   |   5 +-
+ .../android/services_delegate_android.cc      |   6 +-
+ .../browser/tabmodel/TabModelSelector.java    |  22 +++
+ .../tabmodel/TabModelSelectorObserver.java    |   6 +
+ .../TabModelSelectorTabModelObserver.java     |  11 ++
+ .../strings/android_chrome_strings.grd        |  18 ++
+ .../components/gcm_driver/GCMDriver.java      |  13 +-
+ 24 files changed, 797 insertions(+), 33 deletions(-)
+ create mode 100644 chrome/android/features/tab_ui/java/res/layout/locked_tabs_lock_screen.xml
+ create mode 100644 chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabSwitcherPane.java
+ create mode 100644 chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabsDelegate.java
+ create mode 100644 chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/LockedTabsController.java
+
+diff --git a/chrome/android/chrome_java_sources.gni b/chrome/android/chrome_java_sources.gni
+index ef3ffbeeab480..1cd96b74873f4 100644
+--- a/chrome/android/chrome_java_sources.gni
++++ b/chrome/android/chrome_java_sources.gni
+@@ -1275,6 +1275,7 @@ chrome_java_sources = [
+   "java/src/org/chromium/chrome/browser/tabbed_mode/SaveAndShareItemBuilder.java",
+   "java/src/org/chromium/chrome/browser/tabbed_mode/TabGroupItemBuilder.java",
+   "java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAdaptiveToolbarBehavior.java",
++  "java/src/org/chromium/chrome/browser/tabbed_mode/LockedTabsController.java",
+   "java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java",
+   "java/src/org/chromium/chrome/browser/tabbed_mode/TabbedNavigationBarColorController.java",
+   "java/src/org/chromium/chrome/browser/tabbed_mode/TabbedRootUiCoordinator.java",
+diff --git a/chrome/android/features/tab_ui/BUILD.gn b/chrome/android/features/tab_ui/BUILD.gn
+index 3ae5ac81a956c..733033f07f612 100644
+--- a/chrome/android/features/tab_ui/BUILD.gn
++++ b/chrome/android/features/tab_ui/BUILD.gn
+@@ -99,6 +99,7 @@ android_resources("java_resources") {
+     "java/res/layout/archived_tabs_message_card_view.xml",
+     "java/res/layout/bottom_tab_strip_toolbar.xml",
+     "java/res/layout/color_picker_item.xml",
++    "java/res/layout/locked_tabs_lock_screen.xml",
+     "java/res/layout/dynamic_bottom_tab_strip_toolbar.xml",
+     "java/res/layout/large_message_card_item.xml",
+     "java/res/layout/pinned_tab_strip_item.xml",
+diff --git a/chrome/android/features/tab_ui/java/res/layout/locked_tabs_lock_screen.xml b/chrome/android/features/tab_ui/java/res/layout/locked_tabs_lock_screen.xml
+new file mode 100644
+index 0000000000000..29c594f5f678a
+--- /dev/null
++++ b/chrome/android/features/tab_ui/java/res/layout/locked_tabs_lock_screen.xml
+@@ -0,0 +1,52 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++Copyright 2026 The Chromium Authors
++Use of this source code is governed by a BSD-style license that can be
++found in the LICENSE file.
++-->
++
++<!-- Saulium: shown in the Locked tabs section of the tab switcher until the user unlocks it. -->
++<LinearLayout
++    xmlns:android="http://schemas.android.com/apk/res/android"
++    xmlns:app="http://schemas.android.com/apk/res-auto"
++    android:layout_width="match_parent"
++    android:layout_height="match_parent"
++    android:gravity="center"
++    android:orientation="vertical"
++    android:paddingHorizontal="32dp"
++    android:clickable="true"
++    android:focusable="false">
++
++    <ImageView
++        android:layout_width="56dp"
++        android:layout_height="56dp"
++        android:layout_marginBottom="24dp"
++        android:importantForAccessibility="no"
++        app:srcCompat="@drawable/ic_lock_24dp"
++        app:tint="@macro/default_icon_color" />
++
++    <TextView
++        android:layout_width="wrap_content"
++        android:layout_height="wrap_content"
++        android:layout_marginBottom="8dp"
++        android:gravity="center"
++        android:accessibilityHeading="true"
++        android:text="@string/locked_tabs_lock_screen_title"
++        android:textAppearance="@style/TextAppearance.Headline.Primary" />
++
++    <TextView
++        android:layout_width="wrap_content"
++        android:layout_height="wrap_content"
++        android:layout_marginBottom="32dp"
++        android:maxWidth="400dp"
++        android:gravity="center"
++        android:text="@string/locked_tabs_lock_screen_description"
++        android:textAppearance="@style/TextAppearance.TextMedium.Secondary" />
++
++    <org.chromium.ui.widget.ButtonCompat
++        android:id="@+id/locked_tabs_unlock_button"
++        style="@style/FilledButton"
++        android:layout_width="wrap_content"
++        android:layout_height="wrap_content"
++        android:text="@string/locked_tabs_unlock" />
++</LinearLayout>
+diff --git a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabSwitcherPane.java b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabSwitcherPane.java
+new file mode 100644
+index 0000000000000..22b8f4bb053c5
+--- /dev/null
++++ b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabSwitcherPane.java
+@@ -0,0 +1,175 @@
++// Copyright 2026 The Chromium Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.tasks.tab_management;
++
++import android.content.Context;
++import android.view.LayoutInflater;
++import android.view.View;
++import android.view.View.OnClickListener;
++
++import org.chromium.base.Callback;
++import org.chromium.base.supplier.MonotonicObservableSupplier;
++import org.chromium.base.supplier.NonNullObservableSupplier;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++import org.chromium.chrome.browser.compositor.CompositorViewHolder;
++import org.chromium.chrome.browser.hub.PaneId;
++import org.chromium.chrome.browser.tab.Tab;
++import org.chromium.chrome.browser.tabmodel.TabModel;
++import org.chromium.chrome.browser.tabmodel.TabModelUtils;
++import org.chromium.chrome.browser.ui.actions.button.DelegateButtonData;
++import org.chromium.chrome.browser.ui.actions.button.ResourceButtonData;
++import org.chromium.chrome.browser.ui.edge_to_edge.EdgeToEdgeController;
++import org.chromium.chrome.browser.user_education.UserEducationHelper;
++import org.chromium.chrome.tab_ui.R;
++
++import java.util.List;
++import java.util.function.DoubleConsumer;
++
++/**
++ * Saulium: the Locked tabs section of the tab switcher. Before the user unlocks it in this window
++ * it shows a lock screen; after that, the tab grid of the locked model.
++ */
++@NullMarked
++public class LockedTabSwitcherPane extends TabSwitcherPaneBase {
++    private final LockedTabsDelegate mDelegate;
++    private final Callback<TabModel> mOnUnlocked = unused -> onUnlocked();
++    private @Nullable View mLockScreen;
++
++    LockedTabSwitcherPane(
++            Context context,
++            TabSwitcherPaneCoordinatorFactory factory,
++            LockedTabsDelegate delegate,
++            OnClickListener newTabButtonClickListener,
++            DoubleConsumer onToolbarAlphaChange,
++            UserEducationHelper userEducationHelper,
++            MonotonicObservableSupplier<EdgeToEdgeController> edgeToEdgeSupplier,
++            MonotonicObservableSupplier<CompositorViewHolder> compositorViewHolderSupplier,
++            TabGroupCreationUiDelegate tabGroupCreationUiDelegate,
++            NonNullObservableSupplier<Boolean> xrSpaceModeObservableSupplier) {
++        super(
++                PaneId.LOCKED_TAB_SWITCHER,
++                context,
++                factory,
++                /* isIncognito= */ false,
++                onToolbarAlphaChange,
++                userEducationHelper,
++                edgeToEdgeSupplier,
++                compositorViewHolderSupplier,
++                tabGroupCreationUiDelegate,
++                xrSpaceModeObservableSupplier,
++                newTabButtonClickListener);
++        mDelegate = delegate;
++
++        mReferenceButtonDataSupplier.set(
++                new ResourceButtonData(
++                        R.string.locked_tabs_pane_title,
++                        R.string.locked_tabs_pane_title,
++                        R.drawable.ic_lock_24dp));
++        mNewTabButtonDataSupplier.set(
++                new DelegateButtonData.Builder(
++                                new ResourceButtonData(
++                                        R.string.button_new_tab,
++                                        R.string.locked_tabs_new_tab,
++                                        R.drawable.new_tab_icon))
++                        .setOnPress(this::onNewTabButtonClicked)
++                        .build());
++
++        updateLockScreen();
++        mDelegate.getLockedModelSupplier().addSyncObserverAndPostIfNonNull(mOnUnlocked);
++    }
++
++    @Override
++    public void destroy() {
++        mDelegate.getLockedModelSupplier().removeObserver(mOnUnlocked);
++        super.destroy();
++    }
++
++    @Override
++    protected @Nullable MonotonicObservableSupplier<TabModel> getTabModelSupplierOverride() {
++        return mDelegate.getLockedModelSupplier();
++    }
++
++    @Override
++    void createTabSwitcherPaneCoordinator() {
++        // The tab grid needs a model; before unlock there is none and the lock screen shows.
++        if (mDelegate.getLockedModelSupplier().get() == null) return;
++        super.createTabSwitcherPaneCoordinator();
++    }
++
++    @Override
++    protected void onNewTabButtonClicked(@Nullable View view) {
++        TabSwitcherPaneCoordinator coordinator = getTabSwitcherPaneCoordinator();
++        if (coordinator != null) coordinator.prepareHiding();
++        mDelegate.openNewLockedTab();
++    }
++
++    @Override
++    public void showAllTabs() {
++        TabModel model = mDelegate.getLockedModelSupplier().get();
++        resetWithListOfTabs(model == null ? null : model.getRepresentativeTabList());
++    }
++
++    @Override
++    public @Nullable Tab getCurrentTab() {
++        TabModel model = mDelegate.getLockedModelSupplier().get();
++        return model == null ? null : TabModelUtils.getCurrentTab(model);
++    }
++
++    @Override
++    public boolean shouldEagerlyCreateCoordinator() {
++        return mDelegate.getLockedModelSupplier().get() != null;
++    }
++
++    @Override
++    public void resetWithListOfTabs(@Nullable List<Tab> tabs) {
++        updateLockScreen();
++        TabSwitcherPaneCoordinator coordinator = getTabSwitcherPaneCoordinator();
++        if (coordinator == null) return;
++
++        TabModel model = mDelegate.getLockedModelSupplier().get();
++        if (model == null || !shouldShowTabs(model)) {
++            resetCoordinatorTabs(coordinator, null);
++            return;
++        }
++        resetCoordinatorTabs(coordinator, tabs);
++    }
++
++    @Override
++    protected @Nullable Runnable getOnTabGroupCreationRunnable() {
++        return null;
++    }
++
++    @Override
++    protected void tryToTriggerOnShownIphs() {}
++
++    private void onUnlocked() {
++        updateLockScreen();
++        createTabSwitcherPaneCoordinator();
++        showAllTabs();
++    }
++
++    /** Shows the lock screen on top of the pane while locked, and removes it once unlocked. */
++    private void updateLockScreen() {
++        boolean locked = mDelegate.getLockedModelSupplier().get() == null;
++        if (!locked) {
++            if (mLockScreen != null) {
++                mRootView.removeView(mLockScreen);
++                mLockScreen = null;
++            }
++            return;
++        }
++        if (mLockScreen == null) {
++            mLockScreen =
++                    LayoutInflater.from(mRootView.getContext())
++                            .inflate(R.layout.locked_tabs_lock_screen, mRootView, false);
++            mLockScreen
++                    .findViewById(R.id.locked_tabs_unlock_button)
++                    .setOnClickListener(v -> mDelegate.unlock());
++        }
++        // The coordinator removes all of the root view's children when it is destroyed.
++        if (mLockScreen.getParent() == null) mRootView.addView(mLockScreen);
++    }
++}
+diff --git a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabsDelegate.java b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabsDelegate.java
+new file mode 100644
+index 0000000000000..5c34af030fc8f
+--- /dev/null
++++ b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabsDelegate.java
+@@ -0,0 +1,28 @@
++// Copyright 2026 The Chromium Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.tasks.tab_management;
++
++import org.chromium.base.supplier.MonotonicObservableSupplier;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.chrome.browser.tabmodel.TabModel;
++
++/** Saulium: what the Locked tabs section of the tab switcher needs from the activity. */
++@NullMarked
++public interface LockedTabsDelegate {
++    /**
++     * Supplies the locked tab model. It has no value until the user unlocks the locked tabs in
++     * this window.
++     */
++    MonotonicObservableSupplier<TabModel> getLockedModelSupplier();
++
++    /**
++     * Asks for the fingerprint or screen lock, then loads the locked profile and its tabs. Does
++     * nothing if already unlocked or if an unlock is in progress.
++     */
++    void unlock();
++
++    /** Opens a new tab page in the locked model and shows it, unlocking first if needed. */
++    void openNewLockedTab();
++}
+diff --git a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneBase.java b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneBase.java
+index 204c105f16ec0..34a3a6280ed16 100644
+--- a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneBase.java
++++ b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneBase.java
+@@ -692,6 +692,14 @@ public abstract class TabSwitcherPaneBase extends PaneBase
+         return mPaneHubController != null;
+     }
+ 
++    /**
++     * Saulium: the model whose tabs this pane shows, if it is not {@code getModel(isIncognito)}.
++     * Only the locked pane overrides this.
++     */
++    protected @Nullable MonotonicObservableSupplier<TabModel> getTabModelSupplierOverride() {
++        return null;
++    }
++
+     /** Returns the PaneHubController if one exists or null otherwise. */
+     protected @Nullable PaneHubController getPaneHubController() {
+         return mPaneHubController;
+@@ -717,18 +725,32 @@ public abstract class TabSwitcherPaneBase extends PaneBase
+     void createTabSwitcherPaneCoordinator() {
+         TabSwitcherPaneCoordinator coordinator = mTabSwitcherPaneCoordinatorSupplier.get();
+         if (coordinator != null) return;
++        MonotonicObservableSupplier<TabModel> tabModelSupplier = getTabModelSupplierOverride();
+         coordinator =
+-                mFactory.create(
+-                        mRootView,
+-                        /* resetHandler= */ this,
+-                        mIsVisibleSupplier,
+-                        mIsAnimatingSupplier,
+-                        this::onTabClick,
+-                        mIsIncognito,
+-                        getOnTabGroupCreationRunnable(),
+-                        mEdgeToEdgeSupplier,
+-                        mOverlayViewSupplier::set,
+-                        mHubSearchBoxVisibilitySupplier);
++                tabModelSupplier == null
++                        ? mFactory.create(
++                                mRootView,
++                                /* resetHandler= */ this,
++                                mIsVisibleSupplier,
++                                mIsAnimatingSupplier,
++                                this::onTabClick,
++                                mIsIncognito,
++                                getOnTabGroupCreationRunnable(),
++                                mEdgeToEdgeSupplier,
++                                mOverlayViewSupplier::set,
++                                mHubSearchBoxVisibilitySupplier)
++                        : mFactory.create(
++                                mRootView,
++                                /* resetHandler= */ this,
++                                mIsVisibleSupplier,
++                                mIsAnimatingSupplier,
++                                this::onTabClick,
++                                mIsIncognito,
++                                getOnTabGroupCreationRunnable(),
++                                mEdgeToEdgeSupplier,
++                                mOverlayViewSupplier::set,
++                                mHubSearchBoxVisibilitySupplier,
++                                tabModelSupplier);
+         mTabSwitcherPaneCoordinatorSupplier.set(coordinator);
+         mTabSwitcherCustomViewManager.setDelegate(
+                 coordinator.getTabSwitcherCustomViewManagerDelegate());
+diff --git a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneCoordinatorFactory.java b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneCoordinatorFactory.java
+index 98332ffeb7b6a..04040dc1cd0c2 100644
+--- a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneCoordinatorFactory.java
++++ b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneCoordinatorFactory.java
+@@ -189,13 +189,43 @@ public class TabSwitcherPaneCoordinatorFactory {
+             MonotonicObservableSupplier<EdgeToEdgeController> edgeToEdgeSupplier,
+             Callback<@Nullable View> setOverlayViewCallback,
+             SettableNonNullObservableSupplier<Boolean> hubSearchBoxVisibilitySupplier) {
++        return create(
++                parentView,
++                resetHandler,
++                isVisibleSupplier,
++                isAnimatingSupplier,
++                onTabClickCallback,
++                isIncognito,
++                onTabGroupCreation,
++                edgeToEdgeSupplier,
++                setOverlayViewCallback,
++                hubSearchBoxVisibilitySupplier,
++                createTabModelSupplier(isIncognito));
++    }
++
++    /**
++     * Like the other {@code create}, but shows the tabs of {@code tabModelSupplier}'s model
++     * (Saulium's locked model, which {@link TabModelSelector#getModel(boolean)} never returns).
++     */
++    TabSwitcherPaneCoordinator create(
++            ViewGroup parentView,
++            TabSwitcherResetHandler resetHandler,
++            NonNullObservableSupplier<Boolean> isVisibleSupplier,
++            NonNullObservableSupplier<Boolean> isAnimatingSupplier,
++            Callback<Integer> onTabClickCallback,
++            boolean isIncognito,
++            @Nullable Runnable onTabGroupCreation,
++            MonotonicObservableSupplier<EdgeToEdgeController> edgeToEdgeSupplier,
++            Callback<@Nullable View> setOverlayViewCallback,
++            SettableNonNullObservableSupplier<Boolean> hubSearchBoxVisibilitySupplier,
++            MonotonicObservableSupplier<TabModel> tabModelSupplier) {
+         int token = mMessageManagerTokenHolder.acquireToken();
+         assert mMessageManager != null;
+ 
+         return new TabSwitcherPaneCoordinator(
+                 mActivity,
+                 assertNonNull(mProfileProviderSupplier.get()),
+-                createTabModelSupplier(isIncognito),
++                tabModelSupplier,
+                 mTabContentManager,
+                 mBrowserControlsStateProvider,
+                 mScrimManager,
+diff --git a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneFactory.java b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneFactory.java
+index 7f2b28a73ea1a..48f1e983f70ba 100644
+--- a/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneFactory.java
++++ b/chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabSwitcherPaneFactory.java
+@@ -139,7 +139,9 @@ public class TabSwitcherPaneFactory {
+             NonNullObservableSupplier<Boolean> xrSpaceModeObservableSupplier,
+             @Nullable MultiInstanceManager multiInstanceManager,
+             @Nullable DragAndDropDelegate dragDropDelegate,
+-            TabSwitcherBackPressHandlerManager dragHandlerManager) {
++            TabSwitcherBackPressHandlerManager dragHandlerManager,
++            @Nullable LockedTabsDelegate lockedTabsDelegate) {
++        assert lockedTabsDelegate == null || !isIncognito;
+         TabGroupCreationUiDelegate tabGroupCreationUiDelegate =
+                 new TabGroupCreationUiDelegate(
+                         activity,
+@@ -199,6 +201,21 @@ public class TabSwitcherPaneFactory {
+                 new UserEducationHelper(activity, profileSupplier, handler);
+ 
+         Supplier<TabModel> tabModelSupplier = () -> tabModelSelector.getModel(isIncognito);
++        if (lockedTabsDelegate != null) {
++            TabSwitcherPaneBase lockedPane =
++                    new LockedTabSwitcherPane(
++                            activity,
++                            factory,
++                            lockedTabsDelegate,
++                            newTabButtonOnClickListener,
++                            onToolbarAlphaChange,
++                            userEducationHelper,
++                            edgeToEdgeSupplier,
++                            compositorViewHolderSupplier,
++                            tabGroupCreationUiDelegate,
++                            xrSpaceModeObservableSupplier);
++            return Pair.create(lockedPane, lockedPane);
++        }
+         TabSwitcherPaneBase pane =
+                 isIncognito
+                         ? new IncognitoTabSwitcherPane(
+diff --git a/chrome/android/features/tab_ui/tab_management_java_sources.gni b/chrome/android/features/tab_ui/tab_management_java_sources.gni
+index 67fea3d70e63e..d7f48cce10f6f 100644
+--- a/chrome/android/features/tab_ui/tab_management_java_sources.gni
++++ b/chrome/android/features/tab_ui/tab_management_java_sources.gni
+@@ -44,6 +44,8 @@ internal_tab_management_java_sources = [
+   "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/IncognitoReauthPromoMessageService.java",
+   "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/IncognitoReauthPromoViewModel.java",
+   "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/IncognitoTabSwitcherPane.java",
++  "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabSwitcherPane.java",
++  "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LockedTabsDelegate.java",
+   "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/IphMessageCardViewModel.java",
+   "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/IphMessageService.java",
+   "//chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/LargeMessageCardView.java",
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java b/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java
+index 44e33fe8aa4c8..9ef0ac8a14a70 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java
+@@ -302,6 +302,7 @@ import org.chromium.chrome.browser.tab_ui.close_all_tabs.CloseAllTabsDialog;
+ import org.chromium.chrome.browser.tab_ui.close_all_tabs.CloseAllTabsHelper;
+ import org.chromium.chrome.browser.tab_ui.undo_tab_close_snackbar.TabUndoBarController;
+ import org.chromium.chrome.browser.tab_ui.undo_tab_close_snackbar.UndoBarController;
++import org.chromium.chrome.browser.tabbed_mode.LockedTabsController;
+ import org.chromium.chrome.browser.tabbed_mode.TabbedAppMenuPropertiesDelegate;
+ import org.chromium.chrome.browser.tabbed_mode.TabbedRootUiCoordinator;
+ import org.chromium.chrome.browser.tabmodel.AsyncTabParamsManager;
+@@ -343,6 +344,7 @@ import org.chromium.chrome.browser.tasks.tab_management.TabGroupsPaneFactory;
+ import org.chromium.chrome.browser.tasks.tab_management.TabSearchOverlayCoordinator.TabSearchEntryPoint;
+ import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherBackPressHandlerManager;
+ import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherPaneBase;
++import org.chromium.chrome.browser.tasks.tab_management.LockedTabsDelegate;
+ import org.chromium.chrome.browser.tasks.tab_management.TabSwitcherPaneFactory;
+ import org.chromium.chrome.browser.tasks.tab_management.TabUiUtils;
+ import org.chromium.chrome.browser.tasks.tab_management.TabsSettings;
+@@ -573,6 +575,10 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+             this::createQuickDeleteController;
+     private final OneshotSupplierImpl<TabSwitcher> mIncognitoTabSwitcherSupplier =
+             new OneshotSupplierImpl<>();
++    // Saulium: the Locked tabs section of the tab switcher.
++    private final OneshotSupplierImpl<TabSwitcher> mLockedTabSwitcherSupplier =
++            new OneshotSupplierImpl<>();
++    private @Nullable LockedTabsController mLockedTabsController;
+     private final OneshotSupplierImpl<HubManager> mHubManagerSupplier = new OneshotSupplierImpl<>();
+     private final OneshotSupplierImpl<ModuleRegistry> mModuleRegistrySupplier =
+             new OneshotSupplierImpl<>();
+@@ -1332,6 +1338,12 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+                     PaneId.INCOGNITO_TAB_SWITCHER,
+                     LazyOneshotSupplier.fromSupplier(() -> createTabSwitcherPane(true)));
+         }
++        if (!IncognitoUtils.shouldOpenIncognitoAsWindow()
++                || mSupportedProfileType == SupportedProfileType.REGULAR) {
++            builder.registerPane(
++                    PaneId.LOCKED_TAB_SWITCHER,
++                    LazyOneshotSupplier.fromSupplier(this::createLockedTabSwitcherPane));
++        }
+         if (!defaultToIncognitoPane) {
+             if (ChromeFeatureList.sCrossDeviceTabPaneAndroid.isEnabled()) {
+                 builder.registerPane(
+@@ -1355,6 +1367,34 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+     }
+ 
+     private Pane createTabSwitcherPane(boolean isIncognito) {
++        return createTabSwitcherPane(isIncognito, /* lockedTabsDelegate= */ null);
++    }
++
++    /** Saulium: returns the controller of this window's locked tabs, creating it on first use. */
++    public LockedTabsController getLockedTabsController() {
++        if (mLockedTabsController == null) {
++            mLockedTabsController =
++                    new LockedTabsController(
++                            this,
++                            () ->
++                                    mTabModelSelector instanceof TabModelSelectorImpl impl
++                                            ? impl
++                                            : null,
++                            () -> createTabCreator(false, /* useRedirectTabCreator= */ false),
++                            () -> {
++                                ProfileProvider provider = getProfileProviderSupplier().get();
++                                return provider == null ? null : provider.getOriginalProfile();
++                            });
++        }
++        return mLockedTabsController;
++    }
++
++    private Pane createLockedTabSwitcherPane() {
++        return createTabSwitcherPane(/* isIncognito= */ false, getLockedTabsController());
++    }
++
++    private Pane createTabSwitcherPane(
++            boolean isIncognito, @Nullable LockedTabsDelegate lockedTabsDelegate) {
+         var modalDialogManager = assertNonNull(getModalDialogManager());
+         var tabCreatorManager = assertNonNull(getTabCreatorManagerSupplier().get());
+         var dataSharingTabManager = assertNonNull(mRootUiCoordinator.getDataSharingTabManager());
+@@ -1396,11 +1436,14 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+                         getXrSpaceModeObservableSupplier(),
+                         mMultiInstanceManager,
+                         mDragDropDelegate,
+-                        mDragHandlerManager);
++                        mDragHandlerManager,
++                        lockedTabsDelegate);
+         if (didFinishNativeInitialization()) {
+             result.first.initWithNative();
+         }
+-        if (isIncognito) {
++        if (lockedTabsDelegate != null) {
++            mLockedTabSwitcherSupplier.set(result.first);
++        } else if (isIncognito) {
+             mIncognitoTabSwitcherSupplier.set(result.first);
+         } else {
+             mTabSwitcherSupplier.set(result.first);
+@@ -1745,6 +1788,10 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+             if (incognitoSwitcher != null) {
+                 incognitoSwitcher.initWithNative();
+             }
++            TabSwitcher lockedSwitcher = mLockedTabSwitcherSupplier.get();
++            if (lockedSwitcher != null) {
++                lockedSwitcher.initWithNative();
++            }
+ 
+             assumeNonNull(mInactivityTrackerSupplier.get())
+                     .setLastVisibleTimeMsAndRecord(System.currentTimeMillis());
+@@ -5723,6 +5770,7 @@ public class ChromeTabbedActivity extends ChromeActivity implements PreAttachInt
+         }
+ 
+         if (mHubProvider != null) mHubProvider.destroy();
++        if (mLockedTabsController != null) mLockedTabsController.destroy();
+ 
+         if (mDseNewTabUrlManager != null) {
+             mDseNewTabUrlManager.destroy();
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/hub/HubLayout.java b/chrome/android/java/src/org/chromium/chrome/browser/hub/HubLayout.java
+index 8255c98ea1896..36dd65b6bbd03 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/hub/HubLayout.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/hub/HubLayout.java
+@@ -352,8 +352,14 @@ public class HubLayout extends Layout implements HubLayoutController, AppHeaderO
+                 bitmapPromise.fulfill(null);
+             }
+ 
+-            mPaneManager.focusPane(
+-                    mHubShowPaneHelper.consumeNextPaneId(mTabModelSelector.isIncognitoSelected()));
++            @PaneId
++            int nextPaneId =
++                    mHubShowPaneHelper.consumeNextPaneId(mTabModelSelector.isIncognitoSelected());
++            // Saulium: coming from a locked tab, open on the locked tabs.
++            if (mTabModelSelector.isLockedModelSelected()) {
++                nextPaneId = PaneId.LOCKED_TAB_SWITCHER;
++            }
++            mPaneManager.focusPane(nextPaneId);
+ 
+             mHubController.onHubLayoutShow();
+ 
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/hub/HubProvider.java b/chrome/android/java/src/org/chromium/chrome/browser/hub/HubProvider.java
+index e92399491bab3..f3afe777e031a 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/hub/HubProvider.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/hub/HubProvider.java
+@@ -116,9 +116,23 @@ public class HubProvider {
+ 
+         mOnPaneFocused =
+                 pane -> {
+-                    boolean isIncognito = pane.getPaneId() == PaneId.INCOGNITO_TAB_SWITCHER;
+                     TabModelSelector selector = tabModelSelectorSupplier.get();
+-                    if (selector.isIncognitoSelected() == isIncognito) return;
++                    if (pane.getPaneId() == PaneId.LOCKED_TAB_SWITCHER) {
++                        // Before unlock there is no locked model; the pane shows its lock screen
++                        // and the current model stays selected.
++                        if (selector.getLockedModel() == null
++                                || selector.isLockedModelSelected()) {
++                            return;
++                        }
++                        selector.commitAllTabClosures();
++                        selector.selectLockedModel();
++                        return;
++                    }
++                    boolean isIncognito = pane.getPaneId() == PaneId.INCOGNITO_TAB_SWITCHER;
++                    if (!selector.isLockedModelSelected()
++                            && selector.isIncognitoSelected() == isIncognito) {
++                        return;
++                    }
+ 
+                     selector.commitAllTabClosures();
+                     selector.selectModel(isIncognito);
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/LockedTabsController.java b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/LockedTabsController.java
+new file mode 100644
+index 0000000000000..08d4a0af0320e
+--- /dev/null
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/LockedTabsController.java
+@@ -0,0 +1,157 @@
++// Copyright 2026 The Chromium Authors
++// Use of this source code is governed by a BSD-style license that can be
++// found in the LICENSE file.
++
++package org.chromium.chrome.browser.tabbed_mode;
++
++import android.app.Activity;
++import android.widget.Toast;
++
++import org.chromium.base.supplier.MonotonicObservableSupplier;
++import org.chromium.base.supplier.ObservableSuppliers;
++import org.chromium.base.supplier.SettableMonotonicObservableSupplier;
++import org.chromium.build.annotations.NullMarked;
++import org.chromium.build.annotations.Nullable;
++import org.chromium.chrome.R;
++import org.chromium.chrome.browser.device_reauth.BiometricStatus;
++import org.chromium.chrome.browser.device_reauth.DeviceAuthSource;
++import org.chromium.chrome.browser.device_reauth.ReauthenticatorBridge;
++import org.chromium.chrome.browser.profiles.LockedProfile;
++import org.chromium.chrome.browser.profiles.Profile;
++import org.chromium.chrome.browser.tab.TabLaunchType;
++import org.chromium.chrome.browser.tabmodel.ChromeTabCreator;
++import org.chromium.chrome.browser.tabmodel.TabModel;
++import org.chromium.chrome.browser.tabmodel.TabModelSelectorImpl;
++import org.chromium.chrome.browser.tasks.tab_management.LockedTabsDelegate;
++
++import java.util.function.Supplier;
++
++/**
++ * Saulium: unlocks the locked tabs of one window. Unlocking asks for the fingerprint or screen
++ * lock once per app launch, loads the locked profile, and adds the locked model to the window's
++ * selector.
++ */
++@NullMarked
++public class LockedTabsController implements LockedTabsDelegate {
++    // Once per app launch: set on the first successful authentication in this process.
++    private static boolean sAuthenticatedThisLaunch;
++
++    private final Activity mActivity;
++    private final Supplier<@Nullable TabModelSelectorImpl> mTabModelSelectorSupplier;
++    private final Supplier<ChromeTabCreator> mTabCreatorFactory;
++    private final Supplier<@Nullable Profile> mRegularProfileSupplier;
++    private final SettableMonotonicObservableSupplier<TabModel> mLockedModelSupplier =
++            ObservableSuppliers.createMonotonic();
++
++    private @Nullable ChromeTabCreator mLockedTabCreator;
++    private @Nullable Runnable mAfterUnlock;
++    private boolean mUnlocking;
++    private boolean mDestroyed;
++
++    /**
++     * @param activity The window's activity, for the authentication prompt.
++     * @param tabModelSelectorSupplier The window's selector.
++     * @param tabCreatorFactory Creates a new regular {@link ChromeTabCreator} for this window.
++     * @param regularProfileSupplier The window's regular profile, which owns the authenticator.
++     */
++    public LockedTabsController(
++            Activity activity,
++            Supplier<@Nullable TabModelSelectorImpl> tabModelSelectorSupplier,
++            Supplier<ChromeTabCreator> tabCreatorFactory,
++            Supplier<@Nullable Profile> regularProfileSupplier) {
++        mActivity = activity;
++        mTabModelSelectorSupplier = tabModelSelectorSupplier;
++        mTabCreatorFactory = tabCreatorFactory;
++        mRegularProfileSupplier = regularProfileSupplier;
++    }
++
++    public void destroy() {
++        mDestroyed = true;
++        mAfterUnlock = null;
++    }
++
++    @Override
++    public MonotonicObservableSupplier<TabModel> getLockedModelSupplier() {
++        return mLockedModelSupplier;
++    }
++
++    @Override
++    public void unlock() {
++        unlockThen(null);
++    }
++
++    @Override
++    public void openNewLockedTab() {
++        unlockThen(
++                () -> {
++                    TabModelSelectorImpl selector = mTabModelSelectorSupplier.get();
++                    if (selector == null || mLockedTabCreator == null) return;
++                    selector.selectLockedModel();
++                    mLockedTabCreator.launchNtp(TabLaunchType.FROM_CHROME_UI);
++                });
++    }
++
++    private void unlockThen(@Nullable Runnable afterUnlock) {
++        if (mLockedModelSupplier.get() != null) {
++            if (afterUnlock != null) afterUnlock.run();
++            return;
++        }
++        if (afterUnlock != null) mAfterUnlock = afterUnlock;
++        if (mUnlocking) return;
++        mUnlocking = true;
++
++        if (sAuthenticatedThisLaunch) {
++            loadLockedModel();
++            return;
++        }
++        Profile regularProfile = mRegularProfileSupplier.get();
++        if (regularProfile == null) {
++            onUnlockFailed();
++            return;
++        }
++        ReauthenticatorBridge reauthenticator =
++                ReauthenticatorBridge.create(mActivity, regularProfile, DeviceAuthSource.INCOGNITO);
++        if (reauthenticator.getBiometricAvailabilityStatus() == BiometricStatus.UNAVAILABLE) {
++            // Without a screen lock the tabs could not be protected; do not pretend they are.
++            reauthenticator.destroy();
++            Toast.makeText(mActivity, R.string.locked_tabs_need_screen_lock, Toast.LENGTH_LONG)
++                    .show();
++            onUnlockFailed();
++            return;
++        }
++        reauthenticator.reauthenticate(
++                success -> {
++                    reauthenticator.destroy();
++                    if (mDestroyed || !success) {
++                        onUnlockFailed();
++                        return;
++                    }
++                    sAuthenticatedThisLaunch = true;
++                    loadLockedModel();
++                });
++    }
++
++    private void loadLockedModel() {
++        LockedProfile.load(
++                lockedProfile -> {
++                    TabModelSelectorImpl selector = mTabModelSelectorSupplier.get();
++                    if (mDestroyed || lockedProfile == null || selector == null) {
++                        onUnlockFailed();
++                        return;
++                    }
++                    mLockedTabCreator = mTabCreatorFactory.get();
++                    TabModel lockedModel = selector.addLockedModel(lockedProfile, mLockedTabCreator);
++                    mUnlocking = false;
++                    mLockedModelSupplier.set(lockedModel);
++
++                    Runnable afterUnlock = mAfterUnlock;
++                    mAfterUnlock = null;
++                    if (afterUnlock != null) afterUnlock.run();
++                });
++    }
++
++    private void onUnlockFailed() {
++        mUnlocking = false;
++        mAfterUnlock = null;
++    }
++}
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java
+index e8dd485f6d446..a724d803192b0 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/ChromeTabCreator.java
+@@ -28,6 +28,7 @@ import org.chromium.chrome.browser.flags.ChromeFeatureList;
+ import org.chromium.chrome.browser.incognito.IncognitoUtils;
+ import org.chromium.chrome.browser.prefetch.settings.PreloadPagesSettingsBridge;
+ import org.chromium.chrome.browser.prefetch.settings.PreloadPagesState;
++import org.chromium.chrome.browser.profiles.LockedProfile;
+ import org.chromium.chrome.browser.profiles.Profile;
+ import org.chromium.chrome.browser.profiles.ProfileProvider;
+ import org.chromium.chrome.browser.tab.RedirectHandlerTabHelper;
+@@ -72,6 +73,8 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
+     private final WindowAndroid mNativeWindow;
+     private final Supplier<TabDelegateFactory> mTabDelegateFactorySupplier;
+     private final OneshotSupplier<ProfileProvider> mProfileProviderSupplier;
++    // Saulium: set on the locked model's creator only.
++    private @Nullable Profile mFixedProfile;
+     protected final boolean mIncognito;
+     protected final AsyncTabParamsManager mAsyncTabParamsManager;
+     private final Supplier<@Nullable TabModelSelector> mTabModelSelectorSupplier;
+@@ -105,10 +108,34 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
+     }
+ 
+     private Profile getProfile() {
++        if (mFixedProfile != null) return mFixedProfile;
+         return ProfileProvider.getOrCreateProfile(
+                 assertNonNull(mProfileProviderSupplier.get()), mIncognito);
+     }
+ 
++    /** Saulium: makes this the creator for the locked model, whose tabs use {@code profile}. */
++    public void setFixedProfile(Profile profile) {
++        assert !mIncognito && mFixedProfile == null;
++        mFixedProfile = profile;
++    }
++
++    /**
++     * Saulium: a tab opened from a locked tab (a link, a pop-up) belongs in the locked model, but
++     * most callers pick the creator with {@code getTabCreator(parent.isIncognito())}, which is the
++     * regular one. Returns true if the tab must be handed to the locked creator instead.
++     */
++    private boolean isForLockedModel(@Nullable Tab parent) {
++        return mFixedProfile == null
++                && parent != null
++                && LockedProfile.isLockedProfile(parent.getProfile());
++    }
++
++    private @Nullable ChromeTabCreator getLockedTabCreator() {
++        TabModelSelector selector = mTabModelSelectorSupplier.get();
++        TabCreator creator = selector == null ? null : selector.getLockedTabCreator();
++        return creator instanceof ChromeTabCreator chromeTabCreator ? chromeTabCreator : null;
++    }
++
+     /**
+      * Preconnect to the URL and its subresources as the tab is being created.
+      *
+@@ -323,6 +350,18 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
+             int position,
+             @Nullable Intent intent,
+             boolean copyHistory) {
++        if (isForLockedModel(parent)) {
++            // Never fall back to this creator: that would open a locked page in the regular
++            // profile.
++            ChromeTabCreator lockedCreator = getLockedTabCreator();
++            if (lockedCreator == null || lockedCreator.mTabModel == null) return null;
++            if (position == TabModel.INVALID_TAB_INDEX) {
++                int index = lockedCreator.mTabModel.indexOf(parent);
++                if (index != TabModel.INVALID_TAB_INDEX) position = index + 1;
++            }
++            return lockedCreator.createNewTab(
++                    loadUrlParams, title, type, parent, position, intent, copyHistory);
++        }
+         if (mTabModel == null || mTabModel instanceof StubTabModel || mOrderController == null) {
+             return null;
+         }
+@@ -514,6 +553,12 @@ public class ChromeTabCreator implements TabCreator, NeedsTabModel, NeedsTabMode
+             @TabLaunchType int type,
+             int suggestedPosition,
+             CompletableFuture<Boolean> futureAddTabToModel) {
++        if (isForLockedModel(parent)) {
++            ChromeTabCreator lockedCreator = getLockedTabCreator();
++            if (lockedCreator == null) return null;
++            return lockedCreator.createTabWithWebContents(
++                    parent, shouldPin, webContents, type, suggestedPosition, futureAddTabToModel);
++        }
+         if (mTabModel == null || mTabModel instanceof StubTabModel || mOrderController == null) {
+             return null;
+         }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java
+index f03625313dfec..9c7347649ab52 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorBase.java
+@@ -47,6 +47,10 @@ public abstract class TabModelSelectorBase
+ 
+     private final List<TabModelInternal> mTabModelInternals = new ArrayList<>();
+     private @Nullable IncognitoTabModel mIncognitoTabModel;
++    private @Nullable TabModelInternal mLockedTabModel;
++    private @Nullable TabCreator mLockedTabCreator;
++    // Observers added through addObserverToAllModels(), so a model added later gets them too.
++    private final ArrayList<TabModelObserver> mAllModelObservers = new ArrayList<>();
+ 
+     private final SettableMonotonicObservableSupplier<TabModel> mTabModelSupplier =
+             ObservableSuppliers.createMonotonic();
+@@ -131,9 +135,52 @@ public abstract class TabModelSelectorBase
+         }
+         int newIndex = getModelIndex(incognito);
+         assert newIndex != MODEL_NOT_FOUND;
+-        if (mTabModelInternals.get(newIndex) == mTabModelSupplier.get()) return;
++        selectModelInternal(mTabModelInternals.get(newIndex));
++    }
++
++    @Override
++    public @Nullable TabModel getLockedModel() {
++        return mLockedTabModel;
++    }
++
++    @Override
++    public @Nullable TabCreator getLockedTabCreator() {
++        return mLockedTabCreator;
++    }
++
++    @Override
++    public void selectLockedModel() {
++        if (mLockedTabModel == null) return;
++        selectModelInternal(mLockedTabModel);
++    }
++
++    @Override
++    public boolean isLockedModelSelected() {
++        return mLockedTabModel != null && mTabModelSupplier.get() == mLockedTabModel;
++    }
++
++    /**
++     * Adds Saulium's locked model after initialization. It must be empty; tabs are restored into
++     * it after observers have been attached.
++     */
++    public void addLockedModel(TabModelInternal lockedModel, TabCreator lockedTabCreator) {
++        assert !mTabModelInternals.isEmpty() : "Locked model added before initialization";
++        assert mLockedTabModel == null : "Locked model added twice";
++        assert !lockedModel.isOffTheRecord();
++        assert lockedModel.getCount() == 0;
++
++        mLockedTabModel = lockedModel;
++        mLockedTabCreator = lockedTabCreator;
++        mTabModelInternals.add(lockedModel);
++        mTabModels.add(lockedModel);
++        lockedModel.setActive(false);
++        for (TabModelObserver observer : mAllModelObservers) lockedModel.addObserver(observer);
++        for (TabModelSelectorObserver listener : mObservers) listener.onTabModelAdded(lockedModel);
++    }
++
++    private void selectModelInternal(TabModelInternal newModel) {
++        if (newModel == mTabModelSupplier.get()) return;
+ 
+-        TabModelInternal newModel = mTabModelInternals.get(newIndex);
+         TabModelInternal previousModel = (TabModelInternal) assumeNonNull(mTabModelSupplier.get());
+ 
+         previousModel.notifyWillActiveStateChange(/* active= */ false);
+@@ -365,6 +412,7 @@ public abstract class TabModelSelectorBase
+         mTabModelSupplier.removeObserver(mIncognitoReauthDialogDelegateCallback);
+ 
+         mPendingObservers.clear();
++        mAllModelObservers.clear();
+ 
+         if (mIncognitoTabModel != null) {
+             mIncognitoTabModel.removeIncognitoObserver(this);
+@@ -397,9 +445,14 @@ public abstract class TabModelSelectorBase
+     @Override
+     public void detachTabForReparenting(Tab tab) {
+         assert mReparentingInProgress;
+-        int index = getModelIndex(tab.isIncognito());
+-        if (index == MODEL_NOT_FOUND) return;
+-        mTabModelInternals.get(index).detachTabForReparenting(tab);
++        // By tab, not by isIncognito(): a locked tab is not incognito but is not in the regular
++        // model either.
++        for (TabModelInternal model : mTabModelInternals) {
++            if (model.getTabById(tab.getId()) != null) {
++                model.detachTabForReparenting(tab);
++                return;
++            }
++        }
+     }
+ 
+     @Override
+@@ -445,6 +498,7 @@ public abstract class TabModelSelectorBase
+ 
+     @Override
+     public void addObserverToAllModels(TabModelObserver observer) {
++        mAllModelObservers.add(observer);
+         if (mTabModelInternals.isEmpty()) {
+             mPendingObservers.add(observer);
+             return;
+@@ -457,6 +511,7 @@ public abstract class TabModelSelectorBase
+ 
+     @Override
+     public void removeObserverFromAllModels(TabModelObserver observer) {
++        mAllModelObservers.remove(observer);
+         if (mTabModelInternals.isEmpty() && !mPendingObservers.isEmpty()) {
+             mPendingObservers.remove(observer);
+             return;
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java
+index 63552f6e9077e..e6022338abe58 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorImpl.java
+@@ -217,6 +217,53 @@ public class TabModelSelectorImpl extends TabModelSelectorBase {
+         onNativeLibraryReadyInternal(tabContentProvider, normalModel, incognitoModel);
+     }
+ 
++    /**
++     * Saulium: creates the locked model, a regular model for the locked profile, and adds it to
++     * this selector. Call once, after {@link #onNativeLibraryReady}, when the locked profile has
++     * been unlocked.
++     *
++     * @param lockedProfile The locked profile.
++     * @param lockedTabCreator A regular tab creator that will create tabs in the locked model.
++     * @return The new, empty locked model.
++     */
++    public TabModel addLockedModel(Profile lockedProfile, ChromeTabCreator lockedTabCreator) {
++        assert mTabContentManager != null : "Locked model added before native init";
++        assert getLockedModel() == null;
++        lockedTabCreator.setFixedProfile(lockedProfile);
++
++        Supplier<@Nullable TabModel> lockedTabModelSupplier = this::getLockedModel;
++        TabRemover lockedTabRemover =
++                mModalDialogManager != null
++                        ? new TabRemoverImpl(mContext, mModalDialogManager, lockedTabModelSupplier)
++                        : new PassthroughTabRemover(lockedTabModelSupplier);
++        TabUngrouper lockedTabUngrouper =
++                mModalDialogManager != null
++                        ? new TabUngrouperImpl(
++                                mContext, mModalDialogManager, lockedTabModelSupplier)
++                        : new PassthroughTabUngrouper(lockedTabModelSupplier);
++        TabModelInternal lockedModel =
++                TabModelFactory.createTabModel(
++                        lockedProfile,
++                        mActivityType,
++                        mCustomTabProfileType,
++                        lockedTabCreator,
++                        getTabCreatorManager().getTabCreator(/* incognito= */ true),
++                        mOrderController,
++                        mTabContentManager,
++                        mNextTabPolicySupplier,
++                        mAsyncTabParamsManager,
++                        this,
++                        lockedTabRemover,
++                        mIsUndoSupported,
++                        mTabModelType,
++                        lockedTabUngrouper,
++                        mSupportedProfileType);
++        lockedTabCreator.setTabModel(lockedModel);
++        lockedTabCreator.setTabModelOrderController(mOrderController);
++        addLockedModel(lockedModel, lockedTabCreator);
++        return lockedModel;
++    }
++
+     @EnsuresNonNull("mTabContentManager")
+     @VisibleForTesting
+     void onNativeLibraryReadyInternal(
+diff --git a/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/DefaultPaneOrderController.java b/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/DefaultPaneOrderController.java
+index fc2a5a93de0d3..40950e2b092d4 100644
+--- a/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/DefaultPaneOrderController.java
++++ b/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/DefaultPaneOrderController.java
+@@ -16,6 +16,7 @@ public class DefaultPaneOrderController implements PaneOrderController {
+         return ImmutableSet.of(
+                 PaneId.TAB_SWITCHER,
+                 PaneId.INCOGNITO_TAB_SWITCHER,
++                PaneId.LOCKED_TAB_SWITCHER,
+                 PaneId.TAB_GROUPS,
+                 PaneId.CROSS_DEVICE,
+                 PaneId.HISTORY,
+diff --git a/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/PaneId.java b/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/PaneId.java
+index 358ee1cda79e8..1ca7919b4855d 100644
+--- a/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/PaneId.java
++++ b/chrome/browser/hub/android/java/src/org/chromium/chrome/browser/hub/PaneId.java
+@@ -28,6 +28,7 @@ import java.lang.annotation.RetentionPolicy;
+     PaneId.TAB_GROUPS,
+     PaneId.CROSS_DEVICE,
+     PaneId.HISTORY,
++    PaneId.LOCKED_TAB_SWITCHER,
+     PaneId.COUNT
+ })
+ @Retention(RetentionPolicy.SOURCE)
+@@ -38,8 +39,10 @@ public @interface PaneId {
+     int TAB_GROUPS = 3;
+     int CROSS_DEVICE = 4;
+     int HISTORY = 5;
++    // Saulium: tabs of the fingerprint-locked profile.
++    int LOCKED_TAB_SWITCHER = 6;
+ 
+     /** Must be last. */
+-    int COUNT = 6;
++    int COUNT = 7;
+ }
+ // LINT.ThenChange(/tools/metrics/histograms/metadata/android/enums.xml:HubPaneId)
+diff --git a/chrome/browser/safe_browsing/android/services_delegate_android.cc b/chrome/browser/safe_browsing/android/services_delegate_android.cc
+index 3fa08d51496d7..9463c57dc43b9 100644
+--- a/chrome/browser/safe_browsing/android/services_delegate_android.cc
++++ b/chrome/browser/safe_browsing/android/services_delegate_android.cc
+@@ -123,7 +123,11 @@ void ServicesDelegateAndroid::CreateTelemetryService(Profile* profile) {
+   if (profile->IsOffTheRecord())
+     return;
+ 
+-  CHECK(!telemetry_service_, base::NotFatalUntil::M162);
++  // Saulium: only the first regular profile gets the telemetry service; a second one (the
++  // locked profile) gets none.
++  if (telemetry_service_) {
++    return;
++  }
+   telemetry_service_ = std::make_unique<AndroidTelemetryService>(profile);
+ }
+ 
+diff --git a/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelector.java b/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelector.java
+index 88e113b7d6137..50cb723ac8d3f 100644
+--- a/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelector.java
++++ b/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelector.java
+@@ -42,6 +42,28 @@ public interface TabModelSelector {
+     /** Returns a list for the underlying models */
+     List<TabModel> getModels();
+ 
++    /**
++     * Returns Saulium's locked tab model: a regular (not off-the-record) model whose profile is
++     * the locked profile. Null until the locked profile has been unlocked in this window. Never
++     * returned by {@link #getModel(boolean)}.
++     */
++    default @Nullable TabModel getLockedModel() {
++        return null;
++    }
++
++    /** Returns the tab creator for the locked model, or null if there is no locked model. */
++    default @Nullable TabCreator getLockedTabCreator() {
++        return null;
++    }
++
++    /** Selects the locked model. No-op if there is none. */
++    default void selectLockedModel() {}
++
++    /** Whether the locked model is the current model. */
++    default boolean isLockedModelSelected() {
++        return false;
++    }
++
+     /** Returns the current tab model or a stub when real model is uninitialized. */
+     TabModel getCurrentModel();
+ 
+diff --git a/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorObserver.java b/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorObserver.java
+index ac6803cbad6b5..7dc2db6a280c1 100644
+--- a/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorObserver.java
++++ b/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorObserver.java
+@@ -17,4 +17,10 @@ public interface TabModelSelectorObserver {
+ 
+     /** Called when the tab model selector is detroyed. */
+     default void onDestroyed() {}
++
++    /**
++     * Called when a tab model is added after initialization (Saulium's locked model, which is
++     * created at unlock). The model is empty when this is called.
++     */
++    default void onTabModelAdded(TabModel tabModel) {}
+ }
+diff --git a/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorTabModelObserver.java b/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorTabModelObserver.java
+index 43e7720775ca8..cccf5f6e9e196 100644
+--- a/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorTabModelObserver.java
++++ b/chrome/browser/tabmodel/android/java/src/org/chromium/chrome/browser/tabmodel/TabModelSelectorTabModelObserver.java
+@@ -22,6 +22,15 @@ public class TabModelSelectorTabModelObserver implements TabModelObserver {
+ 
+     private @Nullable Callback<TabModel> mTabModelSupplierObserver;
+ 
++    // Attaches to models added after registration (Saulium's locked model).
++    private final TabModelSelectorObserver mSelectorObserver =
++            new TabModelSelectorObserver() {
++                @Override
++                public void onTabModelAdded(TabModel tabModel) {
++                    tabModel.addObserver(TabModelSelectorTabModelObserver.this);
++                }
++            };
++
+     /**
+      * Constructs an observer that should be notified of changes for all tab models owned by a
+      * specified {@link TabModelSelector}.
+@@ -54,6 +63,7 @@ public class TabModelSelectorTabModelObserver implements TabModelObserver {
+             TabModel tabModel = tabModels.get(i);
+             tabModel.addObserver(this);
+         }
++        mTabModelSelector.addObserver(mSelectorObserver);
+ 
+         onRegistrationComplete();
+     }
+@@ -69,6 +79,7 @@ public class TabModelSelectorTabModelObserver implements TabModelObserver {
+                     .removeObserver(mTabModelSupplierObserver);
+             mTabModelSupplierObserver = null;
+         }
++        mTabModelSelector.removeObserver(mSelectorObserver);
+ 
+         List<TabModel> tabModels = mTabModelSelector.getModels();
+         for (int i = 0; i < tabModels.size(); i++) {
+diff --git a/chrome/browser/ui/android/strings/android_chrome_strings.grd b/chrome/browser/ui/android/strings/android_chrome_strings.grd
+index f7d3062f3279b..557a026fe2653 100644
+--- a/chrome/browser/ui/android/strings/android_chrome_strings.grd
++++ b/chrome/browser/ui/android/strings/android_chrome_strings.grd
+@@ -2734,6 +2734,24 @@ To change this setting, <ph name="BEGIN_LINK">BEGIN_LINK</ph>delete the Saulium
+       <message name="IDS_ACCESSIBILITY_TAB_SWITCHER_INCOGNITO_STACK" desc="Content description for the Incognito stack selection 'button'.">
+         Incognito tabs
+       </message>
++      <message name="IDS_LOCKED_TABS_PANE_TITLE" desc="Saulium: title of the tab switcher section for the fingerprint-locked profile's tabs.">
++        Locked tabs
++      </message>
++      <message name="IDS_LOCKED_TABS_LOCK_SCREEN_TITLE" desc="Saulium: heading of the screen shown in place of the locked tabs before the user unlocks them.">
++        Your locked tabs are hidden
++      </message>
++      <message name="IDS_LOCKED_TABS_LOCK_SCREEN_DESCRIPTION" desc="Saulium: body text of the screen shown in place of the locked tabs before the user unlocks them.">
++        Locked tabs keep their own sign-ins, cookies and history, separate from your other tabs and from Incognito. Unlock once each time you open Saulium.
++      </message>
++      <message name="IDS_LOCKED_TABS_UNLOCK" desc="Saulium: button that asks for the fingerprint or screen lock to show the locked tabs.">
++        Unlock
++      </message>
++      <message name="IDS_LOCKED_TABS_NEW_TAB" desc="Saulium: content description of the button that opens a new locked tab.">
++        New locked tab
++      </message>
++      <message name="IDS_LOCKED_TABS_NEED_SCREEN_LOCK" desc="Saulium: shown when the user tries to unlock the locked tabs on a device without a screen lock.">
++        To use locked tabs, set up a fingerprint or screen lock for this device
++      </message>
+       <message name="IDS_ACCESSIBILITY_TAB_SWITCHER_TOOLBAR_BTN_MENU" desc="Content description for the settings menu button in the Tab Switcher Toolbar.">
+         Manage open tabs
+       </message>
+diff --git a/components/gcm_driver/android/java/src/org/chromium/components/gcm_driver/GCMDriver.java b/components/gcm_driver/android/java/src/org/chromium/components/gcm_driver/GCMDriver.java
+index 10bfebe534ddf..6be9e3466f075 100644
+--- a/components/gcm_driver/android/java/src/org/chromium/components/gcm_driver/GCMDriver.java
++++ b/components/gcm_driver/android/java/src/org/chromium/components/gcm_driver/GCMDriver.java
+@@ -58,11 +58,11 @@ public class GCMDriver {
+      */
+     @CalledByNative
+     private static GCMDriver create(long nativeGCMDriverAndroid) {
+-        if (sInstance != null) {
+-            throw new IllegalStateException("Already instantiated");
+-        }
+-        sInstance = new GCMDriver(nativeGCMDriverAndroid);
+-        return sInstance;
++        // Saulium: a second regular profile (the locked profile) has its own driver. Incoming
++        // messages are still dispatched to the first one, the default profile's.
++        GCMDriver driver = new GCMDriver(nativeGCMDriverAndroid);
++        if (sInstance == null) sInstance = driver;
++        return driver;
+     }
+ 
+     /**
+@@ -71,8 +71,7 @@ public class GCMDriver {
+      */
+     @CalledByNative
+     private void destroy() {
+-        assert sInstance == this;
+-        sInstance = null;
++        if (sInstance == this) sInstance = null;
+         mNativeGCMDriverAndroid = 0;
+     }
+ 
+-- 
+2.56.1
+
