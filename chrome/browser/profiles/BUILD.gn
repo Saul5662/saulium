@@ -162,6 +162,7 @@ source_set("misc") {
 
   if (is_android) {
     sources += [
+      "android/locked_profile_android.cc",
       "android/profile_manager_utils.cc",
       "android/profile_resolver.cc",
       "android/profile_resolver.h",

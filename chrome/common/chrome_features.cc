@@ -90,8 +90,9 @@ BASE_FEATURE(kAndroidKeepProfilePartitionDirsInCacheDir,
 // When enabled, Android profile startup supports more than one profile: only
 // the profile that StartupData was built for takes over its pre-created
 // objects, and other profiles load their own prefs.
+// Saulium: on, so the locked profile can load as a second regular profile.
 BASE_FEATURE(kAndroidMultiprofileStartupData,
-             base::FEATURE_DISABLED_BY_DEFAULT);
+             base::FEATURE_ENABLED_BY_DEFAULT);
 
 // Blocks navigations to content:// URIs served by Chrome's own
 // android:exported="false" content providers. Kill switch for
