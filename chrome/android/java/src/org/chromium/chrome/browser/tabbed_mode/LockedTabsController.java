@@ -44,6 +44,7 @@ public class LockedTabsController implements LockedTabsDelegate {
             ObservableSuppliers.createMonotonic();
 
     private @Nullable ChromeTabCreator mLockedTabCreator;
+    private @Nullable LockedTabStore mStore;
     private @Nullable Runnable mAfterUnlock;
     private boolean mUnlocking;
     private boolean mDestroyed;
@@ -66,6 +67,7 @@ public class LockedTabsController implements LockedTabsDelegate {
     }
 
     public void destroy() {
+        if (mStore != null) mStore.destroy();
         mDestroyed = true;
         mAfterUnlock = null;
     }
@@ -77,7 +79,13 @@ public class LockedTabsController implements LockedTabsDelegate {
 
     @Override
     public void unlock() {
-        unlockThen(null);
+        // Called from the lock screen, so the Locked section is showing. It was focused before
+        // the locked model existed, so the model was not selected then; select it now.
+        unlockThen(
+                () -> {
+                    TabModelSelectorImpl selector = mTabModelSelectorSupplier.get();
+                    if (selector != null) selector.selectLockedModel();
+                });
     }
 
     @Override
@@ -139,14 +147,22 @@ public class LockedTabsController implements LockedTabsDelegate {
                         onUnlockFailed();
                         return;
                     }
-                    mLockedTabCreator = mTabCreatorFactory.get();
-                    TabModel lockedModel = selector.addLockedModel(lockedProfile, mLockedTabCreator);
-                    mUnlocking = false;
-                    mLockedModelSupplier.set(lockedModel);
-
-                    Runnable afterUnlock = mAfterUnlock;
-                    mAfterUnlock = null;
-                    if (afterUnlock != null) afterUnlock.run();
+                    ChromeTabCreator lockedTabCreator = mTabCreatorFactory.get();
+                    mLockedTabCreator = lockedTabCreator;
+                    TabModel lockedModel = selector.addLockedModel(lockedProfile, lockedTabCreator);
+                    LockedTabStore store = new LockedTabStore(mActivity, lockedModel);
+                    mStore = store;
+                    store.restoreAndStartSaving(
+                            lockedTabCreator,
+                            () -> {
+                                mUnlocking = false;
+                                // Before publishing the model: the Locked section draws its tab
+                                // grid when the model appears, and only if it is selected then.
+                                Runnable afterUnlock = mAfterUnlock;
+                                mAfterUnlock = null;
+                                if (afterUnlock != null) afterUnlock.run();
+                                mLockedModelSupplier.set(lockedModel);
+                            });
                 });
     }
 
