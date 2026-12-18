@@ -7,6 +7,8 @@ found in the LICENSE file.
 
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android" >
     <background android:drawable="@mipmap/layered_app_icon_background"/>
-    <foreground android:drawable="@mipmap/layered_app_icon_foreground"/>
+    <!-- Saulium draws the whole mark in layered_app_icon; upstream's round icon
+         used a transparent foreground over a background PNG holding the logo. -->
+    <foreground android:drawable="@mipmap/layered_app_icon"/>
     <monochrome android:drawable="@drawable/themed_app_icon"/>
 </adaptive-icon>
