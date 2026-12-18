@@ -75,8 +75,8 @@ BrowserWindowInterface* WindowController::GetBrowserWindowInterface() {
 
 // #if !BUILDFLAG(IS_ANDROID)
 // BrowserWindowInterface* WindowController::GetBrowser() const {
-  return nullptr;
-}
+//   return nullptr;
+// }
 // #endif
 
 bool WindowController::MatchesFilter(TypeFilter filter) const {

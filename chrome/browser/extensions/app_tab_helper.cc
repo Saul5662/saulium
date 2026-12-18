@@ -14,7 +14,11 @@
 #include "chrome/browser/sessions/session_tab_helper_factory.h"
 #include "chrome/browser/shell_integration.h"
 #include "chrome/browser/ui/browser_commands.h"
+#if !BUILDFLAG(IS_ANDROID)
+// BrowserWindowCreateParams::CreationSource is desktop-only, and this file's
+// only BrowserInitState use is already disabled for Android.
 #include "chrome/browser/ui/browser_init_state.h"
+#endif
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/dialogs/browser_dialogs.h"
