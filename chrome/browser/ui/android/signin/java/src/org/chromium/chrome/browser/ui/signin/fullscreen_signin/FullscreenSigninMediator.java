@@ -374,9 +374,13 @@ class FullscreenSigninMediator
                 FullscreenSigninProperties.SUBTITLE_STRING,
                 getSubtitleText(profile, hasPolicies, accountPreference));
 
+        // Always "disabled": this build is not Google-branded, and
+        // MetricsServiceAccessor::IsMetricsReportingEnabled() turns usage and crash
+        // reporting off completely for such builds. Saying it "sends usage and crash
+        // data to Google", with a toggle that does nothing, would be untrue.
         mModel.set(
                 FullscreenSigninProperties.FOOTER_STRING,
-                getFooterString(!mAllowMetricsAndCrashUploading));
+                getFooterString(/* isMetricsReportingDisabled= */ true));
         mModel.set(FullscreenSigninProperties.SHOW_INITIAL_LOAD_PROGRESS_SPINNER, false);
 
         // Apply supervised account properties
