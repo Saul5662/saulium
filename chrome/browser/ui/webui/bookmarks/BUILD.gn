@@ -128,15 +128,47 @@ if (!is_android) {
 
 if (is_android) {
   source_set("bookmarks_android") {
-    sources = [ 
+    # bookmarks_ui.cc constructs BookmarksMessageHandler and the fork registers
+    # bookmarks_webui prefs on Android, so both need their sources here. At 151
+    # the fork reached them through //chrome/browser/ui; 159 moved them into the
+    # !is_android target above, leaving that widening with nothing to build.
+    sources = [
+      "bookmark_prefs.cc",
+      "bookmark_promo_delegate.cc",
+      "bookmarks_message_handler.cc",
       "bookmarks_ui.cc",
       "bookmarks_ui_android.cc",
     ]
-    public = [ "bookmarks_ui_android.h" ]
+    public = [
+      "bookmark_prefs.h",
+      "bookmark_promo_delegate.h",
+      "bookmarks_message_handler.h",
+      "bookmarks_ui_android.h",
+    ]
     deps = [
       "//base",
+      "//chrome/app:generated_resources",
       "//chrome/app/theme:theme_resources",
+      "//chrome/browser/bookmarks",
+      "//chrome/browser/prefs",
+      "//chrome/browser/profiles:profile",
+
+      # Not //chrome/browser/profiles/batch_upload: it depends on desktop-only
+      # views, and the promo code that uses it is compiled out on Android.
+      "//chrome/browser/signin",
+      "//chrome/browser/sync",
+      "//components/bookmarks/browser",
+      "//components/bookmarks/common",
+      "//components/bookmarks/managed",
+      "//components/prefs",
+      "//components/signin/core/browser",
+      "//components/signin/public/base",
+      "//components/signin/public/identity_manager",
+      "//components/sync/base",
+      "//components/sync/service",
+      "//content/public/browser",
       "//ui/base",
+      "//ui/webui",
     ]
   }
 }

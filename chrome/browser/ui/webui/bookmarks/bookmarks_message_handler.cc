@@ -8,19 +8,25 @@
 
 #include "base/check_op.h"
 #include "base/functional/bind.h"
+#include "base/notimplemented.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/uuid.h"
 #include "base/values.h"
+#include "build/build_config.h"
 #include "chrome/browser/bookmarks/bookmark_model_factory.h"
 #include "chrome/browser/bookmarks/managed_bookmark_service_factory.h"
 #include "chrome/browser/prefs/incognito_mode_prefs.h"
+#if !BUILDFLAG(IS_ANDROID)
 #include "chrome/browser/profiles/batch_upload/batch_upload_service_factory.h"
+#endif
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/signin/account_preview_data_service_factory.h"
 #include "chrome/browser/signin/identity_manager_factory.h"
 #include "chrome/browser/signin/signin_util.h"
 #include "chrome/browser/sync/sync_service_factory.h"
-// #include "chrome/browser/ui/bookmarks/bookmark_utils_desktop.h"
+#if !BUILDFLAG(IS_ANDROID)
+#include "chrome/browser/ui/bookmarks/bookmark_utils_desktop.h"
+#endif
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
 #include "chrome/browser/ui/views/bookmarks/bookmark_account_storage_move_dialog.h"
@@ -134,6 +140,10 @@ void BookmarksMessageHandler::EnsurePromoDelegatesInitialized() {
   // a sequential fallback mechanism (evaluating the next delegate when an
   // earlier delegate asynchronously resolves `can_show` to false) will be
   // needed to enforce promo priority.
+#if !BUILDFLAG(IS_ANDROID)
+  // Both promos ask the user to sign in or upload local data to their account.
+  // This fork has no sign-in UI on Android, and BatchUploadService pulls in
+  // desktop-only views, so Android registers no promo delegates.
   Profile* profile = Profile::FromWebUI(web_ui());
   PrefService* pref_service = profile->GetPrefs();
   signin::IdentityManager* identity_manager =
@@ -150,6 +160,7 @@ void BookmarksMessageHandler::EnsurePromoDelegatesInitialized() {
   promo_delegates_.push_back(std::make_unique<BatchUploadPromoDelegate>(
       pref_service, identity_manager, sync_service,
       BatchUploadServiceFactory::GetForProfile(profile)));
+#endif  // !BUILDFLAG(IS_ANDROID)
 }
 
 void BookmarksMessageHandler::UpdateActivePromoDelegate() {
@@ -383,24 +394,29 @@ void BookmarksMessageHandler::HandleOnPromoShown(const base::ListValue& args) {
 
 void BookmarksMessageHandler::HandleOnPromoClicked(
     const base::ListValue& args) {
-  // if (!CanEditBookmarks() || !active_promo_delegate_) {
-    // RequestPromoDataUpdate();
-    // return;
-  // }
-  // auto* tab =
-      // tabs::TabInterface::MaybeGetFromContents(web_ui()->GetWebContents());
-  // BrowserWindowInterface* browser_window =
-      // tab ? tab->GetBrowserWindowInterface()
-          // : ProfileBrowserCollection::GetForProfile(
-                // Profile::FromWebUI(web_ui()))
-                // ->GetLastActiveBrowser();
-  // if (!browser_window) {
-    // return;
-  // }
-  // active_promo_delegate_->OnPromoClicked(browser_window);
-// }
+  if (!CanEditBookmarks() || !active_promo_delegate_) {
+    RequestPromoDataUpdate();
+    return;
+  }
+#if !BUILDFLAG(IS_ANDROID)
+  // Android registers no promo delegates (see EnsurePromoDelegatesInitialized),
+  // so the early return above always fires there. The fallback window lookup
+  // uses ProfileBrowserCollection, which is desktop-only.
+  auto* tab =
+      tabs::TabInterface::MaybeGetFromContents(web_ui()->GetWebContents());
+  BrowserWindowInterface* browser_window =
+      tab ? tab->GetBrowserWindowInterface()
+          : ProfileBrowserCollection::GetForProfile(
+                Profile::FromWebUI(web_ui()))
+                ->GetLastActiveBrowser();
+  if (!browser_window) {
+    return;
+  }
+  active_promo_delegate_->OnPromoClicked(browser_window);
+#endif  // !BUILDFLAG(IS_ANDROID)
+}
 
-// void BookmarksMessageHandler::HandleOnPromoDismissed(
+void BookmarksMessageHandler::HandleOnPromoDismissed(
     const base::ListValue& args) {
   if (!active_promo_delegate_) {
     return;
@@ -525,6 +541,12 @@ void BookmarksMessageHandler::BookmarkNodeAdded(
 }
 
 void BookmarksMessageHandler::HandleOpenBookmarks(const base::ListValue& args) {
+#if BUILDFLAG(IS_ANDROID)
+  // New in 159 and built on the desktop open-all machinery in
+  // bookmark_utils_desktop, which Android does not compile. The fork's Android
+  // bookmark manager never had multi-open, so this is a no-op there.
+  NOTIMPLEMENTED_LOG_ONCE();
+#else
   CHECK_GE(args.size(), 3U);
   const base::ListValue& uuid_list = args[0].GetList();
   ui::mojom::WindowOpenDisposition disposition =
@@ -569,4 +591,5 @@ void BookmarksMessageHandler::HandleOpenBookmarks(const base::ListValue& args) {
   }
 
   bookmarks::OpenAllIfAllowed(browser_window, nodes, disposition, context);
+#endif  // BUILDFLAG(IS_ANDROID)
 }

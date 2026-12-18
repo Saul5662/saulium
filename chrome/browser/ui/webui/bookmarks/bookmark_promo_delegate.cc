@@ -13,12 +13,16 @@
 #include "base/functional/bind.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/time/time.h"
+#include "build/build_config.h"
+#include "chrome/grit/generated_resources.h"
+
+#if !BUILDFLAG(IS_ANDROID)
 #include "chrome/browser/profiles/batch_upload/batch_upload_service.h"
 #include "chrome/browser/signin/signin_ui_util.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/signin/account_preview_utils.h"
 #include "chrome/browser/ui/webui/signin/signin_utils.h"
-#include "chrome/grit/generated_resources.h"
+#endif  // !BUILDFLAG(IS_ANDROID)
 #include "components/prefs/pref_service.h"
 #include "components/signin/core/browser/account_preview_data_service.h"
 #include "components/signin/public/base/signin_metrics.h"
@@ -32,6 +36,7 @@
 #include "components/sync/service/sync_user_settings.h"
 #include "ui/base/l10n/l10n_util.h"
 
+#if !BUILDFLAG(IS_ANDROID)
 namespace {
 
 constexpr int kBatchUploadBookmarkPromoMaxDismissCount = 3;
@@ -52,6 +57,7 @@ GaiaId GetPrimaryAccountGaiaId(signin::IdentityManager* identity_manager) {
 }
 
 }  // namespace
+#endif  // !BUILDFLAG(IS_ANDROID)
 
 BookmarkPromoData::BookmarkPromoData() = default;
 BookmarkPromoData::~BookmarkPromoData() = default;
@@ -72,6 +78,11 @@ base::DictValue BookmarkPromoData::ToDict() const {
   return dict;
 }
 
+// The concrete promos below ask the user to sign in or to upload local data to
+// their account. Android in this fork has no sign-in UI and cannot build
+// BatchUploadService, and BookmarksMessageHandler registers neither promo
+// there, so only BookmarkPromoData above is built for Android.
+#if !BUILDFLAG(IS_ANDROID)
 BatchUploadPromoDelegate::BatchUploadPromoDelegate(
     PrefService* pref_service,
     signin::IdentityManager* identity_manager,
@@ -337,3 +348,4 @@ void AccountAwareSignInPromoDelegate::OnPromoDismissed() {
   }
 }
 #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
+#endif  // !BUILDFLAG(IS_ANDROID)

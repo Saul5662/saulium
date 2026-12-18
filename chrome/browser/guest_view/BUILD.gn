@@ -47,12 +47,14 @@ source_set("impl") {
       "web_view/chrome_web_view_guest_delegate.cc",
       "web_view/chrome_web_view_permission_helper_delegate.cc",
       "web_view/context_menu_content_type_web_view.cc",
+
+      # ChromeExtensionsAPIClient constructs this under ENABLE_EXTENSIONS_CORE,
+      # so it must build wherever that does, including desktop-android.
+      "mime_handler_view/chrome_mime_handler_view_guest_delegate.cc",
     ]
   }
 
   if (enable_extensions) {
-    sources +=
-        [ "mime_handler_view/chrome_mime_handler_view_guest_delegate.cc" ]
     if (is_chromeos) {
       sources += [ "app_view/chrome_app_view_guest_delegate.cc" ]
     }
