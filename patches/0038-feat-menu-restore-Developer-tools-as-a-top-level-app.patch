@@ -1,0 +1,119 @@
+From e3201eb9cee19d070e8212618def3a74f99c9eb7 Mon Sep 17 00:00:00 2001
+From: Saul5662 <calumplays666@gmail.com>
+Date: Fri, 18 Dec 2026 22:55:02 +0000
+Subject: [PATCH] feat(menu): restore Developer tools as a top-level app menu
+ item
+
+Saulium 147 and 151 had DevTools directly in the app menu. In 159 upstream
+moved it into the More tools submenu, which does not show here, so the
+port lost it. Add it after Extensions in both menu layouts, with the 151
+icon, and drop the submenu copy. It is hidden on native pages such as the
+new tab page, as upstream's item is.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ chrome/android/chrome_java_resources.gni          |  1 +
+ .../java/res/drawable/ic_dev_tools_24dp.xml       | 15 +++++++++++++++
+ .../browser/tabbed_mode/MoreToolsItemBuilder.java |  6 +++---
+ .../TabbedAppMenuPropertiesDelegate.java          | 14 ++++++++++----
+ 4 files changed, 29 insertions(+), 7 deletions(-)
+ create mode 100644 chrome/android/java/res/drawable/ic_dev_tools_24dp.xml
+
+diff --git a/chrome/android/chrome_java_resources.gni b/chrome/android/chrome_java_resources.gni
+index bc3506d9bd9db..f9723dec02ef3 100644
+--- a/chrome/android/chrome_java_resources.gni
++++ b/chrome/android/chrome_java_resources.gni
+@@ -295,6 +295,7 @@ chrome_java_resources = [
+   "java/res/drawable/ic_cloud_off_24dp.xml",
+   "java/res/drawable/ic_cloud_offline_24dp.xml",
+   "java/res/drawable/ic_colorize_24dp.xml",
++  "java/res/drawable/ic_dev_tools_24dp.xml",
+   "java/res/drawable/ic_dock_to_right_24dp.xml",
+   "java/res/drawable/ic_drag_handle_24dp.xml",
+   "java/res/drawable/ic_feedback_24dp.xml",
+diff --git a/chrome/android/java/res/drawable/ic_dev_tools_24dp.xml b/chrome/android/java/res/drawable/ic_dev_tools_24dp.xml
+new file mode 100644
+index 0000000000000..f15038a166c29
+--- /dev/null
++++ b/chrome/android/java/res/drawable/ic_dev_tools_24dp.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++Copyright 2026 The Chromium Authors
++Use of this source code is governed by a BSD-style license that can be
++found in the LICENSE file.
++-->
++<vector xmlns:android="http://schemas.android.com/apk/res/android"
++    android:width="24dp"
++    android:height="24dp"
++    android:viewportWidth="960"
++    android:viewportHeight="960"
++    android:tint="?attr/colorControlNormal">
++  <path android:fillColor="@macro/default_icon_color"
++    android:pathData="M320,720L80,480L320,240L377,297L193,481L376,664L320,720ZM640,720L583,663L767,479L584,296L640,240L880,480L640,720Z"/>
++</vector>
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/MoreToolsItemBuilder.java b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/MoreToolsItemBuilder.java
+index 91b71ae48ec56..5552568706230 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/MoreToolsItemBuilder.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/MoreToolsItemBuilder.java
+@@ -262,15 +262,15 @@ public class MoreToolsItemBuilder {
+     }
+ 
+     /** Builds the "Dev tools" menu item. */
+-    public ListItem buildDevToolsItem() {
++    public ListItem buildDevToolsItem(boolean showIcon) {
+         return AppMenuItemUtils.createStandardListItem(
+                 AppMenuItemUtils.buildModelForStandardMenuItem(
+                         mContext,
+                         mAppMenuItemTheme,
+                         R.id.dev_tools,
+                         R.string.menu_dev_tools,
+-                        Resources.ID_NULL,
++                        showIcon ? R.drawable.ic_dev_tools_24dp : Resources.ID_NULL,
+                         mIsMenuIconAtStart),
+-                /* showIcon= */ false);
++                showIcon);
+     }
+ }
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java
+index e989c8971a52b..2cf2bc2fd59cb 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java
+@@ -439,6 +439,11 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+             modelList.add(buildExtensionsMenuItem(shouldShowIconBeforeItem));
+         }
+ 
++        // Saulium: DevTools as a top-level item, as in 151 (upstream hides it in More tools).
++        if (mMoreToolsItemBuilder.shouldShowDevToolsItem(currentTab)) {
++            modelList.add(mMoreToolsItemBuilder.buildDevToolsItem(shouldShowIconBeforeItem));
++        }
++
+         // Divider
+         modelList.add(
+                 new ListItem(
+@@ -660,6 +665,11 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+             modelList.add(buildExtensionsParentItem());
+         }
+ 
++        // Saulium: DevTools as a top-level item, as in 151 (upstream hides it in More tools).
++        if (mMoreToolsItemBuilder.shouldShowDevToolsItem(currentTab)) {
++            modelList.add(mMoreToolsItemBuilder.buildDevToolsItem(shouldShowIconBeforeItem()));
++        }
++
+         // Passwords and autofill
+         if (shouldShowPasswordsAndAutofillParentItem()) {
+             modelList.add(buildPasswordsAndAutofillParentItem());
+@@ -1248,10 +1258,6 @@ public class TabbedAppMenuPropertiesDelegate extends AppMenuPropertiesDelegateIm
+                         submenuItems.add(mMoreToolsItemBuilder.buildTaskManagerItem());
+                     }
+ 
+-                    if (mMoreToolsItemBuilder.shouldShowDevToolsItem(currentTab)) {
+-                        submenuItems.add(mMoreToolsItemBuilder.buildDevToolsItem());
+-                    }
+-
+                     if (!submenuItems.isEmpty()
+                             && submenuItems.get(submenuItems.size() - 1).type
+                                     == AppMenuHandler.AppMenuItemType.DIVIDER) {
+-- 
+2.56.1
+
