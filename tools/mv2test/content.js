@@ -1,2 +1,2 @@
-// MV2 content script; presence proves content_scripts still register under MV2.
-chrome.storage.local.set({ mv2ContentScriptRan: true });
+// MV2 content script; reports in so the background can confirm it was injected.
+chrome.runtime.sendMessage({ mv2ContentScript: true });
